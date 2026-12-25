@@ -174,3 +174,11 @@ godot/tools/blender/packs/
 # textures Godot extracts from the made figure on import
 godot/assets/3d/characters/heroes/stand_in_figure_*.jpg
 godot/assets/3d/characters/heroes/*_live_*.jpg
+
+# THE PAINTED PLACES (2026-12-24, Andy: "I don't want to put assets in the
+# repo except for tests" / "the google drive should have everything"). What the
+# game shows Andy's painted angles from is made on each machine from the
+# paintings (godot/tools/splat/build_packs.py, run by play.sh). Files git
+# already tracked stay tracked.
+godot/assets/3d/splats/*.bin
+godot/assets/3d/splats/*.built.json

@@ -112,6 +112,12 @@ if [ -f "$ROOT/godot/.godot/models_changed" ]; then
 	"${GODOT[@]}" --headless --path "$ROOT/godot" --import >/dev/null 2>&1 || true
 	rm -f "$ROOT/godot/.godot/models_changed"
 fi
+# (2026-12-24) the painted places: Andy's paintings are never in git, so the
+# files the game shows them from are made here, from the paintings on this
+# machine or on the Drive. A place that can't be made is left out of the game.
+if command -v python3 >/dev/null 2>&1; then
+	MM_GODOT="$(printf '%s\n' "${GODOT[@]}")" python3 "$ROOT/godot/tools/splat/build_packs.py" || echo "  !! the painted places were not checked (the lines above say why) — the game starts without them; send Claude those lines"
+fi
 echo "· screen: $MODE   (lines starting [ScreenMgr] below say what the window is doing)"
 if [ "${#GAME_ARGS[@]}" -gt 0 ]; then
 	exec "${GODOT[@]}" --path "$ROOT/godot" -- "${GAME_ARGS[@]}"

@@ -27221,9 +27221,16 @@ warehouse lamps swing on their wires; Frasier's letters show only where he
 touches; the verb menu lies in a soft band low on the screen.
 
 Next:
-- The stranger's exit is staged on the riverboat's steps (booth6 node 26). It
-  needs `v5_riverfront.paints.bin` and `.steps.laid.bin`, which hold paintings and
-  are NOT in the repo until Andy says so. Without them the game leaves the shot out.
+- Andy, Dec 24: "I don't want to put assets in the repo except for tests" and "the
+  google drive should have everything." So a painted place's packs are made on the
+  machine that plays it: `tools/splat/build_packs.py`, run by `play.sh`, one recipe
+  a place in `tools/splat/packs/NAME.json`. New `.bin` files under
+  `assets/3d/splats/` are ignored by git.
+- The stranger's exit is staged on the riverboat's steps (booth6 node 26). It waits
+  for the riverboat's recipe (`lay_paint.py` and `pack_place.py` have to run on the
+  Steam Machine). Until then the game leaves the shot out.
+- The diner's and the warehouse's `.set.bin` are still in git. New bakes of them
+  should go through a recipe too.
 - The diner's counter top and a few plain patches still want detail.
 - Play the closing nodes of booth6 (9 to 24) and magician 47 to 54 and 62 to 88 in
   the real game: they have been seen as stills only.
