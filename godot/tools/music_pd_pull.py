@@ -9,6 +9,8 @@ src's stem with its own extension, .ogg / .wav / .mp3) and carries each file's l
     python3 godot/tools/music_pd_pull.py            # pull every placement that is not in the game folder yet
     python3 godot/tools/music_pd_pull.py --list     # show the placements, pull nothing
     python3 godot/tools/music_pd_pull.py --force    # pull again over what is there
+    python3 godot/tools/music_pd_pull.py --play     # what play.sh runs before the game: only what is missing,
+                                                    # silent when nothing is, and gives up fast when offline
 
 A READ: Drive → this machine only (rclone `backend copyid` by file id, through the read-only `gdrive_ro` remote when
 it is set up, else `gdrive`). Nothing is written to Drive. Next to each file it writes <file>.credits.txt (the
@@ -102,6 +104,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--play", action="store_true")
     a = ap.parse_args()
     data = json.load(open(PLACEMENTS, encoding="utf-8"))
     rows = data.get("placements", [])
@@ -111,32 +114,46 @@ def main():
             print("%s  %-44s ← %s  [%s%s]" % (have, p["src"], p.get("drive_path", p.get("file_id")), p.get("license", "?"),
                                              "" if p.get("flag", "none") == "none" else ", " + p["flag"]))
         return 0
+    todo = [p for p in rows if a.force or not current(p, target(p))]
+    if a.play:
+        # unasked, it never touches a file it did not bring itself
+        todo = [p for p in todo if not os.path.exists(target(p)) or pulled_id(target(p))]
+        if not todo:
+            return 0
     rc = rclone_bin()
     rem = remote(rc) if rc else None
     if not rem:
         print("rclone with a gdrive_ro: or gdrive: remote is needed — run: bash godot/tools/drive_setup.sh --read")
         return 2
-    got = skipped = failed = 0
-    for p in rows:
+    got = failed = 0
+    skipped = len(rows) - len(todo)
+    if a.play:
+        print("· music: %d temp track(s) to bring from the Drive (once) …" % len(todo), flush=True)
+    for p in todo:
         dest = target(p)
-        if current(p, dest) and not a.force:
-            skipped += 1
-            continue
+        if a.play and failed >= 2 and not got:
+            print("  the Drive is not answering: the game starts with the music that is here")
+            return 1
         os.makedirs(os.path.dirname(dest), exist_ok=True)
-        clear_siblings(p, dest)
-        if os.path.exists(dest):
-            os.remove(dest)                       # a replaced placement: the old take goes
+        part = dest + ".part"                     # beside it first: an old take only goes when the new one is here
         # drive-read: Drive → this machine's game folder, by file id (the destination is local)
-        cmd = [rc, "backend", "copyid", rem, p["file_id"], dest]
+        cmd = [rc, "backend", "copyid", rem, p["file_id"], part]
+        if a.play:
+            cmd += ["--contimeout", "10s", "--timeout", "30s", "--retries", "1", "--low-level-retries", "2"]
         r = subprocess.run(cmd, capture_output=True, text=True)
-        if r.returncode != 0 or not os.path.exists(dest):
+        if r.returncode != 0 or not os.path.exists(part):
+            if os.path.exists(part):
+                os.remove(part)
             failed += 1
             print("  ✗ %s  (%s)" % (p["src"], (r.stderr or "").strip().splitlines()[-1:] or "no file"))
             continue
+        clear_siblings(p, dest)
+        os.replace(part, dest)
         open(dest + ".credits.txt", "w", encoding="utf-8").write(credits_text(p))
         got += 1
         print("  ✓ %s  ← %s  [%s]" % (os.path.relpath(dest, GODOT), p.get("title", "?"), p.get("license", "?")))
-    print("pulled %d, already here %d, failed %d — then: bash godot/tools/music_drive.sh push" % (got, skipped, failed))
+    print("pulled %d, already here %d, failed %d%s" % (got, skipped, failed,
+          "" if a.play else " — then: bash godot/tools/music_drive.sh push"))
     return 1 if failed else 0
 
 

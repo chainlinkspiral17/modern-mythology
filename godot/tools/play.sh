@@ -119,6 +119,12 @@ fi
 if command -v python3 >/dev/null 2>&1; then
 	MM_GODOT="$(printf '%s\n' "${GODOT[@]}")" python3 "$ROOT/godot/tools/splat/build_packs.py" || echo "  !! the painted places were not checked (the lines above say why) — the game starts without them; send Claude those lines"
 fi
+# (2026-12-25) the temp music: audio is never in git, so a track a pull has just
+# given a scene is brought from the Drive here, once (a read, by file id). A
+# track that can't be brought leaves its scene with the music it had.
+if command -v python3 >/dev/null 2>&1; then
+	python3 "$ROOT/godot/tools/music_pd_pull.py" --play || echo "  !! some music did not come from the Drive (the lines above say why) — send Claude those lines"
+fi
 echo "· screen: $MODE   (lines starting [ScreenMgr] below say what the window is doing)"
 if [ "${#GAME_ARGS[@]}" -gt 0 ]; then
 	exec "${GODOT[@]}" --path "$ROOT/godot" -- "${GAME_ARGS[@]}"
