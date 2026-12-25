@@ -131105,6 +131105,896 @@
    "md5": "bf51b4ad74e8bdcbcacb0447b81880a5",
    "size": 2589733
   },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/swatches.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "ae9e041ae589c501f1f6f0ad1defe51a",
+   "size": 1473611
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v000.back.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "20400171835097f4e4f7afdfe3e0f54f",
+   "size": 4928105
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v000.open.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v000.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "afbe4140fc0abfa671730841b686f9a7",
+   "size": 1949008
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v001.back.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "c9dcd044bdbbfd4364376e48e97d3608",
+   "size": 4495216
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v001.open.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v001.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "76e45dda1fa74de2bf660fac7cb3022f",
+   "size": 1685784
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v001.ref.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "2c132b2620cd1ada40c73739ca822fd6",
+   "size": 1948022
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v002.back.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "ca91aebcbb8ecb439ce1db9d88603c07",
+   "size": 4289267
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v002.open.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v002.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "128edcfd7d6eef66d3e439f6333b1c5e",
+   "size": 888487
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v002.ref.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "6c12c11a1d27bda1597f0cad7d38d4b6",
+   "size": 3227830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v003.back.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "91dc75b319959c75abd1c00d5745a45d",
+   "size": 4395486
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v003.open.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v003.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "02da033abc309641f63fcedad5e6e43d",
+   "size": 1091067
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v003.ref.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "0413833c241046e1f8ffd224c30f2f2d",
+   "size": 2063676
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v004.back.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "47ce4c254dc666145d4c507bc785f5db",
+   "size": 4395951
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v004.open.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v004.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "edfa496211adb81edc778714e4b8b452",
+   "size": 853076
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v004.ref.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "5f639b143fd304a408f270e9f4b8a5ab",
+   "size": 1465910
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v005.back.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "c76b8a80bd910aaa2e2407a77c6f0b6f",
+   "size": 4179684
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v005.open.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v005.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "16514d3e8b7148f328c8c82fa52ebcb6",
+   "size": 1458896
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v005.ref.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "f1239dd1be594584468a2db8d8d4ee10",
+   "size": 2487728
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v006.back.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "1744a34bb8eae9035e5372be5cdd4a00",
+   "size": 4624797
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v006.open.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v006.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "156a0cf442af39aa61b5f6030c63a4c3",
+   "size": 2208811
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v006.ref.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "5f639b143fd304a408f270e9f4b8a5ab",
+   "size": 1465910
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v007.back.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "a4c8c24a422d8ee9ce19f1fa0d85d36f",
+   "size": 4244084
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v007.open.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v007.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "bed54815041118e2083ff74ca51ccf6f",
+   "size": 1702632
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v007.ref.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "5f639b143fd304a408f270e9f4b8a5ab",
+   "size": 1465910
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v008.back.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "bc1323ea656cbf2f6d92f9951cfcd956",
+   "size": 4166969
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v008.open.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v008.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "7354e89e10755c251d0f98a167ae9801",
+   "size": 1815531
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v008.ref.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "5f639b143fd304a408f270e9f4b8a5ab",
+   "size": 1465910
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v009.back.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "3ad9224bf91af400bf7b236bc5de3834",
+   "size": 4288803
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v009.open.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v009.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "8daf9410adde0fb2e6af299ff665d42c",
+   "size": 1069558
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v009.ref.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "5f639b143fd304a408f270e9f4b8a5ab",
+   "size": 1465910
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v010.back.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "feded7d9cd5665ea2ef4c9f6cbf7ccc4",
+   "size": 4423895
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v010.open.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v010.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "831fb944522efd1e39476cc668480fd8",
+   "size": 754866
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v010.ref.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "5f639b143fd304a408f270e9f4b8a5ab",
+   "size": 1465910
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v011.back.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "991351a5bac97724ee84e9ee85ba5f3c",
+   "size": 4828832
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v011.open.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v011.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "e59a0939ccd7351a897e054673898601",
+   "size": 914021
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v011.ref.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "5f639b143fd304a408f270e9f4b8a5ab",
+   "size": 1465910
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v012.back.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "f741066c8e45e1a587b93728e5f8f16e",
+   "size": 4170231
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v012.open.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v012.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "2bb42c37bf5584a4d3a20b0c20f6f186",
+   "size": 647524
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v012.ref.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "5f639b143fd304a408f270e9f4b8a5ab",
+   "size": 1465910
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v013.back.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "af351dcab4f6f971495e5067c8578111",
+   "size": 5113430
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v013.open.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v013.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "55819f36b8548ffd4f5a7d9ad37062c4",
+   "size": 1499202
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/ask/v013.ref.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "5f639b143fd304a408f270e9f4b8a5ab",
+   "size": 1465910
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/d000.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "6a6631fceb3768f8dc54ff47b016e9be",
+   "size": 1420210
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/d001.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "175a524bc6fa3d84ffae43078f3ff118",
+   "size": 1207914
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/d002.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "c3bf90784d0c7971028ce3a9bd3ada32",
+   "size": 393244
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/d003.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "c01c3d79372071c93b086e483194b7e3",
+   "size": 668026
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/d004.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "e27e82bcbee740d289c4ff460ef08a6c",
+   "size": 369959
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/d005.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "0e16bffc7b522d6754d3ea0e04123b8f",
+   "size": 323547
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/d006.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "bf6b207d05d69e15b08328caecd2df35",
+   "size": 106394
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/d007.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "75e4f6aec721f1758100c78dc4725256",
+   "size": 441181
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/d008.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "5dbc5b7d12416b0c69f35b5a91e3b8e7",
+   "size": 544601
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/d009.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "9ab8d559aabdc38faeede21edb28a2c6",
+   "size": 504668
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/d010.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "d8a2db7c2ae33ffcfb9190239f82f0ce",
+   "size": 258355
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/d011.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "b19829e12411c9f9a3825f9b92e47776",
+   "size": 490258
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/d012.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "d508aa044cd7fe197c3457e77c8ce864",
+   "size": 192172
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/d013.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "7d8726925dd81a15866f85024bc1362a",
+   "size": 587278
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/d000.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "6a6631fceb3768f8dc54ff47b016e9be",
+   "size": 1420210
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/d001.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "175a524bc6fa3d84ffae43078f3ff118",
+   "size": 1207914
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/d002.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "c3bf90784d0c7971028ce3a9bd3ada32",
+   "size": 393244
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/d003.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "c01c3d79372071c93b086e483194b7e3",
+   "size": 668026
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/d004.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "e27e82bcbee740d289c4ff460ef08a6c",
+   "size": 369959
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/d005.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "0e16bffc7b522d6754d3ea0e04123b8f",
+   "size": 323547
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/d006.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "bf6b207d05d69e15b08328caecd2df35",
+   "size": 106394
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/d007.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "75e4f6aec721f1758100c78dc4725256",
+   "size": 441181
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/d008.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "5dbc5b7d12416b0c69f35b5a91e3b8e7",
+   "size": 544601
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/d009.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "9ab8d559aabdc38faeede21edb28a2c6",
+   "size": 504668
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/d010.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "d8a2db7c2ae33ffcfb9190239f82f0ce",
+   "size": 258355
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/d011.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "b19829e12411c9f9a3825f9b92e47776",
+   "size": 490258
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/d012.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "d508aa044cd7fe197c3457e77c8ce864",
+   "size": 192172
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/d013.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "7d8726925dd81a15866f85024bc1362a",
+   "size": 587278
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/v000.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "799a8ca9994f936a23546e3fa39a23b1",
+   "size": 4611509
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/v001.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "a063b9a15b97d95bb2543ff7bb9bffb4",
+   "size": 4288068
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/v002.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "4b74b26195bc9f82325a6e7ebd405a71",
+   "size": 4027998
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/v003.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "38a08340e16f5ad033b263815f16b130",
+   "size": 4019641
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/v004.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "620ed1190e83fc46bad0c82bc601df86",
+   "size": 4088136
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/v005.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "8a27df17de7e54fb1d61295cd9a1ce75",
+   "size": 3972856
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/v006.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "ac78f76428965bd467cbb68c7e8e8672",
+   "size": 4419274
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/v007.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "778f7e67c25fe8f06e2de36987a573ca",
+   "size": 4280817
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/v008.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "df18eca9f782fc8dec223e817e6e48d7",
+   "size": 4247073
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/v009.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "6acaba3355646a90bf05d104b344f2ae",
+   "size": 3881743
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/v010.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "611ffba26d870a3fe28f6449fc15687d",
+   "size": 4124169
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/v011.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "2217ba3d4a67ad38fd79145a4cabe2bb",
+   "size": 4390226
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/v012.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "af5d92e34c428bc1e2ac7ff9aa513ab8",
+   "size": 3801977
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/fuse/v013.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "f69554eb932e37a25020607a14d6c835",
+   "size": 4913125
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/g000.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "0c77528cdbf876dda1da8f97f2039e15",
+   "size": 1409210
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/g001.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "6c3f071bf8c6c8ee4d035756126f702b",
+   "size": 1200287
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/g002.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "73c620ac0220d4454d5b381f453429cf",
+   "size": 370064
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/g003.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "551d7b0510b35f7cbcccebccce7514cd",
+   "size": 658039
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/g004.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "64298c84e519d75c87d51e675fe9b265",
+   "size": 333864
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/g005.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "799e6889199a3c2adc229dfeb5080ac2",
+   "size": 255210
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/g006.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "a759b27ce05ee8a46152b9e600876aba",
+   "size": 30423
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/g007.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "d90289f0aad21433609fa0da9c36dd13",
+   "size": 396226
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/g008.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "924998ad2df4d12769825ea0657a4695",
+   "size": 509711
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/g009.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "8d0c7895abaa7246e64896c82e5bf922",
+   "size": 494588
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/g010.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "9115c2f653b8ecde48ce0bcc788e602c",
+   "size": 239497
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/g011.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "5906fce570f83f748db015e8cbbef57b",
+   "size": 488379
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/g012.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "74394c93647d8557e506adff6884381d",
+   "size": 183299
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/g013.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "7d8726925dd81a15866f85024bc1362a",
+   "size": 587278
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look000.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "f4c81dadf1de46fb9337afd8cd0924d7",
+   "size": 1001168
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look001.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "129a44ded6d12cfd7d303a96aa51dde4",
+   "size": 999527
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look002.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "f8639810859d7db75f3d823c494503fa",
+   "size": 995952
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look003.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "6b56bededa68b9745532894651054968",
+   "size": 996455
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look004.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "aa5d7d9d9e4e02a5cbac9eb1b040d2eb",
+   "size": 1001838
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look005.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "52680585ad2847410373457b25fdb06c",
+   "size": 998209
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look006.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "57396a0475f06880db9969214f742ecb",
+   "size": 998008
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look007.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "7190d4189f8b9765655ab23dce91eaba",
+   "size": 999728
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look008.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "e1e0262e115443c3b108dd6654455bf7",
+   "size": 997242
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look009.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "11f9e5176db53dfe79bb79191838821c",
+   "size": 997761
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look010.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "601d86c76312be7650222ae4b0c7b34b",
+   "size": 1002290
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look011.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "c07c5e12c8d00aafb12534cd8bdadf58",
+   "size": 1002687
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look012.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "d2aa0868de0deae6006aa53aa653dbe8",
+   "size": 1008551
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look013.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "8d225431130da51b702c1db8646897fb",
+   "size": 1003749
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look014.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "727e3afe5edf9e26a1613d90522f6769",
+   "size": 994822
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look015.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "3c958609bc00b3398b3c111493b8bdaf",
+   "size": 989801
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look016.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "362a68c8ffc4bc4de83f03d824a0d99f",
+   "size": 984762
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look017.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "0805c55baa7b9a9ee7348ba895587eba",
+   "size": 985227
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look018.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "49f4d05810d8d37c45730849e107084f",
+   "size": 987600
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look019.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "f9cd725e155c3cb7cde3c0706ecd32c3",
+   "size": 988727
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look020.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "fcd9a3d3e82b19791aaacb9f36b57485",
+   "size": 988423
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look021.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "b143a1eba755a29f4463b003af33082a",
+   "size": 989882
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look022.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "a363f6fc2db9a393060b7c5b94bf00ce",
+   "size": 994329
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/look023.jpg": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "a1779bd43d34629b1c5995bb245dc094",
+   "size": 999031
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v000.fits.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "6fd797859adf9d68986748146d3e3583",
+   "size": 166527
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v000.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "799a8ca9994f936a23546e3fa39a23b1",
+   "size": 4611509
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v001.fits.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "6056f9b0a0bfbac949f95793f07522e4",
+   "size": 107503
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v001.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "a063b9a15b97d95bb2543ff7bb9bffb4",
+   "size": 4288068
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v002.fits.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "f5432fab295cfa3637dd70b6a28f2b63",
+   "size": 143653
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v002.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "4b74b26195bc9f82325a6e7ebd405a71",
+   "size": 4027998
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v003.fits.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "23c5c627f9300de5dfab7268059a54c7",
+   "size": 118624
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v003.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "38a08340e16f5ad033b263815f16b130",
+   "size": 4019641
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v004.fits.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "cc16f3938bb9b59a8bb77a37525722ca",
+   "size": 127063
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v004.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "620ed1190e83fc46bad0c82bc601df86",
+   "size": 4088136
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v005.fits.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "5fa20c3b0bf8582856a560a882560fc4",
+   "size": 180470
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v005.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "8a27df17de7e54fb1d61295cd9a1ce75",
+   "size": 3972856
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v006.fits.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "ac8337f597e09920d82b8c78be45659e",
+   "size": 41650
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v006.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "ac78f76428965bd467cbb68c7e8e8672",
+   "size": 4419274
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v007.fits.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "8e8fafdc721df01617f627172169f988",
+   "size": 264834
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v007.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "778f7e67c25fe8f06e2de36987a573ca",
+   "size": 4280817
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v008.fits.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "45ea4d485fd3840dc7f3794903aa5a77",
+   "size": 269833
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v008.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "df18eca9f782fc8dec223e817e6e48d7",
+   "size": 4247073
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v009.fits.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "85745de8b927f8a21f28685842d843dd",
+   "size": 150280
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v009.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "6acaba3355646a90bf05d104b344f2ae",
+   "size": 3881743
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v010.fits.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "f3c9d1bb78f2e58522122e96aa49e8e3",
+   "size": 59751
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v010.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "611ffba26d870a3fe28f6449fc15687d",
+   "size": 4124169
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v011.fits.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "9dbef67035fb466be7386fd11124e7ea",
+   "size": 159420
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v011.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "2217ba3d4a67ad38fd79145a4cabe2bb",
+   "size": 4390226
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v012.fits.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "6330f1c651dadcc350ddcd44dbcd4e4e",
+   "size": 56272
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v012.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "af5d92e34c428bc1e2ac7ff9aa513ab8",
+   "size": 3801977
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v013.fits.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "04448e3f2d2d0379883d71e8dc23269c",
+   "size": 98365
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/painted/v013.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "f69554eb932e37a25020607a14d6c835",
+   "size": 4913125
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/v000.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "6f076445a74b1140f9b8a35fce474174",
+   "size": 1034778
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/v001.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "46059fd1bfc6fa9d94069c2d34278819",
+   "size": 861372
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/v002.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "a04e00ebd1044558ccfa65e1be01c942",
+   "size": 260537
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/v003.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "e4e13f7ec8aed394232253e4faeb0955",
+   "size": 522992
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/v004.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "127264c4888d1fe119ea01f5d153dbc1",
+   "size": 222898
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/v005.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "49949be2fb2f7ae512ed73c16a8f04a7",
+   "size": 256628
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/v006.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "24c40571504c759634c03f1cff082a44",
+   "size": 130287
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/v007.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "c7f0bfc4378a292b0494488cee87653a",
+   "size": 253399
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/v008.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "7dd304689d3211f954e6624d70d2f1ad",
+   "size": 369314
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/v009.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "71f5110ae135fd75b89dfc8877e3b14d",
+   "size": 354124
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/v010.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "91885c88e23417ad01cae3b58ebe58a2",
+   "size": 121787
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/v011.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "5c973aaba7f7779a7fba9ed9f011a442",
+   "size": 340443
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/v012.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "93b0e94fd783f37680d72605260a4fd5",
+   "size": 154262
+  },
+  "godot/assets/concept/scenes/angles/v6_cosmic_comics_outside/v013.png": {
+   "at": "2026-12-25T20:24:12+00:00",
+   "md5": "952912718354715c960eecdeedfb97d9",
+   "size": 236057
+  },
   "godot/assets/concept/scenes/angles/v6_darkroom/ask/v000.back.png": {
    "at": "2026-12-25T02:30:40+00:00",
    "md5": "fbfe70cf4f2fca609ccf2a5c5a5dde74",
