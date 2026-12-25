@@ -7,6 +7,29 @@ novel needs the most work.** Update this doc when an item ships or a
 blocking decision lands; future sessions should read it alongside
 CLAUDE.md's playbook list.
 
+## Volume 6's prologue, nine sets built deep (2026-12-25)
+
+Andy: "the vol 6 prologue locales are going to need a deeper build. they break too easily." /
+"It keeps repeating wall hangings too. multiple galactus posters, multiple table of elements."
+
+Sam's, Diego's, Graciela's and Maya's bedrooms, the darkroom, the Pit Stop's back office, the Miller kitchen, Meadowlark Circle
+and the end of Gallatin. The painter sees only the pale shapes of a set, so a lump stays a lump: now a bed is a bed with a fallen
+quilt (Blender's own cloth, kept as points), a door stands open on a real hall, a window looks on a real yard, street and wood.
+
+- Kits: `_props/deep_in.py` (rooms), `deep_out.py` (houses, oaks, fences, streets behind a window), `deep_car.py`, `deep_site.py`,
+  `deep_works.py`, and one for each house (`deep_ramos`, `deep_maya`, `deep_kitchen`, `deep_backrooms`, `deep_gallatin`).
+- 14 to 17 angles each. Walking round inside, 94 to 97 % of what shows was seen by an angle; nothing is open to the void.
+- Wall hangings: every plan now says what stands only once, with its box and its wall ("once", "wall": N, E, S, W), and `more`
+  tells only the light and the surfaces. A list of a room's things in `more` made every angle paint them all again.
+- `"set"` in a plan names the Blender set a room stands on: the ANGLES page builds it again when its builder is newer.
+  `"light": 1` photographs a dark room in plain light (the darkroom).
+- `paint_set.py`: a lawn of two big triangles was dropped whole (a black patch in the window); a room's window has its sky.
+- No palms (Andy, 2026-12-24: they "aren't that common" in Texas and kept coming up): live oaks, pecans, crape myrtles.
+- Paintings made of the old Sam, Diego and Meadowlark sets don't fit the new ones; the page puts them in painted/older_set.
+
+Draft 2 targets: read the first paintings and thicken what the painter lost; Graciela's own hour in her .tscn (one candle); the
+people of the prologue stood in the painted rooms; the darkroom's red light over the paint.
+
 ## Hero Studio ANGLES, draft 3 (2026-12-24, evening)
 
 Andy: "the tool for checking if it matches is failing." / "the close-up details on the

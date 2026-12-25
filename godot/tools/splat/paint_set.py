@@ -40,6 +40,17 @@ def cut(P, obj, eyes, near=2.4):
     return np.concatenate(done), np.concatenate(d_obj)
 
 
+def near_part(P, obj, home, R):
+    """a floor or a lawn of two triangles that runs on past R keeps what lies this side of it: it is cut small out there first"""
+    done, d_obj = [], []
+    for _ in range(24):
+        r = np.linalg.norm(P - home, axis=-1); E = np.stack([P[:, 1] - P[:, 0], P[:, 2] - P[:, 1], P[:, 0] - P[:, 2]], 1); L = np.linalg.norm(E, axis=-1); big = (r.max(1) >= R) & (L.max(1) > R / 10); done.append(P[~big]); d_obj.append(obj[~big])
+        if not big.any(): break
+        i = np.arange(big.sum()); k = L[big].argmax(1); Q = P[big]; a, b, c = Q[i, k], Q[i, (k + 1) % 3], Q[i, (k + 2) % 3]; m = (a + b) / 2; P = np.concatenate([np.stack([a, m, c], 1), np.stack([m, b, c], 1)]); obj = np.tile(obj[big], 2)
+        ok = np.linalg.norm(P.mean(1) - home, axis=1) - np.linalg.norm(P - P.mean(1)[:, None], axis=-1).max(1) < R; P, obj = P[ok], obj[ok]
+    return np.concatenate(done), np.concatenate(d_obj)
+
+
 def charts(P, obj, eyes):
     """triangles that hang together and face the same way, laid flat"""
     from scipy.sparse import coo_matrix; from scipy.sparse.csgraph import connected_components
@@ -78,10 +89,12 @@ def main():
     ap.add_argument('--fine', type=float, default=420, help='texels a metre at the most'); ap.add_argument('--plain', type=float, default=70, help='texels a metre where no painting looks'); ap.add_argument('--width', type=int, default=8192); ap.add_argument('--tall', type=int, default=8192); ap.add_argument('--show'); ap.add_argument('--fixes'); ap.add_argument('--marks', help='what was marked in the splat studio'); ap.add_argument('--hold', help='keep the painted part here, to try the rest again quickly'); ap.add_argument('--jobs', type=int, default=os.cpu_count())
     a = ap.parse_args(); J = json.load(open(a.set + '.json')); P = np.fromfile(a.set + '.bin', '<f4').reshape(-1, 3, 3).astype(np.float64); cnt = np.array([j['tris'] for j in J]); obj = np.repeat(np.arange(len(J)), cnt); solid = np.array([j['kind'] == 'solid' for j in J]); both = np.array([j['both'] for j in J])
     home = np.mean([v['pos'] for v in json.load(open(a.views + '/views.json'))], 0); a_far = 120 if reach_of(a.views) < 60 else reach_of(a.views)      # what stands round where we look from, wherever the set has its middle
+    P, obj = near_part(P, obj, home, a_far)
     area = np.linalg.norm(np.cross(P[:, 1] - P[:, 0], P[:, 2] - P[:, 0]), axis=1) / 2; fix = json.load(open(a.fixes)) if a.fixes and os.path.exists(a.fixes) else {}; marked(a, fix); solid &= ~np.array([any(w in j['name'] for w in fix.get('drop', [])) for j in J]); keep = solid[obj] & (area > 1e-8) & (np.linalg.norm(P - home, axis=-1).max(1) < a_far)
     for b in fix.get('drop_box', []): keep &= ~((P > b[:3]) & (P < b[3:])).all((1, 2))
     P, obj = P[keep], obj[keep]
-    if a_far > 120 and not any('Sky_Dome' in j['name'] for j in J):          # outdoors: the painted sky, on a dome past everything
+    sky = a_far > 120 or any((View(a.views, v, (256, 144)).z > .98 * reach_of(a.views)).mean() > .001 for v in json.load(open(a.views + '/views.json')))
+    if sky and not any('Sky_Dome' in j['name'] for j in J):          # outdoors, and a room whose window shows the sky: the painted sky, on a dome past everything
         R = 1.05 * a_far; el = np.radians(np.r_[-6, -2, np.linspace(1, 88, 15)]); az = np.linspace(0, 2 * np.pi, 49); g = home + R * np.stack([np.cos(el)[:, None] * np.sin(az), np.repeat(np.sin(el)[:, None], 49, 1), np.cos(el)[:, None] * np.cos(az)], -1)
         A, B, C, D = g[:-1, :-1], g[:-1, 1:], g[1:, 1:], g[1:, :-1]; T = np.concatenate([np.stack([A, B, C], 2), np.stack([A, C, D], 2)]).reshape(-1, 3, 3); m = T.mean(1) - home; flip = (-np.cross(T[:, 1] - T[:, 0], T[:, 2] - T[:, 0]) * m).sum(1) > 0; T[flip] = T[flip][:, [0, 2, 1]]; P = np.concatenate([P, T]); obj = np.r_[obj, np.full(len(T), len(J))]; both = np.r_[both, False]
     views = [v for v in json.load(open(a.views + '/views.json')) if os.path.exists('%s/v%03d.png' % (a.painted, v['k']))]; V = [View(a.views, v) for v in views]; eyes = np.array([v.pos for v in V]); P, obj = cut(P, obj, eyes); area = np.linalg.norm(np.cross(P[:, 1] - P[:, 0], P[:, 2] - P[:, 0]), axis=1) / 2; say(len(P), 'triangles', '%.0f m2' % area.sum(), len(V), 'paintings')

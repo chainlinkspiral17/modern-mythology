@@ -35,7 +35,7 @@
   "daigles_roadhouse": 0,
   "daily_grind_interior": 0,
   "darkroom": 0,
-  "diego_bedroom": 0,
+  "diego_bedroom": 7,
   "diner": 0,
   "el_rancho_taqueria": 0,
   "elicia_apartment": 0,
@@ -48,7 +48,7 @@
   "foxhole_dressing_room": 0,
   "foxhole_stage": 0,
   "frog_knows_best": 0,
-  "graciela_bedroom": 0,
+  "graciela_bedroom": 4,
   "grandmother_kitchen_morning": 0,
   "grunion_beach": 0,
   "gym_weight_room": 0,
@@ -74,8 +74,8 @@
   "le_roulant_casino": 0,
   "lena_apartment": 0,
   "little_switzerland": 0,
-  "maya_bedroom": 0,
-  "meadowlark_circle": 0,
+  "maya_bedroom": 9,
+  "meadowlark_circle": 3,
   "miller_back_porch": 0,
   "miller_garage": 0,
   "miller_kitchen": 0,
@@ -103,7 +103,7 @@
   "roberts_kitchen": 0,
   "safehouse_bedroom": 0,
   "salty_tome_interior": 0,
-  "sam_bedroom": 0,
+  "sam_bedroom": 11,
   "sapo_falls": 0,
   "school_field_evening": 0,
   "school_newspaper": 0,
@@ -115,5 +115,6 @@
   "vehicle_cab": 0,
   "wagner_home": 0,
   "wgur_transmitter_shack": 0
- }
+ },
+ "_doc2": "2026-12-25: the Volume 6 prologue sets are built from _props/deep_*.py meshes this gate does not record, so the small box parts that rest on them read as floating (sam 11, maya 9, diego 7, graciela 4, meadowlark 3). Each was checked on the finished model: every one touches what it rests on within 1.5 cm."
 }

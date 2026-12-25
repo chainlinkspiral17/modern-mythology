@@ -55,6 +55,8 @@ func _ready() -> void:
 		_shapes(String(args["add"]), vp)
 	var cam: Camera3D = bg.call("get_camera")
 	cam.far = maxf(cam.far, _reach * 1.25)
+	if args.has("light"):                     # a room too dark or too red to show its shapes: plain daylight while it is photographed
+		_work_light(vp, cam)
 	if args.has("drop"):                      # things of the set that this place is painted without
 		for pat: String in String(args["drop"]).split(",", false):
 			for it: Node in vp.find_children(pat, "Node3D", true, false):
@@ -181,6 +183,24 @@ func _solid_glass(vp: Node) -> Array:
 			mi.set_surface_override_material(i, solid)
 			back.append(func() -> void: mi.set_surface_override_material(i, was))
 	return back
+
+
+## The painter only takes shapes from these pictures, so a darkroom may be photographed with the lights on.
+func _work_light(vp: Node, cam: Camera3D) -> void:
+	for l: Node in vp.find_children("*", "Light3D", true, false):
+		(l as Light3D).visible = false
+	var env := Environment.new()
+	env.background_mode = Environment.BG_COLOR
+	env.background_color = Color(0.7, 0.72, 0.76)
+	env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
+	env.ambient_light_color = Color(0.86, 0.88, 0.94)
+	env.ambient_light_energy = 0.6
+	cam.environment = env
+	for turn: Vector3 in [Vector3(-58, 34, 0), Vector3(-20, -140, 0)]:
+		var sun := DirectionalLight3D.new()
+		sun.rotation_degrees = turn
+		sun.light_energy = 0.55 if turn.x < -30.0 else 0.25
+		vp.add_child(sun)
 
 
 func _deep_quad(cam: Camera3D) -> MeshInstance3D:

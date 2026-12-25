@@ -399,6 +399,19 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2026-12-25 · a set that will be painted is judged by its pale shape (Volume 6's prologue)
+
+- **Look at the clay, not the colours.** The painter gets the set as pale shapes with a breath of tint. What only colour told apart
+  (a quilt that is an oval cushion, a door drawn on a wall, a window onto a dark strip) comes back as something else each time.
+- **Cloth is dropped, not modelled.** Blender's cloth solver once, the points kept beside the kit (`deep_ramos_cloth.npz`); the
+  build reads them. Whatever lies under a cover must stand clear of it: a fitted sheet 5 cm wider than the solver's mattress cut
+  through the blanket. `deep_ramos.bare()` leaves out what a cover hides.
+- **Something past every opening.** A door stands ajar on a hall that is there; a window has a yard, a fence, a street and a wood.
+- **A part's name picks its surface** (SurfaceKit): `Door_Robe` came out as wood. The last noun of the name is the material's.
+- **Measure from where the game looks**, not from the angles: void 0, what no angle saw under 6 %, no patch without a mark wider
+  than a sixth of the picture.
+- **One thing, one wall, in the words too.** A list of the room's things in a prompt makes every angle paint them all again.
+
 ### 2026-12-22 · a round wall is turned slabs, and a door is drawn on the faces people see (round 6 camera pass)
 
 - **A ring of axis-aligned boxes is not a wall.** bayou_lighthouse built its

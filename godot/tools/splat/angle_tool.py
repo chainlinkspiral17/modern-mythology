@@ -89,15 +89,31 @@ def godot(a, scene, args, size):
     if r.returncode: sys.exit('Godot stopped: ' + '\n'.join([l for l in r.stdout.splitlines() if 'rror' in l][-6:] or r.stdout.splitlines()[-6:]))
 
 
+def built(name, kits=False):
+    """a set's model from tools/blender/locales. It is built here the first time, and again when its builder (or, with kits, a
+    _props file the builder draws from) is newer than it: nobody has to remember to. Says where it is, and whether it is new"""
+    import re
+    kit = os.path.join(GODOT, 'tools/blender'); by = os.path.join(kit, 'locales/build_%s.py' % name); p = os.path.join(GODOT, 'assets/3d/locales', name + '.glb'); src = [by] if os.path.exists(by) else []
+    for f in src if kits else []: src += [q for w in re.findall(r'^\s*from (?:_props)?\.?(?:(\w+) import|\s*import ([\w, ]+))', open(f, errors='replace').read(), re.M) for m in (w[0] or w[1]).split(',') if m.strip().startswith(('deep_', name)) for q in [os.path.join(kit, '_props', m.split()[0] + '.py')] if os.path.exists(q) and q not in src]
+    new = max([os.path.getmtime(f) for f in src] or [0])
+    if os.path.exists(p) and new <= os.path.getmtime(p) + 1: return p, False
+    print('building the 3D set with Blender first (a minute or two)', flush=True)
+    r = subprocess.run(['bash', os.path.join(kit, 'run_cathedral.sh'), os.path.basename(by)], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, errors='replace')
+    if r.returncode or not os.path.exists(p) or new > os.path.getmtime(p) + 1: sys.exit("Blender couldn't build this set: " + ' '.join(([l for l in r.stdout.splitlines() if 'Error' in l or l.startswith('✗')] or r.stdout.splitlines() or [''])[-1:])[:200])
+    return p, True
+
+
 def model_of(plan):
-    """a set that is only for painting on: a model from tools/blender/locales, with no place in the game's list of rooms.
-    It is built here the first time, and again when its builder is newer than it: nobody has to remember to."""
-    kit = os.path.join(GODOT, 'tools/blender'); by = os.path.join(kit, 'locales/build_%s.py' % plan['glb']); p = os.path.join(GODOT, 'assets/3d/locales', plan['glb'] + '.glb')
-    if not os.path.exists(p) or (os.path.exists(by) and os.path.getmtime(by) > os.path.getmtime(p) + 1):
-        print('building the 3D set with Blender first (a minute or two)', flush=True)
-        r = subprocess.run(['bash', os.path.join(kit, 'run_cathedral.sh'), os.path.basename(by)], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, errors='replace')
-        if r.returncode or not os.path.exists(p) or os.path.getmtime(by) > os.path.getmtime(p) + 1: sys.exit("Blender couldn't build this set: " + ' '.join(([l for l in r.stdout.splitlines() if 'Error' in l or l.startswith('✗')] or r.stdout.splitlines() or [''])[-1:])[:200])
-    return p
+    """a set that is only for painting on: a model from tools/blender/locales, with no place in the game's list of rooms"""
+    return built(plan['glb'])[0]
+
+
+def room_of(plan, a):
+    """a room of the game's own list. When the plan says which model it stands on ("set"), that model is kept as new as its builder too;
+    the game reads its own copy of a model, so that copy is made again as well (twice: one pass can leave the room itself behind)"""
+    if 'set' in plan and built(plan['set'], True)[1]:
+        for _ in range(2): subprocess.run(a.godot.split() + ['--headless', '--path', GODOT, '--import'], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    return a.preset or plan['preset']
 
 
 def art_of(plan):
@@ -108,17 +124,17 @@ def art_of(plan):
 
 def where(plan, a):
     """how PlaceCapture is told which set"""
-    more = (['--drop', ','.join(plan['drop'])] if 'drop' in plan else []) + (['--add', os.path.join(HERE, 'stages', plan['add'] + '.json')] if 'add' in plan else [])
-    return (['--stage', os.path.join(HERE, 'stages', plan['stage'] + '.json')] if 'stage' in plan else ['--stage', model_of(plan)] if 'glb' in plan else ['--preset', a.preset or plan['preset']]) + more
+    more = (['--light', '1'] if plan.get('light') else []) + (['--drop', ','.join(plan['drop'])] if 'drop' in plan else []) + (['--add', os.path.join(HERE, 'stages', plan['add'] + '.json')] if 'add' in plan else [])
+    return (['--stage', os.path.join(HERE, 'stages', plan['stage'] + '.json')] if 'stage' in plan else ['--stage', model_of(plan)] if 'glb' in plan else ['--preset', room_of(plan, a)]) + more
 
 
 def set_id(plan):
     """changes whenever the cameras or the stand-in set change, or how they are photographed"""
     import hashlib
-    h = hashlib.sha1(('2' + json.dumps([plan['angles'], plan.get('preset')] + [plan[k] for k in ('reach', 'drop') if k in plan], sort_keys=True)).encode())
+    h = hashlib.sha1(('2' + json.dumps([plan['angles'], plan.get('preset')] + [plan[k] for k in ('reach', 'drop', 'light') if k in plan], sort_keys=True)).encode())
     for k in ('stage', 'add'):
         if k in plan: h.update(open(os.path.join(HERE, 'stages', plan[k] + '.json'), 'rb').read())
-    if 'glb' in plan: h.update(open(os.path.join(GODOT, 'tools/blender/locales', 'build_%s.py' % plan['glb']), 'rb').read())      # the builder, not the model: two machines build it alike but not byte for byte
+    if 'glb' in plan or 'set' in plan: h.update(open(os.path.join(GODOT, 'tools/blender/locales', 'build_%s.py' % (plan.get('glb') or plan['set'])), 'rb').read())      # the builder, not the model: two machines build it alike but not byte for byte
     return h.hexdigest()[:12]
 
 

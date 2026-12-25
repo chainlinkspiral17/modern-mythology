@@ -1,11 +1,488 @@
-{"title": "Maya's bedroom, by day", "order": 65, "preset": "maya_bedroom_day", "far": 22, "art": "assets/vn/plates/chapter_v6_ch12.jpg", "test": 4, "more": "Maya Daigle's bedroom at her grandmother's house in the first morning light: a neatly made bed with a bedspread, a desk with an old laptop, a spiral notebook and a lamp, a vanity with a mirror, a corkboard, a wall tapestry, a bookshelf, a crate with a record player, a box fan, string lights along the wall and a bright window. The painting is of the comic shop where she works: take only its light, its violet and blue colours and its hand.",
+{
+ "title": "Maya's bedroom, by day",
+ "order": 65,
+ "preset": "maya_bedroom_day",
+ "set": "maya_bedroom",
+ "far": 90,
+ "art": "assets/vn/plates/chapter_v6_ch12.jpg",
+ "test": 4,
+ "more": "Maya Daigle's bedroom, upstairs in her grandmother's house in a planned Texas suburb, 6:16 on a Sunday morning in early June: the first clear low light at the north window, the rest of the room still cool. A sharp, private teenage girl's room, full and lived in, nothing in it new. The surfaces: lavender walls, a pale yellow ceiling with small star stickers, a string of globe lights in swags along the tops of the walls, wide honey-coloured pine boards, purple-stained and white painted wood, a violet bedspread and a teal and cream knitted blanket, paper, cardboard, comics, denim, wool, green house plants. Outside the window, one storey down: a back yard with washing on a line and vegetable beds, a board fence, live oaks, the backs of the neighbours' houses, a pale clean sky. No palm trees. Through the open door: an upstairs hall with a red runner and framed black-and-white photographs, her grandmother's plain bedroom beyond. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare. The posters have no words and show no known character. The painting given is of the comic shop where she works: take only its light, its violet and blue colours and its hand; nothing that hangs or stands in that shop is in this room.",
+ "once": [
+  {
+   "what": "mandala tapestry, hanging from a rod",
+   "box": [
+    -2.304,
+    0.966,
+    -2.875,
+    -2.185,
+    2.246,
+    -1.325
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "cork board of photographs and cards",
+   "box": [
+    -2.32,
+    1.129,
+    -5.171,
+    -2.238,
+    1.971,
+    -4.029
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "round mirror in a thick teal frame",
+   "box": [
+    2.23,
+    0.952,
+    -4.808,
+    2.32,
+    1.768,
+    -3.992
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "window, with lilac curtains",
+   "box": [
+    -1.015,
+    0.758,
+    -5.52,
+    1.015,
+    2.43,
+    -5.452
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "closet with white folding doors",
+   "box": [
+    2.007,
+    -0.008,
+    -3.608,
+    2.428,
+    2.037,
+    -2.124
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "tall purple bookcase",
+   "box": [
+    1.135,
+    -0.02,
+    -5.522,
+    2.32,
+    1.941,
+    -5.162
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "desk with a laptop and a black lamp with a teal shade",
+   "box": [
+    1.28,
+    0.7,
+    -1.82,
+    2.32,
+    1.172,
+    -1.18
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "row of pegs with a dark hoodie, a striped scarf and a denim jacket",
+   "box": [
+    -2.32,
+    0.691,
+    -3.9,
+    -2.079,
+    1.793,
+    -2.743
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "wall shelf with books and a tin robot, over the desk",
+   "box": [
+    2.07,
+    1.22,
+    -1.94,
+    2.323,
+    1.713,
+    -0.96
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "dresser with a drawer pulled out",
+   "box": [
+    1.773,
+    -0.02,
+    -4.887,
+    2.327,
+    0.86,
+    -3.912
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "bed",
+   "box": [
+    -0.641,
+    -0.02,
+    -5.353,
+    0.641,
+    1.098,
+    -3.39
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "round braided rug",
+   "box": [
+    -1.32,
+    -0.019,
+    -3.62,
+    1.32,
+    0.045,
+    -1.54
+   ]
+  },
+  {
+   "what": "ceiling fan",
+   "box": [
+    -0.65,
+    2.305,
+    -3.12,
+    0.625,
+    2.62,
+    -1.881
+   ]
+  },
+  {
+   "what": "box fan on the floor",
+   "box": [
+    -1.568,
+    -0.02,
+    -4.612,
+    -0.992,
+    0.618,
+    -4.228
+   ]
+  },
+  {
+   "what": "pair of headphones on a peg",
+   "box": [
+    2.173,
+    1.124,
+    -0.674,
+    2.319,
+    1.664,
+    -0.404
+   ],
+   "wall": "E"
+  }
+ ],
  "angles": [
-  {"name": "from the door to the bed", "at": [1.35, 1.55, -1.95, -0.257, 0.554, 64]},
-  {"name": "from the desk side, wide", "at": [-1.4, 1.6, -0.45, -0.183, -0.521, 64]},
-  {"name": "the desk and the laptop", "at": [-0.1, 1.55, -2.5, -0.328, -2.146, 62]},
-  {"name": "the bed, close", "at": [-1.15, 1.4, -2.9, -0.358, -0.653, 62]},
-  {"name": "from the window back to the door", "at": [1.25, 1.6, -4.7, -0.178, 2.738, 66]},
-  {"name": "the corkboard and the tapestry", "at": [-0.05, 1.5, -1.75, -0.056, 0.931, 64]},
-  {"name": "low, across the rug", "at": [1.45, 0.65, -2.55, 0.046, 1.004, 62]},
-  {"name": "high, down on the room", "at": [-1.75, 2.25, -4.7, -0.475, -2.403, 66]}],
- "look": [[1.35, 1.55, -1.95, -0.257, 0.554, 56], [0.95, 1.55, -2.64, -0.336, 0.564, 56], [0.55, 1.53, -1.95, -0.278, 0.316, 56], [1.75, 1.57, -2.64, -0.289, 0.796, 56]]}
+  {
+   "name": "from the desk corner, the whole room",
+   "at": [
+    1.32,
+    1.62,
+    -0.62,
+    -0.14,
+    0.66,
+    72
+   ]
+  },
+  {
+   "name": "from the hamper corner to the dresser",
+   "at": [
+    -1.45,
+    1.62,
+    -1.02,
+    -0.15,
+    -0.62,
+    70
+   ]
+  },
+  {
+   "name": "from the window side to desk and door",
+   "at": [
+    -0.88,
+    1.62,
+    -4.62,
+    -0.2,
+    -2.45,
+    70
+   ]
+  },
+  {
+   "name": "from the dresser to the door and the shelf",
+   "at": [
+    1.38,
+    1.62,
+    -4.12,
+    -0.2,
+    2.38,
+    70
+   ]
+  },
+  {
+   "name": "the tapestry wall",
+   "at": [
+    1.25,
+    1.5,
+    -2.7,
+    -0.1,
+    1.36,
+    68
+   ]
+  },
+  {
+   "name": "the closet wall",
+   "at": [
+    -1.45,
+    1.5,
+    -2.95,
+    -0.12,
+    -1.5,
+    68
+   ]
+  },
+  {
+   "name": "out of the window, the yard and the street behind",
+   "at": [
+    0.0,
+    1.42,
+    -5.12,
+    -0.17,
+    0.0,
+    60
+   ]
+  },
+  {
+   "name": "the desk",
+   "at": [
+    0.92,
+    1.52,
+    -0.92,
+    -0.42,
+    -1.02,
+    62
+   ]
+  },
+  {
+   "name": "the notebook on the desk",
+   "at": [
+    1.35,
+    1.42,
+    -0.62,
+    -0.7,
+    -0.45,
+    50
+   ]
+  },
+  {
+   "name": "the dresser and the mirror",
+   "at": [
+    1.1,
+    1.5,
+    -3.72,
+    -0.24,
+    -1.02,
+    62
+   ]
+  },
+  {
+   "name": "the bed, close",
+   "at": [
+    1.05,
+    1.45,
+    -3.3,
+    -0.5,
+    0.72,
+    62
+   ]
+  },
+  {
+   "name": "the board and the notebooks",
+   "at": [
+    -0.95,
+    1.45,
+    -3.55,
+    -0.26,
+    0.95,
+    66
+   ]
+  },
+  {
+   "name": "through her door, the hall",
+   "at": [
+    0.02,
+    1.58,
+    -0.02,
+    -0.14,
+    3.05,
+    80
+   ]
+  },
+  {
+   "name": "the ceiling",
+   "at": [
+    0.85,
+    1.25,
+    -4.05,
+    0.6,
+    2.62,
+    72
+   ]
+  },
+  {
+   "name": "low, under the desk",
+   "at": [
+    -0.35,
+    0.62,
+    -2.1,
+    -0.02,
+    -1.7,
+    64
+   ]
+  },
+  {
+   "name": "high, down on the bed",
+   "at": [
+    -1.55,
+    2.2,
+    -3.3,
+    -0.62,
+    -0.75,
+    68
+   ]
+  }
+ ],
+ "look": [
+  [
+   1.35,
+   1.55,
+   -1.95,
+   -0.257,
+   0.554,
+   56
+  ],
+  [
+   0.95,
+   1.55,
+   -2.64,
+   -0.336,
+   0.564,
+   56
+  ],
+  [
+   0.55,
+   1.53,
+   -1.95,
+   -0.278,
+   0.316,
+   56
+  ],
+  [
+   1.35,
+   1.57,
+   -2.64,
+   -0.289,
+   0.796,
+   56
+  ]
+ ],
+ "inside": true,
+ "reach": 90,
+ "stand": [
+  [
+   0,
+   1.6,
+   -1.2
+  ],
+  [
+   1.25,
+   1.6,
+   -2.5
+  ],
+  [
+   -1.15,
+   1.6,
+   -2.9
+  ],
+  [
+   1.3,
+   1.6,
+   -3.75
+  ],
+  [
+   -0.1,
+   1.6,
+   -0.55
+  ]
+ ],
+ "moves": [
+  [
+   1.4,
+   1.55,
+   -0.7,
+   -0.05,
+   0.763,
+   58
+  ],
+  [
+   1.35,
+   1.4,
+   -0.55,
+   -0.69,
+   -0.424,
+   38
+  ],
+  [
+   0.52,
+   1.39,
+   -0.73,
+   -0.3168,
+   -1.0172,
+   50
+  ],
+  [
+   -0.7,
+   1.5,
+   -4.3,
+   -0.2195,
+   -2.6114,
+   56
+  ],
+  [
+   -1.6,
+   1.45,
+   -2.5,
+   -0.1386,
+   -1.1696,
+   54
+  ],
+  [
+   0.9,
+   1.6,
+   -3.3,
+   -0.4884,
+   0.573,
+   42
+  ],
+  [
+   1.3,
+   1.45,
+   -2.7,
+   -0.37,
+   0.617,
+   50
+  ]
+ ]
+}
