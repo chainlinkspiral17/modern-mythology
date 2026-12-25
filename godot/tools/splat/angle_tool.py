@@ -138,6 +138,18 @@ def set_id(plan):
     return h.hexdigest()[:12]
 
 
+def put_by(out, plan):
+    """before a changed set is photographed: every painting made on the old one, the painter's own pictures and the cameras they were painted from are
+    copied to older/<that set's id>, so the whole of it can always be laid back"""
+    f = out + '/set.json'; was = json.load(open(f)).get('set', '') if os.path.exists(f) else 'first'; to = '%s/older/%s' % (out, was or 'first'); P = out + '/painted'
+    if was == set_id(plan) or not os.path.isdir(P) or not any(x.endswith('.png') for x in os.listdir(P)): return
+    for d, ok in (('', lambda x: x[0] in 'vdg' and x.endswith('.png') or x in ('views.json', 'set.json', 'reach.txt', 'order.json')), ('painted', lambda x: True), ('ask', lambda x: x.endswith('.back.png'))):
+        for x in os.listdir(os.path.join(out, d)) if os.path.isdir(os.path.join(out, d)) else ():
+            a, b = os.path.join(out, d, x), os.path.join(to, d, x)
+            if os.path.isfile(a) and ok(x) and not os.path.exists(b): os.makedirs(os.path.dirname(b), exist_ok=True); shutil.copy2(a, b)
+    print('the paintings of the older set are kept whole in older/%s' % os.path.basename(to))
+
+
 def aside(out, k, where):
     """a painting that no longer counts is kept, one folder down"""
     os.makedirs('%s/painted/%s' % (out, where), exist_ok=True)
@@ -432,7 +444,7 @@ def main():
     ap.add_argument('--picture'); ap.add_argument('--name'); ap.add_argument('--cell', type=float, default=.0022); ap.add_argument('--min', type=float, default=.003)
     a = ap.parse_args(); a.out = os.path.abspath(a.out); os.makedirs(a.out, exist_ok=True)
     if a.do == 'shoot':
-        plan = json.load(open(a.plan)); was = {k: metres('%s/d%03d.png' % (a.out, k)) for k in range(99) if os.path.exists('%s/painted/v%03d.png' % (a.out, k)) and os.path.exists('%s/d%03d.png' % (a.out, k))}; at = ';'.join(','.join('%.4f' % x for x in v['at']) for v in plan['angles'])
+        plan = json.load(open(a.plan)); put_by(a.out, plan); was = {k: metres('%s/d%03d.png' % (a.out, k)) for k in range(99) if os.path.exists('%s/painted/v%03d.png' % (a.out, k)) and os.path.exists('%s/d%03d.png' % (a.out, k))}; at = ';'.join(','.join('%.4f' % x for x in v['at']) for v in plan['angles'])
         reach = float(plan.get('reach', 50)); open(a.out + '/reach.txt', 'w').write(str(reach))
         godot(a, 'res://tools/splat/PlaceCapture.tscn', where(plan, a) + ['--out', a.out, '--paint', '0', '--size', a.size, '--at', at, '--reach', str(reach)], a.size); json.dump({'set': set_id(plan)}, open(a.out + '/set.json', 'w'))
         for k, z in was.items():                               # a painting of a set that has moved since would put its paint in the wrong place
