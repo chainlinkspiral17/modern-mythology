@@ -27260,6 +27260,8 @@ of areas missing texture or detail."
 - The stranger's coat no longer goes where his hand goes, and he has five fingers a side: `tools/figure/coat_from_arm.py`
   finds which of his skin is arm and which is cloth, `Fingers.gd` puts it on at load. The papers in his pockets were behind
   his palms all along. John's rolled cuffs lie flat (`tools/figure/smooth_sleeves.py`). The models stay as they are.
+- The picture sits up for the words only as far as the heads allow (`_head_room`); the words stay off the notebook, the
+  coffee and Imp; Imp hovers over the phone, not in Frasier's face; the rain is heard through the diner's walls (a sound's `dull`).
 - Next: the spots no painting looks at (new angles, listed for Andy); the riverfront with `whole` and
   `trust`; what the grain costs on the Deck.
 

@@ -1237,6 +1237,7 @@
      29
     ],
     "over": 30,
+    "words": "left",
     "fx": {
      "focus": "frasier",
      "mind": "frasier",
@@ -1328,6 +1329,7 @@
      29
     ],
     "over": 30,
+    "words": "left",
     "cues": [
      {
       "who": "frasier",
@@ -4699,6 +4701,7 @@
      29
     ],
     "over": 30,
+    "words": "left",
     "cues": [
      {
       "who": "frasier",

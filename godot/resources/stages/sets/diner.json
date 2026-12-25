@@ -563,6 +563,18 @@
     "db": -22,
     "near": 1.0,
     "reach": 7
+   },
+   {
+    "at": [
+     -9.2,
+     2.0,
+     -0.5
+    ],
+    "file": "res://assets/audio/sfx/env/rain_outside.ogg",
+    "db": -17,
+    "near": 4.0,
+    "reach": 45,
+    "dull": 650
    }
   ]
  },

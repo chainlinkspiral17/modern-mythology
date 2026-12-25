@@ -63,6 +63,7 @@ var _ring := 0.0
 var _fx_clock := 0.0
 var _stir := 0.0                   # 0..1, how much is happening: the voice, the shot's own heat, a slow swell
 var fx_level := 1.0                # the player's dial over all of it
+var _tilt := 0.0
 var talk_room := 0.0               # how far the picture sits up to leave the words their place (a share of its height)
 var _lamps: Array[OmniLight3D] = []
 var quiet := false                 # cues make no sound (the game plays its own)
@@ -1217,12 +1218,12 @@ func _aim_camera() -> void:
 	camera.position = at
 	camera.look_at(look + Vector3(0, sin(_clock * 0.7) * 0.004 * hand, 0))
 	var roll: Array = _shot.get("roll", [0.0, 0.0])
+	var fov: Array = _shot.get("fov", [40.0, 40.0])
+	camera.fov = lerpf(float(fov[0]), float(fov[1]), u)      # before the room for the words is measured by it
 	if talk_room > 0.0:
-		camera.rotate_object_local(Vector3(1, 0, 0), -deg_to_rad(camera.fov * talk_room * float(_shot.get("room", 1.0))))
+		camera.rotate_object_local(Vector3(1, 0, 0), -_head_room(deg_to_rad(camera.fov * talk_room * float(_shot.get("room", 1.0)))))
 	camera.rotate_object_local(Vector3(0, 0, 1), deg_to_rad(lerpf(float(roll[0]), float(roll[1]), u) + sin(_clock * 0.61) * 0.12 * hand))
 	_turn_fx(u)
-	var fov: Array = _shot.get("fov", [40.0, 40.0])
-	camera.fov = lerpf(float(fov[0]), float(fov[1]), u)
 	if not _ride.is_empty():
 		_ride["t"] = float(_ride["t"]) + minf(get_process_delta_time(), 0.1)
 		var k := clampf(float(_ride["t"]) / float(_ride["over"]), 0.0, 1.0)
@@ -1234,6 +1235,24 @@ func _aim_camera() -> void:
 		if k >= 1.0:
 			_ride = {}
 	_cut = false
+
+
+## the picture sits up for the words, but never so far that a head goes out at the top
+func _head_room(tilt: float) -> float:
+	var least := tilt
+	var half := deg_to_rad(camera.fov) * 0.5
+	var side := tan(half) * float(get_viewport().get_visible_rect().size.aspect()) if is_inside_tree() else 1.8
+	for id: String in _who:
+		if not (_who[id]["node"] as Node3D).is_visible_in_tree() or _who[id]["bones"] == null:
+			continue
+		var p := camera.global_transform.affine_inverse() * (face_of(id) + Vector3(0, 0.16, 0))
+		if p.z > -0.25 or absf(p.x) > -p.z * side:
+			continue
+		if atan2(p.y - 0.16, -p.z) < half:         # the face is in the picture, so its hair is too
+			least = minf(least, half * 0.9 - atan2(p.y, -p.z))
+	least = maxf(least, 0.0)
+	_tilt = least if _cut or _cam_t < 0.12 else lerpf(_tilt, least, 1.0 - exp(-get_process_delta_time() / 0.7))
+	return _tilt
 
 
 ## {"fx": {"lens": .6, "focus": "john", "trip": [0, .7], "thin": [0, .8], "spread": [0, 9], "source": "stranger"}}:

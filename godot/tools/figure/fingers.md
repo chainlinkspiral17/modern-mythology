@@ -27,4 +27,4 @@ A new hold: try the thing on the posed skin first and look at it from four sides
 
 `tools/figure/smooth_sleeves.py` does the same kind of thing for John: the points of his rolled sleeves stood out as spikes when he bent an arm, and now lie flat.
 
-Next: Frasier's left.
+Frasier's left hand stays as it was sculpted: a fist with all five fingers over the edge of his folder, which he never puts down.

@@ -9,7 +9,7 @@ extends Node3D
 ##       light on the people (their own lamp nearest to it)
 ##   "dust":   [{"from", "to", "count"}]     motes in the light, in a box of air
 ##   "steam":  [[x, y, z], …]
-##   "sounds": [{"at", "file", "db", "reach"}]   louder as the camera nears
+##   "sounds": [{"at", "file", "db", "reach", "dull"}]   louder as the camera nears; dull: heard through a wall, nothing above so many Hz
 ## A shot turns it up or down with "life": 0 still .. 1 .. 2 restless. All of it
 ## is small: a room at rest, not a show.
 
@@ -312,6 +312,9 @@ func open(spec: Dictionary, set_mat: ShaderMaterial, lamps: Array, silent: bool)
 		a.unit_size = float(s.get("near", 1.6))
 		a.max_distance = float(s.get("reach", 9.0))
 		a.attenuation_model = AudioStreamPlayer3D.ATTENUATION_INVERSE_DISTANCE
+		if s.has("dull"):
+			a.attenuation_filter_cutoff_hz = float(s["dull"])
+			a.attenuation_filter_db = -60.0
 		a.bus = "SFX" if AudioServer.get_bus_index("SFX") >= 0 else "Master"
 		add_child(a)
 		a.play()

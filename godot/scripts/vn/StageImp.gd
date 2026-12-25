@@ -172,8 +172,8 @@ func live(delta: float, glass: Transform3D, at: Vector3, cam: Vector3) -> void:
 	_t += delta
 	here = clampf(here + delta * (-1.5 if going else 0.8), 0.0, 1.0)
 	visible = here > 0.01
-	var up := (glass.basis.y.normalized() * 0.35 + glass.basis.z.normalized() * 0.55 + Vector3.UP * 0.8).normalized()
-	var home := glass.origin + up * (0.172 + 0.004 * sin(_t * 1.3)) + Vector3(sin(_t * 0.7) * 0.004, 0, 0)
+	var up := (glass.basis.y.normalized() * 0.35 + glass.basis.z.normalized() * 0.55 * smoothstep(0.75, 0.95, glass.basis.z.normalized().y) + Vector3.UP * 0.8).normalized()      # above a phone that lies, not in the face of whoever holds one
+	var home := glass.origin + up * (0.160 + 0.004 * sin(_t * 1.3)) + Vector3(sin(_t * 0.7) * 0.004, 0, 0)
 	_at = home if _at == null else (_at as Vector3).lerp(home, 1.0 - exp(-9.0 * delta))      # it comes along a moment late
 	global_position = _at
 	var a := at - home
