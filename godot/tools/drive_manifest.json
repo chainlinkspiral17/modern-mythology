@@ -125956,9 +125956,9 @@
    "size": 1635133
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v000.back.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "6ce2a62b3e19a4979f0c8b5c5f20bb03",
-   "size": 3720022
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "562f787f3c9cbd207d3dafa7c892e035",
+   "size": 3810474
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v000.open.png": {
    "at": "2026-12-24T04:55:35+00:00",
@@ -125966,39 +125966,49 @@
    "size": 4830
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v000.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "79d7edfce1c1cb3385c1faf12ac87c1b",
-   "size": 621091
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "b791e7f8dbd7525246070575ae761f1d",
+   "size": 802772
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v001.back.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "8a1cec2ec16cdef8fe901f64cc6ff17b",
-   "size": 3674854
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "acabca7b52b9b5ccff4ccc591ee19a97",
+   "size": 3849894
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v001.open.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "5bca8a957839ffcbae4e974f28afe3fe",
-   "size": 18344
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "a2c33f72e696a2bcd92c7e9bdbd655d3",
+   "size": 19953
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v001.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "8e5724df0e8511f4bbbc5375d74c39c0",
-   "size": 989833
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "37a6d49482c2d487e7445ef65a498dbf",
+   "size": 1837952
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v001.ref.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "986a6018f021e92c22c7714ce28aaf15",
+   "size": 3900692
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v002.back.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "7099415c3aaa07ef6656be31edc0d037",
-   "size": 3871696
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "a116744399c7d87f72bebff4df8cbd8b",
+   "size": 4186645
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v002.open.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "6f01a2a4f87aec42d8ac397cae9df744",
-   "size": 47138
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "8b652dadb60adc041c459b5ba7f0f954",
+   "size": 12554
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v002.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "90d926997d4db8a96f1a8a01ece8c4de",
-   "size": 1968136
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "fbd49919cb2474d2eaf083f8d58a116b",
+   "size": 1393799
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v002.ref.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "84ba5b22099ad18abc1b3337e77f5f8a",
+   "size": 3588810
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v003.back.png": {
    "at": "2026-12-24T04:55:35+00:00",
@@ -126016,94 +126026,244 @@
    "size": 1503019
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v004.back.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "65fa391030d9d92b3e88334cbd279655",
-   "size": 3744033
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "f4226dbe871a724bd57f30131037aa65",
+   "size": 4243817
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v004.open.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "d2bb0ca816d39b8c7663505de843792b",
-   "size": 23610
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "660149339da307f4f0214bde66484669",
+   "size": 5894
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v004.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "9ec5d054243cc5dfc73f6ecf691409b7",
-   "size": 1474900
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "3e3ea927e199914e1aa332543ed89061",
+   "size": 1152317
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v004.ref.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "de1e01e3d41d2d49d0e2888eb34b303e",
+   "size": 4183550
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v005.back.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "74f22f051d38e3c0262e9902ad18073d",
-   "size": 3732718
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "0686ac63347b354e350e931f9cefa712",
+   "size": 4094094
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v005.open.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "b59edf60456e9ae61881560ea51c9de7",
-   "size": 31027
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "bcc0cd584afe23c206f2d00e504b310b",
+   "size": 10625
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v005.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "10ce15b300f71ade06f0b2d4b15bbb35",
-   "size": 2348702
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "b4a32d9bee0fbced9c004424a59b661b",
+   "size": 1624320
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v005.ref.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "bf3c10647add76bea6094db13a0d1f80",
+   "size": 3820405
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v006.back.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "edd98ce59e3bed92d262cb39d3eaf8d1",
-   "size": 4209572
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "c65911e13547663c48bb1efd1a75dfff",
+   "size": 3948445
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v006.open.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "e5e5b83c5c8bbfee06ad93a6963ec8a0",
-   "size": 28921
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "8e08119a2c66269304827b0b5a1445ee",
+   "size": 14022
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v006.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "f3c18ae9b2d0d5ef0d546ab9f14b3351",
-   "size": 2250726
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "ac64691c0cda00133c8909fe7ee8755b",
+   "size": 1200835
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v006.ref.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "785023e05b8233ec88affc67a391a2e7",
+   "size": 4394514
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v007.back.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "2ae338e21d02631f497c1353fc809350",
-   "size": 3561061
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "9ae5150ec24cf3a7309620e3be38af4a",
+   "size": 3656152
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v007.open.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "306dc8ec8f7206c44f6ee53e956479d9",
-   "size": 27664
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "e4aef5c9a75305cfefe6be8f63e3c553",
+   "size": 13662
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v007.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "c4275be46adef6c2016075928a62418c",
-   "size": 1589257
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "346d88a96fd50004a3ad90312acf5de5",
+   "size": 1384032
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v007.ref.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "e11950c03778409defb0fc27fd3ae848",
+   "size": 4172087
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v008.back.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "ba3a46cdb7737741cdc1453a25004c0b",
-   "size": 4313573
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "299e675eb5823eaa6f4394ca5327a063",
+   "size": 4291948
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v008.open.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "88ac4ce1fd674f3f6ca18ce1a3784174",
-   "size": 19594
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "22ce1f711d7314aff62fdf6af51c9579",
+   "size": 11860
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v008.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "50d082ea3d87077d27724e265cded187",
-   "size": 1259126
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "462502e3b277ae8cb8ea11e5f10061a6",
+   "size": 1737011
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v008.ref.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "84ba5b22099ad18abc1b3337e77f5f8a",
+   "size": 3588810
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v009.back.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "87ef01b0088b0083e2d8ab273986069b",
-   "size": 3749357
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "0236fd80237eda0cf057f4a0d65dd97e",
+   "size": 3935470
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v009.open.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "fd66eb356bb1974e37ef2e335939ec9d",
-   "size": 20703
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "7113fd412584753da17fd2d80c65285e",
+   "size": 10743
   },
   "godot/assets/concept/scenes/angles/whataburger/ask/v009.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "0e1a2f83db54f937ef12d6bb4de36072",
-   "size": 2149536
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "0ff16bc9d1d37058056028d1f413e392",
+   "size": 1209320
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v009.ref.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "3cd3b0d982a6e780ac6b36db412e4e32",
+   "size": 4000616
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v010.back.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "8ce5dc0bd79707335f8a5f65ca38bab0",
+   "size": 4125974
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v010.open.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "f3ef82ba87a83430b9c9d454b2964b94",
+   "size": 10799
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v010.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "33fc71c91050b63905cc0cbd999496f1",
+   "size": 1058246
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v010.ref.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "785023e05b8233ec88affc67a391a2e7",
+   "size": 4394514
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v011.back.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "e7ac9fd46a033d2d5e32a4142b4f758e",
+   "size": 4674485
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v011.open.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "6f301153f0fdcde63eb92c8720f605f0",
+   "size": 5910
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v011.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "de897a6884a9ebd15a76dca8bb57f982",
+   "size": 1284759
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v011.ref.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "84ba5b22099ad18abc1b3337e77f5f8a",
+   "size": 3588810
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v012.back.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "b053fdf764a59986e77353245c710f98",
+   "size": 4421322
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v012.open.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "631a68db89cc220ed1eff28a5dceb079",
+   "size": 6871
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v012.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "d668b547d21f48c7dcdb61db43fd2960",
+   "size": 738666
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v012.ref.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "bf3c10647add76bea6094db13a0d1f80",
+   "size": 3820405
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v013.back.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "20cd8be2c7bdaa3460db8955cde11c26",
+   "size": 4151944
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v013.open.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "1e87246ef6ef2031eac1407fbfd2c887",
+   "size": 7994
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v013.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "4a10d93e7e20806c488789b35b5f2e79",
+   "size": 559177
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v013.ref.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "50b961b56af40fb93efe88ebb5b06362",
+   "size": 4214522
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v014.back.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "1b296e21ddab2c016fd888c89edbded0",
+   "size": 4479703
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v014.open.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "985efc466f96145b42a3e1f885d6ef6f",
+   "size": 8221
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v014.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "43f69507fc8e2df9ddc9b0e51276d540",
+   "size": 657633
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v014.ref.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "84ba5b22099ad18abc1b3337e77f5f8a",
+   "size": 3588810
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v015.back.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "e2d0450fd1853e056ed8d1fc7205ec83",
+   "size": 4264919
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v015.open.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "47da8b3637a84219b179ff18e6f15be4",
+   "size": 6650
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v015.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "1e14b8cd753d9e5c0abd5d990bde2c2f",
+   "size": 723981
+  },
+  "godot/assets/concept/scenes/angles/whataburger/ask/v015.ref.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "bf3c10647add76bea6094db13a0d1f80",
+   "size": 3820405
   },
   "godot/assets/concept/scenes/angles/whataburger/d000.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -126186,104 +126346,164 @@
    "size": 279729
   },
   "godot/assets/concept/scenes/angles/whataburger/fuse/d000.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "e0fb90790b293b1245fda93dcf1064fc",
-   "size": 1571761
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "8afc0746d07ed6d19ed5f0b9aac99cfa",
+   "size": 653437
   },
   "godot/assets/concept/scenes/angles/whataburger/fuse/d001.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "bd7db64e43412e953580cd2e57b9ba75",
-   "size": 1724003
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "f543da42bdf91230f29a0299bb08fbdc",
+   "size": 698065
   },
   "godot/assets/concept/scenes/angles/whataburger/fuse/d002.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "66b7d92123997e73964691cd8dd166a8",
-   "size": 2108888
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "308db5614d04b4d9d1abc633fb1c5a60",
+   "size": 925988
   },
   "godot/assets/concept/scenes/angles/whataburger/fuse/d003.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "d8fd1a7ab097c948ccc4cd32473784a7",
-   "size": 1207434
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "cb2635f522c18028375e625878de73f9",
+   "size": 669802
   },
   "godot/assets/concept/scenes/angles/whataburger/fuse/d004.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "300e8763fa8e31851352ee0bd516156a",
-   "size": 1416446
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "31ad97e53f1158bb55e7a2ecd93b6635",
+   "size": 868342
   },
   "godot/assets/concept/scenes/angles/whataburger/fuse/d005.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "ca222df1fc8ef2599f063c77a79076f4",
-   "size": 1140114
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "bcbaaaa0fffb42c44df1a8eb8c7be291",
+   "size": 448608
   },
   "godot/assets/concept/scenes/angles/whataburger/fuse/d006.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "9184ef7f351d408e1e8837400db237d5",
-   "size": 1604706
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "584285d8df66b144221e72d97b9b3767",
+   "size": 375627
   },
   "godot/assets/concept/scenes/angles/whataburger/fuse/d007.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "fddd9cd9faaeb4bcad851b7b11b185a6",
-   "size": 1561952
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "c3a0c78762d090941dde958bdfd813c2",
+   "size": 550652
   },
   "godot/assets/concept/scenes/angles/whataburger/fuse/d008.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "a08412bd0e1cebb33a9424f19c6055aa",
-   "size": 1816535
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "33b40000f12af0c4697beafebe45d5d6",
+   "size": 775602
   },
   "godot/assets/concept/scenes/angles/whataburger/fuse/d009.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "9c3f79e24aad6ccf9474551afded620f",
-   "size": 1539267
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "50da5100f272b1b61736579b4ccc0b08",
+   "size": 493406
+  },
+  "godot/assets/concept/scenes/angles/whataburger/fuse/d010.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "63b29084425fd1ececd5dd0076af9987",
+   "size": 556055
+  },
+  "godot/assets/concept/scenes/angles/whataburger/fuse/d011.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "dafaa8fe5cc42c2039fdb68470581e0a",
+   "size": 856908
+  },
+  "godot/assets/concept/scenes/angles/whataburger/fuse/d012.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "4def3d4cdeaa208301eb655a83abb90e",
+   "size": 524789
+  },
+  "godot/assets/concept/scenes/angles/whataburger/fuse/d013.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "c0d4fa68f9a4cc6b914f9de5f4a873cf",
+   "size": 132431
+  },
+  "godot/assets/concept/scenes/angles/whataburger/fuse/d014.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "79fd2d1e9cef98e2c443d1965b92fc59",
+   "size": 170767
+  },
+  "godot/assets/concept/scenes/angles/whataburger/fuse/d015.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "176a43bd6577b2a06d19f5c5a82ea728",
+   "size": 279729
   },
   "godot/assets/concept/scenes/angles/whataburger/fuse/v000.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "a814515df6b3f765675e8b0dbbfe88fc",
-   "size": 3561032
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "84ba5b22099ad18abc1b3337e77f5f8a",
+   "size": 3588810
   },
   "godot/assets/concept/scenes/angles/whataburger/fuse/v001.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "5f50bd8b1ab516bec24392c0c52dfca6",
-   "size": 3530124
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "7475402262fcea44eade157319e46696",
+   "size": 3693831
   },
   "godot/assets/concept/scenes/angles/whataburger/fuse/v002.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "a4dd0d4ea0e9b3afbdd2e1995f3ca799",
-   "size": 3780915
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "de1e01e3d41d2d49d0e2888eb34b303e",
+   "size": 4183550
   },
   "godot/assets/concept/scenes/angles/whataburger/fuse/v003.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "bf3c10647add76bea6094db13a0d1f80",
-   "size": 3820405
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "0f49c68e84fc100993c6bfc758b37fc0",
+   "size": 4003867
   },
   "godot/assets/concept/scenes/angles/whataburger/fuse/v004.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "12907119a7d1c0270c37507ffa3e64e9",
-   "size": 3734234
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "ab236ab1d347e392a54e2efe73dc6e61",
+   "size": 4264106
   },
   "godot/assets/concept/scenes/angles/whataburger/fuse/v005.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "d7e68b1526f8ec2d7f7b189fa8466734",
-   "size": 3780572
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "53f3a23d83601de8cf7c48d9188db6d2",
+   "size": 4213476
   },
   "godot/assets/concept/scenes/angles/whataburger/fuse/v006.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "355cae7ce2ac3b53088f5d977ba3abe5",
-   "size": 4110497
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "7e94e0bec9fcb6ef63c16f2c51cca76a",
+   "size": 3770874
   },
   "godot/assets/concept/scenes/angles/whataburger/fuse/v007.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "f22c0a85c20b31ffbee8d3be65eb2cd1",
-   "size": 3529121
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "8ecd696663fde5f1d7059683553ff2b9",
+   "size": 3578481
   },
   "godot/assets/concept/scenes/angles/whataburger/fuse/v008.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "6326ed91b1034260d126f146a8d276ec",
-   "size": 4296380
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "68f811698c487609009cf7ed4d704b29",
+   "size": 4215201
   },
   "godot/assets/concept/scenes/angles/whataburger/fuse/v009.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "9d0e63f89a52e7ea01434c97ec5b0870",
-   "size": 3451671
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "b7c824f44af7c1dfe94001f74195c27b",
+   "size": 3769406
+  },
+  "godot/assets/concept/scenes/angles/whataburger/fuse/v010.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "5a08004de9b20e6ee61e6cabf1f6b247",
+   "size": 3900656
+  },
+  "godot/assets/concept/scenes/angles/whataburger/fuse/v011.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "e7d7a970b25b803bb2eba60d9375f830",
+   "size": 4707201
+  },
+  "godot/assets/concept/scenes/angles/whataburger/fuse/v012.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "7d4a5b065cc12c54cb0d01d41e5b64d9",
+   "size": 4310370
+  },
+  "godot/assets/concept/scenes/angles/whataburger/fuse/v013.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "bd69abc67c14c338df67b4858a56bf04",
+   "size": 4000617
+  },
+  "godot/assets/concept/scenes/angles/whataburger/fuse/v014.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "e39bfb0fa5fd6cee13ad7864133e9395",
+   "size": 4394451
+  },
+  "godot/assets/concept/scenes/angles/whataburger/fuse/v015.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "b16e4b342e78d006bbaf2959ca83baf9",
+   "size": 4171841
   },
   "godot/assets/concept/scenes/angles/whataburger/g000.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -126366,124 +126586,289 @@
    "size": 270515
   },
   "godot/assets/concept/scenes/angles/whataburger/look000.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "1edd19fb12b5c581239b9d23fb019eb8",
-   "size": 890833
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "bf803916b150e7dd3804c4332558f9c1",
+   "size": 932646
   },
   "godot/assets/concept/scenes/angles/whataburger/look001.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "0331392c3162d7b6a5e80ec4555b7cba",
-   "size": 899173
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "ee7d21f898a206c5f2fcaa388f8e5ad9",
+   "size": 938078
   },
   "godot/assets/concept/scenes/angles/whataburger/look002.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "37e5bee546a57642791f558b6ed036d7",
-   "size": 893572
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "3336b1f1a4110015d2551be3192a9b4d",
+   "size": 960022
   },
   "godot/assets/concept/scenes/angles/whataburger/look003.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "8bc9239603e8d8b69b295a3b48f563f4",
-   "size": 901634
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "8b6e6571d641e4985fe0c998c5661fd9",
+   "size": 991250
   },
   "godot/assets/concept/scenes/angles/whataburger/look004.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "622e80ed754e33b1a0726a4fdfb264c5",
-   "size": 938013
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "3b8d96728c31ce7d19e43175ba0c8c9e",
+   "size": 1027026
   },
   "godot/assets/concept/scenes/angles/whataburger/look005.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "2c6d3e8e2e80d83063173f46397de2dc",
-   "size": 972528
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "584173d1c4af29f353180230fc0fc8bf",
+   "size": 1064083
   },
   "godot/assets/concept/scenes/angles/whataburger/look006.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "31dbdde23ef1fcb54df628df491995c2",
-   "size": 990353
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "8ecfc28ed0b82a6f35a3f3387f988a5d",
+   "size": 1082480
   },
   "godot/assets/concept/scenes/angles/whataburger/look007.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "d08e97d26f81ef3375dc5333c7aecd79",
-   "size": 994753
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "3ea2c4b9f4934722d817ee8a588c2e79",
+   "size": 1081203
   },
   "godot/assets/concept/scenes/angles/whataburger/look008.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "ca63d174dede9509c5eaca11ab07c01f",
-   "size": 1010276
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "421025e5c98c3593a4c377654b3a069d",
+   "size": 1094631
   },
   "godot/assets/concept/scenes/angles/whataburger/look009.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "6c9e3770c76d87403f0bd8c125a06645",
-   "size": 1007219
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "6ff6aea5423d847abb7f8e1efc8d9544",
+   "size": 1104338
   },
   "godot/assets/concept/scenes/angles/whataburger/look010.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "fc549b855486a9a731409e1ebff11f7c",
-   "size": 960973
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "47e49c546534f513888b90a350b6d491",
+   "size": 1087308
   },
   "godot/assets/concept/scenes/angles/whataburger/look011.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "7df089033e990bce74e3a2e07ed80bcf",
-   "size": 925673
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "1dfdcfe63ea08f96b2c827690171ce42",
+   "size": 1069105
   },
   "godot/assets/concept/scenes/angles/whataburger/look012.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "c5ef26690f92645ae8d56b8070b05a5b",
-   "size": 909157
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "cf058eced3f716a0e5fb782f160805d4",
+   "size": 1055657
   },
   "godot/assets/concept/scenes/angles/whataburger/look013.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "f3b00a5d2f5d9e464c65909c7bd03079",
-   "size": 915888
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "3cdb5ce68ce08362e84a058a3f9baa63",
+   "size": 1060291
   },
   "godot/assets/concept/scenes/angles/whataburger/look014.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "57a5c3694a0bd952f0e8feae0154a75e",
-   "size": 926555
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "6570292a266fe41c8686826678128470",
+   "size": 1057942
   },
   "godot/assets/concept/scenes/angles/whataburger/look015.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "188b9f70c35fc5e5272cb751b5403171",
-   "size": 928458
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "8acf7dd45cfbc086ced04ac486d5c67f",
+   "size": 1043332
   },
   "godot/assets/concept/scenes/angles/whataburger/look016.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "e6c6ef15f1ea43382096aec044ce41b0",
-   "size": 921188
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "941aa539ad691be727a34ae37c31139d",
+   "size": 1021657
   },
   "godot/assets/concept/scenes/angles/whataburger/look017.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "0af13dc5c4d434a39bed8269d14f9e45",
-   "size": 910352
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "00cbea0fda84e3e88021800719fe00e2",
+   "size": 997688
   },
   "godot/assets/concept/scenes/angles/whataburger/look018.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "ed7df9aafcf0ff4b6facd830e5c82adf",
-   "size": 903060
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "1565dfca0a806b9d2f551fe95e9b0464",
+   "size": 990140
   },
   "godot/assets/concept/scenes/angles/whataburger/look019.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "32eab418dc24a35ceea558288e158532",
-   "size": 902184
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "9b8f75fb3517a0e3ec199070af25d26b",
+   "size": 982581
   },
   "godot/assets/concept/scenes/angles/whataburger/look020.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "e20d5d9f515f52d2b9982d3b089d06bd",
-   "size": 894597
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "0af6a03ed5d06acf07b69c39db9e923b",
+   "size": 969783
   },
   "godot/assets/concept/scenes/angles/whataburger/look021.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "9a62d6da74f6f5452f7114af3f5a026d",
-   "size": 893072
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "49a6f5fd565a2b1af6536259b15da039",
+   "size": 957241
   },
   "godot/assets/concept/scenes/angles/whataburger/look022.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "0189d5d6084d90297a7c74dab478cfae",
-   "size": 894645
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "f9601edda78ac9fbff6d39d74ded2dc2",
+   "size": 944875
   },
   "godot/assets/concept/scenes/angles/whataburger/look023.jpg": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "0b241e269c8b46a670ca704edb51b12d",
-   "size": 893536
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "c47999589bad2b426953577431afe39b",
+   "size": 933577
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/before/v004.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "886f0e8432df405911bb4a235bb75dae",
+   "size": 3890096
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v000.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "2bbc0589573351ae0b62da4095c2821e",
+   "size": 129568
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v000.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "84ba5b22099ad18abc1b3337e77f5f8a",
+   "size": 3588810
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v001.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "ff0e36611bfad099f5bb7aafd5aae47f",
+   "size": 169055
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v001.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "571f557871ff730cb4edfa7ace52a20c",
+   "size": 3693931
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v002.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "439b23a623667926883a4c458dc83c05",
+   "size": 113622
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v002.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "4dfd43ae8cf20a237391a2e8fc0431bb",
+   "size": 4183467
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v003.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "439c726aad8fdc0c5fbd11db406d1397",
+   "size": 216077
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v003.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "bf3c10647add76bea6094db13a0d1f80",
+   "size": 3820405
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v004.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "f7cbf9a0af0f41c6eee0c5b08db8630f",
+   "size": 62989
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v004.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "12907119a7d1c0270c37507ffa3e64e9",
+   "size": 3734234
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v005.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "61261fb453529793f089c63821ce567c",
+   "size": 10616
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v005.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "50b961b56af40fb93efe88ebb5b06362",
+   "size": 4214522
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v006.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "e74ec290424c3ef834960bbfc15c278c",
+   "size": 182761
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v006.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "7f90462ea4a2d4aba76f31d9bb522d8a",
+   "size": 3770879
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v007.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "6fdf424815b8b9dc5dfe4ef91eab2747",
+   "size": 126722
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v007.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "6d5d3a0817c16ae1588278781c7a16c3",
+   "size": 3578527
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v008.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "d54c3d7efc1c20d99d4c12d99c93f7f3",
+   "size": 123130
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v008.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "501bc09d20ede0fdd14bb94794601ba5",
+   "size": 4215270
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v009.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "670967d2912421a6485fd0992b307285",
+   "size": 115732
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v009.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "06cf1346a8cd144d51c9c63a1f94b811",
+   "size": 3769408
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v010.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "0a5494b8cb1e4cfcea09003830bc6d79",
+   "size": 73122
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v010.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "986a6018f021e92c22c7714ce28aaf15",
+   "size": 3900692
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v011.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "2321fd2573209838d9a2cc1ec2ba0c0a",
+   "size": 84255
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v011.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "162d90c7d924f2b04eed20428d383ee5",
+   "size": 4707198
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v012.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "c6423e7b6c927159f1146ca3ce621da3",
+   "size": 53368
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v012.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "7d4a5b065cc12c54cb0d01d41e5b64d9",
+   "size": 4310370
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v013.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "7413c69028b8b5961192b14ffbc52f08",
+   "size": 38989
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v013.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "3cd3b0d982a6e780ac6b36db412e4e32",
+   "size": 4000616
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v014.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "e8e811b7e666892ea89feb6d3b305646",
+   "size": 89559
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v014.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "785023e05b8233ec88affc67a391a2e7",
+   "size": 4394514
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v015.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "10e56fb8c40103287192c73f807fa09c",
+   "size": 90164
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/laid_over/v015.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "e11950c03778409defb0fc27fd3ae848",
+   "size": 4172087
   },
   "godot/assets/concept/scenes/angles/whataburger/painted/older_set/v000.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -126525,55 +126910,165 @@
    "md5": "9d0e63f89a52e7ea01434c97ec5b0870",
    "size": 3451671
   },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v000.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "2bbc0589573351ae0b62da4095c2821e",
+   "size": 129568
+  },
   "godot/assets/concept/scenes/angles/whataburger/painted/v000.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "a814515df6b3f765675e8b0dbbfe88fc",
-   "size": 3561032
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "84ba5b22099ad18abc1b3337e77f5f8a",
+   "size": 3588810
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v001.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "ff0e36611bfad099f5bb7aafd5aae47f",
+   "size": 169055
   },
   "godot/assets/concept/scenes/angles/whataburger/painted/v001.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "5f50bd8b1ab516bec24392c0c52dfca6",
-   "size": 3530124
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "7475402262fcea44eade157319e46696",
+   "size": 3693831
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v002.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "439b23a623667926883a4c458dc83c05",
+   "size": 113622
   },
   "godot/assets/concept/scenes/angles/whataburger/painted/v002.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "a4dd0d4ea0e9b3afbdd2e1995f3ca799",
-   "size": 3780915
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "de1e01e3d41d2d49d0e2888eb34b303e",
+   "size": 4183550
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v003.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "72479a66ee5e04f1f893def428c46ad5",
+   "size": 231263
   },
   "godot/assets/concept/scenes/angles/whataburger/painted/v003.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "bf3c10647add76bea6094db13a0d1f80",
-   "size": 3820405
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "0f49c68e84fc100993c6bfc758b37fc0",
+   "size": 4003867
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v004.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "77dade7830e78fbbd28e3961bda2b031",
+   "size": 146345
   },
   "godot/assets/concept/scenes/angles/whataburger/painted/v004.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "12907119a7d1c0270c37507ffa3e64e9",
-   "size": 3734234
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "ab236ab1d347e392a54e2efe73dc6e61",
+   "size": 4264106
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v005.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "61261fb453529793f089c63821ce567c",
+   "size": 10616
   },
   "godot/assets/concept/scenes/angles/whataburger/painted/v005.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "d7e68b1526f8ec2d7f7b189fa8466734",
-   "size": 3780572
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "53f3a23d83601de8cf7c48d9188db6d2",
+   "size": 4213476
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v006.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "e74ec290424c3ef834960bbfc15c278c",
+   "size": 182761
   },
   "godot/assets/concept/scenes/angles/whataburger/painted/v006.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "355cae7ce2ac3b53088f5d977ba3abe5",
-   "size": 4110497
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "7e94e0bec9fcb6ef63c16f2c51cca76a",
+   "size": 3770874
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v007.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "6fdf424815b8b9dc5dfe4ef91eab2747",
+   "size": 126722
   },
   "godot/assets/concept/scenes/angles/whataburger/painted/v007.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "f22c0a85c20b31ffbee8d3be65eb2cd1",
-   "size": 3529121
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "8ecd696663fde5f1d7059683553ff2b9",
+   "size": 3578481
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v008.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "d54c3d7efc1c20d99d4c12d99c93f7f3",
+   "size": 123130
   },
   "godot/assets/concept/scenes/angles/whataburger/painted/v008.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "6326ed91b1034260d126f146a8d276ec",
-   "size": 4296380
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "68f811698c487609009cf7ed4d704b29",
+   "size": 4215201
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v009.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "670967d2912421a6485fd0992b307285",
+   "size": 115732
   },
   "godot/assets/concept/scenes/angles/whataburger/painted/v009.png": {
-   "at": "2026-12-24T04:55:35+00:00",
-   "md5": "9d0e63f89a52e7ea01434c97ec5b0870",
-   "size": 3451671
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "b7c824f44af7c1dfe94001f74195c27b",
+   "size": 3769406
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v010.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "0a5494b8cb1e4cfcea09003830bc6d79",
+   "size": 73122
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v010.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "5a08004de9b20e6ee61e6cabf1f6b247",
+   "size": 3900656
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v011.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "2321fd2573209838d9a2cc1ec2ba0c0a",
+   "size": 84255
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v011.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "e7d7a970b25b803bb2eba60d9375f830",
+   "size": 4707201
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v012.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "c6423e7b6c927159f1146ca3ce621da3",
+   "size": 53368
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v012.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "7d4a5b065cc12c54cb0d01d41e5b64d9",
+   "size": 4310370
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v013.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "7413c69028b8b5961192b14ffbc52f08",
+   "size": 38989
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v013.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "bd69abc67c14c338df67b4858a56bf04",
+   "size": 4000617
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v014.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "e8e811b7e666892ea89feb6d3b305646",
+   "size": 89559
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v014.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "e39bfb0fa5fd6cee13ad7864133e9395",
+   "size": 4394451
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v015.fits.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "10e56fb8c40103287192c73f807fa09c",
+   "size": 90164
+  },
+  "godot/assets/concept/scenes/angles/whataburger/painted/v015.png": {
+   "at": "2026-12-25T01:42:40+00:00",
+   "md5": "b16e4b342e78d006bbaf2959ca83baf9",
+   "size": 4171841
   },
   "godot/assets/concept/scenes/angles/whataburger/v000.png": {
    "at": "2026-12-25T01:33:29+00:00",
