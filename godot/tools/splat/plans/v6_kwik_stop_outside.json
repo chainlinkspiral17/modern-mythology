@@ -4,9 +4,12 @@
  "glb": "kwik_stop_outside",
  "far": 420,
  "reach": 420,
+ "painted_on": [
+  "11c5391c1c2d"
+ ],
  "art": "assets/vn/plates/chapter_v6_ch02.jpg",
  "test": 1,
- "more": "A small independent gas station and corner shop where two streets cross in a planned Texas suburb, a quarter to three on a hot, bright Sunday in June. The shop: one low flat-roofed building, cream stucco on its sides and back with one red band, its whole front painted red over a low foot of brown-red brick, a deep red fascia over the walk, two windows and a double glass door with the lit shelves dim behind them. Before it a wide lot, a flat pale canopy on four white posts over two white pumps with navy tops, a navy band round the canopy's edge with a thin red line under it, and at the corner a red sign on two white posts over a small bed of clipped bushes. The only words anywhere are the shop's own name, KWIK STOP, on the sign at the corner and on the fascia; the price board, the pumps, the racks and every other sign carry plain blocks of colour, no letters and no numbers. In the stall at the lot's west edge a white four-door car stands by itself, nose to the south, its back to the walk, no number plate on its front bumper. A dark sedan stands at the east pump, a worn brown pickup in a stall. The surfaces: sun-bleached grey asphalt with long tarred cracks, darker patches and a few oil stains, worn yellow stall lines, pale concrete walks and kerbs, faded red paint, galvanised steel, dusty glass that gives back the sky. The sun stands high in the south-west: hard light, short dark shadows toward the north-east, deep shade under the canopy, heat over the asphalt, a pale clear blue sky with a few small white clouds. Round about: two wide grey streets with yellow middle lines, signals on steel arms, wooden poles and thin wires; low brick and board houses with brown and terracotta roofs, clipped lawns gone a little yellow, live oaks and pink crepe myrtles; across the crossing another gas station, white with a navy band; an office with blinds down across the street; far off a pale water tower and a dark line of woods. The farther off, the paler, softer and simpler. No palm trees. This shop's name and sign are on no other building. The streets are empty of moving cars. No people. The painting is of another place: take its hand and its grain, and keep this one in flat bright afternoon light. Everything that stands here already has its shape in the first image: paint each thing once, where its shape stands, and add nothing.",
+ "more": "A small independent gas station and corner shop where two streets cross in a planned Texas suburb, a quarter to three on a hot, bright Sunday in June. The shop: one low flat-roofed building, cream stucco on its sides and back with one red band, its whole front painted red over a low foot of brown-red brick, a deep red fascia over the walk, two windows and a double glass door with the lit shelves dim behind them. Before it and round its east side a wide lot of its own, not a street, a flat pale canopy on four white posts over two white pumps with navy tops, a navy band round the canopy's edge with a thin red line under it, and at the corner a red sign on two white posts over a small bed of clipped bushes. The only words anywhere are the shop's own name, KWIK STOP, on the sign at the corner and on the fascia; the price board, the pumps, the racks and every other sign carry plain blocks of colour, no letters and no numbers. In the stall at the lot's west edge a white four-door car stands by itself, nose to the south, its back to the walk, no number plate on its front bumper. A dark sedan stands at the east pump, a worn brown pickup in a stall. The surfaces: sun-bleached grey asphalt with long tarred cracks, darker patches and a few oil stains, worn yellow stall lines, pale concrete walks and kerbs, every drive one run of pale concrete from its garage or its lot over the walk to the road with no grass between, faded red paint, galvanised steel, dusty glass that gives back the sky. The sun stands high in the south-west: hard light, short dark shadows toward the north-east, deep shade under the canopy, heat over the asphalt, a pale clear blue sky with a few small white clouds. Round about: two wide grey streets with yellow middle lines, signals on steel arms, wooden poles and thin wires; low brick and board houses with brown and terracotta roofs, clipped lawns gone a little yellow, live oaks and pink crepe myrtles; across the crossing another gas station, white with a navy band; an office with blinds down across the street; far off a pale water tower and a dark line of woods. The farther off, the paler, softer and simpler. No palm trees. This shop's name and sign are on no other building. The streets are empty of moving cars. No people. The painting is of another place: take its hand and its grain, and keep this one in flat bright afternoon light. Everything that stands here already has its shape in the first image: paint each thing once, where its shape stands, and add nothing.",
  "stand": [
   [
    -6,
@@ -222,6 +225,28 @@
     7.1,
     5.4,
     17.6
+   ]
+  },
+  {
+   "what": "three thin grey vent pipes side by side, strapped to the shop's back wall",
+   "box": [
+    6.6,
+    -0.05,
+    -9.45,
+    7.35,
+    4.95,
+    -9.1
+   ]
+  },
+  {
+   "what": "short drive of pale concrete slabs from this lot to the next one, through the strip of grass and trees",
+   "box": [
+    14.0,
+    -0.1,
+    9.5,
+    18.45,
+    0.2,
+    13.5
    ]
   },
   {

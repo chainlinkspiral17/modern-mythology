@@ -40,7 +40,7 @@ import build_kwik_stop as K                                  # noqa: E402
 from _props import deep_gallatin as DG, deep_out as O, deep_works as W   # noqa: E402
 from _props.deep_car import make_deep_car                    # noqa: E402
 from _props.geometry import export_glb                       # noqa: E402
-from _props.deep_street import (TAR, WALK, KERB, gone, slab, join_inside, kerb_run, kerb_corner, walk_run, crack, stain, signal, word_on)   # noqa: E402
+from _props.deep_street import (TAR, WALK, KERB, gone, slab, join_inside, kerb_run, kerb_corner, walk_run, crack, stain, signal, word_on, garage_of, drive)   # noqa: E402
 from _props.deep_works import (Shape, shade, STEEL, GREY, DARK, BLACK, WHITE, CREAM, YELLOW, RED, WOOD)   # noqa: E402
 
 LOT = (0.47, 0.46, 0.43, 1.0)          # asphalt the sun has had for twenty years
@@ -58,6 +58,22 @@ LN, LS, GW, GE = -20.3, -28.3, -22.5, -14.5
 CAN_Y = -13.5                          # the canopy's middle
 DRIVES_L = ((-8.6, -1.6), (4.6, 11.6)) # the two drives from Linden
 DRIVE_G = (-15.4, -9.2)                # the one from Gallatin
+JOIN = (-13.4, -9.6)                   # the drive between this lot and the next one, through the planted strip
+# the houses round the shop: over Gallatin (their fronts), behind the fence (their backs, on the lane their garages open to)
+HOUSES = ((-42.0, -8.0, "+X"), (-42.6, 6.5, "+X"), (-42.0, 21.5, "+X"), (-42.4, 37.0, "+X"), (-4.0, 28.4, "+Y"), (11.0, 29.0, "+Y"), (26.5, 28.4, "+Y"), (41.5, 28.6, "+Y"))
+HOUSE_W, HOUSE_D, GARAGE = (12.0, 13.0), 8.6, ("L", "R")      # over Gallatin and behind; every second one has its garage on the other side
+DRIVE_W = 5.0
+PARKED = (0, 2, 3)                     # the houses over Gallatin with a car out: it stands beside the garage's middle, at the front door, and the drive is as wide as that
+LANE = (36.9, 42.1)                    # the lane behind the second row, from Gallatin east
+
+
+def garages(front):
+    return [garage_of(x, y, f, HOUSE_W[f == "+Y"], HOUSE_D, GARAGE[k % 2]) for k, (x, y, f) in enumerate(HOUSES) if f == front]
+
+
+def drives_west():
+    """the span of every drive over Gallatin's west walk"""
+    return tuple((min(g - DRIVE_W / 2, HOUSES[k][1] - 1.1), max(g + DRIVE_W / 2, HOUSES[k][1] + 1.1)) if k in PARKED else (g - DRIVE_W / 2, g + DRIVE_W / 2) for k, (_, g) in enumerate(garages("+X")))
 
 
 # ════════════════════════════════════════════════════════════════
@@ -107,7 +123,7 @@ def build_ground():
         slab(s, *a[:4], -.40, -.16, a[4])
     s.emit()
     s = Shape("Ground_Lawns")
-    for x0, x1, y0, y1, c in ((-13.0, -6.2, .05, 17.3, LAWN), (14.16, 18.24, -18.8, 60, LAWN), (-13.0, 14.16, 17.4, 60, LAWN), (GE + 1.7, 90, -44, LS - 1.7, LAWN),
+    for x0, x1, y0, y1, c in ((-13.0, -6.2, .05, 17.3, LAWN), (14.16, 18.24, -18.8, JOIN[0] - .02, LAWN), (14.16, 18.24, JOIN[1] + .02, 60, LAWN), (-13.0, 14.16, 17.4, 60, LAWN), (GE + 1.7, 90, -44, LS - 1.7, LAWN),
                               (-90, GW - 1.7, LN + 1.7, 60, LAWN), (42.6, 90, -18.8, 60, LAWN), (18.4, 42.6, 5.0, 60, LAWN)):
         slab(s, x0, x1, y0, y1, -.30, .06, shade(c, 1.0 + .03 * math.sin(x0 * 7 + y0)))
     s.emit()
@@ -152,9 +168,13 @@ def build_ground():
     s.box((0, -1.66, -.05), (13.0, .12, .13), KERB, ch=.02)
     s.emit()
     s = Shape("Lot_Kerbs")
-    for x0, x1, y0, y1 in ((14.0, 14.16, -18.8, 17.2), (-8.16, -8.0, 9.3, 17.2), (-8.16, 14.16, 17.10, 17.26), (-13.16, -12.96, -8.6, .0), (-13.16, -6.45, -.10, .06),
-                           (18.24, 18.4, -18.8, 4.96), (18.24, 42.6, 4.8, 4.96), (42.4, 42.56, -18.8, 4.96), (8.84, 31.16, -41.06, -40.9), (8.84, 9.0, -41.06, -32.6), (31.0, 31.16, -41.06, -32.6)):
+    for x0, x1, y0, y1 in ((14.0, 14.16, -18.8, JOIN[0]), (14.0, 14.16, JOIN[1], 17.2), (18.24, 18.4, -18.8, JOIN[0]), (18.24, 18.4, JOIN[1], 4.96),
+                           (14.0, 18.4, JOIN[0] - .16, JOIN[0]), (14.0, 18.4, JOIN[1], JOIN[1] + .16), (-8.16, -8.0, 9.3, 17.2), (-8.16, 14.16, 17.10, 17.26), (-13.16, -12.96, -8.6, .0), (-13.16, -6.45, -.10, .06),
+                           (18.24, 42.6, 4.8, 4.96), (42.4, 42.56, -18.8, 4.96), (8.84, 31.16, -41.06, -40.9), (8.84, 9.0, -41.06, -32.6), (31.0, 31.16, -41.06, -32.6)):
         slab(s, x0, x1, y0, y1, -.20, .13, KERB, ch=.02)
+    s.emit()
+    s = Shape("Lots_Joined")                         # concrete from one lot to the next, no grass between
+    drive(s, 'X', 14.0, 18.4, sum(JOIN) / 2, JOIN[1] - JOIN[0], -.012, seed=6, bay=2.2)
     s.emit()
     build_streets()
 
@@ -193,12 +213,12 @@ def build_streets():
     s.emit()
     s = Shape("Kerbs")
     kerb_run(s, 'X', LN, 1, GE + 2.0, 120, DRIVES_L + ((22.0, 27.0), (34.0, 39.0)))
-    kerb_run(s, 'X', LN, 1, -120, GW - 2.0, ((-60, -56),))
-    kerb_run(s, 'X', LS, -1, GE + 2.0, 120, ((12.2, 16.4), (24.0, 28.2), (44, 48)))
+    kerb_run(s, 'X', LN, 1, -120, GW - 2.0)
+    kerb_run(s, 'X', LS, -1, GE + 2.0, 120, ((12.2, 16.4), (24.0, 28.2)))
     kerb_run(s, 'X', LS, -1, -120, GW - 2.0, ((-31.5, -26.5), (-48, -43)))
-    kerb_run(s, 'Y', GE, 1, LN + 2.0, 90, (DRIVE_G,))
-    kerb_run(s, 'Y', GW, -1, LN + 2.0, 90, ((-9.5, -6.5), (5.0, 8.0), (20.0, 23.0), (35.5, 38.5)))
-    kerb_run(s, 'Y', GE, 1, -120, LS - 2.0, ((-60, -57),))
+    kerb_run(s, 'Y', GE, 1, LN + 2.0, 90, (DRIVE_G, LANE))
+    kerb_run(s, 'Y', GW, -1, LN + 2.0, 90, drives_west())
+    kerb_run(s, 'Y', GE, 1, -120, LS - 2.0)
     kerb_run(s, 'Y', GW, -1, -120, LS - 2.0, ((-41.0, -36.0),))
     # the four corners turn on a 2 m radius
     for cx, cy, a0 in ((GE + 2, LN + 2, 180), (GW - 2, LN + 2, 270), (GW - 2, LS - 2, 0), (GE + 2, LS - 2, 90)):
@@ -206,12 +226,12 @@ def build_streets():
     s.emit()
     s = Shape("Walks")
     walk_run(s, 'X', LN + .16, LN + 1.60, GE + 2.0, 100, 1, DRIVES_L + ((22.0, 27.0), (34.0, 39.0)))
-    walk_run(s, 'X', LN + .16, LN + 1.60, -100, GW - 2.0, 2, ((-60, -56),))
-    walk_run(s, 'X', LS - 1.60, LS - .16, GE + 2.0, 100, 3, ((12.2, 16.4), (24.0, 28.2), (44, 48)))
+    walk_run(s, 'X', LN + .16, LN + 1.60, -100, GW - 2.0, 2)
+    walk_run(s, 'X', LS - 1.60, LS - .16, GE + 2.0, 100, 3, ((12.2, 16.4), (24.0, 28.2)))
     walk_run(s, 'X', LS - 1.60, LS - .16, -100, GW - 2.0, 4, ((-31.5, -26.5), (-48, -43)))
-    walk_run(s, 'Y', GE + .16, GE + 1.50, LN + 2.0, 80, 5, (DRIVE_G,))
-    walk_run(s, 'Y', GW - 1.60, GW - .16, LN + 2.0, 80, 6, ((-9.5, -6.5), (5.0, 8.0), (20.0, 23.0), (35.5, 38.5)))
-    walk_run(s, 'Y', GE + .16, GE + 1.50, -100, LS - 2.0, 7, ((-60, -57),))
+    walk_run(s, 'Y', GE + .16, GE + 1.50, LN + 2.0, 80, 5, (DRIVE_G, LANE))
+    walk_run(s, 'Y', GW - 1.60, GW - .16, LN + 2.0, 80, 6, drives_west())
+    walk_run(s, 'Y', GE + .16, GE + 1.50, -100, LS - 2.0, 7)
     walk_run(s, 'Y', GW - 1.60, GW - .16, -100, LS - 2.0, 8, ((-41.0, -36.0),))
     for cx, cy, sx, sy in ((GE, LN, 1, 1), (GW, LN, -1, 1), (GW, LS, -1, -1), (GE, LS, 1, -1)):      # the corners' own slabs, with the ramp's tile
         n = 7
@@ -296,10 +316,20 @@ def build_forecourt():
         s.box((px, y + 1.24, .68), (.30, .20, .24), (.30, .50, .66, 1.), ch=.02)
         s.bar((px + .05, y + 1.24, .75), (px + .10, y + 1.22, 1.35), .025, .025, WOOD)
     s.emit()
-    s = Shape("Tank_Lids")                            # the fill caps of the tanks under the lot, and the vent pipes at its edge
+    s = Shape("Tank_Lids")                            # the fill caps of the tanks under the lot
     for i in range(3): DG.manhole(s, 9.4 + i * 1.1, -14.4, -.018, r=.30); s.lathe([(0, 0), (.26, 0), (.26, .008), (0, .01)], (RED, WHITE, YELLOW)[i], 18, 'z', (9.4 + i * 1.1, -14.4, -.004))
-    for i in range(3): s.rod((13.55, -11.0 + i * .22, -.1), (13.55, -11.0 + i * .22, 3.7), .035, (.80, .80, .78, 1.), 8); s.lathe([(0, 0), (.06, 0), (.06, .12), (0, .15)], GREY, 8, 'z', (13.55, -11.0 + i * .22, 3.7))
-    s.box((13.55, -10.78, 1.1), (.10, .62, .05), GREY)
+    s.emit()
+    # the tanks' three vent pipes: up the shop's back wall, on the walk, strapped to it, clear of the doors and of where cars drive
+    s = Shape("Tank_Vents")
+    y, top = 9.29, 4.75
+    for i in range(3):
+        x = 6.75 + i * .22
+        s.rod((x, y, -.02), (x, y, top), .036, (.80, .80, .78, 1.), 10)
+        s.lathe([(0, 0), (.065, 0), (.065, .05), (0, .05)], (.62, .62, .60, 1.), 10, 'z', (x, y, .0))
+        s.lathe([(0, 0), (.062, 0), (.062, .11), (.03, .15), (0, .15)], GREY, 10, 'z', (x, y, top))
+    for z in (.75, 2.15, 3.30):
+        s.box((6.97, 9.20, z), (.66, .10, .05), GREY, ch=0)
+        s.box((6.97, y + .042, z), (.60, .012, .045), GREY, ch=0)
     s.emit()
     pole_sign()
     s = Shape("Lot_Lights")
@@ -379,9 +409,9 @@ def build_cars():
     W.car("Neighbour_Sedan", (35.9, -6.7, -.02), -90, (.62, .60, .55, 1.), kind='sedan', step=.4)
     make_deep_car("Office_Car", 17.0, -36.6, 4.6, (.46, .22, .18, 1.), kind='sedan', along='Y', z0=.062)
     # in the drives and at the kerb of the houses over Gallatin
-    make_deep_car("House_Car_0", -33.2, -8.0, 4.7, (.64, .67, .70, 1.), kind='suv', along='-X', z0=.06)
-    make_deep_car("House_Car_1", -33.4, 21.5, 5.3, (.30, .34, .40, 1.), kind='pickup', along='-X', z0=.06)
-    make_deep_car("House_Car_2", -33.0, 37.0, 4.6, (.78, .76, .70, 1.), kind='sedan', along='-X', z0=.06)
+    make_deep_car("House_Car_0", -33.2, HOUSES[0][1], 4.7, (.64, .67, .70, 1.), kind='suv', along='-X', z0=.075)
+    make_deep_car("House_Car_1", -33.4, HOUSES[2][1], 5.3, (.30, .34, .40, 1.), kind='pickup', along='-X', z0=.075)
+    make_deep_car("House_Car_2", -33.0, HOUSES[3][1], 4.6, (.78, .76, .70, 1.), kind='sedan', along='-X', z0=.075)
 
 
 # ════════════════════════════════════════════════════════════════
@@ -487,27 +517,31 @@ WALLS = ((.80, .74, .62, 1.), (.74, .74, .68, 1.), (.78, .68, .58, 1.), (.84, .8
 
 def build_houses():
     # over Gallatin: their fronts. Behind the fence: their backs. Where the painted set has them.
-    for k, (x, y, front) in enumerate(((-42.0, -8.0, "+X"), (-42.6, 6.5, "+X"), (-42.0, 21.5, "+X"), (-42.4, 37.0, "+X"), (-4.0, 28.4, "+Y"), (11.0, 29.0, "+Y"), (26.5, 28.4, "+Y"), (41.5, 28.6, "+Y"))):
-        O.make_town_house("House_%d" % k, x, y, front, w=12.0 if front == "+X" else 13.0, d=8.6, wall=WALLS[k % 4], roof=ROOF_BROWN[k % 4], roof_kind=("gable", "hip")[k % 2], garage=("L", "R")[k % 2],
+    for k, (x, y, front) in enumerate(HOUSES):
+        O.make_town_house("House_%d" % k, x, y, front, w=HOUSE_W[front == "+Y"], d=HOUSE_D, wall=WALLS[k % 4], roof=ROOF_BROWN[k % 4], roof_kind=("gable", "hip")[k % 2], garage=GARAGE[k % 2],
                           detail=1, z0=.052, seed=k + 3, stories=1)
+    # concrete from every garage door to its road: the drives over Gallatin's west walk, and the lane behind the second row
     s = Shape("House_Drives")
-    for y in (-8.0, 6.5, 21.5, 36.9): slab(s, -36.2, GW - 1.5, y - 1.6, y + 1.6, -.2, .075, WALK)
+    for k, ((x, _), (a, b)) in enumerate(zip(garages("+X"), drives_west())): drive(s, 'X', x - .12, GW - 1.59, (a + b) / 2, b - a, .078, seed=k, z_end=.064)
+    for k, (x, y) in enumerate(garages("+Y")): drive(s, 'Y', y - .12, LANE[0] + .01, x, DRIVE_W, .078, seed=k + 9)
+    drive(s, 'X', 66.0, GE + 1.49, sum(LANE) / 2, LANE[1] - LANE[0], .072, seed=20, bay=4.0, z_end=.064)
     s.emit()
-    # the next streets: whole houses, coarser
+    # the next streets: whole houses, coarser, their backs to us (a garage that faces us would want a road of its own here)
     r = random.Random(4)
     spots = []
-    for y, f, side in ((49.0, "-Y", 'front'), (66.0, "+Y", 'back')):
-        spots += [(x + r.uniform(-1, 1), y, f, r.random() < .3, side) for x in range(-8, 90, 17)]
+    for y, f, side in ((49.0, "+Y", 'back'), (66.0, "+Y", 'back')):
+        spots += [(max(x + r.uniform(-1, 1), -4.5), y, f, r.random() < .3, side) for x in range(-8, 90, 17)]        # off Gallatin's walk
     for x, f, side in ((-62.0, "-X", 'back'), (-80.0, "+X", 'front')):
         spots += [(x, y + r.uniform(-1, 1), f, r.random() < .3, side) for y in range(-10, 70, 17)]
-    for y, f, side in ((-58.0, "-Y", 'back'), (-76.0, "+Y", 'front'), (-92.0, "-Y", 'back')):
+    for y, f, side in ((-58.0, "-Y", 'back'), (-76.0, "-Y", 'back'), (-92.0, "-Y", 'back')):
         spots += [(x + r.uniform(-1, 1), y, f, r.random() < .3, side) for x in range(-4, 96, 17)]
-    for y, f, side in ((-68.0, "+Y", 'front'), (-86.0, "-Y", 'back')):
+    for y, f, side in ((-68.0, "-Y", 'back'), (-86.0, "-Y", 'back')):
         spots += [(x + r.uniform(-1, 1), y, f, r.random() < .3, side) for x in range(-96, -28, 17)]
-    for x, f, side in ((62.0, "-X", 'front'), (80.0, "+X", 'back')):
+    for x, f, side in ((62.0, "+X", 'back'), (80.0, "+X", 'back')):
         spots += [(x, y, f, False, side) for y in (-10, 7, 24)]
     O.make_roofs_far("Next_Streets", spots, seed=5)
     O.make_board_fence("Fence_South", (GE + 3.0, -50.5), (92, -50.5), h=1.9, seed=2)
+    O.make_board_fence("Fence_Lane", (GE + 2.6, LANE[1] + .6), (92, LANE[1] + .6), h=1.9, seed=7, detail=1)
     O.make_board_fence("Fence_East", (43.5, 5.5), (43.5, 20.0), h=1.9, seed=3)
 
 
@@ -536,7 +570,8 @@ def build_trees():
     O.make_hedge("Hedge_Office", (12.6, -41.3), (17.0, -41.3), h=.9, w=.8, z0=.05)
     O.make_hedge("Hedge_Office_1", (23.0, -41.3), (27.4, -41.3), h=.9, w=.8, z0=.05)
     r = random.Random(11)
-    DG.weeds("Weeds", [(r.uniform(-13, -8.4), r.uniform(1, 17), .05, r.uniform(.7, 1.3)) for _ in range(40)] + [(14.4 + r.random() * 3.6, r.uniform(-18.4, 17), .05, r.uniform(.7, 1.3)) for _ in range(50)]
+    DG.weeds("Weeds", [(r.uniform(-13, -8.4), r.uniform(1, 17), .05, r.uniform(.7, 1.3)) for _ in range(40)]
+             + [q for q in [(14.4 + r.random() * 3.6, r.uniform(-18.4, 17), .05, r.uniform(.7, 1.3)) for _ in range(50)] if not JOIN[0] - .4 < q[1] < JOIN[1] + .4]
              + [(r.uniform(-7.8, 13.8), 17.0 + r.uniform(-.05, .3), .0, r.uniform(.8, 1.5)) for _ in range(30)], seed=2)
     DG.soften(("Live_Oak", "Crepe_Myrtle", "Street_Oak", "Woods", "Far_Woods", "Corner_Shrub"))
 

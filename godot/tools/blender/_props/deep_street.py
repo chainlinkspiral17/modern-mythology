@@ -6,6 +6,7 @@
 #   gone, colour      take parts of another builder's set out, or repaint them
 #   join_inside       everything within a box becomes one mesh (and one of glass)
 #   slab, kerb_run, kerb_corner, walk_run, crack, stain
+#   garage_of, drive  where a house's garage opens, and the concrete from it over the walk to the road
 #   signal            a traffic signal on its mast arm
 #   word_on           a word in block letters on a wall or a sign, each letter one piece
 #
@@ -100,6 +101,32 @@ def walk_run(s, along, v0, v1, a0, a1, seed, dips=(), bay=1.5):
         c = shade(WALK, r.uniform(.93, 1.05))
         if along == 'X': s.box((q, (v0 + v1) / 2, z - .10), (L - .02, v1 - v0, .20), c, ch=.012)
         else: s.box(((v0 + v1) / 2, q, z - .10), (v1 - v0, L - .02, .20), c, ch=.012)
+
+
+def garage_of(x, y, front, w, d, garage, wing=2.6, wing_w=6.2):
+    """the middle of the garage door of deep_out.make_town_house(x, y, front, w=, d=, garage=), on the ground"""
+    from .deep_out import _house_frame
+    return _house_frame(x, y, 0., front)(((-1 if garage == 'L' else 1) * (w / 2 - wing_w / 2), d / 2 + wing, 0.))[:2]
+
+
+def drive(s, along, a, b, at, w, z, seed=0, z0=-.2, bay=2.6, z_end=None, fall=.9):
+    """a concrete drive in one run from a to b along 'X' or 'Y', its middle on `at`: two slabs abreast, joints between. No grass is left between
+    a garage or a lot at a and the walk at b, whose own slabs dip there (walk_run, kerb_run: the same span in `dips`). z_end: its height at b,
+    reached over the last `fall` metres; a lawn that lies higher than that has to leave them free"""
+    r = random.Random(seed)
+    sg = 1 if b > a else -1
+    m = b if z_end is None else b - sg * fall
+    n = max(1, int(round(abs(m - a) / bay)))
+    runs = [(a + (m - a) * i / n, a + (m - a) * (i + 1) / n, z, z) for i in range(n)] + ([(m, b, z, z_end)] if z_end is not None else [])
+    for q0, q1, h0, h1 in runs:
+        e0, e1 = q0 + sg * .008 * (q0 != a), q1 - sg * .008 * (q1 != b and h0 == h1)
+        for k in (-1, 1):
+            c = shade(WALK, r.uniform(.97, 1.03))
+            u0, u1 = at + k * .008, at + k * w / 2
+            P = [(e0, u0, h0), (e1, u0, h1), (e1, u1, h1), (e0, u1, h0)]
+            v = [(x, y, z0) for x, y, _ in P] + P
+            if along == 'Y': v = [(y, x, h) for x, y, h in v]
+            s.add(v, [[3, 2, 1, 0], [4, 5, 6, 7], [0, 1, 5, 4], [1, 2, 6, 5], [2, 3, 7, 6], [3, 0, 4, 7]], c)
 
 
 def crack(s, x, y, a, L, z, seed, w=.05):
