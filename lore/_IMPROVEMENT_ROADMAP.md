@@ -60,6 +60,20 @@ Corolla (2), the Hendersons' kitchen (3).
 Draft 2 targets: join the Pit Stop kitchen's small parts; the triangles (Cosmic Comics, the Pit Stop's kitchen and the Corolla each have about 100,000 more than before:
 measure them on the Steam Machine); the day Corolla; read the first paintings.
 
+## FREE SPACE in Hero Studio, draft 1 (2026-12-25)
+
+Andy: "modern mythology folder is close to 100 gigs. Going to run out of space on the internal HD soon. Is there a good management for
+that?" / "Yes, build it." / "The other SSD also has plenty more room to grow."
+
+- **What it is:** `hero_uploader/space.html` and `tools/space.py`: what can go from this machine, with sizes; a second question; then it
+  goes. What lives on the Drive is compared with the Drive first, size and md5. `tools/audit/space_test.py` is a gate.
+- **Where the space was:** Godot had made its own copy of every painting and take under `assets/concept` (about two thirds of the
+  pictures' size) and the game shows only the 80 that the liner notes name. Its cache also keeps copies of everything moved or deleted.
+- **Names:** a picture that is on the Drive only still owns its name (`space.taken`), or SAVE would write over it.
+
+Draft 2 targets: measured on the Steam Machine; the takes that weren't chosen (0.4 GB); the models recovered from Meshy (0.9 GB); the
+art pictures that are a third copy of a take (2 GB); the liner notes' pictures shipped at the size they are shown.
+
 ## The places of the Arcana on Frasier's model city, draft 1 (2026-12-25)
 
 Andy: "I want the map to feel alive and always have something interesting to look at and discover." / "the various hotspots coming

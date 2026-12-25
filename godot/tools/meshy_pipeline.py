@@ -69,6 +69,7 @@ REPO = Path(__file__).resolve().parent.parent          # godot/
 TOOLS = REPO / "tools"
 if str(TOOLS) not in sys.path:      # drive_guard sits beside this file
     sys.path.insert(0, str(TOOLS))
+import space                        # FREE SPACE: what was cleared from this machine and is on the Drive only
 ROSTER_PATH = TOOLS / "meshy_roster.json"
 CONCEPT_ROOT = REPO / "assets" / "concept" / "meshy"
 MANIFEST_PATH = CONCEPT_ROOT / "manifest.json"
@@ -792,7 +793,7 @@ def _drive_remote_conf():
 # running across a `git pull` keeps the OLD code in memory (2026-10-13: an
 # unguarded SAVE from such a process re-created the folder on the shared
 # drive). SAVE refuses until the Studio is restarted.
-_CODE_FILES = [Path(__file__).resolve(), TOOLS / "drive_guard.py"]
+_CODE_FILES = [Path(__file__).resolve(), TOOLS / "drive_guard.py", TOOLS / "space.py"]
 _CODE_STAMP = {str(p): (p.stat().st_mtime if p.exists() else 0.0) for p in _CODE_FILES}
 
 
@@ -904,6 +905,7 @@ def _record_on_drive(paths):
             files[r] = {"size": p.stat().st_size, "md5": _md5(p), "at": now}
     man["remote"] = DRIVE_REMOTE
     DRIVE_MANIFEST.write_text(json.dumps(man, indent=1, sort_keys=True) + "\n")
+    space.forget([r for r in paths if (REPO.parent / r).is_file()])
 
 
 def drive_push():
@@ -939,6 +941,16 @@ def drive_push():
             rest = r[len(d) + 1:]
             key = d + "/" + rest.split("/", 1)[0] if "/" in rest else d
             chunks.setdefault((d, key), []).append(r)
+        # (2026-12-25) a file under the name of one FREE SPACE cleared: the
+        # older one stays on the Drive beside it, under a name with the date
+        over = set(space.write_over(pend))
+        for (d, key), rels in list(chunks.items()):
+            both = [r for r in rels if r in over]
+            if both:
+                chunks[(d, key + " (names used before)")] = both
+                chunks[(d, key)] = [r for r in rels if r not in over]
+                if not chunks[(d, key)]:
+                    del chunks[(d, key)]
         done = 0
         total = len(pend)
         for (d, key), rels in sorted(chunks.items()):
@@ -950,6 +962,8 @@ def drive_push():
             # destination is the owner's My Drive before every chunk
             args = ["copy", str(REPO.parent / d), f"{DRIVE_REMOTE}/{d}", "--files-from", lst,  # drive-guarded
                     "--no-traverse", "--transfers", "8", "--checkers", "16"]
+            if over.intersection(rels):
+                args += [f"--suffix=.before-{datetime.now().strftime('%Y%m%d-%H%M%S')}", "--suffix-keep-extension"]
             try:
                 if DRIVE_LIVE:
                     print(f"uploading {key} ({len(rels)} file(s); {done}/{total} done) …", flush=True)
@@ -987,7 +1001,9 @@ def drive_pull(only=None):
     rc = _rclone()
     if not rc:
         return {"ok": False, "steps": ["rclone is not installed — run: bash godot/tools/drive_setup.sh"]}
+    import tempfile
     steps = []
+    stay = 0
     dirs = [d for d in DRIVE_DIRS if d not in DRIVE_PULL_SKIP]
     if only:
         dirs = [d for d in dirs if any(d.endswith("/" + o) or d.endswith(o) for o in only)]
@@ -1000,6 +1016,15 @@ def drive_pull(only=None):
         # the Drive, never needed by a checkout)
         # drive-read: Drive → this checkout (writes only local files)
         cmd = [rc, "copy", f"{DRIVE_REMOTE}/{d}", str(dst), "--ignore-existing", "--transfers", "4", "--exclude", "_full/**"]
+        # (2026-12-25) what FREE SPACE cleared from this machine stays on the Drive until it is asked back
+        lines = space.pull_excludes(d)
+        lst = None
+        if lines:
+            stay += len(lines)
+            with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False, encoding="utf-8") as tf:
+                tf.write("\n".join(lines) + "\n")
+                lst = tf.name
+            cmd += ["--exclude-from", lst]
         if DRIVE_LIVE:
             # (2026-12-23) from the terminal, show it working: comparing a
             # folder of 9,000 takes with the Drive's takes minutes, silent
@@ -1009,10 +1034,14 @@ def drive_pull(only=None):
         else:
             r = subprocess.run(cmd, capture_output=True, text=True, timeout=3600)  # drive-read
             err = (r.stderr or r.stdout or "")[-300:]
+        if lst:
+            os.unlink(lst)
         if r.returncode and "directory not found" not in (err or ""):
             steps.append(f"pull failed for {d}: {err}")
             return {"ok": False, "steps": steps}
     steps.append(f"pulled from {DRIVE_REMOTE}: every file this checkout lacked in " + ", ".join(dirs))
+    if stay:
+        steps.append(f"{stay} file(s) you cleared to free space stay on the Drive (Hero Studio, FREE SPACE, brings them back)")
     return {"ok": True, "steps": steps}
 
 
@@ -2073,8 +2102,15 @@ def slim_glb(path, kind, log=print, force=False, fresh=False, free_seams=False):
     full_dir.mkdir(exist_ok=True)
     (full_dir / ".gdignore").touch()
     full = full_dir / path.name
-    if not fresh and not full.exists() and (force or shards):
+    # (2026-12-25) an original the Drive holds and this machine does not (FREE
+    # SPACE cleared it, or another machine made it): the lighter model here must
+    # never be taken for it, and saved over it
+    held = not fresh and not full.exists() and rel(full) in space.manifest()
+    if held or (not fresh and not full.exists() and (force or shards)):
         _fetch_full(full, log=log)
+    if held and (not full.exists() or space.md5(full) != space.manifest()[rel(full)].get("md5")):
+        return {"ok": False, "why": f"the original of {path.name} is on your Drive and could not be fetched whole just now — "
+                                    f"nothing was cut; try again when the Drive answers"}
     if shards and not full.exists():
         return {"ok": False, "why": f"{path.name} is in shards and its original ({rel(full)}) is neither on this "
                                     f"machine nor reachable on the Drive — re-install the model from Hero Studio"}
@@ -3113,7 +3149,10 @@ def next_candidate_path(entry, view, provider, model):
     n = 1
     while True:
         p = d / f"{stem}_{n:02d}.png"
-        if not p.exists():
+        # (2026-12-25) a name the Drive holds is in use too, also when the file
+        # is not here (another machine made it, or FREE SPACE cleared it): SAVE
+        # would put the new picture over the old one
+        if not space.taken(p):
             return p
         n += 1
 
@@ -3884,6 +3923,10 @@ def make_handler(runner, roster_path):
                     return self._json({"error": "the list of angles could not be made. Send Claude this line: %s: %s" % (type(e).__name__, str(e)[:300])}, 500)
             if p == "/api/characters":              # CHARACTERS: bones and joints for a model, and its checks
                 return self._json(_character_studio().figures(load_roster(roster_path)))
+            if p == "/api/space":                   # FREE SPACE: what could go from this machine, and what waits on the Drive
+                if self.client_address[0] not in ("127.0.0.1", "::1"):
+                    return self._json({"error": "localhost only"}, 403)
+                return self._json(space.state())
             if p == "/api/angles/job":
                 return self._json(_angle_studio().job())
             if p == "/api/scenes":
@@ -4071,6 +4114,31 @@ def make_handler(runner, roster_path):
                     return self._json(_character_studio().start(json.loads(self._body().decode("utf-8") or "{}"), sys.modules[__name__]))
                 except Exception as ex:  # noqa: BLE001
                     return self._json({"error": str(ex)}, 400)
+            if p.startswith("/api/space/"):
+                if self.client_address[0] not in ("127.0.0.1", "::1"):
+                    return self._json({"error": "localhost only"}, 403)
+                try:
+                    req = json.loads(self._body().decode("utf-8") or "{}")
+                    me = sys.modules[__name__]
+                    if p != "/api/space/stop" and any(j["status"] in ("queued", "running") for j in runner.snapshot()):
+                        raise ValueError("a picture or model is still being made. Try again when it has finished")
+                    if p == "/api/space/look":
+                        return self._json(space.look())
+                    if p == "/api/space/clear":
+                        if req.get("ok") is not True:
+                            raise ValueError("it was not confirmed")
+                        return self._json(space.clear(me, req.get("pieces")))
+                    if p == "/api/space/bring":
+                        return self._json(space.bring(me, req.get("pieces")))
+                    if p == "/api/space/stop":
+                        return self._json(space.stop())
+                    return self._json({"error": "not found"}, 404)
+                except Exception as ex:  # noqa: BLE001
+                    return self._json({"error": str(ex)}, 400)
+            if space.working() and p in ("/api/angles/run", "/api/angles/take", "/api/jobs", "/api/assign", "/api/pick", "/api/git/push",
+                                         "/api/scenes/paint", "/api/scenes/save") or space.working() and p.startswith("/api/upload/"):
+                self._body()
+                return self._json({"error": "FREE SPACE is still working. Try again when it has finished (its page shows how far it is)"}, 409)
             if p in ("/api/angles/run", "/api/angles/take"):
                 if self.client_address[0] not in ("127.0.0.1", "::1"):
                     return self._json({"error": "localhost only"}, 403)
@@ -4337,6 +4405,7 @@ def cmd_serve(args):
         return 1
     if port != args.port:
         print(f"Port {args.port} is busy — Hero Studio is on port {port}.", flush=True)
+    space.keep_quiet()
     url = f"http://{args.host}:{port}/hero_uploader/"
     try:
         HERO_STUDIO_URL_FILE.write_text(url + "\n")
@@ -4468,6 +4537,8 @@ def main():
 
     sub.add_parser("save", help="the page's SAVE: models + pictures to Google Drive, then git commit + push")
     sub.add_parser("drive-status", help="is Google Drive set up, and what is not on it yet")
+    p = sub.add_parser("space", help="what could be cleared from this machine to free space (changes nothing), and what was cleared")
+    p.add_argument("--back", default=None, metavar="WHAT", help="bring cleared files back from the Drive: all, a group, or part of a name")
     sub.add_parser("drive-push", help="upload every model and picture to Google Drive, update the manifest")
     sub.add_parser("art-optimize", help="compressed, size-capped import settings for every installed hero-art picture")
     p = sub.add_parser("slim", help="cut installed hero / demon / prop models to the game budget (Blender; originals kept in _full/)")
@@ -4522,6 +4593,8 @@ def main():
         return cmd_art_optimize(args)
     if args.cmd == "slim":
         return cmd_slim(args)
+    if args.cmd == "space":
+        return space.main(sys.modules[__name__], args.back)
     if args.cmd == "drive-status":
         print(json.dumps(drive_status(), indent=1))
         return 0

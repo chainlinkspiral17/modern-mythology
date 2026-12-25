@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free space — Hero Studio</title>
+<style>
+  :root { color-scheme:dark; --bg:#0f0e0c; --panel:#161410; --card:#1e1a14; --border:#2c2820; --fg:#e8e2d4; --dim:#a89f8c;
+          --brass:#b08d4a; --brass2:#e2b866; --ok:#7fc26b; --bad:#d87a6a; --code:#0b0a08; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:14px/1.5 -apple-system,"Segoe UI",Roboto,sans-serif; }
+  header { display:flex; gap:14px; align-items:baseline; padding:12px 18px; border-bottom:1px solid var(--border); flex-wrap:wrap; }
+  header h1 { margin:0; font:600 18px Georgia,serif; color:var(--brass2); }
+  header a { color:var(--brass); } header .sub { color:var(--dim); font-size:13px; }
+  main { max-width:1080px; margin:0 auto; padding:18px; display:grid; gap:16px; }
+  .panel { background:var(--panel); border:1px solid var(--border); border-radius:4px; padding:16px; min-width:0; }
+  h2 { margin:0 0 4px; font:600 15px Georgia,serif; color:var(--brass2); }
+  p { margin:0; } .help { color:var(--dim); font-size:13px; }
+  button { background:var(--brass); color:#1a1408; border:0; border-radius:3px; padding:9px 16px; font:600 14px sans-serif; cursor:pointer; }
+  button.secondary { background:transparent; color:var(--fg); border:1px solid var(--border); font-weight:400; }
+  button.small { padding:4px 10px; font-size:12px; } button:disabled { opacity:.45; cursor:default; }
+  button:focus-visible, input:focus-visible, summary:focus-visible { outline:2px solid var(--brass2); outline-offset:2px; }
+  .bar { height:16px; background:var(--code); border:1px solid var(--border); border-radius:3px; display:flex; overflow:hidden; margin:10px 0 8px; }
+  .bar i { display:block; height:100%; } .bar .used { background:#6d5f45; } .bar .go { background:repeating-linear-gradient(45deg,var(--brass2) 0 5px,#8a6f3a 5px 10px); }
+  .key { display:flex; gap:18px; flex-wrap:wrap; font-size:13px; color:var(--dim); } .key b { color:var(--fg); font-weight:600; }
+  .key i { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:6px; }
+  .group { display:grid; grid-template-columns:24px 1fr auto; gap:2px 10px; padding:13px 0; border-top:1px solid var(--border); }
+  .group:first-of-type { border-top:0; }
+  .group > input { width:17px; height:17px; margin:3px 0 0; accent-color:var(--brass2); }
+  .group label { font-weight:600; } .group .size { font:600 16px Georgia,serif; color:var(--brass2); text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .group .body { grid-column:2 / 4; color:var(--dim); font-size:13px; max-width:78ch; }
+  .group.off label, .group.off .size { color:var(--dim); } .tag { font-weight:400; font-size:12px; color:var(--ok); margin-left:8px; }
+  details { margin-top:6px; } summary { cursor:pointer; color:var(--brass); font-size:13px; }
+  .pieces { max-height:250px; overflow:auto; margin-top:6px; border:1px solid var(--border); border-radius:3px; background:var(--card); }
+  .piece { display:flex; gap:10px; align-items:center; padding:5px 10px; border-top:1px solid var(--border); color:var(--fg); font-size:13px; }
+  .piece:first-child { border-top:0; } .piece span { flex:1; min-width:0; } .piece em { font-style:normal; color:var(--dim); white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .piece input { accent-color:var(--brass2); }
+  .acts { display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-top:14px; }
+  .run { height:10px; background:var(--code); border:1px solid var(--border); border-radius:3px; overflow:hidden; margin:10px 0; } .run i { display:block; height:100%; background:var(--brass2); }
+  .good { color:var(--ok); } .bad { color:var(--bad); } ul { margin:6px 0 0; padding-left:20px; } li { margin:2px 0; }
+  dialog { background:var(--panel); color:var(--fg); border:1px solid var(--brass); border-radius:6px; max-width:560px; padding:20px; }
+  dialog::backdrop { background:#000b; } dialog table { width:100%; border-collapse:collapse; margin:12px 0; font-size:13px; } dialog td { padding:4px 0; border-top:1px solid var(--border); } dialog td:last-child { text-align:right; white-space:nowrap; }
+</style>
+</head>
+<body>
+<header>
+  <h1>FREE SPACE</h1>
+  <span class="sub">clear finished pieces from this machine once your Drive has them</span>
+  <span style="flex:1"></span>
+  <a href="./">← Hero Studio</a>
+</header>
+<main>
+  <section class="panel" id="disk"><h2>The disk your project is on</h2><p class="help">Looking…</p></section>
+  <section class="panel" id="work" style="display:none" aria-live="polite"></section>
+  <section class="panel" id="can"><h2>What can go</h2><div id="groups"><p class="help">Looking through the project. This takes a moment and changes nothing.</p></div></section>
+  <section class="panel" id="gone" style="display:none"></section>
+  <section class="panel">
+    <h2>What always stays here</h2>
+    <p class="help">Every painting in use, the models and pictures the game shows, voices, music, the splats and everything on GitHub. So does any place you haven't finished painting, any picture you paid for that isn't finished yet, and anything your Drive doesn't hold exactly as it is here. This page never changes or removes anything on your Drive.</p>
+  </section>
+</main>
+<dialog id="ask"><h2 id="ask-title"></h2><p class="help" id="ask-text"></p><table id="ask-list"></table><div class="acts"><button id="ask-yes"></button><button id="ask-no" class="secondary">Not now</button></div></dialog>
+<script>
+const $ = id => document.getElementById(id), el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x !== undefined) e.textContent = x; return e; };
+const S = { d: null, off: new Set(), on: new Set(), open: new Set(), said: '' };
+const G = 2 ** 30, size = b => b >= .995 * G ? `${(b / G).toFixed(1)} GB` : b >= 2 ** 20 ? `${Math.round(b / 2 ** 20)} MB` : b ? 'under 1 MB' : '0 GB';      // counted the way df and du do
+async function api(url, body) {
+  const r = await fetch(url, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), cache: 'no-store' } : { cache: 'no-store' });
+  const j = await r.json().catch(() => ({ error: 'the Studio did not answer' })); if (!r.ok || j.error) throw new Error(j.error || r.statusText); return j;
+}
+const id = (g, p) => `${g.id}/${p.id}`;
+const ticked = (g, p) => !g.locked && (g.ticked ? !S.off.has(id(g, p)) : S.on.has(id(g, p)));
+function tick(g, ps, on) { for (const p of ps) { const k = id(g, p); if (g.ticked) on ? S.off.delete(k) : S.off.add(k); else on ? S.on.add(k) : S.on.delete(k); } render(); }
+const chosen = () => (S.d.groups || []).map(g => ({ g, ps: g.pieces.filter(p => ticked(g, p)) })).filter(x => x.ps.length);
+const sum = ps => ps.reduce((a, p) => a + p.bytes, 0);
+
+function render() {
+  const was = Object.fromEntries([...document.querySelectorAll('.pieces[id]')].map(x => [x.id, x.scrollTop]));
+  const d = S.d, J = d.job, busy = J.running, pick = chosen(), work_ = busy && J.what !== 'look', all = work_ ? 0 : pick.reduce((a, x) => a + sum(x.ps), 0);
+  const D = d.disk, bar = el('div', 'bar'), go = Math.min(all, D.used), key = el('div', 'key');
+  for (const [c, n] of [['used', D.used - go], ['go', go]]) { const i = el('i', c); i.style.width = `${100 * n / D.total}%`; bar.append(i); }
+  const k = (c, t, b) => { const s = el('span'); if (c) { const i = el('i'); i.style.background = c; s.append(i); } s.append(t + ' ', el('b', '', b)); return s; };
+  key.append(k('#6d5f45', 'in use', size(D.used)), k('var(--code)', 'free now', size(D.free))); if (all) key.append(k('var(--brass2)', 'ticked below', size(all)), k('', 'free after', size(D.free + all)));
+  $('can').style.display = work_ ? 'none' : '';
+  $('disk').replaceChildren(el('h2', '', 'The disk your project is on'), el('p', 'help', d.folder), bar, key);
+  work(J);
+  const L = $('groups');
+  if (d.groups) {
+    L.replaceChildren(...d.groups.filter(g => g.pieces.length).map(g => {
+      const e = el('div', 'group'), c = el('input'), l = el('label', '', g.title), on = g.pieces.filter(p => ticked(g, p)); c.type = 'checkbox'; c.id = 'g-' + g.id; l.htmlFor = c.id;
+      c.checked = on.length > 0; c.indeterminate = on.length > 0 && on.length < g.pieces.length; c.disabled = busy || !!g.locked; c.onchange = () => tick(g, g.pieces, on.length < g.pieces.length);
+      if (!on.length) e.classList.add('off'); if (g.drive) l.append(el('span', 'tag', 'saved on your Drive, checked again before it goes'));
+      const b = el('div', 'body', g.locked || g.about); e.append(c, l, el('span', 'size', size(on.length ? sum(on) : g.bytes)), b);
+      if (g.pieces.length > 1) {
+        const t = el('details'); t.open = S.open.has(g.id); t.ontoggle = () => t.open ? S.open.add(g.id) : S.open.delete(g.id); t.append(el('summary', '', `see all ${g.pieces.length}`)); const box = el('div', 'pieces'); box.id = 'p-' + g.id;
+        for (const p of g.pieces) { const r = el('label', 'piece'), i = el('input'); i.type = 'checkbox'; i.checked = ticked(g, p); i.disabled = busy || !!g.locked; i.onchange = () => tick(g, [p], i.checked); r.append(i, el('span', '', p.title), el('em', '', `${p.n.toLocaleString()} file${p.n === 1 ? '' : 's'}`), el('em', '', size(p.bytes))); box.append(r); }
+        t.append(box); b.append(t);
+      }
+      return e;
+    }));
+    if (!L.children.length) L.append(el('p', 'help', 'Nothing here can go right now.'));
+    const a = el('div', 'acts'), y = el('button', '', all ? `Clear ${size(all)}` : 'Clear'), again = el('button', 'secondary', 'Look again'); y.disabled = busy || !all; again.disabled = busy;
+    y.onclick = () => confirm(pick, all); again.onclick = () => run('/api/space/look', {}); a.append(y, again, el('span', 'help', 'You see the list once more before anything goes.')); L.append(a);
+    for (const [k, y] of Object.entries(was)) if ($(k)) $(k).scrollTop = y;
+  }
+  const A = $('gone'); A.style.display = d.away.length ? '' : 'none';
+  if (d.away.length) {
+    const box = el('div', 'pieces'), back = (t, ps) => { const b = el('button', 'secondary small', t); b.disabled = busy; b.onclick = () => run('/api/space/bring', { pieces: ps }); return b; }, kind = { originals: 'full-size original', earlier: 'earlier paintings', working: 'working pictures' };
+    for (const x of d.away) { const r = el('div', 'piece'); r.append(el('span', '', `${x.title}, ${kind[x.group] || x.group}`), el('em', '', size(x.bytes)), back('Bring back', [[x.group, x.id]])); box.append(r); }
+    const all = el('div', 'acts'); all.append(back(`Bring all of it back (${size(sum(d.away))})`, 'all'));
+    A.replaceChildren(el('h2', '', 'On your Drive only'), el('p', 'help', 'You cleared these from this machine. They stay on your Drive until you bring them back.'), el('div', '', ''), box, all);
+  }
+}
+function work(J) {
+  const W = $('work'); W.style.display = S.said || (J.what && J.what !== 'look' && (J.running || J.finished)) ? '' : 'none'; W.replaceChildren();
+  if (S.said) return W.append(el('p', 'bad', S.said));
+  if (J.running) {
+    if (J.what === 'look') { W.style.display = 'none'; return; }
+    const r = el('div', 'run'), i = el('i'); i.style.width = `${J.total ? Math.min(100, 100 * J.done / J.total) : 0}%`; r.append(i);
+    const s = el('button', 'secondary small', 'Stop'); s.onclick = () => api('/api/space/stop', {}).catch(() => 0);
+    W.append(el('h2', '', J.what === 'clear' ? 'Clearing' : 'Bringing back'), el('p', '', J.say), r, el('p', 'help', J.what === 'clear' ? `${size(J.freed)} freed so far` : `${size(J.done)} of ${size(J.total)}`), s); s.style.marginTop = '10px'; return;
+  }
+  W.append(el('h2', '', J.what === 'clear' ? `${size(J.freed)} freed` : J.ok && !J.kept.length ? 'It is all back' : 'Not everything came back'));
+  if (J.why) W.append(el('p', 'bad', J.why));
+  if (J.kept.length) { const u = el('ul'); for (const k of J.kept) u.append(el('li', '', `${k.title}${k.n > 1 ? ` (${k.n} files)` : ''}: ${k.why}`)); W.append(el('p', 'help', J.what === 'clear' ? 'These stayed on this machine:' : 'Look at these:'), u); }
+  else if (J.ok && J.what === 'clear') W.append(el('p', 'good', 'Everything you ticked went. Each file marked Drive was compared with your Drive first.'));
+}
+function confirm(pick, all) {
+  $('ask-title').textContent = `Clear ${size(all)} from this machine?`; const dr = pick.some(x => x.g.drive);
+  $('ask-text').textContent = dr ? 'Each file marked Drive is compared with your Drive first. If it is missing there or differs in any way, it stays here.' : 'None of this is your own work: it can be made again on this machine.';
+  $('ask-list').replaceChildren(...pick.map(x => { const r = el('tr'); r.append(el('td', '', x.g.title + (x.g.drive ? ' · Drive' : '') + (x.ps.length < x.g.pieces.length ? ` (${x.ps.length} of ${x.g.pieces.length})` : '')), el('td', '', size(sum(x.ps)))); return r; }));
+  $('ask-yes').textContent = `Clear ${size(all)}`; $('ask-yes').onclick = () => { $('ask').close(); run('/api/space/clear', { ok: true, pieces: Object.fromEntries(pick.map(x => [x.g.id, x.ps.map(p => p.id)])) }); };
+  $('ask').showModal(); $('ask-no').focus();
+}
+$('ask-no').onclick = () => $('ask').close();
+async function run(url, body) { S.said = ''; try { S.d = await api(url, body); } catch (x) { S.said = x.message; } render(); poll(); }
+let timer = 0;
+async function poll() {
+  clearTimeout(timer);
+  try { const d = await api('/api/space'), changed = JSON.stringify(d) !== JSON.stringify(S.d); S.d = d; if (changed || S.lost) { S.lost = false; render(); } }
+  catch (x) { S.lost = true; $('work').style.display = ''; $('work').replaceChildren(el('p', 'bad', 'Hero Studio is not running. Start it again; whatever was cleared is written down, and nothing is lost.')); }
+  timer = setTimeout(poll, S.d && S.d.job.running ? 700 : 15000);
+}
+(async () => { try { S.d = await api('/api/space'); if (!S.d.job.running) S.d = await api('/api/space/look', {}); render(); } catch (x) { S.said = x.message; $('disk').querySelector('p').textContent = x.message; } poll(); })();
+</script>
+</body>
+</html>

@@ -16,6 +16,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import running            # ends a step whole, with all it started
 import paid               # pictures that came back and were never finished: they are never bought twice
+sys.path.append(str(Path(__file__).resolve().parent.parent)); import space      # what was cleared to free space, and is on the Drive only
 import patch as mend      # small faults mended by recipe (patch.py); needs no picture maths until it runs
 
 HERE = Path(__file__).resolve().parent; GODOT = HERE.parent.parent; PLANS = HERE / "plans"
@@ -58,7 +59,7 @@ def _art(plan):
 def _keep(f, folder):
     """moves a file into a folder and never writes over one that is there (angle_tool.py keep)"""
     folder.mkdir(parents=True, exist_ok=True); a, _, e = f.name.partition("."); n = 1; to = folder / f.name
-    while to.exists(): n += 1; to = folder / ("%s-%d.%s" % (a, n, e))
+    while space.taken(to): n += 1; to = folder / ("%s-%d.%s" % (a, n, e))
     os.replace(f, to); return to
 
 
@@ -97,7 +98,7 @@ def _place(f):
     splat = SPLATS / (f.stem + ".walk.bin"); looks = [_url(x) for x in sorted(w.glob("look*.jpg"))]
     due = _due(f.stem, w); idle = not older and not (_job["running"] and _job["place"] == f.stem); late = sorted(k for k in paid.owed(w) if k < len(a)) if idle else []; again = [k for k in paid.again(w) if k < len(a) and k not in late] if idle else []
     for x in a: x["patched"] = bool((x["check"] or {}).get("patched"))
-    return {"id": f.stem, "title": plan["title"], "order": plan.get("order", 99), "art": _art(plan), "test": plan.get("test", 4), "more": plan.get("more", ""), "angles": a, "redo": old, "late": late, "again": again, "patches": len(due), "older": bool(older), "earlier": [{"name": s.name, "n": len(list((s / "painted").glob("v[0-9][0-9][0-9].png")))} for s in sorted([*(w / "sets").glob("*"), *(w / "older").glob("*")], key=lambda s: s.stat().st_mtime) if not (s / "all_in_use").exists()], "aside": len(list((w / "painted" / "older_set").glob("v*.png"))) if (w / "painted" / "older_set").exists() else 0, "splat_mb": round(splat.stat().st_size / 1e6, 1) if splat.exists() else None, "looks": looks}
+    return {"id": f.stem, "title": plan["title"], "order": plan.get("order", 99), "art": _art(plan), "test": plan.get("test", 4), "more": plan.get("more", ""), "angles": a, "redo": old, "late": late, "again": again, "patches": len(due), "older": bool(older), "earlier": [{"name": s.name, "n": len(list((s / "painted").glob("v[0-9][0-9][0-9].png"))) + len(space.gone(s / "painted", "v[0-9][0-9][0-9].png"))} for s in sorted([*(w / "sets").glob("*"), *(w / "older").glob("*")], key=lambda s: s.stat().st_mtime) if not (s / "all_in_use").exists()], "aside": len(list((w / "painted" / "older_set").glob("v*.png"))) + len(space.gone(w / "painted" / "older_set", "v*.png")) if (w / "painted" / "older_set").exists() else 0, "splat_mb": round(splat.stat().st_size / 1e6, 1) if splat.exists() else None, "looks": looks}
 
 
 def _unread(f, e):
@@ -208,6 +209,11 @@ def _work(what, place, req):
                 if (w / "next" / "moved.json").exists() and not _stale(plan, w / "next"): tool("adopt")
                 elif not g: raise RuntimeError("Godot was not found; set GODOT_BIN to its path and start the Studio again")
                 else: _say("Placing the camera at every angle. A Godot window opens for a moment."); tool("shoot", "--adopt")
+            if what == "back":                                          # its pictures may have been cleared to free space
+                for d in ("sets", "older"):
+                    if (w / d / req["set"]).is_dir():
+                        if space.gone(w / d / req["set"] / "painted") or space.gone(w / d / req["set"] / "ask"): _say("Bringing these paintings back from your Drive first")
+                        space.bring_under(w / d / req["set"])
             if what == "back": _run([py, str(HERE / "angle_tool.py"), "back", "--out", str(w), "--name", req["set"]])
             if what == "patch":                                          # nothing is bought and nothing photographed: the paintings stay on the set they were painted on
                 ks = _due(place, w)

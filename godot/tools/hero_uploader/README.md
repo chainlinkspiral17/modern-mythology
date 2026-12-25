@@ -301,6 +301,29 @@ CLI: `save`, `drive-status`, `drive-push`, `drive-pull` (the page uses
 (`gdrive:ModernMythology`); a plain folder path works too, which is how
 the flow was tested.
 
+## FREE SPACE: clear finished pieces from this machine (2026-12-25)
+
+`space.html`, code in `godot/tools/space.py` (its top says every rule), test in
+`godot/tools/audit/space_test.py`. The page lists what can go with its size,
+asks once more, and clears it. Anything that lives on the Drive is compared
+with the Drive at that moment, by size and md5; what is missing there or
+differs stays. Nothing is ever written to the Drive.
+
+What was cleared is written down in `godot/tools/.cleared.json` (this machine
+only). `drive-pull` leaves those files on the Drive, ANGLES still counts them,
+and BRING BACK on the page fetches them. From a terminal:
+
+    python3 godot/tools/meshy_pipeline.py space              # what could go; changes nothing
+    python3 godot/tools/meshy_pipeline.py space --back all   # or a group, or part of a name
+
+Anything that makes a new file under `assets/concept` or a `_full/` folder has
+to ask `space.taken(path)` for a free name, never only whether the file is here:
+SAVE would put it over the cleared one on the Drive.
+
+`assets/concept` is closed to Godot (`.gdignore`) after the first clearing, but
+for the pictures the game's own files name. A script that shows one of the
+others has to open the file itself (`Image.load_from_file`).
+
 ## Offline mode
 
 Opened straight from `file://` (no runner) the page falls back to the

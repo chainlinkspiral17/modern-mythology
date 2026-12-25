@@ -31,6 +31,7 @@ import argparse, hashlib, json, os, re, shutil, subprocess, sys
 import numpy as np, cv2
 import running            # beside this file: long steps, with their seconds and a time limit
 import paid               # beside this file: pictures that came back and were never finished
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); import space      # one folder up: names the Drive already uses
 HERE = os.path.dirname(os.path.abspath(__file__)); GODOT = os.path.dirname(os.path.dirname(HERE))
 
 
@@ -161,7 +162,7 @@ def set_id(plan):
 def keep(f, folder):
     """moves a file into a folder and never writes over one that is there"""
     os.makedirs(folder, exist_ok=True); a, e = os.path.basename(f).split('.', 1); n = 1; to = os.path.join(folder, a + '.' + e)
-    while os.path.exists(to): n += 1; to = os.path.join(folder, '%s-%d.%s' % (a, n, e))
+    while space.taken(to): n += 1; to = os.path.join(folder, '%s-%d.%s' % (a, n, e))      # taken: also when the Drive has a file of that name and this machine doesn't
     os.replace(f, to)
 
 
@@ -597,7 +598,7 @@ def redo(out, views, plan={}, only=None):
         if only is None: aside(out, k, 'laid_over'); continue
         for e in ('png', 'json', 'fits.png'):                   # a copy: the painting stays in use until its patched one is finished
             f = '%s/painted/v%03d.%s' % (out, k, e); n = '%s/painted/before_patch/v%03d.%s' % (out, k, e)
-            if os.path.exists(f) and not os.path.exists(n): os.makedirs(os.path.dirname(n), exist_ok=True); shutil.copy2(f, n)
+            if os.path.exists(f) and not space.taken(n): os.makedirs(os.path.dirname(n), exist_ok=True); shutil.copy2(f, n)
     good = [take(out, k, sent(out, k), views, plan, write=False) for k in have]; print('%d paintings made again from the painter\'s own pictures, %d match the set' % (len(have), sum(good)))
 
 

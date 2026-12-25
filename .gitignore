@@ -118,6 +118,9 @@ godot/assets/art/hero/*
 godot/tools/.hero_studio_url
 godot/tools/.drive_rescue_missing.txt
 godot/tools/.drive_owner
+# what FREE SPACE cleared from this machine (space.py, 2026-12-25)
+godot/tools/.cleared.json
+godot/tools/.cleared.json.new
 godot/assets/audio/review/
 
 # Author-supplied source PDFs at repo root stay local (55MB; the

@@ -17,6 +17,10 @@ echo "── drive_write_audit.py ── t+${SECONDS}s"
 python3 drive_write_audit.py || exit 1
 echo "── drive_guard_test.py ── t+${SECONDS}s"
 python3 drive_guard_test.py | tail -1; python3 drive_guard_test.py >/dev/null || exit 1
+# FREE SPACE never clears a picture the Drive doesn't hold whole (2026-12-25)
+echo "── space_test.py ── t+${SECONDS}s"
+SPOUT="$(python3 space_test.py 2>&1)" || { echo "$SPOUT" | grep "FAIL\|Error"; exit 1; }
+echo "$SPOUT" | tail -1
 # (2026-11-09) every gate below DEFERS its failure to the end: the suite
 # used to stop at the first one, and the gates after it never ran — a
 # roster that the Hero Studio loader rejects went out behind a failing
