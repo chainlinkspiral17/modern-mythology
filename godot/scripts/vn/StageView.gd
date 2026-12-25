@@ -250,6 +250,9 @@ func stillness_available() -> bool:
 func enter_stillness() -> Dictionary:
 	if not stillness_available():
 		return {}
+	var city: Node3D = stage.get("city")
+	if city != null:                           # the places on the model city that are up just now, in place of the painted ones
+		_looks = _looks.filter(func(l: Dictionary) -> bool: return not l.has("spot")) + (city.call("looks") as Array)
 	var cam: Camera3D = stage.get("camera")
 	var ahead := -cam.global_transform.basis.z
 	var far := func(l: Dictionary) -> float:

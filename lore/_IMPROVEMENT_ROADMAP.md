@@ -60,6 +60,22 @@ Corolla (2), the Hendersons' kitchen (3).
 Draft 2 targets: join the Pit Stop kitchen's small parts; the triangles (Cosmic Comics, the Pit Stop's kitchen and the Corolla each have about 100,000 more than before:
 measure them on the Steam Machine); the day Corolla; read the first paintings.
 
+## The places of the Arcana on Frasier's model city, draft 1 (2026-12-25)
+
+Andy: "I want the map to feel alive and always have something interesting to look at and discover." / "the various hotspots coming
+in and out of animation cycle over time at different irregular intervals will help." / "Put them on the map."
+
+- **What it is:** 22 places as moving pixel models of Imp's block size, on chapter 1's table: `scripts/vn/CityLights.gd` (where they
+  stand, who wakes when), `scripts/vn/MapSpot.gd` (what they share), `scripts/vn/spots/` (one file a place). All code, no assets.
+- **In the scene:** they rise out of the streets at node 9; the casino throws its confetti at 16; all wake with the overlay at 66; every
+  light goes out at 78, and the river stays empty until 114 while Frasier has the riverboat in his hand. A shot says so in its
+  own `"city"` key. Whatever stands before a face or in the lens sits that shot out.
+- **LOOK** goes to each of them, and each hides something for whoever stays a moment.
+- **Without them:** `MM_NO_CITY=1`, or take `"city"` out of `resources/stages/sets/cathedral.json`.
+
+Draft 2 targets: measured on the Steam Machine; a coarser one for the far shots if it is too much; sounds of their own; what was
+found remembered between readings.
+
 ## Volume 6's prologue, nine sets built deep (2026-12-25)
 
 Andy: "the vol 6 prologue locales are going to need a deeper build. they break too easily." /

@@ -200,7 +200,8 @@
     0.82,
     -0.85
    ],
-   "fov": 30
+   "fov": 30,
+   "spot": "X"
   },
   {
    "name": "D'Ambrosio's, very small",
@@ -214,7 +215,8 @@
     0.76,
     -0.7
    ],
-   "fov": 26
+   "fov": 26,
+   "spot": "0"
   },
   {
    "name": "the river of crushed blue glass",
@@ -570,6 +572,9 @@
     "reach": 40
    }
   ]
+ },
+ "city": {
+  "_note": "the places of the Arcana on the model city: scripts/vn/CityLights.gd. Without this key they are not there."
  },
  "beyond": {
   "water_y": -3.0,

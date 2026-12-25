@@ -32,6 +32,7 @@ const StageBeyond := preload("res://scripts/vn/StageBeyond.gd")
 const StageLife := preload("res://scripts/vn/StageLife.gd")
 const StageImp := preload("res://scripts/vn/StageImp.gd")
 const PaintedSet := preload("res://scripts/vn/PaintedSet.gd")
+const CityLights := preload("res://scripts/vn/CityLights.gd")
 const HEROES := "res://assets/3d/characters/heroes/"
 const BRUSH := preload("res://assets/shaders/splat_brush.gdshader")
 const MARK := preload("res://assets/shaders/stage_mark.gdshader")
@@ -44,6 +45,8 @@ var _patches: Array[Node3D] = []
 var _cuts := 0
 const CUTS := 14                   # painted_set.gdshader's clear boxes
 var life: Node3D                   # what moves when nobody does
+var city: Node3D                   # the places of the Arcana, where the place has a model city ("city" in its file)
+var _late := false                 # shots that are only passed through
 var _place: Node3D
 var _who: Dictionary = {}          # id -> {node, portrait, body, bones, act, at, yaw, aim, walk, face}
 var _shot: Dictionary = {}
@@ -155,6 +158,10 @@ func open(spec: Dictionary) -> bool:
 		out.open(spec["beyond"])
 		_beyond = out
 	relight()
+	if spec.has("city") and _place.get("_set") != null and OS.get_environment("MM_NO_CITY") != "1":
+		city = CityLights.new()
+		add_child(city)
+		city.call("open", _place.get("_set"))
 	_env = env.environment
 	for n: String in spec.get("wings", {}):
 		_open_wing(n, spec["wings"][n])
@@ -647,11 +654,13 @@ func running() -> bool:
 
 func leap(all: Array) -> void:
 	var shots := _shown(all)
+	_late = true
 	for s: Dictionary in shots:
 		for c: Dictionary in s.get("cues", []):
 			_do(c, true)
 	if not shots.is_empty():
 		shot(shots[-1])
+	_late = false
 
 
 func _next() -> void:
@@ -817,6 +826,8 @@ func shot(s: Dictionary) -> void:
 	_to_wing(String(s.get("wing", "")))
 	if life != null:
 		life.set("level", float(s.get("life", 1.0)))
+	if city != null:
+		city.call("heed", s, _late, _v(s["from"]), _v(s.get("to", s["from"])), _point(s["look"]), s["look"] is String or (s["look"] as Array)[0] is String)
 	_aim_camera()
 
 
@@ -936,6 +947,8 @@ func _process(real: float) -> void:
 	if _wing != "" and _wings[_wing]["place"] is PaintedSet:
 		_wings[_wing]["place"].set("clock", _clock)
 	_deal_lamps()
+	if city != null:
+		city.set("talking", _said < float(_track.get("len", 0.0)) and _speaker not in ["", "narrator"])
 	if not _thing.is_empty():
 		_thing_t += delta
 		_aim_camera()
@@ -1172,6 +1185,11 @@ func look_at_thing(l: Dictionary) -> void:
 		for n: Node3D in _stood:
 			n.visible = true
 		_stood = []
+	if city != null:
+		if l.is_empty():
+			city.call("looked_away")
+		else:
+			city.call("looked_at", _v(l["look"]), _v(l["from"]), String(l.get("spot", "")))
 	_aim_camera()
 
 
