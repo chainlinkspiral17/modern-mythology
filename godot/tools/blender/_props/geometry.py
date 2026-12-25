@@ -306,6 +306,67 @@ def turn_closed_meshes_outward(objs=None, quiet=False):
     return len(names)
 
 
+def _join_plain(objs):
+    """Join plain meshes by copying their arrays (2026-12-25). Blender's own
+    join walks the whole scene each time, about two seconds a call among the
+    Kwik Stop's 6,600 objects, and that set makes over a hundred of them. Only for parts
+    every kit here makes: one "Col" corner colour, no UVs, materials,
+    modifiers, parents or moved origins. Anything else gives False, and
+    Blender's join does it. Same corners, faces and colours in the same order."""
+    import numpy as np
+    plain = {'position', 'Col', 'sharp_face', '.edge_verts', '.corner_vert', '.corner_edge', '.select_vert', '.select_edge', '.select_poly'}
+    from mathutils import Matrix
+    one = Matrix.Identity(4)
+    for o in objs:
+        me = o.data
+        if (o.modifiers or o.parent or me.users > 1 or me.materials or me.uv_layers or me.shape_keys or o.vertex_groups or o.keys()
+                or o.matrix_basis != one or len(o.users_collection) != 1 or not me.polygons or len(me.color_attributes) != 1):
+            return False
+        c = me.color_attributes[0]
+        if c.name != "Col" or c.domain != 'CORNER' or c.data_type != 'BYTE_COLOR' or any(a.name not in plain for a in me.attributes):
+            return False
+    co, cv, n, sm, col, base = [], [], [], [], [], 0
+    for o in objs:
+        me = o.data
+        nv, nl, np_ = len(me.vertices), len(me.loops), len(me.polygons)
+        a = np.empty(nv * 3, np.float32); me.vertices.foreach_get("co", a); co.append(a)
+        a = np.empty(nl, np.int32); me.loops.foreach_get("vertex_index", a); cv.append(a + base)
+        a = np.empty(np_, np.int32); me.polygons.foreach_get("loop_total", a); n.append(a)
+        a = np.empty(np_, bool); me.polygons.foreach_get("use_smooth", a); sm.append(a)
+        a = np.empty(nl * 4, np.float32); me.color_attributes[0].data.foreach_get("color_srgb", a); col.append(a)
+        base += nv
+    co, cv, n, sm, col = (np.concatenate(q) for q in (co, cv, n, sm, col))
+    me = bpy.data.meshes.new(objs[0].data.name)
+    me.vertices.add(base); me.vertices.foreach_set("co", co)
+    me.loops.add(len(cv)); me.loops.foreach_set("vertex_index", cv)
+    me.polygons.add(len(n)); me.polygons.foreach_set("loop_start", np.concatenate(([0], np.cumsum(n)[:-1])).astype(np.int32))
+    me.update(calc_edges=True)
+    me.polygons.foreach_set("use_smooth", sm)
+    c = me.color_attributes.new("Col", 'BYTE_COLOR', 'CORNER'); c.data.foreach_set("color_srgb", col)
+    me.color_attributes.active_color_name = "Col"
+    old, name = objs[0].data, objs[0].data.name
+    objs[0].data = me
+    bpy.data.batch_remove(list(objs[1:]) + [old])       # the others' meshes stay behind unused, as Blender leaves them: the names after them stay the same
+    me.name = name
+    return True
+
+
+def _join(objs):
+    """objs[0] takes in the rest, in the order Blender's join uses: the scene's,
+    which is the order they were made in"""
+    try:
+        at = {o.name: i for i, o in enumerate(objs[0].users_collection[0].objects)}
+        if _join_plain([objs[0]] + sorted(objs[1:], key=lambda o: at[o.name])):
+            return
+    except Exception as e:
+        print("[props.join] Blender's own join instead:", e)
+    bpy.ops.object.select_all(action='DESELECT')
+    for o in objs:
+        o.select_set(True)
+    bpy.context.view_layer.objects.active = objs[0]
+    bpy.ops.object.join()
+
+
 def join_stock(marker="_Stock_"):
     """Join every mesh whose name holds `marker` into ONE mesh per
     fixture (the name before the marker) — 2026-10-07: a stocked store
@@ -324,11 +385,7 @@ def join_stock(marker="_Stock_"):
     for key, objs in groups.items():
         if len(objs) < 2:
             continue
-        bpy.ops.object.select_all(action='DESELECT')
-        for o in objs:
-            o.select_set(True)
-        bpy.context.view_layer.objects.active = objs[0]
-        bpy.ops.object.join()
+        _join(objs)
         objs[0].name = key
         joined += len(objs) - 1
     bpy.ops.object.select_all(action='DESELECT')
@@ -362,12 +419,7 @@ def join_named(new_name, names):
         return 0
     if len(objs) > 1:
         turn_closed_meshes_outward(objs, quiet=True)
-        bpy.ops.object.select_all(action='DESELECT')
-        for o in objs:
-            o.select_set(True)
-        bpy.context.view_layer.objects.active = objs[0]
-        bpy.ops.object.join()
-        bpy.ops.object.select_all(action='DESELECT')
+        _join(objs)
     objs[0].name = new_name
     return len(objs) - 1
 
@@ -389,11 +441,7 @@ def join_prefix(prefix):
     turn_closed_meshes_outward(objs, quiet=True)    # a joined shell hides from the last step
     first = objs[0].name
     tag = first[first.index("__"):] if "__" in first else ""
-    bpy.ops.object.select_all(action='DESELECT')
-    for o in objs:
-        o.select_set(True)
-    bpy.context.view_layer.objects.active = objs[0]
-    bpy.ops.object.join()
+    _join(objs)
     objs[0].name = prefix + tag
     bpy.ops.object.select_all(action='DESELECT')
     return len(objs) - 1
