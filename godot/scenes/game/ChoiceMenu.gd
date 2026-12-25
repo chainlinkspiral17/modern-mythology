@@ -27,6 +27,8 @@ func _ready() -> void:
 	_build()
 
 
+var _drop := 0.0                          # how far under the middle the words hang
+
 func setup(skin: Dictionary) -> void:
 	_skin = skin
 	if _scrim != null:
@@ -42,7 +44,15 @@ func setup(skin: Dictionary) -> void:
 func _build() -> void:
 	_scrim = ColorRect.new()
 	_scrim.color = Color(0.04, 0.03, 0.02, 0.78)
-	_scrim.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	# (2026-12-24) it dimmed this menu's own rectangle, four fifths of the screen
+	# wide: a dark box over whatever was being asked about. Now it is a soft band
+	# across the picture behind the words, and the room stays lit around it.
+	_scrim.top_level = true
+	_scrim.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	var band := ShaderMaterial.new()
+	band.shader = Shader.new()
+	band.shader.code = "shader_type canvas_item; uniform float top = 0.3; uniform float low = 0.7; void fragment() { float in_ = smoothstep(top - 0.16, top + 0.02, UV.y) * smoothstep(low + 0.16, low - 0.02, UV.y); COLOR.a *= mix(0.16, 1.0, in_); }"
+	_scrim.material = band
 	add_child(_scrim)
 
 	_column = VBoxContainer.new()
@@ -88,6 +98,17 @@ func _build() -> void:
 	_scroll.add_child(_vbox)
 
 	_column.add_child(_ornament())
+
+
+func _process(_d: float) -> void:
+	if not is_visible_in_tree():
+		return
+	var whole := get_viewport_rect().size
+	_scrim.global_position = Vector2.ZERO
+	_scrim.size = whole
+	var r := _column.get_global_rect()
+	(_scrim.material as ShaderMaterial).set_shader_parameter("top", r.position.y / whole.y)
+	(_scrim.material as ShaderMaterial).set_shader_parameter("low", r.end.y / whole.y)
 
 
 func _ornament() -> Control:
@@ -209,6 +230,8 @@ func present(prompt: String, opts: Array, callback: Callable, style: String = ""
 				sb.play("tile_hover", 0.5))
 		_vbox.add_child(btn)
 
+	# a few verbs about a thing sit low, under the thing itself
+	_drop = get_viewport_rect().size.y * 0.22 if coin and opts.size() <= 6 else 0.0
 	_size_list(fit)
 	# a wrapped option's height is only known once it has been laid out
 	_resize_after_layout(fit)
@@ -316,8 +339,8 @@ func _size_list(fit: Dictionary) -> void:
 	var need: float = _vbox.get_combined_minimum_size().y
 	_scroll.custom_minimum_size = Vector2(col_w, minf(need, _list_room()))
 	# re-centre on the new height (the column grows both ways from here)
-	_column.offset_top = 0.0
-	_column.offset_bottom = 0.0
+	_column.offset_top = _drop
+	_column.offset_bottom = _drop
 	_column.reset_size()
 
 
