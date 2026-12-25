@@ -52,6 +52,24 @@ quilt (Blender's own cloth, kept as points), a door stands open on a real hall, 
 Draft 2 targets: read the first paintings and thicken what the painter lost; Graciela's own hour in her .tscn (one candle); the
 people of the prologue stood in the painted rooms; the darkroom's red light over the paint.
 
+## Hero Studio ANGLES, draft 5 (2026-12-24, 8:30 PM)
+
+Andy: "graciela's bedroom, nothing is passing, it's all by eye." / "the tool doesn't seem to
+be checking and updating as it goes along." / "tool seems broken, no continuinty now."
+
+- **What went wrong:** draft 4 kept only parts of finished paint of the riverboat's size, and
+  an angle that failed the check lent none. In a dark, full bedroom both hold for every angle,
+  so eight angles were painted from scratch.
+- **Finished paint goes along again.** A room has its own measure (`whole`). A loosely drawn or
+  unjudged angle lends its colours, and every angle also gets the one or two nearest finished
+  pictures of the same room, whole (`reference`). With nothing to go by, nothing is bought.
+- **A room is judged by which of its angles a painting suits best** (`suits`): 27 of 31 saved
+  bedroom paintings suit their own, a painting of another angle passes 1 time in 50. One that
+  can't be told says "look yourself", counts, and does not stop the run.
+- **A loosely drawn room is pulled into place** (`pull`), for nothing, before it is judged.
+- **The page follows the job** (`now`, `todo`, `landed`): painted, checked, done, one by one.
+- Paintings put aside for a run that stops come back into use.
+
 ## Hero Studio ANGLES, draft 4 (2026-12-24, night)
 
 Andy: "It keeps repeating wall hangings too. multiple galactus posters, multiple table of
