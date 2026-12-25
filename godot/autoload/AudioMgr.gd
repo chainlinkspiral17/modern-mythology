@@ -64,6 +64,10 @@ var _shuffle:     bool   = true
 # VN queue/chapter logic drives track changes.
 # Toggled from the Music Player overlay; persisted in Settings.
 var jukebox_on: bool = true
+# CHAPTER MUSIC FIRST (2026-12-25, Andy: "Chapter music first"): in the
+# visual novels a chapter plays its OWN tunes whatever the jukebox says;
+# the jukebox has the menus and the games. See play_chapter.
+var chapters_first: bool = true
 var _scene_src:  String = ""    # last BGM a scene asked for
 var _scene_loop: bool   = true  # whether that scene bed should loop
 
@@ -173,7 +177,7 @@ var _stem_rate: float = 1.0 / STEM_FADE
 # Andy on chapters 0 and 1: "music cues aren't great in chapter 1 … they
 # need tracks to fill their length and should be better produced".
 # Measured first: chapter 1 is 17 minutes in auto-play and had one drone of
-# 2:54. The Music Player's jukebox is on by default and turns through the
+# 2:54. The Music Player's jukebox was on in chapters too and turns through the
 # WHOLE catalog, so its other fourteen minutes were whatever came next in
 # the list, 30 dB under the voices (the room's duck times the page's).
 #
@@ -200,6 +204,7 @@ const SCORE_DOWN_S := 0.35           # out of a voice's way
 const SCORE_UP_S := 2.2              # and back, slowly
 const SCORE_HOLD_S := 0.9            # a pause shorter than this is still the scene talking
 const SCORE_XFADE := 4.0
+const STUB_BYTES := 16384            # no real track is this small
 var _score_on: bool = false
 var _score_mix: Dictionary = {}      # the track now up: {lufs, in, out, xfade, db}
 var _score_level: float = 1.0        # the follower, 0..1
@@ -209,6 +214,8 @@ var _score_t: float = 0.0            # the crossfade: seconds left …
 var _score_len: float = 0.0          # … of this many
 var _score_out_db: float = 0.0       # the leaving one's own gain
 var _score_ending: bool = false      # fading to nothing, then the Music Player has it back
+var _score_asked: bool = false       # a scene asked for a track while the score had the music
+var _score_quiet: bool = false       # and nothing is to come in after it
 
 
 func _ready() -> void:
@@ -216,6 +223,7 @@ func _ready() -> void:
 	_setup_players()
 	_load_heard()
 	jukebox_on = Settings.music_jukebox
+	chapters_first = Settings.music_chapters
 
 
 func _setup_buses() -> void:
@@ -419,6 +427,8 @@ func play_bgm(src: String) -> void:
 	src = src.trim_prefix("res://")
 	if src == _current_src and _bgm.playing and not _paused:
 		return
+	if is_scoring():
+		_hand_src = src          # the player took the music: it plays to its end
 	_leave_score()               # somebody chose this track: it is theirs now
 	_mark_heard(src)
 	if _bgm.playing or _paused:
@@ -441,6 +451,7 @@ func request_scene_bgm(src: String, loop: bool = true) -> void:
 	_scene_src  = src
 	_scene_loop = loop
 	if _score_on:
+		_score_asked = true          # heard when the score has gone out
 		_mark_heard(src)
 		return
 	if not jukebox_on:
@@ -456,11 +467,44 @@ func request_scene_bgm(src: String, loop: bool = true) -> void:
 # jukebox owns playback — the rotation keeps rolling.
 func stop_scene_bgm() -> void:
 	_scene_src = ""
+	_chapter_list = []
 	if _score_on:
 		end_score()
+		_score_quiet = true
 		return
 	if not jukebox_on:
 		stop_bgm()
+
+
+## The Music Player's three ways to play, in the order its button turns them:
+## "chapters" (the default): a chapter plays its own tunes, the jukebox has the rest;
+## "all": the jukebox everywhere but in a scored scene; "scenes": no jukebox at all.
+func music_mode() -> String:
+	return "scenes" if not jukebox_on else ("chapters" if chapters_first else "all")
+
+
+func next_music_mode() -> void:
+	match music_mode():
+		"chapters": _set_chapters_first(false)
+		"all":
+			_set_chapters_first(true)
+			set_jukebox(false)
+		_:
+			_set_chapters_first(true)
+			set_jukebox(true)
+
+
+func _set_chapters_first(on: bool) -> void:
+	if chapters_first == on:
+		return
+	chapters_first = on
+	Settings.music_chapters = on
+	_hand_src = ""
+	if on:
+		play_chapter(_chapter_list)
+	elif not _list.is_empty():
+		_list = []
+		play_next()                  # the jukebox has it: on to the next record
 
 
 func set_jukebox(on: bool) -> void:
@@ -468,6 +512,8 @@ func set_jukebox(on: bool) -> void:
 		return
 	jukebox_on = on
 	Settings.music_jukebox = on
+	if _score_on:
+		return                       # a chapter has the music: this is for after it
 	if on:
 		# Player takes over: keep whatever is playing (rotation picks
 		# up at track end), or start rolling from silence.
@@ -497,7 +543,8 @@ func stop_bgm() -> void:
 	_pending_src = ""
 	_paused = false
 	if _score_on:
-		end_score()
+		end_score(0.8)
+		_score_quiet = true          # stop is stop: nothing comes in after it
 		return
 	if _bgm.playing:
 		_fade_out()
@@ -573,6 +620,10 @@ func _retarget_bgm_bus(duration: float) -> void:
 func _ambient_target() -> float:
 	var sig_mult: float = SIGNATURE_HUM if _is_signature(_current_src) else 1.0
 	var still_mult: float = STILL_HUM_MULT if _still_active else 1.0
+	# the chapter's own tune can be the very file this room hums (volumes 1 to 4):
+	# once is enough
+	if _score_on and _ambient_bed != "" and _current_src.get_basename() == _ambient_bed.get_basename():
+		sig_mult = 0.0
 	return Settings.bgm_vol * _ambient_gain * AMBIENT_TRIM * sig_mult * still_mult
 
 
@@ -613,11 +664,7 @@ func cue_signature(char_key: String, any_volume: bool = false) -> String:
 		if not any_volume and not _entry_in_current_volume(entry):
 			continue
 		var src: String = String(entry.get("src", ""))
-		if src == "" or src in _failed_srcs:
-			continue
-		var p := "res://" + src
-		if not ResourceLoader.exists(p) and not FileAccess.file_exists(ProjectSettings.globalize_path(p)):
-			_failed_srcs[src] = true
+		if not can_play(src):
 			continue
 		# unlock_tracks_for_character queued it as well — one hearing, not two.
 		if src in _queue:
@@ -1473,6 +1520,7 @@ func enqueue_music(src: String) -> bool:
 	if src == "" or src == _current_src or src in _queue or is_scoring():
 		return false
 	_queue.append(src)
+	_score_quiet = false             # asked for after the stop
 	queue_changed.emit()
 	# If nothing is playing right now, the queue would just sit until
 	# some other track finishes — but nothing's going to finish. Kick
@@ -1578,6 +1626,8 @@ var _VOL_RX: RegEx = RegEx.create_from_string("^vol(\\d+)_")
 
 
 func play_next() -> void:
+	if is_scoring() and _list.size() > 1 and _next_listed(1.5):
+		return                       # ▶▶ in a chapter: its next tune
 	var next := _pick_next(_current_src)
 	if next != "":
 		play_bgm(next)
@@ -1730,6 +1780,11 @@ func _on_bgm_finished() -> void:
 		if resume != "":
 			_start_bgm(resume)
 			return
+	# The track the player chose is over: the chapter has its music back.
+	if chapters_first and not _chapter_list.is_empty():
+		_hand_src = ""
+		if _play_listed(_chapter_list, 0, 1.0):
+			return
 	# Scene mode + looping scene bed: belt-and-braces replay in case
 	# the stream's own loop flag couldn't be set (unknown type).
 	if not jukebox_on and _scene_src != "" and _scene_src == _current_src and _scene_loop:
@@ -1758,10 +1813,10 @@ func _pick_next(current_src: String) -> String:
 					continue
 				# Much of the catalog is registered ahead of its
 				# audio — skip file-less entries here so the rotation
-				# never has to bounce off a failed load.
-				var p := "res://" + s
-				if not ResourceLoader.exists(p) and not FileAccess.file_exists(ProjectSettings.globalize_path(p)):
-					_failed_srcs[s] = true
+				# never has to bounce off a failed load. (Skip, not mark
+				# as failed: a track that is here as .temp.ogg or .mp3
+				# was lost to the chapters for the rest of the session.)
+				if not can_play(s):
 					continue
 				return s
 
@@ -1939,9 +1994,10 @@ func play_score(src: String, mix: Dictionary = {}, fade: float = SCORE_XFADE) ->
 	if _score_on and not _score_ending and src == _current_src and _bgm.playing:
 		_score_mix = mix
 		return true
-	var stream: AudioStream = _load_audio(src)
+	var stream: AudioStream = _load_track(src)
 	if stream == null:
 		return false
+	_list = []
 	_mark_heard(src)
 	_pending_src = ""
 	_oneshot_resume_src = ""
@@ -1962,6 +2018,7 @@ func play_score(src: String, mix: Dictionary = {}, fade: float = SCORE_XFADE) ->
 ## the next cue. (Ending the score here instead handed the scene back to the
 ## Music Player, which filled the silence with whatever was next.)
 func rest_score(fade: float = SCORE_XFADE) -> void:
+	_list = []
 	_pending_src = ""
 	_oneshot_resume_src = ""
 	_fade_timer = 0.0
@@ -1974,12 +2031,103 @@ func rest_score(fade: float = SCORE_XFADE) -> void:
 	track_changed.emit("")
 
 
+# ── Chapter music first ───────────────────────────────────────────
+# A scene with no cue sheet of its own still has music that is its own: the
+# tracks its script asks for, the catalog's for that chapter, the themes of
+# the people who speak in it (MusicDirector builds the list). They play one
+# after another as a score does: one loudness, under the voices, each
+# crossfading into the next. One tune alone would be "the same song forever",
+# so the director never sends a list of one if it can help it.
+var _list: Array = []            # what is turning now: [{src, mix}]
+var _list_i: int = 0
+var _chapter_list: Array = []    # what this scene would turn (kept while the jukebox has it)
+var _hand_src: String = ""       # a track the player chose: it plays to its end first
+
+## This scene's own music, first choice first; [] when there is no chapter any
+## more, or a cue sheet has it. True when the chapter has the music now.
+func play_chapter(list: Array, fade: float = SCORE_XFADE) -> bool:
+	_chapter_list = list
+	if list.is_empty() or not chapters_first:
+		var had := not _list.is_empty()
+		_list = []
+		if had and list.is_empty():
+			end_score()
+		return false
+	if _hand_src != "" and _hand_src in [_current_src, _pending_src] and not _score_on:
+		return false                 # theirs until it ends (_on_bgm_finished comes back here)
+	_hand_src = ""
+	if is_scoring() and _current_src != "":
+		for i: int in list.size():
+			if String((list[i] as Dictionary)["src"]) == _current_src:
+				_list = list         # the same tune is this scene's too: on through the cut
+				_list_i = i
+				return true
+	return _play_listed(list, 0, fade)
+
+
+## A cue sheet has this scene: nothing to come back to after a track the player chose.
+func forget_chapter() -> void:
+	_chapter_list = []
+
+
+## The script asks for one of them now ({"t":"bgm"} and {"t":"music"} nodes).
+func chapter_track(src: String, fade: float = SCORE_XFADE) -> bool:
+	# (scenes ask for .mp3 where the catalog says .wav: the name is what counts)
+	var base := src.trim_prefix("res://").get_basename()
+	var list: Array = _list if not _list.is_empty() else _chapter_list
+	if not chapters_first or _hand_src != "":
+		return false
+	if is_scoring() and base == _current_src.get_basename():
+		return true
+	for i: int in list.size():
+		if String((list[i] as Dictionary)["src"]).get_basename() == base:
+			return _play_listed(list, i, fade)
+	return false
+
+
+## On to the next of the chapter's tunes that is not the one playing; false when there is none.
+func _next_listed(fade: float) -> bool:
+	for k: int in range(1, _list.size()):
+		var at: int = (_list_i + k) % _list.size()
+		var src := String((_list[at] as Dictionary)["src"])
+		if src != _current_src and can_play(src):
+			return _play_listed(_list, at, fade)
+	return false
+
+
+## Item `i` of `list`, or the first after it that plays.
+func _play_listed(list: Array, i: int, fade: float) -> bool:
+	for k: int in list.size():
+		var at: int = (i + k) % list.size()
+		var it: Dictionary = list[at]
+		if play_score(String(it["src"]), it.get("mix", {}), fade):
+			_list = list             # (play_score is anybody's: it cleared this)
+			_list_i = at
+			return true
+	_list = []
+	return false
+
+
+## A track's audio for the score. vol1_ambient has a two-second silent .mp3 from
+## before its take was approved, and that file would be found first: a stub never
+## stands in front of the take.
+func _load_track(src: String) -> AudioStream:
+	var temp := src.get_basename() + ".temp.ogg"
+	if not _exists(src) and _exists(temp) and not _third_party_blocked(src.get_basename()):
+		var alt := "res://" + _with_existing_extension(src)
+		var f := FileAccess.open(alt, FileAccess.READ) if FileAccess.file_exists(alt) else null
+		if f != null and f.get_length() < STUB_BYTES:
+			return _load_audio(temp)
+	return _load_audio(src)
+
+
 func _score_takes_over() -> void:
 	if not _score_on:
 		# the track that was playing leaves at the level it is heard at now:
 		# the bus is the follower's from here on
 		var was: float = _score_heard_db() if _bgm.playing else -80.0
 		_score_on = true
+		_score_asked = false
 		_score_level = _score_wanted()
 		_score_hold = SCORE_HOLD_S
 		if _duck_tween and _duck_tween.is_valid():
@@ -1987,12 +2135,18 @@ func _score_takes_over() -> void:
 		_set_score_bus()
 		_bgm.volume_db = was - linear_to_db(maxf(Settings.bgm_vol * _score_level, 0.0001))
 	_score_ending = false
+	_score_quiet = false
 
 
 ## The score lets go: down to nothing over `fade` seconds, and the Music
 ## Player is as it was (silent until something asks it to play).
 func end_score(fade: float = 3.0) -> void:
-	if not _score_on or _score_ending:
+	if not _score_on:
+		return
+	if _score_ending:
+		if fade < _score_t:          # already on its way out: sooner, from where it is
+			_score_len *= fade / _score_t
+			_score_t = fade
 		return
 	_score_ending = true
 	_score_len = maxf(fade, 0.05)
@@ -2010,6 +2164,7 @@ func _leave_score() -> void:
 		return
 	_score_on = false
 	_score_ending = false
+	_list = []
 	_score_out.stop()
 	_score_t = 0.0
 	_score_mix = {}
@@ -2088,10 +2243,11 @@ func _step_score(delta: float) -> void:
 				_bgm.stop()
 				_current_src = ""
 				_leave_score()
-				# asked for while the score was going out
-				if _scene_src != "":
+				# asked for while the score had the music. (Not whatever a scene asked
+				# for before it: that was the title theme, coming in under a chapter.)
+				if _score_asked and _scene_src != "":
 					play_bgm(_scene_src)
-				elif not _queue.is_empty():
+				elif not _score_quiet and not _queue.is_empty():
 					play_next()
 		return
 	# round again: its end into its own beginning
@@ -2103,4 +2259,6 @@ func _step_score(delta: float) -> void:
 		out = long
 	var over: float = clampf(float(_score_mix.get("xfade", SCORE_XFADE)), 0.5, out * 0.4)
 	if _bgm.get_playback_position() >= out - over - 0.1:
+		if _next_listed(over):
+			return                   # a chapter's own tunes: on to the next of them
 		_score_swap(_bgm.stream, float(_score_mix.get("in", 0.0)), over)

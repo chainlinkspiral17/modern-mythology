@@ -8,6 +8,7 @@ func scene(id: String, vol: int, nodes: Array) -> Dictionary:
 
 func _ready() -> void:
 	await get_tree().process_frame
+	AudioMgr.jukebox_on = false      # the queue and the locale rules are for the player's "scene music"
 	var md := MusicDirector.new()
 	add_child(md)
 	await get_tree().process_frame
@@ -56,6 +57,17 @@ func _ready() -> void:
 	# 7. replay to a node index rebuilds the target without side effects
 	md.begin_scene("t_cued", cued); md.replay(2)
 	out["replay"] = md.state().target
+	# 8. chapter music first: the chapter's tune and the theme of who carries it; a tune alone gets a companion
+	var names := func(l: Array) -> Array: return l.map(func(x: Dictionary) -> String: return str(x.src).get_file().get_basename())
+	var lines := [{"t": "say", "char": "Ana", "text": "One."}, {"t": "say", "char": "Ana", "text": "Two."}, {"t": "say", "char": "Ana", "text": "Three."}]
+	md.begin_scene("vol2_ch1_a", scene("vol2_ch1_a", 2, lines))
+	out["own"] = [names.call(AudioMgr._list), md.state().track_reason, AudioMgr.get_current_track().get_file()]
+	md.begin_scene("vol2_ch1_a", scene("vol2_ch1_a", 2, [{"t": "narrate", "text": "Alone."}]))
+	out["own_alone"] = names.call(AudioMgr._list)
+	md.begin_scene("vol2_ch1_b", scene("vol2_ch1_b", 2, [{"t": "bgm", "src": "assets/audio/bgm/vol2_bed.mp3"}, {"t": "narrate", "text": "On."}, {"t": "bgm", "src": "assets/audio/bgm/vol2_mate.mp3"}]))
+	out["own_cut"] = AudioMgr.get_current_track().get_file()
+	md.on_node(2, {"t": "bgm", "src": "assets/audio/bgm/vol2_mate.mp3"})
+	out["own_asked"] = AudioMgr.get_current_track().get_file()
 	# 3. parity: real scenes (written by the test) through the director — tools/music_direction.py replays the same
 	if FileAccess.file_exists("res://parity.json"):
 		var par := {}

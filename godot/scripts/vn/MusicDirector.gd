@@ -39,6 +39,13 @@ extends Node
 ##   (direction.json): lufs, in, out, xfade, db. Two scored scenes in a row
 ##   with the same track up play on through the cut.
 ##
+## CHAPTER MUSIC FIRST (2026-12-25): a scene with no score turns through its
+##   OWN tunes the same way (AudioMgr.play_chapter): what its script asks for,
+##   the catalog's tracks for it ("chapters"), the themes of the people who
+##   carry it. One tune alone gets a companion of the same volume and mood, so
+##   nothing goes round and round by itself. Rules 2 to 5 above are for the
+##   Music Player's other two settings.
+##
 ## Readout: shown with the VN debug panel (Shift+F12), hidden by F4.
 ## ════════════════════════════════════════════════════════════════
 
@@ -68,6 +75,7 @@ var _int_reason := ""
 var _focal := ""
 var _scene_has_bgm := false
 var _scored := false         # this scene's cue sheet is a score
+var _own := false            # no score: the scene turns through its own tunes
 var _quiet := false          # replaying a save: compute, don't announce
 var _readout: Label = null
 var _readout_layer: CanvasLayer = null
@@ -117,8 +125,14 @@ func begin_scene(scene_id: String, scene_data: Dictionary) -> void:
 	_cue = cue if typeof(cue) == TYPE_DICTIONARY else {}
 	var was_scored := _scored
 	_scored = bool(_cue.get("score", false))
-	if was_scored and not _scored:
-		AudioMgr.end_score()
+	_own = false
+	if not _scored:
+		var own: Array = [] if bool(_cue.get("silence", false)) else _own_tunes(scene_id)
+		_own = AudioMgr.play_chapter(own)
+		if was_scored and not _own:
+			AudioMgr.end_score()
+	else:
+		AudioMgr.forget_chapter()
 	_pinned = false
 	_scene_has_bgm = _has_bgm_directive()
 	_focal = _focal_character()
@@ -133,6 +147,9 @@ func begin_scene(scene_id: String, scene_data: Dictionary) -> void:
 	# track
 	if bool(_cue.get("silence", false)):
 		_set_silence("cue sheet")
+	elif _own:
+		_track_src = AudioMgr.get_current_track()
+		_track_reason = "cue sheet" if _cue.has("track") else "the chapter's own"
 	elif _cue.has("track") and _play_track(str(_cue.track), true, "cue sheet", float(_cue.get("fade", -1.0))):
 		pass
 	elif _scene_has_bgm:
@@ -158,8 +175,12 @@ func on_node(idx: int, n: Dictionary) -> void:
 	match t:
 		"music":
 			apply(n, "music node")
+		"bgm":
+			# (the engine's own bgm node only queues, and a turning chapter keeps the queue out)
+			if _own and not _quiet:
+				AudioMgr.chapter_track(str(n.get("src", "")), 1.0 if bool(n.get("hard", false)) else AudioMgr.SCORE_XFADE)
 		"bg":
-			if not _cue.has("track") and not _scene_has_bgm:
+			if not _own and not _cue.has("track") and not _scene_has_bgm:
 				var lt := _locale_track(str(n.get("src", "")))
 				if lt != "" and _track_reason.begins_with("chapter"):
 					_play_track(lt, false, "locale · " + str(n.get("src", "")))
@@ -187,6 +208,7 @@ func on_node(idx: int, n: Dictionary) -> void:
 
 # Leaving the novel in the middle of a scored scene: the score goes with it.
 func _exit_tree() -> void:
+	AudioMgr.play_chapter([])
 	if _scored:
 		_scored = false
 		AudioMgr.end_score()
@@ -208,7 +230,7 @@ func replay(upto: int) -> void:
 			AudioMgr.play_score(_track_src, _mix_of(_track_src), 1.5)
 		elif _track_reason.begins_with("silence"):
 			AudioMgr.rest_score(1.5)
-	elif _track_src != "" and not AudioMgr.is_playing():
+	elif not _own and _track_src != "" and not AudioMgr.is_playing():
 		AudioMgr.play_bgm(_track_src)
 
 
@@ -252,6 +274,8 @@ func _play_track(track_id: String, hard: bool, why: String, fade: float = -1.0) 
 	_track_reason = why
 	if _scored:
 		return true if _quiet else AudioMgr.play_score(src, _mix_of(src), fade if fade >= 0.0 else AudioMgr.SCORE_XFADE)
+	if _own:
+		return true if _quiet else AudioMgr.chapter_track(src, fade if fade >= 0.0 else AudioMgr.SCORE_XFADE)
 	if _quiet or src == AudioMgr.get_current_track():
 		return true
 	if hard or not AudioMgr.is_playing():
@@ -259,6 +283,117 @@ func _play_track(track_id: String, hard: bool, why: String, fade: float = -1.0) 
 	else:
 		AudioMgr.enqueue_music(src)
 	return true
+
+
+# ── a chapter's own tunes ────────────────────────────────────────────
+const NOTES_PATH := "res://resources/music/liner_notes.json"
+const OWN_MIN_S := 30.0          # a sting or a signature is not a scene's music
+const OWN_THEMES := 2            # how many people bring their theme into a scene
+static var _moods: Dictionary = {}
+
+## [{src, mix}] in the order they turn. Playable ones only; [] when the scene has none.
+func _own_tunes(scene_id: String) -> Array:
+	var own: Array[String] = []
+	var add := func(to: Array[String], id: String) -> void:
+		if id != "" and not (id in to) and _turns(id):
+			to.append(id)
+	add.call(own, str(_cue.get("track", "")))
+	for n: Dictionary in _nodes:
+		match str(n.get("t", "")):
+			"bgm": add.call(own, _id_of(str(n.get("src", ""))))
+			"music": add.call(own, _id_of(str(n.get("track", ""))))
+	for id: String in _catalog_by_id:
+		var e: Dictionary = _catalog_by_id[id]
+		if scene_id in e.get("chapters", []) or str(e.get("chapter_id", "")) == scene_id:
+			add.call(own, id)
+	var themes: Array[String] = []
+	for k: String in _who_carries():
+		if themes.size() < OWN_THEMES:
+			for id: String in _catalog_by_id:
+				var e: Dictionary = _catalog_by_id[id]
+				if int(e.get("vol", -1)) == _vol and id.contains("theme") and k in e.get("chars", []) and not (id in own):
+					add.call(themes, id)
+					break
+	# the chapter's tune between the people's: tune, theme, tune, theme
+	var ids: Array[String] = own.duplicate()
+	if own.size() == 1 and themes.size() == 2:
+		ids = [own[0], themes[0], own[0], themes[1]]
+	else:
+		ids.append_array(themes)
+	if ids.size() == 1:
+		var with := _companion(ids[0], scene_id)
+		if with != "":
+			ids.append(with)
+	var out: Array = []
+	for id: String in ids:
+		var src := _src_of(id)
+		out.append({"src": src, "mix": _mix_of(src)})
+	return out
+
+
+func _turns(id: String) -> bool:
+	var m: Variant = _section("mix").get(id, {})
+	if m is Dictionary and float((m as Dictionary).get("len", OWN_MIN_S)) < OWN_MIN_S:
+		return false
+	return AudioMgr.can_play(_src_of(id))
+
+
+# a bgm node names a file, sometimes by another extension than the catalog's
+func _id_of(src: String) -> String:
+	if _catalog_by_id.has(src):
+		return src
+	var base := src.trim_prefix("res://").get_basename()
+	for id: String in _catalog_by_id:
+		if _src_of(id).get_basename() == base:
+			return id
+	return ""
+
+
+# Who carries the scene: at least three lines, most lines first.
+func _who_carries() -> Array:
+	var counts := {}
+	for n: Dictionary in _nodes:
+		if str(n.get("t", "")) in ["say", "think"] and n.get("char") is String:
+			var k := _char_key(str(n.char))
+			counts[k] = int(counts.get(k, 0)) + 1
+	var who: Array = counts.keys().filter(func(k: String) -> bool:
+		var c: Variant = _section("characters").get(k)
+		return int(counts[k]) >= 3 and not (c is Dictionary and not bool((c as Dictionary).get("leitmotif", true))))
+	who.sort_custom(func(a: String, b: String) -> bool: return int(counts[a]) > int(counts[b]))
+	return who
+
+
+# One tune alone would be the same song for the whole scene. Its companion is of
+# the same volume: from the same chapter if there is one, else of the same mood
+# (the liner notes' palette), and the nearest to it in the catalog.
+func _companion(id: String, scene_id: String) -> String:
+	if _moods.is_empty() and FileAccess.file_exists(NOTES_PATH):
+		var d: Variant = JSON.parse_string(FileAccess.get_file_as_string(NOTES_PATH))
+		if d is Dictionary:
+			for k: String in (d as Dictionary).get("tracks", {}):
+				_moods[k] = str(((d as Dictionary)["tracks"][k] as Dictionary).get("mood", {}).get("palette", ""))
+	var chapter := "_".join(scene_id.split("_").slice(0, 2)) + "_"
+	var order: Array = _catalog_by_id.keys()
+	var here: int = order.find(id)
+	var best := ""
+	var best_score := -1.0
+	for i: int in order.size():
+		var other: String = order[i]
+		var e: Dictionary = _catalog_by_id[other]
+		if other == id or int(e.get("vol", -1)) != _vol or not (e.get("chars", []) as Array).is_empty() \
+				or (e.get("chapters", []) as Array).is_empty() or not _turns(other):
+			continue
+		var s: float = 1.0 / (1.0 + absf(float(i - here)))
+		if _moods.get(other, "") == _moods.get(id, "?"):
+			s += 1.0
+		elif str(_moods.get(other, "")) in ["sodium", "neon"]:
+			continue                 # dance floors and highways keep to their own kind
+		if (e["chapters"] as Array).any(func(c: Variant) -> bool: return str(c).begins_with(chapter)):
+			s += 2.0
+		if s > best_score:
+			best_score = s
+			best = other
+	return best
 
 
 ## The track's measured numbers (direction.json "mix", keyed by catalog id).

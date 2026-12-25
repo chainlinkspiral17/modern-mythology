@@ -529,13 +529,13 @@ func _build() -> void:
 	next_btn.pressed.connect(func() -> void: AudioMgr.play_next(); _refresh())
 	ctrl_row.add_child(next_btn)
 
-	# Jukebox toggle — ON: the player rotates the whole catalog and
-	# scenes can't change the music. OFF: scene / queue music.
+	# Who picks the music (AudioMgr.music_mode): a chapter its own tunes and
+	# the jukebox the rest; the jukebox everywhere; or no jukebox at all.
 	_juke_btn = _ctrl_btn("")
 	_juke_btn.custom_minimum_size.x = 170
-	_juke_btn.tooltip_text = "ON: the player rotates every track, scenes can't interrupt.\nOFF: each scene plays its own music."
+	_juke_btn.tooltip_text = "CHAPTER MUSIC: a chapter plays its own tunes, the jukebox plays everywhere else.\nJUKEBOX: every track in turn, in the chapters too.\nSCENE MUSIC: no jukebox. Chapters and games play their own."
 	_juke_btn.pressed.connect(func() -> void:
-		AudioMgr.set_jukebox(not AudioMgr.jukebox_on)
+		AudioMgr.next_music_mode()
 		_refresh()
 	)
 	ctrl_row.add_child(_juke_btn)
@@ -907,7 +907,7 @@ func _refresh() -> void:
 	_apply_mood(cur)
 	_play_btn.text = "II" if AudioMgr.is_playing() else "▶"
 	if _juke_btn != null:
-		_juke_btn.text = "JUKEBOX · ALL TRACKS" if AudioMgr.jukebox_on else "SCENE MUSIC"
+		_juke_btn.text = {"chapters": "CHAPTER MUSIC", "all": "JUKEBOX · ALL TRACKS", "scenes": "SCENE MUSIC"}[AudioMgr.music_mode()]
 	for src in _track_buttons:
 		var d: Dictionary = _track_buttons[src]
 		var is_current: bool = (src == cur)

@@ -36,6 +36,8 @@ suite('godot · AudioMgr stems, intensity, fallbacks, Ogg temps + loops', async 
   await ogg(path.join(bgm, 'tmp_loop.temp.ogg'), 882, 1.5);
   manifest(path.join(bgm, 'tmp_loop.stems.json'), { mix: B + 'tmp_loop.temp.ogg', loop: true, loop_offset: (22050 + 0.25) / 44100 });
   await ogg(path.join(bgm, 'oggstems.temp.ogg'), 330, 2);
+  await ogg(path.join(bgm, 'stubbed.temp.ogg'), 330, 3);                   // an approved take, and the silent .mp3 from before it
+  fs.writeFileSync(path.join(bgm, 'stubbed.mp3'), Buffer.alloc(8000));
   const ostems = [['pad', 0, 110], ['bass', 0.25, 55], ['lead', 0.75, 440]];
   for (const [n, , f] of ostems) await ogg(path.join(bgm, 'oggstems.stems', n + '.ogg'), f, 2);
   manifest(path.join(bgm, 'oggstems.stems.json'), { mix: B + 'oggstems.temp.ogg', loop: true, stems: ostems.map(([n, l]) => ({ name: n, role: n, layer: l, file: B + 'oggstems.stems/' + n + '.ogg' })) });
@@ -100,5 +102,17 @@ suite('godot · AudioMgr stems, intensity, fallbacks, Ogg temps + loops', async 
     t.eq(res.score_rest, [true, false, false], 'a rest stays silent and still belongs to the score');
     t.eq(res.score_after_rest, [true, 'assets/audio/bgm/realwin.ogg']);
     t.eq(res.score_let_go, [false, false]);
+  });
+  await t.test('chapter music first: its own tunes turn, play on through a cut, hear the player out, and stop is stop', async () => {
+    const B = 'assets/audio/bgm/';
+    t.eq(res.chap_plays, [true, B + 'plain.wav']);
+    t.eq(res.chap_cut, [true, B + 'plain.wav', true], 'the same tune plays on through the cut');
+    t.eq([res.chap_next, res.chap_round], [B + 'realwin.ogg', B + 'plain.wav'], 'one after another, and round');
+    t.eq(res.chap_asked, [true, B + 'realwin.ogg', false], 'the script can ask for one of them, and only for one of them');
+    t.eq(res.chap_hand, [false, false], 'a track the player picked is not cut off by the next scene');
+    t.eq(res.chap_back, [true, B + 'plain.wav']);
+    t.eq(res.chap_mode, ['chapters', 'all', false, 'scenes', true, 'chapters']);
+    t.eq(res.chap_stop, [false, false], 'nothing comes in after stop');
+    t.eq(res.stub_len, 3, 'a silent stub never stands in front of the take');
   });
 });

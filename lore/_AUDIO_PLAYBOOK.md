@@ -769,6 +769,31 @@ one session.
   renders `section` as the group header when present. vol=99
   keeps `unlock_volume(n)` from mass-enqueueing them.
 
+### 2026-12-25 · chapter music first · each chapter turns its own tunes
+
+- **The user: "Chapter music first."** The jukebox (on by default) turned
+  through the whole catalog under every scene without a score, so volumes
+  1 to 4, SCUMM and Por Puesto never heard their own music. Now a scene
+  with no score turns its OWN list (`MusicDirector._own_tunes` →
+  `AudioMgr.play_chapter`): what its script asks for, the catalog's tracks
+  for it, the themes of up to two people with three lines or more. The
+  jukebox keeps the menus and the games. The Music Player's button turns
+  CHAPTER MUSIC → JUKEBOX · ALL TRACKS → SCENE MUSIC.
+- **"The same song forever" still holds** (2026-07-11). One tune alone
+  gets a companion of its own volume: same chapter, else same mood
+  (`mood.palette` in the liner notes). Dance floors and highways
+  (sodium, neon) only accompany their own kind.
+- **It plays as a score plays**: one loudness, under the voices, each tune
+  crossfading into the next. That needs a measured `mix` in
+  direction.json; the old volumes' files run from -25 to -5 LUFS, so
+  measure any new one. `guess: true` marks the ones over 10 MB.
+- **Never mark a track as failed because its exact file is absent.** The
+  rotation did, and every track that exists as .temp.ogg or .mp3 was
+  lost for the session. Ask `can_play`.
+- **After a score, only what was asked for during it.** The end of a
+  score used to bring in the last scene request, which was the title
+  theme from the menu.
+
 ## TEMPLATE — new lesson entry
 
 ```

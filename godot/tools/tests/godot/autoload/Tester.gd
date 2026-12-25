@@ -111,6 +111,37 @@ func _ready() -> void:
 	AudioMgr.end_score(0.2)
 	await get_tree().create_timer(0.5).timeout
 	out["score_let_go"] = [AudioMgr.is_scoring(), AudioMgr.is_playing()]
+	# 9. CHAPTER MUSIC FIRST: a chapter's own tunes turn, one after another; the same tune
+	# plays on through a scene cut; a track the player picks is heard out; stop is stop
+	const B := "assets/audio/bgm/"
+	var list := [{"src": B + "plain.wav", "mix": {"lufs": -20.0, "xfade": 0.5}}, {"src": B + "realwin.ogg", "mix": {"lufs": -20.0, "xfade": 0.5}}]
+	AudioMgr._scene_src = B + "layered.ogg"             # what the menu asked for, before the chapter
+	out["chap_plays"] = [AudioMgr.play_chapter(list, 0.2), AudioMgr.get_current_track()]
+	await get_tree().create_timer(1.5).timeout
+	out["chap_cut"] = [AudioMgr.play_chapter([list[1], list[0]], 0.2), AudioMgr.get_current_track(), AudioMgr.get_playback_position() > 1.0]
+	await get_tree().create_timer(3.0).timeout          # past the end of the first (4 s)
+	out["chap_next"] = AudioMgr.get_current_track()
+	await get_tree().create_timer(1.8).timeout          # and of the second (2 s): round to the first
+	out["chap_round"] = AudioMgr.get_current_track()
+	out["chap_asked"] = [AudioMgr.chapter_track(B + "realwin.ogg", 0.2), AudioMgr.get_current_track(), AudioMgr.chapter_track(B + "layered.ogg", 0.2)]
+	AudioMgr.play_bgm(B + "tmp_loop.ogg")               # the player's own pick, in the Music Player
+	await get_tree().create_timer(0.3).timeout
+	out["chap_hand"] = [AudioMgr.is_scoring(), AudioMgr.play_chapter(list, 0.2)]
+	AudioMgr._hand_src = ""
+	out["chap_back"] = [AudioMgr.play_chapter(list, 0.2), AudioMgr.get_current_track()]
+	out["chap_mode"] = [AudioMgr.music_mode()]
+	AudioMgr.next_music_mode()
+	out["chap_mode"].append_array([AudioMgr.music_mode(), AudioMgr.play_chapter(list, 0.2)])
+	AudioMgr.next_music_mode()
+	out["chap_mode"].append_array([AudioMgr.music_mode(), AudioMgr.play_chapter(list, 0.2)])
+	AudioMgr.next_music_mode()
+	out["chap_mode"].append(AudioMgr.music_mode())
+	AudioMgr.play_chapter(list, 0.2)
+	AudioMgr.stop_bgm()
+	await get_tree().create_timer(3.6).timeout
+	out["chap_stop"] = [AudioMgr.is_scoring(), AudioMgr.is_playing()]
+	# the silent stub beside an approved take: the take is what plays
+	out["stub_len"] = snappedf(AudioMgr._load_track(B + "stubbed.wav").get_length(), 0.1)
 	print("RESULT " + JSON.stringify(out))
 	get_tree().quit()
 

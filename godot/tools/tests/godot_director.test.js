@@ -26,14 +26,18 @@ suite('godot · VN MusicDirector', async t => {
   fs.writeFileSync(path.join(proj, 'resources', 'music_catalog.json'), JSON.stringify([
     { id: 'vol1_sharp_theme', vol: 1, src: 'assets/audio/bgm/vol1_sharp_theme.ogg', chars: ['sharp'] },
     { id: 'vol1_club_thump', vol: 1, src: 'assets/audio/bgm/vol1_club_thump.mp3' },
-    { id: 'vol1_cue', vol: 1, src: 'assets/audio/bgm/vol1_cue.ogg' }]));
+    { id: 'vol1_cue', vol: 1, src: 'assets/audio/bgm/vol1_cue.ogg' },
+    { id: 'vol2_far', vol: 2, src: 'assets/audio/bgm/vol2_far.ogg', chapters: ['vol2_ch9_a'] },
+    { id: 'vol2_bed', vol: 2, src: 'assets/audio/bgm/vol2_bed.ogg', chapters: ['vol2_ch1_a'] },
+    { id: 'vol2_ana_theme', vol: 2, src: 'assets/audio/bgm/vol2_ana_theme.ogg', chars: ['ana'] },
+    { id: 'vol2_mate', vol: 2, src: 'assets/audio/bgm/vol2_mate.ogg', chapters: ['vol2_ch1_c'] }]));
   fs.writeFileSync(path.join(proj, 'resources', 'music', 'direction.json'), JSON.stringify({
     defaults: real.defaults, lexicon: real.lexicon,
     scenes: { t_cued: { track: 'vol1_cue', intensity: 0.3, beats: [{ at: 1, intensity: 0.95 }, { at: 2, auto: true }] } },
     locales: {}, characters: {},
     locales_auto: { 'assets/backgrounds/vol1_club_dance.jpg': { 1: 'vol1_club_thump' } },
     characters_auto: { sharp: { theme: 'vol1_sharp_theme', leitmotif: true } } }));
-  for (const f of ['vol1_sharp_theme', 'vol1_club_thump', 'vol1_cue']) wav(path.join(proj, 'assets/audio/bgm', f + '.wav'));
+  for (const f of ['vol1_sharp_theme', 'vol1_club_thump', 'vol1_cue', 'vol2_far', 'vol2_bed', 'vol2_ana_theme', 'vol2_mate']) wav(path.join(proj, 'assets/audio/bgm', f + '.wav'));
   // parity: every 20th real scene — the GDScript director and tools/music_direction.py must score them identically
   const scDir = path.join(GAME, 'resources', 'scenes'), parity = [];
   const files = fs.readdirSync(scDir).filter(v => /^vol\d+$/.test(v)).flatMap(v => fs.readdirSync(path.join(scDir, v)).filter(f => f.endsWith('.json')).map(f => path.join(scDir, v, f))).sort();
@@ -87,6 +91,11 @@ print(json.dumps(out))`], { encoding: 'utf8' });
   await t.test('locale: the background picks the track (and it plays when nothing else is)', async () => {
     t.eq(r.club.track, 'assets/audio/bgm/vol1_club_thump.mp3'); t.ok(r.club.track_reason.startsWith('locale'));
     t.eq(r.club_playing, 'assets/audio/bgm/vol1_club_thump.mp3');
+  });
+  await t.test('chapter music first: the chapter\'s tune, the theme of who carries it, a companion for a tune alone', async () => {
+    t.eq(r.own, [['vol2_bed', 'vol2_ana_theme'], 'the chapter\'s own', 'vol2_bed.ogg']);
+    t.eq(r.own_alone, ['vol2_bed', 'vol2_mate'], 'the companion is from the same chapter');
+    t.eq([r.own_cut, r.own_asked], ['vol2_bed.ogg', 'vol2_mate.ogg'], 'on through the cut, and to the other when the script asks');
   });
   await t.test('music node: silence', async () => t.ok(r.silence.startsWith('silence'), r.silence));
   await t.test('smoothed intensity reaches AudioMgr', async () => t.near(r.sent, r.target_now, 0.15, 'sent vs target'));

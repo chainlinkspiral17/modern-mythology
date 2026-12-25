@@ -20,6 +20,7 @@ var _haptics:        float  = 1.0
 var _music_skin:     String = "diner_booth"
 var _music_viz:      String = "peak_meter"
 var _music_jukebox:  bool   = true
+var _music_chapters: bool   = true     # in the novels a chapter plays its own tunes, whatever the jukebox says
 var _trip_amount:    float  = 0.75   # THE TRIP · psychedelic layer strength (TripSync)
 var _trip_flow:      float  = 1.0    # THE TRIP mix · the liquid drift (the one dial that moves pixels)
 var _trip_lines:     float  = 1.0    # THE TRIP mix · aura on the lines
@@ -205,6 +206,13 @@ var music_jukebox: bool:
 	set(val):
 		_music_jukebox = val
 		settings_changed.emit("music_jukebox", val)
+		_save()
+
+var music_chapters: bool:
+	get: return _music_chapters
+	set(val):
+		_music_chapters = val
+		settings_changed.emit("music_chapters", val)
 		_save()
 
 # THE TRIP (2026-09-07): strength of the project-wide music-synced
@@ -428,6 +436,7 @@ func _load() -> void:
 	_music_skin      = str(cfg.get_value("settings",   "music_skin",     "diner_booth"))
 	_music_viz       = str(cfg.get_value("settings",   "music_viz",      "peak_meter"))
 	_music_jukebox   = bool(cfg.get_value("settings",  "music_jukebox",  true))
+	_music_chapters  = bool(cfg.get_value("settings",  "music_chapters", true))
 	_trip_amount     = clampf(float(cfg.get_value("settings", "trip_amount", 0.75)), 0.0, 1.0)
 	_trip_flow       = clampf(float(cfg.get_value("settings", "trip_flow", 1.0)), 0.0, 1.0)
 	_trip_lines      = clampf(float(cfg.get_value("settings", "trip_lines", 1.0)), 0.0, 1.0)
@@ -466,6 +475,7 @@ func _save() -> void:
 	cfg.set_value("settings", "music_skin",      _music_skin)
 	cfg.set_value("settings", "music_viz",       _music_viz)
 	cfg.set_value("settings", "music_jukebox",   _music_jukebox)
+	cfg.set_value("settings", "music_chapters",  _music_chapters)
 	cfg.set_value("settings", "trip_amount",     _trip_amount)
 	cfg.set_value("settings", "trip_flow",       _trip_flow)
 	cfg.set_value("settings", "trip_lines",      _trip_lines)

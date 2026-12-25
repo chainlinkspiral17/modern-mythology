@@ -7410,7 +7410,7 @@
   }
  },
  "mix": {
-  "_doc": "MEASURED numbers for the score (AudioMgr.play_score), keyed by catalog id. lufs: the file's integrated loudness; in / out: the seconds its loop runs between (out 0 = its end); start: where it begins the first time; xfade: the loop's own crossfade; db: this track a little up or down.",
+  "_doc": "MEASURED numbers for the score (AudioMgr.play_score), keyed by catalog id. lufs: the file's integrated loudness; in / out: the seconds its loop runs between (out 0 = its end); start: where it begins the first time; xfade: the loop's own crossfade; db: this track a little up or down; len: its length in seconds (a chapter's own rotation leaves out anything under 30); guess: true = over 10 MB, not measured: the middle of the others.",
   "vol5_pd_riverboat_sign": {
    "lufs": -20.8,
    "out": 105.0,
@@ -8380,6 +8380,1466 @@
    "lufs": -19.1,
    "out": 196.5,
    "xfade": 6
+  },
+  "vol5_alberto_theme": {
+   "lufs": -18.3,
+   "len": 17.2
+  },
+  "vol5_ambient": {
+   "lufs": -12.5,
+   "len": 179.3,
+   "out": 179.3,
+   "xfade": 5
+  },
+  "vol5_anya_theme": {
+   "lufs": -11.0,
+   "len": 20.9
+  },
+  "vol5_bbs_caller_theme": {
+   "lufs": -11.4,
+   "len": 17.5
+  },
+  "vol5_bus_kid_theme": {
+   "lufs": -18.5,
+   "len": 9.0
+  },
+  "vol5_cicadas_dusk": {
+   "lufs": -12.4,
+   "len": 170.0,
+   "out": 170.0,
+   "xfade": 5
+  },
+  "vol5_elicia_theme_solo": {
+   "lufs": -17.1,
+   "len": 39.4,
+   "out": 38.8,
+   "xfade": 3
+  },
+  "vol5_frasier_theme_solo": {
+   "lufs": -20.6,
+   "len": 21.5
+  },
+  "vol5_gauntlet_loss": {
+   "lufs": -18.2,
+   "len": 34.0,
+   "out": 33.3,
+   "xfade": 3
+  },
+  "vol5_gauntlet_win": {
+   "lufs": -16.9,
+   "len": 31.6,
+   "out": 31.0,
+   "xfade": 3
+  },
+  "vol5_john_theme": {
+   "lufs": -16.9,
+   "len": 21.5
+  },
+  "vol5_line_cook_theme": {
+   "lufs": -18.2,
+   "len": 18.1
+  },
+  "vol5_mackenzie_theme": {
+   "lufs": -22.2,
+   "len": 22.2
+  },
+  "vol5_maya_theme": {
+   "lufs": -14.9,
+   "len": 21.2
+  },
+  "vol5_noon_room_room": {
+   "lufs": -17.8,
+   "len": 37.5,
+   "out": 37.5,
+   "xfade": 3
+  },
+  "vol5_riverboat_drone": {
+   "lufs": -11.7,
+   "len": 177.7,
+   "out": 177.7,
+   "xfade": 5
+  },
+  "vol5_the_demon_theme": {
+   "lufs": -17.6,
+   "len": 22.4
+  },
+  "vol5_warehouse_drone": {
+   "lufs": -12.5,
+   "len": 174.2,
+   "out": 174.2,
+   "xfade": 5
+  },
+  "vol5_where_the_bar_used_to_be": {
+   "lufs": -19.0,
+   "len": 48.4,
+   "out": 48.4,
+   "xfade": 5
+  },
+  "vol5_birdwatcher_theme": {
+   "lufs": -14.8,
+   "len": 18.5
+  },
+  "vol5_blow_out_the_candles": {
+   "lufs": -17.4,
+   "len": 67.2,
+   "out": 67.2,
+   "xfade": 5
+  },
+  "vol5_college_friend_theme": {
+   "lufs": -15.7,
+   "len": 21.6
+  },
+  "vol5_critic_theme": {
+   "lufs": -11.9,
+   "len": 10.0
+  },
+  "vol5_drifter_theme": {
+   "lufs": -16.6,
+   "len": 11.4
+  },
+  "vol5_drunk_uncle_theme": {
+   "lufs": -19.2,
+   "len": 15.6
+  },
+  "vol5_finale_inertia_fallback": {
+   "lufs": -21.9,
+   "len": 38.3,
+   "out": 37.5,
+   "xfade": 3
+  },
+  "vol5_finale_maker_breaks": {
+   "lufs": -17.9,
+   "len": 39.2,
+   "out": 38.5,
+   "xfade": 3
+  },
+  "vol5_finale_maker_forgets": {
+   "lufs": -21.5,
+   "len": 35.3,
+   "out": 34.6,
+   "xfade": 3
+  },
+  "vol5_finale_river_takes_bank": {
+   "lufs": -18.4,
+   "len": 37.7,
+   "out": 37.0,
+   "xfade": 3
+  },
+  "vol5_finale_room_walked_out": {
+   "lufs": -20.2,
+   "len": 34.0,
+   "out": 33.2,
+   "xfade": 3
+  },
+  "vol5_finale_shift_ends": {
+   "lufs": -20.5,
+   "len": 37.7,
+   "out": 37.0,
+   "xfade": 3
+  },
+  "vol5_finale_steamboat_sails": {
+   "lufs": -19.0,
+   "len": 34.9,
+   "out": 34.3,
+   "xfade": 3
+  },
+  "vol5_sinking_feeling": {
+   "lufs": -16.9,
+   "len": 69.2,
+   "out": 69.2,
+   "xfade": 5
+  },
+  "vol5_superfan_theme": {
+   "lufs": -14.6,
+   "len": 10.9
+  },
+  "vol5_twins_theme": {
+   "lufs": -14.6,
+   "len": 23.0
+  },
+  "vol5_watch_party": {
+   "lufs": -18.1,
+   "len": 62.1,
+   "out": 62.1,
+   "xfade": 5
+  },
+  "vol5_cicada_session": {
+   "lufs": -16.6,
+   "len": 66.7,
+   "out": 66.7,
+   "xfade": 5
+  },
+  "vol5_long_quiet": {
+   "lufs": -19.1,
+   "len": 67.2,
+   "out": 67.2,
+   "xfade": 5
+  },
+  "vol5_tape_witness": {
+   "lufs": -18.2,
+   "len": 70.0,
+   "out": 70.0,
+   "xfade": 5
+  },
+  "vol5_priestess_finale_listener_breaks": {
+   "lufs": -18.1,
+   "len": 39.2,
+   "out": 38.5,
+   "xfade": 3
+  },
+  "vol5_priestess_finale_session_empty": {
+   "lufs": -21.5,
+   "len": 35.3,
+   "out": 34.6,
+   "xfade": 3
+  },
+  "vol5_priestess_finale_walked_out": {
+   "lufs": -19.0,
+   "len": 35.3,
+   "out": 34.5,
+   "xfade": 3
+  },
+  "vol5_priestess_finale_shift_ends": {
+   "lufs": -21.2,
+   "len": 36.3,
+   "out": 35.6,
+   "xfade": 3
+  },
+  "vol5_static_bloom": {
+   "lufs": -15.8,
+   "len": 64.3,
+   "out": 64.3,
+   "xfade": 5
+  },
+  "vol5_harvest_dinner": {
+   "lufs": -17.2,
+   "len": 64.6,
+   "out": 64.6,
+   "xfade": 5
+  },
+  "vol5_ice_in_the_river": {
+   "lufs": -16.7,
+   "len": 73.0,
+   "out": 73.0,
+   "xfade": 5
+  },
+  "vol5_docket": {
+   "lufs": -19.0,
+   "len": 58.1,
+   "out": 58.1,
+   "xfade": 5
+  },
+  "vol5_first_session": {
+   "lufs": -20.5,
+   "len": 62.2,
+   "out": 62.2,
+   "xfade": 5
+  },
+  "vol5_appeal": {
+   "lufs": -20.3,
+   "len": 54.5,
+   "out": 54.5,
+   "xfade": 5
+  },
+  "vol5_green_phosphor": {
+   "lufs": -16.9,
+   "len": 72.0,
+   "out": 72.0,
+   "xfade": 5
+  },
+  "vol5_long_signal": {
+   "lufs": -19.3,
+   "len": 57.9,
+   "out": 57.9,
+   "xfade": 5
+  },
+  "vol5_broadcast_night": {
+   "lufs": -20.3,
+   "len": 60.0,
+   "out": 60.0,
+   "xfade": 5
+  },
+  "vol5_diner_roomtone": {
+   "lufs": -21.4,
+   "len": 61.4,
+   "out": 61.0,
+   "xfade": 5
+  },
+  "vol5_domestic_roomtone": {
+   "lufs": -21.1,
+   "len": 65.5,
+   "out": 65.0,
+   "xfade": 5
+  },
+  "vol5_store_ambient": {
+   "lufs": -22.8,
+   "len": 65.5,
+   "out": 65.0,
+   "xfade": 5
+  },
+  "vol5_cafe_ambient": {
+   "lufs": -20.8,
+   "len": 65.5,
+   "out": 65.0,
+   "xfade": 5
+  },
+  "vol5_venue_ambient": {
+   "lufs": -19.9,
+   "len": 70.1,
+   "out": 69.5,
+   "xfade": 5
+  },
+  "vol5_cathedral_drone": {
+   "lufs": -17.8,
+   "len": 70.1,
+   "out": 69.6,
+   "xfade": 5
+  },
+  "vol8_pd_small_wood": {
+   "lufs": -16.3,
+   "len": 164.4,
+   "out": 164.4,
+   "xfade": 5
+  },
+  "vol8_pd_the_coil": {
+   "lufs": -17.3,
+   "len": 106.7,
+   "start": 2.4,
+   "out": 105.3,
+   "xfade": 5
+  },
+  "vol8_pd_carried_up": {
+   "lufs": -12.8,
+   "len": 156.5,
+   "out": 156.5,
+   "xfade": 5
+  },
+  "vol8_pd_sharp": {
+   "lufs": -8.1,
+   "len": 251.2,
+   "out": 250.8,
+   "xfade": 5
+  },
+  "vol8_pd_thirty_one_keys": {
+   "lufs": -15.7,
+   "len": 177.8,
+   "start": 2.6,
+   "out": 177.3,
+   "xfade": 5
+  },
+  "vol8_pd_crab_claw_chaos": {
+   "lufs": -23.2,
+   "len": 47.6,
+   "out": 47.6,
+   "xfade": 5
+  },
+  "vol8_pd_no_such_key": {
+   "lufs": -12.4,
+   "len": 151.9,
+   "out": 151.9,
+   "xfade": 5
+  },
+  "vol8_pd_ariaster": {
+   "lufs": -18.6,
+   "len": 236.4,
+   "out": 236.4,
+   "xfade": 5
+  },
+  "vol8_pd_whistle_at_six": {
+   "lufs": -12.5,
+   "len": 137.4,
+   "out": 137.4,
+   "xfade": 5
+  },
+  "vol8_pd_through_the_wall": {
+   "lufs": -7.8,
+   "len": 267.0,
+   "out": 267.0,
+   "xfade": 5
+  },
+  "vol8_pd_first_snow": {
+   "lufs": -12.0,
+   "len": 268.9,
+   "out": 268.8,
+   "xfade": 5
+  },
+  "vol8_pd_the_pour": {
+   "lufs": -36.8,
+   "len": 285.1,
+   "out": 282.8,
+   "xfade": 5
+  },
+  "vol8_pd_her_actual_face": {
+   "lufs": -10.8,
+   "len": 133.4,
+   "out": 132.6,
+   "xfade": 5
+  },
+  "vol8_pd_the_count": {
+   "lufs": -13.7,
+   "len": 171.9,
+   "out": 171.9,
+   "xfade": 5
+  },
+  "vol8_pd_one_tree": {
+   "lufs": -14.2,
+   "len": 126.3,
+   "start": 1.4,
+   "out": 125.5,
+   "xfade": 5
+  },
+  "vol8_pd_freon": {
+   "lufs": -10.2,
+   "len": 303.9,
+   "out": 303.3,
+   "xfade": 5
+  },
+  "vol8_pd_ten_past_one": {
+   "lufs": -11.6,
+   "len": 157.7,
+   "out": 157.7,
+   "xfade": 5
+  },
+  "vol8_pd_alvarado": {
+   "lufs": -16.5,
+   "len": 139.0,
+   "out": 138.2,
+   "xfade": 5
+  },
+  "vol8_pd_fourteen_months": {
+   "lufs": -16.1,
+   "len": 342.4,
+   "out": 342.3,
+   "xfade": 5
+  },
+  "vol8_pd_place_at_the_table": {
+   "lufs": -7.8,
+   "len": 238.2,
+   "out": 236.5,
+   "xfade": 5
+  },
+  "vol8_pd_index_everything": {
+   "lufs": -11.0,
+   "len": 370.9,
+   "out": 370.9,
+   "xfade": 5
+  },
+  "vol8_pd_the_schism": {
+   "lufs": -10.4,
+   "len": 185.6,
+   "out": 185.6,
+   "xfade": 5
+  },
+  "vol8_pd_index_of_lives": {
+   "lufs": -15.0,
+   "len": 224.4,
+   "out": 224.4,
+   "xfade": 5
+  },
+  "vol8_pd_one_point": {
+   "lufs": -7.0,
+   "len": 112.8,
+   "out": 112.8,
+   "xfade": 5
+  },
+  "vol8_pd_dreamer_kneels": {
+   "lufs": -11.8,
+   "len": 352.5,
+   "out": 352.5,
+   "xfade": 5
+  },
+  "vol8_pd_the_letter": {
+   "lufs": -11.0,
+   "len": 152.3,
+   "out": 152.0,
+   "xfade": 5
+  },
+  "vol8_pd_goodbyes": {
+   "lufs": -19.4,
+   "len": 169.5,
+   "out": 167.5,
+   "xfade": 5
+  },
+  "vol8_pd_mind_the_gulls": {
+   "lufs": -14.4,
+   "len": 292.2,
+   "out": 292.2,
+   "xfade": 5
+  },
+  "vol8_pd_aria_theme": {
+   "lufs": -23.7,
+   "len": 32.8,
+   "out": 32.8,
+   "xfade": 3
+  },
+  "vol8_pd_dickens_theme": {
+   "lufs": -24.3,
+   "len": 32.8,
+   "out": 32.8,
+   "xfade": 3
+  },
+  "vol8_pd_esther_theme": {
+   "lufs": -12.6,
+   "len": 183.7,
+   "out": 183.7,
+   "xfade": 5
+  },
+  "vol8_pd_delia_theme": {
+   "lufs": -21.4,
+   "len": 80.7,
+   "out": 80.7,
+   "xfade": 5
+  },
+  "vol8_pd_arthur_theme": {
+   "lufs": -23.5,
+   "len": 32.8,
+   "out": 32.8,
+   "xfade": 3
+  },
+  "vol8_pd_ray_ruth_theme": {
+   "lufs": -11.6,
+   "len": 160.6,
+   "out": 157.9,
+   "xfade": 5
+  },
+  "vol8_pd_analyst_theme": {
+   "lufs": -11.2,
+   "len": 192.0,
+   "out": 192.0,
+   "xfade": 5
+  },
+  "vol8_pd_collector_theme": {
+   "lufs": -7.6,
+   "len": 70.2,
+   "out": 70.2,
+   "xfade": 5
+  },
+  "vol8_pd_dreamer_theme": {
+   "lufs": -23.3,
+   "len": 32.8,
+   "out": 32.8,
+   "xfade": 3
+  },
+  "vol8_pd_wagner_theme": {
+   "lufs": -13.5,
+   "len": 35.7,
+   "out": 35.7,
+   "xfade": 3
+  },
+  "vol8_pd_ilse_theme": {
+   "lufs": -18.8,
+   "len": 150.7,
+   "start": 1.7,
+   "out": 149.4,
+   "xfade": 5
+  },
+  "vol9_pd_the_van": {
+   "lufs": -11.8,
+   "len": 159.9,
+   "out": 159.9,
+   "xfade": 5
+  },
+  "vol9_pd_night_fares": {
+   "lufs": -18.2,
+   "len": 246.9,
+   "out": 246.8,
+   "xfade": 5
+  },
+  "vol9_pd_cart_with_one_wheel": {
+   "lufs": -7.1,
+   "len": 185.6,
+   "out": 185.6,
+   "xfade": 5
+  },
+  "vol9_pd_twenty_third_hook": {
+   "lufs": -16.4,
+   "len": 212.9,
+   "start": 2.1,
+   "out": 212.7,
+   "xfade": 5
+  },
+  "vol9_pd_ribbon": {
+   "lufs": -19.0,
+   "len": 80.6,
+   "start": 1.2,
+   "out": 80.6,
+   "xfade": 5
+  },
+  "vol9_pd_terminal_cielo": {
+   "lufs": -10.9,
+   "len": 200.1,
+   "out": 198.2,
+   "xfade": 5
+  },
+  "vol9_pd_hand_in_the_dust": {
+   "lufs": -12.3,
+   "len": 167.0,
+   "out": 167.0,
+   "xfade": 5
+  },
+  "vol9_pd_one_face": {
+   "lufs": -14.6,
+   "len": 199.0,
+   "out": 196.0,
+   "xfade": 5
+  },
+  "vol9_pd_first_parade": {
+   "lufs": -15.0,
+   "len": 351.4,
+   "out": 351.4,
+   "xfade": 5
+  },
+  "vol9_pd_the_window": {
+   "lufs": -11.9,
+   "len": 178.8,
+   "out": 178.0,
+   "xfade": 5
+  },
+  "vol9_pd_low_nest": {
+   "lufs": -13.2,
+   "len": 207.7,
+   "out": 207.7,
+   "xfade": 5
+  },
+  "vol9_pd_tree_comes_down": {
+   "lufs": -18.8,
+   "len": 180.1,
+   "out": 180.1,
+   "xfade": 5
+  },
+  "vol9_pd_what_a_bird_sees": {
+   "lufs": -14.8,
+   "len": 163.8,
+   "out": 163.8,
+   "xfade": 5
+  },
+  "vol9_pd_la_costilla": {
+   "lufs": -12.9,
+   "len": 190.9,
+   "start": 2.0,
+   "out": 189.7,
+   "xfade": 5
+  },
+  "vol9_pd_cemetery_of_elevators": {
+   "lufs": -15.5,
+   "len": 256.6,
+   "out": 256.1,
+   "xfade": 5
+  },
+  "vol9_pd_leche_y_miel": {
+   "lufs": -7.2,
+   "len": 216.7,
+   "out": 216.7,
+   "xfade": 5
+  },
+  "vol9_pd_delivery_log": {
+   "lufs": -7.1,
+   "len": 243.9,
+   "out": 243.2,
+   "xfade": 5
+  },
+  "vol9_pd_three_point_four": {
+   "lufs": -8.6,
+   "len": 120.7,
+   "out": 120.7,
+   "xfade": 5
+  },
+  "vol9_pd_nesting_dolls": {
+   "lufs": -14.9,
+   "len": 245.8,
+   "out": 245.8,
+   "xfade": 5
+  },
+  "vol9_pd_the_apron": {
+   "lufs": -9.1,
+   "len": 253.2,
+   "out": 249.5,
+   "xfade": 5
+  },
+  "vol9_pd_ruta_99": {
+   "lufs": -12.7,
+   "len": 188.0,
+   "start": 1.3,
+   "out": 183.8,
+   "xfade": 5
+  },
+  "vol9_pd_bar_with_no_name": {
+   "lufs": -7.4,
+   "len": 240.3,
+   "out": 238.3,
+   "xfade": 5
+  },
+  "vol9_pd_road_through_the_green": {
+   "lufs": -13.7,
+   "len": 341.6,
+   "out": 340.9,
+   "xfade": 5
+  },
+  "vol9_pd_who_paid_for_the_road": {
+   "lufs": -7.4,
+   "len": 240.8,
+   "out": 240.3,
+   "xfade": 5
+  },
+  "vol9_pd_touch": {
+   "lufs": -10.5,
+   "len": 118.9,
+   "out": 118.9,
+   "xfade": 5
+  },
+  "vol9_pd_barrio_espejo": {
+   "lufs": -2.5,
+   "len": 249.6,
+   "out": 249.6,
+   "xfade": 5
+  },
+  "vol9_pd_two_seats": {
+   "lufs": -7.5,
+   "len": 219.6,
+   "out": 219.5,
+   "xfade": 5
+  },
+  "vol9_pd_page_one": {
+   "lufs": -16.6,
+   "len": 231.9,
+   "out": 231.9,
+   "xfade": 5
+  },
+  "vol9_pd_cerro_del_ojo": {
+   "lufs": -11.9,
+   "len": 151.1,
+   "out": 149.9,
+   "xfade": 5
+  },
+  "vol9_pd_professor_theme": {
+   "lufs": -18.9,
+   "len": 81.8,
+   "out": 81.8,
+   "xfade": 5
+  },
+  "vol9_pd_miriam_theme": {
+   "lufs": -7.5,
+   "len": 267.6,
+   "out": 266.3,
+   "xfade": 5
+  },
+  "vol9_pd_chupa_theme": {
+   "lufs": -9.3,
+   "len": 113.2,
+   "out": 113.2,
+   "xfade": 5
+  },
+  "vol9_pd_stuttgart_theme": {
+   "lufs": -12.4,
+   "len": 191.9,
+   "out": 191.9,
+   "xfade": 5
+  },
+  "vol9_pd_timtam_theme": {
+   "lufs": -12.2,
+   "len": 78.7,
+   "start": 1.0,
+   "out": 78.3,
+   "xfade": 5
+  },
+  "vol9_pd_torso_theme": {
+   "lufs": -9.7,
+   "len": 174.9,
+   "out": 174.0,
+   "xfade": 5
+  },
+  "vol9_pd_maribel_theme": {
+   "lufs": -9.2,
+   "len": 159.4,
+   "out": 159.4,
+   "xfade": 5
+  },
+  "vol9_pd_benavides_theme": {
+   "lufs": -14.5,
+   "len": 115.2,
+   "out": 115.2,
+   "xfade": 5
+  },
+  "vol9_pd_mark_theme": {
+   "lufs": -12.8,
+   "len": 174.6,
+   "out": 174.6,
+   "xfade": 5
+  },
+  "vol9_pd_colectora_theme": {
+   "lufs": -14.7,
+   "len": 77.4,
+   "out": 77.0,
+   "xfade": 5
+  },
+  "vol9_pd_lupe_theme": {
+   "lufs": -17.8,
+   "len": 115.8,
+   "out": 114.4,
+   "xfade": 5
+  },
+  "vol1_club_thump": {
+   "lufs": -16.2,
+   "len": 35.3,
+   "out": 35.3,
+   "xfade": 3
+  },
+  "vol1_diner_ambient": {
+   "lufs": -17.5,
+   "len": 57.9,
+   "out": 57.5,
+   "xfade": 5
+  },
+  "vol1_dream_drone": {
+   "lufs": -14.1,
+   "len": 131.0,
+   "out": 131.0,
+   "xfade": 5
+  },
+  "vol1_drive_night": {
+   "lufs": -15.0,
+   "len": 59.6,
+   "out": 59.2,
+   "xfade": 5
+  },
+  "vol1_faust_theme": {
+   "lufs": -19.7,
+   "len": 23.0
+  },
+  "vol1_milestone_choice": {
+   "lufs": -15.9,
+   "len": 24.0
+  },
+  "vol1_painting": {
+   "lufs": -17.0,
+   "len": 46.0,
+   "out": 46.0,
+   "xfade": 5
+  },
+  "vol1_pharmacy": {
+   "lufs": -18.6,
+   "len": 42.2,
+   "out": 42.2,
+   "xfade": 5
+  },
+  "vol1_sharp_theme": {
+   "lufs": -14.4,
+   "len": 109.7,
+   "out": 109.7,
+   "xfade": 5
+  },
+  "vol1_stranger_theme": {
+   "lufs": -19.2,
+   "len": 20.2
+  },
+  "vol1_title": {
+   "lufs": -14.1,
+   "len": 109.7,
+   "out": 109.7,
+   "xfade": 5
+  },
+  "vol2_ambient": {
+   "lufs": -14.1,
+   "len": 115.9,
+   "out": 115.9,
+   "xfade": 5
+  },
+  "vol2_briar_falls_night": {
+   "lufs": -14.1,
+   "len": 131.0,
+   "out": 131.0,
+   "xfade": 5
+  },
+  "vol2_graveyard_solo": {
+   "lufs": -14.1,
+   "len": 131.0,
+   "out": 131.0,
+   "xfade": 5
+  },
+  "vol2_milestone_seagash": {
+   "lufs": -16.3,
+   "len": 26.9
+  },
+  "vol2_rest_stop_wind": {
+   "lufs": -20.2,
+   "len": 70.1,
+   "out": 69.4,
+   "xfade": 5
+  },
+  "vol2_seagash_drone": {
+   "lufs": -18.3,
+   "len": 67.7,
+   "out": 67.2,
+   "xfade": 5
+  },
+  "vol3_ambient": {
+   "lufs": -19.9,
+   "len": 44.0,
+   "out": 44.0,
+   "xfade": 5
+  },
+  "vol3_antonio_theme": {
+   "lufs": -15.5,
+   "len": 23.2
+  },
+  "vol3_call_drop": {
+   "lufs": -19.1,
+   "len": 42.9,
+   "out": 42.9,
+   "xfade": 5
+  },
+  "vol3_milestone_choice": {
+   "lufs": -17.0,
+   "len": 28.9
+  },
+  "vol4_ambient": {
+   "lufs": -17.7,
+   "len": 50.8,
+   "out": 50.8,
+   "xfade": 5
+  },
+  "vol4_dante_theme": {
+   "lufs": -15.3,
+   "len": 17.8
+  },
+  "vol4_milestone_standoff": {
+   "lufs": -16.1,
+   "len": 26.9
+  },
+  "vol4_nicola_theme": {
+   "lufs": -15.3,
+   "len": 20.2
+  },
+  "vol4_standoff_strings": {
+   "lufs": -17.1,
+   "len": 45.0,
+   "out": 45.0,
+   "xfade": 5
+  },
+  "vol6_sam_theme": {
+   "lufs": -19.3,
+   "len": 21.5
+  },
+  "vol6_diego_theme": {
+   "lufs": -15.6,
+   "len": 17.8
+  },
+  "vol6_maya_theme": {
+   "lufs": -18.3,
+   "len": 22.2
+  },
+  "vol6_rick_theme": {
+   "lufs": -21.6,
+   "len": 21.5
+  },
+  "vol6_carl_theme": {
+   "lufs": -18.8,
+   "len": 20.9
+  },
+  "vol6_kwik_stop_interior": {
+   "lufs": -21.5,
+   "len": 41.4,
+   "out": 41.4,
+   "xfade": 5
+  },
+  "vol6_cosmic_comics_interior": {
+   "lufs": -21.1,
+   "len": 35.0,
+   "out": 35.0,
+   "xfade": 3
+  },
+  "vol6_gas_and_go_interior": {
+   "lufs": -21.7,
+   "len": 42.0,
+   "out": 42.0,
+   "xfade": 5
+  },
+  "vol6_el_rancho_interior": {
+   "lufs": -17.1,
+   "len": 41.2,
+   "out": 41.2,
+   "xfade": 5
+  },
+  "vol6_live_oak_field": {
+   "lufs": -19.0,
+   "len": 42.0,
+   "out": 42.0,
+   "xfade": 5
+  },
+  "vol6_substation_nine": {
+   "lufs": -22.9,
+   "len": 42.9,
+   "out": 42.9,
+   "xfade": 5
+  },
+  "vol6_ambient": {
+   "lufs": -18.4,
+   "len": 49.2,
+   "out": 49.0,
+   "xfade": 5
+  },
+  "vol6_corporate_hum": {
+   "lufs": -18.1,
+   "len": 32.0,
+   "out": 32.0,
+   "xfade": 3
+  },
+  "vol7_ambient": {
+   "lufs": -17.5,
+   "len": 51.1,
+   "out": 51.1,
+   "xfade": 5
+  },
+  "vol6_new_auburn_kitchen": {
+   "lufs": -17.7,
+   "len": 42.9,
+   "out": 42.9,
+   "xfade": 5
+  },
+  "vol6_two_lane": {
+   "lufs": -20.3,
+   "len": 40.6,
+   "out": 40.6,
+   "xfade": 5
+  },
+  "vol1_drive_day": {
+   "lufs": -4.7,
+   "len": 257.4,
+   "out": 257.4,
+   "xfade": 5
+  },
+  "vol2_scumm_adlib": {
+   "lufs": -19.6,
+   "len": 86.3,
+   "out": 86.3,
+   "xfade": 5
+  },
+  "vol3_radio_1945": {
+   "lufs": -12.2,
+   "len": 218.0,
+   "out": 217.8,
+   "xfade": 5
+  },
+  "vol3_arcadeum_lobby": {
+   "lufs": -7.1,
+   "len": 198.6,
+   "out": 198.5,
+   "xfade": 5
+  },
+  "vol3_signal_drone": {
+   "lufs": -13.1,
+   "len": 178.6,
+   "out": 178.6,
+   "xfade": 5
+  },
+  "vol3_projector_hum": {
+   "lufs": -7.2,
+   "len": 195.3,
+   "out": 195.3,
+   "xfade": 5
+  },
+  "vol3_texas_summer": {
+   "lufs": -9.2,
+   "len": 277.7,
+   "out": 277.7,
+   "xfade": 5
+  },
+  "vol3_club_pulse": {
+   "lufs": -12.1,
+   "len": 315.5,
+   "out": 313.2,
+   "xfade": 5
+  },
+  "vol3_hospital_hum": {
+   "lufs": -12.5,
+   "guess": true
+  },
+  "vol3_ambient_home": {
+   "lufs": -12.5,
+   "guess": true
+  },
+  "vol3_pulp_theme": {
+   "lufs": -15.6,
+   "len": 115.2,
+   "out": 111.0,
+   "xfade": 5
+  },
+  "vol3_backyard_night": {
+   "lufs": -13.6,
+   "len": 185.8,
+   "out": 185.7,
+   "xfade": 5
+  },
+  "vol3_eight_track_twang": {
+   "lufs": -25.2,
+   "len": 276.0,
+   "out": 276.0,
+   "xfade": 5
+  },
+  "vol3_neon_drift": {
+   "lufs": -8.0,
+   "len": 153.2,
+   "out": 150.6,
+   "xfade": 5
+  },
+  "vol3_coast_radio": {
+   "lufs": -11.3,
+   "len": 322.3,
+   "start": 1.0,
+   "out": 321.1,
+   "xfade": 5
+  },
+  "vol3_signal_ambient": {
+   "lufs": -12.5,
+   "guess": true
+  },
+  "vol3_suburban_hum": {
+   "lufs": -10.8,
+   "len": 137.7,
+   "out": 137.5,
+   "xfade": 5
+  },
+  "vol4_radio_static": {
+   "lufs": -6.2,
+   "len": 183.3,
+   "out": 183.3,
+   "xfade": 5
+  },
+  "vol4_photocopier_drone": {
+   "lufs": -10.8,
+   "len": 540.4,
+   "start": 1.0,
+   "out": 540.1,
+   "xfade": 5
+  },
+  "vol4_city_pulse": {
+   "lufs": -12.5,
+   "guess": true
+  },
+  "vol4_cabin_hum": {
+   "lufs": -12.9,
+   "len": 187.5,
+   "out": 187.5,
+   "xfade": 5
+  },
+  "vol4_beach_wind": {
+   "lufs": -12.5,
+   "guess": true
+  },
+  "vol4_xerox_hum": {
+   "lufs": -14.4,
+   "len": 199.0,
+   "out": 199.0,
+   "xfade": 5
+  },
+  "vol4_cc_ambient": {
+   "lufs": -12.5,
+   "guess": true
+  },
+  "vol4_glass_tower": {
+   "lufs": -14.3,
+   "len": 255.5,
+   "out": 250.5,
+   "xfade": 5
+  },
+  "vol4_machine_hum": {
+   "lufs": -14.5,
+   "len": 163.0,
+   "out": 163.0,
+   "xfade": 5
+  },
+  "vol4_chiptune_loop": {
+   "lufs": -10.4,
+   "len": 259.9,
+   "out": 259.9,
+   "xfade": 5
+  },
+  "vol4_classroom_hum": {
+   "lufs": -11.0,
+   "len": 174.1,
+   "out": 174.1,
+   "xfade": 5
+  },
+  "vol5_prelude_low_bar": {
+   "lufs": -12.5,
+   "guess": true
+  },
+  "vol5_prelude_dinner_rush": {
+   "lufs": -12.5,
+   "guess": true
+  },
+  "vol1_pd_crossroads_cards": {
+   "lufs": -14.0,
+   "len": 182.3,
+   "out": 182.3,
+   "xfade": 5
+  },
+  "vol1_pd_sitting_hour": {
+   "lufs": -19.2,
+   "len": 200.7,
+   "out": 200.7,
+   "xfade": 5
+  },
+  "vol1_pd_wear_my_ink": {
+   "lufs": -16.4,
+   "len": 206.9,
+   "out": 206.6,
+   "xfade": 5
+  },
+  "vol1_pd_drugstore": {
+   "lufs": -14.4,
+   "len": 182.0,
+   "out": 181.9,
+   "xfade": 5
+  },
+  "vol1_pd_black_lodge": {
+   "lufs": -13.7,
+   "len": 248.6,
+   "out": 248.6,
+   "xfade": 5
+  },
+  "vol1_pd_proposition": {
+   "lufs": -11.1,
+   "len": 318.8,
+   "out": 317.5,
+   "xfade": 5
+  },
+  "vol1_pd_lifelines": {
+   "lufs": -12.5,
+   "guess": true
+  },
+  "vol2_pd_frank": {
+   "lufs": -11.0,
+   "len": 170.2,
+   "out": 170.2,
+   "xfade": 5
+  },
+  "vol2_pd_drift_wood": {
+   "lufs": -14.2,
+   "len": 186.5,
+   "out": 186.5,
+   "xfade": 5
+  },
+  "vol2_pd_small_mercy": {
+   "lufs": -14.3,
+   "len": 169.1,
+   "out": 168.7,
+   "xfade": 5
+  },
+  "vol3_pd_southbound": {
+   "lufs": -15.2,
+   "len": 175.8,
+   "out": 175.7,
+   "xfade": 5
+  },
+  "vol3_pd_yellow_card": {
+   "lufs": -17.1,
+   "len": 164.6,
+   "out": 164.6,
+   "xfade": 5
+  },
+  "vol3_pd_dabney_afternoon": {
+   "lufs": -11.8,
+   "len": 373.8,
+   "out": 369.7,
+   "xfade": 5
+  },
+  "vol3_pd_caltech_night": {
+   "lufs": -11.5,
+   "len": 163.8,
+   "out": 163.8,
+   "xfade": 5
+  },
+  "vol3_pd_red_dust": {
+   "lufs": -5.9,
+   "len": 249.3,
+   "out": 246.9,
+   "xfade": 5
+  },
+  "vol3_pd_bay_seven": {
+   "lufs": -12.5,
+   "len": 179.9,
+   "out": 179.9,
+   "xfade": 5
+  },
+  "vol4_pd_drawer_pitches": {
+   "lufs": -14.6,
+   "len": 192.0,
+   "out": 192.0,
+   "xfade": 5
+  },
+  "vol4_pd_drawer_stories": {
+   "lufs": -12.5,
+   "guess": true
+  },
+  "vol4_pd_verse": {
+   "lufs": -12.4,
+   "len": 113.5,
+   "out": 113.5,
+   "xfade": 5
+  },
+  "vol4_pd_darkroom": {
+   "lufs": -12.5,
+   "guess": true
+  },
+  "vol4_pd_posts": {
+   "lufs": -15.7,
+   "len": 155.5,
+   "out": 155.5,
+   "xfade": 5
+  },
+  "vol4_pd_crackle_and_static": {
+   "lufs": -19.0,
+   "len": 324.4,
+   "start": 2.0,
+   "out": 321.0,
+   "xfade": 5
+  },
+  "vol4_pd_weep_issue_six": {
+   "lufs": -8.8,
+   "len": 541.4,
+   "out": 541.4,
+   "xfade": 5
+  },
+  "vol4_pd_casper_wall": {
+   "lufs": -13.3,
+   "len": 137.2,
+   "out": 134.9,
+   "xfade": 5
+  },
+  "vol5_pd_very_bad_idea": {
+   "lufs": -12.4,
+   "len": 164.8,
+   "out": 164.8,
+   "xfade": 5
+  },
+  "vol5_pd_in_flux": {
+   "lufs": -23.2,
+   "len": 103.1,
+   "out": 103.1,
+   "xfade": 5
+  },
+  "vol5_pd_iris": {
+   "lufs": -17.7,
+   "len": 140.2,
+   "out": 140.1,
+   "xfade": 5
+  },
+  "vol5_pd_backyard_dogs": {
+   "lufs": -12.4,
+   "len": 277.2,
+   "out": 275.9,
+   "xfade": 5
+  },
+  "vol5_pd_autumn_crop": {
+   "lufs": -9.5,
+   "len": 82.1,
+   "out": 82.1,
+   "xfade": 5
+  },
+  "vol5_pd_still_here": {
+   "lufs": -15.4,
+   "len": 143.9,
+   "out": 143.9,
+   "xfade": 5
+  },
+  "vol5_pd_writ_fer_rain": {
+   "lufs": -17.4,
+   "len": 219.4,
+   "out": 219.4,
+   "xfade": 5
+  },
+  "vol5_pd_milk_and_honey": {
+   "lufs": -12.4,
+   "len": 393.1,
+   "out": 388.3,
+   "xfade": 5
+  },
+  "vol5_pd_one_hundred_places": {
+   "lufs": -12.5,
+   "guess": true
+  },
+  "vol5_pd_sisters_wyrd": {
+   "lufs": -18.1,
+   "len": 236.4,
+   "start": 1.3,
+   "out": 236.4,
+   "xfade": 5
+  },
+  "vol1_pd_trap_afternoon": {
+   "lufs": -10.2,
+   "len": 162.2,
+   "out": 162.2,
+   "xfade": 5
+  },
+  "vol1_pd_joan_dressing": {
+   "lufs": -12.5,
+   "guess": true
+  },
+  "vol3_pd_long_goodbye": {
+   "lufs": -12.5,
+   "guess": true
+  },
+  "vol3_pd_carrier_wave": {
+   "lufs": -16.8,
+   "len": 344.0,
+   "start": 2.6,
+   "out": 340.7,
+   "xfade": 5
+  },
+  "vol3_pd_dance_band_ghosts": {
+   "lufs": -9.5,
+   "len": 96.5,
+   "out": 96.5,
+   "xfade": 5
+  },
+  "vol3_pd_lake_house": {
+   "lufs": -8.2,
+   "len": 217.8,
+   "out": 216.7,
+   "xfade": 5
+  },
+  "vol3_pd_nick_echo": {
+   "lufs": -12.5,
+   "guess": true
+  },
+  "vol3_pd_earthman_drafts": {
+   "lufs": -12.5,
+   "guess": true
+  },
+  "vol4_pd_daily_dozen": {
+   "lufs": -10.3,
+   "len": 121.3,
+   "out": 121.3,
+   "xfade": 5
+  },
+  "vol4_pd_beach_cove": {
+   "lufs": -11.7,
+   "len": 176.9,
+   "out": 176.9,
+   "xfade": 5
+  },
+  "vol4_pd_coming_days": {
+   "lufs": -12.5,
+   "guess": true
+  },
+  "vol5_pd_in_flux_hallway": {
+   "lufs": -20.6,
+   "len": 87.7,
+   "out": 87.7,
+   "xfade": 5
+  },
+  "vol5_pd_porch_lounge": {
+   "lufs": -10.9,
+   "len": 137.7,
+   "out": 137.7,
+   "xfade": 5
+  },
+  "vol1_ambient": {
+   "lufs": -14.1,
+   "len": 115.9,
+   "out": 115.9,
+   "xfade": 5
   }
  }
 }
