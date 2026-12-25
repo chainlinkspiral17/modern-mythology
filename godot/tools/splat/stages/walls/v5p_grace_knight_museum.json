@@ -1,0 +1,17 @@
+[
+ {"what": "the window", "wall": "S", "box": [-4.1, 0.83, -27.23, -2.9, 1.48, -27.17], "kind": "opening"},
+ {"what": "the window", "wall": "S", "box": [-0.3, 0.83, -27.23, 0.9, 1.48, -27.17], "kind": "opening"},
+ {"what": "the window", "wall": "S", "box": [-4.1, 0.83, -29.83, -2.9, 1.48, -29.77], "kind": "opening"},
+ {"what": "the window", "wall": "S", "box": [-0.3, 0.83, -29.83, 0.9, 1.48, -29.77], "kind": "opening"},
+ {"what": "the door", "wall": "S", "box": [-2.05, 0.0, -27.24, -1.25, 1.73, -27.16], "kind": "opening"},
+ {"what": "the window", "wall": "E", "box": [22.77, 0.83, -27.4, 22.83, 1.48, -26.2], "kind": "opening"},
+ {"what": "the window", "wall": "E", "box": [20.17, 0.83, -27.4, 20.23, 1.48, -26.2], "kind": "opening"},
+ {"what": "the door", "wall": "W", "box": [7.85, -0.32, -33.67, 8.11, 2.12, -32.73], "kind": "opening"},
+ {"what": "the door", "wall": "E", "box": [9.89, -0.32, -33.67, 10.15, 2.12, -32.73], "kind": "opening"},
+ {"what": "the photograph", "wall": "W", "box": [3.0, 1.1, -35.08, 3.04, 1.62, -34.56], "kind": "hangs", "shows": "a row of beach huts"},
+ {"what": "the photograph", "wall": "W", "box": [3.0, 1.03, -35.99, 3.04, 1.81, -35.37], "kind": "hangs", "shows": "a bowl of pears"},
+ {"what": "the photograph", "wall": "E", "box": [14.96, 1.1, -35.08, 15.0, 1.62, -34.56], "kind": "hangs", "shows": "a pier at low water"},
+ {"what": "the photograph", "wall": "E", "box": [14.96, 1.03, -35.99, 15.0, 1.81, -35.37], "kind": "hangs", "shows": "a red barn"},
+ {"what": "the photograph", "wall": "S", "box": [6.34, 1.1, -34.04, 6.86, 1.62, -34.0], "kind": "hangs", "shows": "an old locomotive"},
+ {"what": "the photograph", "wall": "S", "box": [7.09, 1.03, -34.04, 7.71, 1.81, -34.0], "kind": "hangs", "shows": "a stone arch"}
+]

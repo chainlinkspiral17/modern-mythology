@@ -1,0 +1,13 @@
+[
+ {"what": "the gallery portrait", "wall": "N", "box": [-5.78, 5.0, -37.39, -4.22, 7.05, -37.25], "kind": "hangs"},
+ {"what": "the gallery portrait", "wall": "N", "box": [-5.7, 8.8, -37.39, -4.3, 10.7, -37.25], "kind": "hangs"},
+ {"what": "the gallery portrait", "wall": "E", "box": [2.05, 1.28, -30.98, 2.19, 3.33, -29.42], "kind": "hangs"},
+ {"what": "the gallery portrait", "wall": "E", "box": [2.05, 5.0, -30.98, 2.19, 7.05, -29.42], "kind": "hangs"},
+ {"what": "the gallery portrait", "wall": "E", "box": [2.05, 8.8, -30.9, 2.19, 10.7, -29.5], "kind": "hangs"},
+ {"what": "the gallery portrait", "wall": "S", "box": [-5.78, 5.0, -23.15, -4.22, 7.05, -23.01], "kind": "hangs"},
+ {"what": "the gallery portrait", "wall": "S", "box": [-5.7, 8.8, -23.15, -4.3, 10.7, -23.01], "kind": "hangs"},
+ {"what": "the gallery portrait", "wall": "W", "box": [-12.19, 1.28, -30.98, -12.05, 3.33, -29.42], "kind": "hangs"},
+ {"what": "the gallery portrait", "wall": "W", "box": [-12.19, 5.0, -30.98, -12.05, 7.05, -29.42], "kind": "hangs"},
+ {"what": "the gallery portrait", "wall": "W", "box": [-12.19, 8.8, -30.9, -12.05, 10.7, -29.5], "kind": "hangs"},
+ {"what": "the door", "wall": "N", "box": [-5.95, 0.6, -37.42, -4.05, 3.2, -37.31], "kind": "opening"}
+]

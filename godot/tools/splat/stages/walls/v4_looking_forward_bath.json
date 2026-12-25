@@ -1,0 +1,5 @@
+[
+ {"what": "the door", "wall": "E", "box": [3.38, 0.0, -1.96, 3.61, 2.05, -1.14], "kind": "opening"},
+ {"what": "the mirror", "wall": "W", "box": [0.0, 0.82, -1.62, 0.19, 2.02, -0.38], "kind": "hangs"},
+ {"what": "the picture", "wall": "S", "box": [1.83, 1.31, -0.04, 2.27, 1.85, 0.0], "kind": "hangs", "shows": "a bowl of pears"}
+]

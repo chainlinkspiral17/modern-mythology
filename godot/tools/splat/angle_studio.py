@@ -51,15 +51,33 @@ def _art(plan):
     return _url(a if a.is_file() else GODOT / "assets/concept/meshy" / a.stem / "front.png") if plan.get("art") else None
 
 
+def _keep(f, folder):
+    """moves a file into a folder and never writes over one that is there (angle_tool.py keep)"""
+    folder.mkdir(parents=True, exist_ok=True); a, _, e = f.name.partition("."); n = 1; to = folder / f.name
+    while to.exists(): n += 1; to = folder / ("%s-%d.%s" % (a, n, e))
+    os.replace(f, to)
+
+
+def _older(plan, w):
+    """the pictures here were painted from other camera spots than the plan has now: its set was built again since. None, or the views they belong to"""
+    f = w / "views.json"
+    if not f.exists() or not any((w / "painted").glob("v[0-9][0-9][0-9].png")): return None
+    views = json.loads(f.read_text()); at = [v["at"] for v in plan["angles"]]
+    same = len(views) == len(at) and all(abs(p - q) < .002 for v, a in zip(views, at) for p, q in zip(v["pos"] + v["rot"], a))
+    return None if same and not (w / "next" / "moved.json").exists() else views
+
+
 def places(cost_each):
     out = []
     for f in sorted(PLANS.glob("*.json")):
-        plan = json.loads(f.read_text(encoding="utf-8")); w = WORK / f.stem; a = []
-        for k, v in enumerate(plan["angles"]):
-            note = w / "painted" / ("v%03d.json" % k); a.append({"k": k, "name": v["name"], "blocking": _url(w / ("v%03d.png" % k)), "ask": _url(w / "ask" / ("v%03d.png" % k)), "painted": _url(w / "painted" / ("v%03d.png" % k)), "check": json.loads(note.read_text()) if note.exists() else None})
-        old = sum(1 for x in a if x["painted"] and (w / "ask" / ("v%03d.back.png" % x["k"])).exists() and (x["check"] or {}).get("take") != 2)      # finished by the old step, which laid stretched paint over them: they can be done again for nothing
+        plan = json.loads(f.read_text(encoding="utf-8")); w = WORK / f.stem; a = []; q = w / "walls.json"; seen = json.loads(q.read_text(encoding="utf-8")) if q.exists() else {}
+        older = _older(plan, w); names = plan["angles"]
+        if older: q = w / "names.json"; old_names = json.loads(q.read_text(encoding="utf-8")) if q.exists() else []; names = [{"name": old_names[i] if i < len(old_names) else "angle %d of the earlier set" % (i + 1)} for i in range(len(older))]
+        for k, v in enumerate(names):
+            note = w / "painted" / ("v%03d.json" % k); a.append({"k": k, "name": v["name"], "blocking": _url(w / ("v%03d.png" % k)), "ask": _url(w / "ask" / ("v%03d.png" % k)), "painted": _url(w / "painted" / ("v%03d.png" % k)), "check": json.loads(note.read_text()) if note.exists() else None, **seen.get(str(k), {})})
+        old = sum(1 for x in a if x["painted"] and (w / "ask" / ("v%03d.back.png" % x["k"])).exists() and (x["check"] or {}).get("take", 1) < (3 if (x["check"] or {}).get("twice") else 2))      # finished or checked by an older step (angle_tool.py TAKE): they can be done again for nothing
         splat = SPLATS / (f.stem + ".walk.bin"); looks = [_url(x) for x in sorted(w.glob("look*.jpg"))]
-        out.append({"id": f.stem, "title": plan["title"], "order": plan.get("order", 99), "art": _art(plan), "test": plan.get("test", 4), "more": plan.get("more", ""), "angles": a, "redo": old, "splat_mb": round(splat.stat().st_size / 1e6, 1) if splat.exists() else None, "looks": looks})
+        out.append({"id": f.stem, "title": plan["title"], "order": plan.get("order", 99), "art": _art(plan), "test": plan.get("test", 4), "more": plan.get("more", ""), "angles": a, "redo": old, "older": bool(older), "earlier": [{"name": s.name, "n": len(list((s / "painted").glob("v[0-9][0-9][0-9].png")))} for s in sorted([*(w / "sets").glob("*"), *(w / "older").glob("*")], key=lambda s: s.stat().st_mtime) if not (s / "all_in_use").exists()], "aside": len(list((w / "painted" / "older_set").glob("v*.png"))) if (w / "painted" / "older_set").exists() else 0, "splat_mb": round(splat.stat().st_size / 1e6, 1) if splat.exists() else None, "looks": looks})
     out.sort(key=lambda p: p["order"]); return {"places": out, "python": bool(python()), "godot": godot(), "cost_each": cost_each, "job": job()}
 
 
@@ -102,7 +120,14 @@ def _work(what, place, req):
             tool = lambda do, *more: _run([py, str(HERE / "angle_tool.py"), do, "--out", str(w), "--plan", str(plan), "--name", place, *(["--godot", g] if g else []), *more])
             if what in ("shoot", "paint", "redo", "build") and (what == "shoot" or _stale(plan, w)):
                 if not g: raise RuntimeError("Godot was not found; set GODOT_BIN to its path and start the Studio again")
-                _say("Placing the camera at every angle. A Godot window opens for a moment."); tool("shoot")
+                waits = w / "next" / "moved.json"
+                if what == "shoot" or not waits.exists(): _say("Placing the camera at every angle. A Godot window opens for a moment."); tool("shoot")
+                if waits.exists() and what == "paint": raise RuntimeError("the set of this place was built again after you painted it, and a new angle would not fit your paintings. They are all kept. Press \"Start on the newer set\" when you want to paint it anew; until then this place stays as it is")
+            if what == "adopt":
+                if (w / "next" / "moved.json").exists() and not _stale(plan, w / "next"): tool("adopt")
+                elif not g: raise RuntimeError("Godot was not found; set GODOT_BIN to its path and start the Studio again")
+                else: _say("Placing the camera at every angle. A Godot window opens for a moment."); tool("shoot", "--adopt")
+            if what == "back": _run([py, str(HERE / "angle_tool.py"), "back", "--out", str(w), "--name", req["set"]])
             if what == "redo": _say("Making the paintings again from the painter's own pictures. This buys nothing."); tool("redo")
             if what == "paint":
                 f = w / "order.json"; turn = json.loads(f.read_text()) if f.exists() else []; req["angles"].sort(key=lambda k: turn.index(k) if k in turn else 99)      # closest things first: far angles take their paint from near ones
@@ -110,13 +135,13 @@ def _work(what, place, req):
                 for k in req["angles"]:                                  # a painting that is being done again must not lend its paint to the others meanwhile
                     for e in ("png", "json"):
                         f = w / "painted" / ("v%03d.%s" % (k, e))
-                        if f.exists(): (w / "painted" / "before").mkdir(exist_ok=True); os.replace(f, w / "painted" / "before" / f.name)
+                        if f.exists(): _keep(f, w / "painted" / "before")
                 for i, k in enumerate(req["angles"]):
                     if _stop[0]: raise RuntimeError("stopped")
                     _say("Painting %d of %d: %s" % (i + 1, len(req["angles"]), json.loads(plan.read_text())["angles"][k]["name"])); tool("paint", "--to", str(k), "--model", req["model"], "--quality", req["quality"], "--yes")
                     note = json.loads((w / "painted" / ("v%03d.json" % k)).read_text())
                     if not note["good"]:
-                        _say("Angle %d has a second %s in it." % (k + 1, " and a second ".join(note["twice"])) if note.get("twice") else "In angle %d, %d%% of the picture shows something other than the set has there. Paint from those parts would land on the wrong things." % (k + 1, round(100 * note.get("elsewhere", 0))))
+                        _say("Angle %d has a second %s in it." % (k + 1, " and a second ".join(note["twice"])) if note.get("twice") else "In angle %d something solid hangs in the open sky, where the set has nothing." % (k + 1) if note.get("hanging") else "In angle %d, %d%% of the picture shows something other than the set has there. Paint from those parts would land on the wrong things." % (k + 1, round(100 * note.get("elsewhere", 0))))
                         raise RuntimeError("angle %d strays from the set, so I stopped before buying more. Look at it: if it is right to your eye it counts, just leave it unticked and paint the others. Paint it again only if things stand in the wrong places." % (k + 1))
             if what == "build": _say("Building the splat"); tool("build"); [x.unlink() for x in w.glob("look*.jpg")]; _say("Looking at it in the game's renderer"); tool("look", "--frames", "24")
         with _lock: _job.update(running=False, ok=True)
@@ -132,7 +157,7 @@ def start(req, models, qualities):
         _stop[0] = True; p = _proc[0]
         if p: p.terminate()
         return {"job": job()}
-    if what not in ("setup", "shoot", "paint", "redo", "build"): raise ValueError("unknown step")
+    if what not in ("setup", "shoot", "paint", "redo", "build", "adopt", "back"): raise ValueError("unknown step")
     if what != "setup" and not (NAME.match(place) and (PLANS / (place + ".json")).exists()): raise ValueError("unknown place")
     if what == "paint":
         n = len(json.loads((PLANS / (place + ".json")).read_text())["angles"]); ks = sorted({int(k) for k in req.get("angles", [])})
@@ -141,6 +166,7 @@ def start(req, models, qualities):
         if req.get("ok_cost") is not True: raise ValueError("the cost was not confirmed")
         if req.get("model") not in models or req.get("quality") not in qualities: raise ValueError("unknown model or quality")
         req = {"angles": ks, "model": req["model"], "quality": req["quality"]}
+    if what == "back" and not (re.fullmatch(r"[a-z0-9-]+", str(req.get("set", ""))) and any((WORK / place / d / req["set"]).is_dir() for d in ("sets", "older"))): raise ValueError("there is no earlier set like that")
     with _lock:
         if _job["running"]: raise ValueError("one step at a time: %s is still running" % _job["what"])
         _stop[0] = False; _job.update(running=True, what=what, place=place, log=[], ok=None, started=time.time())
@@ -153,7 +179,9 @@ def take_picture(place, k, data):
     if not data[:4] in (b"\x89PNG", b"RIFF") and data[:2] != b"\xff\xd8": raise ValueError("that is not a PNG, JPEG or WebP picture")
     py = python(); w = WORK / place
     if not py or not (w / "views.json").exists(): raise ValueError("press SHOW THE ANGLES first")
-    (w / "ask").mkdir(exist_ok=True); f = w / "ask" / ("v%03d.back.png" % int(k)); f.write_bytes(data)
+    (w / "ask").mkdir(exist_ok=True); f = w / "ask" / ("v%03d.back.png" % int(k))
+    if f.exists(): _keep(f, w / "ask" / "before")
+    f.write_bytes(data)
     r = subprocess.run([py, str(HERE / "angle_tool.py"), "take", "--out", str(w), "--plan", str(PLANS / (place + ".json")), "--to", str(int(k)), "--picture", str(f)], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
     if r.returncode: raise RuntimeError(r.stdout.strip().splitlines()[-1])
     return {"ok": True, "says": r.stdout.strip().splitlines()[-1]}

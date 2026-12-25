@@ -1,0 +1,11 @@
+[
+ {"what": "the window", "wall": "W", "box": [-3.4, 0.6, -3.35, -3.36, 2.3, -1.65], "kind": "opening"},
+ {"what": "the window", "wall": "S", "box": [1.1, 0.63, -0.25, 2.9, 2.0, -0.1], "kind": "opening"},
+ {"what": "the door", "wall": "E", "box": [3.4, 0.0, -1.39, 3.53, 2.04, -0.61], "kind": "opening"},
+ {"what": "the door", "wall": "N", "box": [3.61, 0.04, -4.24, 4.47, 2.05, -4.2], "kind": "opening"},
+ {"what": "the closet door", "wall": "N", "box": [4.2, 0.0, -5.4, 4.9, 2.0, -5.35], "kind": "opening"},
+ {"what": "the window", "wall": "N", "box": [5.09, 0.6, -5.4, 6.91, 2.15, -5.25], "kind": "opening", "out": "a lawn, a small patio, a board fence, the neighbours' houses behind it, a live oak"},
+ {"what": "the clock", "wall": "W", "box": [-3.42, 1.88, -3.87, -3.37, 2.32, -3.43], "kind": "hangs"},
+ {"what": "the poster", "wall": "W", "box": [-3.4, 1.0, -1.45, -3.39, 1.8, -0.85], "kind": "hangs", "shows": "a field of sunflowers"},
+ {"what": "the poster", "wall": "E", "box": [3.39, 1.18, -2.85, 3.4, 1.98, -2.25], "kind": "hangs", "shows": "a mountain lake"}
+]

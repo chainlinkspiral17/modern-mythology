@@ -1,0 +1,11 @@
+[
+ {"what": "the door", "wall": "S", "box": [2.08, 0.0, 0.0, 3.06, 2.15, 0.11], "kind": "opening"},
+ {"what": "the window", "wall": "S", "box": [0.29, 0.81, -0.22, 1.9, 2.45, 0.14], "kind": "opening"},
+ {"what": "the window", "wall": "W", "box": [-0.14, 0.81, -1.83, 0.22, 2.45, -0.22], "kind": "opening"},
+ {"what": "the window", "wall": "E", "box": [3.6, 0.96, -1.73, 3.84, 2.35, -0.17], "kind": "opening"},
+ {"what": "the health poster", "wall": "E", "box": [3.69, 1.35, -0.26, 3.7, 1.75, -0.06], "kind": "hangs"},
+ {"what": "the clock", "wall": "N", "box": [0.35, 2.25, -3.6, 0.69, 2.59, -3.56], "kind": "hangs"},
+ {"what": "the door", "wall": "N", "box": [0.14, 0.0, -5.81, 0.96, 2.0, -5.74], "kind": "opening"},
+ {"what": "the door", "wall": "W", "box": [-3.32, -0.1, -5.9, -3.24, 2.2, -4.9], "kind": "opening"},
+ {"what": "the door", "wall": "S", "box": [8.6, -0.1, 5.34, 9.6, 2.2, 5.42], "kind": "opening"}
+]

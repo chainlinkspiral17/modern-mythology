@@ -1,0 +1,15 @@
+[
+ {"what": "the doorway", "wall": "W", "box": [-3.5, 0.0, -2.13, -3.13, 2.18, -0.87], "kind": "opening"},
+ {"what": "the door", "wall": "S", "box": [-4.92, 0.0, -0.08, -3.98, 2.08, 0.0], "kind": "opening"},
+ {"what": "the door", "wall": "N", "box": [-5.32, 0.0, -5.51, -4.53, 2.04, -5.45], "kind": "opening"},
+ {"what": "the window", "wall": "S", "box": [-9.06, 0.63, -0.25, -6.84, 2.1, -0.1], "kind": "opening", "out": "a quiet street, houses across the street, a lawn, a live oak, a street lamp, a lawn sprinkler"},
+ {"what": "the door", "wall": "W", "box": [-3.14, 1.47, -5.06, -2.53, 2.19, -5.03], "kind": "opening"},
+ {"what": "the door", "wall": "N", "box": [-0.72, 1.47, -5.06, -0.31, 2.19, -5.03], "kind": "opening"},
+ {"what": "the door", "wall": "E", "box": [2.18, 1.47, -5.06, 2.66, 2.19, -5.03], "kind": "opening"},
+ {"what": "the door", "wall": "E", "box": [2.67, 1.47, -5.06, 3.14, 2.19, -5.03], "kind": "opening"},
+ {"what": "the window", "wall": "N", "box": [-2.58, 0.97, -5.4, -0.67, 2.2, -5.25], "kind": "opening", "out": "a lawn, a small patio, a board fence, the neighbours' houses behind it, a live oak"},
+ {"what": "the calendar", "wall": "W", "box": [-3.15, 1.35, -3.5, -3.14, 1.85, -3.1], "kind": "hangs", "shows": "a covered bridge"},
+ {"what": "the window", "wall": "S", "box": [0.5, 0.75, -0.25, 2.4, 2.08, -0.1], "kind": "opening", "out": "a quiet street, houses across the street, a lawn, a live oak, a street lamp, a lawn sprinkler"},
+ {"what": "the door", "wall": "E", "box": [2.8, 0.03, -2.04, 3.2, 2.08, -1.24], "kind": "opening"},
+ {"what": "the clock", "wall": "N", "box": [-0.22, 1.88, -5.42, 0.22, 2.32, -5.37], "kind": "hangs"}
+]

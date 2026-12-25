@@ -30,6 +30,32 @@ quilt (Blender's own cloth, kept as points), a door stands open on a real hall, 
 Draft 2 targets: read the first paintings and thicken what the painter lost; Graciela's own hour in her .tscn (one candle); the
 people of the prologue stood in the painted rooms; the darkroom's red light over the paint.
 
+## Hero Studio ANGLES, draft 4 (2026-12-24, night)
+
+Andy: "It keeps repeating wall hangings too. multiple galactus posters, multiple table of
+elements." / "maybe label each wall as NESW." / "not pine trees, palm." / "again the issue of
+rendering the sign outside on another building of the space being occupied." / "I've already
+built the seven or so prologue sets from planned community".
+
+- **The set shows the project's own wall pictures** (`HeroArt_*`; they were hidden from the
+  camera with the figures), so the painter paints each one where it hangs.
+- **Every wall is N, E, S or W.** `walls.py` reads the built model into
+  `stages/walls/<plan>.json`; a plan's own `once` items with `wall` and `box` win. Each angle
+  hears which walls it sees, what hangs on those, and that the rest is out of view. The page
+  names the walls by each angle.
+- **We stand inside.** A room's words say that its own front and sign can't be seen from
+  within, and what the windows look out on. Volume 6 has no palm trees.
+- **Borrowed art goes as swatches.** A title picture of another place gives light, colours and
+  hand only: whole, it leaked its poster (Galactus) and its palms.
+- **No scraps.** Only big whole parts of finished paint go to the painter; cut-off scraps came
+  back as timber in the sky.
+- **The check** also sees something solid in the open sky, a hanging the set does not have
+  (by wall), and a lit sign out of a window. Orange street lamps no longer count as a sign.
+- **Paintings are safe when a set changes.** A changed set is photographed into `next/`. If
+  the paintings still stand right it moves in by itself; if not, they stay in use on their own
+  set, and the page offers "Start on the newer set" and "Bring back my N earlier paintings"
+  (`sets/<id>/`). Nothing is ever written over.
+
 ## Hero Studio ANGLES, draft 3 (2026-12-24, evening)
 
 Andy: "the tool for checking if it matches is failing." / "the close-up details on the

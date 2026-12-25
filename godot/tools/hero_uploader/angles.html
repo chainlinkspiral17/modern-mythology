@@ -96,6 +96,8 @@
       <button id="b-paint">2 · Paint the ticked angles</button>
       <button id="b-redo" class="secondary" style="display:none">Redo the finish (free)</button>
       <button id="b-tick" class="secondary" style="display:none"></button>
+      <button id="b-adopt" class="secondary" style="display:none">Start on the newer set</button>
+      <button id="b-back" class="secondary" style="display:none"></button>
       <button id="b-build" class="secondary">3 · Build the splat</button>
       <button id="b-stop" class="secondary" style="display:none">stop</button>
       <span class="help" id="cost"></span>
@@ -123,6 +125,7 @@ const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls)
 const place = () => st.d && (st.d.places.find(p => p.id === st.id) || st.d.places[0]);
 const ticks = p => st.ticks[p.id] || (st.ticks[p.id] = new Set(first(p)));
 function first(p) {                                   // what to paint next: angle 1 alone, then the rest of the test, then everything
+  if (p.older) return [];                             // painted on an earlier set: nothing here asks to be bought again
   if (!p.angles[0].painted) return [0];
   // a painting that strays is not ticked again by itself: only you buy it twice
   const open = p.angles.filter(a => !a.painted).map(a => a.k), test = open.filter(k => k < p.test);
@@ -144,8 +147,10 @@ function render() {
     const c = el('div', 'angle'), src = a.painted || a.ask || a.blocking; c.append(src ? picture(src, a.name) : el('div', 'none', 'press 1 to see this angle'));
     const bar = el('div', 'bar'), lab = el('label'), tick = el('input'); tick.type = 'checkbox'; tick.checked = t.has(a.k); tick.onchange = () => { tick.checked ? t.add(a.k) : t.delete(a.k); cost(); };
     lab.append(tick, document.createTextNode(` ${a.k + 1}. ${a.name}`)); const s = el('span', 'state', a.painted ? 'painted' : 'not painted');
-    if (a.check) { s.textContent = a.check.good ? 'matches' : (a.check.twice || []).length ? `a second ${a.check.twice[0]} in it` : 'strays: you decide'; s.className = 'state ' + (a.check.good ? 'good' : 'off'); s.title = `${Math.round(a.check.outlines * 100)}% of the outlines that can be judged are in place, ${Math.round((a.check.elsewhere || 0) * 100)}% of the picture shows something else, shifted ${a.check.shifted} px and put back`; }
-    bar.append(lab, s); c.append(bar);
+    if (a.check) { s.textContent = a.check.good ? 'matches' : (a.check.twice || []).length ? `a second ${a.check.twice[0]} in it` : a.check.hanging ? 'something hangs in the sky' : 'strays: you decide'; s.className = 'state ' + (a.check.good ? 'good' : 'off'); s.title = `${Math.round(a.check.outlines * 100)}% of the outlines that can be judged are in place, ${Math.round((a.check.elsewhere || 0) * 100)}% of the picture shows something else, shifted ${a.check.shifted} px and put back`; }
+    if (a.check && a.check.good && (a.check.extra || []).length) { s.textContent = `matches, but something extra hangs on wall ${[...new Set(a.check.extra.map(x => x[4]))].join(' and ')}`; s.className = 'state off'; }
+    else if (a.check && a.check.good && (a.check.signs || []).length) { s.textContent = 'matches, but look at the window: there may be a lit sign out there'; s.className = 'state off'; }
+    bar.append(lab, s); c.append(bar); if (a.walls) { const wl = el('div', 'state', `walls ${[...a.walls].join(' ')}${(a.hangs || []).length ? ` · ${a.hangs.join(', ')}` : ''}`); wl.title = 'North, east, south and west, as the set is built. The painter hears which of them this angle sees and what hangs there.'; c.append(wl); }
     c.ondragover = e => { e.preventDefault(); c.classList.add('drop'); }; c.ondragleave = () => c.classList.remove('drop');
     c.ondrop = async e => { e.preventDefault(); c.classList.remove('drop'); const f = e.dataTransfer.files[0]; if (!f) return; msg('Fitting your picture to the angle…'); try { const r = await api('POST', `/api/angles/take?place=${p.id}&k=${a.k}`, f, true); await load(); msg(r.says, 'ok'); } catch (x) { msg(x.message, 'err'); } };
     return c;
@@ -153,10 +158,14 @@ function render() {
   turn(p); $('b-setup').style.display = st.d.python ? 'none' : ''; $('b-stop').style.display = busy ? '' : 'none';
   $('b-redo').style.display = p.redo ? '' : 'none';
   const stray = p.redo ? [] : p.angles.filter(a => a.painted && a.check && !a.check.good).map(a => a.k); $('b-tick').style.display = stray.length ? '' : 'none'; $('b-tick').textContent = `Tick the ${stray.length} that stray`; $('b-tick').onclick = () => { stray.forEach(k => t.add(k)); render(); };
-  for (const b of ['b-setup', 'b-shoot', 'b-paint', 'b-redo', 'b-tick', 'b-build']) $(b).disabled = busy || (b !== 'b-setup' && !st.d.python);
+  $('b-adopt').style.display = p.older ? '' : 'none'; const last = p.older ? null : [...p.earlier].reverse().find(s => s.n); $('b-back').style.display = last ? '' : 'none';
+  if (last) { $('b-back').textContent = `Bring back my ${last.n} earlier paintings`; $('b-back').onclick = () => run('back', { set: last.name }); }
+  for (const b of ['b-setup', 'b-shoot', 'b-paint', 'b-redo', 'b-tick', 'b-build', 'b-adopt', 'b-back']) $(b).disabled = busy || (b !== 'b-setup' && !st.d.python);
   $('b-build').disabled = $('b-build').disabled || !p.angles.some(a => a.painted); cost();
   if (!st.d.python && !busy) msg('Press SET UP once. It downloads three free picture-math packages (numpy, OpenCV, SciPy) into a folder of their own.');
-  else if (p.redo && !busy) msg(`${p.redo} painting${p.redo > 1 ? 's' : ''} here had old paint laid over the painter's sharp picture. Press "Redo the finish (free)" to get the sharp ones back before you paint or build.`);
+  else if (p.older && !busy) msg(`Your ${p.angles.filter(a => a.painted).length} paintings here belong to an earlier set of this place. They are safe and stay in use: you can build from them as they are. There is a newer set too. "Start on the newer set" puts these away whole, and one button brings them back.`);
+  else if (p.aside && !busy && !p.angles.some(a => a.painted)) msg(`${p.aside} paintings of an earlier set of this place are kept in painted/older_set.`);
+  else if (p.redo && !busy) msg(`${p.redo} painting${p.redo > 1 ? 's' : ''} here ${p.redo > 1 ? 'were' : 'was'} finished and checked by an older version of this tool. Press "Redo the finish (free)" before you paint or build: it starts again from the painter's own pictures and checks them the new way.`);
   else if (!st.d.godot && !busy) msg('Godot was not found. Start the Studio with GODOT_BIN set to its path.', 'err');
 }
 function cost() { const p = place(), n = ticks(p).size, e = st.d.cost_each[$('quality').value]; $('cost').textContent = n ? `${n} picture${n > 1 ? 's' : ''}, about $${(n * e).toFixed(2)} on your OpenAI key` : 'tick at least one angle'; $('b-paint').disabled = !n || st.d.job.running || !st.d.python; }
@@ -178,7 +187,7 @@ setInterval(async () => {
   try { const j = await api('GET', '/api/angles/job'), n = was.log.length; st.d.job = j; showJob(j); if (!j.running) { st.ticks = {}; await load(); msg(j.ok ? 'Done. ' + ({ shoot: 'Now paint the first angle.', paint: 'Check it, then paint the next ones or build.', redo: 'The sharp pictures are back. Look at the ones marked in red: tick those you want painted again, or build.', build: 'Drag the picture below to move through it.', setup: 'Now show the angles.' }[j.what] || '') : (j.log[j.log.length - 1] || 'It stopped.'), j.ok ? 'ok' : 'err'); } else if (j.log.length !== n && j.what === 'paint') { const keep = st.ticks; await load(); st.ticks = keep; } } catch (e) { msg(e.message, 'err'); }
 }, 1500);
 async function run(what, more) { try { const r = await api('POST', '/api/angles/run', { what, place: place().id, ...more }); st.d.job = r.job; st.poke = true; render(); showJob(r.job); } catch (e) { msg(e.message, 'err'); } }
-$('b-setup').onclick = () => run('setup'); $('b-shoot').onclick = () => run('shoot'); $('b-build').onclick = () => run('build'); $('b-redo').onclick = () => run('redo'); $('b-stop').onclick = () => run('stop'); $('quality').onchange = cost;
+$('b-setup').onclick = () => run('setup'); $('b-shoot').onclick = () => run('shoot'); $('b-build').onclick = () => run('build'); $('b-redo').onclick = () => run('redo'); $('b-stop').onclick = () => run('stop'); $('b-adopt').onclick = () => run('adopt'); $('quality').onchange = cost;
 $('b-paint').onclick = () => { const n = ticks(place()).size, e = st.d.cost_each[$('quality').value]; $('ask-text').textContent = `This buys ${n} picture${n > 1 ? 's' : ''} from OpenAI on your key, about $${(n * e).toFixed(2)}. It stops by itself if a picture strays from the rest.`; $('ask').showModal(); };
 $('ask-no').onclick = () => $('ask').close(); $('ask-yes').onclick = () => { $('ask').close(); run('paint', { angles: [...ticks(place())], model: $('model').value, quality: $('quality').value, ok_cost: true }); };
 load();

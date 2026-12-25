@@ -1,0 +1,12 @@
+[
+ {"what": "the door", "wall": "W", "box": [-1.77, 0.0, -2.67, -1.69, 2.12, -1.73], "kind": "opening"},
+ {"what": "the window", "wall": "W", "box": [-1.85, 1.06, -3.93, -1.66, 2.15, -2.87], "kind": "opening"},
+ {"what": "the whiteboard", "wall": "N", "box": [-8.05, 0.9, -11.0, -4.55, 2.2, -10.9], "kind": "hangs"},
+ {"what": "the door", "wall": "W", "box": [1.69, 0.0, -2.67, 1.77, 2.12, -1.73], "kind": "opening"},
+ {"what": "the window", "wall": "W", "box": [1.66, 1.01, -4.83, 1.85, 2.2, -3.17], "kind": "opening"},
+ {"what": "the lab sign", "wall": "S", "box": [4.43, 2.24, -4.21, 5.68, 3.1, -4.19], "kind": "hangs"},
+ {"what": "the lab sign", "wall": "N", "box": [5.72, 2.24, -6.61, 6.97, 3.1, -6.59], "kind": "hangs"},
+ {"what": "the lab sign", "wall": "N", "box": [7.03, 2.24, -9.01, 8.27, 3.1, -8.99], "kind": "hangs"},
+ {"what": "the lab clock", "wall": "S", "box": [3.02, 2.32, -1.07, 3.38, 2.68, -1.0], "kind": "hangs"},
+ {"what": "the door", "wall": "S", "box": [-0.95, 0.0, 2.95, 0.95, 2.15, 3.0], "kind": "opening"}
+]

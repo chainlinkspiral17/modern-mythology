@@ -1,0 +1,9 @@
+[
+ {"what": "the prints drying", "wall": "N", "box": [-0.32, 1.81, -1.44, -0.08, 2.08, -1.36], "kind": "hangs"},
+ {"what": "the prints drying", "wall": "N", "box": [0.3, 1.79, -1.44, 0.8, 2.08, -1.36], "kind": "hangs"},
+ {"what": "the prints drying", "wall": "N", "box": [0.86, 1.81, -1.44, 1.1, 2.08, -1.36], "kind": "hangs"},
+ {"what": "the prints drying", "wall": "N", "box": [-1.12, 1.79, -1.44, -0.92, 2.08, -1.36], "kind": "hangs"},
+ {"what": "the prints drying", "wall": "N", "box": [0.03, 1.79, -1.44, 0.23, 2.08, -1.36], "kind": "hangs"},
+ {"what": "the door", "wall": "S", "box": [-0.56, -0.01, -0.24, 1.08, 2.03, 0.05], "kind": "opening"},
+ {"what": "the window", "wall": "E", "box": [1.13, 1.49, -1.08, 1.2, 2.18, -0.32], "kind": "opening"}
+]

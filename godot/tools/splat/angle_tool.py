@@ -27,7 +27,7 @@ angle is then told whether it is in view, and a second one is caught.
 Draft 2 targets: line a painted view up again where the painter drifted; more
 angles near what the scene looks at; soft splats at the edges of things.
 """
-import argparse, json, os, shutil, subprocess, sys
+import argparse, json, os, re, shutil, subprocess, sys
 import numpy as np, cv2
 HERE = os.path.dirname(os.path.abspath(__file__)); GODOT = os.path.dirname(os.path.dirname(HERE))
 
@@ -131,31 +131,64 @@ def where(plan, a):
 def set_id(plan):
     """changes whenever the cameras or the stand-in set change, or how they are photographed"""
     import hashlib
-    h = hashlib.sha1(('2' + json.dumps([plan['angles'], plan.get('preset')] + [plan[k] for k in ('reach', 'drop', 'light') if k in plan], sort_keys=True)).encode())
+    h = hashlib.sha1((('3' if 'preset' in plan else '2') + json.dumps([plan['angles'], plan.get('preset')] + [plan[k] for k in ('reach', 'drop', 'light') if k in plan], sort_keys=True)).encode())
     for k in ('stage', 'add'):
         if k in plan: h.update(open(os.path.join(HERE, 'stages', plan[k] + '.json'), 'rb').read())
     if 'glb' in plan or 'set' in plan: h.update(open(os.path.join(GODOT, 'tools/blender/locales', 'build_%s.py' % (plan.get('glb') or plan['set'])), 'rb').read())      # the builder, not the model: two machines build it alike but not byte for byte
     return h.hexdigest()[:12]
 
 
-def put_by(out, plan):
-    """before a changed set is photographed: every painting made on the old one, the painter's own pictures and the cameras they were painted from are
-    copied to older/<that set's id>, so the whole of it can always be laid back"""
-    f = out + '/set.json'; was = json.load(open(f)).get('set', '') if os.path.exists(f) else 'first'; to = '%s/older/%s' % (out, was or 'first'); P = out + '/painted'
-    if was == set_id(plan) or not os.path.isdir(P) or not any(x.endswith('.png') for x in os.listdir(P)): return
-    for d, ok in (('', lambda x: x[0] in 'vdg' and x.endswith('.png') or x in ('views.json', 'set.json', 'reach.txt', 'order.json')), ('painted', lambda x: True), ('ask', lambda x: x.endswith('.back.png'))):
-        for x in os.listdir(os.path.join(out, d)) if os.path.isdir(os.path.join(out, d)) else ():
-            a, b = os.path.join(out, d, x), os.path.join(to, d, x)
-            if os.path.isfile(a) and ok(x) and not os.path.exists(b): os.makedirs(os.path.dirname(b), exist_ok=True); shutil.copy2(a, b)
-    print('the paintings of the older set are kept whole in older/%s' % os.path.basename(to))
+def keep(f, folder):
+    """moves a file into a folder and never writes over one that is there"""
+    os.makedirs(folder, exist_ok=True); a, e = os.path.basename(f).split('.', 1); n = 1; to = os.path.join(folder, a + '.' + e)
+    while os.path.exists(to): n += 1; to = os.path.join(folder, '%s-%d.%s' % (a, n, e))
+    os.replace(f, to)
 
 
 def aside(out, k, where):
     """a painting that no longer counts is kept, one folder down"""
-    os.makedirs('%s/painted/%s' % (out, where), exist_ok=True)
     for e in ('png', 'json', 'fits.png'):
         f = '%s/painted/v%03d.%s' % (out, k, e)
-        if os.path.exists(f): os.replace(f, '%s/painted/%s/v%03d.%s' % (out, where, k, e))
+        if os.path.exists(f): keep(f, '%s/painted/%s' % (out, where))
+
+
+OURS = re.compile(r'^(?:[vdg]\d{3}\.png|views\.json|reach\.txt|set\.json|order\.json|walls\.json|names\.json|marks\.json|painted|ask|look.*\.jpg)(?:\.import)?$')      # what belongs to one state of a set
+
+
+def put_by(out):
+    """everything photographed and painted on the set as it is now goes into sets/<its id>, whole, so that it can come back"""
+    name = json.load(open(out + '/set.json')).get('set', 'first') if os.path.exists(out + '/set.json') else 'first'; to = '%s/sets/%s' % (out, name); n = 1
+    while os.path.exists(to): n += 1; to = '%s/sets/%s-%d' % (out, name, n)
+    os.makedirs(to)
+    for q in os.listdir(out):
+        if OURS.match(q): os.replace(out + '/' + q, to + '/' + q)
+    return to
+
+
+def adopt(out, plan):
+    """the new set (next/) takes the place of the old one. The old one is put by whole; paintings that still stand right on the new one come along as copies"""
+    old = put_by(out); moved = json.load(open(out + '/next/moved.json')); os.remove(out + '/next/moved.json'); kept = [int(k) for k, m in moved.items() if m <= MOVED]
+    for q in os.listdir(out + '/next'): os.replace(out + '/next/' + q, out + '/' + q)
+    os.rmdir(out + '/next')
+    for k in kept:
+        for d in ('painted', 'ask'):
+            for g in os.listdir(old + '/' + d) if os.path.isdir(old + '/' + d) else []:
+                if g.startswith('v%03d.' % k): os.makedirs(out + '/' + d, exist_ok=True); shutil.copy2('%s/%s/%s' % (old, d, g), '%s/%s/%s' % (out, d, g))
+    if len(kept) == len(moved): open(old + '/all_in_use', 'w').write('every painting in here also stands in the set that came after it\n')
+    print('the new set is in place. %d of %d paintings stand right on it too; all of them are kept in %s' % (len(kept), len(moved), os.path.relpath(old, out)))
+
+
+def bring_back(out, name):
+    """an earlier state of the set, with its paintings, takes its place again; what was there is put by"""
+    src = next((p for p in ('%s/%s/%s' % (out, d, os.path.basename(name)) for d in ('sets', 'older')) if os.path.isdir(p)), '')      # older/ is where a tool of Dec 24 copied them
+    if not src: sys.exit('There is no earlier set called ' + name)
+    put_by(out)
+    for q in os.listdir(src): os.replace(src + '/' + q, out + '/' + q)
+    if os.path.exists(out + '/all_in_use'): os.remove(out + '/all_in_use')
+    os.rmdir(src); print('the paintings of the earlier set are back')
+
+
+MOVED = .06      # a painting whose set has moved by more than this share of its picture would put its paint in the wrong place
 
 
 def edges(z):
@@ -187,14 +220,30 @@ def carry(out, to, views, write=True):
         if sky.any():                                       # the sky has no place, only a direction
             x, y, z = (a.astype(np.float32) for a in S.toward(P, T.pos)); far = cv2.remap(S.z, x, y, cv2.INTER_NEAREST, borderValue=0) > .98 * S.reach; bad = cv2.remap((rim | lost).astype(np.float32), x, y, cv2.INTER_LINEAR, borderValue=1); pane = cv2.remap(S.glass.astype(np.uint8), x, y, cv2.INTER_NEAREST, borderValue=0) > 0
             w = np.where(sky & (z > 0) & far & (bad < .05) & (pane == T.glass), .5, 0).astype(np.float32); c = cv2.remap(pic, x, y, cv2.INTER_CUBIC); take = w > best; col[take] = c[take]; fine[take] = ~low[take]; best = np.maximum(best, w)
-    some = best > .02; have = cv2.morphologyEx((fine & some).astype(np.uint8), cv2.MORPH_OPEN, np.ones((9, 9), np.uint8)) > 0; have &= cv2.blur(have.astype(np.float32), (61, 61)) > .35      # whole parts, not crumbs
+    some = best > .02; have = cv2.morphologyEx((fine & some).astype(np.uint8), cv2.MORPH_OPEN, np.ones((9, 9), np.uint8)) > 0; have &= cv2.blur(have.astype(np.float32), (61, 61)) > .35; have = whole(have, T.z, sky)
     if write:
         os.makedirs(out + '/ask', exist_ok=True); clay = blocking(stage, T)
-        if some.any():                                      # where only coarse paint is known, the clay takes its colour and nothing else
-            m = soft(some.astype(np.float32), 6) + 1e-3; hue = soft(col * some[..., None], 6) / m[..., None]; hue = hue - hue.mean(-1, keepdims=True); clay = np.clip(clay + np.where((some & ~have)[..., None], np.clip(hue * .5, -26, 26), 0), 0, 255)
-        ask = np.where(have[..., None], col, clay); cv2.imwrite('%s/ask/v%03d.png' % (out, to), np.clip(ask, 0, 255).astype(np.uint8)); cv2.imwrite('%s/ask/v%03d.open.png' % (out, to), np.where(have, 0, 255).astype(np.uint8))
+        if some.any():                                      # what is known only in part gives the clay its colour, fading out, and nothing else
+            m = soft(some.astype(np.float32), 12); hue = soft(col * some[..., None], 12) / (m[..., None] + 1e-3); hue = hue - hue.mean(-1, keepdims=True); clay = np.clip(clay + np.clip(hue * .5, -26, 26) * (np.clip(m * 2 - 1, 0, 1) * ~sky)[..., None], 0, 255)
+        k = np.clip(cv2.distanceTransform(cv2.copyMakeBorder(have.astype(np.uint8), 1, 1, 1, 1, cv2.BORDER_REPLICATE), cv2.DIST_L2, 5)[1:-1, 1:-1] / 48, 0, 1)[..., None] if have.any() else 0.; ask = col * k + clay * (1 - k); cv2.imwrite('%s/ask/v%03d.png' % (out, to), np.clip(ask, 0, 255).astype(np.uint8)); cv2.imwrite('%s/ask/v%03d.open.png' % (out, to), np.where(have, 0, 255).astype(np.uint8))
         print('view %d: %.0f%% carried over from %d painted angles, %.0f%% more known by its colour' % (to, 100 * have.mean(), len(done), 100 * (some & ~have).mean()))
     return have, col, some
+
+
+def whole(have, z, sky):
+    """only big, whole parts of finished paint go to the painter, and they fade out where they end.
+    DRAFT 4 (2026-12-24, Andy's first paintings made with draft 3): a scrap with a hard edge is taken for a thing of its own. Dark scraps of sky came back as a timber roof over the river
+    and as orange panels in the Whataburger's window, the strip of Sam's desk that angle 2 knew as a second corkboard, a scrap of ground as a plank. All of those were under 190 pixels wide
+    for each pixel of cut edge, so what counts here is thick: 300, and at least a tenth of the picture; sky only when nearly all of it is known. The rest only gives the clay its colour, and the reference picture shows the look."""
+    out = np.zeros_like(have); rims = cv2.dilate(edges(z).astype(np.uint8), np.ones((15, 15), np.uint8)) > 0; k = np.ones((3, 3), np.uint8)
+    for part, of in ((have & ~sky, 1.), (have & sky, float(sky.sum()))):
+        n, L, S, _ = cv2.connectedComponentsWithStats(part.astype(np.uint8), connectivity=8)
+        for i in range(1, n):
+            a = int(S[i, 4])
+            if a < (.1 * have.size if of == 1. else .85 * of): continue
+            m = L == i; cut = int((m & (cv2.erode(m.astype(np.uint8), k, borderValue=1) == 0) & ~rims).sum())
+            if a > 300 * cut: out |= m
+    return out
 
 
 STRETCH = 1.4      # a painted pixel may fill this many pixels of the next angle and still count as finished paint
@@ -273,10 +322,10 @@ def strangers(img, V, plan):
     out = []; P = V.points(); pic = np.clip(img, 0, 255).astype(np.float32)
     for t in plan.get('once', []):
         if 'glow' in t:
-            c = np.array(t['glow'][::-1], np.float32); m = (np.abs(pic - c) < 55).all(-1) & (P[..., 1] > 1.5); own = seen_of(V, t)[2].astype(np.uint8); own = cv2.dilate(own, np.ones((5, 41), np.uint8)); up = own.copy()
+            H = cv2.cvtColor(np.clip(img, 0, 255).astype(np.uint8), cv2.COLOR_BGR2HSV).astype(int); hue = int(cv2.cvtColor(np.uint8([[t['glow'][::-1]]]), cv2.COLOR_BGR2HSV)[0, 0, 0]); m = (np.abs((H[..., 0] - hue + 90) % 180 - 90) < 5) & (H[..., 1] > 140) & (H[..., 2] > 170) & (P[..., 1] > 1.5); own = seen_of(V, t)[2].astype(np.uint8); own = cv2.dilate(own, np.ones((5, 41), np.uint8)); up = own.copy()
             for q in range(10, 111, 10): up[:-q] |= own[q:]      # its own sign may stand a little above it, nowhere else
             m &= ~(up > 0); d = cv2.blur(m.astype(np.float32), (61, 61))
-            while d.max() > .055: y, x = np.unravel_index(int(d.argmax()), d.shape); out.append((t.get('name', t['what']), int(x), int(y), 90)); d[max(0, y - 160):y + 160, max(0, x - 260):x + 260] = 0
+            while d.max() > .05: y, x = np.unravel_index(int(d.argmax()), d.shape); out.append((t.get('name', t['what']), int(x), int(y), 90)); d[max(0, y - 160):y + 160, max(0, x - 260):x + 260] = 0
         if 'dir' in t:
             sky = V.z > .98 * V.reach; l = np.where(sky, soft(pic.min(-1), 9), 0); x, y, z = V.look(V.pos + np.array(t['dir'], float) * 1e4)
             for _ in range(3):
@@ -286,6 +335,17 @@ def strangers(img, V, plan):
                 if (z < 0 or np.hypot(i - x, j - y) > 130) and l[j, i] - np.median(ring) > 25: out.append((t.get('name', t['what']), int(i), int(j), 170))
                 l[max(0, j - 170):j + 170, max(0, i - 170):i + 170] = 0
     return out
+
+
+HANGS = .10      # of the picture: the timber roofs of 2026-12-24 took 14 %, a stray sign with its posts and smoke stacks up to 8 %
+
+
+def hanging(img, V):
+    """something solid painted well up in the open sky, where the set has nothing: the parts of the picture it takes. Clouds are soft; boards, beams and roofs are not"""
+    if V.reach <= 100: return np.zeros((V.h, V.w), bool)
+    d = V.points() - V.pos; high = d[..., 1] / np.maximum(np.linalg.norm(d, axis=-1), 1e-6) > .156; sky = cv2.erode((V.z > .98 * V.reach).astype(np.uint8), np.ones((41, 41), np.uint8)) > 0
+    l = np.log1p(cv2.cvtColor(np.clip(img, 0, 255).astype(np.uint8), cv2.COLOR_BGR2GRAY).astype(np.float32)); fine = np.abs(l - soft(l, 1.6)) * sky; m = cv2.blur(fine.astype(np.float32), (41, 41)) / (cv2.blur(sky.astype(np.float32), (41, 41)) + 1e-3)
+    b = cv2.morphologyEx(((m > .09) & sky & high).astype(np.uint8), cv2.MORPH_OPEN, np.ones((61, 61), np.uint8)); n, L, S, _ = cv2.connectedComponentsWithStats(b); return np.isin(L, [i for i in range(1, n) if S[i, 4] > HANGS * b.size])
 
 
 def clear_sky(img, V, x, y, r):
@@ -309,22 +369,27 @@ def fit(picture, w, h):
     H = int(round(new.shape[1] * h / w)); return cv2.resize(new, (w, h), interpolation=cv2.INTER_AREA) if abs(H - new.shape[0]) < 12 else cv2.resize(new[max(0, (new.shape[0] - H) // 2):][:H], (w, h), interpolation=cv2.INTER_AREA)
 
 
-TAKE = 2      # which way of taking a picture in made painted/: 1 laid old paint over it, 2 keeps every stroke the painter sent
+TAKE = 3      # which way of taking a picture in made painted/: 1 laid old paint over it, 2 keeps every stroke the painter sent, 3 no longer takes a street lamp for a second sign and sees what hangs in the sky
 
 
 def take(out, to, picture, views, plan={}, keep=True, write=True):
     """a finished picture comes in. Every stroke in it stays: it is only put back over the set where it drifted, and brought to the general light of the angles beside it"""
-    stage = cv2.imread('%s/v%03d.png' % (out, to)); h, w = stage.shape[:2]; new = fit(picture, w, h); z = metres('%s/d%03d.png' % (out, to)); new, off = true_up(new, stage, z); new = new.astype(np.float32); _, col, some = carry(out, to, views, write); apart = 0.
+    stage = cv2.imread('%s/v%03d.png' % (out, to)); h, w = stage.shape[:2]; new = fit(picture, w, h); z = metres('%s/d%03d.png' % (out, to)); new, off = true_up(new, stage, z); sent = new; new = new.astype(np.float32); _, col, some = carry(out, to, views, write); apart = 0.
     if keep and some.mean() > .02:
         mm = soft(some.astype(np.float32), 160)[..., None] + 1e-3; light = soft((col - new) * some[..., None], 160) / mm * np.clip(mm * 1.5, 0, 1); grey = light.mean(-1, keepdims=True); new = np.clip(new + np.clip(grey, -22, 22) + np.clip(light - grey, -7, 7), 0, 255); apart = float(np.abs(soft(new, 12) - soft(col, 12))[some].mean())
     same, lost, fits = verdict(new, stage, z); V = View(out, next(v for v in views if v['k'] == to)); odd = strangers(new, V, plan)
     for what, x, y, r in odd:                               # a moon too many is painted out; paint round a second sign is carried nowhere
         if r == 170: new = clear_sky(new, V, x, y, 90).astype(np.float32)
         else: fits[max(0, y - 140):y + 170, max(0, x - 520):x + 520] = 0
-    twice = sorted({o[0] for o in odd if o[3] != 170}); good = bool(same > FITS and lost < .30 and off < 14 and not twice)
+    roof = hanging(sent, V); fits[cv2.dilate(roof.astype(np.uint8), np.ones((61, 61), np.uint8)) > 0] = 0
+    signs = lit_signs(new, V, plan)
+    for x, y, a, b in signs: fits[max(0, y - 40):y + b + 40, max(0, x - 60):x + a + 60] = 0
+    more = extras(new, V, plan)                              # an extra poster stays in this picture, and goes into no other
+    for e in more: fits[shape_of(e, V, 41) > 0] = 0
+    twice = sorted({o[0] for o in odd if o[3] != 170}); good = bool(same > FITS and lost < .30 and off < 14 and not twice and not roof.any())
     os.makedirs(out + '/painted', exist_ok=True); cv2.imwrite('%s/painted/v%03d.png' % (out, to), np.clip(new, 0, 255).astype(np.uint8)); cv2.imwrite('%s/painted/v%03d.fits.png' % (out, to), np.clip(fits * 255, 0, 255).astype(np.uint8))
-    json.dump({'outlines': round(same, 2), 'shifted': round(off, 1), 'apart': round(apart, 1), 'elsewhere': round(lost, 2), 'twice': twice, 'good': good, 'take': TAKE}, open('%s/painted/v%03d.json' % (out, to), 'w'))
-    print('view %d: %.0f%% of the outlines are in place (%.0f%% is enough), shifted %.1f px (put back)%s: %s' % (to, 100 * same, 100 * FITS, off, ''.join(', and there is a second %s in it' % t for t in twice), 'matches' if good else 'STRAYS from the set')); return good
+    json.dump({'outlines': round(same, 2), 'shifted': round(off, 1), 'apart': round(apart, 1), 'elsewhere': round(lost, 2), 'twice': twice, 'hanging': round(float(roof.mean()), 2), 'extra': more, 'signs': signs, 'good': good, 'take': TAKE}, open('%s/painted/v%03d.json' % (out, to), 'w'))
+    print('view %d: %.0f%% of the outlines are in place (%.0f%% is enough), shifted %.1f px (put back)%s: %s' % (to, 100 * same, 100 * FITS, off, ''.join(', and there is a second %s in it' % t for t in twice) + (', and something solid hangs in the open sky' if roof.any() else '') + (', and something hangs on the %s wall that the set does not have' % ' and '.join(WALL[q] for q in sorted({o[4] for o in more})) if more else '') + (', and there may be a lit sign out of the window: look whether it is this place\'s own' if signs else ''), 'matches' if good else 'STRAYS from the set')); return good
 
 
 def redo(out, views, plan={}):
@@ -345,6 +410,8 @@ Do not keep from it: its flat colours, its plain light, its simple surfaces. A f
 - No blur, no smears, no soft focus, no melted or doubled shapes, no haze over near things, no large empty surface: where the stand-in is bare, show what the surface is made of.
 {once}No people. No lettering, except where the place plainly has a sign. {more}{far}"""
 LOOK_ART = "The LAST image is the concept art: take the whole look from it - the hand, the light, the palette, the depth of shadow, the material detail and how finished everything is."
+LOOK_ELSE = "The LAST image is a sheet of swatches cut from a finished painting of another place. Take from it only the hand, the light, the palette, the depth of shadow and how finished everything is. It shows no thing that is here."
+ELSE = re.compile(r"painting(?: given)? (?:is|shows) (?:not of|of another|of an? |another|a (?:room|garage|classroom)|the (?:outside|store from outside|museum from outside|ruin next door|classroom across)|of the (?:riverbank|kitchen downstairs|comic shop))", re.I)      # plans whose drawing is of another room
 LOOK_REF = " The images between them are the same place already finished: use the same paint, colours, materials and light, with no variation. Take from them how things look, never which things are there: they were seen from other spots."
 LOOK_ONLY = "The other image is the same place already finished, looking another way: use the same hand, paint, colours, materials, light and depth of shadow, with no variation. Take from it how things look, never which things are there."
 CARRIED = "Parts of the first image are already finished paint: keep those exactly as they are, and continue the same paint over the pale parts, so that no seam shows.\n"
@@ -370,9 +437,163 @@ def once_words(V, plan):
     """what exists once: told where it is, or that it is not in this view, so that no angle grows another one"""
     out = ''
     for t in plan.get('once', []):
+        if t.get('wall') and plan.get('reach', 50) <= 100: continue      # in a room the walls tell it (room_words)
         n, x, _ = seen_of(V, t); side = 'at the left' if x < .36 else 'at the right' if x > .64 else 'in the middle'
         out += ('- There is only one %s, and it is the one %s of the first image. Paint no second one anywhere, near or far.\n' % (t['what'], side)) if n > SEEN else ('- NOT in this view: %s. We look away from it. Do not paint it or anything like it here%s.\n' % (t['what'], t.get('not', '')))
     return 'THINGS THAT EXIST ONLY ONCE:\n' + out if out else ''
+
+
+HUNG = re.compile(r'(?i)poster|picture|photograph(?!ic)|calendar|chart|cork board|corkboard|tapestry|mirror(?! cabinet)|crucifix on|map|flag|sign|clock|timer|print|board')
+WALL = {'N': 'north', 'E': 'east', 'S': 'south', 'W': 'west'}      # north is -z, as the set builders have it
+
+
+def read_plan(path):
+    p = json.load(open(path)); p['name'] = os.path.splitext(os.path.basename(path))[0]; return p
+
+
+def hangings(plan):
+    """what hangs on the walls of a room, and its windows and doors, each on its wall (walls.py reads them from the set)"""
+    if plan.get('earlier'): return []
+    own = [t for t in plan.get('once', []) if 'box' in t and t.get('wall') in tuple('NESW')] if plan.get('reach', 50) <= 100 else []
+    if own: return [{'what': 'the ' + t['what'], 'wall': t['wall'], 'box': t['box'], 'kind': 'opening' if re.match(r'(?:small |large )?(?:window|door)\b', t['what']) else 'hangs' if HUNG.search(t['what']) else 'stands'} for t in own]      # the plan names them itself
+    f = os.path.join(HERE, 'stages', 'walls', plan.get('name', '') + '.json'); return json.load(open(f)) if os.path.exists(f) else []
+
+
+def on_wall(V, h, n=9):
+    """(how much of a hanging this angle sees, where it is from left to right)"""
+    b = np.array(h['box'], float); side = h['wall'] in 'EW'; u, v = np.meshgrid(np.linspace(.06, .94, n), np.linspace(.06, .94, n)); face = b[0] if h['wall'] == 'E' else b[3] if h['wall'] == 'W' else b[5] if h['wall'] == 'N' else b[2]
+    y = b[1] + v * (b[4] - b[1]); P = np.stack([np.full_like(u, face), y, b[2] + u * (b[5] - b[2])] if side else [b[0] + u * (b[3] - b[0]), y, np.full_like(u, face)], -1); x, yy, z = V.look(P); on = (z > .1) & (x > 0) & (x < V.w - 1) & (yy > 0) & (yy < V.h - 1); d = V.z[np.where(on, yy, 0).astype(int), np.where(on, x, 0).astype(int)]
+    ok = on & (d > z - .12 - .03 * z) & ((d < z + .3 + .05 * z) | (h['kind'] == 'opening')); return float(ok.mean()), float(x[ok].mean() / V.w) if ok.any() else .5
+
+
+def walls_seen(V):
+    """the walls that take a fair part of the picture"""
+    P = V.points()[::4, ::4]; N = V.normals(P); up = P[..., 1] > V.pos[1] - .7; far = V.z[::4, ::4] < .98 * V.reach; m = {'N': N[..., 2] > .9, 'S': N[..., 2] < -.9, 'E': N[..., 0] < -.9, 'W': N[..., 0] > .9}; return [w for w in 'NESW' if (m[w] & up & far).mean() > .05]
+
+
+def room_words(V, plan, views=(), out=''):
+    """Andy, 2026-12-24: "it keeps repeating wall hangings", "maybe label each wall as NESW". The words of a plan name everything in the room, and each angle hung all of it on whatever wall it saw. Now each hears which walls it faces and what hangs there, and that a bare wall stays bare"""
+    if plan.get('reach', 50) > 100: return ''
+    here, away, H = {}, [], hangings(plan); others = [View(out, v, (512, 288)) for v in views if v['k'] != V.k] if H else []
+    for h in H:
+        n, x = on_wall(V, h); name = h['what'] + (' of ' + h['shows'] if h.get('shows') and 'calendar' not in h['what'] else ', its picture ' + h['shows'] if h.get('shows') else '') + (' (part of it, cut by the edge of the picture)' if n < .55 and h['kind'] == 'hangs' else '')
+        if n > .08: here.setdefault(h['wall'], []).append((x, '%s %s' % (name, 'at the left' if x < .36 else 'at the right' if x > .64 else 'in the middle') + (', looking out on ' + h['out'] if h.get('out') else '')))
+        elif any(on_wall(O, h)[0] > .08 for O in others): away.append((h['what'], WALL[h['wall']]))
+    for w in walls_seen(V): here.setdefault(w, [])
+    s = '\nTHIS ONE LOOK: the words above tell of the whole room, and this picture is one look into it. Every thing they name exists once, and stands or hangs only where the first image has its shape; what has no shape there is out of this view, so leave it out.'
+    if H and here:
+        s += ' The walls are called north, east, south and west here only to tell them apart: never write that in the picture.'
+        for w in 'NESW':
+            if w in here: s += ' On the %s wall: %s.' % (WALL[w], ', '.join(t for _, t in sorted(here[w])) if here[w] else 'nothing hangs in this view')
+        gone = sorted(set(away)); s += ' Not in this view: %s.' % ', '.join('%s (%s wall)' % g for g in gone[:14]) if gone else ''
+    return s + ' Where a wall is bare in the first image it stays bare, however empty: no poster, picture, photograph, calendar, chart, map, flag, mirror or shelf that the first image does not have. No two pictures on the walls are alike, and none shows this place itself unless it says so here.' + INSIDE
+
+
+def outline(V, h, grow=0):
+    """where a hanging stands in this picture"""
+    b = np.array(h['box'], float); C = np.array([[x, y, z] for x in (b[0], b[3]) for y in (b[1], b[4]) for z in (b[2], b[5])]); x, y, z = V.look(C); m = np.zeros((V.h, V.w), np.uint8)
+    if (z > .1).all(): cv2.fillConvexPoly(m, cv2.convexHull(np.stack([x, y], -1).astype(np.int32)), 1)
+    return cv2.dilate(m, np.ones((grow, grow), np.uint8)) if grow and m.any() else m
+
+
+def wall_of(V):
+    """the plain walls of the set above the furniture, and which way each point faces"""
+    P = V.points(); N = V.normals(P); return (np.abs(N[..., 1]) < .12) & (np.maximum(np.abs(N[..., 0]), np.abs(N[..., 2])) > .985) & (P[..., 1] > V.pos[1] - .75) & ~V.glass & (V.z < .98 * V.reach) & ~(cv2.dilate(edges(V.z).astype(np.uint8), np.ones((13, 13), np.uint8)) > 0), N
+
+
+def plaster(pic, V, m, own=None):
+    """the wall carried on over the places in m: its light from all round, its grain from a clear piece of the same wall"""
+    wall, N = wall_of(V); m = m > 0; clear = wall & ~(cv2.dilate(m.astype(np.uint8), np.ones((21, 21), np.uint8)) > 0) & (own == 0 if own is not None else True); pic = pic.astype(np.float32); n, L = cv2.connectedComponents(m.astype(np.uint8)); out = pic.copy(); grain = pic - soft(pic, 7)
+    for i in range(1, n):
+        q = L == i; c = np.median(N[q & wall], 0) if (q & wall).any() else None
+        if c is None: continue
+        src = clear & ((N @ c) > .95); lab = cv2.cvtColor(np.clip(pic, 0, 255).astype(np.uint8), cv2.COLOR_BGR2LAB).astype(np.float32); fine = cv2.blur(np.abs(grain).mean(-1), (31, 31))
+        if src.any(): src &= (np.abs(lab - np.median(lab[src], 0))[..., 1:].sum(-1) < 14) & (fine < 2.2 * np.median(fine[src])); src = cv2.erode(src.astype(np.uint8), np.ones((15, 15), np.uint8)) > 0      # not the wardrobe or the curtain that was painted a little wider than the set has it
+        tiny = (V.w // 8, V.h // 8); a = cv2.resize(src.astype(np.float32), tiny, interpolation=cv2.INTER_AREA); p = cv2.resize(pic * src[..., None], tiny, interpolation=cv2.INTER_AREA); fill = np.full_like(p, 0) + (np.median(pic[src], 0) if src.any() else 0)
+        for sg in (32, 14, 6): w = soft(a, sg); k = np.clip(w * 5 - .1, 0, 1)[..., None]; fill = fill * (1 - k) + soft(p, sg) / np.maximum(w[..., None], 1e-3) * k      # worked out small: it is only light
+        fill = cv2.resize(fill, (V.w, V.h), interpolation=cv2.INTER_CUBIC)
+        if src.mean() < .002: continue
+        y, x = np.where(q); best = None
+        for dy in range(-480, 481, 60):
+            for dx in range(-960, 961, 60):
+                Y, X = y[::97] + dy, x[::97] + dx; on = (Y >= 0) & (Y < V.h) & (X >= 0) & (X < V.w); ok = float(src[np.where(on, Y, 0), np.where(on, X, 0)][on].sum()) / len(Y) - 1e-5 * (abs(dx) + abs(dy))
+                if best is None or ok > best[0]: best = (ok, dy, dx)
+        Y, X = np.clip(y + best[1], 0, V.h - 1), np.clip(x + best[2], 0, V.w - 1); g = grain[Y, X] * src[Y, X][:, None]; new = np.zeros_like(pic); new[y, x] = fill[y, x] + np.clip(g, -14, 14); k = soft(q.astype(np.float32), 2.5)[..., None] * q[..., None]; out = out * (1 - k) + new * k
+    return np.clip(out, 0, 255).astype(np.uint8)
+
+
+def shape_of(e, V, grow=0):
+    """an extra hanging as a patch of the picture"""
+    m = np.zeros((V.h, V.w), np.uint8); cv2.fillPoly(m, [np.array(e[5], np.int32)], 1); return cv2.dilate(m, np.ones((grow, grow), np.uint8)) if grow else m
+
+
+def extras(img, V, plan):
+    """what the painter hung on a wall that is bare in the set: [x, y, wide, high, wall, outline]. A poster, a chart or a shelf has fine lines all over; plaster, cracks and the light of a window do not"""
+    H = [h for h in hangings(plan) if on_wall(V, h)[0] > 0]
+    if plan.get('reach', 50) > 100 or not hangings(plan): return []
+    wall, N = wall_of(V); own = np.zeros((V.h, V.w), np.uint8)
+    for h in H: own |= outline(V, h, 61)
+    bare = cv2.morphologyEx(cv2.morphologyEx((wall & (own == 0)).astype(np.uint8), cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8)), cv2.MORPH_OPEN, np.ones((61, 61), np.uint8)) > 0
+    if bare.mean() < .01: return []
+    l = np.log1p(cv2.cvtColor(np.clip(img, 0, 255).astype(np.uint8), cv2.COLOR_BGR2GRAY).astype(np.float32)); m = cv2.blur((np.abs(l - soft(l, 1.6)) * bare).astype(np.float32), (31, 31)) / (cv2.blur(bare.astype(np.float32), (31, 31)) + 1e-3); b = ((m > 2.6 * float(np.median(m[bare]))) & (m > .012) & bare).astype(np.uint8)
+    n, L, S, _ = cv2.connectedComponentsWithStats(cv2.morphologyEx(cv2.morphologyEx(b, cv2.MORPH_CLOSE, np.ones((31, 31), np.uint8)), cv2.MORPH_OPEN, np.ones((45, 45), np.uint8))); out = []; lab = cv2.cvtColor(np.clip(img, 0, 255).astype(np.uint8), cv2.COLOR_BGR2LAB).astype(np.float32); near = cv2.dilate(own, np.ones((15, 15), np.uint8)) > 0
+    for i in range(1, n):
+        x, y, w, h, a = (int(q) for q in S[i]); q = L == i
+        if min(w, h) < 80 or a < .0032 * b.size or a < .55 * w * h or x + w >= V.w - 2 and w < 160 or (cv2.dilate(q.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0)[near].any(): continue
+        c = N[q].mean(0); g = max(h, 90); y0, y1, x0, x1 = max(0, y - g), min(V.h, y + h + g), max(0, x - g), min(V.w, x + w + g); same = bare & ((N @ c) > .9 * np.linalg.norm(c)) & (cv2.dilate(b, np.ones((25, 25), np.uint8)) == 0); a = soft(same.astype(np.float32), 90)
+        off = np.linalg.norm(lab - soft(lab * same[..., None], 90) / (a[..., None] + 1e-4), axis=-1) > 7; r = np.zeros_like(b); r[y0:y1, x0:x1] = (off & bare)[y0:y1, x0:x1]; r = cv2.morphologyEx(r, cv2.MORPH_OPEN, np.ones((9, 9), np.uint8)) | q.astype(np.uint8)      # the plain part of it too: the days under a calendar's picture
+        _, R = cv2.connectedComponents(r); r = np.isin(R, np.unique(R[q])[np.unique(R[q]) > 0]); pts = np.argwhere(r)[:, ::-1].astype(np.int32); hull = cv2.convexHull(pts)[:, 0]
+        if cv2.contourArea(hull) > 3 * w * h: hull = np.array([[x, y], [x + w, y], [x + w, y + h], [x, y + h]])
+        out.append([x, y, w, h, ('E' if c[0] < 0 else 'W') if abs(c[0]) > abs(c[2]) else 'N' if c[2] > 0 else 'S', cv2.approxPolyDP(hull.astype(np.int32), 3, True)[:, 0].tolist() if len(hull) > 4 else hull.tolist()])
+    return out
+
+
+def lit_signs(img, V, plan):
+    """lit lettering out of a window where the set has none: often the place's own sign, on a building across the road. [x, y, wide, high]"""
+    if plan.get('reach', 50) > 100: return []
+    pane = V.glass.astype(np.uint8)
+    for h in hangings(plan):
+        if h['kind'] == 'opening' and 'window' in h['what'] and on_wall(V, h)[0] > .05: pane |= outline(V, h)
+    return lettering(img, pane > 0)
+
+
+def lettering(img, pane):
+    H = cv2.cvtColor(np.clip(img, 0, 255).astype(np.uint8), cv2.COLOR_BGR2HSV).astype(int); lit = ((H[..., 2] > 200) & (H[..., 1] > 90) & (H[..., 1] < 235) & pane).astype(np.uint8); n, L, S, _ = cv2.connectedComponentsWithStats(cv2.morphologyEx(lit, cv2.MORPH_CLOSE, np.ones((5, 15), np.uint8))); out = []
+    for i in range(1, n):
+        x, y, w, h, a = (int(q) for q in S[i]); box = lit[y:y + h, x:x + w]; turns = np.abs(np.diff(box.astype(int), axis=1)).sum(1).max() if w > 1 else 0
+        if 2 < w / max(h, 1) < 12 and 9 < h < 140 and w > 40 and .2 < box.mean() < .8 and turns >= 8 and np.median(H[max(0, y - 2 * h):y + 3 * h, max(0, x - h):x + w + h, 2]) < 110 and lit[max(0, y - h // 2):y + h + h // 2, max(0, x - h // 2):x + w + h // 2].sum() < 1.25 * box.sum(): out.append([x, y, w, h])      # letters against the dark, a sign by itself, not a bright sky between branches
+    return out
+
+
+def note_walls(out, views, plan):
+    """which walls each angle of a room sees and what hangs there, for the Studio's page"""
+    f = out + '/walls.json'; src = os.path.join(HERE, 'stages', 'walls', plan.get('name', '') + '.json')
+    if plan.get('reach', 50) > 100 or (os.path.exists(f) and os.path.getmtime(f) > max(os.path.getmtime(p) for p in (out + '/views.json', src) if os.path.exists(p))): return
+    r = {}
+    for v in views:
+        V = View(out, v, (1024, 576)); H = [(h, *on_wall(V, h)) for h in hangings(plan)]; seen = {h['wall'] for h, n, _ in H if n > .08} | set(walls_seen(V)); r[v['k']] = {'walls': ''.join(w for w in 'NESW' if w in seen), 'hangs': ['%s: %s' % (h['wall'], h['what']) for h, n, _ in H if n > .08]}
+    json.dump(r, open(f, 'w'), ensure_ascii=False)
+
+
+def swatches(art, out):
+    """a drawing of another place gives its hand, its light and its colours and nothing else. Whole, it leaked: the giant on the comic shop's window came up as a poster in the bedroom of the girl who works there, and the palms of the title pictures in every window. So only its lower part is used, under any window and horizon, cut up and laid out in another order"""
+    p = cv2.imread(art); h, w = p.shape[:2]; p = p[int(h * .56):]; h = p.shape[0]; a, b = h // 3, w // 7; T = [cv2.resize(p[y * a:(y + 1) * a, x * b:(x + 1) * b], (320, 320 * a // b)) for y in range(3) for x in range(7)]; T = [T[i] for i in np.random.default_rng(7).permutation(21)[:20]]
+    f = out + '/ask/swatches.png'; os.makedirs(out + '/ask', exist_ok=True); cv2.imwrite(f, np.vstack([np.hstack([cv2.copyMakeBorder(t, 6, 6, 6, 6, cv2.BORDER_CONSTANT, value=(128, 128, 128)) for t in T[r * 5:r * 5 + 5]]) for r in range(4)])); return f
+
+
+GROWS = {('v6_', 'sam_kwik_stop'): ' No palm trees anywhere: not in a window, not on the horizon, not in a picture or a calendar. The trees of this Texas town are live oaks and crepe myrtles.'}      # Andy, 2026-12-24: palms "keep coming up"
+
+
+INSIDE = ' We stand INSIDE this place, so its own front, roof and sign can never be seen through a window: outside are only the things named here or shown by the first image, at their own hour, and where it shows nothing out there, plain ground, trees and sky. The name of the place is written nowhere, not outside, not on a picture, unless these words put it there.'      # Andy, 2026-12-24: "again the issue of rendering the sign outside on another building of the space being occupied"
+
+
+def without(pic, V, T, plan, extra=()):
+    """the finished picture an angle copies the hand from, with the hangings taken off its walls that are not in this angle's view, or not in the set at all"""
+    m = np.zeros((V.h, V.w), np.uint8)
+    for h in hangings(plan):
+        if h['kind'] == 'hangs' and on_wall(V, h)[0] > .04 and on_wall(T, h)[0] <= .08: m |= outline(V, h, 25)
+    for e in extra: m |= shape_of(e, V, 45)
+    return plaster(cv2.resize(pic, (V.w, V.h)) if pic.shape[:2] != (V.h, V.w) else pic, V, m) if m.any() else pic
 
 
 def clear_part(full, sky):
@@ -407,10 +628,10 @@ def far_words(V, plan):
 
 def reference(out, to, views, plan):
     """the finished angle that shares most with this one, cut so that it shows nothing that exists once and is not in this view"""
-    T = View(out, next(v for v in views if v['k'] == to)); away = [t for t in plan.get('once', []) if seen_of(T, t)[0] <= SEEN]; far = [t for t in marks_of(plan) if seen_of(T, t)[0] <= SEEN / 4]; P = T.points()[::8, ::8]; N = T.z[::8, ::8] < .98 * T.reach; best = None
+    T = View(out, next(v for v in views if v['k'] == to)); room = plan.get('reach', 50) <= 100; away = [t for t in plan.get('once', []) if not (room and 'box' in t) and seen_of(T, t)[0] <= SEEN]; far = [t for t in marks_of(plan) if seen_of(T, t)[0] <= SEEN / 4]; P = T.points()[::8, ::8]; N = T.z[::8, ::8] < .98 * T.reach; best = None
     for v in views:
         f = '%s/painted/v%03d.png' % (out, v['k'])
-        if v['k'] == to or not os.path.exists(f) or (os.path.exists(f[:-3] + 'json') and json.load(open(f[:-3] + 'json')).get('twice')): continue
+        if v['k'] == to or not os.path.exists(f) or (os.path.exists(f[:-3] + 'json') and (lambda n: n.get('twice') or n.get('hanging'))(json.load(open(f[:-3] + 'json')))): continue
         S = View(out, v); x, y, z = S.look(P); on = (z > .2) & (x > 0) & (y > 0) & (x < S.w - 1) & (y < S.h - 1); seen = S.z[np.where(on, y, 0).astype(int), np.where(on, x, 0).astype(int)]; share = float((on & N & (np.abs(seen - z) < .1 + .05 * z)).mean())
         full = np.zeros((S.h, S.w), np.uint8)
         for t in away + far:
@@ -420,7 +641,7 @@ def reference(out, to, views, plan):
         worth, part = clear_part(full, S.z > .98 * S.reach); score = (share + .05 + (.02 if v['k'] == 0 else 0)) * worth
         if worth > .12 and (best is None or score > best[0]): best = (score, f, part, S.w, S.h)
     if best is None: return None, bool(away)
-    pic = cv2.imread(best[1]); H, W = pic.shape[:2]; x, y, w, h = best[2]; f = '%s/ask/v%03d.ref.png' % (out, to); cv2.imwrite(f, pic[y * H // 18:(y + h) * H // 18, x * W // 32:(x + w) * W // 32]); return f, bool(away)
+    pic = without(cv2.imread(best[1]), View(out, next(v for v in views if '/v%03d.' % v['k'] in best[1])), T, plan, (json.load(open(best[1][:-3] + 'json')) if os.path.exists(best[1][:-3] + 'json') else {}).get('extra', [])); H, W = pic.shape[:2]; x, y, w, h = best[2]; f = '%s/ask/v%03d.ref.png' % (out, to); cv2.imwrite(f, pic[y * H // 18:(y + h) * H // 18, x * W // 32:(x + w) * W // 32]); return f, bool(away)
 
 
 def order(views, out):
@@ -438,30 +659,42 @@ def blocking(stage, V):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('do', choices=['shoot', 'carry', 'paint', 'take', 'redo', 'order', 'build', 'set', 'look', 'words']); ap.add_argument('--out', required=True); ap.add_argument('--to', type=int, default=0)
+    ap = argparse.ArgumentParser(); ap.add_argument('do', choices=['shoot', 'carry', 'paint', 'take', 'redo', 'order', 'build', 'set', 'look', 'words', 'adopt', 'back']); ap.add_argument('--out', required=True); ap.add_argument('--to', type=int, default=0)
     ap.add_argument('--preset'); ap.add_argument('--plan'); ap.add_argument('--godot', default=os.environ.get('GODOT', 'godot')); ap.add_argument('--size', default='2048x1152')
     ap.add_argument('--art'); ap.add_argument('--more', default=''); ap.add_argument('--frames', default='24'); ap.add_argument('--model', default='gpt-image-2.5-sunburst'); ap.add_argument('--quality', default='high'); ap.add_argument('--yes', action='store_true'); ap.add_argument('--fill', action='store_true', help='let the stage show, in the paint\'s colours, where no painted angle looked')
-    ap.add_argument('--picture'); ap.add_argument('--name'); ap.add_argument('--cell', type=float, default=.0022); ap.add_argument('--min', type=float, default=.003)
+    ap.add_argument('--adopt', action='store_true', help='shoot: take the new set even where paintings do not fit it'); ap.add_argument('--picture'); ap.add_argument('--name'); ap.add_argument('--cell', type=float, default=.0022); ap.add_argument('--min', type=float, default=.003)
     a = ap.parse_args(); a.out = os.path.abspath(a.out); os.makedirs(a.out, exist_ok=True)
     if a.do == 'shoot':
-        plan = json.load(open(a.plan)); put_by(a.out, plan); was = {k: metres('%s/d%03d.png' % (a.out, k)) for k in range(99) if os.path.exists('%s/painted/v%03d.png' % (a.out, k)) and os.path.exists('%s/d%03d.png' % (a.out, k))}; at = ';'.join(','.join('%.4f' % x for x in v['at']) for v in plan['angles'])
-        reach = float(plan.get('reach', 50)); open(a.out + '/reach.txt', 'w').write(str(reach))
-        godot(a, 'res://tools/splat/PlaceCapture.tscn', where(plan, a) + ['--out', a.out, '--paint', '0', '--size', a.size, '--at', at, '--reach', str(reach)], a.size); json.dump({'set': set_id(plan)}, open(a.out + '/set.json', 'w'))
-        for k, z in was.items():                               # a painting of a set that has moved since would put its paint in the wrong place
-            n = metres('%s/d%03d.png' % (a.out, k)) if k < len(plan['angles']) else z * 0; n = cv2.resize(n, z.shape[::-1], interpolation=cv2.INTER_NEAREST); moved = float(((np.abs(n - z) > .05 + .03 * z) & (np.minimum(n, z) < 40)).mean())
-            if moved > .06: aside(a.out, k, 'older_set'); print('angle %d was painted on an older set, %.0f%% of it has moved: kept in painted/older_set, paint it again' % (k + 1, 100 * moved))
-        shot = json.load(open(a.out + '/views.json')); json.dump(order(shot, a.out), open(a.out + '/order.json', 'w')); print(len(shot), 'angles shot'); return
+        plan = read_plan(a.plan); done = [k for k in range(99) if os.path.exists('%s/painted/v%03d.png' % (a.out, k)) and os.path.exists('%s/d%03d.png' % (a.out, k))]; at = ';'.join(','.join('%.4f' % x for x in v['at']) for v in plan['angles'])
+        to = a.out + '/next' if done else a.out; shutil.rmtree(a.out + '/next', ignore_errors=True); os.makedirs(to, exist_ok=True)      # with paintings here the new set is photographed beside the old one, and nothing of the old one is touched
+        reach = float(plan.get('reach', 50)); open(to + '/reach.txt', 'w').write(str(reach)); 
+        godot(a, 'res://tools/splat/PlaceCapture.tscn', where(plan, a) + ['--out', to, '--paint', '0', '--size', a.size, '--at', at, '--reach', str(reach)], a.size); json.dump({'set': set_id(plan)}, open(to + '/set.json', 'w'))
+        shot = json.load(open(to + '/views.json')); json.dump(order(shot, to), open(to + '/order.json', 'w')); json.dump([v['name'] for v in plan['angles']], open(to + '/names.json', 'w')); note_walls(to, shot, plan); print(len(shot), 'angles shot')
+        if done:
+            moved = {}
+            for k in done:
+                z = metres('%s/d%03d.png' % (a.out, k)); n = metres('%s/d%03d.png' % (to, k)) if k < len(shot) else z * 0; n = cv2.resize(n, z.shape[::-1], interpolation=cv2.INTER_NEAREST); moved[k] = round(float(((np.abs(n - z) > .05 + .03 * z) & (np.minimum(n, z) < 40)).mean()), 3)
+            json.dump(moved, open(to + '/moved.json', 'w')); off = [k + 1 for k in done if moved[k] > MOVED]
+            if not off or a.adopt: adopt(a.out, plan)
+            else: print('this set has changed since it was painted, and %d of your %d paintings do not stand right on the new one (angle %s). They stay in use, on the set they were painted on. Nothing was moved.' % (len(off), len(done), ', '.join(map(str, off))))
+        return
+    if a.do == 'adopt':
+        if not os.path.exists(a.out + '/next/moved.json'): sys.exit('There is no newer set waiting here')
+        adopt(a.out, read_plan(a.plan)); return
+    if a.do == 'back': bring_back(a.out, a.name); return
     if a.do == 'set':                                          # the paint laid on the set's own shape: what the game shows (paint_set.py)
         plan = json.load(open(a.plan)); shape = a.out + '/shape'; godot(a, 'res://tools/splat/PlaceCapture.tscn', where(plan, a) + ['--out', a.out, '--paint', '0', '--mesh', shape], '320x180')
         if not os.path.exists(shape + '.bin'): sys.exit('The set could not be read. Send Claude the lines above.')
         subprocess.run([sys.executable, os.path.join(HERE, 'paint_set.py'), '--set', shape, '--views', a.out, '--painted', a.out + '/painted', '--out', os.path.join(GODOT, 'assets/3d/splats', a.name + '.set.bin'), '--fixes', os.path.join(HERE, 'fixes', a.name + '.json'), '--marks', a.out + '/marks.json'], check=True); return
     if a.do == 'look':
         godot(a, 'res://tools/splat/AngleLook.tscn', ['--splat', os.path.join(GODOT, 'assets/3d/splats', a.name + '.walk.bin'), '--plan', os.path.abspath(a.plan), '--out', a.out, '--frames', a.frames], '1280x720'); print(a.frames, 'looks taken'); return
-    views = json.load(open(a.out + '/views.json')); plan = json.load(open(a.plan)) if a.plan else {}; art = a.art or art_of(plan)
+    views = json.load(open(a.out + '/views.json')); plan = read_plan(a.plan) if a.plan else {}
+    if plan and os.path.exists(a.out + '/set.json') and json.load(open(a.out + '/set.json')).get('set') != set_id(plan): plan = dict(plan, earlier=True, once=[t for t in plan.get('once', []) if 'wall' not in t])      # these pictures belong to an earlier set: its things stood elsewhere
+    art = a.art or art_of(plan); note_walls(a.out, views, plan)
     def asking(have):                                          # the words and the pictures for one angle: only what is true of this view
-        V = View(a.out, next(v for v in views if v['k'] == a.to)); ref, away = reference(a.out, a.to, views, plan) if a.to else (None, False); plate = None if ref and away else art      # the concept art shows the main thing: it stays home when that is out of view
-        look = LOOK_ART + (LOOK_REF if ref else '') if plate else LOOK_ONLY if ref else ''
-        return WORDS.format(look=look, carried=CARRIED if have else '', near=near_words(V), once=once_words(V, plan), more=a.more or plan.get('more', ''), far=far_words(V, plan)), ['%s/ask/v%03d.png' % (a.out, a.to)] + ([ref] if ref else []) + ([plate] if plate else [])
+        V = View(a.out, next(v for v in views if v['k'] == a.to)); ref, away = reference(a.out, a.to, views, plan) if a.to else (None, False); other = bool(ELSE.search(plan.get('more', ''))); plate = None if ref and (away or other or plan.get('reach', 50) <= 100) else swatches(art, a.out) if other and art else art      # the concept art shows the main thing: it stays home when that is out of view
+        look = (LOOK_ELSE if other else LOOK_ART) + (LOOK_REF if ref else '') if plate else LOOK_ONLY if ref else ''
+        return WORDS.format(look=look, carried=CARRIED if have else '', near=near_words(V), once=once_words(V, plan), more=a.more or plan.get('more', ''), far=far_words(V, plan) + room_words(V, plan, views, a.out) + ''.join(t for n, t in GROWS.items() if plan.get('name', '').startswith(n))), ['%s/ask/v%03d.png' % (a.out, a.to)] + ([ref] if ref else []) + ([plate] if plate else [])
     if a.do == 'carry': carry(a.out, a.to, views)
     elif a.do == 'words': w, r = asking(carry(a.out, a.to, views)[0].any()); print(w); print('pictures sent: ' + ', '.join(os.path.basename(x) for x in r))
     elif a.do == 'take': take(a.out, a.to, a.picture, views, plan)
@@ -472,6 +705,7 @@ def main():
         if not a.yes: print('This buys one picture from OpenAI (%s, %s). Say --yes to go ahead.' % (a.model, a.quality)); return
         sys.path.insert(0, os.path.dirname(HERE)); import meshy_pipeline as mp; w, r = asking(have.any()); open('%s/ask/v%03d.txt' % (a.out, a.to), 'w').write(w)
         got = mp.openai_generate(w, '16:9', a.model, mp.get_api_key('openai'), refs=r, quality=a.quality, size=a.size); tmp = '%s/ask/v%03d.back.png' % (a.out, a.to)
+        if os.path.exists(tmp): keep(tmp, a.out + '/ask/before')      # a picture that was paid for is never written over
         open(tmp, 'wb').write(got[0][0]); take(a.out, a.to, tmp, views, plan)
     elif a.do == 'build':
         have = [v for v in views if os.path.exists('%s/painted/v%03d.png' % (a.out, v['k']))]; tmp = a.out + '/fuse'; shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)

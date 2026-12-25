@@ -1,0 +1,4 @@
+[
+ {"what": "the door", "wall": "S", "box": [-2.65, 0.0, -0.17, 2.65, 2.5, 0.01], "kind": "opening"},
+ {"what": "the pegboard", "wall": "E", "box": [2.57, 1.17, -4.3, 2.6, 2.07, -1.1], "kind": "hangs"}
+]

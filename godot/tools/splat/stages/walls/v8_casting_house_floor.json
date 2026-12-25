@@ -1,0 +1,8 @@
+[
+ {"what": "the door", "wall": "W", "box": [-9.11, 0.0, -22.0, -9.02, 2.1, -21.0], "kind": "opening"},
+ {"what": "the door", "wall": "E", "box": [4.5, 0.95, -42.78, 4.58, 2.05, -42.12], "kind": "opening"},
+ {"what": "the door", "wall": "E", "box": [4.5, 0.95, -37.38, 4.58, 2.05, -36.72], "kind": "opening"},
+ {"what": "the door", "wall": "E", "box": [4.5, 0.95, -31.98, 4.58, 2.05, -31.32], "kind": "opening"},
+ {"what": "the door", "wall": "E", "box": [4.5, 0.95, -26.58, 4.58, 2.05, -25.92], "kind": "opening"},
+ {"what": "the door", "wall": "E", "box": [4.5, 0.95, -21.38, 4.58, 2.05, -20.72], "kind": "opening"}
+]

@@ -1,0 +1,5 @@
+[
+ {"what": "the door", "wall": "W", "box": [-2.58, 0.1, -2.34, -2.57, 0.82, -1.0], "kind": "opening"},
+ {"what": "the door", "wall": "S", "box": [1.74, 0.0, 0.04, 2.66, 2.05, 0.11], "kind": "opening"},
+ {"what": "the door", "wall": "S", "box": [-0.22, 0.0, 0.04, 0.62, 2.05, 0.11], "kind": "opening"}
+]

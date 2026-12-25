@@ -1,0 +1,11 @@
+[
+ {"what": "the photograph", "wall": "W", "box": [-3.0, 1.57, -3.74, -2.96, 1.93, -3.46], "kind": "hangs", "shows": "a row of beach huts"},
+ {"what": "the photograph", "wall": "W", "box": [-3.0, 1.78, -4.12, -2.96, 2.02, -3.88], "kind": "hangs", "shows": "a bowl of pears"},
+ {"what": "the photograph", "wall": "W", "box": [-3.0, 1.5, -4.55, -2.96, 1.9, -4.25], "kind": "hangs", "shows": "a pier at low water"},
+ {"what": "the photograph", "wall": "W", "box": [-3.0, 1.8, -4.98, -2.96, 2.0, -4.72], "kind": "hangs", "shows": "a red barn"},
+ {"what": "the photograph", "wall": "W", "box": [-3.0, 1.53, -5.45, -2.96, 1.91, -5.15], "kind": "hangs", "shows": "an old locomotive"},
+ {"what": "the photograph", "wall": "W", "box": [-3.0, 1.36, -4.16, -2.96, 1.64, -3.94], "kind": "hangs", "shows": "a stone arch"},
+ {"what": "the door", "wall": "S", "box": [1.64, 0.0, 0.04, 2.56, 2.08, 0.11], "kind": "opening"},
+ {"what": "the door", "wall": "S", "box": [-0.8, 0.0, 0.04, 0.0, 2.05, 0.11], "kind": "opening"},
+ {"what": "the poster", "wall": "E", "box": [2.96, 1.4, -6.8, 3.0, 2.1, -6.3], "kind": "hangs", "shows": "a windmill"}
+]

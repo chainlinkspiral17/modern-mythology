@@ -1,0 +1,8 @@
+[
+ {"what": "the window", "wall": "N", "box": [-1.18, 1.15, -21.25, 1.18, 7.34, -21.13], "kind": "opening"},
+ {"what": "the banner", "wall": "N", "box": [-1.92, 2.65, -20.93, -1.32, 6.0, -20.9], "kind": "hangs"},
+ {"what": "the banner", "wall": "N", "box": [1.32, 2.65, -20.93, 1.92, 6.0, -20.9], "kind": "hangs"},
+ {"what": "the door", "wall": "N", "box": [-3.1, 0.0, -21.11, -2.0, 2.5, -21.03], "kind": "opening"},
+ {"what": "the door", "wall": "E", "box": [3.74, 0.0, -1.71, 3.81, 2.05, -0.79], "kind": "opening"},
+ {"what": "the front picture", "wall": "S", "box": [-0.8, 3.35, -0.04, 0.8, 5.45, 0.0], "kind": "hangs", "shows": "a heron in the reeds"}
+]

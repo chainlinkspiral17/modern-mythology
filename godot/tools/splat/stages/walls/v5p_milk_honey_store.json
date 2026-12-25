@@ -1,0 +1,5 @@
+[
+ {"what": "the door", "wall": "N", "box": [6.95, 0.0, -11.11, 7.85, 2.05, -11.03], "kind": "opening"},
+ {"what": "the bathroom sign", "wall": "N", "box": [7.15, 1.55, -11.0, 7.65, 1.8, -10.98], "kind": "hangs"},
+ {"what": "the door", "wall": "W", "box": [-9.11, 0.0, -10.18, -9.03, 2.05, -9.23], "kind": "opening"}
+]

@@ -1,0 +1,9 @@
+[
+ {"what": "the door", "wall": "S", "box": [202.39, 0.02, -4.5, 203.33, 2.12, -4.38], "kind": "opening"},
+ {"what": "the hall print", "wall": "W", "box": [200.0, 1.2, -5.65, 200.04, 1.9, -5.15], "kind": "hangs", "shows": "geese in flight"},
+ {"what": "the hall print", "wall": "E", "box": [202.16, 1.2, -8.65, 202.2, 1.9, -8.15], "kind": "hangs", "shows": "a heron in the reeds"},
+ {"what": "the hall print", "wall": "W", "box": [200.0, 1.2, -12.25, 200.04, 1.9, -11.75], "kind": "hangs", "shows": "a row of beach huts"},
+ {"what": "the hall print", "wall": "E", "box": [202.16, 1.2, -14.85, 202.2, 1.9, -14.35], "kind": "hangs", "shows": "a bowl of pears"},
+ {"what": "the hall print", "wall": "W", "box": [200.0, 1.2, -18.45, 200.04, 1.9, -17.95], "kind": "hangs", "shows": "a pier at low water"},
+ {"what": "the window", "wall": "E", "box": [207.7, 0.56, -8.63, 207.93, 2.4, -5.77], "kind": "opening"}
+]

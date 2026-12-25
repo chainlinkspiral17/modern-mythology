@@ -1501,7 +1501,7 @@ def load_roster(path=ROSTER_PATH):
             if not e["file"].endswith(".png"):
                 sys.exit(f"roster entry {e['slug']}: an art file must end in .png")
             rows = e.get("apply")
-            if not isinstance(rows, list) or not rows:
+            if not isinstance(rows, list):      # an empty list is a picture that hangs nowhere at the moment
                 sys.exit(f"roster entry {e['slug']}: art needs an `apply` list of surfaces")
             for r in rows:
                 ok = (isinstance(r, dict) and r.get("locale") and isinstance(r.get("center"), list) and len(r["center"]) == 3

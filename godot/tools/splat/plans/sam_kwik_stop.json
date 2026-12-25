@@ -1,4 +1,4 @@
-{"title": "The Kwik Stop, where Sam works", "order": 3, "preset": "kwik_stop_interior", "far": 30, "art": "assets/vn/plates/chapter_v6_ch01.jpg", "test": 4, "more": "The Kwik Stop where Sam works, early morning in Texas: pale counter with the register, shelves of snacks, a wall of glass-door coolers glowing white and blue with bottles, slushie machines, big windows with washed-out sky and palm trees, worn linoleum, tired fluorescent light.",
+{"title": "The Kwik Stop, where Sam works", "order": 3, "preset": "kwik_stop_interior", "far": 30, "art": "assets/vn/plates/chapter_v6_ch01.jpg", "test": 4, "more": "The Kwik Stop where Sam works, early morning in Texas: pale counter with the register, shelves of snacks, a wall of glass-door coolers glowing white and blue with bottles, slushie machines, big windows with washed-out sky and live oaks, worn linoleum, tired fluorescent light.",
  "angles": [
   {"name": "from behind the counter", "at": [5.28, 1.75, -3.0, -0.04, 1.178, 62]},
   {"name": "the counter from the shop", "at": [2.6, 1.6, -2.6, -0.06, -1.15, 60]},

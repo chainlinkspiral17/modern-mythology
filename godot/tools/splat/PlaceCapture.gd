@@ -44,7 +44,8 @@ func _ready() -> void:
 		return
 	bg.call("set_paint", float(args.get("paint", "1")))
 	for who: Node in bg.find_children("Hero*", "Node3D", true, false):     # places only; the people stand in it live
-		(who as Node3D).visible = false
+		if not String(who.name).begins_with("HeroArt_"):       # HeroArt_ is Andy's own artwork laid on signs and posters: that belongs to the place
+			(who as Node3D).visible = false
 	for pat: String in ["*_NPC_*", "StJude_Daddy*", "StJude_Mother*", "StJude_Boy*", "StJude_Man_*", "StJude_Lady_*", "StJude_Couple_*", "*CrowBird*", "*_Cat_*", "*_Dog_*"]:
 		for who: Node in bg.find_children(pat, "Node3D", true, false):
 			(who as Node3D).visible = false
@@ -55,6 +56,7 @@ func _ready() -> void:
 		_shapes(String(args["add"]), vp)
 	var cam: Camera3D = bg.call("get_camera")
 	cam.far = maxf(cam.far, _reach * 1.25)
+	cam.cull_mask &= ~(1 << 19)                # the white twins of that artwork (HeroArt.ART_LAYER) are for the game's own mask
 	if args.has("light"):                     # a room too dark or too red to show its shapes: plain daylight while it is photographed
 		_work_light(vp, cam)
 	if args.has("drop"):                      # things of the set that this place is painted without

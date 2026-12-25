@@ -1,0 +1,7 @@
+[
+ {"what": "the door", "wall": "W", "box": [-8.11, 0.0, -6.85, -8.03, 2.1, -5.95], "kind": "opening"},
+ {"what": "the photograph", "wall": "W", "box": [-8.0, 2.49, -9.25, -7.96, 2.87, -8.75], "kind": "hangs", "shows": "a country church"},
+ {"what": "the photograph", "wall": "W", "box": [-8.0, 2.49, -11.05, -7.96, 2.87, -10.55], "kind": "hangs", "shows": "a snowy lane"},
+ {"what": "the photograph", "wall": "W", "box": [-8.0, 2.49, -12.85, -7.96, 2.87, -12.35], "kind": "hangs", "shows": "a sailing boat"},
+ {"what": "the map", "wall": "N", "box": [-7.75, 1.55, -14.0, -7.05, 2.45, -13.96], "kind": "hangs"}
+]

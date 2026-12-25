@@ -1,0 +1,8 @@
+[
+ {"what": "the building's own wall", "wall": "N", "box": [-6.0, 2.7, -5.04, 6.0, 5.7, -4.96], "kind": "hangs"},
+ {"what": "the window", "wall": "N", "box": [0.25, 0.97, -4.9, 1.55, 2.25, -4.81], "kind": "opening"},
+ {"what": "the clock", "wall": "W", "box": [-1.92, 1.88, -2.21, -1.87, 2.32, -1.78], "kind": "hangs"},
+ {"what": "the poster", "wall": "E", "box": [1.89, 1.1, -2.3, 1.9, 1.9, -1.7], "kind": "hangs", "shows": "a country church"},
+ {"what": "the small mirror", "wall": "W", "box": [-1.9, 1.32, -2.82, -1.86, 1.88, -2.38], "kind": "hangs"},
+ {"what": "the door", "wall": "S", "box": [-0.44, 0.0, -0.13, 0.6, 2.1, -0.04], "kind": "opening"}
+]
