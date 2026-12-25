@@ -11,13 +11,23 @@ the distances go. What each place has round it comes from the text or from the g
 
   python3 godot/tools/splat/land.py        # writes stages/land_*.json, read by PlaceCapture.gd --add
 """
-import math, random
-from stages import Stage
+import json, math, os, random
+from stages import HERE, Stage
 
 
 class Land(Stage):
-    def __init__(self, ground=lambda x, z: 0., seed=1): super().__init__(); self.g = ground; self.r = random.Random(seed)
+    def __init__(self, ground=lambda x, z: 0., seed=1): super().__init__(); self.g = ground; self.r = random.Random(seed); self.marks = []
     def u(self, a, b): return self.r.uniform(a, b)
+
+    def mark(self, what, a, b):
+        """a landmark: two corners of the box it stands in. Each angle is told which of them it sees and where, and which not: Andy's warehouse came back with
+        its refinery and water tower on every horizon, also where the set has only trees"""
+        self.marks.append({'what': what, 'box': [round(min(p, q), 1) for p, q in zip(a, b)] + [round(max(p, q), 1) for p, q in zip(a, b)]})
+
+    def save(self, name):
+        super().save(name); f = os.path.join(HERE, 'stages', name + '.marks.json')
+        if self.marks: json.dump(self.marks, open(f, 'w'), indent=1)
+        elif os.path.exists(f): os.remove(f)
 
     def treeline(self, p, q, h, deep=8, step=None, col=('#44503a', '#3d4a38', '#4d5840')):
         """a wood seen from outside: crowns shoulder to shoulder, ragged on top, dark at the foot"""
@@ -58,6 +68,7 @@ class Land(Stage):
     def refinery(self, x, z, w, h, face='x', n=9):
         """a petrochemical front: columns, stacks, drums on legs, pipe racks, one flare. w along the face, h the tallest"""
         place = (lambda a, b: (x + b, z + a)) if face == 'x' else (lambda a, b: (x + a, z + b)); steel = ['#8d8780', '#9a938a', '#7d7872', '#a39a8c']
+        p, q = place(-w / 2 - 3, -w * .03 - 2), place(w / 2 + 3, w * .14 + h * .1 + 2); y = self.g(x, z); self.mark('refinery (its stacks, columns, flare and smoke)', (p[0], y + h * .3, p[1]), (q[0], y + h * 1.35, q[1]))
         for i in range(n):
             a = w * ((i + .5) / n - .5) + self.u(-1, 1); b = self.u(0, w * .14); q = place(a, b); y = self.g(*q); k = h * [.55, .85, .4, 1, .62, .48, .92, .5, .7, .38][i % 10] * self.u(.9, 1.08); t = [.055, .035, .11, .03, .06, .13, .035, .08, .05, .12][i % 10] * h
             self.cyl(q[0], y + k / 2, q[1], t, k, t, self.r.choice(steel))
@@ -75,7 +86,7 @@ class Land(Stage):
         for i in range(10): a = i * .13; self.box(x + math.cos(a) * d * .515, y + h * (i + .5) / 10, z + math.sin(a) * d * .515, .8, .12, .8, '#7a7268')
 
     def water_tower(self, x, z, h, col='#b7b0a0'):
-        y = self.g(x, z)
+        y = self.g(x, z); self.mark('water tower', (x - h * .24, y + h * .5, z - h * .24), (x + h * .24, y + h * 1.05, z + h * .24))
         for i in range(4): a = math.pi / 4 + i * math.pi / 2; self.bar((x + math.cos(a) * h * .20, y, z + math.sin(a) * h * .20), (x + math.cos(a) * h * .13, y + h * .72, z + math.sin(a) * h * .13), h * .018, '#7d766c')
         self.cyl(x, y + h * .82, z, h * .34, h * .22, h * .34, col); self.add('cone', x, y + h * .97, z, h * .37, h * .09, h * .37, col); self.cyl(x, y + h * .36, z, h * .03, h * .72, h * .03, '#7d766c'); self.cyl(x, y + h * .71, z, h * .40, h * .012, h * .40, '#6d665c')
 

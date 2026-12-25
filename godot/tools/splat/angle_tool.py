@@ -145,7 +145,7 @@ def carry(out, to, views, write=True):
     done = [v for v in views if v['k'] != to and os.path.exists('%s/painted/v%03d.png' % (out, v['k']))]
     stage = cv2.imread('%s/v%03d.png' % (out, to)); T = View(out, next(v for v in views if v['k'] == to)); P = T.points(); N = T.normals(P)
     best = np.zeros((T.h, T.w), np.float32); col = np.zeros((T.h, T.w, 3), np.float32); fine = np.zeros((T.h, T.w), bool); sky = T.z > .98 * T.reach
-    here = T.pos - P; here /= np.maximum(np.linalg.norm(here, axis=-1, keepdims=True), 1e-6); facing = np.abs((N * here).sum(-1)); step = T.z * T.ty / T.h
+    here = T.pos - P; here /= np.maximum(np.linalg.norm(here, axis=-1, keepdims=True), 1e-6); facing = np.abs((N * here).sum(-1)); step = T.z * T.ty / T.h; low = (-here[..., 1] < .16) if T.reach > 100 else np.zeros_like(fine)      # outdoors, a strip of sky over the horizon is painted anew each time: chimneys and masts another picture put there stay its own
     for v in done:
         S = View(out, v); pic = cv2.imread('%s/painted/v%03d.png' % (out, v['k'])).astype(np.float32); pic = cv2.resize(pic, (S.w, S.h), interpolation=cv2.INTER_AREA) if pic.shape[:2] != (S.h, S.w) else pic
         x, y, z = (a.astype(np.float32) for a in S.look(P)); seen = cv2.remap(S.z, x, y, cv2.INTER_NEAREST, borderValue=0); lost = kept_here(out, v['k'], pic, cv2.imread('%s/v%03d.png' % (out, v['k'])), S.z) < .25
@@ -158,7 +158,7 @@ def carry(out, to, views, write=True):
         c = cv2.remap(pic, x, y, cv2.INTER_CUBIC); take = w > best; col[take] = c[take]; fine[take] = (stretch < STRETCH)[take]; best = np.maximum(best, w)
         if sky.any():                                       # the sky has no place, only a direction
             x, y, z = (a.astype(np.float32) for a in S.toward(P, T.pos)); far = cv2.remap(S.z, x, y, cv2.INTER_NEAREST, borderValue=0) > .98 * S.reach; bad = cv2.remap((rim | lost).astype(np.float32), x, y, cv2.INTER_LINEAR, borderValue=1); pane = cv2.remap(S.glass.astype(np.uint8), x, y, cv2.INTER_NEAREST, borderValue=0) > 0
-            w = np.where(sky & (z > 0) & far & (bad < .05) & (pane == T.glass), .5, 0).astype(np.float32); c = cv2.remap(pic, x, y, cv2.INTER_CUBIC); take = w > best; col[take] = c[take]; fine[take] = True; best = np.maximum(best, w)
+            w = np.where(sky & (z > 0) & far & (bad < .05) & (pane == T.glass), .5, 0).astype(np.float32); c = cv2.remap(pic, x, y, cv2.INTER_CUBIC); take = w > best; col[take] = c[take]; fine[take] = ~low[take]; best = np.maximum(best, w)
     some = best > .02; have = cv2.morphologyEx((fine & some).astype(np.uint8), cv2.MORPH_OPEN, np.ones((9, 9), np.uint8)) > 0; have &= cv2.blur(have.astype(np.float32), (61, 61)) > .35      # whole parts, not crumbs
     if write:
         os.makedirs(out + '/ask', exist_ok=True); clay = blocking(stage, T)
@@ -315,7 +315,7 @@ Do not keep from it: its flat colours, its plain light, its simple surfaces. A f
 {near}- Farther off, every board, pane, rail, wire, brick and branch is still its own clean shape with its own edge.
 - The farthest things are small and pale, but drawn, with crisp small outlines.
 - No blur, no smears, no soft focus, no melted or doubled shapes, no haze over near things, no large empty surface: where the stand-in is bare, show what the surface is made of.
-{once}No people. No lettering, except where the place plainly has a sign. {more}"""
+{once}No people. No lettering, except where the place plainly has a sign. {more}{far}"""
 LOOK_ART = "The LAST image is the concept art: take the whole look from it - the hand, the light, the palette, the depth of shadow, the material detail and how finished everything is."
 LOOK_REF = " The images between them are the same place already finished: use the same paint, colours, materials and light, with no variation. Take from them how things look, never which things are there: they were seen from other spots."
 LOOK_ONLY = "The other image is the same place already finished, looking another way: use the same hand, paint, colours, materials, light and depth of shadow, with no variation. Take from it how things look, never which things are there."
@@ -358,15 +358,34 @@ def clear_part(full, sky):
     return best[0] / (32 * 18), best[1:]
 
 
+def marks_of(plan):
+    """the landmarks of the country round a place, written by land.py beside its shapes"""
+    f = os.path.join(HERE, 'stages', plan.get('add', '') + '.marks.json'); return json.load(open(f)) if 'add' in plan and os.path.exists(f) else []
+
+
+def far_words(V, plan):
+    """the words of a plan tell of the whole country round a place, and the painter put all of it on every horizon. So each angle hears what this one look shows, and which landmarks (land.py mark) it does not"""
+    if plan.get('reach', 50) <= 100: return ''
+    marks = marks_of(plan); here, away = {}, []
+    for t in marks:
+        n, x, _ = seen_of(V, t)
+        if n > SEEN / 4: here.setdefault(t['what'], set()).add('left' if x < .36 else 'right' if x > .64 else 'middle')
+    for t in marks:
+        if t['what'] not in here and t['what'] not in away: away.append(t['what'])
+    out = '\nTHIS ONE LOOK: the words above tell of the whole place, and this picture is one look at it. Paint far things only where the first image has a shape for them, and as many as it has. Where it shows only trees, houses or open sky, leave it at that, however empty.'
+    if here: out += ' In this view: %s; nowhere else in it.' % ', '.join('the %s %s' % (w, ' and '.join('in the middle' if q == 'middle' else 'at the ' + q for q in sorted(at))) for w, at in here.items())
+    return out + (' Not in this view, not even small on the horizon, unless the first image has its shape: %s.' % ', '.join('the ' + w for w in away) if away else '')
+
+
 def reference(out, to, views, plan):
     """the finished angle that shares most with this one, cut so that it shows nothing that exists once and is not in this view"""
-    T = View(out, next(v for v in views if v['k'] == to)); away = [t for t in plan.get('once', []) if seen_of(T, t)[0] <= SEEN]; P = T.points()[::8, ::8]; N = T.z[::8, ::8] < .98 * T.reach; best = None
+    T = View(out, next(v for v in views if v['k'] == to)); away = [t for t in plan.get('once', []) if seen_of(T, t)[0] <= SEEN]; far = [t for t in marks_of(plan) if seen_of(T, t)[0] <= SEEN / 4]; P = T.points()[::8, ::8]; N = T.z[::8, ::8] < .98 * T.reach; best = None
     for v in views:
         f = '%s/painted/v%03d.png' % (out, v['k'])
         if v['k'] == to or not os.path.exists(f) or (os.path.exists(f[:-3] + 'json') and json.load(open(f[:-3] + 'json')).get('twice')): continue
         S = View(out, v); x, y, z = S.look(P); on = (z > .2) & (x > 0) & (y > 0) & (x < S.w - 1) & (y < S.h - 1); seen = S.z[np.where(on, y, 0).astype(int), np.where(on, x, 0).astype(int)]; share = float((on & N & (np.abs(seen - z) < .1 + .05 * z)).mean())
         full = np.zeros((S.h, S.w), np.uint8)
-        for t in away:
+        for t in away + far:
             n, at, m = seen_of(S, t)
             if m is not None: full |= m.astype(np.uint8)
             elif n: x, y, _ = S.look(S.pos + np.array(t['dir'], float) * 1e4); cv2.circle(full, (int(x), int(y)), S.w // 16, 1, -1)
@@ -414,7 +433,7 @@ def main():
     def asking(have):                                          # the words and the pictures for one angle: only what is true of this view
         V = View(a.out, next(v for v in views if v['k'] == a.to)); ref, away = reference(a.out, a.to, views, plan) if a.to else (None, False); plate = None if ref and away else art      # the concept art shows the main thing: it stays home when that is out of view
         look = LOOK_ART + (LOOK_REF if ref else '') if plate else LOOK_ONLY if ref else ''
-        return WORDS.format(look=look, carried=CARRIED if have else '', near=near_words(V), once=once_words(V, plan), more=a.more or plan.get('more', '')), ['%s/ask/v%03d.png' % (a.out, a.to)] + ([ref] if ref else []) + ([plate] if plate else [])
+        return WORDS.format(look=look, carried=CARRIED if have else '', near=near_words(V), once=once_words(V, plan), more=a.more or plan.get('more', ''), far=far_words(V, plan)), ['%s/ask/v%03d.png' % (a.out, a.to)] + ([ref] if ref else []) + ([plate] if plate else [])
     if a.do == 'carry': carry(a.out, a.to, views)
     elif a.do == 'words': w, r = asking(carry(a.out, a.to, views)[0].any()); print(w); print('pictures sent: ' + ', '.join(os.path.basename(x) for x in r))
     elif a.do == 'take': take(a.out, a.to, a.picture, views, plan)

@@ -26,7 +26,10 @@ process." / "recursive d'ambrosio's leaking everywhere" / "paddlewheel issue".
 - The words name the detail by how close things stand; the closest angles go first.
 - The riverfront's painted set has an open paddlewheel (land.py paddlewheel), and lost
   the D'Ambrosio's sign on a pole in the lot, which the painter grew into a second boat.
-Next: "once" for the other exteriors (the warehouse's water tower first).
+- The far landscape repeated too: the warehouse has its refinery on all 16 horizons, and
+  the set has it on 8. land.py now writes the landmarks beside the shapes (mark, into
+  stages/land_*.marks.json), and each angle hears which it faces and which it doesn't.
+  A builder can mark more of them: s.mark(what, corner, corner).
 
 ## Exteriors at full scale, batch 1 of the rest (2026-12-24)
 
