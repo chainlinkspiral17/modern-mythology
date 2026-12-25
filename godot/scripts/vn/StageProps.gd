@@ -8,6 +8,51 @@ extends RefCounted
 const CITY := preload("res://assets/shaders/model_city.gdshader")
 
 
+## two thin threads of steam that rise, lean and come apart. `pace` is how fast: a scene that holds its breath can slow it
+const STEAM := """
+shader_type spatial;
+render_mode unshaded, blend_add, depth_draw_never, cull_disabled, shadows_disabled, fog_disabled;
+uniform vec3 tone : source_color = vec3(0.95, 0.84, 0.70);
+uniform float much = 1.4;
+uniform float pace = 1.0;
+varying vec2 q;
+float thread(vec2 p, float seed, float t) {
+	float up = p.y;
+	float x = p.x - (sin(up * 5.0 - t * 1.1 + seed) * 0.13 + sin(up * 11.0 - t * 1.9 + seed * 2.3) * 0.05) * up - 0.16 * up * sin(t * 0.23 + seed);
+	float wide = mix(0.035, 0.17, up);
+	float body = exp(-x * x / (wide * wide));
+	float torn = 0.55 + 0.45 * sin(up * 7.0 - t * 1.6 + seed * 3.1 + x * 6.0);
+	return body * torn * smoothstep(0.0, 0.14, up) * pow(1.0 - up, 1.6);
+}
+void vertex() {
+	q = vec2(VERTEX.x * 2.0 / 0.13, UV.y);
+	vec3 at = (MODEL_MATRIX * vec4(0.0, 0.0, 0.0, 1.0)).xyz;       // it stands up and faces us, whichever way the cup is turned
+	vec3 side = normalize(cross(vec3(0.0, 1.0, 0.0), INV_VIEW_MATRIX[3].xyz - at));
+	POSITION = PROJECTION_MATRIX * VIEW_MATRIX * vec4(at + side * VERTEX.x + vec3(0.0, VERTEX.y, 0.0), 1.0);
+}
+void fragment() {
+	float t = TIME * pace;
+	vec2 p = vec2(q.x * 0.5, 1.0 - UV.y);
+	ALBEDO = tone * much * (thread(p - vec2(0.05, 0.0), 0.7, t) + 0.8 * thread(p + vec2(0.07, 0.0), 4.1, t * 0.87)) * smoothstep(1.0, 0.7, abs(q.x));
+}
+"""
+
+
+static func _steam(to: Node3D, at: Vector3, size: Vector2) -> void:
+	var mi := MeshInstance3D.new()
+	var quad := QuadMesh.new()
+	quad.size = size
+	mi.mesh = quad
+	var m := ShaderMaterial.new()
+	m.shader = Shader.new()
+	m.shader.code = STEAM
+	m.render_priority = 4
+	mi.material_override = m
+	mi.position = at
+	mi.extra_cull_margin = 0.3
+	to.add_child(mi)
+
+
 static func make(id: String) -> Node3D:
 	var n := Node3D.new()
 	match id:
@@ -27,8 +72,8 @@ static func make(id: String) -> Node3D:
 			face.material_override = m
 			n.add_child(face)
 			var glow := OmniLight3D.new()
-			glow.light_color = Color(0.35, 0.62, 1.0)
-			glow.light_energy = 0.42
+			glow.light_color = Color(0.62, 0.78, 1.0)
+			glow.light_energy = 0.20
 			glow.omni_range = 0.8
 			glow.position.z = 0.14
 			n.add_child(glow)
@@ -58,8 +103,9 @@ static func make(id: String) -> Node3D:
 		"cup":
 			_round(n, 0.075, 0.078, 0.008, Vector3(0, 0.004, 0), Color(0.80, 0.75, 0.66))
 			_round(n, 0.032, 0.042, 0.082, Vector3(0, 0.048, 0), Color(0.86, 0.81, 0.72))
-			_round(n, 0.037, 0.037, 0.002, Vector3(0, 0.0885, 0), Color(0.09, 0.045, 0.025))
-			_box(n, Vector3(0.010, 0.045, 0.012), Vector3(0.050, 0.05, 0), Color(0.86, 0.81, 0.72))
+			_round(n, 0.0375, 0.0375, 0.002, Vector3(0, 0.0895, 0), Color(0.09, 0.045, 0.025))
+			_ring(n, 0.013, 0.021, Vector3(0.050, 0.051, 0), Color(0.86, 0.81, 0.72))
+			_steam(n, Vector3(0, 0.205, 0), Vector2(0.13, 0.24))
 		"rag":
 			_box(n, Vector3(0.17, 0.010, 0.13), Vector3.ZERO, Color(0.70, 0.66, 0.58), Vector3(0, 0.3, 0.02))
 			_box(n, Vector3(0.12, 0.014, 0.10), Vector3(0.02, 0.006, 0.01), Color(0.74, 0.70, 0.62), Vector3(0.05, -0.4, 0))
@@ -134,6 +180,16 @@ static func _round(to: Node3D, low: float, high: float, tall: float, at: Vector3
 	c.radial_segments = 28
 	c.rings = 1
 	_piece(to, c, at, color, Vector3.ZERO)
+
+
+## the ear of a cup
+static func _ring(to: Node3D, inner: float, outer: float, at: Vector3, color: Color) -> void:
+	var t := TorusMesh.new()
+	t.inner_radius = inner
+	t.outer_radius = outer
+	t.rings = 20
+	t.ring_segments = 8
+	_piece(to, t, at, color, Vector3(PI * 0.5, 0, 0))
 
 
 static func _piece(to: Node3D, mesh: Mesh, at: Vector3, color: Color, turned: Vector3) -> void:

@@ -954,7 +954,7 @@ func _fast_forward_to(target: int) -> void:
 			"substrate":   _do_substrate(n2)
 			"composition": _do_composition(n2)
 			"bgm":         _do_bgm(n2)
-	if _director != null:
+	if _director != null and _stage_plan.is_empty():
 		if last_shot != "":
 			_director.call("set_line_speaker", "")
 			_director.call("resume_shot", last_shot, since_shot)
@@ -1129,7 +1129,7 @@ func _stage_tick(idx: int, opening: bool = false) -> void:
 	if not on:
 		if _stage_on():
 			_stage_view.visible = false
-			_chars.modulate.a = 1.0
+			_chars.visible = true
 			_dlg.call("set_scene_slots", null)
 		return
 	if _stage_view == null or not is_instance_valid(_stage_view):
@@ -1149,7 +1149,13 @@ func _stage_tick(idx: int, opening: bool = false) -> void:
 		_bg.texture = null
 		_bg_composition.visible = false
 		_substrate.visible = false
-		_chars.modulate.a = 0.0                # the people are in the picture
+		# the people are in the picture. (draft 2) This used to be modulate.a = 0,
+		# and CharLayer.set_insert_quiet eased it back to 1 at the first look at
+		# an object: a second John over the staged one, the demon over the
+		# cathedral (Andy, 2026-12-24: "portraits are out of place and double up
+		# characters and obstruct the action"). Now nobody is put up at all.
+		_chars.call("hide_all")
+		_chars.visible = false
 	if not opening:
 		_stage_view.call("on_node", idx)
 	_dlg.call("set_scene_slots", _stage_view.call("slots"))
@@ -1331,6 +1337,20 @@ func _directed(n: Dictionary) -> Dictionary:
 		if m.get_string(1) == "fx":
 			# a set's own effect, the line it is told on
 			_cue_fx(arg)
+			stripped = stripped.substr(m.get_end(0))
+			continue
+		if _stage_on() and m.get_string(1) in ["shot", "stage", "mood", "beat", "trip", "portrait", "panel"]:
+			# THE STAGE DIRECTS ITSELF: the cues written for the 3D view and its
+			# portraits have their answer in resources/stages/. The mood is kept
+			# for the first set after it, a beat keeps its sound.
+			if m.get_string(1) == "mood":
+				_live_mood = arg
+			elif m.get_string(1) == "beat":
+				var bt: Dictionary = VN_DIRECTOR_SCRIPT.BEATS.get(arg.to_lower(), {})
+				if String(bt.get("sting", "")) != "":
+					SFXBank.play(String(bt["sting"]), float(bt["vol"]))
+			elif m.get_string(1) == "panel" and arg != "off":
+				SaveSystem.mark_cg_seen("panel:" + arg)
 			stripped = stripped.substr(m.get_end(0))
 			continue
 		if _director != null:
@@ -1537,7 +1557,7 @@ func _directed_seen(n: Dictionary, kind: String) -> Dictionary:
 	var raw: String = _s(n, "text")
 	var cued: bool = raw.begins_with("[") and raw.find("[shot:") != -1
 	var d: Dictionary = _directed(n)
-	if _director != null:
+	if _director != null and not _stage_on():      # a stage's camera has its own shots
 		# a voice on the phone / in a text / a letter is not in the room:
 		# it never turns the camera (VnDirector._speaker_turn)
 		_director.call("consider_line", _s(d, "text"), kind, cued,
@@ -1773,7 +1793,7 @@ func _do_choice(n: Dictionary) -> void:
 			continue
 		opts.append(o)
 	if opts.is_empty():
-		_chars.visible = true
+		_chars.visible = not _stage_on()
 		_dlg.visible = true
 		_run_next()
 		return
@@ -1784,7 +1804,7 @@ func _do_choice(n: Dictionary) -> void:
 	_choices.call("present", n.get("prompt", ""), opts,
 		func(idx: int) -> void:
 			_choices.visible = false
-			_chars.visible = true
+			_chars.visible = not _stage_on()
 			_dlg.visible = true
 			var opt: Dictionary = opts[idx]
 			# An option may set a flag directly · the cheap way for a
@@ -2002,6 +2022,9 @@ func _do_show(n: Dictionary) -> void:
 
 func _show_now(n: Dictionary) -> void:
 	var char_name: String = n.get("char", "")
+	if _stage_on():                          # standing in the room already, or not in it
+		_cue_signature(char_name)
+		return
 	# a special-occasion 2D image for this character (2D is otherwise retired)
 	var sp2d: String = String(n.get("portrait_2d", ""))
 	if sp2d != "":
@@ -3687,13 +3710,18 @@ func _can_enter_stillness() -> bool:
 		return false
 	if (_choices != null and _choices.visible) or (_interlude != null and _interlude.visible):
 		return false
-	return _director != null and bool(_director.call("stillness_available"))
+	return _looker() != null and bool(_looker().call("stillness_available"))
+
+
+## who holds the camera of a look: the stage while it is up, else the 3D view's director
+func _looker() -> Object:
+	return _stage_view if _stage_on() else _director
 
 
 func _enter_stillness() -> void:
 	if _dlg.visible and _dlg.call("is_typing"):
 		_dlg.call("finish_typing")
-	var piece: Dictionary = _director.call("enter_stillness")
+	var piece: Dictionary = _looker().call("enter_stillness")
 	if piece.is_empty():
 		return
 	_still_on = true
@@ -3712,7 +3740,7 @@ func _enter_stillness() -> void:
 func _still_step(dir: int) -> void:
 	if _still_whole != null and is_instance_valid(_still_whole):
 		_still_whole.visible = false
-	var piece: Dictionary = _director.call("step_stillness", dir)
+	var piece: Dictionary = _looker().call("step_stillness", dir)
 	if not piece.is_empty():
 		_show_still_piece(piece)
 
@@ -3721,7 +3749,7 @@ func _exit_stillness() -> void:
 	if not _still_on:
 		return
 	_still_on = false
-	_director.call("exit_stillness")
+	_looker().call("exit_stillness")
 	AudioMgr.exit_stillness()
 	for n in [_dlg, _hud, _choices, _auto_chip, _look_chip, _chars, _phone]:
 		if n != null and is_instance_valid(n) and _still_restore.has(n.get_instance_id()):
@@ -3736,15 +3764,16 @@ func _show_still_piece(piece: Dictionary) -> void:
 	var name: String = String(piece.get("name", ""))
 	_still_caption.text = name
 	_still_caption.visible = FirstPersonController.hud_visible
-	var count: int = int(_director.call("stillness_count"))
+	var count: int = int(_looker().call("stillness_count"))
 	var pad: bool = not Input.get_connected_joypads().is_empty()
-	_still_hint.text = ("◂  %d / %d  ▸     %s  return" % [int(_director.call("stillness_index")) + 1, count, "Y" if pad else "J"]) \
+	_still_hint.text = ("◂  %d / %d  ▸     %s  return" % [int(_looker().call("stillness_index")) + 1, count, "Y" if pad else "J"]) \
 		if count > 1 else ("%s  return" % ("Y" if pad else "J"))
 	_still_tex = HeroArtScript._texture(String(piece.get("slug", ""))) if String(piece.get("slug", "")) != "" else null
 	if _still_tex != null:
 		_still_hint.text += "     %s  whole picture" % ("X" if pad else "E")
 	_still_hint.visible = FirstPersonController.hud_visible
-	SaveSystem.mark_cg_seen("art:" + String(piece.get("slug", "")))
+	if String(piece.get("slug", "")) != "":
+		SaveSystem.mark_cg_seen("art:" + String(piece["slug"]))
 
 
 ## The look's picture whole, fit to the screen over the frame (E / pad X
@@ -4437,7 +4466,7 @@ func _narration_subject(text: String) -> String:
 func _ensure_portrait(char_name: String, expr: String) -> void:
 	if char_name == null or char_name.strip_edges() == "":
 		return
-	if _chars == null or not is_instance_valid(_chars):
+	if _chars == null or not is_instance_valid(_chars) or _stage_on():
 		return
 	if _chars.has_method("has_character") and _chars.has_character(char_name):
 		return

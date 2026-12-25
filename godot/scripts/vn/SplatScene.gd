@@ -72,7 +72,7 @@ func load_splat(path: String) -> bool:
 
 ## a uniform of the splat shader (gauss_splat.gdshader lists them)
 func fx(key: String, value: Variant) -> void:
-	(_splats.material_override as ShaderMaterial).set_shader_parameter(key, value)
+	((_set if _set != null else _splats).material_override as ShaderMaterial).set_shader_parameter(key, value)
 
 
 func voxel_fx(key: String, value: Variant) -> void:
@@ -138,7 +138,64 @@ const PACKED_SHADER := preload("res://assets/shaders/surfel_packed.gdshader")
 const WALK_SHADER := preload("res://assets/shaders/surfel_splat.gdshader")
 
 
+const SET_SHADER := preload("res://assets/shaders/painted_set.gdshader")
+
+## The same paintings laid on the set's own shape instead of gathered as dots
+## (tools/splat/paint_set.py, "MMP1"): as fine as they were painted, whole where
+## no painting looked, and one look-up a pixel.
+func load_set(path: String) -> bool:
+	var f := FileAccess.open(path, FileAccess.READ)
+	if f == null or f.get_buffer(4).get_string_from_ascii() != "MMP1":
+		return false
+	var h: Variant = JSON.parse_string(f.get_buffer(f.get_32()).get_string_from_utf8())
+	if not h is Dictionary:
+		return false
+	var raw := f.get_buffer(f.get_length() - f.get_position()).decompress(int(h["raw"]), FileAccess.COMPRESSION_GZIP)
+	if raw.size() != int(h["raw"]):
+		push_warning("SplatScene: %s is cut short" % path)
+		return false
+	var n := int(h["points"])
+	var low := Vector3(h["low"][0], h["low"][1], h["low"][2])
+	var span := Vector3(h["span"][0], h["span"][1], h["span"][2])
+	var v := PackedVector3Array()
+	var uv := PackedVector2Array()
+	v.resize(n)
+	uv.resize(n)
+	for i in n:
+		var o := i * 10
+		v[i] = low + span * Vector3(raw.decode_u16(o), raw.decode_u16(o + 2), raw.decode_u16(o + 4)) / 65535.0
+		uv[i] = Vector2(raw.decode_u16(o + 6), raw.decode_u16(o + 8)) / 65535.0
+	var tris := int(h["tris"]) * 12
+	var a := []
+	a.resize(Mesh.ARRAY_MAX)
+	a[Mesh.ARRAY_VERTEX] = v
+	a[Mesh.ARRAY_TEX_UV] = uv
+	a[Mesh.ARRAY_INDEX] = raw.slice(n * 10, n * 10 + tris).to_int32_array()
+	var mesh := ArrayMesh.new()
+	mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, a)
+	var img := Image.create_from_data(int(h["wide"]), int(h["tall"]), true, Image.FORMAT_DXT1, raw.slice(n * 10 + tris))
+	if img == null or img.is_empty():
+		return false
+	var mat := ShaderMaterial.new()
+	mat.shader = SET_SHADER
+	mat.set_shader_parameter("paint", ImageTexture.create_from_image(img))
+	_set = MeshInstance3D.new()
+	_set.mesh = mesh
+	_set.material_override = mat
+	add_child(_set)
+	_walk_camera()
+	return true
+
+
+var _set: MeshInstance3D
+
+
+func set_material() -> ShaderMaterial:
+	return null if _set == null else _set.material_override as ShaderMaterial
+
 func load_walk(path: String) -> bool:
+	if OS.get_environment("MM_SPLAT") != "dots" and load_set(path.replace(".walk.bin", ".set.bin")):
+		return true
 	var f := FileAccess.open(path, FileAccess.READ)
 	var kind := "" if f == null else f.get_buffer(4).get_string_from_ascii()
 	if kind == "MMS2":

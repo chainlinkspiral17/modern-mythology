@@ -27146,6 +27146,23 @@ Tried here with a stand-in painter only. Next targets: the first real painting;
 gaps behind things (more angles where the splat is open); live 3D John and
 Frasier inside; the Deck's ms a frame at 2 to 3 million splats.
 
+### STAGED SCENES, draft 3 (2026-12-24, evening): calmer people, real hands, hints instead of effects
+
+Andy's notes on draft 2, and what changed: "animation is juddery and characters tremble" (the paint's own noise and restless
+idles; both gone, people stand still and attend to each other) · "cuts between shots feel bad" (eyelines and distances redone,
+dissolves where the light jumps) · portraits doubling the staged people (GameEngine: the stage directs itself) · "windows are
+just paintings" (StageBeyond: a town, a river and rain beyond the glass) · "characters lose mass and twist like paper"
+(soft_joints.py) · the stranger's hood (mend_hood.py) and mouth (graft_mouth.py) · "Subtle character shaders. Hints. Not
+sledgehammers." (SplatStage.FX_MOST) · "Basic continuity errors" (tools/figure/continuity.py reads a filmed scene and names
+every hand, prop and position that jumps at a cut; Frasier's phone now rests in his hand, comes out of his jacket and goes back)
+· "he just disappears" (John watches the stranger go, and the bell). BodyPlay: a hand that changes orders turns the short way and
+never snaps. Coffee steams, the jukebox glows and hums, dust hangs in the lamps (StageLife).
+New tools: **tools/studio.sh** opens the SPLAT STUDIO (flag holes, lights, windows and what stands beyond them, saved in
+tools/splat/fixes/); **characters.html** in the Hero Tool checks a model's bones, hands and joints; paint_set.py lays the
+paintings on the 3D set's own surfaces (*.set.bin), so nothing is missing where no picture looked.
+Next: the stranger down the gangway in the rain (waits for the painted riverfront); a clip of the exit for Andy; chapters 2 and
+on with the figures that are most complete; the wishlist (moving water, precipitation, fire and smoke with a speed, binaural sound).
+
 ### STAGED SCENES, draft 2 (2026-12-24): chapters 0 and 1 played inside the splats
 
 Andy: "get ch 0,1 fully staged and directed within the splats"; "John's model is

@@ -18,7 +18,7 @@
 // patches over certain areas, not the whole scene. Give it movement and animation."
 shader_type spatial;
 render_mode unshaded, depth_test_disabled, depth_draw_never, cull_disabled, shadows_disabled, fog_disabled;
-uniform sampler2D screen : hint_screen_texture, repeat_disable, filter_nearest;
+uniform sampler2D screen : hint_screen_texture, repeat_disable, filter_linear;
 uniform sampler2D deep : hint_depth_texture, repeat_disable, filter_nearest;
 uniform float reach = 1.0;        // pixels between the spots it reads
 uniform float calm = 90.0;        // how firmly the calmest patch wins
@@ -74,34 +74,36 @@ void fragment() {
 	}
 
 	// ── the brush
-	vec2 px = reach * one;
-	vec3 sum[4] = {vec3(0.0), vec3(0.0), vec3(0.0), vec3(0.0)};
-	vec3 sq[4] = {vec3(0.0), vec3(0.0), vec3(0.0), vec3(0.0)};
-	float n[4] = {0.0, 0.0, 0.0, 0.0};
-	for (int y = -2; y <= 2; y++) {
-		for (int x = -2; x <= 2; x++) {
-			vec2 uv = at + vec2(float(x), float(y)) * px;
-			float w = step(0.0000001, textureLod(deep, uv, 0.0).r);
-			vec3 c = textureLod(screen, uv, 0.0).rgb * w;
-			vec3 cc = c * c;
-			if (x <= 0 && y <= 0) { sum[0] += c; sq[0] += cc; n[0] += w; }
-			if (x >= 0 && y <= 0) { sum[1] += c; sq[1] += cc; n[1] += w; }
-			if (x <= 0 && y >= 0) { sum[2] += c; sq[2] += cc; n[2] += w; }
-			if (x >= 0 && y >= 0) { sum[3] += c; sq[3] += cc; n[3] += w; }
+	vec3 c = textureLod(screen, at, 0.0).rgb;
+	if (strength > 0.0) {                                  // for splats only: a painted set (painted_set.gdshader) is clean as it is
+		vec2 px = reach * one;
+		vec3 sum[4] = {vec3(0.0), vec3(0.0), vec3(0.0), vec3(0.0)};
+		vec3 sq[4] = {vec3(0.0), vec3(0.0), vec3(0.0), vec3(0.0)};
+		float n[4] = {0.0, 0.0, 0.0, 0.0};
+		for (int y = -2; y <= 2; y++) {
+			for (int x = -2; x <= 2; x++) {
+				vec2 uv = at + vec2(float(x), float(y)) * px;
+				float w = step(0.0000001, textureLod(deep, uv, 0.0).r);
+				vec3 c = textureLod(screen, uv, 0.0).rgb * w;
+				vec3 cc = c * c;
+				if (x <= 0 && y <= 0) { sum[0] += c; sq[0] += cc; n[0] += w; }
+				if (x >= 0 && y <= 0) { sum[1] += c; sq[1] += cc; n[1] += w; }
+				if (x <= 0 && y >= 0) { sum[2] += c; sq[2] += cc; n[2] += w; }
+				if (x >= 0 && y >= 0) { sum[3] += c; sq[3] += cc; n[3] += w; }
+			}
 		}
+		vec3 all = vec3(0.0);
+		float weight = 0.0;
+		for (int i = 0; i < 4; i++) {
+			if (n[i] < 2.0) { continue; }
+			vec3 m = sum[i] / n[i];
+			vec3 vv = max(sq[i] / n[i] - m * m, vec3(0.0));
+			float w = 1.0 / (1.0 + pow(sqrt(vv.r + vv.g + vv.b) * calm, 4.0));
+			all += m * w;
+			weight += w;
+		}
+		if (weight > 0.0) { c = mix(c, all / weight, strength); }
 	}
-	vec3 all = vec3(0.0);
-	float weight = 0.0;
-	for (int i = 0; i < 4; i++) {
-		if (n[i] < 2.0) { continue; }
-		vec3 m = sum[i] / n[i];
-		vec3 vv = max(sq[i] / n[i] - m * m, vec3(0.0));
-		float w = 1.0 / (1.0 + pow(sqrt(vv.r + vv.g + vv.b) * calm, 4.0));
-		all += m * w;
-		weight += w;
-	}
-	vec3 was = textureLod(screen, at, 0.0).rgb;
-	vec3 c = weight > 0.0 ? mix(was, all / weight, strength) : was;
 
 	// ── the lens
 	if (lens > 0.0) {
@@ -142,7 +144,19 @@ void fragment() {
 			float wide = worn[i].w * (0.86 + 0.14 * sin(t * 0.8 + float(i) * 2.1));
 			deepness = max(deepness, (1.0 - distance(place, worn[i].xyz) / wide) * 2.2 + fray * 0.55);
 		}
-		if (!named) {
+		if (!named && round_him > 0.5) {       // Andy, 2026-12-24: "Hints. Not sledgehammers.": a few letters beside him, now and then, and gone
+			vec3 eye = INV_VIEW_MATRIX[3].xyz;
+			float turn_ = t / 9.0;
+			float k_ = floor(turn_);
+			float up_ = fract(turn_);
+			float shows = smoothstep(0.0, 0.30, up_) * smoothstep(0.80, 0.45, up_) * step(0.40, hash(vec2(k_, 5.0)));
+			float side = hash(vec2(k_, 2.0)) < 0.5 ? -1.0 : 1.0;
+			vec3 spot = source + INV_VIEW_MATRIX[0].xyz * side * (0.34 + 0.22 * hash(vec2(k_, 3.0))) + INV_VIEW_MATRIX[1].xyz * (0.34 * hash(vec2(k_, 4.0)) - 0.10);
+			vec3 ahead = -INV_VIEW_MATRIX[2].xyz;
+			vec3 way = place - eye;
+			vec3 seen_ = eye + way * dot(source - eye, ahead) / max(dot(way, ahead), 0.05);     // where it stands in the picture, brought to his distance
+			deepness = (1.0 - distance(seen_, spot) / 0.24) * 1.1 + fray * 0.22 - (1.0 - shows) * 2.4 - 0.1 * (1.0 - step(0.5, hash(vec2(floor(place.x * 9.0), floor(place.y * 9.0)))));
+		} else if (!named) {
 			vec3 q = place * 0.85 + vec3(t * 0.045, -t * 0.03, t * 0.038);
 			float isle = sin(q.x * 1.9 + 1.3 * sin(q.z * 1.4)) * sin(q.y * 2.3 + 1.1 * sin(q.x * 1.2)) * sin(q.z * 1.7 + 0.9 * sin(q.y * 1.6)) * 2.1;
 			vec3 eye = INV_VIEW_MATRIX[3].xyz;
@@ -180,12 +194,12 @@ void fragment() {
 			int k = int(clamp(bright * 7.0 + 1.6 + hash(cell + flip) * 3.0 - 1.5 + head * 3.0, 1.0, 9.0));
 			float ink = letter(k, f);
 			vec3 lit = tone * 1.5 + mix(vec3(0.05, 0.30, 0.16), vec3(0.75, 1.0, 0.82), head) * (0.10 + 0.55 * tail);
-			vec3 code = tone * (0.20 - 0.08 * tail) + ink * lit * (0.40 + 0.85 * tail);
+			vec3 code = tone * (1.0 - 0.28 * ink) + ink * lit * (0.30 + 0.70 * tail);                    // written on the wall: the wall stays
 			float broken = hash(vec2(col, home) + floor(t * 2.0 + hash(vec2(home, col)) * 5.0) * 0.37);       // letters at the edge come and go
 			float open = smoothstep(-0.10, 0.45, deepness + (broken - 0.5) * 0.7);
 			float rim = smoothstep(-0.2, 0.1, deepness) * smoothstep(0.55, 0.15, deepness);
-			code += ink * vec3(0.10, 0.75, 0.42) * rim * 0.45;
-			c = mix(c, code, open * clamp(thin * 1.55, 0.0, 0.9));
+			code += ink * vec3(0.10, 0.55, 0.32) * rim * 0.16;
+			c = mix(c, code, open * clamp(thin * 1.8, 0.0, 0.7));
 		}
 	}
 

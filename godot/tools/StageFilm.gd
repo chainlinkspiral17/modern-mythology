@@ -11,6 +11,7 @@ const StageView := preload("res://scripts/vn/StageView.gd")
 
 var st: Node3D
 var args := {}
+var _now_node := ""
 
 
 func _ready() -> void:
@@ -41,6 +42,7 @@ func _ready() -> void:
 		spec["brush"] = args["brush"] == "1"
 	var view := StageView.new()
 	add_child(view)
+	view.soft = not args.has("stills")
 	if args.has("fine"):                       # drawn this many times finer than shown
 		view.fine(float(args["fine"]))
 	view.people_level = float(args.get("people", 1.0))
@@ -59,12 +61,19 @@ func _ready() -> void:
 		a.volume_db = float(s.get("db", 0.0))
 		add_child(a)
 		a.play()
+	if args.has("trace"):
+		_log = FileAccess.open(String(args["trace"]), FileAccess.WRITE)
+	if args.has("joins"):
+		_joins = FileAccess.open(String(args["joins"]), FileAccess.WRITE)
+	if args.has("poses"):
+		_poses = FileAccess.open(String(args["poses"]), FileAccess.WRITE)
 	for r: Array in reels:
 		if not only.is_empty() and not only.has(r[0]):
 			st.call("leap", r[1])
 		elif args.has("stills"):
 			await _stills(r)
 		else:
+			_now_node = String(r[0])
 			if not (r[1] as Array).is_empty():
 				st.call("run", r[1])
 			if r[3] != "":
@@ -82,6 +91,10 @@ func _ready() -> void:
 ## a third in and near the end of every shot, the time between played without being drawn
 func _stills(r: Array) -> void:
 	st.set_process(false)
+	_now_node = String(r[0])
+	var at_: Array = [0.3, 0.92]
+	if args.has("at"):                         # --at .02,.98: the first and the last of every shot, for the joins
+		at_ = Array(String(args["at"]).split(",")).map(func(x: String) -> float: return float(x))
 	var shots: Array = r[1]
 	for k in shots.size():
 		st.call("run", [shots[k]])
@@ -89,13 +102,103 @@ func _stills(r: Array) -> void:
 			st.call("say", r[3])
 		var long := minf(float(shots[k].get("t", maxf(float(r[2]), 6.0))), 12.0)
 		var t := 0.0
-		for m in 2:
-			while t < long * [0.3, 0.92][m]:
+		for m in at_.size():
+			while t < long * float(at_[m]):
 				for who: Dictionary in (st.get("_who") as Dictionary).values():
 					if who.has("portrait"):
 						(who["portrait"] as Node).call("_process", 1.0 / 15.0)
+				st.set("_ear", Callable())               # the voice goes by the pictures' clock, not the wall's
 				st.call("_process", 1.0 / 15.0)
 				t += 1.0 / 15.0
+				if _poses != null and int(t * 15.0) % 3 == 0:
+					_pose_row()
+				if _joins != null:
+					_join_row(k, t)
+			for who: Dictionary in (st.get("_who") as Dictionary).values():      # drawing takes long here: nobody may move on meanwhile by the wall's clock
+				if who.has("portrait"):
+					(who["portrait"] as Node).set_process(false)
 			await get_tree().process_frame
 			await RenderingServer.frame_post_draw
-			get_viewport().get_texture().get_image().save_jpg("%s/n%02d_%d%s.jpg" % [args["stills"], int(r[0]), k, "ab"[m]], 0.92)
+			get_viewport().get_texture().get_image().save_jpg("%s/n%02d_%d%s.jpg" % [args["stills"], int(r[0]), k, "abcdefghijklmnop"[m]], 0.92)
+
+
+# --trace FILE: where everybody's joints and the camera are, frame by frame (tools/figure/shake.py reads it)
+var _log: FileAccess
+
+## --poses FILE: every bone of everybody who is seen, four times a second (tools/figure/joints.py reads it)
+var _poses: FileAccess
+var _tick := 0
+
+func _pose_row() -> void:
+	var row := {"node": _now_node, "who": {}}
+	for id: String in st.get("_who"):
+		var w: Dictionary = st.get("_who")[id]
+		if not (w["node"] as Node3D).visible:
+			continue
+		var sk: Skeleton3D = w["bones"]
+		var o := {}
+		for i in sk.get_bone_count():
+			var t := sk.get_bone_global_pose(i)
+			var q := t.basis.get_rotation_quaternion()
+			o[sk.get_bone_name(i)] = [t.origin.x, t.origin.y, t.origin.z, q.x, q.y, q.z, q.w]
+		row["who"][id] = o
+		for sd: String in w["body"].asks:
+			var v: Vector2 = w["body"].asks[sd]
+			o["ask_" + sd] = [v.x, v.y]
+	_poses.store_line(JSON.stringify(row))
+
+
+## --joins FILE (with --stills): what is in the picture and where, every step (tools/figure/continuity.py reads it)
+var _joins: FileAccess
+
+func _join_row(k: int, t: float) -> void:
+	var cam: Camera3D = st.get("camera")
+	var shot: Dictionary = st.get("_shot")
+	var wide := get_viewport().get_visible_rect().size
+	var view: SubViewport = cam.get_viewport()
+	var size := Vector2(view.size)
+	var seen := func(p: Vector3) -> Array:
+		if cam.is_position_behind(p):
+			return [-9, -9, 0]
+		var q := cam.unproject_position(p) / size
+		return [snappedf(q.x, 0.001), snappedf(q.y, 0.001), snappedf(cam.position.distance_to(p), 0.01)]
+	var row := {"node": _now_node, "shot": k, "t": snappedf(t, 0.01), "id": shot.get("id", ""), "fov": snappedf(cam.fov, 0.1), "wide": wide.x / wide.y, "who": {}, "props": {}}
+	for id: String in st.get("_who"):
+		var w: Dictionary = st.get("_who")[id]
+		var n: Node3D = w["node"]
+		if not n.visible:
+			continue
+		var sk: Skeleton3D = w["bones"]
+		var o := {"at": [n.global_position.x, n.global_position.y, n.global_position.z], "yaw": n.rotation.y, "do": String((w["act"] as Dictionary).get("do", ""))}
+		for b: String in ["head", "hand_l", "hand_r"]:
+			var p := sk.global_transform * sk.get_bone_global_pose(sk.find_bone(b)).origin
+			o[b] = [snappedf(p.x, 0.001), snappedf(p.y, 0.001), snappedf(p.z, 0.001)]
+			o["see_" + b] = seen.call(p)
+		row["who"][id] = o
+	for id: String in st.get("_props"):
+		var p: Node3D = st.get("_props")[id]
+		var g := p.global_position
+		row["props"][id] = {"at": [snappedf(g.x, 0.001), snappedf(g.y, 0.001), snappedf(g.z, 0.001)], "see": seen.call(g), "held": p.has_meta("held") or p.has_meta("grip") or p is BoneAttachment3D}
+	_joins.store_line(JSON.stringify(row))
+
+
+func _process(_d: float) -> void:
+	_tick += 1
+	if _poses != null and st != null and is_instance_valid(st) and _tick % 8 == 0:
+		_pose_row()
+	if _log == null or st == null or not is_instance_valid(st):
+		return
+	var cam: Camera3D = st.get("camera")
+	var row := {"cam": [cam.position.x, cam.position.y, cam.position.z, -cam.basis.z.x, -cam.basis.z.y, -cam.basis.z.z, cam.fov], "who": {}, "shot": var_to_str((st.get("_shot") as Dictionary).get("from")), "node": _now_node}
+	for id: String in st.get("_who"):
+		var w: Dictionary = st.get("_who")[id]
+		if not (w["node"] as Node3D).visible:
+			continue
+		var sk: Skeleton3D = w["bones"]
+		var o := {}
+		for b: String in ["hips", "chest", "head", "hand_l", "hand_r", "fore_l", "fore_r", "foot_l", "foot_r"]:
+			var t := sk.global_transform * sk.get_bone_global_pose(sk.find_bone(b))
+			var f := t * Vector3(0, 0.0, 0.12)
+			o[b] = [t.origin.x, t.origin.y, t.origin.z, f.x, f.y, f.z]
+		row["who"][id] = o
+	_log.store_line(JSON.stringify(row))

@@ -3749,6 +3749,13 @@ def _angle_studio():
     return angle_studio
 
 
+def _character_studio():
+    if str(TOOLS / "figure") not in sys.path:
+        sys.path.insert(0, str(TOOLS / "figure"))
+    import character_studio
+    return character_studio
+
+
 def make_handler(runner, roster_path):
     class Handler(SimpleHTTPRequestHandler):
         # Static: /hero_uploader/... and anything under godot/tools; plus
@@ -3870,6 +3877,8 @@ def make_handler(runner, roster_path):
                 return self._json(voice_recast.performance((q.get("key") or [""])[0]))
             if p == "/api/angles":                  # ANGLES: a place painted from many angles → one splat
                 return self._json(_angle_studio().places({"low": 0.05, "medium": 0.07, "high": 0.12, "xhigh": 0.17}))
+            if p == "/api/characters":              # CHARACTERS: bones and joints for a model, and its checks
+                return self._json(_character_studio().figures(load_roster(roster_path)))
             if p == "/api/angles/job":
                 return self._json(_angle_studio().job())
             if p == "/api/scenes":
@@ -4048,6 +4057,13 @@ def make_handler(runner, roster_path):
                 try:
                     req = json.loads(self._body().decode("utf-8") or "{}")
                     return self._json(set_prop_tier(str(req.get("slug") or ""), str(req.get("tier") or ""), roster_path))
+                except Exception as ex:  # noqa: BLE001
+                    return self._json({"error": str(ex)}, 400)
+            if p == "/api/characters/run":
+                if self.client_address[0] not in ("127.0.0.1", "::1"):
+                    return self._json({"error": "localhost only"}, 403)
+                try:
+                    return self._json(_character_studio().start(json.loads(self._body().decode("utf-8") or "{}"), sys.modules[__name__]))
                 except Exception as ex:  # noqa: BLE001
                     return self._json({"error": str(ex)}, 400)
             if p in ("/api/angles/run", "/api/angles/take"):

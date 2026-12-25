@@ -906,6 +906,7 @@ var _play: FacePlay = null         # what the face does by itself (draft 2)
 var _bones: Skeleton3D = null
 var _bone: Dictionary = {}         # neck / head / eye_l / eye_r -> index
 var aim := Vector2.ZERO            ## where the head is turned on top of its own play: pitch down, yaw left (SplatStage.gd)
+var calm := 0.0                       ## 0 the portrait's own liveliness .. 1 somebody in a scene who stays put (FacePlay)
 var eye_aim: Variant = null            ## a stage says where the eyes rest, seen from the head (pitch, yaw); null: they do as they like
 var body: BodyPlay = null          ## arms, hands, weight (BodyPlay.gd); null for a figure without tools/figure/rig_body.py's bones
 
@@ -966,6 +967,7 @@ func _move_face(delta: float) -> void:
 	if _face == null or not is_instance_valid(_face) or _play == null:
 		return
 	_play.mood = _mood_id
+	_play.calm = calm
 	var want: Dictionary = _play.step(delta)
 	var k: float = 1.0 - exp(-FACE_EASE * delta)
 	for m: String in _face_now:

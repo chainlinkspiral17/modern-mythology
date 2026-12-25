@@ -31,6 +31,8 @@ TAKES = {
     'walk': ('82_08', 9.2, 13.6, 'go'), 'walk_easy': ('104_19', 2.2, 5.6, 'go'), 'walk_heavy': ('82_10', 1.4, 4.4, 'go'), 'walk_plain': ('35_01', 0.1, 9.0, 'go')}
 # how far an arm may leave the way it hangs, for hands that talk too big for a diner
 FPS = 30
+# frames of smoothing each way, and how much of the movement stays
+CALM = {'stand': (26, .45), 'stand_listen': (26, .40), 'stand_wait': (26, .40), 'stand_wait2': (26, .40), 'stand_lean': (22, .4), 'sit': (22, .45), 'sip': (6, .9), 'clean': (6, .9), 'talk': (7, .62), 'talk_small': (7, .70), 'sit_talk': (7, .62)}
 
 
 def quat(R):
@@ -47,7 +49,7 @@ def soft(x, n):                                              # a little smoothin
     k = np.hanning(2 * n + 3)[1:-1]; k /= k.sum(); p = np.pad(x, [(n, n)] + [(0, 0)] * (x.ndim - 1), 'edge'); return np.apply_along_axis(lambda v: np.convolve(v, k, 'valid'), 0, p)
 
 
-def take(folder, rec, a, b, kind):
+def take(folder, rec, a, b, kind, name=''):
     N, par, off, dt, R, P = bvh.load(os.path.join(folder, 'data', '%03d' % int(rec.split('_')[0]), rec + '.bvh'), 4); j = {k: N.index(v) for k, v in BONES.items()}
     R0, P0 = R[0], P[0]; leg = np.mean([P0[j['thigh_l'], 1], P0[j['thigh_r'], 1]]) - np.mean([P0[j['foot_l'], 1], P0[j['foot_r'], 1]])
     s = slice(1 + int(a / dt), 1 + int(b / dt)); D = np.stack([R[s, j[k]] @ R0[j[k]].T for k in BONES], 1); mid = (P[s, j['thigh_l']] + P[s, j['thigh_r']]) / 2; ank = np.stack([P[s, j['foot_l']], P[s, j['foot_r']]], 1)
@@ -65,7 +67,13 @@ def take(folder, rec, a, b, kind):
             if sn > 1e-6 and sn < .7: K = np.array([[0, -ax[2], ax[1]], [ax[2], 0, -ax[0]], [-ax[1], ax[0], 0]]); fix = np.eye(3) + K + K @ K / (1 + f[1]); D[:, b_] = np.einsum('ij,tjk->tik', fix, D[:, b_])
     Q = quat(D)
     for t in range(1, n): Q[t][(Q[t] * Q[t - 1]).sum(-1) < 0] *= -1
-    Q = soft(Q, 1); Q /= np.linalg.norm(Q, axis=-1, keepdims=True); speed = 0.0; ground = low.mean()
+    # Andy, 2026-12-24: "characters tremble like they're infirmed", "they seem agitated and restless and can't stay still".
+    # Close up a millimetre is three pixels: somebody who stands or sits keeps only the slow half of what was recorded, and less of it
+    slow, keep = CALM.get(name, (1, 1.0))
+    Q = soft(Q, slow); mid = soft(mid, slow) if kind == 'stay' else mid
+    if kind == 'stay':
+        ank = soft(ank, slow); mean = Q / np.linalg.norm(Q, axis=-1, keepdims=True); mean = np.median(mean, 0); Q = mean + (Q - mean) * keep; mid = np.median(mid, 0) + (mid - np.median(mid, 0)) * keep; ank = np.median(ank, 0) + (ank - np.median(ank, 0)) * keep; on[:] = True
+    Q /= np.linalg.norm(Q, axis=-1, keepdims=True); speed = 0.0; ground = low.mean()
     if kind == 'go':
         t = np.arange(n) * dt; vz = np.polyfit(t, mid[:, 2], 1); vx = np.polyfit(t, mid[:, 0], 1); speed = vz[0]
         for p in (mid, ank[:, 0], ank[:, 1]): p[:, 2] -= np.polyval(vz, t); p[:, 0] -= np.polyval(vx, t)
@@ -91,7 +99,7 @@ def main():
     folder, out = sys.argv[1:3]; os.makedirs(out, exist_ok=True); J = {'fps': FPS, 'bones': list(BONES), 'source': 'CMU Graphics Lab Motion Capture Database, mocap.cs.cmu.edu (NSF EIA-0196217)', 'takes': {}}; raw = b''; only = sys.argv[3:]
     for name, (rec, a, b, kind) in TAKES.items():
         if only and name not in only: continue
-        o, q, m, k, on, dt = take(folder, rec, a, b, kind); n = o['n']; assert abs(dt - 1 / FPS) < 1e-3, dt
+        o, q, m, k, on, dt = take(folder, rec, a, b, kind, name); n = o['n']; assert abs(dt - 1 / FPS) < 1e-3, dt
         row = np.concatenate([(q * 32767).reshape(n, -1), m * 8192, k.reshape(n, -1) * 8192, on * 1.0], 1).round().clip(-32767, 32767).astype('<i2'); o['at'] = len(raw) // 2; o['wide'] = row.shape[1]; raw += row.tobytes(); J['takes'][name] = o
         print('%-13s %s %5.1f s  seam %.3f  speed %.2f  feet carry %s' % (name, rec, n / FPS, o['seam'], o['speed'], on.mean(0).round(2)))
     json.dump(J, open(os.path.join(out, 'takes.json'), 'w')); open(os.path.join(out, 'takes.bin'), 'wb').write(raw); print(len(raw), 'bytes')

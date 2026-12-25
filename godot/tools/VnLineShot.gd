@@ -14,6 +14,7 @@ extends Node
 
 const ENGINE := preload("res://scenes/game/GameEngine.tscn")
 var _args: Dictionary = {}
+var _seen := 0
 
 
 func _ready() -> void:
@@ -42,12 +43,39 @@ func _run() -> void:
 		var eng: Node = ENGINE.instantiate()
 		get_tree().root.add_child(eng)
 		await get_tree().process_frame
+		_coarse(eng)
 		eng.call("start", int(sc.get("vol", 1)), scene_id, -1, max(node_i, 1))
+		_coarse(eng)
+		var t0 := Time.get_ticks_msec()
 		for i in wait:
 			await get_tree().process_frame
+		print("[VnLineShot] %.0f ms a frame, %d objects, %d draws" % [float(Time.get_ticks_msec() - t0) / wait, Performance.get_monitor(Performance.RENDER_TOTAL_OBJECTS_IN_FRAME), Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME)])
+		if _args.has("views"):
+			for v: Node in get_tree().root.find_children("*", "SubViewport", true, false):
+				print("   view ", (v as SubViewport).size, " mode ", (v as SubViewport).render_target_update_mode, " ", v.get_path())
 		await RenderingServer.frame_post_draw
 		get_viewport().get_texture().get_image().save_png("%s/%s__%d.png" % [out, scene_id, node_i])
 		print("[VnLineShot] %s:%d" % [scene_id, node_i])
+		if _args.has("look"):                # --look 7: J on this line, that many pictures of it, and back
+			for i in 240:
+				if bool(eng.call("_can_enter_stillness")):
+					break
+				await get_tree().process_frame
+			var keys: Array[int] = [KEY_J]
+			for i in maxi(int(String(_args["look"])) - 1, 0):
+				keys.append(KEY_RIGHT)
+			keys.append(KEY_J)
+			for key: int in keys:
+				var e := InputEventKey.new()
+				e.keycode = key as Key
+				e.pressed = true
+				Input.parse_input_event(e)
+				for i in wait:
+					await get_tree().process_frame
+				await RenderingServer.frame_post_draw
+				_seen += 1
+				print("[look] %d on %s" % [_seen, str(eng.get("_still_on"))])
+				get_viewport().get_texture().get_image().save_png("%s/%s__%d_look%02d.png" % [out, scene_id, node_i, _seen])
 		for k in nxt:
 			eng.call("_advance")
 			await get_tree().process_frame
@@ -60,3 +88,12 @@ func _run() -> void:
 		for i in 10:
 			await get_tree().process_frame
 	get_tree().quit(0)
+
+
+## --coarse .3: a staged scene drawn at that share of its size, for a machine with no graphics card
+func _coarse(eng: Node) -> void:
+	var v: Variant = eng.get("_stage_view")
+	if _args.has("coarse") and v is Node and is_instance_valid(v):
+		(v as Node).call("fine", float(String(_args["coarse"])))
+		if v.get("stage") != null:
+			(v.get("stage") as Node).set("most_step", 1.0)

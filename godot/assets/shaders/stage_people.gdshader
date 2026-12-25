@@ -30,6 +30,7 @@ uniform float look_crush = 0.25;
 uniform float look_pigment = 0.30;
 uniform vec4 look_shadow : source_color = vec4(0.10, 0.09, 0.14, 1.0);
 uniform float show_mask = 0.0;
+uniform float over = 1.0;                                  // the picture before a cut, going
 
 void fragment() {
 	vec2 px = TEXTURE_PIXEL_SIZE * reach;
@@ -92,4 +93,5 @@ void fragment() {
 		float a = clamp(texture(TEXTURE, uv).a + (g_tooth - 0.5) * 1.2 * look_bleed * look * edge, 0.0, 1.0);
 		COLOR = vec4(mix(plain.a > 0.5 ? k.rgb : plain.rgb, clamp(col, 0.0, 1.0), a), 1.0);
 	}
+	COLOR.a = over;
 }

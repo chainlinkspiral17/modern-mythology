@@ -42,6 +42,7 @@ const HEAD_REST := {"sad": 3.0, "tired": 3.5, "angry": 2.0, "happy": -1.0}
 var role: int = IDLE
 var mood: String = "neutral"
 var temper: float = 1.0                 # a character's own size of movement
+var calm: float = 0.0                   # 0 a portrait that has to hold a line alone .. 1 somebody in a scene, who listens and stays put
 var side: float = 0.0                   # -1 / +1: which way the other one stands (screen left / right)
 var track: Dictionary = {}              # the line being heard, whoever says it
 var at: float = 0.0                     # seconds into it
@@ -81,7 +82,8 @@ func step(dt: float) -> Dictionary:
 		_role_was = role
 		_was = -1.0
 		if role == SPEAK:                    # to begin, a glance to where the words are
-			_look_off(0.45 + 0.4 * _rng.randf())
+			if _rng.randf() > calm:
+				_look_off(0.45 + 0.4 * _rng.randf())
 		elif role == LISTEN:
 			_look_back()
 		elif role == THINK:
@@ -122,8 +124,8 @@ func _hear(e: float) -> void:
 func _beat(s: float, e: float) -> void:
 	match role:
 		SPEAK:
-			if _rng.randf() < 0.35 + 0.6 * s:
-				_nods.append([0.0, s * e * _rng.randf_range(0.75, 1.15), 1.0 if _rng.randf() < 0.85 else -0.7])
+			if _rng.randf() < (0.35 + 0.6 * s) * (1.0 - 0.8 * calm):
+				_nods.append([0.0, s * e * _rng.randf_range(0.75, 1.15) * (1.0 - 0.45 * calm), 1.0 if _rng.randf() < 0.85 else -0.7])
 			if s > 0.6 and _rng.randf() < 0.5:
 				var tilt := _rng.randf()
 				_brows.append([0.0, s * e * _rng.randf_range(0.35, 0.75), 1.0 if tilt < 0.7 else 0.35, 1.0 if tilt > 0.25 else 0.4])
@@ -140,10 +142,11 @@ func _break(length: float) -> void:
 		_pose = Vector3(_rng.randf_range(-1.4, 1.8), _rng.randf_range(-3.6, 3.6), _rng.randf_range(-2.8, 2.8))
 		if _rng.randf() < 0.65:
 			_blink_now()
-		if length > 0.22 and _rng.randf() < 0.55:
+		_pose *= 1.0 - 0.6 * calm
+		if length > 0.22 and _rng.randf() < 0.55 * (1.0 - 0.85 * calm):
 			_look_off(minf(length + 0.25, 1.1))
 	elif role == LISTEN:
-		if _rng.randf() < 0.45:              # yes, go on
+		if _rng.randf() < 0.45 * (1.0 - 0.6 * calm):              # yes, go on
 			_nods.append([-0.12, 0.75, 1.0])
 			if _rng.randf() < 0.4:
 				_nods.append([-0.50, 0.5, 1.0])
@@ -188,11 +191,12 @@ func _wander(dt: float) -> void:
 	var leave: float = {SPEAK: 0.22, LISTEN: 0.10, THINK: 0.60, IDLE: 0.16}[role]
 	if mood == "nervous":
 		leave += 0.25
+	leave *= 1.0 - 0.8 * calm
 	if _rng.randf() < leave:
 		_look_off(_rng.randf_range(0.35, 1.0) if role != THINK else _rng.randf_range(1.2, 2.6))
 	else:                                    # one eye, the other, the mouth: a small hop
-		_hold = _rng.randf_range(0.35, 1.7)
-		_gaze = Vector2(_rng.randf_range(-0.8, 2.4), side * 5.0 + _rng.randf_range(-2.4, 2.4))
+		_hold = _rng.randf_range(0.35, 1.7) * (1.0 + 1.6 * calm)
+		_gaze = Vector2(_rng.randf_range(-0.8, 2.4), side * 5.0 + _rng.randf_range(-2.4, 2.4)) * (1.0 - 0.4 * calm)
 
 
 # ── the lids ────────────────────────────────────────────────────
@@ -278,19 +282,20 @@ func _face(e: float) -> Dictionary:
 func _move(dt: float, e: float) -> void:
 	_end_brow = maxf(0.0, _end_brow - dt * 0.9)
 	var nod := 0.0
+	var rise := lerpf(0.13, 0.24, calm)
 	for i in range(_nods.size() - 1, -1, -1):
 		_nods[i][0] = float(_nods[i][0]) + dt
 		var a: float = _nods[i][0]
-		if a > 1.1:
+		if a > 1.6:
 			_nods.remove_at(i)
 		elif a > 0.0:                        # down on the syllable, up again slower
-			nod += float(_nods[i][1]) * float(_nods[i][2]) * (a / 0.13) * exp(1.0 - a / 0.13)
+			nod += float(_nods[i][1]) * float(_nods[i][2]) * (a / rise) * exp(1.0 - a / rise)
 	for b: Array in _brows:
 		b[0] = float(b[0]) + dt
 	_pose_now = _pose_now.lerp(_pose if role in [SPEAK, THINK] else _pose * 0.35, 1.0 - exp(-2.6 * dt))
 	_gaze_now = _gaze_now.lerp(_gaze, 1.0 - exp(-38.0 * dt))         # the jump
 	_turn_now = _turn_now.lerp(_gaze * 0.28, 1.0 - exp(-4.5 * dt))    # the head comes after
-	var life: float = (1.0 if role == SPEAK else 0.6) * e
+	var life: float = (1.0 if role == SPEAK else 0.6) * e * (1.0 - 0.72 * calm)
 	var drift := Vector3(
 		0.75 * sin(_t * 0.61 + _seed) + 0.35 * sin(_t * 1.73 + _seed * 2.3),
 		1.05 * sin(_t * 0.43 + _seed * 1.7) + 0.45 * sin(_t * 1.21 + _seed * 3.1),
@@ -300,5 +305,5 @@ func _move(dt: float, e: float) -> void:
 		h.z += 2.0 * smoothstep(0.0, 0.5, _end_brow) * (1.0 if _seed > 50.0 else -1.0)
 	head = h * D
 	# the eyes keep their aim while the head moves under them
-	var jit := Vector2(sin(_t * 7.3 + _seed), sin(_t * 9.1 + _seed * 2.0)) * 0.12
+	var jit := Vector2(sin(_t * 7.3 + _seed), sin(_t * 9.1 + _seed * 2.0)) * 0.12 * (1.0 - 0.7 * calm)
 	eyes = Vector2(clampf(_gaze_now.x - (h.x - float(HEAD_REST.get(mood, 0.0)) * 0.6), -14.0, 16.0), clampf(_gaze_now.y - h.y, -20.0, 20.0)) * D + jit * D

@@ -65,7 +65,7 @@ def main():
     mat = hm.visual.material
     HT, HB = np.asarray(mat.baseColorTexture.convert('RGB')), np.asarray(mat.normalTexture.convert('RGB'))
     ctr = HV[HF].mean(1)
-    gl = spec.get('glasses'); cx = spec['mid']
+    gl = spec.get('glasses'); cx = spec['mid']; mouth_only = spec.get('mouth_only', False)          # a face half hidden (the Stranger's), wrapped from the nose down
     ys, zs = spec['seam'][1] - .6512, spec['seam'][2] - .1213          # heights and depths below were measured on Frasier; the lips carry them over
     units_dir = 'expression/units/%s/' % max(spec['heritage'], key=spec['heritage'].get)
 
@@ -74,6 +74,7 @@ def main():
     def behind_glasses(P, grow=0.0):
         x, y, z = P[..., 0], P[..., 1], P[..., 2]
         m = np.zeros(x.shape, bool)
+        if mouth_only: return m                   # only the mouth is new: the eyes stay the hero's own
         if gl is None:                     # no glasses: only the painted eyes go
             for ex, ey, _z in spec['eyes_at']:
                 m |= (((x - ex) / (spec['redo'][0] + grow)) ** 2 + ((y - ey) / (spec['redo'][1] + grow)) ** 2 < 1) & (z > spec['patch']['z'] - .01)
@@ -159,11 +160,16 @@ def main():
     # the patch: the face up to the hairline, the ears and under the jaw
     px = spec['patch']
     lim = np.minimum.reduce([P[:, 1] - px['y'][0], px['y'][1] - P[:, 1], (P[:, 2] - px['z']),
-                             np.where(P[:, 1] < px['jaw'][0], P[:, 2] - px['jaw'][1], 1)])
+                             np.where(P[:, 1] < px['jaw'][0], P[:, 2] - px['jaw'][1], 1)] +
+                            [np.where(P[:, 1] > y_, w_ - np.abs(P[:, 0] - cx), 1) for y_, w_ in px.get('narrow', [])])          # above this height no wider than that
     cav = np.isin(fcomp, cavity) & (np.abs(P[tv][..., 0] - cx).max(1) < .05)
     keep = cav | ((lim[tv].min(1) > 0) & ((fcomp == main_) | (P[tv][..., 1].min(1) > .66 + ys)))
     lim[np.unique(tv[cav])] = np.maximum(lim[np.unique(tv[cav])], .02)      # the lining is never an edge
     face = tri[keep]; fv = np.unique(face[..., 0])
+
+    if 'cheeks' in spec:                   # the mouth's lining comes in from the cheeks, or it shows through them when the lips purse
+        lv = np.unique(tv[cav]); edge = np.intersect1d(lv, np.unique(tv[keep & ~cav])); k_ = smooth(0, .007, cKDTree(P[edge]).query(P[lv])[0]); x_ = P[lv, 0] - cx; m_ = .012
+        P[lv, 0] = cx + x_ + k_ * np.sign(x_) * np.maximum(np.abs(x_) - m_, 0) * (spec['cheeks'] - 1); print('lining %.0f mm wide, was %.0f' % (1000 * np.ptp(P[lv, 0]), 1000 * np.ptp(x_)))
 
     # morphs, carried through the bend: each unit's ends are warped, the difference kept
     def carry(units):
@@ -195,7 +201,7 @@ def main():
             out = [k_ for k_, o_, c_ in zip(out, np.abs(yy_ - np.polyval(fit, i_)), np.abs(yc - np.polyval(f2, i_))) if o_ < .0011 and c_ < .0016]
         return np.array(out)
     ball = []
-    for e in np.array(spec['eyes_at'], float):
+    for e in [] if mouth_only else np.array(spec['eyes_at'], float):
         r_ = spec.get('eye_r', .0128); ed = np.concatenate([lid_edge(e, False), lid_edge(e, True)]).astype(int); d2 = ((P[ed][:, :2] - e[:2]) ** 2).sum(1); ok = d2 < (.85 * r_) ** 2
         c0 = np.array([e[0], e[1], np.median(P[ed][ok][:, 2] - np.sqrt(r_ ** 2 - d2[ok])) - spec.get('eye_in', .0004)]); ball.append((c0, r_))
         for D_ in [None] + list(morph):
@@ -218,7 +224,7 @@ def main():
     pm, hitm = position_map(face, P, Tn, [N[:, 0], N[:, 1], N[:, 2], lipm, inside * 1.0], size)
     Q, QN, lip, ins = pm[..., :3], pm[..., 3:6], pm[..., 6], pm[..., 7]; lin = np.broadcast_to(((np.arange(size) + .5) / size > .907)[None], (size, size))
     want = hitm & ~lin & ~behind_glasses(Q, .0015) & (ins < .5) & ~hair(Q, .004)
-    by = spec['brow_at']; want &= ~((np.abs(Q[..., 1] - by) < spec.get('brow_clear', .0075)) & (np.abs(np.abs(Q[..., 0] - cx) - .036) < .026))
+    by = spec['brow_at']; want &= mouth_only or ~((np.abs(Q[..., 1] - by) < spec.get('brow_clear', .0075)) & (np.abs(np.abs(Q[..., 0] - cx) - .036) < .026))
     for sx_, sy_, sr_ in spec.get('spots', []): want &= np.hypot(Q[..., 0] - sx_, Q[..., 1] - sy_) > sr_          # paint that no longer sits where it was drawn
     iy, ix = np.where(want)
     o, n_ = Q[iy, ix].astype(float), QN[iy, ix].astype(float); n_ /= np.linalg.norm(n_, axis=1, keepdims=True)
@@ -239,7 +245,7 @@ def main():
     q = (Q - Q[hitm].mean(0)) * 100
     c *= 1 + (hole * (.022 * g + .10 * (noise(q, 2.2) - .5) + .07 * (noise(q, 6.0) - .5)))[..., None]
     x, y = Q[..., 0], Q[..., 1]
-    for e in (eyeL, eyeR):
+    for e in () if mouth_only else (eyeL, eyeR):
         s = np.sign(e[0] - cx); u, v = (x - e[0]) * s * 100, (y - e[1]) * 100          # centimetres, u outward
         r = np.sqrt((u / 1.75) ** 2 + ((v - .05) / .95) ** 2)
         c *= 1 - (.20 * spec.get('socket', 1) * np.exp(-((r - 1.0) / .42) ** 2) * hitm)[..., None] * np.array([.75, 1, 1.05])          # the socket
@@ -256,9 +262,9 @@ def main():
     def brow_y(t): return by - .0042 + spec.get('brow_arch', .0085) * np.sin(np.clip(t, 0, 1) * 2.15) - spec.get('brow_drop', .003) * t
     ax = np.abs(x - cx); t = (ax - spec['brow_x'][0]) / (spec['brow_x'][1] - spec['brow_x'][0])
     br = np.exp(-((y - brow_y(t)) / (spec.get('brow_w', .0029) * 1.25 * (1 - .5 * np.clip(t, 0, 1)))) ** 2) * smooth(-.05, .15, t) * (1 - smooth(.85, 1.05, t)) * (Q[..., 2] > .05 + zs)
-    bp = spec.get('brow_paint', .55); c = c * (1 - bp * br[..., None]) + bp * br[..., None] * np.array(spec['brow'], np.float32)
+    bp = 0 if mouth_only else spec.get('brow_paint', .55); c = c * (1 - bp * br[..., None]) + bp * br[..., None] * np.array(spec['brow'], np.float32)
     # inside the lips and nose
-    zlip = spec['seam'][2] - 60 * (x - spec['seam'][0]) ** 2 * .3
+    zlip = spec['seam'][2] - 60 * (x - spec['seam'][0]) ** 2 * .3 + spec.get('lip_turn', 0) * (x - spec['seam'][0]) - spec.get('lip_deep', 0)
     nose_ = smooth(.0165, .0140, np.abs(x - cx)) * smooth(.0025, .0045, np.abs(x - cx)) * smooth(.698 + ys, .692 + ys, y)
     lips_ = smooth(.036, .031, np.abs(x - cx)) * (np.abs(y - spec['seam'][1]) < .02) * (Q[..., 2] > .085 + zs)
     mouth = np.where(lin, 1.0, smooth(.3, .9, ins) * np.where(y > .672 + ys, nose_, lips_)).astype(np.float32); deep = np.where(lin | (y > .672 + ys), 1, smooth(.0, .008, zlip - Q[..., 2])).astype(np.float32)
@@ -300,11 +306,13 @@ def main():
     uv_, uc = under(HV), under(ctr)
     old = (uv_[HF].min(1) > .0065) & (uc > .0065)
     fringe = np.zeros(len(ctr), bool) if gl is None else behind_glasses(ctr, .002) & (ctr[:, 2] > gl['arm_from']) & (np.abs(ctr[:, 1] - .72) < .05)
-    for ex, ey, _z in spec['eyes_at']:     # the eyes painted on the shell
+    for ex, ey, _z in [] if mouth_only else spec['eyes_at']:     # the eyes painted on the shell
         old |= (((ctr[:, 0] - ex) / .0215) ** 2 + ((ctr[:, 1] - ey) / .0120) ** 2 < 1) & (ctr[:, 2] > spec['patch']['z'] + .008)
     old |= fringe
     old &= ~hair(ctr) & (ctr[:, 1] < spec.get('hairline', 9))
     HF2 = HF[~old]
+    back_ = old & ((uv_[HF].min(1) < .024) & (ctr[:, 2] < .075 + zs) | (np.abs(ctr[:, 0] - cx) > .040) | (ctr[:, 1] > spec['seam'][1] + .030))          # sunk behind the new skin: no hole ever shows
+    if mouth_only: np.savez(a.out + '.cut.npz', cut=ctr[old], mid=[cx, HV[:, 1].min(), 0], tall=np.ptp(HV[:, 1]), sunk_at=ctr[back_])          # for graft_mouth.py
     print('%d of %d triangles came off the shell' % (old.sum(), len(HF)))
 
     # ── write it ─────────────────────────────────────────────────
@@ -355,7 +363,7 @@ def main():
     WV = None
     et = G.material('eyes', (mf.eye_texture(spec['eyes']) * np.array(spec.get('white', [.84, .81, .78]))).astype(np.uint8), .15)
     lift = RBFInterpolator(P[fv][::7] - N[fv][::7] * 0, (N[fv] * disp[fv][:, None])[::7], neighbors=24, kernel='linear')
-    for g_ in ('helper-l-eye', 'helper-r-eye'):
+    for g_ in () if mouth_only else ('helper-l-eye', 'helper-r-eye'):
         t = b.tris(g_)[..., 0]; v_ = np.unique(t); c0 = (V[v_].max(0) + V[v_].min(0)) / 2; r0 = (V[v_].max(0) - V[v_].min(0))[1] / 2
         d = (V - c0) / r0; e = eyeL if c0[0] > 0 else eyeR
         uv = d[:, :2] * .49 * [1, -1] + .5; uv[d[:, 2] < 0] = [.99, .5]
@@ -404,7 +412,7 @@ def main():
         at = lambda A_: (A_[i3] * ba[..., None]).sum(2)
         C_ = at(P) + off; p, n, ii = ribbons(C_, out, width, prof); s = np.tile(np.repeat(np.linspace(0, 1, C_.shape[1]), 2), len(C_))
         add(name, p, n, np.stack([0 * s + .5, s], -1), ii, mat, {k: np.repeat((at(d_) + (flip if flip is not None and k == 'blink' else 0)).reshape(-1, 3), 2, 0) for k, d_ in morph.items()})
-    nb_ = 2 * int(260 * spec.get('brow_w', .0029) / .0029 * spec.get('brow_dense', 1)); s = np.tile([1., -1.], nb_ // 2); t = RNG.random(nb_); up = RNG.uniform(-1, 1, nb_)
+    nb_ = 0 if mouth_only else 2 * int(260 * spec.get('brow_w', .0029) / .0029 * spec.get('brow_dense', 1)); s = np.tile([1., -1.], nb_ // 2); t = RNG.random(nb_); up = RNG.uniform(-1, 1, nb_)
     wid = spec.get('brow_w', .0029) * (1 - .45 * t) * np.minimum(1, .5 + 4 * t)
     root = np.stack([spec['brow_x'][0] + (spec['brow_x'][1] - spec['brow_x'][0]) * t, brow_y(t) + up * wid - .0008], 1)
     ang = np.radians(np.interp(t, [0, .2, .6, 1], np.array([70, 35, 8, -22]) * spec.get('brow_lift', 1)) - up * 14 + RNG.normal(0, 7, nb_)); k = np.linspace(0, 1, 4)[None]
@@ -413,11 +421,11 @@ def main():
     i3, ba = on_face(xy.reshape(-1, 2)); i3, ba = i3.reshape(nb_, 4, 3), ba.reshape(nb_, 4, 3)
     fits = (np.linalg.norm((P[i3] * ba[..., None]).sum(2)[..., :2] - xy, axis=2) < .0012).all(1) & (np.ptp((P[i3] * ba[..., None]).sum(2)[..., 2], axis=1) < .010)
     i3, ba, nb_ = i3[fits], ba[fits], int(fits.sum()); print(nb_, 'brow strands'); nn_ = (N[i3] * ba[..., None]).sum(2)
-    strands('brow', i3, ba, nn_ * (.0004 + .0009 * k[..., None]), nn_, .00030 + .0002 * RNG.random(nb_), [.7, 1, .7, .1], G.material('brow', flat(spec['brow']), .8, True))
+    if not mouth_only: strands('brow', i3, ba, nn_ * (.0004 + .0009 * k[..., None]), nn_, .00030 + .0002 * RNG.random(nb_), [.7, 1, .7, .1], G.material('brow', flat(spec['brow']), .8, True))
     # lashes: along the lid's open edge, found where the lid turns inside
     lm = G.material('lashes', flat([.03, .022, .02]), .8, True)
     e_ = np.sort(np.concatenate([FT[:, [0, 1]], FT[:, [1, 2]], FT[:, [2, 0]]]), 1)
-    for e in (eyeL, eyeR):
+    for e in () if mouth_only else (eyeL, eyeR):
         sg = np.sign(e[0] - cx)
         v_ = fv[(np.hypot((P[fv][:, 0] - e[0]) / 1.5, P[fv][:, 1] - e[1]) < .0115)]
         for lower in (False, True):
@@ -498,7 +506,7 @@ def main():
             pr['targets'] = [dict(**tan0, POSITION=G.thin(q_['m'][k], 2e-6), NORMAL=G.thin(bent_n(k), 2e-3)) for k in shapes]
         (prims if q_['m'] else still).append(pr); tris += len(q_['i'])
     # two more joints: each eyeball turns in its socket
-    joints += ['eye_l', 'eye_r']; par = [-1, 0, 1, 2, 3, 3]; jp = np.concatenate([jp, [ball[0][0], ball[1][0]]]) - [cx, floor, 0]; nj = len(joints)
+    joints += ['eye_l', 'eye_r']; par = [-1, 0, 1, 2, 3, 3]; jp = np.concatenate([jp, [b_[0] for b_ in ball] if ball else np.array(spec['eyes_at'], float) + [0, 0, .06 + zs]]) - [cx, floor, 0]; nj = len(joints)
     ibm = np.tile(np.eye(4, dtype='f'), (nj, 1, 1)); ibm[:, 3, :3] = -jp
     nodes = [dict(name=n, translation=(jp[i] - (jp[par[i]] if i else 0)).tolist(), **({'children': [k for k in range(nj) if par[k] == i]} if i in par else {})) for i, n in enumerate(joints)]
     nodes += [dict(name='Face', mesh=0, skin=0), dict(name='Body', mesh=1, skin=0)]
