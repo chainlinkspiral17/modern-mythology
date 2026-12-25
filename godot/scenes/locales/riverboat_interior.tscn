@@ -207,7 +207,7 @@ omni_range = 2.4
 shadow_enabled = false
 
 [node name="Practical_Helm_Desk" type="OmniLight3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 6.05, 1.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 6.05, -0.6)
 light_color = Color(0.96, 0.78, 0.42, 1)
 light_energy = 1.4
 omni_range = 3.0
@@ -314,7 +314,7 @@ shadow_enabled = false
 ; keeps its dark; sits at the desk lamp's height on the lens side, so the
 ; desk lamp still looks like the source.
 [node name="Helm_Fill__riverboat_interior" type="OmniLight3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0, 6.3, -0.6)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0, 6.5, 1.4)
 light_color = Color(1, 0.82, 0.60, 1)
 light_energy = 0.9
 omni_range = 5.5
@@ -526,16 +526,18 @@ theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 4
 
 ; ── VN direction markers (Emperor chapter · the helm office) ──
-; build_riverboat_interior.py: UPPER_FLOOR_Z=5.10; desk (0,-1.5)
-; top 5.88; leaded window south wall (y=-3) over the dining floor.
+; build_riverboat_interior.py: UPPER_FLOOR_Z=5.10; desk (0,0.9) top 5.91, Dante
+; south of it facing the river window in the north wall (y=3); the leaded window in
+; the south wall (y=-3), over the dining floor, is across the room at his back.
+; (2026-12-25, Andy: "his desk should really be on the other side of the room facing the window")
 
 [node name="cast_helm" type="Marker3D" parent="." groups=["vn_cast"]]
-position = Vector3(0, 5.10, 0.6)
+position = Vector3(0, 5.10, -1.8)
 rotation = Vector3(0, 3.1416, 0)
 
 [node name="shot_closeup_dante" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-0.800, 6.650, 1.200)
-rotation = Vector3(-0.0915, -0.2895, 0.0)
+position = Vector3(-0.500, 6.650, -2.300)
+rotation = Vector3(-0.0400, -2.9700, 0.0)
 metadata/fov = 40.0
 
 [node name="shot_insert_bourbon" type="Marker3D" parent="." groups=["vn_shot"]]
@@ -561,7 +563,7 @@ metadata/fov = 44.0
 ; 5.912), reading along the card's long side for the card insert, which
 ; looks east at it; it was a dark dash.
 [node name="Helm_CallingCard_Lettering_Name" type="Label3D" parent="."]
-position = Vector3(0.8720, 5.9125, 1.8800)
+position = Vector3(0.8720, 5.9125, -0.5200)
 rotation = Vector3(-1.5708, -1.5708, 0)
 pixel_size = 0.0001
 shaded = true
@@ -575,7 +577,7 @@ horizontal_alignment = 1
 vertical_alignment = 0
 
 [node name="Helm_CallingCard_Lettering_Line" type="Label3D" parent="."]
-position = Vector3(0.8560, 5.9125, 1.8800)
+position = Vector3(0.8560, 5.9125, -0.5200)
 rotation = Vector3(-1.5708, -1.5708, 0)
 pixel_size = 0.0001
 shaded = true
@@ -591,7 +593,7 @@ vertical_alignment = 0
 ; (2026-10-19) closer and tighter: from 0.73 m at 42 deg the card was a fifth of
 ; the frame and its two lines unreadable; 0.38 m west of it, looking down-east
 [node name="shot_insert_card" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(0.550, 6.150, 1.880)
+position = Vector3(0.550, 6.150, -0.520)
 rotation = Vector3(-0.6700, -1.5708, 0.0)
 metadata/fov = 18.0
 
@@ -605,13 +607,13 @@ metadata/fov = 20.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_papers__riverboat_interior" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-0.100, 6.500, 0.350)
+position = Vector3(-0.100, 6.500, -2.050)
 rotation = Vector3(-0.5270, 2.8360, 0.0)
 metadata/fov = 35.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_phone__riverboat_interior" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(0.850, 6.450, 0.450)
+position = Vector3(0.850, 6.450, -1.950)
 rotation = Vector3(-0.4790, 2.6540, 0.0)
 metadata/fov = 35.0
 
@@ -623,6 +625,6 @@ metadata/fov = 50.0
 
 ; (pass 567) the photograph of his wife on the wall opposite the desk — "the photograph he had not replaced in twenty-three years" (vol5 ch4 n89-90)
 [node name="shot_insert_photo__riverboat_interior" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(0.950, 6.750, -1.900)
+position = Vector3(2.550, 6.750, -1.900)
 rotation = Vector3(0.0490, 0.0000, 0.0)
 metadata/fov = 36.0

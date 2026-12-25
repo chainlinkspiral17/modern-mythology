@@ -450,14 +450,14 @@ const CAMERA_PRESETS := {
 		# is the floor oracle: UPPER_FLOOR_Z=5.10 (the gauntlet table
 		# carried a stale 3.2 — cameras keyed to it sat in the void
 		# between decks and rendered black). Eye 5.10+1.75, standing
-		# at the north side of the office looking SOUTH: mahogany
-		# desk (blender y=-1.5) in the foreground, the leaded window
-		# over the dining floor (y=-3) beyond.
-		# (2026-10-29) from the NE corner, between the file cabinet and the
-		# wife's photograph, SW across the desk to the brass rail and the
-		# leaded window — it had faced the desk's skirt head-on.
-		"camera_origin": Vector3(2.3, 6.75, -2.6),
-		"camera_rotation": Vector3(-0.10, 2.645, 0.0),
+		# in the south-east corner looking NORTH-WEST (2026-12-25, Andy: "his
+		# desk should really be on the other side of the room facing the
+		# window, and the window is looking out over the river and city"):
+		# Dante's chair and desk from behind, the river window beyond them,
+		# the father's clock left of it; the leaded window over the dining
+		# floor is at the lens's own left shoulder, behind him.
+		"camera_origin": Vector3(2.55, 6.85, 2.25),
+		"camera_rotation": Vector3(-0.115, 0.640, 0.0),
 		"fov": 62.0,
 		# (2026-10-29) the helm's walls are dark walnut: at the scene's
 		# ambient the doors and partitions read as one black. A warmer,

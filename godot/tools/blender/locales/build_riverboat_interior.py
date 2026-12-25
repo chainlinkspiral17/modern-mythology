@@ -56,6 +56,16 @@ gauntlet's UpperFloor collision box still spans the well; a preset for
 "[shot:insert window]" from the glass looking down; the upper deck south
 of the well is bare planking (stacked banquet chairs, the spare linen).
 
+PASS 2026-12-25 (Andy: "for the emperor, his desk should really be on the
+other side of the room facing the window, and the window is looking out over
+the river and city"; "Having the dining room window behind him would work"):
+the desk stands in the north half (HELM_DESK_Y) and Dante sits facing a wide
+river window in the helm's north wall (RIVER_WIN); the leaded window over the
+dining room is across the room at his back. Outside the river window: a narrow
+gallery with a rail, and the river; the boat's upper works end there
+(OPEN_N), so nothing stands between the glass and the water. The father's
+clock and the wife's photograph hang on the same wall, left and right of it.
+
 COORDINATE FRAME (Blender → Godot):
     +X east  → +X
     +Y north → -Z
@@ -288,14 +298,17 @@ STAIR_HOLE = (-5.1, -3.9, -9.66, -7.20)
 # window "overlooking the dining room" looked onto a solid deck slab — the
 # helm saw a plank floor. Now the dining room rises two storeys there, the
 # chandelier hangs from the upper ceiling, the iron stair drops through it.
+HELM_DESK_Y = 0.90                  # the desk's middle; his chair 0.9 south of it, both facing north
+RIVER_WIN = (-1.85, 1.85, 0.46, 2.18)   # x0, x1, sill and head over the helm's floor
+OPEN_N = 4.30                       # north of this the upper deck is open air
 ATRIUM = (-3.6, 1.9, -6.6, -3.10)   # E edge: the bar partition (x 2.0) runs up to the upper ceiling
 
 
-def _slab_with_hole(name, z_center, thick, color, hole):
+def _slab_with_hole(name, z_center, thick, color, hole, y_n=None):
     """A deck-wide slab (the hull's 12 x 24) with a rectangular hole."""
     hx0, hx1, hy0, hy1 = hole
     for nm, (x0, x1, y0, y1) in (("S", (HULL_X_W, HULL_X_E, HULL_Y_S, hy0)),
-                                 ("N", (HULL_X_W, HULL_X_E, hy1, HULL_Y_N)),
+                                 ("N", (HULL_X_W, HULL_X_E, hy1, HULL_Y_N if y_n is None else y_n)),
                                  ("W", (HULL_X_W, hx0, hy0, hy1)),
                                  ("E", (hx1, HULL_X_E, hy0, hy1))):
         make_box(f"{name}_{nm}" if nm != "N" else name, ((x0 + x1) / 2.0, (y0 + y1) / 2.0, z_center),
@@ -315,13 +328,17 @@ def build_hull_and_decks():
     # E + W walls
     for sgn, xpos in [(-1, HULL_X_W), (+1, HULL_X_E)]:
         make_box(f"Hull_Wall_X{sgn:+d}",
-                 (xpos, 0.0, full_h / 2.0),
-                 (0.20, 24.0, full_h), COL_HULL_OUTER)
+                 (xpos, (OPEN_N + HULL_Y_S) / 2.0, full_h / 2.0),
+                 (0.20, OPEN_N - HULL_Y_S, full_h), COL_HULL_OUTER)
+        make_box(f"Hull_Bow_Wall_X{sgn:+d}",
+                 (xpos, (OPEN_N + HULL_Y_N) / 2.0, UPPER_FLOOR_Z / 2.0),
+                 (0.20, HULL_Y_N - OPEN_N, UPPER_FLOOR_Z), COL_HULL_OUTER)
     # N + S walls
     for sgn, ypos in [(-1, HULL_Y_S), (+1, HULL_Y_N)]:
-        make_box(f"Hull_Wall_Y{sgn:+d}",
-                 (0.0, ypos, full_h / 2.0),
-                 (12.4, 0.20, full_h), COL_HULL_OUTER)
+        h = full_h if sgn < 0 else UPPER_FLOOR_Z
+        make_box(f"Hull_Wall_Y{sgn:+d}" if sgn < 0 else "Hull_Bow_Wall_Y+1",
+                 (0.0, ypos, h / 2.0),
+                 (12.4, 0.20, h), COL_HULL_OUTER)
     # Red trim band on the hull exterior at each deck waterline
     for z in (MAIN_FLOOR_Z, UPPER_FLOOR_Z):
         for sgn, xpos in [(-1, HULL_X_W), (+1, HULL_X_E)]:
@@ -340,7 +357,7 @@ def build_hull_and_decks():
         ("UpperFloor", UPPER_FLOOR_Z,  COL_DECK_PLANK_LT),
     ]:
         if label == "UpperFloor":
-            _slab_with_hole(f"Hull_{label}", zf - 0.05, 0.10, color, ATRIUM)
+            _slab_with_hole(f"Hull_{label}", zf - 0.05, 0.10, color, ATRIUM, OPEN_N)
         elif label != "MainFloor":
             make_box(f"Hull_{label}",
                      (0.0, 0.0, zf - 0.05),
@@ -361,6 +378,8 @@ def build_hull_and_decks():
         # Plank seams (running E-W)
         for i in range(-5, 6):
             y = i * 2.0
+            if label == "UpperFloor" and y > OPEN_N:
+                continue
             if label == "UpperFloor" and ATRIUM[2] < y < ATRIUM[3]:
                 for k, (x0, x1) in enumerate(((HULL_X_W, ATRIUM[0]), (ATRIUM[1], HULL_X_E))):
                     make_box(f"Hull_{label}_Seam_{i}_{k}", ((x0 + x1) / 2.0, y, zf + 0.0006),
@@ -392,6 +411,8 @@ def build_hull_and_decks():
         tile_col = (0.44, 0.34, 0.20, 1.0) if label == "UpperCeil" else (0.74, 0.56, 0.30, 1.0)
         if label == "MainCeil":
             _slab_with_hole(f"Hull_{label}", zc + 0.05, 0.10, ceil_col, ATRIUM)
+        elif label == "UpperCeil":
+            make_box(f"Hull_{label}", (0.0, (OPEN_N + HULL_Y_S) / 2.0, zc + 0.05), (12.0, OPEN_N - HULL_Y_S, 0.10), ceil_col)
         else:
             make_box(f"Hull_{label}",
                      (0.0, 0.0, zc + 0.05),
@@ -401,6 +422,8 @@ def build_hull_and_decks():
             for j in range(-5, 6):
                 if label == "MainCeil" and (i * 1.6 + 0.7 > ATRIUM[0] and i * 1.6 - 0.7 < ATRIUM[1]
                                             and j * 1.6 + 0.7 > ATRIUM[2] and j * 1.6 - 0.7 < ATRIUM[3]):
+                    continue
+                if label == "UpperCeil" and j * 1.6 + 0.7 > OPEN_N:
                     continue
                 # UNDER the ceiling's face (2026-09-24: at zc + 0.02 all 165
                 # tiles sat inside the 10 cm slab — the tin never showed)
@@ -1123,6 +1146,54 @@ def build_private_dining():
 # Desk, file cabinet with bottle, leaded window over dining room,
 # wife's photo, brass clock from his father's office.
 # ════════════════════════════════════════════════════════════════
+CLOCK_X = -2.62
+PHOTO_X = 2.55
+DESK_DY = HELM_DESK_Y + 1.5          # how far the desk moved from where its things were first placed
+
+
+def build_river_window(cz):
+    """The helm's north wall: a wide river window, four tall lights between
+    slim mahogany mullions, a deep sill; and outside it the gallery and its rail."""
+    x0, x1, sill, head = RIVER_WIN
+    wood = (0.40, 0.27, 0.16, 1.0)
+    for nm, a, b in (("W", -3.55, x0), ("E", x1, 3.55)):
+        make_box(f"Helm_NorthPart_{nm}", ((a + b) / 2.0, 3.0, cz + 1.25), (b - a, 0.10, 2.40), COL_WALL_DARK)
+    make_box("Helm_NorthPart_Sill", (0.0, 3.0, cz + 0.025 + sill / 2.0), (x1 - x0, 0.10, sill - 0.05), COL_WALL_DARK)
+    make_box("Helm_NorthPart_Head", (0.0, 3.0, (cz + head + UPPER_CEIL_Z) / 2.0), (x1 - x0, 0.10, UPPER_CEIL_Z - cz - head), COL_WALL_DARK)
+    make_box("Helm_RiverWindow_Glass", (0.0, 3.0, cz + (sill + head) / 2.0), (x1 - x0, 0.02, head - sill), (0.40, 0.50, 0.58, 0.16))
+    n = 4
+    for i in range(n + 1):
+        wide = 0.10 if i in (0, n) else 0.055
+        make_box(f"Helm_RiverWindow_Mull_{i}", (x0 + (x1 - x0) * i / n + (0.05 if i == 0 else -0.05 if i == n else 0.0), 2.99, cz + (sill + head) / 2.0), (wide, 0.12, head - sill), wood)
+    make_box("Helm_RiverWindow_Transom", (0.0, 2.99, cz + head - 0.38), (x1 - x0, 0.10, 0.045), wood)
+    make_box("Helm_RiverWindow_Board", (0.0, 2.88, cz + sill + 0.02), (x1 - x0 + 0.24, 0.24, 0.04), wood)
+    for nm, x in (("W", x0 - 0.05), ("E", x1 + 0.05)):
+        make_box(f"Helm_RiverWindow_Casing_{nm}", (x, 2.935, cz + (sill + head) / 2.0), (0.12, 0.03, head - sill + 0.12), wood)
+    make_box("Helm_RiverWindow_Casing_Head", (0.0, 2.93, cz + head + 0.06), (x1 - x0 + 0.34, 0.04, 0.13), wood)
+    # outside: the gallery's rail
+    pale = (0.70, 0.66, 0.58, 1.0)
+    y = OPEN_N - 0.10
+    for i in range(13):
+        x = -5.9 + i * 11.8 / 12
+        make_box(f"Bow_Rail_Post_{i}", (x, y, cz + 0.48), (0.05, 0.05, 0.96), pale)
+    for k, z in enumerate((0.16, 0.42, 0.68)):
+        make_cyl(f"Bow_Rail_Bar_{k}", (0.0, y, cz + z), 0.014, 11.8, pale, segments=8, axis='X')
+    make_box("Bow_Rail_Cap", (0.0, y, cz + 0.98), (11.9, 0.09, 0.05), pale)
+    # what the game sees out there while the office is not painted yet: dark water, the far bank and its lamps.
+    # Named Hull_Bow_*, so the painting set leaves them out (it has the whole river: splat/stages/river_from_helm.json)
+    make_box("Hull_Bow_Water", (0.0, 64.4, cz + 0.02), (190.0, 120.0, 0.03), (0.035, 0.05, 0.065, 1.0))
+    make_box("Hull_Bow_Quay", (-41.0, 64.4, cz + 0.30), (62.0, 120.0, 0.60), (0.06, 0.055, 0.05, 1.0))
+    make_box("Hull_Bow_Far_Bank", (0.0, 124.0, cz + 2.2), (190.0, 1.0, 4.4), (0.03, 0.035, 0.03, 1.0))
+    for i, (x, h, w) in enumerate(((-31, 9.5, 4), (-17, 6.0, 7), (-6, 7.5, 6), (7, 11.0, 5), (16, 6.5, 8), (34, 7.0, 9))):
+        make_box(f"Hull_Bow_Town_{i}", (float(x), 122.0, cz + h / 2.0), (float(w), 2.0, h), (0.05, 0.045, 0.04, 1.0))
+    lamp = (1.0, 0.72, 0.34, 1.0)
+    for i, (x, d, h) in enumerate(((-34, 119, 3.1), (-27, 119, 2.2), (-19, 119, 3.4), (-13, 119, 2.0), (-8, 119, 4.2), (-2, 119, 2.3), (4, 119, 2.9),
+                                   (7, 119, 6.6), (12, 119, 2.1), (18, 119, 3.6), (25, 119, 2.4), (33, 119, 3.0), (-12, 40, 3.3), (-14, 62, 3.2), (-16, 86, 3.2))):
+        make_box(f"Hull_Bow_Lamp_{i}", (float(x), float(d), cz + h), (0.42 if d > 100 else 0.24, 0.1, 0.42 if d > 100 else 0.24), lamp)
+        if x > -10 or d > 100:
+            make_box(f"Hull_Bow_Glint_{i}", (float(x), d - 16.0, cz + 0.045), (0.36, 26.0, 0.01), (0.34, 0.22, 0.10, 1.0))
+
+
 def build_helm():
     cx, cy = 0.0, +0.0
     cz = UPPER_FLOOR_Z
@@ -1137,9 +1208,7 @@ def build_helm():
     make_box("Helm_EastPart",
              (+3.5, 0.0, cz + 1.25),
              (0.10, 6.0, 2.40), COL_WALL_DARK)
-    make_box("Helm_NorthPart",
-             (0.0, +3.0, cz + 1.25),
-             (7.10, 0.10, 2.40), COL_WALL_DARK)
+    build_river_window(cz)
     # South wall has the leaded window overlooking the dining
     make_box("Helm_SouthPart_W",
              (-2.5, -3.0, cz + 1.25),
@@ -1176,8 +1245,8 @@ def build_helm():
              (0.0, 0.0, cz + 0.014),
              (6.4, 5.6, 0.008), (0.42, 0.16, 0.14, 1.0))
 
-    # The desk — heavy mahogany, facing the leaded window
-    dk_x, dk_y = 0.0, -1.5
+    # The desk — heavy mahogany; he sits south of it and faces the river window
+    dk_x, dk_y = 0.0, HELM_DESK_Y
     make_box("Helm_Desk_Top",
              (dk_x, dk_y, cz + 0.78),
              (2.00, 1.00, 0.06), COL_WALL_DARK)
@@ -1204,18 +1273,18 @@ def build_helm():
     # desk copy stood in the card insert's line of sight.
     # The brass clock from Dante's father's office — on the wall
     make_cyl("Helm_FathersClock",
-             (0.0, +2.95, cz + 1.80),
+             (CLOCK_X, +2.95, cz + 1.80),
              0.24, 0.06, COL_BRASS, segments=12, axis='Y')
     # Clock face inside
     make_cyl("Helm_FathersClock_Face",
-             (0.0, +2.91, cz + 1.80),
+             (CLOCK_X, +2.91, cz + 1.80),
              0.20, 0.005, COL_LINEN, segments=12, axis='Y')
     # Hands
     make_box("Helm_FathersClock_HandH",
-             (0.0, +2.90, cz + 1.83),
+             (CLOCK_X, +2.90, cz + 1.83),
              (0.04, 0.001, 0.10), COL_BLACK)
     make_box("Helm_FathersClock_HandM",
-             (0.0, +2.90, cz + 1.78),
+             (CLOCK_X, +2.90, cz + 1.78),
              (0.02, 0.001, 0.16), COL_BLACK)
 
     # File cabinet — with the bottle. East wall.
@@ -1252,7 +1321,7 @@ def build_helm():
              (0.92, 0.70, 0.40, 1.0), segments=10)
 
     # Office chair behind the desk
-    ch_x, ch_y = 0.0, -2.4
+    ch_x, ch_y = 0.0, HELM_DESK_Y - 0.90
     make_box("Helm_OfficeChair_Seat",
              (ch_x, ch_y, cz + 0.50),
              (0.50, 0.50, 0.10), COL_LEATHER_OX)
@@ -1373,7 +1442,7 @@ def build_light_well():
     walls = (  # name, axis, fixed coordinate (the face), into-room sign, start, end, skips
         ("W", 'Y', -3.45, +1, -2.95, 2.95, ()),
         ("E", 'Y', +3.45, -1, -2.95, 2.95, ((-2.88, -1.92),)),
-        ("N", 'X', +2.95, -1, -3.45, 3.45, ()),
+        ("N", 'X', +2.95, -1, -3.45, 3.45, ((RIVER_WIN[0] - 0.14, RIVER_WIN[1] + 0.14),)),
         ("S", 'X', -2.95, +1, -3.45, 3.45, ((-1.50, 1.50), (1.72, 2.68))),
     )
     for nm, ax, f, d, a, b, skips in walls:
@@ -2082,9 +2151,9 @@ def build_emperor_props():
     in twenty-three years")."""
     brass = (0.74, 0.58, 0.28, 1.0)
     # The ashtray, desk corner, one rim segment bent
-    make_cyl("Helm_Ashtray", (0.80, -1.15, 5.905), 0.07, 0.03, brass, segments=12)
-    make_box("Helm_Ashtray_Bent", (0.86, -1.10, 5.925), (0.035, 0.02, 0.015), (0.60, 0.46, 0.22, 1.0))
-    make_box("Helm_Lighter", (0.68, -1.22, 5.905), (0.03, 0.05, 0.02), (0.55, 0.57, 0.58, 1.0))
+    make_cyl("Helm_Ashtray", (0.80, -1.15 + DESK_DY, 5.905), 0.07, 0.03, brass, segments=12)
+    make_box("Helm_Ashtray_Bent", (0.86, -1.10 + DESK_DY, 5.925), (0.035, 0.02, 0.015), (0.60, 0.46, 0.22, 1.0))
+    make_box("Helm_Lighter", (0.68, -1.22 + DESK_DY, 5.905), (0.03, 0.05, 0.02), (0.55, 0.57, 0.58, 1.0))
     # Dean's note + the hundred, Table 14 (main deck)
     # (pass 386) ON Table 14 (its top is at 3.30): at 3.264 the note and the
     # hundred lay 3 cm inside the table — never drawn
@@ -2105,8 +2174,8 @@ def build_emperor_props():
     # The photograph on the wall OPPOSITE the desk (north partition). The
     # frame is Helm_WallFrame_* (2026-10-19) so the hero art's hide rule for
     # Helm_WifePhoto_Wall leaves it standing.
-    make_box("Helm_WallFrame_WifePhoto", (0.95, 2.94, 6.80), (0.40, 0.02, 0.50), (0.30, 0.22, 0.14, 1.0))
-    make_box("Helm_WifePhoto_Wall", (0.95, 2.93, 6.80), (0.32, 0.015, 0.42), (0.72, 0.68, 0.58, 1.0))
+    make_box("Helm_WallFrame_WifePhoto", (PHOTO_X, 2.94, 6.80), (0.40, 0.02, 0.50), (0.30, 0.22, 0.14, 1.0))
+    make_box("Helm_WifePhoto_Wall", (PHOTO_X, 2.93, 6.80), (0.32, 0.015, 0.42), (0.72, 0.68, 0.58, 1.0))
     # (2026-10-29) A brass sconce between the office door and the side
     # door, on the south partition: Sammy knocks at the office door and
     # Dean leaves by the side door, and the corner had no fixture — the
@@ -2125,17 +2194,17 @@ def build_emperor_props():
     top = 5.91
     newsprint = (0.80, 0.78, 0.72, 1.0)
     for i, (dx, dy) in enumerate(((0.0, 0.0), (0.02, -0.01), (-0.015, 0.02), (0.01, 0.01))):
-        make_box(f"Helm_Paper_Stack_{i}", (-0.42 + dx, -1.28 + dy, top + 0.006 + i * 0.012),
+        make_box(f"Helm_Paper_Stack_{i}", (-0.42 + dx, -1.28 + DESK_DY + dy, top + 0.006 + i * 0.012),
                  (0.30, 0.42, 0.011), newsprint)
     # The masthead and two column rules on the top paper
-    make_box("Helm_Paper_Masthead", (-0.41, -1.15, top + 0.048), (0.24, 0.05, 0.002),
+    make_box("Helm_Paper_Masthead", (-0.41, -1.15 + DESK_DY, top + 0.048), (0.24, 0.05, 0.002),
              (0.16, 0.15, 0.14, 1.0))
     for j, ox in enumerate((-0.07, 0.03)):
-        make_box(f"Helm_Paper_Column_{j}", (-0.41 + ox, -1.32, top + 0.048), (0.06, 0.22, 0.002),
+        make_box(f"Helm_Paper_Column_{j}", (-0.41 + ox, -1.32 + DESK_DY, top + 0.048), (0.06, 0.22, 0.002),
                  (0.46, 0.45, 0.42, 1.0))
     # The telephone — black, heavy, the handset in its cradle
     black = (0.06, 0.06, 0.07, 1.0)
-    px, py = 0.40, -1.30
+    px, py = 0.40, -1.30 + DESK_DY
     make_box("Helm_Phone_Base", (px, py, top + 0.035), (0.20, 0.23, 0.07), black)
     # the cradle and handset at the back, the dial facing his chair (-y)
     make_box("Helm_Phone_Cradle", (px, py + 0.05, top + 0.085), (0.16, 0.05, 0.03), black)
@@ -2236,7 +2305,7 @@ def build_emperor_dressing():
     # ── Helm-side intercom (counterpart to Sammy's) ──
     # Mounted on the west partition wall near the desk at eye height.
     int_x = -3.42   # ON the west partition's face (-3.45); 2026-09-22: 7 cm off it
-    int_y = -1.5
+    int_y = HELM_DESK_Y - 0.55
     int_z = cz + 1.42
     make_box("Helm_Intercom_Body",
              (int_x, int_y, int_z),
@@ -2268,7 +2337,7 @@ def build_emperor_dressing():
     # (2026-09-22: the card sat at y -2.3, past the desk's south edge, at
     # the height of the top's underside)
     desk_cx = 0.0
-    desk_cy = -1.5
+    desk_cy = HELM_DESK_Y
     desk_top_z = cz + 0.81
     # Pick the SE corner (positive X, negative Y) of the desk.
     card_x = desk_cx + 0.85

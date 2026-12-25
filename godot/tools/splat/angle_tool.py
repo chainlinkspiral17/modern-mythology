@@ -786,7 +786,8 @@ def lit_signs(img, V, plan):
     if not is_room(plan): return []
     wins = [h for h in hangings(plan) if h['kind'] == 'opening' and 'window' in h['what']]; pane = np.zeros((V.h, V.w), np.uint8) if wins else V.glass.astype(np.uint8)      # glass may also be a candle's jar
     for h in wins:
-        if on_wall(V, h)[0] > .05: pane |= outline(V, h)
+        if on_wall(V, h)[0] > .05:
+            m = outline(V, h) > 0; b = np.array(h['box'], float); i = 0 if h['wall'] in 'EW' else 2; deep = V.points()[..., i]; pane |= (m & (deep > b[i] - .25 if h['wall'] in 'ES' else m & (deep < b[i + 3] + .25))).astype(np.uint8)      # a paper or a lamp on the desk before the window is not out of it
     return lettering(img, pane > 0)
 
 
