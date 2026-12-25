@@ -141430,6 +141430,281 @@
    "md5": "155565bfafd56f6b27cbd0e65032a97e",
    "size": 3539115
   },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v004.back.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "e8d405b9d497d1b39b65307e3d4e5b37",
+   "size": 3314244
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v004.open.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v004.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "7976552f4f87e404c31f1299cf82fa2d",
+   "size": 2035184
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v004.ref.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "ae5831d00883374c7a6b597afc7a8d82",
+   "size": 3464445
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v005.back.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "6d0b83a572e579fc36206f0923b4c881",
+   "size": 3457875
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v005.open.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v005.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "4c58ed469a5f2dc966a6ba16682318bc",
+   "size": 2613777
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v005.ref.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "074ded931197df3466433c10b3cc7d26",
+   "size": 3530354
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v006.back.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "053f6d3bc878572bee551689d5592fc2",
+   "size": 3772536
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v006.open.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v006.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "cd83832122b1c50faede15ae7d64a606",
+   "size": 2696028
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v006.ref.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "9219554027422dd74db829afd8452978",
+   "size": 3739219
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v007.back.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "b79adfb58132d5676c2d5ed221a5662b",
+   "size": 3727213
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v007.open.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v007.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "d89818ca84f1c06550ef0ea0e0665389",
+   "size": 2136000
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v007.ref.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "cec70395ae83e2e9bccd2327ef12d7c4",
+   "size": 3447352
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v008.back.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "081a120f87a1122aea0e102b9aee13b1",
+   "size": 3421834
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v008.open.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v008.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "7c835b4b9fc7cf0546bd359fe8841c22",
+   "size": 2390227
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v008.ref.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "d7a717a92549063b2fa43984b0c90262",
+   "size": 3754314
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v008.ref2.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "5c738af991859941e2f05b16bf96490e",
+   "size": 3516298
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v009.back.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "99f80f2d0eb808e77de871f36b46492a",
+   "size": 3325689
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v009.open.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v009.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "0721966b5c52ce0d8cce1d91f411700f",
+   "size": 2458589
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v009.ref.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "11414ed4efacc75a1c0b872885cc7c33",
+   "size": 3337969
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v009.ref2.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "9219554027422dd74db829afd8452978",
+   "size": 3739219
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v010.back.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "33bf80f21283f509590b65c884547180",
+   "size": 3507896
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v010.open.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "981cd5f2f15d6d26380e82122fc07639",
+   "size": 8404
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v010.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "9ef98c9422b64b94f3397b7d5142c764",
+   "size": 2400884
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v010.ref.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "7556fe7dec6602633a5e5e7e42990766",
+   "size": 3540235
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v010.ref2.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "d7a717a92549063b2fa43984b0c90262",
+   "size": 3754314
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v011.back.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "a85847c2150da6d8a53f3f94ded72e86",
+   "size": 3812701
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v011.open.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v011.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "afe3c090b9be3e3b6223e0f01d519428",
+   "size": 2494810
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v011.ref.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "2f9191f167c0450c93f3fa2ba36e9f54",
+   "size": 3789782
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v011.ref2.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "9219554027422dd74db829afd8452978",
+   "size": 3739219
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v012.back.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "c5d36e605ac31a6311dff93c635ec556",
+   "size": 3460063
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v012.open.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v012.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "f730d18ff3d2e62c56b4c167b447dd4d",
+   "size": 2710546
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v012.ref.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "11414ed4efacc75a1c0b872885cc7c33",
+   "size": 3337969
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v012.ref2.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "cec70395ae83e2e9bccd2327ef12d7c4",
+   "size": 3447352
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v013.back.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "7af5b75f2b4ed26b2fd7630603ab73e3",
+   "size": 3767258
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v013.open.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v013.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "49ec505d9683c942c4dfd9ff66550b40",
+   "size": 2665115
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v013.ref.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "8f111822d2d679a41923763795410321",
+   "size": 3918693
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v013.ref2.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "9219554027422dd74db829afd8452978",
+   "size": 3739219
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v014.back.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "955bf9a6bbda96874e7a0ef16aedcdb3",
+   "size": 3058611
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v014.open.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v014.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "e726768a3759b8d1dd91df87838a4a4d",
+   "size": 2125681
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v014.ref.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "cec70395ae83e2e9bccd2327ef12d7c4",
+   "size": 3447352
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v015.back.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "f42ef9b6bcffbee4f3677bef5e4987a1",
+   "size": 3490874
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v015.open.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v015.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "b5df9533f261350682e3861db345577e",
+   "size": 2374770
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v015.ref.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "feb8e16c5694a6f1345edf0469447bf2",
+   "size": 3853402
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/ask/v015.ref2.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "2f9191f167c0450c93f3fa2ba36e9f54",
+   "size": 3789782
+  },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/d000.png": {
    "at": "2026-12-25T19:12:13+00:00",
    "md5": "8f780ed41de972c09f9959569e19ed2b",
@@ -141530,6 +141805,66 @@
    "md5": "541c21a968d5823629cbadbd171b9ebe",
    "size": 880105
   },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/d004.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "86307afd14e17f0731fa37aceb959e96",
+   "size": 499837
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/d005.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "64a33a789e37831f4f80c7380fbdd978",
+   "size": 935393
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/d006.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "61cf28301a01cd3caea1cd65bf3db9e6",
+   "size": 1188871
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/d007.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "452edb4b5e606dd7774eb802ff8a5e9e",
+   "size": 573356
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/d008.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "8e1fd97e9ebfb62bd4f542eac14f4ec9",
+   "size": 641974
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/d009.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "c4ee73977a190cd5a7c6d40ea0c3d0ec",
+   "size": 585639
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/d010.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "b92fa2d80a11d3389a982bc091ab50a4",
+   "size": 588200
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/d011.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "ca31b11359cf2852837745b06b1e0b56",
+   "size": 983158
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/d012.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "dd18da7d48b743a7a0fc3a9b14bd6145",
+   "size": 1175464
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/d013.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "4c370bb3d0155a1fe2dc7beba46be32f",
+   "size": 1031761
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/d014.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "13789c04d03a163708b1288509c83b47",
+   "size": 428859
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/d015.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "034d712ca29e19d859a0e205336ca74c",
+   "size": 1047770
+  },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/v000.png": {
    "at": "2026-12-25T19:12:13+00:00",
    "md5": "f2c6ac58b1bd1c9e9a844e555b9522b2",
@@ -141549,6 +141884,66 @@
    "at": "2026-12-25T19:12:13+00:00",
    "md5": "ae5831d00883374c7a6b597afc7a8d82",
    "size": 3464445
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/v004.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "3f1956b9e4c98ad10b2f9cac7a726f6d",
+   "size": 3511576
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/v005.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "545772f7953215583dc0257ac6f94421",
+   "size": 3604295
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/v006.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "8f111822d2d679a41923763795410321",
+   "size": 3918693
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/v007.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "2f9191f167c0450c93f3fa2ba36e9f54",
+   "size": 3789782
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/v008.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "84a37fdd0e6547c50e5a7a9acb152211",
+   "size": 3632544
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/v009.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "5c738af991859941e2f05b16bf96490e",
+   "size": 3516298
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/v010.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "cee61eeefff44bcf24bf43aaeb9ff333",
+   "size": 3743123
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/v011.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "feb8e16c5694a6f1345edf0469447bf2",
+   "size": 3853402
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/v012.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "5d1b2369116543a5ad9c8c7350f51cff",
+   "size": 3762302
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/v013.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "e8952c319d22bb1f19bc79be2db5d41d",
+   "size": 3964260
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/v014.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "70b2d3d703482f99b3513761ad091f7a",
+   "size": 3301147
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/fuse/v015.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "9ec19db3bec4e784f88231ebba3dce23",
+   "size": 3496040
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/g000.png": {
    "at": "2026-12-25T19:12:13+00:00",
@@ -141631,124 +142026,124 @@
    "size": 1014930
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look000.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "5dc6089f6cf8a5cdd34ab50d5b698749",
-   "size": 1190407
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "379479c88521395d6ffef793f38e2e61",
+   "size": 1335441
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look001.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "8c0995c27bbe66a1716311834eae23c7",
-   "size": 1187785
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "06b1e7d2d092097e3670998ba7171a6f",
+   "size": 1330212
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look002.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "35be7de479a2413efbce5ea2680d4fa9",
-   "size": 1182130
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "36dc2cbbb4b67f89f4cb67897302973c",
+   "size": 1320309
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look003.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "e58b6279a145c6031e86d89b65f8a878",
-   "size": 1166586
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "1ac10a34e2f40a658d406f5ce818c485",
+   "size": 1302232
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look004.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "9c784a530187b5689daa1ddf52047400",
-   "size": 1152369
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "0981a5899bd4a507a564c2a0e496fe2f",
+   "size": 1282046
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look005.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "d87cbd1c2a622b5f127915bdc29299b7",
-   "size": 1137765
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "b81bdee64733cad37b3be4d8a101e4de",
+   "size": 1263458
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look006.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "83ed39024428f95a722803ec0d8fcbbb",
-   "size": 1127994
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "277e39bf95ecf6c2ab7ac9a188e8ddf5",
+   "size": 1253193
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look007.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "f1238fecb60acfb4440bed7f2e0de360",
-   "size": 1136896
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "ca3945d56d7d88e1eceb628aaeb4160d",
+   "size": 1263903
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look008.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "020192a69b735b5b9eacf04cb6cf3a8e",
-   "size": 1150349
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "82df0e94b2aa706cc2b9849de55032fa",
+   "size": 1281895
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look009.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "d4df936f29493aabd05f6b7a5a02da77",
-   "size": 1164842
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "3e706162873e6d347a85198c0e411bd3",
+   "size": 1298919
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look010.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "437d1246432b31010b865d293c69b6bf",
-   "size": 1179035
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "784c5fb2456167ea95e25c380836bbb6",
+   "size": 1321006
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look011.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "6cf5891378e40c5654685ca67b7a46dd",
-   "size": 1180609
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "6051bf8bf740d1b126b22fee9e3e7252",
+   "size": 1327224
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look012.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "9fdf377b8582608ee24097903bdf8f04",
-   "size": 1180460
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "56a22be831fd445905d9026e70b36904",
+   "size": 1329209
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look013.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "da2d99a3afe90ada353e96c405c8ad73",
-   "size": 1183878
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "8c5a81f88053d85a08988b7d8d89c461",
+   "size": 1331577
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look014.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "55a1df79d2b3f8ee2e27917e033a2a75",
-   "size": 1183040
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "cf663f9ab269c38c06a115e0012c2fd1",
+   "size": 1329920
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look015.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "d19d5ebd0669fd091f80f6294994a4b9",
-   "size": 1184699
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "c5372356cd32ef0128ad5bb1e6ff61b2",
+   "size": 1335185
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look016.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "ec22e52f6de109310d5168fed163eaa7",
-   "size": 1182657
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "7b145242259afe98d5c9c4f562c106da",
+   "size": 1344327
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look017.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "a068cf491086c5dcaee43f205f1b871a",
-   "size": 1165935
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "085d6de192eeb7eaac61472e98710d07",
+   "size": 1343551
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look018.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "daea127150298c95ac360810c8e13903",
-   "size": 1163126
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "1a29da574125ccb15735d6a8202a8269",
+   "size": 1345679
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look019.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "dd3dd97502f6b0b58eea2e134c1c0b92",
-   "size": 1165350
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "4f6d6e6d9fc3f0306c5705917ec8f33a",
+   "size": 1345004
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look020.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "307b746dc77bb290ec156aefbd966d72",
-   "size": 1172528
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "607fea76ce029c87a037078c985b23ff",
+   "size": 1342518
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look021.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "040f249c24ba3e68935841e3b43b3698",
-   "size": 1179512
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "b952e8bf3a7a3d633d218bec92fb56f0",
+   "size": 1342807
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look022.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "f7be249f7951710f15ca0dd2c7803e1d",
-   "size": 1186984
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "0514aa884bf1f5982c79c12c6d512191",
+   "size": 1340377
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/look023.jpg": {
-   "at": "2026-12-25T19:12:13+00:00",
-   "md5": "60f39a6b5fdf2225aa4230815ad37c61",
-   "size": 1189732
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "1c8fd7030e39219060c7303d1f17b908",
+   "size": 1337083
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v000.fits.png": {
    "at": "2026-12-25T19:12:13+00:00",
@@ -141789,6 +142184,126 @@
    "at": "2026-12-25T19:12:13+00:00",
    "md5": "ae5831d00883374c7a6b597afc7a8d82",
    "size": 3464445
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v004.fits.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "96c657f537ba83f5664fe7ddb1a2aa5d",
+   "size": 132309
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v004.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "3f1956b9e4c98ad10b2f9cac7a726f6d",
+   "size": 3511576
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v005.fits.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "520d98c0527bc7aadf7786b73f5f371b",
+   "size": 183222
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v005.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "545772f7953215583dc0257ac6f94421",
+   "size": 3604295
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v006.fits.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "8bd0240c7784e406fe0b9c9f9b5c02a0",
+   "size": 228172
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v006.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "8f111822d2d679a41923763795410321",
+   "size": 3918693
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v007.fits.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "999a9f1eb7efd440d5866a4c5d23a45f",
+   "size": 166913
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v007.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "2f9191f167c0450c93f3fa2ba36e9f54",
+   "size": 3789782
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v008.fits.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "b126dae48144d56e158dffc3be394af6",
+   "size": 192276
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v008.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "84a37fdd0e6547c50e5a7a9acb152211",
+   "size": 3632544
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v009.fits.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "a52220b3aa5d591ca33061d155b2aa2a",
+   "size": 95561
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v009.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "5c738af991859941e2f05b16bf96490e",
+   "size": 3516298
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v010.fits.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "abd1d99e0b570b88fc3b8f5de660d2c4",
+   "size": 250139
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v010.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "cee61eeefff44bcf24bf43aaeb9ff333",
+   "size": 3743123
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v011.fits.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "9560f6b664be42ebdd39f3bf63938d31",
+   "size": 204353
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v011.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "feb8e16c5694a6f1345edf0469447bf2",
+   "size": 3853402
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v012.fits.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "9bfce1a1db8d3cebd0720211e46c53e4",
+   "size": 140280
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v012.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "5d1b2369116543a5ad9c8c7350f51cff",
+   "size": 3762302
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v013.fits.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "04bf59dfb9dd8a21dc5823cdf95d3deb",
+   "size": 268059
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v013.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "e8952c319d22bb1f19bc79be2db5d41d",
+   "size": 3964260
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v014.fits.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "5cccba2bd3ca943754d5f63b8c0b75ca",
+   "size": 126081
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v014.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "70b2d3d703482f99b3513761ad091f7a",
+   "size": 3301147
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v015.fits.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "404fbcd0d1aa774de1e0ecf1df7c9c9c",
+   "size": 214820
+  },
+  "godot/assets/concept/scenes/angles/v6_miller_kitchen/painted/v015.png": {
+   "at": "2026-12-25T19:40:45+00:00",
+   "md5": "9ec19db3bec4e784f88231ebba3dce23",
+   "size": 3496040
   },
   "godot/assets/concept/scenes/angles/v6_miller_kitchen/v000.png": {
    "at": "2026-12-25T19:12:13+00:00",
