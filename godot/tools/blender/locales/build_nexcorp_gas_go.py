@@ -899,11 +899,14 @@ def build_floor_props():
             make_box(f"Aisle_Shelf_{sh}_y{sy_sgn:+d}",
                      (ax, ay + sy_sgn * 0.21, shz),
                      (5.0, 0.36, 0.04), COL_METAL_STEEL)
-    # Aisle top sign — corporate blue
-    make_box("Aisle_Sign", (ax, ay, 2.30),
-             (5.0, 0.10, 0.26), COL_WALL_NEXCORP)
+    # Aisle top sign — corporate blue. (2026-12-25, the user's screenshot: the
+    # tops of its letters were cut off) 5.0 x 0.26 m was twice as long for its
+    # height as the picture drawn for it: the board is the picture's shape now,
+    # so the whole sign shows, on both faces
+    make_box("Aisle_Sign", (ax, ay, 2.345),
+             (3.40, 0.10, 0.35), COL_WALL_NEXCORP)
     for e in (-1, 1):   # hung from the ceiling (2026-09-22: it hung on nothing)
-        make_cyl(f"Aisle_Sign_Wire_{e:+d}", (ax + e * 2.0, ay, (2.43 + CEIL_Z) / 2.0), 0.014, CEIL_Z - 2.43, COL_METAL_STEEL, segments=8)
+        make_cyl(f"Aisle_Sign_Wire_{e:+d}", (ax + e * 1.4, ay, (2.52 + CEIL_Z) / 2.0), 0.014, CEIL_Z - 2.52, COL_METAL_STEEL, segments=8)
 
     # Coffee station, simpler than Kwik Stop (gas-station coffee)
     cfx = -5.0
@@ -1097,7 +1100,7 @@ def build_ice_atm_poster():
     # the ATM); seen through the east picture window
     ix, iy = 2.45, -0.62
     make_box("Ice_Merchandiser", (ix, iy, 0.95), (1.30, 0.76, 1.90), (0.96, 0.96, 0.96, 1.0))
-    make_box("Ice_Merchandiser_Band", (ix, iy - 0.381, 1.62), (1.30, 0.004, 0.34), (0.16, 0.40, 0.72, 1.0))
+    make_box("Ice_Merchandiser_Band", (ix, iy - 0.381, 1.62), (1.30, 0.004, 0.40), (0.16, 0.40, 0.72, 1.0))
     make_box("Ice_Merchandiser_Lettering", (ix, iy - 0.384, 1.62), (0.70, 0.002, 0.20), (0.96, 0.96, 0.96, 1.0))
     for k in range(2):
         make_box(f"Ice_Merchandiser_Door_{k}", (ix - 0.32 + k * 0.64, iy - 0.381, 0.80), (0.60, 0.004, 1.10), (0.84, 0.88, 0.92, 1.0))
@@ -1106,8 +1109,10 @@ def build_ice_atm_poster():
     make_box("ATM_Screen", (1.50, 8.418, 1.30), (0.34, 0.004, 0.24), (0.36, 0.56, 0.78, 1.0))
     make_box("ATM_Keypad", (1.50, 8.38, 1.05), (0.30, 0.08, 0.03), (0.60, 0.60, 0.62, 1.0))
     make_box("ATM_Topper", (1.50, 8.66, 1.70), (0.60, 0.48, 0.20), COL_WALL_NEXCORP)
-    make_box("Hiring_Poster", (2.14, 8.895, 1.55), (0.46, 0.006, 0.62), (0.96, 0.92, 0.36, 1.0))
-    make_box("Hiring_Poster_Header", (2.14, 8.891, 1.78), (0.40, 0.002, 0.10), COL_WALL_NEXCORP)
+    # (2026-12-25, the user's screenshot: NOW HIRING was cut in half) as tall and
+    # narrow as the picture on it (9:16), so the game shows all of the poster
+    make_box("Hiring_Poster", (2.14, 8.895, 1.55), (0.36, 0.006, 0.64), (0.96, 0.92, 0.36, 1.0))
+    make_box("Hiring_Poster_Header", (2.14, 8.891, 1.79), (0.31, 0.002, 0.10), COL_WALL_NEXCORP)
 
 
 # ════════════════════════════════════════════════════════════════

@@ -5,6 +5,10 @@
  "set": "nexcorp_gas_go",
  "far": 260,
  "reach": 260,
+ "painted_on": [
+  "44a3f8672a8a",
+  "7fc4db985258"
+ ],
  "art": "assets/vn/plates/chapter_v6_ch02.jpg",
  "test": 1,
  "drop": [

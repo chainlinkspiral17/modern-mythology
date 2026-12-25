@@ -22543,7 +22543,7 @@
       "keys": [
         "nexcorp_gas_go_aisle_sign"
       ],
-      "tag": "sign · nexcorp_gas_go · 2.5 x 0.13 m · 42 lines play here, 1 mention it",
+      "tag": "sign · nexcorp_gas_go · 3.4 x 0.35 m · 42 lines play here, 1 mention it",
       "prompt": "A long, very narrow hanging aisle-header sign (about 19:1, wide strip) for a single gas-station gondola, straight on. Painted aluminium panel in NexCorp corporate navy blue (0.16/0.32/0.56) with crisp white vinyl lettering in a clean rounded corporate sans-serif, the three categories spaced across its length and separated by small white dots, a thin lighter-blue pinstripe along top and bottom edges and a tiny white NexCorp swoosh mark at the far left. The store was a Texaco until the 2021 NexCorp rebrand, so the sign is newish but already dulled by four years of fluorescent light and fingerprints, one corner of a letter lifting. Flat, even light, no wires or ceiling.",
       "canon": [],
       "prompt_mode": "fallback",
@@ -22558,16 +22558,41 @@
           "center": [
             -0.8,
             4.05,
-            2.3
+            2.345
           ],
           "size": [
-            5.0,
-            0.26
+            3.4,
+            0.35
           ],
           "facing": "+y",
-          "hide": [
-            "Aisle_Sign"
-          ]
+          "crop": [
+            0.0,
+            -0.291,
+            1.0,
+            0.695
+          ],
+          "hide": []
+        },
+        {
+          "locale": "nexcorp_gas_go",
+          "label": "Aisle_Sign",
+          "center": [
+            -0.8,
+            3.95,
+            2.345
+          ],
+          "size": [
+            3.4,
+            0.35
+          ],
+          "facing": "-y",
+          "crop": [
+            0.0,
+            -0.291,
+            1.0,
+            0.695
+          ],
+          "hide": []
         }
       ],
       "lettering": "SNACKS · CANDY & JERKY · AUTO CARE"
@@ -32246,7 +32271,7 @@
       "keys": [
         "nexcorp_gas_go_hiring_poster"
       ],
-      "tag": "picture · nexcorp_gas_go · 0.23 x 0.41 m · 42 lines play here, 0 mention it",
+      "tag": "picture · nexcorp_gas_go · 0.36 x 0.64 m · 42 lines play here, 0 mention it",
       "prompt": "A portrait corporate hiring poster taped to the store's east wall beside the counter, straight on. Printed on glossy paper: a solid NexCorp navy-blue header band across the top with big white condensed bold type, the body in bright lemon yellow (0.96/0.92/0.36) with bold navy text listing the shifts and perks in a bulleted list, a smiling stock-photo employee in a navy polo with a name badge in a circle crop, and a black square QR code at the bottom with a short web line. Bland 2026 corporate-HR design, slightly too cheerful. Sun-faded on one edge, clear tape at all four corners, one corner re-taped. The store is short-handed: Diego, one of its clerks, has stopped showing up. Flat, even light.",
       "canon": [],
       "prompt_mode": "fallback",
@@ -32264,8 +32289,8 @@
             1.55
           ],
           "size": [
-            0.46,
-            0.62
+            0.36,
+            0.64
           ],
           "facing": "-y",
           "hide": [
@@ -32371,7 +32396,7 @@
       "keys": [
         "nexcorp_gas_go_ice_3"
       ],
-      "tag": "painted · nexcorp_gas_go · 1.3 x 0.34 m · 42 lines play here, 0 mention it",
+      "tag": "painted · nexcorp_gas_go · 1.3 x 0.4 m · 42 lines play here, 0 mention it",
       "prompt": "The wide horizontal header band across the top of an outdoor ice merchandiser, straight on (about 4:1). A strong medium blue panel (0.16/0.40/0.72) with huge chunky white letters, the letters drawn as if carved from ice with crisp bevelled frosty edges and small icicles hanging from their bottoms, flanked by two simple white snowflake marks, and a thin line of small white type under it naming a regional ice company. Glossy printed vinyl over steel, faded and slightly chalky from years of Gulf Coast sun, a few scratches, one hairline crack in the vinyl. Flat, evenly lit, no surrounding cabinet.",
       "canon": [],
       "prompt_mode": "fallback",
@@ -32390,9 +32415,15 @@
           ],
           "size": [
             1.3,
-            0.34
+            0.4
           ],
           "facing": "-y",
+          "crop": [
+            0.0,
+            0.01,
+            1.0,
+            1.011
+          ],
           "hide": [
             "Ice_Merchandiser_Band",
             "Ice_Merchandiser_Lettering"
@@ -32697,6 +32728,12 @@
             0.2
           ],
           "facing": "+x",
+          "crop": [
+            0.0,
+            -0.041,
+            1.0,
+            1.0
+          ],
           "hide": [
             "PumpController_Screen"
           ],
