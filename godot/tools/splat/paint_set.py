@@ -24,7 +24,7 @@ Draft 2 targets: real space behind panes; lamps on their own layer, to flicker.
 import argparse, gzip, json, os, struct, sys, time
 import numpy as np, cv2
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from angle_tool import reach_of, View
+from angle_tool import reach_of, View, sky_beside
 import set_fix, in_shots
 T0 = time.time()
 def say(*a): print('%5.1f s ' % (time.time() - T0), *a, flush=True)
@@ -107,13 +107,19 @@ def main():
     for v in V:
         z = v.z; g = np.maximum.reduce([np.abs(np.diff(z, axis=0, append=z[-1:])), np.abs(np.diff(z, axis=1, append=z[:, -1:])), np.abs(np.diff(z, axis=0, prepend=z[:1])), np.abs(np.diff(z, axis=1, prepend=z[:, :1]))]); v.edge = cv2.distanceTransform((g < .03 + .04 * z).astype(np.uint8), cv2.DIST_L2, 3).astype('f')
         im = cv2.imread('%s/v%03d.png' % (a.painted, v.k))[..., ::-1].astype('f'); v.im = im; v.low = cv2.GaussianBlur(im, (0, 0), im.shape[1] / 90); v.sx, v.sy = im.shape[1] / v.w, im.shape[0] / v.h; v.f = v.w / 2 / v.tx * v.sx
+        # where the painting drew something else than the set has there, another angle's paint comes first; a box in the fixes ("skip": {"angle, from 0": [[left, top, right, bottom] in shares of the picture]}) is never used
+        f = '%s/v%03d.fits.png' % (a.painted, v.k); v.ok = np.ones((v.h, v.w), 'f')
+        if os.path.exists(f): v.ok = .15 + .85 * np.clip((cv2.resize(cv2.imread(f, 0), (v.w, v.h)).astype('f') / 255 - .15) / .3, 0, 1)
+        for x0, y0, x1, y1 in fix.get('skip', {}).get(str(v.k), []): v.ok[int(y0 * v.h):int(np.ceil(y1 * v.h)), int(x0 * v.w):int(np.ceil(x1 * v.w))] = 0
+        if fix.get('sky', {}).get(str(v.k)):                    # what was painted into the open sky and does not stand there ("sky": the same kind of boxes)
+            up = cv2.resize((v.z > .98 * v.reach).astype(np.uint8), (im.shape[1], im.shape[0]), interpolation=cv2.INTER_NEAREST) > 0; im, mended = sky_beside(im, up, fix['sky'][str(v.k)]); v.im = im.astype('f'); v.low = cv2.GaussianBlur(v.im, (0, 0), im.shape[1] / 90); v.ok = np.where(cv2.resize(mended.astype(np.uint8), (v.w, v.h), interpolation=cv2.INTER_NEAREST) > 0, 1, v.ok)
     # the glare of one painting against the next: each is brought to what they agree on, slowly over the picture (draft 2: more than one number a painting)
     def seen(Q, N, two, v):
         """how well this painting saw these spots, and where in it they are"""
         x, y, z = v.look(Q); ins = (z > .12) & (x > 1) & (y > 1) & (x < v.w - 2) & (y < v.h - 2); s = np.zeros(len(Q), 'f'); i = np.where(ins)[0]
         if len(i):
             X, Y, z_ = x[i], y[i], z[i]; xi, yi = X.astype(int), Y.astype(int); D = np.stack([v.z[yi, xi], v.z[yi, xi + 1], v.z[yi + 1, xi], v.z[yi + 1, xi + 1]]); r = v.pos - Q[i]; r /= np.linalg.norm(r, axis=1, keepdims=True); c = (r * N[i]).sum(1); c = np.where(two[i], np.abs(c), c)
-            tol = .012 + .006 * z_ + .02 * z_ / v.f * 3 / np.maximum(np.abs(c), .08); near = (np.abs(D - z_) < tol).any(0) & (c > .04); up = np.linalg.norm(Q[i] - home, axis=1) > 1.02 * a_far; near = np.where(up, (D > .98 * v.reach).all(0), near); fine = v.f / z_ * np.maximum(c, 0); rim = np.minimum.reduce([X, Y, v.w - X, v.h - Y]) / (.07 * v.w); e = np.clip(v.edge[yi, xi] / 5, 0, 1); s[i] = near * fine * np.clip(rim, .02, 1) * (.12 + .88 * e)
+            tol = .012 + .006 * z_ + .02 * z_ / v.f * 3 / np.maximum(np.abs(c), .08); near = (np.abs(D - z_) < tol).any(0) & (c > .04); up = np.linalg.norm(Q[i] - home, axis=1) > 1.02 * a_far; near = np.where(up, (D > .98 * v.reach).all(0), near); fine = v.f / z_ * np.maximum(c, 0); rim = np.minimum.reduce([X, Y, v.w - X, v.h - Y]) / (.07 * v.w); e = np.clip(v.edge[yi, xi] / 5, 0, 1); s[i] = near * fine * np.clip(rim, .02, 1) * (.12 + .88 * e) * v.ok[yi, xi]
         return s, x, y
     N = np.cross(P[:, 1] - P[:, 0], P[:, 2] - P[:, 0]); N /= -np.linalg.norm(N, axis=1, keepdims=True)                          # Godot winds its fronts clockwise
     two = both[obj]; c, uv, _ = charts(P, obj, eyes); nc = c.max() + 1; probe = np.concatenate([P.mean(1), (P[:, 0] + P.mean(1)) / 2, (P[:, 1] + P.mean(1)) / 2, (P[:, 2] + P.mean(1)) / 2]); best = np.zeros(len(P), 'f')
@@ -144,7 +150,8 @@ def main():
             q, x, y = seen(Q, NN, TW, v); i = np.where(q > 0)[0]
             if not len(i): continue
             n_ = len(i); ii = np.concatenate([i, np.full(-n_ % 1024, i[-1])]); X, Y = (x[ii] + .5) * v.sx - .5, (y[ii] + .5) * v.sy - .5; im = pick(v.im, X, Y)[:n_]; low = pick(v.low, X, Y)[:n_]; q = q[i]; a1 = q ** 6 * 1e-9; a2 = q ** 1.2; sh[i] += (im - low) * a1[:, None]; wh[i] += a1; sl[i] += low * a2[:, None]; wl[i] += a2
-        return s, np.clip(sh / wh[:, None] + sl / wl[:, None] + .5, 0, 255).astype(np.uint8), (np.clip(wl / (a.plain * .25) ** 1.2, 0, 1) * 255).astype(np.uint8)
+        off_ = np.minimum.reduce([np.linalg.norm(Q - e_, axis=1) for e_ in eyes])                                                            # far things are painted small: they count as seen all the same (2026-12-25: the sky and the houses out of a window went dark)
+        return s, np.clip(sh / wh[:, None] + sl / wl[:, None] + .5, 0, 255).astype(np.uint8), (np.clip(wl / (a.plain * .25 * np.minimum(1, 8 / np.maximum(off_, .1))) ** 1.2, 0, 1) * 255).astype(np.uint8)
     from multiprocessing.pool import ThreadPool
     if a.hold and os.path.exists(a.hold): held = np.load(a.hold); rgb, sure = held['rgb'], held['sure']
     else:
@@ -166,19 +173,19 @@ def main():
     save(a, P, at, img, W, H, part, fix.get('swing', [])); say('%.1f MB' % (os.path.getsize(a.out) / 1e6))
 
 
-def fill(a, rgb, sure, cell, place, own, chart, nn, W, near_by):
+def fill(a, rgb, sure, cell, place, own, chart, nn, W, near_by, eyes=None):
     """where no painting looked: the colour of what is seen nearest, changing slowly, and over it the grain of a painted patch that is like it (draft 2)"""
     from scipy.spatial import cKDTree
     rng = np.random.default_rng(1); H = len(own) // W; todo = cell[sure[cell] < 250]; s_ = cell[sure[cell] > 200]; s_ = rng.choice(s_, min(len(s_), 4000000), replace=False)
     # what is seen, thinned to one spot a hand's breadth, so that a finely painted corner does not outvote a wall
     Q, t = place(s_); key = np.concatenate([Q, nn[t] * .35], 1); b = np.floor(key / .06).astype(np.int64); h = b @ np.array([1, 4001, 16008001, 64048012001 % (1 << 40), 7919, 104729]); _, inv, n = np.unique(h, return_inverse=True, return_counts=True); inv = inv.ravel(); add = lambda x: np.stack([np.bincount(inv, x[:, k]) for k in range(x.shape[1])], 1) / n[:, None]; tree = cKDTree(add(key)); C = add(rgb[s_].astype('f'))
     g = 8; kx = (todo % W) // g + (todo // W) // g * (W // g + 1); u, first, inv = np.unique(kx.astype(np.int64) * 200000 + chart[own[todo]] % 200000, return_index=True, return_inverse=True); q, t = place(todo[first]); far, i = tree.query(np.concatenate([q, nn[t] * .35], 1), k=48, workers=-1)
-    w = np.exp(-(far - far[:, :1]) / (.22 * far[:, :1] + .05)) + 1e-6; w *= np.clip((far[:, -1:] - far) / (far[:, -1:] - far[:, :1] + 1e-6), 0, 1) + 1e-3; c = (C[i] * w[..., None]).sum(1) / w.sum(1, keepdims=True); c *= np.clip(1.04 - .32 * far[:, :1], .45, 1); k = (sure[todo] / 255.)[:, None]; k = k * k * (3 - 2 * k); img = rgb.reshape(H, W, 3); on = own >= 0
+    w = np.exp(-(far - far[:, :1]) / (.22 * far[:, :1] + .05)) + 1e-6; w *= np.clip((far[:, -1:] - far) / (far[:, -1:] - far[:, :1] + 1e-6), 0, 1) + 1e-3; c = (C[i] * w[..., None]).sum(1) / w.sum(1, keepdims=True); c *= np.clip(1.04 - .32 * far[:, :1] / (1 if eyes is None else np.maximum(1, np.linalg.norm(q[:, None] - eyes, axis=-1).min(1, keepdims=True) / 3)), .45, 1); k = (sure[todo] / 255.)[:, None]; k = k * k * (3 - 2 * k); img = rgb.reshape(H, W, 3); on = own >= 0
     rgb[todo] = np.clip(rgb[todo] * k + c[inv.ravel()] * (1 - k), 0, 255); un = np.zeros(H * W, 'f'); un[todo] = 1 - k[:, 0]; un = un.reshape(H, W, 1); w_ = cv2.GaussianBlur(on.reshape(H, W).astype('f'), (0, 0), 9)[..., None] + 1e-4; soft = cv2.GaussianBlur(img.astype('f') * on.reshape(H, W, 1), (0, 0), 9) / w_; img[:] = np.clip(img * (1 - un) + soft * un + .5, 0, 255)      # no steps between those cells
     # the grain: patches of 64 that are painted all over, each less its own slow colour
     B = 64; hb, wb = H // B, W // B; good = (sure.reshape(H, W) > 200) & on.reshape(H, W); full = np.argwhere(good[:hb * B, :wb * B].reshape(hb, B, wb, B).all((1, 3))); say('%d painted patches to take the grain from' % len(full))
     if len(full) < 20: return
-    full = full[rng.permutation(len(full))[:6000]]; T = np.stack([img[y * B:y * B + B, x * B:x * B + B] for y, x in full]).astype('f'); mean = T.mean((1, 2)); D = np.stack([x - cv2.GaussianBlur(x, (0, 0), 14) for x in T]); rough = D.std((1, 2, 3)); cq, ct = place(np.array([(y * B + B // 2) * W + x * B + B // 2 for y, x in full])); ok = (rough > 2) & (rough < np.percentile(rough, 85)); T, mean, D, cq, ct = T[ok], mean[ok], D[ok], cq[ok], ct[ok]
+    full = full[rng.permutation(len(full))[:6000]]; T = np.stack([img[y * B:y * B + B, x * B:x * B + B] for y, x in full]).astype('f'); mean = T.mean((1, 2)); D = np.stack([x - cv2.GaussianBlur(x, (0, 0), 14) for x in T]); rough = D.std((1, 2, 3)); cq, ct = place(np.array([(y * B + B // 2) * W + x * B + B // 2 for y, x in full])); hue = np.stack([(T[..., 0] - T[..., 1]).std((1, 2)), (T[..., 2] - T[..., 1]).std((1, 2))]).max(0); ok = (rough > 2) & (rough < np.percentile(rough, 60)) & (hue < 6 if (hue < 6).sum() > 40 else True); T, mean, D, cq, ct = T[ok], mean[ok], D[ok], cq[ok], ct[ok]      # plain stuff only: no bits of a poster on the ceiling
     pull = lambda q, n_, c_: np.concatenate([q * .5, n_ * .8, c_ / 28], 1); near = cKDTree(pull(cq, nn[ct], mean)); own_c = chart[own[todo]]; o = np.argsort(own_c, kind='stable'); oc = own_c[o]; start = np.r_[0, np.where(np.diff(oc))[0] + 1]; stop = np.r_[start[1:], len(oc)]; mid = todo[o[(start + stop) // 2]]; mq, mt = place(mid); lay = np.stack([np.add.reduceat(rgb[todo[o]][:, k_].astype('f'), start) for k_ in range(3)], 1) / (stop - start)[:, None]; pick2 = near.query(pull(mq, nn[mt], lay), k=6, workers=-1)[1]
     who = np.zeros(len(todo), np.int32); who[o] = np.repeat(np.arange(len(start)), stop - start); a_, b_ = pick2[:, 0], pick2[np.arange(len(pick2)), rng.integers(1, 6, len(pick2))]; x, y = todo % W, todo // W; fold = lambda v, off: np.abs((v + off) % (2 * B) - B + .5).astype(int).clip(0, B - 1)
     mask = cv2.resize(rng.random((H // 40, W // 40)).astype('f'), (W, H), interpolation=cv2.INTER_CUBIC).ravel()[todo]; m = np.clip((mask - .5) * 3 + .5, 0, 1); m = m * m * (3 - 2 * m)

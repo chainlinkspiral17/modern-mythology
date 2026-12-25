@@ -1,18 +1,17 @@
 """deep_ramos_cloth.py — the cloth of the Ramos house, hung and dropped by Blender's own cloth solver (2026-12-24).
 
 A quilt that is an oval cushion or a shirt that is a slab says nothing to a painter who sees only the shape. The pieces
-here are real sheets and garments let fall on the real furniture, once, and kept as points in deep_ramos_cloth.npz beside
-this file; the builders read the points (deep_ramos.cloth) and never run the solver, so a build stays quick and the same
-everywhere. To make them again, all or by name:
+here are real sheets and garments let fall on the real furniture. The builders read the points (deep_ramos.points): the
+first build on a machine runs this for each piece it needs and keeps it in cloth_made/, which is not in git. By hand:
 
-    blender -b --python godot/tools/blender/_props/deep_ramos_cloth.py -- [name ...]
+    blender -b --python godot/tools/blender/_props/deep_ramos_cloth.py -- --to FILE.npz [name ...]
 
 Every piece is in its own small frame (metres, z up), given beside its maker. Numbers that must agree with the builders
 (the bed, the chair, the bag, the chest) are the constants at the top.
 """
 import math, os, sys, time
 import numpy as np
-HERE = os.path.dirname(os.path.abspath(__file__)); STORE = os.path.join(HERE, 'deep_ramos_cloth.npz')
+HERE = os.path.dirname(os.path.abspath(__file__)); STORE = os.path.join(HERE, 'cloth_made', 'all.npz')
 TWIN_L, TWIN_W, TWIN_TOP = 1.88, 0.90, 0.56            # Diego's mattress: along x (head -x), across y, its top
 DBL_L, DBL_W, DBL_TOP = 2.02, 1.42, 0.60               # Graciela's: across x, along y (head +y)
 BAG_L, BAG_R = 0.66, 0.175                             # the duffel: along x
@@ -132,7 +131,7 @@ GROUND = box((0, 0, -.05), (6, 6, .1)); MADE = {}
 
 def kept(name):
     if name in MADE: return MADE[name]
-    d = np.load(STORE); return d[name + '_P'].astype(float) / 1e4, [tuple(int(i) for i in q if i >= 0) for q in d[name + '_F']]
+    P, F = globals()[name](); P = soften(P, F, SOFT.get(name, 1), .45); MADE[name] = (P, F); return MADE[name]
 
 
 # ── the pieces ───────────────────────────────────────────────────────────────
@@ -282,14 +281,16 @@ PIECES = [bed_sheet, bed_blanket, bag, bag_shirt, chair_coat, hung_shirt, hung_t
 SOFT = dict(bed_sheet=2, bed_blanket=4, bag=3, chair_coat=2, woven_blanket=1, rocker_afghan=2)      # how many times the solver's jitter is ironed out
 
 
-def bake(names):
-    have = dict(np.load(STORE)) if os.path.exists(STORE) else {}; mine = {p.__name__ for p in PIECES}; have = {k: v for k, v in have.items() if k[:-2] in mine}
+def bake(names, store):
+    have = {}; os.makedirs(os.path.dirname(os.path.abspath(store)), exist_ok=True)
     for p in PIECES:
         if names and p.__name__ not in names: continue
         t = time.time(); P, F = p(); P = soften(P, F, SOFT.get(p.__name__, 1), .45); MADE[p.__name__] = (P, F); have[p.__name__ + '_P'] = np.round(P * 1e4).astype(np.int32 if np.abs(P).max() > 3.2 else np.int16)
-        n = max(len(q) for q in F); have[p.__name__ + '_F'] = np.array([list(q) + [-1] * (n - len(q)) for q in F], np.int16 if n <= 4 else np.int16); print('[cloth] %-14s %5d points %.0f s, z %.2f .. %.2f' % (p.__name__, len(P), time.time() - t, P[:, 2].min(), P[:, 2].max())); sys.stdout.flush()
-        np.savez_compressed(STORE, **have)
+        n = max(len(q) for q in F); have[p.__name__ + '_F'] = np.array([list(q) + [-1] * (n - len(q)) for q in F], np.int16); print('[cloth] %-14s %5d points %.0f s, z %.2f .. %.2f' % (p.__name__, len(P), time.time() - t, P[:, 2].min(), P[:, 2].max()), flush=True)
+    np.savez_compressed(store + '.part.npz', **have); os.replace(store + '.part.npz', store)
 
 
 if __name__ == '__main__':
-    bake(sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else [])
+    args = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []; to = STORE
+    if '--to' in args: i = args.index('--to'); to = args[i + 1]; del args[i:i + 2]
+    bake(args, to)

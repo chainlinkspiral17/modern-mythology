@@ -47,7 +47,9 @@ quilt (Blender's own cloth, kept as points), a door stands open on a real hall, 
   `"light": 1` photographs a dark room in plain light (the darkroom).
 - `paint_set.py`: a lawn of two big triangles was dropped whole (a black patch in the window); a room's window has its sky.
 - No palms (Andy, 2026-12-24: they "aren't that common" in Texas and kept coming up): live oaks, pecans, crape myrtles.
-- Paintings made of the old Sam, Diego and Meadowlark sets don't fit the new ones; the page puts them in painted/older_set.
+- Draft 2, the same night: Andy had painted these rooms already, so the deep sets are fitted to the paintings. Sam's and Diego's
+  rooms and Meadowlark Circle: every painted angle is kept, first in the plan (`"painted_on"`), and 8, 5 and 7 new ones fill the
+  gaps. Graciela's, Maya's, the darkroom, the tower and the Pit Stop office follow; the kitchen had no paint yet.
 
 Draft 2 targets: read the first paintings and thicken what the painter lost; Graciela's own hour in her .tscn (one candle); the
 people of the prologue stood in the painted rooms; the darkroom's red light over the paint.

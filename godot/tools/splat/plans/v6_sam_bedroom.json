@@ -1,11 +1,552 @@
-{"title": "Sam's bedroom, before sunrise", "order": 61, "preset": "sam_bedroom", "far": 22, "art": "assets/vn/plates/chapter_v6_ch03.jpg", "test": 4, "more": "Sam Miller's bedroom upstairs on Meadowlark Circle, the window going from black to grey to the washed-out paper colour of a Texas June: cornflower-blue walls, an unmade bed with a heaped blanket, a nightstand, a desk with a corkboard, a bookshelf with a trailing plant, a dresser with a mirror, a work polo on the closet door, a turning ceiling fan, a window on the cul-de-sac. The painting is of the kitchen downstairs in the same house: take its light, its colours and its hand.",
+{
+ "title": "Sam's bedroom, before sunrise",
+ "order": 61,
+ "preset": "sam_bedroom",
+ "set": "sam_bedroom",
+ "far": 22,
+ "art": "assets/vn/plates/chapter_v6_ch03.jpg",
+ "test": 4,
+ "more": "Sam Miller's bedroom, upstairs at the front of a house in a planned Texas suburb, about a quarter past six on a Sunday morning in early June. Dim, the corners dark; two small lamps lit warm, one on the nightstand, one on the desk; the first low sun comes through the window as broken bars of orange light on the east wall by the desk and on the door wall, and lies across the carpet. She is seventeen and has just been lying awake here. The surfaces: cornflower-blue painted plaster walls, plain, with a white baseboard and a white crown moulding; a plain off-white ceiling; a thick beige-grey carpet from wall to wall, everywhere, no boards; old dark brown wooden furniture with black pulls; white cotton sheets, a navy quilt, a navy, black and cream checked blanket, dark checked curtains, denim, cork, paper, green trailing house plants. Outside the window: a pale blue and lilac dawn sky with pink and peach clouds, dark leafy trees behind low single-storey houses with grey shingle roofs, gables and white garage doors, the street, her own front lawn and drive one floor down. No palm trees outside. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare. The painting given is of the kitchen downstairs in the same house: take its light, its colours and its hand, not its things.",
+ "once": [
+  {
+   "what": "large poster of palms by a river at dusk, unframed, by the side door",
+   "box": [
+    -2.32,
+    1.61,
+    -2.685,
+    -2.263,
+    2.48,
+    -1.785
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "three small photographs under the large poster: a track, a pickup truck, a deer",
+   "box": [
+    -2.32,
+    1.12,
+    -2.735,
+    -2.263,
+    1.61,
+    -1.847
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "small cork board in a wooden frame with pinned papers, over the bed",
+   "box": [
+    -2.32,
+    1.472,
+    -3.858,
+    -2.253,
+    2.138,
+    -3.042
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "narrow white door, its lower half a board of dark wood, a navy polo shirt on a hanger over it",
+   "box": [
+    -2.32,
+    -0.02,
+    -1.655,
+    -2.159,
+    2.52,
+    -0.83
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "framed old map of Texas, between the bed and the window",
+   "box": [
+    -2.29,
+    1.17,
+    -5.52,
+    -1.4,
+    2.22,
+    -5.454
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "window with a white blind drawn a little way down and dark checked curtains on a black rod",
+   "box": [
+    -1.334,
+    0.187,
+    -5.721,
+    1.334,
+    2.622,
+    -5.225
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "tall dark wood bookcase full of books, a trailing plant and a framed photograph on top",
+   "box": [
+    1.118,
+    -0.02,
+    -5.567,
+    2.115,
+    2.448,
+    -5.079
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "three small dark posters: two over one another, one beside them",
+   "box": [
+    2.263,
+    1.2,
+    -4.995,
+    2.32,
+    2.32,
+    -3.93
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "large cork board thick with pinned papers and photographs, over the desk",
+   "box": [
+    2.252,
+    1.3,
+    -3.25,
+    2.32,
+    2.14,
+    -2.11
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "white shelf over the cork board: a trailing plant, books, a framed photograph, a dark cap",
+   "box": [
+    1.967,
+    0.558,
+    -3.591,
+    2.401,
+    2.588,
+    -1.925
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "closet with white panelled doors, shut, a navy polo shirt on a hanger in front",
+   "box": [
+    2.154,
+    -0.02,
+    -1.71,
+    2.32,
+    2.21,
+    -0.25
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "dark wood desk with a lit lamp with a cream shade",
+   "box": [
+    1.686,
+    -0.02,
+    -3.44,
+    2.325,
+    1.36,
+    -1.98
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "white six-panel door, shut",
+   "box": [
+    0.648,
+    -0.02,
+    -0.176,
+    1.822,
+    2.518,
+    0.176
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "mirror in a dark wood frame, over the dresser",
+   "box": [
+    -1.63,
+    1.305,
+    -0.154,
+    -0.65,
+    2.21,
+    -0.08
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "dark wood dresser with six drawers, a potted plant on it",
+   "box": [
+    -1.962,
+    -0.02,
+    -0.623,
+    -0.43,
+    1.503,
+    -0.052
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "bed with a dark wood frame, white sheets, two pillows, a navy quilt and a checked blanket",
+   "box": [
+    -2.31,
+    -0.02,
+    -4.483,
+    0.201,
+    1.24,
+    -2.537
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "dark wood nightstand with a lit lamp with a cream shade",
+   "box": [
+    -2.32,
+    -0.02,
+    -4.9,
+    -1.906,
+    1.315,
+    -4.45
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "ceiling fan: five dark blades, a frosted glass bowl",
+   "box": [
+    -0.809,
+    1.85,
+    -3.666,
+    0.794,
+    2.78,
+    -2.065
+   ]
+  },
+  {
+   "what": "wooden desk chair with a checked cushion, a denim jacket over its back",
+   "box": [
+    1.197,
+    -0.02,
+    -3.036,
+    1.851,
+    1.059,
+    -2.432
+   ]
+  },
+  {
+   "what": "blue and grey woven rug, partly under the bed",
+   "box": [
+    -1.11,
+    -0.024,
+    -4.3,
+    1.03,
+    0.034,
+    -2.07
+   ]
+  },
+  {
+   "what": "white laundry basket",
+   "box": [
+    -2.301,
+    -0.02,
+    -0.493,
+    -1.909,
+    0.798,
+    -0.137
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "grey metal waste bin with crumpled paper",
+   "box": [
+    1.843,
+    -0.02,
+    -2.017,
+    2.177,
+    0.388,
+    -1.683
+   ],
+   "wall": "E"
+  }
+ ],
+ "painted_on": [
+  "bfab0acf1e97",
+  "7f061406edf3"
+ ],
  "angles": [
-  {"name": "from the door to the bed", "at": [1.55, 1.58, -0.75, -0.174, 0.703, 64]},
-  {"name": "across to the desk", "at": [-0.55, 1.6, -1.15, -0.199, -0.796, 62]},
-  {"name": "low, along the bed to the window", "at": [0.55, 0.7, -1.5, 0.074, 0.263, 64]},
-  {"name": "from the window back to the door", "at": [0.25, 1.6, -5.0, -0.137, -3.088, 66]},
-  {"name": "the bed, from the window side", "at": [-0.05, 1.5, -4.95, -0.303, 2.467, 62]},
-  {"name": "the desk and the corkboard", "at": [0.75, 1.45, -3.85, -0.203, -2.302, 62]},
-  {"name": "high, down on the room", "at": [1.0, 2.25, -4.3, -0.52, 2.439, 66]},
-  {"name": "the fan and the ceiling", "at": [1.35, 1.2, -1.0, 0.334, 0.668, 66]}],
- "look": [[1.55, 1.58, -0.75, -0.174, 0.703, 56], [0.98, 1.56, -1.32, -0.203, 0.686, 56], [1.76, 1.58, -1.52, -0.19, 0.856, 56], [0.78, 1.6, -0.54, -0.19, 0.539, 56]]}
+  {
+   "name": "from the door to the bed",
+   "at": [
+    1.55,
+    1.58,
+    -0.75,
+    -0.174,
+    0.703,
+    64
+   ]
+  },
+  {
+   "name": "across to the desk",
+   "at": [
+    -0.55,
+    1.6,
+    -1.15,
+    -0.199,
+    -0.796,
+    62
+   ]
+  },
+  {
+   "name": "low, along the bed to the window",
+   "at": [
+    0.55,
+    0.7,
+    -1.5,
+    0.074,
+    0.263,
+    64
+   ]
+  },
+  {
+   "name": "from the window back to the door",
+   "at": [
+    0.25,
+    1.6,
+    -5.0,
+    -0.137,
+    -3.088,
+    66
+   ]
+  },
+  {
+   "name": "the bed, from the window side",
+   "at": [
+    -0.05,
+    1.5,
+    -4.95,
+    -0.303,
+    2.467,
+    62
+   ]
+  },
+  {
+   "name": "the desk and the corkboard",
+   "at": [
+    0.75,
+    1.45,
+    -3.85,
+    -0.203,
+    -2.302,
+    62
+   ]
+  },
+  {
+   "name": "high, down on the room",
+   "at": [
+    1.0,
+    2.25,
+    -4.3,
+    -0.52,
+    2.439,
+    66
+   ]
+  },
+  {
+   "name": "the fan and the ceiling",
+   "at": [
+    1.35,
+    1.2,
+    -1.0,
+    0.334,
+    0.668,
+    66
+   ]
+  },
+  {
+   "name": "high, from the window corner",
+   "at": [
+    1.75,
+    2.35,
+    -4.95,
+    -0.55,
+    2.36,
+    72
+   ]
+  },
+  {
+   "name": "low, along the bed to the window, higher",
+   "at": [
+    0.75,
+    0.95,
+    -1.45,
+    0.02,
+    0.32,
+    66
+   ]
+  },
+  {
+   "name": "from the window back to the door, wide",
+   "at": [
+    -0.35,
+    1.6,
+    -5.0,
+    -0.14,
+    -2.72,
+    68
+   ]
+  },
+  {
+   "name": "out of the window",
+   "at": [
+    0.0,
+    1.6,
+    -4.6,
+    -0.2,
+    0.0,
+    66
+   ]
+  },
+  {
+   "name": "high, from the dresser corner",
+   "at": [
+    -1.9,
+    2.4,
+    -0.8,
+    -0.55,
+    -0.8,
+    72
+   ]
+  },
+  {
+   "name": "the window from its left",
+   "at": [
+    -0.72,
+    1.6,
+    -4.95,
+    -0.16,
+    -0.62,
+    68
+   ]
+  },
+  {
+   "name": "high, from the closet corner",
+   "at": [
+    1.95,
+    2.4,
+    -0.5,
+    -0.6,
+    0.75,
+    72
+   ]
+  },
+  {
+   "name": "the fan, from the window side",
+   "at": [
+    -0.3,
+    1.2,
+    -4.9,
+    0.62,
+    2.9,
+    72
+   ]
+  }
+ ],
+ "look": [
+  [
+   1.55,
+   1.58,
+   -0.75,
+   -0.174,
+   0.703,
+   56
+  ],
+  [
+   0.98,
+   1.56,
+   -1.32,
+   -0.203,
+   0.686,
+   56
+  ],
+  [
+   1.76,
+   1.58,
+   -1.52,
+   -0.19,
+   0.856,
+   56
+  ],
+  [
+   0.78,
+   1.6,
+   -0.54,
+   -0.19,
+   0.539,
+   56
+  ]
+ ],
+ "inside": true,
+ "reach": 90,
+ "stand": [
+  [
+   1.05,
+   1.6,
+   -1.15
+  ],
+  [
+   -0.35,
+   1.6,
+   -1.45
+  ],
+  [
+   0.55,
+   1.6,
+   -4.55
+  ],
+  [
+   -0.62,
+   1.55,
+   -4.85
+  ],
+  [
+   0.95,
+   1.6,
+   -3.7
+  ]
+ ],
+ "moves": [
+  [
+   1.6,
+   1.58,
+   -0.75,
+   -0.135,
+   0.7016,
+   62
+  ],
+  [
+   -0.6,
+   1.35,
+   -1.8,
+   0.6229,
+   -0.4993,
+   45
+  ],
+  [
+   0.3,
+   1.65,
+   -4.3,
+   -0.1488,
+   0.2268,
+   45
+  ],
+  [
+   -0.85,
+   1.35,
+   -1.05,
+   -0.5153,
+   3.0741,
+   38
+  ]
+ ]
+}

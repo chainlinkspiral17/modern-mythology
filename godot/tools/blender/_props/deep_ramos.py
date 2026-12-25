@@ -10,7 +10,7 @@ stair rising EAST from the front hall. So, in one house frame (X, y):
     each room's builder has its door wall on y = 0. make_upper_hall(ox) puts the same hall behind both: ox = the room's own
     x of the house's X = 0 (his -5.70, hers +0.50).
 
-Cloth is real cloth (deep_ramos_cloth.py, kept in deep_ramos_cloth.npz). Furniture that any house has is the kit's
+Cloth is real cloth (deep_ramos_cloth.py, made once on each machine). Furniture that any house has is the kit's
 (deep_in.py), the yards and the street are deep_out.py's.
 """
 import math, os, random
@@ -23,12 +23,15 @@ _kept = {}
 
 # ── cloth from the solver ────────────────────────────────────────────────────
 def points(piece):
-    """the solver's points and faces of one piece of deep_ramos_cloth.npz"""
-    if not _kept:
-        import numpy as np
-        d = np.load(os.path.join(HERE, 'deep_ramos_cloth.npz'))
-        for k in d.files:
-            if k.endswith('_P'): _kept[k[:-2]] = ([tuple(float(c) / 1e4 for c in p) for p in d[k]], [tuple(int(i) for i in q if i >= 0) for q in d[k[:-2] + '_F']])
+    """the solver's points and faces of one piece of cloth. The first build on a machine lets the solver make it (deep_ramos_cloth.py, a quarter to three quarters of a minute a piece)
+    and keeps it in cloth_made/ beside this file, which is not in git: a script can make it, so the repo does not carry it"""
+    if piece not in _kept:
+        import hashlib, subprocess, numpy as np, bpy
+        code = os.path.join(HERE, 'deep_ramos_cloth.py'); f = os.path.join(HERE, 'cloth_made', '%s-%s.npz' % (piece, hashlib.sha1(open(code, 'rb').read()).hexdigest()[:8]))
+        if not os.path.exists(f):
+            print('[cloth] letting %s fall, once' % piece, flush=True); r = subprocess.run([bpy.app.binary_path, '-b', '--factory-startup', '--python-exit-code', '3', '--python', code, '--', '--to', f, piece], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+            if not os.path.exists(f): raise RuntimeError('the cloth %s could not be made:\n%s' % (piece, r.stdout[-1500:]))
+        d = np.load(f); _kept[piece] = ([tuple(float(c) / 1e4 for c in p) for p in d[piece + '_P']], [tuple(int(i) for i in q if i >= 0) for q in d[piece + '_F']])
     return _kept[piece]
 
 

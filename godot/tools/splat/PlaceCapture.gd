@@ -322,7 +322,7 @@ func _dump(root: Node, path: String) -> void:
 	var out := FileAccess.open(path + ".bin", FileAccess.WRITE)
 	for n: Node in root.find_children("*", "GeometryInstance3D", true, false):
 		var g := n as GeometryInstance3D
-		if not g.is_visible_in_tree() or g.transparency > 0.95:
+		if not g.is_visible_in_tree() or g.transparency > 0.95 or String(g.get_parent().name).begins_with("HeroArt_"):      # an artwork's white twin and its back lie in the plane of the artwork itself
 			continue
 		var mesh: Mesh = null
 		var places: Array[Transform3D] = []

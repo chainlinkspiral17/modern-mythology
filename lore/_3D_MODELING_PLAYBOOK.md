@@ -403,11 +403,16 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 - **Look at the clay, not the colours.** The painter gets the set as pale shapes with a breath of tint. What only colour told apart
   (a quilt that is an oval cushion, a door drawn on a wall, a window onto a dark strip) comes back as something else each time.
-- **Cloth is dropped, not modelled.** Blender's cloth solver once, the points kept beside the kit (`deep_ramos_cloth.npz`); the
-  build reads them. Whatever lies under a cover must stand clear of it: a fitted sheet 5 cm wider than the solver's mattress cut
+- **Cloth is dropped, not modelled.** Blender's cloth solver runs once on each machine (`deep_ramos_cloth.py`, into `cloth_made/`,
+  which git ignores); the build reads the points from there. Whatever lies under a cover must stand clear of it: a fitted sheet 5 cm wider than the solver's mattress cut
   through the blanket. `deep_ramos.bare()` leaves out what a cover hides.
 - **Something past every opening.** A door stands ajar on a hall that is there; a window has a yard, a fence, a street and a wood.
 - **A part's name picks its surface** (SurfaceKit): `Door_Robe` came out as wood. The last noun of the name is the material's.
+- **Once a set is painted, the painting is the target** (Andy: "I've already built the seven or so prologue sets"). A deeper set
+  is built round the pictures that exist: keep every painted camera first in the plan, name the earlier set in `"painted_on"`, lay
+  the paintings on with `paint_set.py`, and move the furniture to meet the paint, not the paint to meet the furniture. New angles
+  go after the painted ones and only fill what those leave open. What one painting got wrong (a second water tower in the sky, a
+  branch of no tree) is mended for nothing in `fixes/<place>.json`: `"skip"` (paint used nowhere), `"sky"` (sky from beside it).
 - **Measure from where the game looks**, not from the angles: void 0, what no angle saw under 6 %, no patch without a mark wider
   than a sixth of the picture.
 - **One thing, one wall, in the words too.** A list of the room's things in a prompt makes every angle paint them all again.

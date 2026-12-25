@@ -357,8 +357,8 @@ rotation = Vector3(-0.0227, 3.0962, 0.0)
 metadata/fov = 32.0
 
 [node name="shot_insert_duffel" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(0.600, 1.250, -1.100)
-rotation = Vector3(-0.7702, -0.8885, 0.0)
+position = Vector3(0.220, 1.250, -1.580)
+rotation = Vector3(-0.7759, -0.3547, 0.0)
 metadata/fov = 42.0
 
 [node name="shot_insert_window" type="Marker3D" parent="." groups=["vn_shot"]]
@@ -400,8 +400,8 @@ metadata/fov = 38.0
 ; ── THE DIRECTOR FOLLOWS THE NARRATOR (pass 96): an insert per object the prose names
 ; "Three shirts, a phone charger, a pair of boots" — into the open bag, the boots beside it
 [node name="shot_insert_boots" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(1.800, 0.900, -2.600)
-rotation = Vector3(-0.8046, -3.1016, 0.0)
+position = Vector3(0.500, 0.900, -1.460)
+rotation = Vector3(-0.6908, -0.2548, 0.0)
 metadata/fov = 38.0
 
 ; the window's two curtain pairs, the blackout on the outer rod

@@ -137,31 +137,23 @@ def open_sky(name):
 
 
 def meadowlark():
-    """Meadowlark Circle: "Every tool in Harmony Creek knows what it is for", a tract of ranch houses, one shape repeated;
-    the tower over the roofs, back fences, the next streets' roofs behind them, trees, trees"""
-    s = Kit(seed=3); s.g = lambda x, z: 0.
-    for x in (-56, -74, -92, -110): s.ranch(x, -19.5, 0, drive=10.4, side=1 if x % 4 else -1); s.box(x, .0, -10.2, 17.7, .03, 10.4, '#6a7a4c')
-    for x in (-42, -60, -78, -96, -114): s.ranch(x, 19.5, 180, drive=10.4); s.box(x, .0, 10.2, 17.7, .03, 10.4, '#6a7a4c')
-    for z in (-22, -2, 18): s.ranch(-141, z, 90, k=.95)
-    s.ranch(60, -19, -36, drive=9); s.ranch(63.5, 17.6, -139, drive=9.5)                      # the two that share the bulb with Don Geller
-    # back fences and the ones between the houses
-    s.fence((-130, -33), (80, -33)); s.fence((-130, 33), (28, 33)); s.fence((80, -33), (80, 23.5)); s.fence((80, 23.5), (62, 23.5))
-    for a in (-29, -11, 7, 25): s.fence((a - 4, -20), (a + 4, -20))
-    for a in (-15, 3): s.fence((a - 4, 20), (a + 4, 20))
-    s.fence((17.2, 20), (21.5, 20)); s.fence((21.5, 20), (21.5, 33)); s.fence((39.2, -20), (50, -26)); s.fence((74, 5), (80, 5)); s.fence((74, -5), (80, -5))
-    # the next streets: their backs, a storey or two over the fences
-    for i in range(11): s.ranch(-118 + i * 18.2, -46 - (i % 2), 180, tall=i % 4 == 1, back=True, lit=.25)
-    for i in range(8): s.ranch(-116 + i * 18.4, 46 + (i % 2), 0, tall=i % 4 == 2, back=True, lit=.25)
-    for i in range(5): s.ranch(93, -40 + i * 18, 90, tall=i % 3 == 1, back=True, lit=.25)
-    # yard trees: live oaks behind the roofs, a few in the front lawns down the block
-    for x, z, h in ((-47, -28, 9), (-29, -28, 8), (-11, -29, 10), (7, -28, 8.5), (24, -28.5, 10), (44, -26, 9), (74, -26, 9), (-33, 28, 9), (-14, 28.5, 10), (2.5, 28, 8), (76, 14, 8), (-29, -10.6, 7.5), (-47.5, -10.6, 7), (-33.5, 10.8, 8), (-51, 10.8, 7), (-69, -10.6, 7.5), (-87, 10.6, 8)): s.oak(x, z, h)
-    for x in (-64, -48, -80): s.car(x, 4 * (1 if x % 3 else -1) * .62, 90)
-    for x in (-60, -90, -120): s.lamp(x, 4.9, 6, 180)
-    s.lamp(-105, -4.9, 6)
-    # the woods the tract was cut out of: a near line, a far one
-    s.treeline((-160, -64), (120, -64), 9, deep=8); s.treeline((120, 70), (-160, 66), 9.5, deep=8); s.treeline((112, -80), (112, 80), 10, deep=9); s.treeline((-158, 80), (-158, -80), 9.5, deep=8)
-    s.treeline((-200, -108), (170, -108), 16, deep=12, **FAR); s.treeline((170, 112), (-200, 112), 16, deep=12, **FAR); s.treeline((158, -125), (158, 125), 16, deep=12, **FAR); s.treeline((-200, 125), (-200, -125), 15, deep=12, **FAR)
-    for i in range(22): s.bush(s.u(24, 74), s.u(52, 62), s.u(.8, 2))
+    """Meadowlark Circle: "Every tool in Harmony Creek knows what it is for", one house shape repeated. DRAFT 3 (2026-12-25): the set
+    has its own neighbours, fences, trees, next streets and woods now (build_meadowlark_circle.py, draft 5). What is left for this
+    file is past the set's west end, 110 m and more from anyone: the street that crosses there, the houses along it, their trees"""
+    s = Kit(seed=3); s.g = lambda x, z: -.03
+    s.strip((-134.5, -62), (-134.5, 62), 7.0, .03, '#55524f', -.03)
+    for x in (-130.3, -138.7): s.strip((x, -62), (x, 62), 1.3, .09, '#a8a398', -.02)
+    for i, z in enumerate((-48, -30, -12, 6, 24, 42)): s.ranch(-149, z, 90, k=.95, tall=i % 3 == 1, side=1 if i % 2 else -1, drive=5.5, lit=.25)
+    for z in (-39, -3, 33): s.lamp(-139.6, z, 6, 90)
+    for i, z in enumerate((-55, -39, -21, -3, 15, 33, 51)): s.oak(-143.5 - (i % 2) * 1.5, z, s.u(6.5, 8.5))
+    s.car(-131.9, -36, 0); s.car(-137.1, 20, 180)
+    # THE WATER. The painted place has no particles (SprinklerFX runs in the live set alone). The sixteen paintings brought their own
+    # sprays, flat on the lawns; the one that is a shape is the cracked head's "thin, surgical arc that hits the sidewalk at a
+    # forty-degree angle", for the close angles that are still to paint
+    def jet(x, z, y, deg, reach, up, n, w0, w1, y1=.05):
+        c, q = math.cos(math.radians(deg)), -math.sin(math.radians(deg)); P = [(x + c * reach * t, y + (y1 - y) * t + 4 * up * t * (1 - t), z + q * reach * t, w0 + (w1 - w0) * t) for t in [i / n for i in range(n + 1)]]
+        for (a, b, d, w), (e, f, g, _) in zip(P, P[1:]): L = math.sqrt((e - a) ** 2 + (f - b) ** 2 + (g - d) ** 2); s.box((a + e) / 2, (b + f) / 2, (d + g) / 2, w, w, L * 1.02, '#dfe6ea', yaw=math.degrees(math.atan2(e - a, g - d)), pitch=-math.degrees(math.asin((f - b) / L)))
+    d = math.hypot(.9, 1.25); jet(25.9, -5.5, .295, math.degrees(math.atan2(-1.25, -.9)), d, .26, 10, .014, .026, .075)
     s.save('land_meadowlark')
 
 
@@ -220,35 +212,23 @@ def pit_stop():
 
 def gallatin():
     """the south end of Gallatin Avenue: "The creek behind the Albertsons moves at the pace it always moves. The water
-    tower stands at the south end of Gallatin." The avenue running back north into town, the next streets, the creek's trees"""
-    s = Kit(seed=17); s.g = lambda x, z: -.05; b = s.box; s.ground(0, 0, 560, 560, -.13)
-    s.road((0, -19.5), (0, -170), 8, -.05, '#c8a850')
-    for k in (-1, 1): b(k * 5.6, -.0, -95, 1.6, .12, 150, '#a8a49a')
-    for i in range(5):
-        for k in (-1, 1): s.ranch(k * 15, -30 - i * 18.5 - 3 * k, -90 * k, drive=5, lit=.25, side=k); s.oak(k * 9.6, -39 - i * 18.5 - 3 * k, 6.5 + i % 2)
-    s.store(-34, -136, 90, w=48, d=34, h=8, n=4, col='#b8a890', units=5); b(-9, -.03, -136, 14, .06, 56, '#64625f')                       # the one big plain store up the avenue
-    s.poles((-6.8, -40.1), (-6.8, -170), 26, 9)
-    # the set's six near houses are boxes under two slabs that lean the wrong way (dropped): roofs, gables, windows, and wires between its poles
-    for k, z, H in ((-1, -12, 3.7), (-1, 4, 3.8), (-1, 20, 3.6), (1, -8, 3.6), (1, 8, 3.5), (1, 24, 4.0)):
-        for e in (-3.96, 3.96): [b(k * 14, H + .11 + .22 * i, z + e, 8.8 * (1 - (i + .75) / 9.6), .24, .12, '#b0a898') for i in range(9)]
-        for q in (-1, 1): b(k * 14 + q * 2.42, H + .98, z, 5.4, .16, 8.9, '#5a5250', roll=-q * 23.5)
-        for e in (-2.6, 2.4): b(k * 9.46, 1.75, z + e, .08, 1.35, 1.5, '#e0b868' if s.r.random() < .4 else '#5a626a'); b(k * 9.44, 1.02, z + e, .12, .1, 1.7, '#d8d2c4')
-        b(k * 8.7, 2.62, z, 1.6, .12, 2.4, '#5a5250'); [b(k * 8.0, 1.3, z + q, .12, 2.6, .12, '#d8d2c4') for q in (-1.05, 1.05)]
-    for q0, q1 in ((-40.1, -14), (-14, 2), (2, 18), (18, 34)):
-        for o in (-.6, 0, .6): s.bar((-6.8 + o, 8.72, q0), (-6.8 + o, 8.25, (q0 + q1) / 2), .04, '#2c2a2c'); s.bar((-6.8 + o, 8.25, (q0 + q1) / 2), (-6.8 + o, 8.72, q1), .04, '#2c2a2c')
-    # the streets either side: back fences, roofs, trees over them
+    tower stands at the south end of Gallatin." DRAFT 2 (2026-12-25): the set (draft 2 of its own) now has the avenue for 160 m, its
+    houses, the next two streets, the creek's oaks and a wood all round; here is only what lies past that: the avenue's far end and
+    its one big plain store, the streets beyond the first wood, the fields and the last woods"""
+    s = Kit(seed=17); s.g = lambda x, z: -.12; b = s.box; s.ground(0, 0, 640, 640, -.16)
+    s.road((0, -122), (0, -250), 7, -.06)
+    for k in (-1, 1): b(k * 5.6, -.02, -186, 1.6, .12, 128, '#a8a49a'); b(k * 3.85, .0, -186, .6, .20, 128, '#a8a49a')
+    # a cross street, the store across its corner with its lot, small shops the other side
+    s.strip((-104, -131), (104, -131), 7, .08, '#55524f', -.10); s.store(-38, -160, 90, w=46, d=34, h=8, n=4, col='#b8a890', units=5); b(-13.5, -.06, -160, 14, .06, 46, '#64625f'); [s.car(-13.5, -178 + 6.2 * i, 90 if i % 2 else -90) for i in (0, 1, 3, 4, 6)]
+    s.store(17, -146, -90, w=18, d=11, h=4.4, n=3, col='#a89a88'); s.store(17, -170, -90, w=20, d=11, h=4.8, n=3); s.poles((-6.95, -139), (-6.95, -243), 26, 9.4)
+    for i in range(6): s.ranch(26 + i * 15, -142.5, 0, back=True, lit=.2); s.ranch(-70 - i * 13, -143, 0, back=True, lit=.2) if i < 3 else None
+    for i in range(4): s.ranch(-68 + i * 17, -119.5, 180, back=True, lit=.2) if abs(-68 + i * 17) > 14 else None; s.ranch(24 + i * 17, -119.5, 180, back=True, lit=.2)
+    # past the first wood, east and west: roofs in rows, paler
     for k in (-1, 1):
-        s.fence((k * 25, -110), (k * 25, 30), 1.85)
-        for i in range(8): s.ranch(k * 37, -100 + i * 18 + 4 * k, 90 * k, tall=i % 4 == 2, back=True, lit=.25)
-        for i in range(7): s.oak(k * 29.5, -90 + i * 19 + 5 * k, 8 + (i * 3) % 4)
-        s.ranch(k * 40, 48, 90 * k, back=True, lit=.25); s.ranch(k * 41, 68, 90 * k, back=True, tall=k > 0, lit=.25); s.fence((k * 33.5, 41), (k * 33.5, 92), 1.6)
-        s.treeline((k * 62, -130 * k), (k * 62, 120 * k), 9.5, deep=8) if k > 0 else s.treeline((-62, 120), (-62, -130), 9.5, deep=8); s.treeline((k * 100, -190 * k), (k * 100, 170 * k), 16, deep=12, **FAR)
-    for x, z, h in ((16, 34, 7), (-26, 35, 8), (26, 34.5, 8), (-22, 27, 6)): s.oak(x, z, h)
-    # the lot by day: ruts, pipe, a second machine; past the tower the creek's trees
-    for i in range(7): s.cyl(-24 + i * .02, .35 + .6 * (i // 4), 60 + (i % 4) * .75 + .37 * (i // 4), .7, 7, .7, '#8a9a92', roll=90)
-    b(-14, 1.15, 56, 3.2, 1.5, 2.2, '#c8963a'); b(-14, 2.4, 56.3, 1.6, 1.2, 1.5, '#c8963a'); b(-14, .4, 56, 5, .75, 2.6, '#3a3a3a'); b(-10.6, .7, 56, .25, 1.3, 3.1, '#a8a49a')
-    for i in range(30): s.bush(s.u(-60, 60), s.u(94, 102), s.u(.8, 2.4))
-    s.treeline((68, 106), (-68, 106), 12, deep=9); s.treeline((110, 140), (-110, 140), 17, deep=12, **FAR); s.treeline((-110, -176), (110, -176), 13, deep=12, **FAR); s.save('land_gallatin')
+        for i in range(7): s.ranch(k * 121, -96 + i * 27, 90 * k, tall=i % 3 == 1, back=True, lit=.2)
+    # the fields and the last woods, low and even along the sky
+    for p, q in (((200, -262), (-200, -262)), ((-196, -240), (-196, 214)), ((196, 214), (196, -240)), ((-200, 196), (200, 196))): s.treeline(q, p, 17, deep=14, step=15, **FAR)
+    b(0, -.10, 160, 260, .05, 36, '#a09a68'); s.save('land_gallatin')
 
 
 def whataburger():

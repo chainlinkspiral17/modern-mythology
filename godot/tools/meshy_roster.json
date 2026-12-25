@@ -8412,17 +8412,17 @@
       "apply": [
         {
           "locale": "diego_bedroom",
-          "label": "the E wall by the window",
+          "label": "the N wall right of the window",
           "center": [
-            2.08,
-            0.95,
-            1.55
+            1.655,
+            4.655,
+            1.587
           ],
           "size": [
-            0.32,
-            0.46
+            0.365,
+            0.525
           ],
-          "facing": "-x",
+          "facing": "-y",
           "hide": [
             "Calendar_March",
             "Calendar_March_"
@@ -20957,13 +20957,13 @@
           "locale": "sam_bedroom",
           "label": "Bed_Print",
           "center": [
-            -2.267,
-            3.553,
-            1.62
+            -2.278,
+            2.235,
+            2.045
           ],
           "size": [
-            0.6,
-            0.42
+            0.8,
+            0.56
           ],
           "facing": "+x",
           "hide": [
@@ -29256,13 +29256,13 @@
           "locale": "sam_bedroom",
           "label": "Corkboard",
           "center": [
-            2.2645,
-            2.7,
-            1.67
+            2.2675,
+            2.68,
+            1.719
           ],
           "size": [
-            1.06,
-            0.72
+            0.94,
+            0.64
           ],
           "facing": "-x",
           "hide": [
@@ -50595,9 +50595,9 @@
           "locale": "sam_bedroom",
           "label": "Dream_Notebook",
           "center": [
-            -1.99,
-            4.4,
-            0.6155
+            -2.035,
+            4.58,
+            0.7012
           ],
           "size": [
             0.15,
@@ -59056,33 +59056,6 @@
       "art_cat": "WINDOW",
       "score_lines": 133,
       "score_mentions": 7,
-      "apply": [
-        {
-          "locale": "sam_bedroom",
-          "label": "Window_Glass",
-          "center": [
-            0.0,
-            5.6,
-            1.46
-          ],
-          "size": [
-            1.56,
-            1.34
-          ],
-          "facing": "-y",
-          "hide": [
-            "Window_Glass"
-          ],
-          "not_presets": [
-            "sam_bedroom",
-            "sam_bedroom_ch9",
-            "sam_bedroom_list",
-            "sam_bedroom_asleep",
-            "sam_bedroom_night",
-            "sam_bedroom_asleep_lamp"
-          ]
-        }
-      ],
       "setting": "a Texas suburb",
       "text_body": "NexCorp\n[on the mailbox] 2214\n[street sign at the mouth of the circle] CREEKSIDE CT"
     },

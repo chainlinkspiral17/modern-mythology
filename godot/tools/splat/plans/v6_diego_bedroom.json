@@ -1,11 +1,526 @@
-{"title": "Diego's empty bedroom", "order": 62, "preset": "diego_bedroom", "far": 22, "art": "assets/cg/panel_vol6_diego_letter.jpg", "test": 4, "more": "Diego Ramos's plain bedroom at his grandmother's house, empty in the first grey light: a twin bed with the sheets pushed to one side, a green duffel bag half-packed on the floor by the desk with shirts and a pair of boots, a small desk with a textbook and a water glass, a periodic table and a calendar on the wall, a photograph tucked into the corner of the dresser mirror, two curtains at the window. The painting is of the same desk at night: keep its wood, its warmth and its hand, but the hour here is early morning and the lamp is off.",
+{
+ "title": "Diego's empty bedroom",
+ "order": 62,
+ "preset": "diego_bedroom",
+ "set": "diego_bedroom",
+ "far": 90,
+ "art": "assets/cg/panel_vol6_diego_letter.jpg",
+ "test": 4,
+ "more": "Diego Ramos's plain bedroom upstairs at his grandmother's house in a planned Texas suburb, just after sunrise on a Sunday in early June, empty; nobody is there. Low golden sun comes in at the window and lays the window's shape on the wall by the desk and on the floor; everything else is in warm brown shade; the lamp on the desk is off. The surfaces: walls and ceiling of old hand-trowelled beige plaster with hairline cracks, large square terracotta floor tiles with pale joints, a plain stone-coloured skirting, worn dark oak furniture with pegged joints and small brass pulls, a closet with two pale weathered planks and one dark wooden sliding door, coarse woven linen curtains on a black iron rod, a dark metal sliding window, cream cotton sheets, a navy wool blanket with thin tan stripes, a large fringed rag rug striped rust, navy and cream, olive green canvas bags, worn brown leather boots. Outside the window, seen from upstairs: a sunrise sky, pink and gold low down and pale blue above, a yard with a tan block wall at its end, low tiled roofs of neighbours' houses behind it, small leafy trees. No palm trees. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare. The painting given is of the same desk at night: keep its wood, its warmth and its hand, but the hour here is early morning and the lamp is off.",
+ "once": [
+  {
+   "what": "periodic table of the elements, a paper chart pinned over the desk",
+   "box": [
+    2.06,
+    1.26,
+    -3.45,
+    2.12,
+    1.93,
+    -2.47
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "wall calendar, a mountain picture over a month",
+   "box": [
+    1.46,
+    1.13,
+    -4.72,
+    1.85,
+    1.86,
+    -4.66
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "poster of a desert with mountains, over the bed",
+   "box": [
+    -2.12,
+    1.57,
+    -2.88,
+    -2.07,
+    2.23,
+    -2.1
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "four small snapshots pinned under the desert poster",
+   "box": [
+    -2.12,
+    1.17,
+    -2.76,
+    -2.07,
+    1.55,
+    -2.16
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "mirror, dark-framed, over the dresser",
+   "box": [
+    -1.18,
+    1.0,
+    -0.15,
+    -0.52,
+    1.86,
+    -0.08
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "small photograph of a girl, tucked in the corner of the mirror",
+   "box": [
+    -0.7,
+    1.64,
+    -0.15,
+    -0.58,
+    1.81,
+    -0.115
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "dark wooden door, shut, in a pale casing",
+   "box": [
+    0.76,
+    -0.02,
+    -0.13,
+    1.84,
+    2.28,
+    0.03
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "green jacket on a hook beside the door",
+   "box": [
+    1.77,
+    0.24,
+    -0.23,
+    1.99,
+    1.2,
+    -0.09
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "dresser with three drawers, a black clock and two books on it",
+   "box": [
+    -1.36,
+    -0.02,
+    -0.61,
+    -0.35,
+    0.94,
+    -0.09
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "window, with linen curtains on a black rod",
+   "box": [
+    -1.26,
+    0.24,
+    -4.92,
+    1.26,
+    2.42,
+    -4.38
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "closet, two pale planks shut and one dark sliding door, clothes in the gap between",
+   "box": [
+    -2.95,
+    -0.02,
+    -1.72,
+    -2.04,
+    2.33,
+    -0.28
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "print leaning at the foot of the closet, a trailing green plant beside it",
+   "box": [
+    -2.1,
+    -0.02,
+    -1.62,
+    -1.78,
+    0.74,
+    -0.85
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "bed with a white cover and a dark striped blanket",
+   "box": [
+    -2.11,
+    -0.02,
+    -3.66,
+    -0.02,
+    1.08,
+    -2.37
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "nightstand with a leafy plant in a pot",
+   "box": [
+    -2.12,
+    -0.02,
+    -4.2,
+    -1.55,
+    1.3,
+    -3.62
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "desk with a lamp, an open laptop, two green books, a notebook and a glass of water",
+   "box": [
+    1.52,
+    -0.02,
+    -3.5,
+    2.12,
+    1.14,
+    -2.42
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "wooden chair with a slatted back",
+   "box": [
+    1.02,
+    -0.02,
+    -3.16,
+    1.46,
+    0.95,
+    -2.74
+   ]
+  },
+  {
+   "what": "open green duffel bag with a grey shirt in it, a pair of brown boots at its end",
+   "box": [
+    0.36,
+    -0.02,
+    -3.02,
+    0.98,
+    0.28,
+    -2.14
+   ]
+  },
+  {
+   "what": "shut green canvas bag with three books on it, two metal cases behind it",
+   "box": [
+    1.06,
+    -0.02,
+    -2.1,
+    2.1,
+    0.38,
+    -1.44
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "large striped rag rug",
+   "box": [
+    -1.88,
+    -0.02,
+    -3.26,
+    1.02,
+    0.03,
+    -1.34
+   ]
+  },
+  {
+   "what": "ceiling fan with four dark blades",
+   "box": [
+    -0.72,
+    1.92,
+    -3.22,
+    0.72,
+    2.61,
+    -1.78
+   ]
+  }
+ ],
+ "painted_on": [
+  "f478774e3319",
+  "6b51fafaccf0"
+ ],
  "angles": [
-  {"name": "from the door to the bed", "at": [1.25, 1.58, -0.65, -0.212, 0.638, 62]},
-  {"name": "the desk and the duffel bag", "at": [-0.5, 1.55, -1.15, -0.326, -0.899, 62]},
-  {"name": "low, over the duffel bag", "at": [0.45, 0.75, -0.75, -0.087, -0.473, 62]},
-  {"name": "from the window back to the door", "at": [0.35, 1.6, -4.0, -0.182, -3.142, 66]},
-  {"name": "the bed, from the window side", "at": [0.0, 1.5, -4.1, -0.352, 2.397, 62]},
-  {"name": "the desk, close", "at": [0.75, 1.45, -3.75, -0.319, -2.292, 60]},
-  {"name": "the mirror and the photograph", "at": [-0.2, 1.5, -1.55, -0.192, 2.634, 60]},
-  {"name": "high, down on the room", "at": [1.2, 2.25, -4.1, -0.561, 2.443, 66]}],
- "look": [[1.25, 1.58, -0.65, -0.212, 0.638, 54], [0.68, 1.56, -1.22, -0.257, 0.6, 54], [1.46, 1.58, -1.42, -0.238, 0.823, 54], [0.45, 1.56, -0.65, -0.23, 0.451, 54]]}
+  {
+   "name": "from the door to the bed",
+   "at": [
+    1.25,
+    1.58,
+    -0.65,
+    -0.212,
+    0.638,
+    62
+   ]
+  },
+  {
+   "name": "the desk and the duffel bag",
+   "at": [
+    -0.5,
+    1.55,
+    -1.15,
+    -0.326,
+    -0.899,
+    62
+   ]
+  },
+  {
+   "name": "low, over the duffel bag",
+   "at": [
+    0.45,
+    0.75,
+    -0.75,
+    -0.087,
+    -0.473,
+    62
+   ]
+  },
+  {
+   "name": "from the window back to the door",
+   "at": [
+    0.35,
+    1.6,
+    -4.0,
+    -0.182,
+    -3.142,
+    66
+   ]
+  },
+  {
+   "name": "the bed, from the window side",
+   "at": [
+    0.0,
+    1.5,
+    -4.1,
+    -0.352,
+    2.397,
+    62
+   ]
+  },
+  {
+   "name": "the desk, close",
+   "at": [
+    0.75,
+    1.45,
+    -3.75,
+    -0.319,
+    -2.292,
+    60
+   ]
+  },
+  {
+   "name": "the mirror and the photograph",
+   "at": [
+    -0.2,
+    1.5,
+    -1.55,
+    -0.192,
+    2.634,
+    60
+   ]
+  },
+  {
+   "name": "high, down on the room",
+   "at": [
+    1.2,
+    2.25,
+    -4.1,
+    -0.561,
+    2.443,
+    66
+   ]
+  },
+  {
+   "name": "up to the fan and the window's corner, from the door",
+   "at": [
+    1.0,
+    1.3,
+    -0.8,
+    0.3,
+    0.2,
+    72
+   ]
+  },
+  {
+   "name": "the desk and the window, from the closet",
+   "at": [
+    -0.9,
+    1.5,
+    -1.0,
+    -0.1,
+    -0.7,
+    72
+   ]
+  },
+  {
+   "name": "out of the window",
+   "at": [
+    0.0,
+    1.62,
+    -4.2,
+    -0.14,
+    0.0,
+    84
+   ]
+  },
+  {
+   "name": "the bed and the closet, from the corner by the window",
+   "at": [
+    1.1,
+    1.5,
+    -4.1,
+    0.1,
+    1.6,
+    72
+   ]
+  },
+  {
+   "name": "the open duffel bag and the chair, from above",
+   "at": [
+    1.0,
+    1.4,
+    -1.35,
+    -0.75,
+    0.35,
+    72
+   ]
+  }
+ ],
+ "look": [
+  [
+   1.25,
+   1.58,
+   -0.65,
+   -0.212,
+   0.638,
+   54
+  ],
+  [
+   0.68,
+   1.56,
+   -1.22,
+   -0.257,
+   0.6,
+   54
+  ],
+  [
+   1.46,
+   1.58,
+   -1.42,
+   -0.238,
+   0.823,
+   54
+  ],
+  [
+   0.45,
+   1.56,
+   -0.65,
+   -0.23,
+   0.451,
+   54
+  ]
+ ],
+ "inside": true,
+ "reach": 90,
+ "stand": [
+  [
+   1.2,
+   1.58,
+   -0.72
+  ],
+  [
+   0.35,
+   1.6,
+   -2.25
+  ],
+  [
+   0.4,
+   1.6,
+   -4.0
+  ],
+  [
+   -0.7,
+   1.55,
+   -1.45
+  ],
+  [
+   -0.55,
+   1.55,
+   -4.05
+  ]
+ ],
+ "moves": [
+  [
+   1.2,
+   1.58,
+   -0.7,
+   -0.156,
+   0.644,
+   60
+  ],
+  [
+   1.0,
+   1.57,
+   -0.95,
+   -0.17,
+   0.644,
+   58
+  ],
+  [
+   0.45,
+   1.3,
+   -1.9,
+   -0.4635,
+   0.9327,
+   45
+  ],
+  [
+   0.3,
+   1.3,
+   -2.0,
+   -0.4635,
+   0.9327,
+   42
+  ],
+  [
+   0.22,
+   1.25,
+   -1.58,
+   -0.7759,
+   -0.3547,
+   42.0
+  ],
+  [
+   0.5,
+   0.9,
+   -1.46,
+   -0.6908,
+   -0.2548,
+   38.0
+  ],
+  [
+   1.28,
+   1.2,
+   -3.55,
+   -0.7641,
+   -2.0446,
+   38
+  ],
+  [
+   -0.62,
+   1.72,
+   -0.58,
+   -0.0227,
+   3.0962,
+   32
+  ]
+ ]
+}

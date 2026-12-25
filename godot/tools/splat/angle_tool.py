@@ -174,6 +174,7 @@ def adopt(out, plan):
         for d in ('painted', 'ask'):
             for g in os.listdir(old + '/' + d) if os.path.isdir(old + '/' + d) else []:
                 if g.startswith('v%03d.' % k): os.makedirs(out + '/' + d, exist_ok=True); shutil.copy2('%s/%s/%s' % (old, d, g), '%s/%s/%s' % (out, d, g))
+    if built_round(old, plan): [refit(out, k, plan) for k in kept]
     if len(kept) == len(moved): open(old + '/all_in_use', 'w').write('every painting in here also stands in the set that came after it\n')
     print('the new set is in place. %d of %d paintings stand right on it too; all of them are kept in %s' % (len(kept), len(moved), os.path.relpath(old, out)))
 
@@ -375,6 +376,58 @@ def suits(img, out, to, views):
     other = max((k for k in got if k != to), key=got.get, default=to); return got[to], got[other] if other != to else 0., other
 
 
+def sky_beside(img, sky, boxes):
+    """something painted into the open sky that the set does not have there (a second water tower, a branch of no tree): the sky from beside it is laid over, softly.
+    boxes: [left, top, right, bottom] in shares of the picture; only what is sky in the set changes. Returns the picture and where it was mended"""
+    h, w = sky.shape; img = img.astype(np.float32).copy(); bad = np.zeros((h, w), bool)
+    for x0, y0, x1, y1 in boxes: bad[int(y0 * h):int(np.ceil(y1 * h)), int(x0 * w):int(np.ceil(x1 * w))] = True
+    good = sky & ~cv2.dilate(bad.astype(np.uint8), np.ones((9, 9), np.uint8)).astype(bool); q = max(1, w // 320); done = np.zeros((h, w), bool); f = max(3, w // 60)
+    for x0, y0, x1, y1 in sorted(boxes, key=lambda b: (b[2] - b[0]) * (b[3] - b[1])):
+        X0, X1, Y0, Y1 = int(x0 * w), int(np.ceil(x1 * w)), int(y0 * h), int(np.ceil(y1 * h)); m = np.zeros((h, w), np.uint8); m[Y0:Y1, X0:X1] = 1; m &= sky.astype(np.uint8); yy, xx = np.where(m)
+        if not len(yy): continue
+        rim = (cv2.dilate(m, np.ones((2 * f + 1, 2 * f + 1), np.uint8)) > 0) & ~(m > 0) & good; ry, rx = np.where(rim); ry, rx = ry[::7], rx[::7]; best = None
+        for turn in (1, -1):                                 # beside it as it is, or as in a mirror: a wide box has little sky beside it
+            for off in range(-w, 2 * w, max(1, w // 64)):
+                for dy in (0, -h // 40, h // 40, -h // 14, h // 14):
+                    sx, sy = turn * xx[::97] + off, yy[::97] + dy; ok = (sx >= 0) & (sx < w) & (sy >= 0) & (sy < h); ok[ok] = good[sy[ok], sx[ok]]
+                    if ok.mean() < .60: continue
+                    tx, ty = turn * rx + off, ry + dy; on = (tx >= 0) & (tx < w) & (ty >= 0) & (ty < h)
+                    e = (float(np.abs(img[ry[on], rx[on]] - img[ty[on], tx[on]]).mean()) if on.sum() > 20 else 60.) + 80 * (1 - ok.mean()) + abs(dy) * 100 / h
+                    if best is None or e < best[0]: best = (e, turn, off, dy)
+        if best is None: continue
+        _, turn, off, dy = best; sx, sy = np.clip(turn * xx + off, 0, w - 1), np.clip(yy + dy, 0, h - 1); ok = good[sy, sx]; new = img.copy(); hole = np.zeros((h, w), np.uint8); new[yy[ok], xx[ok]] = img[sy[ok], sx[ok]]; hole[yy[~ok], xx[~ok]] = 255
+        if hole.any(): small = cv2.inpaint(np.clip(cv2.resize(new, (w // 4, h // 4), interpolation=cv2.INTER_AREA), 0, 255).astype(np.uint8), cv2.resize(hole, (w // 4, h // 4), interpolation=cv2.INTER_NEAREST), 5, cv2.INPAINT_TELEA); up = cv2.resize(small, (w, h), interpolation=cv2.INTER_CUBIC); new[hole > 0] = up[hole > 0]
+        far = np.minimum.reduce([np.where(X0 == 0, 1e9, np.arange(w) - X0)[None].repeat(h, 0), np.where(X1 >= w, 1e9, X1 - 1 - np.arange(w))[None].repeat(h, 0), np.where(Y0 == 0, 1e9, np.arange(h) - Y0)[:, None].repeat(w, 1), (Y1 - 1 - np.arange(h))[:, None].repeat(w, 1)]); a_ = np.where(m > 0, np.clip((far + 1) / f, 0, 1), 0)[..., None]
+        img = img * (1 - a_) + new * a_; done |= m > 0; good |= m > 0
+    return img, done
+
+
+def not_from(plan, k, fits):
+    """paint that is used nowhere: the boxes under "skip" in fixes/<place>.json ({"angle, from 0": [[left, top, right, bottom] in shares of the picture]}), where two paintings contradict each other and this one lost"""
+    f = os.path.join(HERE, 'fixes', plan.get('name', '') + '.json'); h, w = fits.shape[:2]
+    F = json.load(open(f)) if os.path.exists(f) else {}
+    for x0, y0, x1, y1 in F.get('skip', {}).get(str(k), []) + F.get('sky', {}).get(str(k), []): fits[int(y0 * h):int(np.ceil(y1 * h)), int(x0 * w):int(np.ceil(x1 * w))] = 0
+    return fits
+
+
+def built_round(out, plan):
+    """was the set of this plan built again round the very paintings that are in this folder? The plan names the earlier set ("painted_on"); its angles came first, new ones after them"""
+    if 'painted_on' not in plan or not os.path.exists(out + '/views.json'): return False
+    was = json.load(open(out + '/set.json')).get('set') if os.path.exists(out + '/set.json') else None; return was in plan['painted_on'] or len(json.load(open(out + '/views.json'))) < len(plan['angles'])
+
+
+def refit(out, k, plan):
+    """a painting that came along to a set built again round it: where it fits is worked out anew. What it was found to have too much of stays out"""
+    p = '%s/painted/v%03d' % (out, k); img = cv2.imread(p + '.png'); h, w = img.shape[:2]; z = cv2.resize(metres('%s/d%03d.png' % (out, k)), (w, h), interpolation=cv2.INTER_NEAREST); same, lost, fits = verdict(img.astype(np.float32), None, z)
+    if os.path.exists(p + '.json'):
+        n = json.load(open(p + '.json')); V = View(out, next(v for v in json.load(open(out + '/views.json')) if v['k'] == k))
+        for x, y, a, b in n.get('signs', []): fits[max(0, y - 40):y + b + 40, max(0, x - 60):x + a + 60] = 0
+        n['extra'] = n.get('extra') or extras(img.astype(np.float32), V, plan)
+        for e in n.get('extra', []): fits[shape_of(e, V, 41) > 0] = 0
+        n.update(outlines=round(same, 2), elsewhere=round(lost, 2), good=True, refit=True); json.dump(n, open(p + '.json', 'w'))
+    cv2.imwrite(p + '.fits.png', np.clip(not_from(plan, k, fits) * 255, 0, 255).astype(np.uint8)); print('angle %d was painted before the set was built round it: %.0f%% of the outlines in place, kept' % (k + 1, 100 * same))
+
+
 def strangers(img, V, plan):
     """things that exist once, found a second time: a lit sign of the same colour above the ground and off its place, a second moon. Returns [(what, x, y, radius)]"""
     out = []; P = V.points(); pic = np.clip(img, 0, 255).astype(np.float32)
@@ -463,6 +516,7 @@ def take(out, to, picture, views, plan={}, keep=True, write=True):
     more = extras(new, V, plan)                              # an extra poster stays in this picture, and goes into no other
     if loose or unsure: more = [e for e in more if not any((shape_of(e, V, 121) & outline(V, h)).any() for h in hangings(plan) if h['kind'] != 'opening' and on_wall(V, h)[0] > 0)]      # the set's own picture, drawn a little beside its place
     for e in more: fits[shape_of(e, V, 41) > 0] = 0
+    fits = not_from(plan, to, fits)
     os.makedirs(out + '/painted', exist_ok=True); cv2.imwrite('%s/painted/v%03d.png' % (out, to), np.clip(new, 0, 255).astype(np.uint8)); cv2.imwrite('%s/painted/v%03d.fits.png' % (out, to), np.clip(fits * 255, 0, 255).astype(np.uint8))
     json.dump({'outlines': round(same, 2), 'shifted': round(off, 1), 'apart': round(apart, 1), 'elsewhere': round(lost, 2), 'twice': twice, 'hanging': round(float(roof.mean()), 2), 'extra': more, 'signs': signs, 'good': good, 'loose': bool(loose), 'unsure': unsure, 'patched': picture.endswith('.patch.png'), 'take': TAKE}, open('%s/painted/v%03d.json' % (out, to), 'w'))
     print('view %d: %.0f%% of the outlines are in place (%.0f%% is enough), shifted %.1f px (put back)%s: %s' % (to, 100 * same, 100 * FITS, off, ''.join(', and there is a second %s in it' % t for t in twice) + (', and something solid hangs in the open sky' if roof.any() else '') + (', and something hangs on the %s wall that the set does not have' % ' and '.join(WALL[q] for q in sorted({o[4] for o in more})) if more else '') + (', and there may be a lit sign out of the window: look whether it is this place\'s own' if signs else ''), 'suits this angle best, drawn a little loosely: matches' if loose else 'matches' if good else "can't tell by the outlines, so look at it yourself" if unsure else 'looks more like angle %d: STRAYS from the set' % (suit[2] + 1) if suit and sound and suit[1] >= 1.6 * suit[0] else 'STRAYS from the set')); return good
@@ -777,6 +831,10 @@ def main():
             moved = {}
             for k in done:
                 z = metres('%s/d%03d.png' % (a.out, k)); n = metres('%s/d%03d.png' % (to, k)) if k < len(shot) else z * 0; n = cv2.resize(n, z.shape[::-1], interpolation=cv2.INTER_NEAREST); moved[k] = round(float(((np.abs(n - z) > .05 + .03 * z) & (np.minimum(n, z) < 40)).mean()), 3)
+            if built_round(a.out, plan):      # this set was built again round these very paintings (plan "painted_on"): from the same spot they stay
+                was = {v['k']: v for v in json.load(open(a.out + '/views.json'))}
+                for v in shot:
+                    if v['k'] in moved and v['k'] in was and np.abs(np.subtract(was[v['k']]['pos'] + was[v['k']]['rot'], v['pos'] + v['rot'])).max() < .01: moved[v['k']] = 0.
             json.dump(moved, open(to + '/moved.json', 'w')); off = [k + 1 for k in done if moved[k] > MOVED]
             if not off or a.adopt: adopt(a.out, plan)
             else: print('this set has changed since it was painted, and %d of your %d paintings do not stand right on the new one (angle %s). They stay in use, on the set they were painted on. Nothing was moved.' % (len(off), len(done), ', '.join(map(str, off))))
