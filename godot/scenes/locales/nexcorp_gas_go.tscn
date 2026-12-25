@@ -203,10 +203,10 @@ light_energy = 1.3
 shadow_enabled = false
 omni_range = 5.0
 
-; (pass 449) the tube over Skip's side of the counter (Tube_0_1): the counter, the register and whoever stands
-; behind them were lit only by the aisle tubes 3 m off — the counter read black in the view's own frame
-[node name="Tube_0_1_Practical" type="OmniLight3D" parent="."]
-position = Vector3(2.400, 2.750, -2.500)
+; (pass 449) the tube over Skip's side of the counter (Tube_0_2 since the counter runs along the east wall, 2026-12-25): the
+; counter, the register and whoever stands behind them were lit only by the aisle tubes 3 m off
+[node name="Tube_0_2_Practical" type="OmniLight3D" parent="."]
+position = Vector3(4.750, 2.750, -2.500)
 light_color = Color(0.90, 0.93, 0.96, 1)
 light_energy = 1.4
 shadow_enabled = false
@@ -447,27 +447,26 @@ metadata/fov = 45.0
 ; stool's side. It was `insert counter`, 0.58 m off the floor on a case of bags behind the counter (the part named
 ; "Counter" nearest the lens); the counter itself is the view's own frame.
 [node name="shot_insert_vape__nexcorp_gas_go" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(3.220, 1.500, -2.450)
-rotation = Vector3(-0.4636, -3.1297, 0.0)
+position = Vector3(4.900, 1.500, -2.680)
+rotation = Vector3(-0.4636, 1.5827, 0.0)
 metadata/fov = 24.0
 
 ; ── THE DREAM'S FACES (pass 449, nexcorp_gas_go_dream): "Sam comes in ... leans across the counter". The set's
-; generic face pair stands in the snack aisle; here the two of them are at the counter, on one axis: she at its
-; west end by the door, he behind it.
-; Sam from behind the counter: the glass door and the lit canopy behind her (square to the south wall it was one
-; window pane 2.2 m off — vantage_obstruction: OBSTRUCTED 56 %)
+; generic face pair stands in the snack aisle; here the two of them are at the counter, on one axis: she on the
+; store's side of it, he behind it with the cigarettes and the wall at his back (2026-12-25: the counter was turned).
+; Sam from behind the counter: the glass door she came in by and the lit canopy behind her
 [node name="shot_closeup_sam__nexcorp_gas_go_dream" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(3.600, 1.580, -2.200)
-rotation = Vector3(-0.0200, 2.2036, 0.0)
+position = Vector3(4.750, 1.580, -2.750)
+rotation = Vector3(-0.0200, 2.0400, 0.0)
 metadata/fov = 42.0
 
 ; Diego, behind the counter, from where she stands
 [node name="shot_closeup_person__nexcorp_gas_go_dream" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(2.070, 1.580, -1.000)
-rotation = Vector3(-0.0200, -0.8412, 0.0)
+position = Vector3(2.700, 1.580, -2.250)
+rotation = Vector3(-0.0200, -1.4600, 0.0)
 metadata/fov = 42.0
 
 [node name="shot_closeup_person_b__nexcorp_gas_go_dream" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(3.600, 1.580, -2.200)
-rotation = Vector3(-0.0200, 2.2036, 0.0)
+position = Vector3(4.750, 1.580, -2.750)
+rotation = Vector3(-0.0200, 2.0400, 0.0)
 metadata/fov = 42.0

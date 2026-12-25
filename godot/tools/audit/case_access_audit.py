@@ -28,7 +28,7 @@ import prop_overlap_audit as P  # noqa: E402
 ACCESS = 0.90       # m · a reach-in door swings ~0.6 m; you stand in it
 STORES = ("kwik_stop", "centro_grocery_aisle", "nexcorp_fueling_station", "nexcorp_gas_go")
 # the case's own parts are grouped under the stem before these words
-CASE = re.compile(r"^((?:Cooler|Frozen|Freezer|BeerFridge|Beer_Fridge|Pizza_Case|Donut_Case|Ice_Merchandiser|Vape_Kiosk|Deli_Case|Bakery_Case)"
+CASE = re.compile(r"^((?:Cooler|DrinkCooler|Frozen|Freezer|BeerFridge|Beer_Fridge|Pizza_Case|Donut_Case|Ice_Merchandiser|Vape_Kiosk|Deli_Case|Bakery_Case)"
                   r"[A-Za-z]*(?:_\d+)?)", re.I)
 WALL = re.compile(r"(^|_)(wall|partition|pier|spandrel|lintel)(_|$)", re.I)
 # props that stand in a case's doors ON PURPOSE (the story stages them)

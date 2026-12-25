@@ -32104,15 +32104,15 @@
           "locale": "nexcorp_gas_go",
           "label": "ATM_Screen",
           "center": [
-            5.418,
-            5.05,
+            1.5,
+            8.412,
             1.3
           ],
           "size": [
             0.34,
             0.24
           ],
-          "facing": "-x",
+          "facing": "-y",
           "hide": [
             "ATM_Screen"
           ],
@@ -32259,15 +32259,15 @@
           "locale": "nexcorp_gas_go",
           "label": "Hiring_Poster",
           "center": [
-            5.893,
-            1.4,
+            2.14,
+            8.887,
             1.55
           ],
           "size": [
             0.46,
             0.62
           ],
-          "facing": "-x",
+          "facing": "-y",
           "hide": [
             "Hiring_Poster",
             "Hiring_Poster_Header"
@@ -32688,15 +32688,15 @@
           "locale": "nexcorp_gas_go",
           "label": "PumpController_Screen",
           "center": [
-            4.0,
-            1.72,
+            4.17,
+            3.35,
             1.39
           ],
           "size": [
             0.74,
             0.2
           ],
-          "facing": "+y",
+          "facing": "+x",
           "hide": [
             "PumpController_Screen"
           ],

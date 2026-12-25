@@ -10,9 +10,9 @@
  "more": "A chain gas station's store in a planned Texas suburb, three in the afternoon on a hot, bright day in June. It was a Texaco until 2021; the new owners painted it navy blue, a blue like a bruise. Daylight pours in from the pumps through the big front windows and the double glass door; the ceiling's tubes are on and lose against it. The surfaces: white painted walls with a navy rail, pale wood-look floor tiles with a few blue-grey ones, a white tiled ceiling, dark laminate counters and cupboards, grey steel lockers, glass in aluminium frames, cardboard, bright plastic packages. Outside the front glass, to the south: white and navy pumps on four islands under a wide flat canopy, the hot grey lot, a four-lane avenue with pink crepe myrtles on its median, signals at the corner, another chain's red-fronted store across the road, low shops, live oaks, roofs, a clean pale blue sky. East of the store: a car wash and its lane. No palm trees anywhere. This store's own name and sign are never on a building outside. The farther off, the paler, softer and simpler. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare. Cigarettes and tobacco are only on the wall behind the counter, never on the row of shelves. Nobody is in the picture. Signs, screens, posters and packages carry colour and shape but no readable words and no numbers. The painting is of an evening in another store: take its hand, its deep colour and its rich glow on glass and packages, but keep this place in full afternoon daylight.",
  "stand": [
   [
-   3.4,
+   3.0,
    1.6,
-   -3.4
+   -2.4
   ],
   [
    -0.5,
@@ -29,84 +29,84 @@
   {
    "what": "cash register",
    "box": [
-    2.3,
+    3.72,
     1.05,
-    -1.76,
-    2.7,
-    1.47,
-    -1.28
+    -2.12,
+    4.24,
+    1.66,
+    -1.58
    ]
   },
   {
    "what": "pump console with its row of green lamps",
    "box": [
-    2.85,
+    3.55,
     1.05,
-    -1.75,
-    3.95,
-    1.55,
-    -1.15
+    -3.9,
+    4.3,
+    1.6,
+    -2.8
    ],
-   "wall": "S"
+   "wall": "W"
   },
   {
-   "what": "counter where Skip works, with a stool behind it",
+   "what": "counter where Skip works, along the east wall, with a stool behind it",
    "box": [
-    1.43,
+    3.5,
     -0.02,
-    -2.225,
-    5.57,
+    -4.45,
+    4.75,
     1.09,
-    -1.03
+    -0.36
    ]
   },
   {
    "what": "round wall clock",
    "box": [
     5.7,
-    2.1,
-    -3.6,
+    2.2,
+    -5.32,
     5.95,
-    2.75,
-    -2.85
+    2.64,
+    -4.92
    ],
    "wall": "E"
   },
   {
    "what": "yellow poster",
    "box": [
-    5.87,
-    1.22,
-    -1.65,
-    5.918,
     1.88,
-    -1.15
-   ],
-   "wall": "E"
-  },
-  {
-   "what": "two dark monitors of the security cameras",
-   "box": [
-    5.3,
-    1.1,
-    -3.75,
-    5.9,
-    1.75,
-    -2.75
-   ],
-   "wall": "E"
-  },
-  {
-   "what": "wall of cigarettes over low cupboards",
-   "box": [
-    -1.12,
-    -0.02,
-    -8.91,
-    2.32,
-    2.94,
-    -8.199
+    1.22,
+    -8.93,
+    2.4,
+    1.88,
+    -8.86
    ],
    "wall": "N"
+  },
+  {
+   "what": "one dark screen of the security cameras in four small pictures",
+   "box": [
+    5.6,
+    1.5,
+    -0.88,
+    5.92,
+    1.95,
+    -0.26
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "wall of cigarettes over low cupboards, at the back of whoever works the counter",
+   "box": [
+    5.19,
+    -0.02,
+    -4.35,
+    5.93,
+    2.94,
+    -0.95
+   ],
+   "wall": "E"
   },
   {
    "what": "glass-door beer cooler",
@@ -117,6 +117,18 @@
     -2.78,
     2.34,
     -7.957
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "pair of glass-door coolers side by side, full of soda, water and tea",
+   "box": [
+    -1.14,
+    -0.02,
+    -8.93,
+    0.92,
+    2.34,
+    -8.02
    ],
    "wall": "N"
   },
@@ -217,14 +229,14 @@
   {
    "what": "cash machine",
    "box": [
-    5.32,
+    1.17,
     -0.02,
-    -5.37,
-    5.92,
-    1.82,
-    -4.73
+    -8.93,
+    1.83,
+    1.84,
+    -8.33
    ],
-   "wall": "E"
+   "wall": "N"
   },
   {
    "what": "blue barrel of small toys and candy",
@@ -288,11 +300,11 @@
   {
    "name": "over Skip's counter to the door and the pumps",
    "at": [
-    3.3,
+    4.9,
     1.7,
-    -5.35,
-    -0.13,
-    2.87,
+    -4.9,
+    -0.14,
+    2.74,
     68
    ]
   },
@@ -308,7 +320,7 @@
    ]
   },
   {
-   "name": "the cigarettes, the cooler and the staff nook",
+   "name": "the coolers and the staff nook",
    "at": [
     2.45,
     1.65,
@@ -330,14 +342,14 @@
    ]
   },
   {
-   "name": "from the ATM, along Skip's side",
+   "name": "Skip's side of the counter, from the front window",
    "at": [
-    4.9,
-    1.65,
-    -4.6,
-    -0.11,
-    1.36,
-    68
+    4.95,
+    1.75,
+    -0.62,
+    -0.16,
+    0.42,
+    72
    ]
   },
   {
@@ -397,7 +409,7 @@
    ]
   },
   {
-   "name": "past the office glass to the cooler",
+   "name": "past the office glass and the cash machine to the coolers",
    "at": [
     2.5,
     1.65,
@@ -430,48 +442,48 @@
    ]
   },
   {
-   "name": "the east window from the aisle",
+   "name": "the cigarettes behind the counter, face on",
    "at": [
-    -1.0,
+    1.95,
     1.65,
-    -3.0,
-    -0.1,
-    -2.36,
-    68
+    -2.6,
+    -0.06,
+    -1.57,
+    72
    ]
   }
  ],
  "look": [
   [
-   3.0,
-   1.7,
-   -5.5,
-   -0.12,
-   2.98,
+   4.9,
+   1.75,
+   -4.95,
+   -0.13,
+   2.75,
    56
   ],
   [
-   3.4,
-   1.65,
-   -3.4,
+   4.8,
+   1.68,
+   -3.6,
    -0.11,
-   2.897,
+   2.62,
    56
   ],
   [
-   3.9,
-   1.62,
-   -2.95,
-   -0.112,
-   2.801,
-   56
-  ],
-  [
-   2.4,
+   4.78,
    1.65,
-   -5.0,
+   -2.8,
    -0.1,
-   2.7,
+   2.3,
+   56
+  ],
+  [
+   2.6,
+   1.65,
+   -4.6,
+   -0.1,
+   2.9,
    56
   ]
  ],

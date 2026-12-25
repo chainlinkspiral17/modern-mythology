@@ -32,7 +32,10 @@ on its surfaces, so a hole or a bare board in it comes out as broken paint.
     a tunnel a car can turn into, the back lot behind it closed on four sides,
     Gallatin 5 m farther off, Fifth and its signals, shops, the suburb's
     houses, three rings of trees; a van that is a van.
-Draft 9 should: give the lockers dents and stickers and the shop a second kind
+DRAFT 9 (2026-12-25, the user: "clerks never have their backs and the register exposed to the whole of the store, their backs should be
+against a wall"): the counter runs along the east wall, Skip between it and his back bar with the cigarettes; a low gate lets him in;
+two drinks coolers and the ATM stand on the north wall where the cigarettes hung.
+Draft 10 should: give the lockers dents and stickers and the shop a second kind
 of floor display; open one bay of the counter as a shelf; put cars on Gallatin
 that pass (they would have to move); dress the car wash's inside for a camera
 that goes in.
@@ -135,6 +138,49 @@ def _make_box_vendored(name, center, size, base_color, open_faces=None):
     return _finalize_mesh(name, verts, out_faces, base_color)
 
 
+# ── a quarter turn (draft 9) ──
+# The user (2026-12-25): "clerks never have their backs and the register exposed to the whole of the store, their backs should be
+# against a wall." The counter stood across the front of the store with Skip behind it, his back and the till to the aisle. It runs
+# along the east wall now: Skip between it and his back bar, the cigarettes on the wall behind him, the front window at his left hand.
+# What makes up the counter and the back bar is still drawn lying along X; inside `with turned(...)` it is laid a quarter turn round,
+# so that what looked south looks west.
+_TURN = None
+COUNTER_AT = ((3.5, 1.4), (3.85, 2.40))        # its middle as drawn, its middle as it stands: 4 m from the window to the gate
+BACKBAR_AT = ((0.6, 8.89), (5.89, 2.65))       # the cigarettes' case and its cupboards: drawn on the north wall, standing on the east one
+
+
+class turned:
+    def __init__(self, at):
+        (ax, ay), (X, Y) = at
+        self.t = (X - ay, Y + ax, 0.0, 0.0, -1.0)               # (x, y) as drawn -> (X + y - ay, Y - x + ax): Kit's own way of standing somewhere
+
+    def __enter__(self):
+        global _TURN
+        _TURN = self.t
+
+    def __exit__(self, *a):
+        global _TURN
+        _TURN = None
+
+
+def turn(x, y):
+    """where a point of the drawing stands"""
+    return (x, y) if _TURN is None else (_TURN[0] + y, _TURN[1] - x)
+
+
+def tbox(name, center, size, *a, **k):
+    """make_box in the turned frame (a name of its own: the audits put their recorder in make_box's place)"""
+    if _TURN is not None:
+        center, size = turn(center[0], center[1]) + (center[2],), (size[1], size[0], size[2])
+    return make_box(name, center, size, *a, **k)
+
+
+def tcyl(name, center, radius, height, *a, axis='Z', **k):
+    if _TURN is not None:
+        center, axis = turn(center[0], center[1]) + (center[2],), {'X': 'Y', 'Y': 'X'}.get(axis, axis)
+    return make_cyl(name, center, radius, height, *a, axis=axis, **k)
+
+
 def make_box(name, center, size, base_color, open_faces=None, chamfer=None):
     """DETAIL DRAFT 3 (2026-09-06): delegates to the shared
     _props.geometry.make_box so this set gets the auto-chamfer policy
@@ -220,7 +266,7 @@ class Kit:
     boxes, cut boxes, turned and swept shapes, and a place to stand, at(x, y, yaw)"""
 
     def __init__(self, name):
-        self.name, self.v, self.f, self.c, self.T, self.parts = name, [], [], [], None, []
+        self.name, self.v, self.f, self.c, self.T, self.parts = name, [], [], [], _TURN, []
 
     def done(self):
         if not self.v:
@@ -241,7 +287,7 @@ class Kit:
         return o
 
     def at(self, x=None, y=0.0, yaw=0.0, z=0.0):
-        self.T = None if x is None else (x, y, z, math.cos(yaw), math.sin(yaw))
+        self.T = _TURN if x is None else (x, y, z, math.cos(yaw), math.sin(yaw))
         return self
 
     def raw(self, verts, faces, col):
@@ -494,7 +540,7 @@ def build_shell():
     # office's glass partition corner.
     T = Kit("Ceiling_Grid")
     fit = [(f"Tube_{j}_{i}", i * 2.4, y, 1.8, 0.40) for j, y in enumerate((2.5, 5.3)) for i in range(-1, 2)] \
-        + [("Tube_2_-1", -4.95, 7.1, 0.40, 1.8), ("Tube_2_0", -0.6, 7.7, 1.8, 0.40), ("Tube_2_1", 4.5, 7.5, 1.2, 0.40)]
+        + [("Tube_0_2", 4.75, 2.5, 0.40, 1.8), ("Tube_2_-1", -4.95, 7.1, 0.40, 1.8), ("Tube_2_0", -0.6, 7.7, 1.8, 0.40), ("Tube_2_1", 4.5, 7.5, 1.2, 0.40)]
     for nm, xp, yp, w, d in fit:
         make_box(nm, (xp, yp, CEIL_Z - 0.03),   # against the ceiling (2026-09-22: 5 cm short)
                  (w, d, 0.06), (0.96, 0.96, 0.92, 1.0))
@@ -586,21 +632,20 @@ def build_wall_trim():
         F(a, b, CEIL_Z - 0.34, CEIL_Z, 0.12, NAVY)
         F(a, b, CEIL_Z - 0.39, CEIL_Z - 0.34, 0.14, (0.90, 0.91, 0.91, 1.0))
     # the east wall: outlets, a conduit to the soffit, the clock, the breaker cover, a phone, notices
-    for y in (0.62, 4.52, 5.62):
+    for y in (4.52, 5.62):
         E(y - 0.04, y + 0.04, 0.38, 0.50, 0.030, WHITE)
         E(y - 0.018, y + 0.018, 0.40, 0.48, 0.034, (0.62, 0.62, 0.60, 1.0))
     K.tube([(5.875, 4.52, 0.50), (5.875, 4.52, CEIL_Z - 0.39)], 0.014, (0.74, 0.75, 0.76, 1.0), 6)
-    K.cyl(5.87, 3.05, 2.42, 0.17, 0.06, DARK, n=20, axis="X")
-    K.cyl(5.835, 3.05, 2.42, 0.150, 0.012, (0.94, 0.94, 0.91, 1.0), n=20, axis="X")
-    K.rb((5.824, 3.05, 2.47), (0.010, 0.020, 0.10), BLACK, roll=0.0)
-    K.rb((5.824, 3.02, 2.40), (0.010, 0.020, 0.075), BLACK, roll=0.9)
-    K.b(5.86, 5.90, 0.42, 0.90, 1.35, 1.98, (0.62, 0.64, 0.66, 1.0))
-    K.b(5.850, 5.862, 0.45, 0.87, 1.38, 1.95, (0.70, 0.72, 0.73, 1.0))
-    K.cb(5.79, 5.90, 2.18, 2.34, 1.38, 1.66, (0.84, 0.83, 0.78, 1.0), 0.015)
-    K.cb(5.755, 5.80, 2.195, 2.245, 1.40, 1.64, (0.74, 0.73, 0.68, 1.0), 0.015)
-    K.tube([(5.79, 2.22, 1.40), (5.82, 2.24, 1.18), (5.83, 2.30, 1.24), (5.85, 2.30, 1.38)], 0.013, (0.72, 0.71, 0.66, 1.0), 6)
-    for i, (y, z, w, h, c) in enumerate(((3.62, 1.78, 0.30, 0.40, WHITE), (3.98, 1.70, 0.22, 0.28, (0.96, 0.90, 0.62, 1.0)), (4.02, 2.06, 0.26, 0.20, WHITE),
-                                         (2.66, 1.62, 0.22, 0.30, WHITE), (5.92, 1.72, 0.28, 0.36, (0.82, 0.88, 0.94, 1.0)))):
+    K.cyl(5.87, 5.12, 2.42, 0.17, 0.06, DARK, n=20, axis="X")
+    K.cyl(5.835, 5.12, 2.42, 0.150, 0.012, (0.94, 0.94, 0.91, 1.0), n=20, axis="X")
+    K.rb((5.824, 5.12, 2.47), (0.010, 0.020, 0.10), BLACK, roll=0.0)
+    K.rb((5.824, 5.09, 2.40), (0.010, 0.020, 0.075), BLACK, roll=0.9)
+    K.b(5.86, 5.90, 5.36, 5.84, 1.35, 1.98, (0.62, 0.64, 0.66, 1.0))
+    K.b(5.850, 5.862, 5.39, 5.81, 1.38, 1.95, (0.70, 0.72, 0.73, 1.0))
+    K.cb(5.79, 5.90, 4.62, 4.78, 1.38, 1.66, (0.84, 0.83, 0.78, 1.0), 0.015)
+    K.cb(5.755, 5.80, 4.635, 4.685, 1.40, 1.64, (0.74, 0.73, 0.68, 1.0), 0.015)
+    K.tube([(5.79, 4.66, 1.40), (5.82, 4.68, 1.18), (5.83, 4.74, 1.24), (5.85, 4.74, 1.38)], 0.013, (0.72, 0.71, 0.66, 1.0), 6)
+    for i, (y, z, w, h, c) in enumerate(((5.10, 1.80, 0.30, 0.40, WHITE), (5.02, 1.42, 0.22, 0.28, (0.96, 0.90, 0.62, 1.0)), (6.42, 1.72, 0.28, 0.36, (0.82, 0.88, 0.94, 1.0)))):
         E(y - w / 2, y + w / 2, z - h / 2, z + h / 2, 0.016, c)
         for q in range(3):
             E(y - w * 0.36, y + w * (0.34 - 0.12 * q), z + h * (0.26 - 0.22 * q), z + h * (0.32 - 0.22 * q), 0.019, (0.60, 0.64, 0.70, 1.0))
@@ -644,48 +689,86 @@ def build_restroom_door():
 
 
 # ════════════════════════════════════════════════════════════════
-# COUNTER + REGISTER (Skip's post · NE)
+# COUNTER + REGISTER (Skip's post · along the east wall, by the front window)
 # ════════════════════════════════════════════════════════════════
 def build_counter():
-    cx, cy = 3.5, 1.4
-    make_box("Counter", (cx, cy, 0.50), (4.0, 0.60, 1.00), COL_COUNTER_LAMINATE)
-    make_box("Counter_Top", (cx, cy, 1.04),
+    with turned(COUNTER_AT):
+        _build_counter()
+    with turned(BACKBAR_AT):
+        # the cigarettes' three named shelves and their case, on the wall behind him
+        for sh in range(3):
+            tbox(f"CigShelf_{sh}", (0.6, 8.78, 1.40 + sh * 0.42), (3.20, 0.22, 0.02), (0.72, 0.60, 0.46, 1.0))
+        build_tobacco_wall()
+    build_counter_gate()
+
+
+TILL_U, PUMP_U = 0.55, -0.95                   # along the counter from its middle, toward the window: the till faces the door, the pump console the aisle's end
+
+
+def _build_counter():
+    cx, cy = COUNTER_AT[0]
+    tbox("Counter", (cx, cy, 0.50), (4.0, 0.60, 1.00), COL_COUNTER_LAMINATE)
+    tbox("Counter_Top", (cx, cy, 1.04),
              (4.10, 0.70, 0.06), COL_METAL_BLACK)
     # Register
-    make_box("Register_Body", (cx - 1.0, cy + 0.10, 1.23),   # on the top
+    tbox("Register_Body", (cx + TILL_U, cy + 0.10, 1.23),   # on the top
              (0.36, 0.40, 0.32), (0.20, 0.20, 0.22, 1.0))
-    make_box("Register_Display", (cx - 1.0, cy + 0.32, 1.40),
+    tbox("Register_Display", (cx + TILL_U, cy + 0.32, 1.40),
              (0.30, 0.04, 0.10), (0.10, 0.32, 0.16, 1.0))
     # Fuel-pump controller (NexCorp distinctive — Kwik Stop doesn't have)
-    make_box("PumpController", (cx + 0.5, cy + 0.10, 1.27),   # on the top (2026-09-23: 3 cm over it)
+    tbox("PumpController", (cx + PUMP_U, cy + 0.10, 1.27),   # on the top (2026-09-23: 3 cm over it)
              (0.80, 0.40, 0.40), (0.32, 0.34, 0.38, 1.0))
-    make_box("PumpController_Screen", (cx + 0.5, cy + 0.32, 1.39),
+    tbox("PumpController_Screen", (cx + PUMP_U, cy + 0.32, 1.39),
              (0.74, 0.04, 0.20), (0.42, 0.62, 0.88, 1.0))
     # 8 pump-station status LEDs (a row, mostly green, one red)
     for i in range(8):
         led_col = (0.96, 0.18, 0.16, 1.0) if i == 3 else (0.32, 0.86, 0.42, 1.0)
-        make_box(f"Pump_LED_{i}",
-                 (cx + 0.5 - 0.30 + i * 0.08, cy + 0.3025, 1.17),   # on the controller's face (2026-09-22: 4 cm off it)
+        tbox(f"Pump_LED_{i}",
+                 (cx + PUMP_U - 0.30 + i * 0.08, cy + 0.3025, 1.17),   # on the controller's face (2026-09-22: 4 cm off it)
                  (0.04, 0.005, 0.04), led_col)
     # Stool — BEHIND the counter (Skip's side). At cy+0.32 the seat
     # was buried 0.14m in the counter body.
-    make_cyl("Stool_Seat", (cx, cy + 0.62, 0.66),
+    tcyl("Stool_Seat", (cx, cy + 0.62, 0.66),
              0.16, 0.05, COL_LOCKER_GREY, segments=16)
-    make_cyl("Stool_Post", (cx, cy + 0.62, 0.34),
+    tcyl("Stool_Post", (cx, cy + 0.62, 0.34),
              0.030, 0.60, COL_METAL_BLACK)
-    make_cyl("Stool_Base", (cx, cy + 0.62, 0.02),   # on the floor
+    tcyl("Stool_Base", (cx, cy + 0.62, 0.02),   # on the floor
              0.12, 0.04, COL_METAL_BLACK, segments=12)
     build_counter_fittings()
-    # Back-wall cigarette + stock shelves — north wall, west of the
-    # office. They used to sit at x≈4.0, y=8.85, which ran them
-    # straight THROUGH the office's west glass partition.
-    cig_x = 0.6
-    cig_y = 8.78
-    for sh in range(3):
-        shz = 1.40 + sh * 0.42
-        make_box(f"CigShelf_{sh}", (cig_x, cig_y, shz),
-                 (3.20, 0.22, 0.02), (0.72, 0.60, 0.46, 1.0))
-    build_tobacco_wall()
+
+
+def build_counter_gate():
+    """The way in for Skip and nobody else (draft 9): a low swing door between the counter's north end and the back bar, and the
+    cabinet that carries the back bar on to the front wall, with the camera monitors over it."""
+    K = Kit("Counter_Gate")
+    lam, y = (0.50, 0.48, 0.46, 1.0), 4.36
+    K.cb(4.17, 4.23, y - 0.03, y + 0.03, 0.0, 1.00, ALU, 0.008)
+    K.cb(4.24, 5.18, y - 0.018, y + 0.018, 0.16, 0.96, lam, 0.008)
+    for a in ((4.24, 5.18, 0.16, 0.24), (4.24, 5.18, 0.88, 0.96)):
+        K.b(a[0], a[1], y - 0.024, y + 0.024, a[2], a[3], NAVY)
+    for z in (0.32, 0.80):
+        K.cyl(4.235, y, z, 0.016, 0.10, ALU, n=8)
+    K.tube([(5.08, y + 0.02, 0.62), (5.08, y + 0.06, 0.62), (5.08, y + 0.06, 0.78), (5.08, y + 0.02, 0.78)], 0.011, ALU, 6)
+    K.done()
+    K = Kit("Back_Cabinet")
+    y0, y1 = 0.32, 0.945
+    K.b(5.33, 5.88, y0, y1, 0.0, 0.10, BLACK); K.b(5.29, 5.88, y0, y1, 0.10, 0.93, (0.46, 0.45, 0.43, 1.0))
+    K.cb(5.25, 5.88, y0 - 0.02, y1, 0.93, 0.975, COL_METAL_BLACK, 0.012)
+    K.cb(5.272, 5.29, y0 + 0.02, y1 - 0.02, 0.13, 0.90, (0.60, 0.59, 0.56, 1.0), 0.008)
+    K.tube([(5.272, y1 - 0.09, 0.58), (5.24, y1 - 0.09, 0.60), (5.24, y1 - 0.09, 0.76), (5.272, y1 - 0.09, 0.78)], 0.011, ALU, 6)
+    t = 0.975
+    K.cb(5.52, 5.84, 0.40, 0.70, t, t + 0.25, CARD, 0.01); K.b(5.517, 5.521, 0.51, 0.58, t, t + 0.25, shade(CARD, 1.25))
+    K.cyl(5.40, 0.42, t + 0.095, 0.036, 0.19, (0.40, 0.66, 0.84, 1.0), n=10, r1=0.028); K.cb(5.34, 5.44, 0.40, 0.44, t + 0.185, t + 0.255, WHITE, 0.01)
+    K.cyl(5.42, 0.62, t + 0.13, 0.06, 0.26, (0.95, 0.95, 0.93, 1.0), n=12); K.cyl(5.42, 0.62, t + 0.261, 0.022, 0.006, (0.60, 0.48, 0.34, 1.0), n=8)
+    K.cyl(5.62, 0.83, t + 0.015, 0.075, 0.03, (0.84, 0.85, 0.86, 1.0), n=14); K.cyl(5.62, 0.83, t + 0.09, 0.016, 0.13, (0.84, 0.85, 0.86, 1.0), n=8)
+    K.cyl(5.61, 0.83, t + 0.24, 0.105, 0.06, (0.80, 0.82, 0.84, 1.0), n=18, axis="X"); K.cyl(5.576, 0.83, t + 0.24, 0.088, 0.012, (0.46, 0.50, 0.54, 1.0), n=18, axis="X"); K.cyl(5.568, 0.83, t + 0.24, 0.026, 0.02, (0.84, 0.85, 0.86, 1.0), n=10, axis="X")
+    # the camera monitors: one dark case with four small pictures, on a bracket from the wall
+    K.cb(5.80, 5.90, 0.50, 0.64, 1.66, 1.80, DARK, 0.01); K.tube([(5.82, 0.57, 1.73), (5.70, 0.57, 1.73)], 0.022, DARK, 8)
+    K.cb(5.66, 5.71, 0.30, 0.84, 1.55, 1.90, DARK, 0.012)
+    for i in range(2):
+        for j in range(2):
+            K.b(5.654, 5.660, 0.33 + i * 0.245, 0.56 + i * 0.245, 1.58 + j * 0.15, 1.72 + j * 0.15, ((0.42, 0.50, 0.54, 1.0), (0.34, 0.42, 0.46, 1.0), (0.50, 0.56, 0.56, 1.0), (0.38, 0.46, 0.44, 1.0))[i * 2 + j])
+    K.done()
 
 
 # ════════════════════════════════════════════════════════════════
@@ -853,6 +936,7 @@ def build_floor_props():
     make_case_shell("BeerFridge_Body", (fx, fy, 1.15),   # on the floor (2026-09-22: 5 cm up)
                     (1.00, 0.80, 2.30), (0.42, 0.42, 0.46, 1.0), open_face='-Y')
     build_cooler_door()
+    build_drinks_coolers()
     # Visible six-packs
     for sh in range(4):
         shz = 0.30 + sh * 0.50
@@ -914,41 +998,10 @@ def build_merchandise_2026_10():
                      (0.16, 0.30, 0.62, 1.0))
     make_box("Aisle_Endcap_Water_Sign", (ax + 2.78, ay, 0.75), (0.36, 0.02, 0.18), (0.96, 0.86, 0.20, 1.0))
 
-    # Skip's counter (top at 1.07): the lottery case, the impulse rack on the
-    # customer face, and on his side his phone and his vape
-    cx, cy = 3.5, 1.4
-    top = 1.07
-    make_box("Lottery_Case", (cx + 1.45, cy - 0.05, top + 0.18), (0.56, 0.24, 0.36), (0.34, 0.37, 0.42, 1.0))
-    for k in range(6):
-        make_box(f"Lottery_Case_Roll_{k}", (cx + 1.24 + k * 0.085, cy - 0.17, top + 0.18), (0.07, 0.012, 0.30),
-                 BRAND_TINTS[(k * 3) % len(BRAND_TINTS)])
-    make_box("Impulse_Rack", (cx - 0.20, cy - 0.33, 0.60), (1.10, 0.06, 0.70), COL_METAL_BLACK)
-    for r in range(3):
-        for k in range(8):
-            make_box(f"Impulse_Rack_Gum_{r}_{k}", (cx - 0.68 + k * 0.135, cy - 0.366, 0.38 + r * 0.22), (0.11, 0.012, 0.16),
-                     BRAND_TINTS[(r * 5 + k) % len(BRAND_TINTS)])
-    from _props.objects import make_smartphone
-    make_smartphone("Skip_Phone", cx - 0.35, cy + 0.22, (top + 0.004) - 0.004, state="lock", along="Y", w=0.075, l=0.150)   # (pass 456) a phone, not a dark slab
-    make_cyl("Skip_Vape", (cx - 0.20, cy + 0.20, top + 0.009), 0.009, 0.11, (0.22, 0.24, 0.30, 1.0), axis='X', segments=6)
-    make_cyl("Skip_Vape_Tip", (cx - 0.14, cy + 0.20, top + 0.009), 0.006, 0.02, (0.70, 0.72, 0.74, 1.0), axis='X', segments=6)
-    make_cyl("Tip_Jar", (cx - 1.55, cy - 0.10, top + 0.08), 0.06, 0.16, (0.62, 0.70, 0.74, 1.0), segments=16)
-    make_cyl("Tip_Jar_Rim", (cx - 1.55, cy - 0.10, top + 0.165), 0.066, 0.02, (0.82, 0.88, 0.90, 1.0), segments=16)
-    make_box("Tip_Jar_Label", (cx - 1.55, cy - 0.161, top + 0.08), (0.06, 0.002, 0.04), (0.94, 0.92, 0.86, 1.0))
-
-    # the cigarette wall as PACKS, by brand, and the vape row under it
-    cig_x, cig_y = 0.6, 8.78
-    brands = ((0.96, 0.96, 0.94, 1.0), (0.82, 0.16, 0.14, 1.0), (0.86, 0.72, 0.36, 1.0), (0.22, 0.52, 0.32, 1.0),
-              (0.16, 0.30, 0.62, 1.0), (0.12, 0.12, 0.14, 1.0))
-    for sh in range(3):
-        shz = 1.40 + sh * 0.42
-        for k in range(26):
-            px = cig_x - 1.50 + k * 0.12
-            col = brands[(k // 4 + sh) % len(brands)]
-            for r in range(2):
-                make_box(f"CigShelf_{sh}_Pack_{k}_{r}", (px + r * 0.055, cig_y - 0.05, shz + 0.055), (0.05, 0.025, 0.09), col, chamfer=0.0)
-            make_box(f"CigShelf_{sh}_Pack_{k}_Cap", (px + 0.0275, cig_y - 0.0635, shz + 0.085), (0.105, 0.002, 0.03),
-                     (0.94, 0.94, 0.92, 1.0) if col != (0.96, 0.96, 0.94, 1.0) else (0.82, 0.16, 0.14, 1.0))
-    make_box("CigShelf_Header", (cig_x, 8.546, 2.76), (2.40, 0.012, 0.10), COL_WALL_NEXCORP)
+    with turned(COUNTER_AT):
+        _dress_counter()
+    with turned(BACKBAR_AT):
+        _cigarette_packs()
 
     # a roller grill by the coffee: eight rollers, five dogs
     gx, gy = -5.0, 4.55
@@ -964,6 +1017,46 @@ def build_merchandise_2026_10():
         make_box(f"Roller_Grill_Sneeze_Guard_Post_{e:+d}", (gx + e * 0.22, gy + 0.18, 1.08), (0.022, 0.022, 0.16), COL_METAL_STEEL)
 
 
+def _dress_counter():
+    """Skip's counter (top at 1.07): the lottery case, the impulse rack on the
+    customer face, and on his side his phone and his vape"""
+    cx, cy = COUNTER_AT[0]
+    top = 1.07
+    tbox("Lottery_Case", (cx + 1.45, cy - 0.05, top + 0.18), (0.56, 0.24, 0.36), (0.34, 0.37, 0.42, 1.0))
+    for k in range(6):
+        tbox(f"Lottery_Case_Roll_{k}", (cx + 1.24 + k * 0.085, cy - 0.17, top + 0.18), (0.07, 0.012, 0.30),
+                 BRAND_TINTS[(k * 3) % len(BRAND_TINTS)])
+    tbox("Impulse_Rack", (cx - 0.20, cy - 0.33, 0.60), (1.10, 0.06, 0.70), COL_METAL_BLACK)
+    for r in range(3):
+        for k in range(8):
+            tbox(f"Impulse_Rack_Gum_{r}_{k}", (cx - 0.68 + k * 0.135, cy - 0.366, 0.38 + r * 0.22), (0.11, 0.012, 0.16),
+                     BRAND_TINTS[(r * 5 + k) % len(BRAND_TINTS)])
+    from _props.objects import make_smartphone
+    make_smartphone("Skip_Phone", *turn(cx - 0.35, cy + 0.22), (top + 0.004) - 0.004, state="lock", along="X", w=0.075, l=0.150)   # (pass 456) a phone, not a dark slab
+    tcyl("Skip_Vape", (cx - 0.20, cy + 0.20, top + 0.009), 0.009, 0.11, (0.22, 0.24, 0.30, 1.0), axis='X', segments=6)
+    tcyl("Skip_Vape_Tip", (cx - 0.14, cy + 0.20, top + 0.009), 0.006, 0.02, (0.70, 0.72, 0.74, 1.0), axis='X', segments=6)
+    tcyl("Tip_Jar", (cx - 1.55, cy - 0.10, top + 0.08), 0.06, 0.16, (0.62, 0.70, 0.74, 1.0), segments=16)
+    tcyl("Tip_Jar_Rim", (cx - 1.55, cy - 0.10, top + 0.165), 0.066, 0.02, (0.82, 0.88, 0.90, 1.0), segments=16)
+    tbox("Tip_Jar_Label", (cx - 1.55, cy - 0.161, top + 0.08), (0.06, 0.002, 0.04), (0.94, 0.92, 0.86, 1.0))
+
+
+def _cigarette_packs():
+    """the cigarette wall as PACKS, by brand, and the vape row under it"""
+    cig_x, cig_y = 0.6, 8.78
+    brands = ((0.96, 0.96, 0.94, 1.0), (0.82, 0.16, 0.14, 1.0), (0.86, 0.72, 0.36, 1.0), (0.22, 0.52, 0.32, 1.0),
+              (0.16, 0.30, 0.62, 1.0), (0.12, 0.12, 0.14, 1.0))
+    for sh in range(3):
+        shz = 1.40 + sh * 0.42
+        for k in range(26):
+            px = cig_x - 1.50 + k * 0.12
+            col = brands[(k // 4 + sh) % len(brands)]
+            for r in range(2):
+                tbox(f"CigShelf_{sh}_Pack_{k}_{r}", (px + r * 0.055, cig_y - 0.05, shz + 0.055), (0.05, 0.025, 0.09), col, chamfer=0.0)
+            tbox(f"CigShelf_{sh}_Pack_{k}_Cap", (px + 0.0275, cig_y - 0.0635, shz + 0.085), (0.105, 0.002, 0.03),
+                     (0.94, 0.94, 0.92, 1.0) if col != (0.96, 0.96, 0.94, 1.0) else (0.82, 0.16, 0.14, 1.0))
+    tbox("CigShelf_Header", (cig_x, 8.546, 2.76), (2.40, 0.012, 0.10), COL_WALL_NEXCORP)
+
+
 def build_skips_side_2026_10():
     """Skip's side of the counter and the east wall (2026-10-06: the
     preset looks over his shoulder and saw a bare black slab and a
@@ -971,25 +1064,34 @@ def build_skips_side_2026_10():
     drop safe, the receipt rolls, his little cooler, the trash can; the
     fatigue mat he stands on. The east wall: the ice merchandiser, the
     ATM, the hiring poster."""
-    cx, cy = 3.5, 1.4
-    back = cy + 0.30                            # the counter body's north face
+    with turned(COUNTER_AT):
+        _under_counter()
+    build_ice_atm_poster()
+
+
+def _under_counter():
+    cx, cy = COUNTER_AT[0]
+    back = cy + 0.30                            # the counter body's face on Skip's side
     # on the floor against the body's back face (it is a solid box): the
     # case of bags, the drop safe with the receipt rolls on it
-    make_box("Counter_Back_Bags_Case", (cx - 1.30, back + 0.10, 0.065), (0.50, 0.20, 0.13), (0.94, 0.94, 0.92, 1.0))
-    make_box("Counter_Back_Bags_Case_Logo", (cx - 1.30, back + 0.201, 0.065), (0.20, 0.003, 0.08), COL_WALL_NEXCORP)
-    make_box("Counter_Back_Safe", (cx + 0.60, back + 0.14, 0.21), (0.46, 0.28, 0.42), (0.20, 0.20, 0.22, 1.0))
-    make_cyl("Counter_Back_Safe_Dial", (cx + 0.60, back + 0.285, 0.26), 0.035, 0.012, (0.70, 0.70, 0.68, 1.0), axis='Y', segments=10)
-    make_box("Counter_Back_Safe_Slot", (cx + 0.60, back + 0.282, 0.38), (0.24, 0.004, 0.02), (0.08, 0.08, 0.09, 1.0))
+    tbox("Counter_Back_Bags_Case", (cx - 1.30, back + 0.10, 0.065), (0.50, 0.20, 0.13), (0.94, 0.94, 0.92, 1.0))
+    tbox("Counter_Back_Bags_Case_Logo", (cx - 1.30, back + 0.201, 0.065), (0.20, 0.003, 0.08), COL_WALL_NEXCORP)
+    tbox("Counter_Back_Safe", (cx + 0.60, back + 0.14, 0.21), (0.46, 0.28, 0.42), (0.20, 0.20, 0.22, 1.0))
+    tcyl("Counter_Back_Safe_Dial", (cx + 0.60, back + 0.285, 0.26), 0.035, 0.012, (0.70, 0.70, 0.68, 1.0), axis='Y', segments=10)
+    tbox("Counter_Back_Safe_Slot", (cx + 0.60, back + 0.282, 0.38), (0.24, 0.004, 0.02), (0.08, 0.08, 0.09, 1.0))
     for k in range(4):
-        make_cyl(f"Counter_Back_Safe_Receipt_Roll_{k}", (cx + 0.47 + k * 0.09, back + 0.14, 0.46), 0.04, 0.08, (0.96, 0.96, 0.94, 1.0),
+        tcyl(f"Counter_Back_Safe_Receipt_Roll_{k}", (cx + 0.47 + k * 0.09, back + 0.14, 0.46), 0.04, 0.08, (0.96, 0.96, 0.94, 1.0),
                  axis='Y', segments=10)
-    make_box("Skip_Cooler", (cx + 1.25, back + 0.24, 0.20), (0.46, 0.32, 0.40), (0.86, 0.22, 0.18, 1.0))
-    make_box("Skip_Cooler_Lid", (cx + 1.25, back + 0.24, 0.415), (0.48, 0.34, 0.03), (0.94, 0.94, 0.92, 1.0))
-    make_cyl("Skip_Cooler_Energy_Can", (cx + 1.18, back + 0.24, 0.49), 0.03, 0.12, (0.16, 0.16, 0.18, 1.0), segments=8)
-    make_box("Skip_Fatigue_Mat", (cx, back + 0.55, 0.008), (2.40, 0.70, 0.016), (0.12, 0.12, 0.13, 1.0))
-    make_cyl("Counter_Back_Trash", (cx - 1.75, back + 0.30, 0.28), 0.17, 0.56, (0.26, 0.28, 0.30, 1.0), segments=12)
-    make_cyl("Counter_Back_Trash_Liner", (cx - 1.75, back + 0.30, 0.565), 0.175, 0.03, (0.10, 0.10, 0.10, 1.0), segments=12)
-    # the east wall: the ice merchandiser by the door, the ATM, the poster
+    tbox("Skip_Cooler", (cx + 1.25, back + 0.24, 0.20), (0.46, 0.32, 0.40), (0.86, 0.22, 0.18, 1.0))
+    tbox("Skip_Cooler_Lid", (cx + 1.25, back + 0.24, 0.415), (0.48, 0.34, 0.03), (0.94, 0.94, 0.92, 1.0))
+    tcyl("Skip_Cooler_Energy_Can", (cx + 1.18, back + 0.24, 0.49), 0.03, 0.12, (0.16, 0.16, 0.18, 1.0), segments=8)
+    tbox("Skip_Fatigue_Mat", (cx, back + 0.55, 0.008), (2.40, 0.70, 0.016), (0.12, 0.12, 0.13, 1.0))
+    tcyl("Counter_Back_Trash", (cx + 1.74, back + 0.30, 0.28), 0.17, 0.56, (0.26, 0.28, 0.30, 1.0), segments=12)
+    tcyl("Counter_Back_Trash_Liner", (cx + 1.74, back + 0.30, 0.565), 0.175, 0.03, (0.10, 0.10, 0.10, 1.0), segments=12)
+
+
+def build_ice_atm_poster():
+    # the ice merchandiser by the door, the ATM, the poster
     # the ice merchandiser stands OUTSIDE by the door, as gas stations keep
     # it (2026-10-07: inside it left 0.38 m to the counter and 0.90 m to
     # the ATM); seen through the east picture window
@@ -1000,12 +1102,12 @@ def build_skips_side_2026_10():
     for k in range(2):
         make_box(f"Ice_Merchandiser_Door_{k}", (ix - 0.32 + k * 0.64, iy - 0.381, 0.80), (0.60, 0.004, 1.10), (0.84, 0.88, 0.92, 1.0))
         make_box(f"Ice_Merchandiser_Handle_{k}", (ix - 0.08 + k * 0.16, iy - 0.40, 0.95), (0.03, 0.03, 0.30), COL_METAL_STEEL)
-    make_box("ATM_Body", (5.66, 5.05, 0.80), (0.48, 0.60, 1.60), (0.30, 0.32, 0.36, 1.0))
-    make_box("ATM_Screen", (5.418, 5.05, 1.30), (0.004, 0.34, 0.24), (0.36, 0.56, 0.78, 1.0))
-    make_box("ATM_Keypad", (5.38, 5.05, 1.05), (0.08, 0.30, 0.03), (0.60, 0.60, 0.62, 1.0))
-    make_box("ATM_Topper", (5.66, 5.05, 1.70), (0.48, 0.60, 0.20), COL_WALL_NEXCORP)
-    make_box("Hiring_Poster", (5.895, 1.40, 1.55), (0.006, 0.46, 0.62), (0.96, 0.92, 0.36, 1.0))
-    make_box("Hiring_Poster_Header", (5.891, 1.40, 1.78), (0.002, 0.40, 0.10), COL_WALL_NEXCORP)
+    make_box("ATM_Body", (1.50, 8.66, 0.80), (0.60, 0.48, 1.60), (0.30, 0.32, 0.36, 1.0))
+    make_box("ATM_Screen", (1.50, 8.418, 1.30), (0.34, 0.004, 0.24), (0.36, 0.56, 0.78, 1.0))
+    make_box("ATM_Keypad", (1.50, 8.38, 1.05), (0.30, 0.08, 0.03), (0.60, 0.60, 0.62, 1.0))
+    make_box("ATM_Topper", (1.50, 8.66, 1.70), (0.60, 0.48, 0.20), COL_WALL_NEXCORP)
+    make_box("Hiring_Poster", (2.14, 8.895, 1.55), (0.46, 0.006, 0.62), (0.96, 0.92, 0.36, 1.0))
+    make_box("Hiring_Poster_Header", (2.14, 8.891, 1.78), (0.40, 0.002, 0.10), COL_WALL_NEXCORP)
 
 
 # ════════════════════════════════════════════════════════════════
@@ -1113,7 +1215,7 @@ def build_office_fittings():
 def build_counter_fittings():
     """The counter's own parts (draft 8: a grey block): front panels and a kick, a navy rail,
     drawers and doors on Skip's side, and what a till stands among."""
-    cx, cy, top = 3.5, 1.4, 1.07
+    (cx, cy), top = COUNTER_AT[0], 1.07
     K = Kit("Counter_Fittings")
     lam, dk = (0.50, 0.48, 0.46, 1.0), (0.30, 0.29, 0.28, 1.0)
     f, b = cy - 0.30, cy + 0.30
@@ -1136,7 +1238,7 @@ def build_counter_fittings():
             for x in (a + 0.27, a + 0.372):
                 K.tube([(x, b + 0.018, 0.66), (x, b + 0.05, 0.68), (x, b + 0.05, 0.82), (x, b + 0.018, 0.84)], 0.011, ALU, 6)
     # the till: a drawer under it, its keys toward Skip, a printer with its slip, the pole for the customer
-    rx, ry = cx - 1.0, cy + 0.10
+    rx, ry = cx + TILL_U, cy + 0.10
     K.cb(rx - 0.21, rx + 0.21, ry - 0.21, ry + 0.24, top, top + 0.10, (0.26, 0.26, 0.28, 1.0), 0.01)
     K.b(rx - 0.18, rx + 0.18, ry + 0.24, ry + 0.247, top + 0.02, top + 0.08, (0.36, 0.36, 0.38, 1.0)); K.cyl(rx, ry + 0.251, top + 0.05, 0.012, 0.01, ALU, n=8, axis="Y")
     K.prism(rx, ry + 0.20, top + 0.10, [(-0.02, 0.0), (0.10, 0.0), (0.10, 0.053), (-0.02, 0.10)], 0.36, (0.26, 0.26, 0.28, 1.0), axis="X")
@@ -1147,8 +1249,8 @@ def build_counter_fittings():
     K.cb(rx - 0.21, rx + 0.01, ry - 0.085, ry - 0.035, top + 0.50, top + 0.58, DARK, 0.01); K.b(rx - 0.19, rx - 0.01, ry - 0.089, ry - 0.085, top + 0.515, top + 0.565, (0.26, 0.62, 0.52, 1.0))
     K.cb(rx + 0.26, rx + 0.42, ry - 0.06, ry + 0.16, top, top + 0.14, (0.30, 0.30, 0.32, 1.0), 0.015); K.b(rx + 0.29, rx + 0.39, ry + 0.02, ry + 0.034, top + 0.13, top + 0.23, (0.96, 0.96, 0.94, 1.0))
     # the card reader on its arm, a tray of pennies, lighters in a stand, pens, mints, a pad, his mug
-    K.cyl(cx - 0.62, cy - 0.17, top + 0.012, 0.055, 0.024, DARK, n=12); K.tube([(cx - 0.62, cy - 0.17, top + 0.02), (cx - 0.62, cy - 0.17, top + 0.13)], 0.014, DARK, 6)
-    K.rb((cx - 0.62, cy - 0.20, top + 0.17), (0.09, 0.17, 0.035), (0.22, 0.23, 0.26, 1.0), roll=0.7); K.rb((cx - 0.62, cy - 0.185, top + 0.205), (0.07, 0.06, 0.010), (0.42, 0.62, 0.72, 1.0), roll=0.7)
+    K.cyl(rx - 0.36, cy - 0.17, top + 0.012, 0.055, 0.024, DARK, n=12); K.tube([(rx - 0.36, cy - 0.17, top + 0.02), (rx - 0.36, cy - 0.17, top + 0.13)], 0.014, DARK, 6)
+    K.rb((rx - 0.36, cy - 0.20, top + 0.17), (0.09, 0.17, 0.035), (0.22, 0.23, 0.26, 1.0), roll=0.7); K.rb((rx - 0.36, cy - 0.185, top + 0.205), (0.07, 0.06, 0.010), (0.42, 0.62, 0.72, 1.0), roll=0.7)
     K.lathe(cx - 1.30, cy - 0.20, top, [(0.0, 0.0), (0.05, 0.0), (0.065, 0.022), (0.055, 0.022), (0.045, 0.008), (0.0, 0.008)], (0.20, 0.36, 0.62, 1.0), n=14)
     for q in range(4):
         K.cyl(cx - 1.30 + 0.02 * math.cos(q * 1.7), cy - 0.20 + 0.02 * math.sin(q * 1.7), top + 0.012, 0.011, 0.006, (0.66, 0.42, 0.26, 1.0), n=8)
@@ -1156,15 +1258,15 @@ def build_counter_fittings():
         K.b(cx - 0.40, cx - 0.12, cy - 0.27 + r * 0.05, cy - 0.23 + r * 0.05, top, top + 0.035 + r * 0.03, (0.90, 0.90, 0.88, 1.0))
         for q in range(8):
             K.cb(cx - 0.392 + q * 0.034, cx - 0.392 + q * 0.034 + 0.026, cy - 0.260 + r * 0.05, cy - 0.240 + r * 0.05, top + 0.03 + r * 0.03, top + 0.10 + r * 0.03, BRAND_TINTS[(q * 3 + r) % 8], 0.004)
-    K.cb(cx + 1.10, cx + 1.14 + 0.02, cy + 0.10, cy + 0.26, top, top + 0.004 + 0.02, (0.96, 0.92, 0.70, 1.0), 0.004)
-    K.lathe(cx + 0.98, cy + 0.20, top, [(0.0, 0.0), (0.040, 0.0), (0.042, 0.09), (0.036, 0.09), (0.034, 0.02), (0.0, 0.02)], (0.90, 0.88, 0.82, 1.0), n=14)
-    K.tube([(cx + 1.02, cy + 0.20, top + 0.075), (cx + 1.055, cy + 0.20, top + 0.065), (cx + 1.055, cy + 0.20, top + 0.03), (cx + 1.02, cy + 0.20, top + 0.02)], 0.009, (0.90, 0.88, 0.82, 1.0), 6)
+    K.cb(cx + 1.06, cx + 1.10 + 0.02, cy + 0.10, cy + 0.26, top, top + 0.004 + 0.02, (0.96, 0.92, 0.70, 1.0), 0.004)
+    K.lathe(cx + 0.06, cy + 0.20, top, [(0.0, 0.0), (0.040, 0.0), (0.042, 0.09), (0.036, 0.09), (0.034, 0.02), (0.0, 0.02)], (0.90, 0.88, 0.82, 1.0), n=14)
+    K.tube([(cx + 0.10, cy + 0.20, top + 0.075), (cx + 0.135, cy + 0.20, top + 0.065), (cx + 0.135, cy + 0.20, top + 0.03), (cx + 0.10, cy + 0.20, top + 0.02)], 0.009, (0.90, 0.88, 0.82, 1.0), 6)
     # the lottery case from behind: a row of knobs, a drawer
     lx = cx + 1.45
     K.b(lx - 0.25, lx + 0.25, cy + 0.07, cy + 0.078, top + 0.03, top + 0.33, (0.46, 0.49, 0.54, 1.0))
     for q in range(6): K.cyl(lx - 0.205 + q * 0.082, cy + 0.088, top + 0.24, 0.022, 0.024, BRAND_TINTS[(q * 3) % 8], n=8, axis="Y"); K.b(lx - 0.232 + q * 0.082, lx - 0.178 + q * 0.082, cy + 0.078, cy + 0.084, top + 0.10, top + 0.17, WHITE)
     # the pump console: a hood over its screen, a row of keys, the microphone on its neck
-    px, py = cx + 0.5, cy + 0.10
+    px, py = cx + PUMP_U, cy + 0.10
     K.cb(px - 0.42, px + 0.42, py + 0.10, py + 0.30, top + 0.43, top + 0.455, (0.26, 0.28, 0.32, 1.0), 0.008)
     for q in range(10):
         K.cb(px - 0.355 + q * 0.072, px - 0.355 + q * 0.072 + 0.056, py + 0.20, py + 0.216, top + 0.025, top + 0.06, (0.84, 0.84, 0.80, 1.0) if q % 4 else (0.80, 0.24, 0.20, 1.0), 0.004)
@@ -1296,6 +1398,48 @@ def build_cooler_door():
     G = Kit("BeerFridge_Door_Glass")
     G.b(fx - 0.42, fx + 0.42, f - 0.028, f - 0.018, 0.28, 2.00, CLEAR[:3] + (0.08,))
     G.done()
+
+
+DRINKS_X = (-0.62, 0.40)        # two more doors on the north wall, where the cigarettes hung far from anybody's till
+
+
+def build_drinks_coolers():
+    """Two glass-door coolers of soda, water, tea and milk (draft 9), the beer cooler's pattern: a gas station's back wall."""
+    from _props.structure import make_case_shell
+    fy, f, st = 8.50, 8.10, (0.30, 0.32, 0.36, 1.0)
+    drinks = ((0.80, 0.14, 0.12, 1.0), (0.18, 0.34, 0.66, 1.0), (0.24, 0.52, 0.28, 1.0), (0.94, 0.60, 0.16, 1.0), (0.74, 0.86, 0.94, 1.0), (0.42, 0.24, 0.14, 1.0), (0.94, 0.94, 0.92, 1.0), (0.56, 0.30, 0.60, 1.0))
+    for n, fx in enumerate(DRINKS_X):
+        make_case_shell(f"DrinkCooler_{n}_Body", (fx, fy, 1.15), (1.00, 0.80, 2.30), (0.42, 0.42, 0.46, 1.0), open_face='-Y')
+        K = Kit(f"DrinkCooler_{n}_Frame")
+        K.cb(fx - 0.50, fx + 0.50, f - 0.05, f + 0.02, 2.08, 2.32, NAVY, 0.012); K.b(fx - 0.44, fx + 0.44, f - 0.056, f - 0.05, 2.13, 2.27, (0.82, 0.88, 0.94, 1.0))
+        K.b(fx - 0.50, fx + 0.50, f - 0.03, f + 0.02, 0.0, 0.20, BLACK)
+        for q in range(5):
+            K.b(fx - 0.46, fx + 0.46, f - 0.045, f - 0.03, 0.03 + q * 0.033, 0.045 + q * 0.033, (0.40, 0.42, 0.46, 1.0))
+        for a in ((fx - 0.49, fx - 0.42, 0.21, 2.07), (fx + 0.42, fx + 0.49, 0.21, 2.07), (fx - 0.42, fx + 0.42, 0.21, 0.28), (fx - 0.42, fx + 0.42, 2.00, 2.07)):
+            K.cb(a[0], a[1], f - 0.045, f + 0.0, a[2], a[3], st, 0.008)
+        h = -1 if n else 1                                            # the two doors open away from each other
+        K.tube([(fx + h * 0.455, f - 0.045, 0.92), (fx + h * 0.455, f - 0.105, 0.96), (fx + h * 0.455, f - 0.105, 1.40), (fx + h * 0.455, f - 0.045, 1.44)], 0.018, (0.76, 0.78, 0.80, 1.0), 8)
+        for e in (-1, 1):
+            K.b(fx + e * 0.47, fx + e * 0.445, f + 0.03, f + 0.07, 0.28, 2.05, (1.0, 1.0, 0.98, 1.0)); K.b(fx + e * 0.48, fx + e * 0.472, f + 0.07, fy + 0.38, 0.05, 2.25, (0.94, 0.96, 0.96, 1.0))
+        K.b(fx - 0.48, fx + 0.48, fy + 0.365, fy + 0.38, 0.05, 2.25, (0.94, 0.96, 0.96, 1.0))
+        for sh in range(5):
+            z = 0.27 + sh * 0.355
+            K.b(fx - 0.47, fx + 0.47, fy - 0.36, fy + 0.36, z - 0.012, z, COL_METAL_STEEL); K.b(fx - 0.47, fx + 0.47, fy - 0.385, fy - 0.36, z - 0.03, z + 0.02, (0.92, 0.92, 0.90, 1.0))
+            for c in range(10):
+                col, x = drinks[(c // 2 + sh * 3 + n * 5) % 8], fx - 0.405 + c * 0.090
+                if (sh + n) % 3 == 2:                                 # a shelf of cans, two high
+                    for q in range(2):
+                        K.cyl(x, fy - 0.29, z + 0.062 + q * 0.125, 0.033, 0.118, col, n=9); K.cyl(x, fy - 0.29, z + 0.124 + q * 0.125, 0.027, 0.006, (0.78, 0.79, 0.80, 1.0), n=9)
+                else:                                                 # bottles: the drink, the label, the cap
+                    liq = col if col != drinks[6] else (0.94, 0.94, 0.92, 1.0)
+                    K.lathe(x, fy - 0.29, z, [(0.036, 0.0), (0.036, 0.15), (0.014, 0.215), (0.014, 0.235)], shade(liq, 0.80), n=9); K.cyl(x, fy - 0.29, z + 0.095, 0.0372, 0.07, shade(col, 1.12), n=9); K.cyl(x, fy - 0.29, z + 0.243, 0.017, 0.018, WHITE if c % 4 else (0.80, 0.16, 0.14, 1.0), n=8)
+                if c % 2 == 0:                                        # the rows behind them
+                    K.b(x - 0.034, x + 0.124, fy - 0.20, fy + 0.30, z, z + 0.20, shade(col, 0.72))
+                    K.b(x + 0.01, x + 0.07, fy - 0.389, fy - 0.385, z - 0.024, z + 0.012, (0.96, 0.84, 0.20, 1.0) if (c + sh) % 4 == 0 else WHITE)
+        K.done()
+        G = Kit(f"DrinkCooler_{n}_Glass")
+        G.b(fx - 0.42, fx + 0.42, f - 0.028, f - 0.018, 0.28, 2.00, CLEAR[:3] + (0.08,))
+        G.done()
 
 
 def build_tobacco_wall():
@@ -1554,7 +1698,7 @@ def _coat(x, y, z):
 def build_floor_fill():
     """North of the aisle and by the front windows the floor was bare: an ice cream chest with
     its glass lids, a stand of soda cases, a bin of bagged snacks, water and washer jugs under
-    the west window, a basket stack, the cabinet behind Skip."""
+    the west window, a basket stack."""
     # the ice cream chest: a real open box, wares inside, glass lids over
     K = Kit("Novelty_Cooler")
     x0, x1, y0, y1 = 0.45, 2.05, 5.98, 6.72
@@ -1645,40 +1789,6 @@ def build_floor_fill():
             for q in range(4):
                 yy, c = ay - 0.285 + q * 0.19, BRAND_TINTS[(r * 3 + q * 2 + (1 if s > 0 else 4)) % 8]
                 f(0.02, 0.095, yy - 0.075, yy + 0.075, z - 0.02, z + 0.21, c); f(0.095, 0.099, yy - 0.055, yy + 0.055, z + 0.02, z + 0.10, BAND_TINTS[(r + q) % 4]); f(0.02, 0.12, yy - 0.011, yy + 0.011, z + 0.225, z + 0.247, ALU)
-    K.done()
-    # the cabinet behind Skip, against the east wall
-    K = Kit("Back_Cabinet")
-    y0, y1 = 2.10, 4.20
-    K.b(5.46, 5.88, y0 + 0.02, y1 - 0.02, 0.0, 0.10, BLACK)
-    K.b(5.42, 5.88, y0, y1, 0.10, 0.92, (0.46, 0.45, 0.43, 1.0))
-    K.cb(5.38, 5.88, y0 - 0.02, y1 + 0.02, 0.92, 0.965, COL_METAL_BLACK, 0.012)
-    for i in range(4):
-        a = y0 + 0.03 + i * 0.515
-        if i == 1:
-            for q in range(3):
-                K.cb(5.395, 5.42, a, a + 0.495, 0.13 + q * 0.26, 0.37 + q * 0.26, (0.60, 0.59, 0.56, 1.0), 0.008)
-                K.tube([(5.395, a + 0.17, 0.30 + q * 0.26), (5.365, a + 0.18, 0.30 + q * 0.26), (5.365, a + 0.31, 0.30 + q * 0.26), (5.395, a + 0.32, 0.30 + q * 0.26)], 0.011, ALU, 6)
-        else:
-            K.cb(5.395, 5.42, a, a + 0.495, 0.13, 0.89, (0.60, 0.59, 0.56, 1.0), 0.008)
-            K.tube([(5.395, a + 0.43, 0.56), (5.365, a + 0.43, 0.58), (5.365, a + 0.43, 0.74), (5.395, a + 0.43, 0.76)], 0.011, ALU, 6)
-    # on it: the camera monitor, a carton of cups, a spray bottle and a roll, a tray of keys, a little fan
-    K.cb(5.62, 5.80, 2.52, 2.74, 0.965, 1.00, DARK, 0.01)
-    K.cb(5.69, 5.73, 2.60, 2.66, 1.00, 1.10, DARK, 0.006)
-    K.cb(5.67, 5.72, 2.36, 2.90, 1.07, 1.42, DARK, 0.012)
-    for i in range(2):
-        for j in range(2):
-            K.b(5.664, 5.670, 2.39 + i * 0.245, 2.62 + i * 0.245, 1.10 + j * 0.15, 1.24 + j * 0.15, ((0.42, 0.50, 0.54, 1.0), (0.34, 0.42, 0.46, 1.0), (0.50, 0.56, 0.56, 1.0), (0.38, 0.46, 0.44, 1.0))[i * 2 + j])
-    K.cb(5.50, 5.84, 3.05, 3.42, 0.965, 1.23, CARD, 0.01)
-    K.b(5.498, 5.501, 3.20, 3.27, 0.965, 1.23, shade(CARD, 1.25))
-    K.cyl(5.66, 3.56, 1.06, 0.036, 0.19, (0.40, 0.66, 0.84, 1.0), n=10, r1=0.028)
-    K.cb(5.60, 5.70, 3.54, 3.58, 1.15, 1.22, WHITE, 0.01)
-    K.cyl(5.68, 3.74, 1.095, 0.06, 0.26, (0.95, 0.95, 0.93, 1.0), n=12)
-    K.cyl(5.68, 3.74, 1.226, 0.022, 0.006, (0.60, 0.48, 0.34, 1.0), n=8)
-    K.cyl(5.66, 4.02, 0.98, 0.09, 0.03, (0.84, 0.85, 0.86, 1.0), n=14)
-    K.cyl(5.66, 4.02, 1.06, 0.018, 0.14, (0.84, 0.85, 0.86, 1.0), n=8)
-    K.cyl(5.65, 4.02, 1.24, 0.135, 0.07, (0.80, 0.82, 0.84, 1.0), n=18, axis="X")
-    K.cyl(5.61, 4.02, 1.24, 0.115, 0.012, (0.46, 0.50, 0.54, 1.0), n=18, axis="X")
-    K.cyl(5.60, 4.02, 1.24, 0.03, 0.02, (0.84, 0.85, 0.86, 1.0), n=10, axis="X")
     K.done()
 
 

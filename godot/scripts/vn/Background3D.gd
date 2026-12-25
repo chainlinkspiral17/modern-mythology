@@ -10668,12 +10668,13 @@ const CAMERA_PRESETS := {
 		# The Harmony Creek Gas & Go (Skip's shift) — interior 12×9,
 		# pumps + canopy beyond the south glass, locker room back-NW
 		# (#4 is Skip's). (2026-10-06: the camera stood 1.5 m from the
-		# aisle and saw only shelving.) From the store's east side by
-		# the office looking S over Skip's side of the counter — his
-		# stool, the register, the pump controller — to the door and the
-		# pumps under the canopy through the south glass.
-		"camera_origin": Vector3(3.00, 1.70, -5.50),
-		"camera_rotation": Vector3(-0.161, -3.049, 0.0),
+		# aisle and saw only shelving.) From the counter's gate by the
+		# office looking S down Skip's side of it: the cigarettes on the
+		# wall at his back, his stool, the pump controller, the register,
+		# and past them the door and the pumps under the canopy.
+		# (2026-12-25: the counter runs along the east wall now.)
+		"camera_origin": Vector3(4.90, 1.75, -4.95),
+		"camera_rotation": Vector3(-0.150, 2.750, 0.0),
 		"fov": 62.0,
 		"suppress_input": true,
 	},
@@ -10684,12 +10685,13 @@ const CAMERA_PRESETS := {
 		# The Harmony Creek Gas & Go (Skip's shift) — interior 12×9,
 		# pumps + canopy beyond the south glass, locker room back-NW
 		# (#4 is Skip's). (2026-10-06: the camera stood 1.5 m from the
-		# aisle and saw only shelving.) From the store's east side by
-		# the office looking S over Skip's side of the counter — his
-		# stool, the register, the pump controller — to the door and the
-		# pumps under the canopy through the south glass.
-		"camera_origin": Vector3(3.00, 1.70, -5.50),
-		"camera_rotation": Vector3(-0.161, -3.049, 0.0),
+		# aisle and saw only shelving.) From the counter's gate by the
+		# office looking S down Skip's side of it: the cigarettes on the
+		# wall at his back, his stool, the pump controller, the register,
+		# and past them the door and the pumps under the canopy.
+		# (2026-12-25: the counter runs along the east wall now.)
+		"camera_origin": Vector3(4.90, 1.75, -4.95),
+		"camera_rotation": Vector3(-0.150, 2.750, 0.0),
 		"fov": 62.0,
 		# night: a dark sky and a low ambient; the store's tubes, the canopy
 		# and one street light do the rest (the .tscn's Night_* lights)
@@ -10708,8 +10710,8 @@ const CAMERA_PRESETS := {
 		# NexCorp van parked beside the Louisiana pickup in the back lot and its
 		# two men out (parts suffixed `__nexcorp_gas_go_handoff`). The camera is
 		# nexcorp_gas_go's: "Skip, from where he is standing, cannot see any of this."
-		"camera_origin": Vector3(3.00, 1.70, -5.50),
-		"camera_rotation": Vector3(-0.161, -3.049, 0.0),
+		"camera_origin": Vector3(4.90, 1.75, -4.95),
+		"camera_rotation": Vector3(-0.150, 2.750, 0.0),
 		"fov": 62.0,
 		"suppress_input": true,
 	},

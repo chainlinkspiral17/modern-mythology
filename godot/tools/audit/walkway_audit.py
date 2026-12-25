@@ -49,15 +49,19 @@ DELIBERATE = {
     # off the pallet and onto the lower shelf" — 3 AM, the store closed
     ("centro_grocery_aisle", "Pallet"),
 }
+# a fixture OUTSIDE the store: the wall is between it and what it seems close to
+OUTSIDE = {("nexcorp_gas_go", "Ice_Merchandiser")}      # on the walk, under the front window by the counter
 
 
-def footprints(boxes):
+def footprints(boxes, locale=""):
     fx = {}
     for n, c, h in boxes:
         m = FIXTURE.match(n)
         if not m or c[2] - h[2] > 0.30 or 2 * h[2] < 0.12:
             continue
         k = m.group(1)
+        if (locale, k) in OUTSIDE:
+            continue
         b = fx.setdefault(k, [1e9, 1e9, -1e9, -1e9])
         b[0] = min(b[0], c[0] - h[0]); b[1] = min(b[1], c[1] - h[1])
         b[2] = max(b[2], c[0] + h[0]); b[3] = max(b[3], c[1] + h[1])
@@ -66,7 +70,7 @@ def footprints(boxes):
 
 def audit(locale):
     P.record_builder(os.path.join(P.A.LOCALES, "build_%s.py" % locale))
-    fx = footprints(P.A.BOXES)
+    fx = footprints(P.A.BOXES, locale)
     out = []
     ks = sorted(fx)
     for i, a in enumerate(ks):
