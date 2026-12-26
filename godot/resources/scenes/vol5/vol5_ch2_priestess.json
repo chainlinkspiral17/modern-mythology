@@ -37,11 +37,18 @@
     {
       "t": "narrate",
       "text": "Thrift-store tarot decks sticky with spilled wine. Camera lenses like detached insect eyes. Hard drives humming with the ghosts of projects past, present, and perpetually pending.",
-      "voice": "assets/audio/voice/vol5_ch2_priestess/006.mp3"
+      "voice": "assets/audio/voice/vol5_ch2_priestess/006.mp3",
+      "voice_part": {
+        "to": 16.67
+      }
     },
     {
       "t": "narrate",
-      "text": "[shot:insert teacup]A teacup that had belonged to her mother and that she had, three times in the last week, picked up and put down without packing."
+      "text": "[shot:insert teacup]A teacup that had belonged to her mother and that she had, three times in the last week, picked up and put down without packing.",
+      "voice": "assets/audio/voice/vol5_ch2_priestess/006.mp3",
+      "voice_part": {
+        "from": 16.67
+      }
     },
     {
       "t": "narrate",
@@ -89,11 +96,18 @@
     {
       "t": "narrate",
       "text": "[trip:1.2][mood:liminal_interior]Her web series — Whispers from the Liminal — had drunk deep from this town's poisoned well. Oh, the material. She had framed Graustark's rust as existential patina.",
-      "voice": "assets/audio/voice/vol5_ch2_priestess/015.mp3"
+      "voice": "assets/audio/voice/vol5_ch2_priestess/015.mp3",
+      "voice_part": {
+        "to": 16.2
+      }
     },
     {
       "t": "narrate",
-      "text": "The sinkhole's lingering psychic miasma as compelling thematic resonance. The way the locals occasionally lost an hour and recovered it with the wrong shoes on as Lynchian quotidian."
+      "text": "The sinkhole's lingering psychic miasma as compelling thematic resonance. The way the locals occasionally lost an hour and recovered it with the wrong shoes on as Lynchian quotidian.",
+      "voice": "assets/audio/voice/vol5_ch2_priestess/015.mp3",
+      "voice_part": {
+        "from": 16.2
+      }
     },
     {
       "t": "narrate",
@@ -113,11 +127,18 @@
     {
       "t": "narrate",
       "text": "They wrote essays — actual essays, with citations — posted to forums Elicia could not bring herself to read, because reading them constituted, in some metaphysical accounting she could not articulate but profoundly believed in, cheating.",
-      "voice": "assets/audio/voice/vol5_ch2_priestess/019.mp3"
+      "voice": "assets/audio/voice/vol5_ch2_priestess/019.mp3",
+      "voice_part": {
+        "to": 18.02
+      }
     },
     {
       "t": "narrate",
-      "text": "They searched for gnosis in what was, often, just bad wiring or Elicia forgetting to pay the electric bill."
+      "text": "They searched for gnosis in what was, often, just bad wiring or Elicia forgetting to pay the electric bill.",
+      "voice": "assets/audio/voice/vol5_ch2_priestess/019.mp3",
+      "voice_part": {
+        "from": 18.02
+      }
     },
     {
       "t": "narrate",
@@ -127,11 +148,18 @@
     {
       "t": "narrate",
       "text": "[shot:closeup elicia]She knew about the cliff. She had drawn it herself, several times. In storyboards. On napkins. And once, memorably, on the back of a parking ticket she had then handed to a meter maid in lieu of payment.",
-      "voice": "assets/audio/voice/vol5_ch2_priestess/021.mp3"
+      "voice": "assets/audio/voice/vol5_ch2_priestess/021.mp3",
+      "voice_part": {
+        "to": 16.8
+      }
     },
     {
       "t": "narrate",
-      "text": "The cliff was a recurring motif. The cliff was, perhaps, her best one."
+      "text": "The cliff was a recurring motif. The cliff was, perhaps, her best one.",
+      "voice": "assets/audio/voice/vol5_ch2_priestess/021.mp3",
+      "voice_part": {
+        "from": 16.8
+      }
     },
     {
       "t": "narrate",
@@ -141,11 +169,18 @@
     {
       "t": "narrate",
       "text": "[stage:elicia bookshelf][shot:insert mirror_shard~]She crossed the room to the bookshelf and pulled down a cracked mirror shard she kept there as a paperweight — found near the sinkhole's edge during her first week of pre-production.",
-      "voice": "assets/audio/voice/vol5_ch2_priestess/023.mp3"
+      "voice": "assets/audio/voice/vol5_ch2_priestess/023.mp3",
+      "voice_part": {
+        "to": 11.37
+      }
     },
     {
       "t": "narrate",
-      "text": "Picked up because it had caught the light just so. Kept because it had refused, in two years of attempted disposal, to leave the apartment by any normal route."
+      "text": "Picked up because it had caught the light just so. Kept because it had refused, in two years of attempted disposal, to leave the apartment by any normal route.",
+      "voice": "assets/audio/voice/vol5_ch2_priestess/023.mp3",
+      "voice_part": {
+        "from": 11.37
+      }
     },
     {
       "t": "narrate",

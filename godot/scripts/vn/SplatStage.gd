@@ -56,6 +56,7 @@ var _clock := 0.0
 var _voice := AudioStreamPlayer.new()
 var _track: Dictionary = {}
 var _said := 0.0
+var _said_to := 0.0                           # a line may have only a part of its take: where it ends (0: all of it)
 var _speaker := ""
 var _reel: Array = []              # the shots still to come
 var _cues: Array = []              # what still happens in this one
@@ -85,8 +86,12 @@ func open(spec: Dictionary) -> bool:
 		camera = Camera3D.new()
 		add_child(camera)
 		var i := 0
+		var same := {}                           # "as_built": every picture of a place lies on that place itself, so whatever stands in it stays where it was put from one picture to the next
 		for n: String in spec["rooms"]["pictures"]:
-			_open_room(n, spec["rooms"], spec["rooms"]["pictures"][n], Vector3(300.0 + 120.0 * i, 0.0, 300.0))
+			var p_: String = String(spec["rooms"]["pictures"][n].get("place", spec["rooms"]["place"])) if bool(spec["rooms"].get("as_built", false)) else n
+			if not same.has(p_):
+				same[p_] = Vector3(300.0 + 120.0 * i, 0.0, 300.0)
+			_open_room(n, spec["rooms"], spec["rooms"]["pictures"][n], same[p_])
 			i += 1
 	elif String(spec["splat"]) == "":          # an empty grey room, for looking at the figures themselves
 		_place = _grey_room()
@@ -474,7 +479,7 @@ func _there(s: Dictionary) -> Dictionary:
 				c[h] = (c[h] as Dictionary).duplicate()
 				c[h]["at"] = [c[h]["at"][0] + by.x, c[h]["at"][1] + by.y, c[h]["at"][2] + by.z]
 				c[h]["world"] = true
-		for k: String in ["at", "to", "look"]:
+		for k: String in ["at", "to", "back", "look"]:
 			if c.has(k) and c[k] is Array and c[k].size() == 3 and not c.has("grip") and not c.has("hand"):
 				c[k] = [c[k][0] + by.x, c[k][1] + by.y, c[k][2] + by.z]
 	for k: String in ["focus", "source"]:
@@ -699,6 +704,7 @@ func _bring(id: String, c: Dictionary) -> void:
 	w["layer"] = 1 << (_who.size() + 1)          # its own layer, so the lamps can be dealt out person by person
 	for each: Node in holder.find_children("*", "GeometryInstance3D", true, false):
 		(each as GeometryInstance3D).layers = int(w["layer"])
+		(each as GeometryInstance3D).lod_bias = 100.0      # never the simplified face: it closes the lips with a stretched skin
 	for each: Node in holder.find_children("*", "OmniLight3D", true, false):
 		(each as OmniLight3D).light_cull_mask = int(w["layer"])
 		w["own"] = int(w.get("own", 0)) + 1
@@ -758,6 +764,10 @@ func _breathe(delta: float) -> void:
 func act(id: String, a: Dictionary) -> void:
 	var w: Dictionary = _who[id]
 	var b: RefCounted = w["body"]
+	if a.has("do"):
+		w.erase("back")
+	if a.has("back"):                       # {"back": [x, y, z]}: into a chair that stands behind them, or out of it: the hips go there while `rise` lasts and the feet stay
+		w["back"] = {"from": (w["node"] as Node3D).position, "to": _v(a["back"]), "t": 0.0, "over": maxf(float(a.get("rise", 1.5)), 0.2)}
 	if a.has("at") and float(a.get("at_s", 0.0)) > 0.05 and not bool(a.get("now", false)) and _v(a["at"]).distance_to(w["at"]) < 0.1:
 		a = a.duplicate()                       # in the middle of a shot, where they are already: they move there, nobody is put there
 		a.erase("at")
@@ -818,10 +828,11 @@ func act(id: String, a: Dictionary) -> void:
 			print("[stage] %s put in place in %.1f ms" % [id, (Time.get_ticks_usec() - t0) / 1000.0])
 
 
-func say(line: String) -> void:
+func say(line: String, part := {}) -> void:
 	var src := VOICE + line + ("" if line.get_extension() == "ogg" else ".mp3")
 	_track = LipSync.track(src)
-	_said = 0.0
+	_said = float(part.get("from", 0.0))
+	_said_to = float(part.get("to", 0.0))
 	_ear = Callable()
 	_voice.stream = load("res://" + src)
 	if _voice.stream == null:                  # that line was never recorded
@@ -829,7 +840,7 @@ func say(line: String) -> void:
 		return
 	if not _track.has("len"):
 		_track = {"len": _voice.stream.get_length()}
-	_voice.play()
+	_voice.play(_said)
 	_speaker = String(_track.get("who", "")).to_lower().split(" ")[0]
 
 
@@ -1183,6 +1194,8 @@ func _process(real: float) -> void:
 	var delta := minf(real, most_step)
 	_clock += delta
 	_said = float(_ear.call()) if _ear.is_valid() else _said + real
+	if _said_to > 0.0 and _said >= _said_to and not _ear.is_valid() and _voice.playing:
+		_voice.stop()
 	_arrive()
 	_people(delta)
 	for p: Node3D in _props.values():
@@ -1252,6 +1265,14 @@ func _people(delta: float) -> void:
 		var w: Dictionary = _who[id]
 		var node: Node3D = w["node"]
 		var b: RefCounted = w["body"]
+		if w.has("back"):
+			var g: Dictionary = w["back"]
+			g["t"] = minf(float(g["t"]) + delta / float(g["over"]), 1.0)
+			var k := float(g["t"])
+			w["at"] = (g["from"] as Vector3).lerp(g["to"], k * k * k * (10.0 - 15.0 * k + 6.0 * k * k))
+			node.position = w["at"]
+			if k >= 1.0:
+				w.erase("back")
 		if w["to"] != null:
 			var way: Vector3 = (w["to"] as Vector3) - node.position
 			way.y = 0.0
@@ -1479,7 +1500,7 @@ func _hands(id: String) -> void:
 				at -= b.call("reach_of", h, order["fingers"], order["palm"], Fingers.point(String(o["puts"][0]), h, _v(o["puts"][1]))) as Vector3
 				order["through"] = true
 			if o.has("writes"):                              # the point of the pen is what goes where it was told, and the wrist follows
-				at -= b.call("reach_of", h, order["fingers"], order["palm"], (Fingers.point("iron", h, Vector3(0, -0.139, 0)) if String(o["writes"]) == "iron" else Fingers.point("pen", h, Vector3(0, -0.0675, 0)))) as Vector3
+				at -= b.call("reach_of", h, order["fingers"], order["palm"], (Fingers.point("iron", h, Vector3(0, -0.139, 0)) if str(o["writes"]) == "iron" else Fingers.point("pen", h, Vector3(0, -0.0675, 0)))) as Vector3
 				order["through"] = true
 			order["at"] = at
 			for k: String in ["pose", "through"]:

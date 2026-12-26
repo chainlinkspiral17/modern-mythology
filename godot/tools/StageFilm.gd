@@ -33,11 +33,12 @@ func _ready() -> void:
 			if shots.is_empty() and not nodes[i].has("text"):
 				continue
 			var say := String(nodes[i].get("voice", "")).trim_prefix("assets/audio/voice/").trim_suffix(".mp3")
-			reels.append([str(i), shots, minf(String(nodes[i].get("text", "")).length() / 15.5 + 0.6, float(args.get("cap", 99.0))), say])
+			var part: Dictionary = nodes[i].get("voice_part", {})
+			reels.append([str(i), shots, minf(String(nodes[i].get("text", "")).length() / 15.5 + 0.6, float(args.get("cap", 99.0))), say, part])
 	else:
 		spec = JSON.parse_string(FileAccess.get_file_as_string("res://" + String(args["film"])))
 		for i in (spec["shots"] as Array).size():
-			reels.append([str(i), [spec["shots"][i]], float(spec["shots"][i]["t"]), ""])
+			reels.append([str(i), [spec["shots"][i]], float(spec["shots"][i]["t"]), "", {}])
 	if args.has("brush"):
 		spec["brush"] = args["brush"] == "1"
 	var view := StageView.new()
@@ -79,11 +80,13 @@ func _ready() -> void:
 			if not (r[1] as Array).is_empty():
 				st.call("run", r[1])
 			if r[3] != "":
-				st.call("say", r[3])
+				st.call("say", r[3], r[4])
 			var t := 0.0
 			var said := "res://assets/audio/voice/" + String(r[3]) + ("" if String(r[3]).get_extension() == "ogg" else ".mp3")
 			if r[3] != "" and ResourceLoader.exists(said):      # as long as the voice, and a breath
-				r[2] = maxf((load(said) as AudioStream).get_length() + 0.7, float(args.get("least", 2.1)))      # a one-word line still gets its picture and its pause
+				var part: Dictionary = r[4]          # a line may have only a part of its take
+				var end := float(part.get("to", (load(said) as AudioStream).get_length()))
+				r[2] = maxf(end - float(part.get("from", 0.0)) + 0.7, float(args.get("least", 2.1)))      # a one-word line still gets its picture and its pause
 			if r[0] == (reels.back()[0] if only.is_empty() else only[only.size() - 1]):      # the last picture may stay a while
 				r[2] += float(args.get("tail", 0.0))
 			while t < float(r[2]):

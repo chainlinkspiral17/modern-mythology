@@ -33,6 +33,10 @@ const FACES := {
 	"angry":     {"angry": 0.62, "brow_down": 0.35, "squint": 0.20},
 	"surprised": {"surprised": 0.55, "wide": 0.35, "brow_l": 0.25, "brow_r": 0.30},
 	"nervous":   {"brow_in": 0.55, "sad": 0.18, "wide": 0.20},
+	# for people in a scene (chapters 2 and 3)
+	"wry":       {"smirk": 0.55, "smile": 0.12, "squint": 0.10, "brow_l": 0.12},
+	"served":    {"smile": 0.60, "brow_l": 0.10, "brow_r": 0.10, "wide": 0.06},      # the smile that comes with the menu: the eyes stay out of it
+	"firm":      {"angry": 0.30, "brow_down": 0.22, "squint": 0.12},
 }
 const LIPS_IN := ["smile", "smirk", "sad", "angry", "surprised"]     # these also shape the mouth
 ## mood → how big the moves are, how often the eyes leave, how low the head sits (degrees)

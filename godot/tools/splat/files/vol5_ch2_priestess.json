@@ -1,0 +1,62 @@
+{
+ "title": "Chapter 2, The High Priestess",
+ "files": {
+  "assets/3d/characters/heroes/elicia_live.glb": {
+   "size": 13502352,
+   "md5": "11e2f6c741af314d4d855e2ec96155e5",
+   "parts": 2
+  },
+  "assets/3d/splats/v5_bungalow.boxes.room.bin": {
+   "size": 1881991,
+   "md5": "3609c97a4f5963298633eb7c05eb4285"
+  },
+  "assets/3d/splats/v5_bungalow.chair.room.bin": {
+   "size": 1481432,
+   "md5": "a63669391ef57e48713c838f4e5f3e13"
+  },
+  "assets/3d/splats/v5_bungalow.doorway.room.bin": {
+   "size": 1674638,
+   "md5": "53a369a099cf56da1593125c32b9903c"
+  },
+  "assets/3d/splats/v5_bungalow.high.room.bin": {
+   "size": 2011991,
+   "md5": "b66f2b76c2dc039e9778361a6af01703"
+  },
+  "assets/3d/splats/v5_bungalow.studio.room.bin": {
+   "size": 1998233,
+   "md5": "5f4595d828fd78a89eb4f9a41ed4ac09"
+  },
+  "assets/3d/splats/v5_bungalow.wide.room.bin": {
+   "size": 1834919,
+   "md5": "5b73729ae0b9b24b58d66eafadcd3f32"
+  },
+  "assets/3d/splats/v5_bungalow.window.room.bin": {
+   "size": 1924819,
+   "md5": "e3c257bd158613471168939a505f163a"
+  },
+  "assets/3d/splats/vol5_ch2.anya_cut.webp": {
+   "size": 121984,
+   "md5": "4a9c942b8f3ae1d64ffd788a0cd9b53a"
+  },
+  "assets/3d/splats/vol5_ch2.peel.webp": {
+   "size": 17248,
+   "md5": "e1e11e0794da2bd8709d7f54301abbf9"
+  },
+  "assets/3d/splats/vol5_ch2.tarot_box.webp": {
+   "size": 73834,
+   "md5": "e9829f4efa9a19ae157cf8d85c9fb5ad"
+  },
+  "assets/3d/splats/vol5_ch2.tarot_moon.webp": {
+   "size": 91688,
+   "md5": "1f1de446eeb34327c0a7275265b471a5"
+  },
+  "assets/3d/splats/vol5_ch2.teacup.webp": {
+   "size": 147828,
+   "md5": "b7c11c55f86f185666a20087600683fd"
+  },
+  "assets/audio/sfx/vn/vn_phone_buzz.wav": {
+   "size": 97064,
+   "md5": "dbb5dbfe4fe404bc894ddd11a9c69911"
+  }
+ }
+}
