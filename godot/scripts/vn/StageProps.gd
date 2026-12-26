@@ -105,6 +105,12 @@ static func _carla(answer: int) -> SubViewport:
 	v.size = Vector2i(528, 1104)
 	v.disable_3d = true
 	v.render_target_update_mode = SubViewport.UPDATE_ONCE
+	v.ready.connect(func() -> void:            # drawn once, and once more: in the first picture the later keys can still be missing
+		for i in 3:
+			if is_instance_valid(v) and v.is_inside_tree():
+				await v.get_tree().process_frame
+		if is_instance_valid(v):
+			v.render_target_update_mode = SubViewport.UPDATE_ONCE)
 	var put := func(at: Rect2, tone: Color, round_: int) -> void:
 		var p := Panel.new()
 		var b := StyleBoxFlat.new()
@@ -134,16 +140,17 @@ static func _carla(answer: int) -> SubViewport:
 	put.call(Rect2(0, 0, 528, 1104), Color(0.90, 0.91, 0.93), 0)
 	put.call(Rect2(0, 0, 528, 112), Color(0.80, 0.82, 0.85), 0)
 	word.call("Unknown number", Rect2(30, 34, 468, 64), 34, dark, 1)
-	var y := 128.0
+	var y: float = [128.0, 26.0, 78.0][answer]          # each time where his thumb leaves the words free
 	for m: Array in [["Chief — this is Carla Reyes at the Statesman. I know it's early. I've been working on something I think you need to know about before it goes to print.", 236.0], ["It involves NexCorp and a series of property acquisitions in your town going back to January. I have documentation. I'd like to talk to you before we publish. This is a courtesy call, not a request for comment.", 336.0], ["Please call me back.", 70.0]]:
-		if answer > 0 and (m[0] as String).begins_with("Chief"):      # by the time he answers, her first words have gone up out of sight
+		if answer == 1 and (m[0] as String).begins_with("Chief"):      # by the time he answers, her first words have gone up out of sight
 			continue
 		put.call(Rect2(22, y, 440, m[1]), Color(0.99, 0.99, 1.0), 26)
 		word.call(m[0], Rect2(42, y + 6, 404, float(m[1]) - 12), 26, dark, 0)
 		y += float(m[1]) + 14.0
-	if answer == 2:
+	if answer > 0:
 		put.call(Rect2(0, 0, 528, 112), Color(0.80, 0.82, 0.85), 0)
 		word.call("Unknown number", Rect2(30, 34, 468, 64), 34, dark, 1)
+	if answer == 2:
 		put.call(Rect2(96, y + 6, 410, 104), Color(0.60, 0.76, 0.98), 26)
 		word.call("Understood. Give me the week.", Rect2(116, y + 12, 372, 92), 30, dark, 0)
 	var low := y + 40.0 if answer == 1 else 984.0          # with the keys up, what he types stands right over them
@@ -154,7 +161,7 @@ static func _carla(answer: int) -> SubViewport:
 		for r: int in 4:
 			for c: int in [10, 9, 9, 3][r]:
 				var wide: float = [46.0, 46.0, 46.0, 160.0][r]
-				put.call(Rect2(14.0 + (0.0 if r % 3 == 0 else 24.0) + c * (wide + 5.0), low + 122.0 + r * 74.0, wide, 62), Color(0.97, 0.97, 0.98), 9)
+				put.call(Rect2(14.0 + (0.0 if r % 3 == 0 else 24.0) + c * (wide + 5.0), low + 122.0 + r * 104.0, wide, 90), Color(0.97, 0.97, 0.98), 9)
 	return v
 
 
