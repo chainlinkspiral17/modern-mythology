@@ -74,9 +74,20 @@ def hangs(S, N, near):
     return (h > 0) & (np.arange(H)[:, None] <= hem + 2)
 
 
+def flat(cam, a):
+    """a tablecloth that only the painter put there ("as": its name): the place gets it for this angle, so that it goes on under what stands on it"""
+    out = []
+    for l in a['line']:
+        l = np.array(l, float); ring = np.array(cam[:3]) + rays(cam, l[:, 0], l[:, 1]) * far_along(cam, a['at'], OPEN, rays(cam, l[:, 0], l[:, 1]))[:, None]; mid = ring.mean(0)
+        for p, q in zip(ring, np.roll(ring, -1, 0)): out.append([mid, p, q] if np.cross(p - mid, q - mid) @ (np.array(cam[:3]) - mid) > 0 else [mid, q, p])
+    return np.array(out)
+
+
 def three(R, k, cam, add, T, I, names, pic):
     """the first, second and third surface of angle k"""
-    b = R['behind']; no = '|'.join(p for p in (b.get('skip'), b.get('without', {}).get(str(k))) if p); keep = np.array([not re.search(no, n) for n in names]) if no else np.ones(len(names), bool); ok = keep[I]; ts = seen(cam, T[ok], I[ok]); N, G = nearest(ts); stood = np.zeros((H, W), bool)
+    for a in add:
+        if a.get('as'): t = flat(cam, a); T, I = np.concatenate([T, t]), np.concatenate([I, np.full(len(t), names.index(a['as']))])
+    laid = [l for a in add if a.get('as') for l in a['line']]; add = [a for a in add if not a.get('as')]; b = R['behind']; no = '|'.join(p for p in (b.get('skip'), b.get('without', {}).get(str(k))) if p); keep = np.array([not re.search(no, n) for n in names]) if no else np.ones(len(names), bool); ok = keep[I]; ts = seen(cam, T[ok], I[ok]); N, G = nearest(ts); stood = np.zeros((H, W), bool)
     for a in add:                                            # what the painter put there and the place doesn't have
         m = cv2.dilate((outline(a['line']) > .4).astype(np.uint8), ball(a.get('grow', 1))) > 0; t = far_along(cam, a['at'], OPEN, rays(cam, xx, yy)); m &= (t > .05) & (1 / np.maximum(t, .05) > N); N = np.where(m, 1 / np.maximum(t, .05), N).astype(np.float32); stood |= m
     # a painted tablecloth hangs a hand wider than the place's: what is painted as cloth goes with its table, and where the place's stands out past it, it doesn't
@@ -87,11 +98,11 @@ def three(R, k, cam, add, T, I, names, pic):
         s = cv2.GaussianBlur(pic, (0, 0), 1.5); l = s @ LOOK; like = ((l > 26) & (s[..., 1] > .5 * s[..., 0]) & (s[..., 2] > .26 * s[..., 0])) | (l > 120); solid = np.array([bool(re.search(b.get('solid', '^$'), n)) for n in names]); block = np.where(G >= 0, solid[np.maximum(G, 0)], False); hung = np.any(list(M.values()), 0)
         far = {t: cv2.distanceTransform((~m).astype(np.uint8), cv2.DIST_L2, 5) for t, m in few.items()}; least = np.min(list(far.values()), 0)
         drawn = {}                                           # whose edge somebody traced: nothing is guessed there
-        for l in next((P.get('cloths', []) for P in R['pictures'].values() if P['from'] == k), []): q = outline([l]) > .5; t = max(few, key=lambda t: (few[t] & q).sum()); drawn[t] = q; M.setdefault(t, few[t])
+        for l in next((P.get('cloths', []) for P in R['pictures'].values() if P['from'] == k), []) + laid: q = outline([l]) > .5; t = max(few, key=lambda t: (few[t] & q).sum()); drawn[t] = q; M.setdefault(t, few[t])
         for t in sorted(M, key=lambda t: np.median(N[M[t]])):
             if t in drawn:
-                q, m = drawn[t], M[t]; hull[t] = q; ys, xs = np.where(m & q & ~stood); seed = np.ones((H, W), np.uint8); seed[ys, xs] = 0; lab = cv2.distanceTransformWithLabels(seed, cv2.DIST_L2, 5, labelType=cv2.DIST_LABEL_PIXEL)[1]; tn = np.zeros(lab.max() + 1, np.float32); tg = np.zeros(lab.max() + 1, np.int32); tn[lab[ys, xs]] = N[ys, xs]; tg[lab[ys, xs]] = G[ys, xs]
-                e = q & ~m & ~stood & ~(block & (N > tn[lab] * .97)) & (tn[lab] > N); N = np.where(e, tn[lab], N).astype(np.float32); G = np.where(e, tg[lab], G); wider |= e; less |= m & ~q & ~stood; under.append((q, tn[lab], tg[lab], np.array([i for i, h in enumerate(hang) if h and h[1] == t]))); continue
+                q, m = drawn[t], M[t]; hull[t] = q; ys, xs = np.where(m & q & ~stood); seed = np.ones((H, W), np.uint8); seed[ys, xs] = 0; lab = cv2.distanceTransformWithLabels(seed, cv2.DIST_L2, 5, labelType=cv2.DIST_LABEL_PIXEL)[1]; tn = np.zeros(lab.max() + 1, np.float32); tg = np.zeros(lab.max() + 1, np.int32); tn[lab[ys, xs]] = N[ys, xs]; tg[lab[ys, xs]] = G[ys, xs]; tn = tn[lab]; high = far_along(cam, {'y': T[np.isin(I, [i for i, h in enumerate(hang) if h and h[1] == t])][..., 1].max()}, OPEN, rays(cam, xx, yy)); high = 1 / np.maximum(high, .05); ty, tx = np.zeros((2, lab.max() + 1), np.float32); ty[lab[ys, xs]], tx[lab[ys, xs]] = ys, xs; tn = np.where((high < tn) & (high > tn * .75) & (np.median(N[ys, xs]) > .45) & (ty[lab] - yy > .6 * abs(tx[lab] - xx)), high, tn).astype(np.float32)      # past its far edge a near table's painted cloth lies as flat as the table
+                e = q & ~m & ~stood & ~(block & (N > tn * .97)) & (tn > N); N = np.where(e, tn, N).astype(np.float32); G = np.where(e, tg[lab], G); wider |= e; less |= m & ~q & ~stood; under.append((q, tn, tg[lab], np.array([i for i, h in enumerate(hang) if h and h[1] == t]))); continue
             # what only brushes the table is something else that shines
             m = M[t]; mid = np.median(N[m]); c = (like & (far[t] < 30 + 75 * min(mid / .45, 1)) & ~(hung & ~m) & ~(block & (N > mid * .95)) & ~halo).astype(np.uint8); c = cv2.morphologyEx(c, cv2.MORPH_CLOSE, ball(9)); c[halo] = 0; L = cv2.connectedComponents(c)[1]; on, many = np.unique(L[m & (L > 0)], return_counts=True); size = np.bincount(L.ravel()); S = np.isin(L, on[(many > 4000) | (many > .35 * size[on])]) if len(on) else np.zeros((H, W), bool); whole = cv2.morphologyEx((S | (halo & m & like) | (stood & m)).astype(np.uint8), cv2.MORPH_CLOSE, ball(16)) > 0; ys, xs = np.where(m & whole)
             if len(ys) < 500: continue
@@ -123,6 +134,15 @@ def soft_fill(img, known):
     k = known.astype(np.float32); acc = np.zeros_like(img); have = np.zeros_like(k)
     for s in (5, 11, 23, 47, 95, 191, 383, 767): e = cv2.blur(k, (s, s)); g = np.clip(e * 6, 0, 1) * (1 - have); acc += cv2.blur(img * k[..., None], (s, s)) / np.maximum(e, 1e-5)[..., None] * g[..., None]; have += g
     return acc / np.maximum(have, 1e-4)[..., None]
+
+
+def flows(src, K, U, start):
+    """the light and shade of a cloth go on across what is covered, with no edge where the cover began: a skin stretched between all that is known round it"""
+    y, x = np.where(U); s = (slice(max(y.min() - 40, 0), y.max() + 41), slice(max(x.min() - 40, 0), x.max() + 41)); k = K[s]; r = (cv2.dilate(U[s].astype(np.uint8), ball(6)) > 0) & ~k; a = src[s].astype(np.float32); v = start[s].astype(np.float32); cross = np.float32([[0, 1, 0], [1, 0, 1], [0, 1, 0]])
+    for f in (16, 8, 4, 2, 1):
+        size = max(k.shape[1] // f, 2), max(k.shape[0] // f, 2); w = cv2.resize(k.astype(np.float32), size, interpolation=cv2.INTER_AREA); c = cv2.resize(a * k[..., None], size, interpolation=cv2.INTER_AREA) / np.maximum(w, 1e-3)[..., None]; on = w > .35; free = (cv2.resize(r.astype(np.float32), size, interpolation=cv2.INTER_AREA) > .05) & ~on; v = np.where(on[..., None], c, cv2.resize(v, size, interpolation=cv2.INTER_AREA if v.shape[0] > size[1] else cv2.INTER_LINEAR)).astype(np.float32); g = (on | free).astype(np.float32); n = cv2.filter2D(g, -1, cross, borderType=cv2.BORDER_CONSTANT); go = free & (n > 0)
+        for _ in range(260 if f > 2 else 90): v[go] = (cv2.filter2D(v * g[..., None], -1, cross, borderType=cv2.BORDER_CONSTANT) / np.maximum(n, 1e-3)[..., None])[go]
+    out = start.astype(np.float32).copy(); out[s][U[s]] = v[U[s]]; return out
 
 
 def small(img, known, f):
@@ -179,12 +199,16 @@ class Room:
         tone = s.tones(k0); mine = (s.safe[k0] > 0) & ~v['stood'] & s.fits(pic, G); need = cv2.morphologyEx(edges(n1, reach).astype(np.uint8), cv2.MORPH_CLOSE, ball(5)) > 0; sky = need & (n2 <= .021) & (n1 > .03) & ~v['ground']; n2 = np.where(sky, 1 / 50, n2).astype(np.float32); hole = need & (n2 > 0)
         top = np.array([bool(re.match(cloth, n)) if cloth else False for n in s.names]); ys, xs, col, ok, who = s.look(k0, tone, n2, GB, hole); ok &= ~sky[ys, xs] & ~(top[np.maximum(GB[ys, xs], 0)] & (GB[ys, xs] >= 0)); out = pic.copy(); got = np.zeros((H, W), bool); got[ys, xs] = ok; out[ys[ok], xs[ok]] = col[ok]; miss = hole & ~got; far = sky & miss; K = (n1 < .021) & (s.safe[k0] > 0)
         if far.any() and K.sum() > 4000: f = fill(pic.astype(np.uint8), far, never=~K, ways=[60, -60, 90, -90, 130, -130, 180, -180, 240, -240, 320, -320]); out[far] = f[far]
+        if far.any():                                        # behind a lamp in the window the water keeps the lamp's shine round it
+            c = cv2.connectedComponents((far & (cv2.dilate(v['stood'].astype(np.uint8), ball(3)) > 0)).astype(np.uint8))[1]; few = np.isin(c, [i for i, n in enumerate(np.bincount(c.ravel())) if i and 300 < n < 9000])
+            if few.any(): out[few] = flows(pic, (n1 < .021) & ~(cv2.dilate(v['stood'].astype(np.uint8), ball(2)) > 0), few, out)[few]
         miss &= ~far; ids, c = np.unique(GB[miss], return_counts=True); mean = {}; dark = np.array([26., 14, 10])
         for g in ids[np.argsort(-c)]:                        # what no painting sees: the thing's own paint goes on
             U = miss & (GB == g); near = cv2.erode(((GB == g) & got).astype(np.uint8), ball(2)) > 0; K = (cv2.erode(((G == g) & mine).astype(np.uint8), ball(1)) > 0) | near; src = np.where(near[..., None], out, pic).astype(np.float32); kin = s.kin[g]
             if K.sum() < 400: out[U] = mean.get(kin, dark); continue
             mean.setdefault(kin, src[K].mean(0)); q = cv2.resize(soft_fill(*small(src, K, 2)), (W, H))
-            if U.sum() <= 6000 or top[g]: out[U] = q[U]
+            if top[g]: out[U] = flows(pic, (G == g) & ~(cv2.dilate(v['stood'].astype(np.uint8), ball(2)) > 0), U, q)[U]
+            elif U.sum() <= 6000: out[U] = q[U]
             else: f = fill(src.clip(0, 255).astype(np.uint8), U, never=~K, ways=[60, -60, 100, -100, 150, -150, [0, 60], [0, -60], 210, -210, 280, -280, [0, 120], [0, -120], 400, -400]).astype(np.float32); a = np.clip((cv2.distanceTransform((~K).astype(np.uint8), cv2.DIST_L2, 3) - 240) / 160, 0, 1)[..., None]; out[U] = (f * (1 - a) + q * a)[U]
         lab = np.full((H, W), -2.); lab[ys, xs] = np.where(ok, who, -1); j = np.zeros((H, W), bool); j[1:] |= lab[1:] != lab[:-1]; j[:, 1:] |= lab[:, 1:] != lab[:, :-1]; w = cv2.GaussianBlur(cv2.dilate((j & hole).astype(np.uint8), ball(2)).astype(np.float32), (0, 0), 1.5)[..., None]; out = np.where(hole[..., None], out * (1 - w) + cv2.GaussianBlur(out, (0, 0), 2.5) * w, pic); out = crisp(out, np.where(hole, n2, n1), hole); beside = (cv2.dilate(n1, ball(4)) > n1 * 1.02 + .004) & ~hole | (cv2.dilate(n1, ball(2)) > n1 * 1.02 + .004); out[beside] = crisp(pic, n1, np.ones((H, W), bool), 3)[beside]      # and what lies beside a near thing has none of its soft rim
         h3 = need & (n3 > .021) & (v['B'] > .021); ys, xs, col, ok, _ = s.look(k0, tone, n3, GC, h3); third = out.copy(); g3 = np.zeros((H, W), bool); g3[ys, xs] = ok; third[ys[ok], xs[ok]] = col[ok]; m3 = h3 & ~g3      # the floor behind a table behind its flowers
@@ -225,7 +249,7 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--place', required=True); ap.add_argument('--painted', required=True); ap.add_argument('--out', required=True); ap.add_argument('--only'); ap.add_argument('--jobs', type=int, default=2); a = ap.parse_args()
     R = json.load(open('%s/rooms/%s.json' % (HERE, a.place))); plan = json.load(open('%s/plans/%s.json' % (HERE, R.get('plan', a.place))))['angles']; find = lambda k: next((p for p in ('%s/v%03d.back.png' % (a.painted, k), '%s/back/v%03d.png' % (a.painted, k)) if os.path.exists(p)), None)
     use = {n: P for n, P in R['pictures'].items() if not a.only or n in a.only.split(',')}; cams = {k: list(p['at']) + [0] * (7 - len(p['at'])) for k, p in enumerate(plan) if find(k)}; cams.update({P['from']: P['cam'] for P in R['pictures'].values()}); add = {P['from']: P.get('add', []) for P in R['pictures'].values()}; pics = {k: np.ascontiguousarray(read(find(k)))[..., :3].astype(np.float32) for k in cams}
-    T, I, names = soup(os.path.join(HERE, '../..', R['behind']['glb'])); _CTX['a'] = (R, cams, add, T, I, names, pics); os.makedirs(a.out, exist_ok=True); ctx = mp.get_context('fork')
+    T, I, names = soup(os.path.join(HERE, '../..', R['behind']['glb'])); names += [a['as'] for l in add.values() for a in l if a.get('as')]; _CTX['a'] = (R, cams, add, T, I, names, pics); os.makedirs(a.out, exist_ok=True); ctx = mp.get_context('fork')
     with ctx.Pool(a.jobs) as p: views = dict(p.imap_unordered(first, list(cams)))
     _CTX['room'] = Room(views, pics, names); _CTX['cloth'] = R['behind'].get('top', '')
     with ctx.Pool(a.jobs) as p: list(p.imap_unordered(second, [(n, P['from'], a.out) for n, P in use.items()]))
