@@ -61,6 +61,7 @@ var air := {}:
 			for m: ShaderMaterial in [mat, _sky.material_override if _sky != null else null]:
 				if m != null:
 					m.set_shader_parameter(k, x)
+var thing: Node3D                         # what was lifted out of this shot, so that it can move
 var _sign: MeshInstance3D
 var _sky: MeshInstance3D
 
@@ -132,7 +133,24 @@ static func unpack(place: String, shot := "all") -> Dictionary:
 	a[Mesh.ARRAY_TEX_UV] = (h["uv"] as PackedByteArray).to_vector2_array()
 	a[Mesh.ARRAY_INDEX] = (h["index"] as PackedByteArray).to_int32_array()
 	h["shape"] = a
-	for part: String in ["sky", "light"]:
+	if h.has("thing_at"):                      # something that can leave its painting (tools/splat/lift.py)
+		var t := []
+		t.resize(Mesh.ARRAY_MAX)
+		t[Mesh.ARRAY_VERTEX] = (h["thing_at"] as PackedByteArray).to_vector3_array()
+		t[Mesh.ARRAY_CUSTOM0] = (h["thing_paint"] as PackedByteArray).to_float32_array()
+		t[Mesh.ARRAY_CUSTOM1] = (h["thing_was"] as PackedByteArray).to_float32_array()
+		t[Mesh.ARRAY_TEX_UV] = (h["thing_uv"] as PackedByteArray).to_vector2_array()
+		t[Mesh.ARRAY_INDEX] = (h["thing_index"] as PackedByteArray).to_int32_array()
+		h["thing_shape"] = t
+		if h.has("under_picture"):
+			var u := []
+			u.resize(Mesh.ARRAY_MAX)
+			u[Mesh.ARRAY_VERTEX] = (h["under_at"] as PackedByteArray).to_vector3_array()
+			u[Mesh.ARRAY_CUSTOM0] = (h["under_paint"] as PackedByteArray).to_float32_array()
+			u[Mesh.ARRAY_TEX_UV] = (h["under_uv"] as PackedByteArray).to_vector2_array()
+			u[Mesh.ARRAY_INDEX] = (h["under_index"] as PackedByteArray).to_int32_array()
+			h["under_shape"] = u
+	for part: String in ["sky", "light", "under_picture"]:
 		if h.has(part):
 			h[part] = _picture(h[part])
 	return h
@@ -174,6 +192,39 @@ func load_place(place: String, shot := "all", h := {}) -> bool:
 	mi.mesh = mesh
 	mi.material_override = mat
 	add_child(mi)
+	if h.has("thing_shape"):
+		var tm := ArrayMesh.new()
+		tm.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, h["thing_shape"], [], {}, (Mesh.ARRAY_CUSTOM_RGBA_FLOAT << Mesh.ARRAY_FORMAT_CUSTOM0_SHIFT) | (Mesh.ARRAY_CUSTOM_RGB_FLOAT << Mesh.ARRAY_FORMAT_CUSTOM1_SHIFT))
+		var look := mat.duplicate() as ShaderMaterial      # it wears the paint of the place it was painted at, wherever it is now
+		look.shader = Shader.new()
+		look.shader.code = PAINT.code.replace("at = VERTEX;", "at = CUSTOM1.xyz;")
+		var stands := Vector3(h["thing"]["stands"][0], h["thing"]["stands"][1], h["thing"]["stands"][2])
+		thing = Node3D.new()
+		thing.name = String(h["thing"]["name"])
+		thing.position = stands
+		thing.set_meta("stands", stands)
+		var body := MeshInstance3D.new()
+		body.mesh = tm
+		body.material_override = look
+		body.position = -stands
+		thing.add_child(body)
+		add_child(thing)
+		if h.has("under_shape"):               # the ground it stood on
+			var um := ArrayMesh.new()
+			um.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, h["under_shape"], [], {}, Mesh.ARRAY_CUSTOM_RGBA_FLOAT << Mesh.ARRAY_FORMAT_CUSTOM0_SHIFT)
+			var worn := mat.duplicate() as ShaderMaterial
+			worn.shader = Shader.new()
+			worn.shader.code = PAINT.code.replace("vec3 seen(int k, vec3 p, float soft) {", "uniform sampler2D clean : filter_linear_mipmap_anisotropic, repeat_disable;\nuniform vec4 part;\nvec4 bare_ground(int k, vec3 p, float soft) {\n	vec3 d = p - eye[k];\n	float z = max(-dot(d, back[k]), 0.01);\n	return texture(clean, (vec2(dot(d, across[k]) / z * 0.5 + 0.5, 0.5 - dot(d, above[k]) / z * 0.5) - part.xy) / part.zw, soft - sharp);\n}\n\nvec3 seen(int k, vec3 p, float soft) {\n	return bare_ground(k, p, soft).rgb;").replace("	ALBEDO = c;", "	ALBEDO = c;\n	ALPHA = bare_ground(which.x, at, 0.0).a;")
+			var clean: Image = h["under_picture"]
+			clean.generate_mipmaps()
+			worn.set_shader_parameter("clean", ImageTexture.create_from_image(clean))
+			var part: Array = h["under"]["part"]
+			worn.set_shader_parameter("part", Vector4(part[0], part[1], part[2], part[3]))
+			worn.render_priority = -10
+			var under := MeshInstance3D.new()
+			under.mesh = um
+			under.material_override = worn
+			add_child(under)
 	if h.has("sky"):
 		_sky = _dome(h["sky"])
 		add_child(_sky)
@@ -182,6 +233,16 @@ func load_place(place: String, shot := "all", h := {}) -> bool:
 		add_child(_sign)
 	neon = neon
 	return true
+
+
+## put away again, all but the paintings
+func empty() -> void:
+	for c: Node in get_children():
+		c.queue_free()
+	_sky = null
+	_sign = null
+	thing = null
+	mat = null
 
 
 func _process(_d: float) -> void:

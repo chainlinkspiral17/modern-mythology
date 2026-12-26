@@ -34,9 +34,11 @@ varying vec3 share;
 varying vec3 gain;
 varying vec3 fill;
 varying float wet;                       // 0 dry, 1 wet ground, 2 the river
+varying flat vec3 lens;                  // where we look from, in the set's own measure: a set may stand anywhere in the world
 
 void vertex() {
 	at = VERTEX;
+	lens = (inverse(MODEL_MATRIX) * INV_VIEW_MATRIX * vec4(0.0, 0.0, 0.0, 1.0)).xyz;
 	// which paintings, in one number; how much lighter each has to be here; and as UV the corner, how wet, and a plain colour
 	int w = int(CUSTOM0.x + 0.5);
 	which = ivec3(w % 256, (w / 256) % 256, w / 65536);
@@ -63,7 +65,7 @@ float rise(vec2 p) {                      // small water: a few long waves cross
 void fragment() {
 	vec3 p = at;
 	vec3 c;
-	vec3 from = INV_VIEW_MATRIX[3].xyz;
+	vec3 from = lens;
 	float far = length(at - from);
 	float soft = clamp(1.0 - far / max(near_soft, 0.01), 0.0, 1.0) * 4.5;
 	float glint = 0.0;
