@@ -17,11 +17,13 @@ it did before (StageView.gd plan looks first).
 
 ONE LIST PER CHAPTER, tools/splat/files/SCENE.json: "title", and "files" with
 each file's place under godot/, its size and its md5. On the Drive they lie at
-chapter-files/SCENE/ under those same names.
+chapter-files/SCENE/ under those same names. What Claude puts there may not be
+bigger than about 7 MB, so a bigger file lies there in pieces ("parts": 3 is
+NAME.part1 to NAME.part3) and is joined here; only the whole one is kept.
 """
 import argparse, hashlib, json, shutil, subprocess, sys
 from pathlib import Path
-HERE = Path(__file__).resolve().parent; GODOT = HERE.parent.parent; LISTS = HERE / "files"
+HERE = Path(__file__).resolve().parent; GODOT = HERE.parent.parent; LISTS = HERE / "files"; PIECE = 6900000
 sys.path[:0] = [str(HERE.parent)]
 
 
@@ -38,20 +40,44 @@ def md5(p):
 def right(p, want): return p.is_file() and p.stat().st_size == want["size"] and md5(p) == want["md5"]
 
 
-def fetch(scene, names, box, folder):
+def pieces(n, w): return ["%s.part%d" % (n, i + 1) for i in range(w["parts"])] if w.get("parts") else [n]
+
+
+def join(box, names, want):
+    for n in names:
+        q = [box / p for p in pieces(n, want[n])]
+        if len(q) < 2 or not all(p.is_file() for p in q): continue
+        with open(box / n, "wb") as f:
+            for p in q: f.write(p.read_bytes())
+        for p in q: p.unlink()
+
+
+def fetch(scene, names, box, folder, want):
     """copies the named files into box; "" or what went wrong"""
     if folder:
-        for n in names:
+        for n in [p for n in names for p in [n] + pieces(n, want[n])]:
             if (Path(folder) / n).is_file(): (box / n).parent.mkdir(parents=True, exist_ok=True); shutil.copyfile(Path(folder) / n, box / n)
-        return ""
+        join(box, names, want); return ""
     import meshy_pipeline as mp
-    rc = mp._rclone()
-    if not rc or not mp.drive_configured(): return "this machine has no Drive connection (bash godot/tools/drive_setup.sh makes one)"
-    (box / "names.txt").write_text("\n".join(names))
-    cmd = [rc, "copy", "%s/chapter-files/%s" % (mp.DRIVE_REMOTE, scene), str(box), "--files-from", str(box / "names.txt"), "--transfers", "4"]      # drive-read
-    try: got = subprocess.run(cmd, capture_output=True, text=True, timeout=1800)
-    except subprocess.TimeoutExpired: return "the Drive took too long"
-    return "" if got.returncode == 0 else "the Drive said: " + (got.stderr or got.stdout).strip()[-200:]
+    rc = mp._rclone(); roots = []; why = ""
+    if rc:
+        # the read-only view first: it sees the whole Drive; the project's own connection may see only what it saved itself
+        try: have = subprocess.run([rc, "listremotes"], capture_output=True, text=True, timeout=20).stdout.split()
+        except (OSError, subprocess.SubprocessError): have = []
+        if ":" in mp.DRIVE_REMOTE and not mp.DRIVE_REMOTE.startswith("/") and "gdrive_ro:" in have: roots.append("gdrive_ro:" + mp.DRIVE_REMOTE.split(":", 1)[1])
+        if mp.drive_configured(): roots.append(mp.DRIVE_REMOTE)
+    if not roots: return "this machine has no Drive connection (bash godot/tools/drive_setup.sh makes one)"
+    for root in roots:
+        left = [n for n in names if not right(box / n, want[n])]
+        if not left: break
+        (box / "names.txt").write_text("\n".join(p for n in left for p in pieces(n, want[n])) + "\n")
+        cmd = [rc, "copy", "%s/chapter-files/%s" % (root, scene), str(box), "--files-from", str(box / "names.txt"), "--transfers", "4"]      # drive-read
+        try: got = subprocess.run(cmd, capture_output=True, text=True, timeout=1800)
+        except subprocess.TimeoutExpired: why = "the Drive took too long"; continue
+        why = "" if got.returncode == 0 else "the Drive said: " + (got.stderr or got.stdout).strip()[-200:]
+        join(box, left, want)
+    if not why and len(roots) == 1 and not roots[0].startswith("gdrive_ro:") and [n for n in names if not (box / n).is_file()]: why = "this machine's Drive connection can't see them (bash godot/tools/drive_setup.sh --read adds one that can)"
+    return why
 
 
 def main():
@@ -59,6 +85,8 @@ def main():
     if a.list:
         scene, *files = a.list; old = LISTS / (scene + ".json"); title = json.loads(old.read_text())["title"] if old.exists() else scene
         d = {f: {"size": (GODOT / f).stat().st_size, "md5": md5(GODOT / f)} for f in sorted(files)}
+        for v in d.values():
+            if v["size"] > PIECE: v["parts"] = -(-v["size"] // PIECE)
         old.parent.mkdir(exist_ok=True); old.write_text(json.dumps({"title": title, "files": d}, indent=1) + "\n"); say("%d files, %.0f MB" % (len(d), sum(v["size"] for v in d.values()) / 1e6)); return 0
     bad = 0
     for l in sorted(LISTS.glob("*.json")):
@@ -68,7 +96,7 @@ def main():
         if a.check: say("%s: %d files (%.0f MB) are missing or older" % (r["title"], len(lack), mb)); bad = 1; continue
         say("%s: fetching %d files (%.0f MB) from %s …" % (r["title"], len(lack), mb, a.folder or "the Drive"))
         box = GODOT / ".godot" / "chapter_files" / l.stem; shutil.rmtree(box, ignore_errors=True); box.mkdir(parents=True)
-        why = fetch(l.stem, lack, box, a.folder); came = [n for n in lack if right(box / n, r["files"][n])]
+        why = fetch(l.stem, lack, box, a.folder, r["files"]); came = [n for n in lack if right(box / n, r["files"][n])]
         for n in came: (GODOT / n).parent.mkdir(parents=True, exist_ok=True); shutil.move(str(box / n), str(GODOT / n))
         shutil.rmtree(box, ignore_errors=True)
         if [n for n in came if Path(n).suffix in (".glb", ".wav", ".ogg", ".webp", ".png", ".jpg")]: (GODOT / ".godot" / "models_changed").write_text("chapter files\n")      # play.sh has Godot read them in first

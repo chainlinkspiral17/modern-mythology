@@ -3,31 +3,38 @@
  "files": {
   "assets/3d/characters/heroes/dante_dambrosio_live.glb": {
    "size": 13074036,
-   "md5": "8e99b7f4247cde17709a16c16b2e3f75"
+   "md5": "8e99b7f4247cde17709a16c16b2e3f75",
+   "parts": 2
   },
   "assets/3d/characters/heroes/dickens_dean_live.glb": {
    "size": 12299616,
-   "md5": "bfa3674badaaeb8278b1e2bce02cc97f"
+   "md5": "bfa3674badaaeb8278b1e2bce02cc97f",
+   "parts": 2
   },
   "assets/3d/characters/heroes/guest_karras_live.glb": {
    "size": 17416176,
-   "md5": "21495995e28756c3f7ff3b4103539d76"
+   "md5": "21495995e28756c3f7ff3b4103539d76",
+   "parts": 3
   },
   "assets/3d/characters/heroes/guest_phone_live.glb": {
    "size": 13715880,
-   "md5": "75f49cbfea245e962194ccc2545b9d1a"
+   "md5": "75f49cbfea245e962194ccc2545b9d1a",
+   "parts": 2
   },
   "assets/3d/characters/heroes/guest_suit_live.glb": {
    "size": 15851316,
-   "md5": "b67b37d71099e3cdf580bce53d81f34a"
+   "md5": "b67b37d71099e3cdf580bce53d81f34a",
+   "parts": 3
   },
   "assets/3d/characters/heroes/nicola_live.glb": {
    "size": 12861320,
-   "md5": "ef966b394fe7e8ec8f47e0d99b1dcae1"
+   "md5": "ef966b394fe7e8ec8f47e0d99b1dcae1",
+   "parts": 2
   },
   "assets/3d/characters/heroes/sammy_live.glb": {
    "size": 19221452,
-   "md5": "584b4082534fb61d8878d42bf98f89d7"
+   "md5": "584b4082534fb61d8878d42bf98f89d7",
+   "parts": 3
   },
   "assets/3d/splats/hundred_dollar_bill.webp": {
    "size": 62484,
@@ -95,7 +102,8 @@
   },
   "assets/3d/splats/v5_riverfront.leaves.laid.bin": {
    "size": 7081508,
-   "md5": "4fd69a1dc455fd2227e8dee13fb3ec37"
+   "md5": "4fd69a1dc455fd2227e8dee13fb3ec37",
+   "parts": 2
   },
   "assets/audio/sfx/env/room_murmur.ogg": {
    "size": 142524,
