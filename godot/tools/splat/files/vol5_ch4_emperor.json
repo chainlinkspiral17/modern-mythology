@@ -108,6 +108,46 @@
   "assets/audio/sfx/env/room_murmur.ogg": {
    "size": 142524,
    "md5": "8977b4bd64e2cae9394e7ce495b379bb"
+  },
+  "assets/audio/sfx/vn/vn_car_door.wav": {
+   "size": 52964,
+   "md5": "76c15b99334334d735795643acb24834"
+  },
+  "assets/audio/sfx/vn/vn_door_close.wav": {
+   "size": 44144,
+   "md5": "67720256f34efc7afa0457a99b4f0cd6"
+  },
+  "assets/audio/sfx/vn/vn_door_open.wav": {
+   "size": 61782,
+   "md5": "9a4670c86292a67debe8c1f233c8afea"
+  },
+  "assets/audio/sfx/vn/vn_engine_start.wav": {
+   "size": 229364,
+   "md5": "5c5bc0707d609df9ff41003714ae25bd"
+  },
+  "assets/audio/sfx/vn/vn_glass_down.wav": {
+   "size": 44144,
+   "md5": "3a2b4ce03cf8b844f36b1fbd1d8a7812"
+  },
+  "assets/audio/sfx/vn/vn_knock.wav": {
+   "size": 79424,
+   "md5": "52e8b59615acd9459ae4d2fbb96d3fce"
+  },
+  "assets/audio/sfx/vn/vn_light_switch.wav": {
+   "size": 10628,
+   "md5": "de3fa824420db701749c60e31f54bab3"
+  },
+  "assets/audio/sfx/vn/vn_pour.wav": {
+   "size": 202902,
+   "md5": "a8d580bc6a378cfec6ee114b83f689a2"
+  },
+  "assets/audio/sfx/vn/vn_pull_away.wav": {
+   "size": 335204,
+   "md5": "7ef6164e86a6780ff7abfc076af0c6a0"
+  },
+  "assets/audio/sfx/vn/vn_strike_light.wav": {
+   "size": 105884,
+   "md5": "b598951b7cbf32a1ba5067f93e41d88e"
   }
  }
 }
