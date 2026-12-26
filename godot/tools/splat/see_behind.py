@@ -87,9 +87,14 @@ def three(R, k, cam, add, T, I, names, pic):
     """the first, second and third surface of angle k"""
     for a in add:
         if a.get('as'): t = flat(cam, a); T, I = np.concatenate([T, t]), np.concatenate([I, np.full(len(t), names.index(a['as']))])
-    laid = [l for a in add if a.get('as') for l in a['line']]; add = [a for a in add if not a.get('as')]; b = R['behind']; no = '|'.join(p for p in (b.get('skip'), b.get('without', {}).get(str(k))) if p); keep = np.array([not re.search(no, n) for n in names]) if no else np.ones(len(names), bool); ok = keep[I]; ts = seen(cam, T[ok], I[ok]); N, G = nearest(ts); stood = np.zeros((H, W), bool)
+    laid = [l for a in add if a.get('as') for l in a['line']]; add = [a for a in add if not a.get('as')]; b = R['behind']; no = '|'.join(p for p in (b.get('skip'), b.get('without', {}).get(str(k))) if p); keep = np.array([not re.search(no, n) for n in names]) if no else np.ones(len(names), bool); ok = keep[I]; ts = seen(cam, T[ok], I[ok]); N, G = nearest(ts); stood = np.zeros((H, W), bool); round_ = stood.copy()
+    # the painter's wall may end before the place's: right of that edge the picture already shows what is behind ("open")
+    ends = next((P.get('open', []) for P in R['pictures'].values() if P['from'] == k), []); gone = np.zeros((H, W), bool); wall = np.array([False] * (len(names) + 1))
+    if ends:
+        for e in ends: gone |= outline(e['line']) > .5; wall[:-1] |= np.array([bool(re.search(e['what'], n)) for n in names])
+        n2, g2 = nearest(ts, lambda s, n, g: ~(gone[s] & wall[g])); q = gone & wall[G]; N, G = np.where(q, n2, N).astype(np.float32), np.where(q, g2, G)
     for a in add:                                            # what the painter put there and the place doesn't have
-        m = cv2.dilate((outline(a['line']) > .4).astype(np.uint8), ball(a.get('grow', 1))) > 0; t = far_along(cam, a['at'], OPEN, rays(cam, xx, yy)); m &= (t > .05) & (1 / np.maximum(t, .05) > N); N = np.where(m, 1 / np.maximum(t, .05), N).astype(np.float32); stood |= m
+        m = cv2.dilate((outline(a['line']) > .4).astype(np.uint8), ball(a.get('grow', 1))) > 0; t = far_along(cam, a['at'], OPEN, rays(cam, xx, yy)); m &= (t > .05) & (1 / np.maximum(t, .05) > N); N = np.where(m, 1 / np.maximum(t, .05), N).astype(np.float32); stood |= m; round_ |= m & bool(a.get('round'))
     # a painted tablecloth hangs a hand wider than the place's: what is painted as cloth goes with its table, and where the place's stands out past it, it doesn't
     hang = [re.match(b['cloth'], n) if b.get('cloth') else None for n in names]; tables = sorted({m[1] for m in hang if m}); M = {t: np.isin(G, [i for i, m in enumerate(hang) if m and m[1] == t]) for t in tables}; few = {t: m for t, m in M.items() if m.sum() > 150}; M = {t: m for t, m in few.items() if m.sum() > 1500}; wider = np.zeros((H, W), bool); less = wider.copy(); hull = {}
     halo = cv2.dilate(stood.astype(np.uint8), ball(8)) > 0      # the shine round a glass is no cloth
@@ -108,7 +113,7 @@ def three(R, k, cam, add, T, I, names, pic):
             if len(ys) < 500: continue
             mine = (S if S.any() else whole & m) & (far[t] <= least + 1); q = cv2.connectedComponents(cv2.morphologyEx(mine.astype(np.uint8), cv2.MORPH_OPEN, ball(5)))[1]; big = np.bincount(q.ravel(), minlength=2); big[0] = 0; own = np.bincount(q.ravel(), weights=m.ravel(), minlength=2); mine &= np.isin(q, [i for i in range(1, len(big)) if i == big.argmax() or own[i] > .5 * big[i]]); hull[t] = hangs(mine if mine.any() else whole & m, N, mid)      # not where another table's cloth is nearer
             seed = np.ones((H, W), np.uint8); seed[ys, xs] = 0; lab = cv2.distanceTransformWithLabels(seed, cv2.DIST_L2, 5, labelType=cv2.DIST_LABEL_PIXEL)[1]; tn = np.zeros(lab.max() + 1, np.float32); tg = np.zeros(lab.max() + 1, np.int32); tn[lab[ys, xs]] = N[ys, xs]; tg[lab[ys, xs]] = G[ys, xs]; e = S & ~m & ~hung & (far[t] <= least + 1) & (tn[lab] > N); N = np.where(e, tn[lab], N).astype(np.float32); G = np.where(e, tg[lab], G); wider |= e; less |= m & ~whole & ~stood
-    inside = {i: hull[m[1]] for i, m in enumerate(hang) if m and m[1] in hull}; card = stood | wider; gap = lambda n: n / (1 + n * .05) * .99; may = lambda s, g: inside[g][s] if g in inside else True; ground = np.array([bool(re.search(b.get('ground', 'Floor|Rug'), n)) for n in names] + [False]); past = lambda n, g: n * .998 if ground[g] else gap(n)      # nothing lies behind the ground, and it begins right behind what stands on it
+    inside = {i: hull[m[1]] for i, m in enumerate(hang) if m and m[1] in hull}; card = stood | wider; gap = lambda n: n / (1 + n * .05) * .99; may = lambda s, g: inside[g][s] if g in inside else ~gone[s] if wall[g] else True; ground = np.array([bool(re.search(b.get('ground', 'Floor|Rug'), n)) for n in names] + [False]); past = lambda n, g: n * .998 if ground[g] else gap(n)      # nothing lies behind the ground, and it begins right behind what stands on it
     B, GB = nearest(ts, lambda s, n, g: (~ground[G[s]] | card[s]) & may(s, g) & (n < np.where(card[s], N[s] * .97, past(N[s], g))) & ((G[s] != g) | card[s]))
     C, GC = nearest(ts, lambda s, n, g: ~ground[GB[s]] & may(s, g) & (B[s] > .02) & (n < past(B[s], g)) & (GB[s] != g) & (G[s] != g))
     for q, tn, tg, ids in under:                                  # and it goes on behind what stands on it or before it, also where the place's own is smaller
@@ -119,7 +124,7 @@ def three(R, k, cam, add, T, I, names, pic):
     if step.any():
         near = cv2.dilate(step.astype(np.uint8), ball(3)) > 0; q = near & ~step & (N >= cv2.dilate(N, ball(3)) * .93); seed = np.where(q, 0, 1).astype(np.uint8); lab = cv2.distanceTransformWithLabels(seed, cv2.DIST_L2, 5, labelType=cv2.DIST_LABEL_PIXEL)[1]; tn = np.zeros(lab.max() + 1, np.float32); tg = np.zeros(lab.max() + 1, np.int32); tn[lab[q]] = N[q]; tg[lab[q]] = G[q]; ts_ = np.zeros(lab.max() + 1, bool); ts_[lab[q]] = stood[q]
         e = step & (tn[lab] > N * 1.05) & ~stood; stood = stood | (e & ts_[lab]); C, GC = np.where(e, B, C), np.where(e, GB, GC); B, GB = np.where(e, N, B), np.where(e, G, GB); N, G = np.where(e, tn[lab], N).astype(np.float32), np.where(e, tg[lab], G)
-    return dict(cam=np.array(cam, float), N=N, G=G, B=B.astype(np.float32), GB=GB, C=C.astype(np.float32), GC=GC, stood=stood, ground=ground[G] & ~stood)
+    return dict(cam=np.array(cam, float), N=N, G=G, B=B.astype(np.float32), GB=GB, C=C.astype(np.float32), GC=GC, stood=stood, round=round_, ground=ground[G] & ~stood)
 
 
 # ---- the paint, from every painting that sees it
@@ -210,6 +215,8 @@ class Room:
             if top[g]: out[U] = flows(pic, (G == g) & ~(cv2.dilate(v['stood'].astype(np.uint8), ball(2)) > 0), U, q)[U]
             elif U.sum() <= 6000: out[U] = q[U]
             else: f = fill(src.clip(0, 255).astype(np.uint8), U, never=~K, ways=[60, -60, 100, -100, 150, -150, [0, 60], [0, -60], 210, -210, 280, -280, [0, 120], [0, -120], 400, -400]).astype(np.float32); a = np.clip((cv2.distanceTransform((~K).astype(np.uint8), cv2.DIST_L2, 3) - 240) / 160, 0, 1)[..., None]; out[U] = (f * (1 - a) + q * a)[U]
+        U = hole & (cv2.dilate(v['round'].astype(np.uint8), ball(4)) > 0)      # a small thing in front of what only the painter knows ("round"): what is painted round it goes on behind it
+        if U.any(): out[U] = flows(pic, ~(cv2.dilate(v['stood'].astype(np.uint8), ball(3)) > 0) & (n1 < np.median(n1[v['round']]) * .92), U, out)[U]; got |= U
         lab = np.full((H, W), -2.); lab[ys, xs] = np.where(ok, who, -1); j = np.zeros((H, W), bool); j[1:] |= lab[1:] != lab[:-1]; j[:, 1:] |= lab[:, 1:] != lab[:, :-1]; w = cv2.GaussianBlur(cv2.dilate((j & hole).astype(np.uint8), ball(2)).astype(np.float32), (0, 0), 1.5)[..., None]; out = np.where(hole[..., None], out * (1 - w) + cv2.GaussianBlur(out, (0, 0), 2.5) * w, pic); out = crisp(out, np.where(hole, n2, n1), hole); beside = (cv2.dilate(n1, ball(4)) > n1 * 1.02 + .004) & ~hole | (cv2.dilate(n1, ball(2)) > n1 * 1.02 + .004); out[beside] = crisp(pic, n1, np.ones((H, W), bool), 3)[beside]      # and what lies beside a near thing has none of its soft rim
         h3 = need & (n3 > .021) & (v['B'] > .021); ys, xs, col, ok, _ = s.look(k0, tone, n3, GC, h3); third = out.copy(); g3 = np.zeros((H, W), bool); g3[ys, xs] = ok; third[ys[ok], xs[ok]] = col[ok]; m3 = h3 & ~g3      # the floor behind a table behind its flowers
         for g in np.unique(GC[m3]):
