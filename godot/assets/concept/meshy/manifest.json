@@ -47017,5 +47017,26 @@
     "outputs": [
       "godot/assets/concept/meshy/vol9_poblano_street_night/vol9_poblano_street_night_front_openai_gpt-image-2.5-sunburst_01.png"
     ]
+  },
+  {
+    "at": "2026-12-26T00:11:44+00:00",
+    "stage": "image",
+    "slug": "hundred_dollar_bill",
+    "kind": "prop",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes The hundred-dollar bill like this: A hundred-dollar bill from Table 14, weighted on top of the folded note. Mr. Dean paid for nothing. a hundred-dollar bill. clean fold. weighing the small folded note. he stands. he smooths his lapels. Leaves the note: 'When you're ready' + a phone number, weighted under a hundred-dollar bill. The small note: when you're ready. A phone number below it. The hundred-dollar bill on top, weighting it to the table.\nSingle-object concept render of The hundred-dollar bill, a story-critical prop from a literary visual novel. The object alone, centered, three-quarter view from slightly above, whole object in frame with margin, on a plain flat light-grey seamless background with nothing under it, even soft studio lighting, no cast shadow on the background, no hands, no people, no other objects. Semi-realistic painterly style with a clear material read (worn wood, tarnished brass, creased paper, scuffed plastic).\nThe rest of the writing on it, in full, readable, spelled exactly: Front: FEDERAL RESERVE NOTE\nTHE UNITED STATES OF AMERICA\nTHIS NOTE IS LEGAL TENDER FOR ALL DEBTS, PUBLIC AND PRIVATE\n100 (in each corner, the large 100 in copper-to-green colour-shifting ink at lower right)\nONE HUNDRED USA (along the gold quill and inkwell)\nSERIES 2013\nserial number in green: LB 30417762 C (printed twice)\nBack (showing at the fold): IN GOD WE TRUST\nTHE UNITED STATES OF AMERICA\nONE HUNDRED DOLLARS\n100\nUSA 100 (gold, at right) No captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/hundred_dollar_bill/hundred_dollar_bill_front_openai_gpt-image-2.5-sunburst_02.png",
+      "godot/assets/concept/meshy/hundred_dollar_bill/hundred_dollar_bill_side_openai_gpt-image-2.5-sunburst_02.png",
+      "godot/assets/concept/meshy/hundred_dollar_bill/hundred_dollar_bill_back_openai_gpt-image-2.5-sunburst_02.png"
+    ]
   }
 ]
