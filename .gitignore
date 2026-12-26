@@ -185,6 +185,7 @@ godot/assets/3d/characters/heroes/*_live_*.jpg
 # already tracked stay tracked.
 godot/assets/3d/splats/*.bin
 godot/assets/3d/splats/*.built.json
+godot/assets/3d/splats/*.webp
 
 # cloth the solver makes on each machine (tools/blender/_props/deep_ramos.py points)
 godot/tools/blender/_props/cloth_made/
