@@ -27,7 +27,7 @@ angle is then told whether it is in view, and a second one is caught.
 Draft 2 targets: line a painted view up again where the painter drifted; more
 angles near what the scene looks at; soft splats at the edges of things.
 """
-import argparse, hashlib, json, os, re, shutil, subprocess, sys
+import argparse, base64, hashlib, json, os, re, shutil, subprocess, sys
 import numpy as np, cv2
 import running            # beside this file: long steps, with their seconds and a time limit
 import paid               # beside this file: pictures that came back and were never finished
@@ -230,7 +230,7 @@ def carry(out, to, views, write=True, plan=None):
     best = np.zeros((T.h, T.w), np.float32); col = np.zeros((T.h, T.w, 3), np.float32); fine = np.zeros((T.h, T.w), bool); sky = T.z > .98 * T.reach
     here = T.pos - P; here /= np.maximum(np.linalg.norm(here, axis=-1, keepdims=True), 1e-6); facing = np.abs((N * here).sum(-1)); step = T.z * T.ty / T.h; low = (-here[..., 1] < .16) if T.reach > 100 else np.zeros_like(fine)      # outdoors, a strip of sky over the horizon is painted anew each time: chimneys and masts another picture put there stay its own
     for v in done:
-        S = View(out, v); pic = cv2.imread('%s/painted/v%03d.png' % (out, v['k'])).astype(np.float32); pic = cv2.resize(pic, (S.w, S.h), interpolation=cv2.INTER_AREA) if pic.shape[:2] != (S.h, S.w) else pic
+        S = View(out, v); pic = over_set('%s/painted/v%03d.png' % (out, v['k'])).astype(np.float32); pic = cv2.resize(pic, (S.w, S.h), interpolation=cv2.INTER_AREA) if pic.shape[:2] != (S.h, S.w) else pic
         x, y, z = (a.astype(np.float32) for a in S.look(P)); seen = cv2.remap(S.z, x, y, cv2.INTER_NEAREST, borderValue=0); lost, loose = left_out(out, v['k'], pic, cv2.imread('%s/v%03d.png' % (out, v['k'])), S)
         rim = spill(S.z) | (cv2.dilate(S.glass.astype(np.uint8), np.ones((9, 9), np.uint8)) != cv2.erode(S.glass.astype(np.uint8), np.ones((9, 9), np.uint8)))
         bad = cv2.remap((rim | lost).astype(np.float32), x, y, cv2.INTER_LINEAR, borderValue=1); pane = cv2.remap(S.glass.astype(np.uint8), x, y, cv2.INTER_NEAREST, borderValue=0) > 0
@@ -289,7 +289,7 @@ def lines(img):
 
 
 def true_up(new, stage, z):
-    """a painter shifts things a few pixels: put every part back over the stage. Returns the picture and how far it was off."""
+    """a painter shifts things a few pixels: put every part back over the stage. Returns the picture, how far it was off, and how far each point was moved."""
     a = lines(stage) + 1.5 * soft(edges(z).astype(np.float32), 1); b = lines(new); q = lambda e: np.clip(e * 60, 0, 255).astype(np.uint8); h, w = z.shape
     S, step, R = 96, 48, 14; ys, xs = range(R, h - S - R, step), range(R, w - S - R, step); D = np.zeros((len(ys), len(xs), 2), np.float32); W = np.zeros((len(ys), len(xs)), np.float32); A, B = q(a).astype(np.float32), q(b).astype(np.float32)
     for i, y in enumerate(ys):
@@ -297,11 +297,10 @@ def true_up(new, stage, z):
             t = A[y:y + S, x:x + S]
             if t.std() < 8: continue
             m = cv2.matchTemplate(B[y - R:y + S + R, x - R:x + S + R], t, cv2.TM_CCOEFF_NORMED); _, best, _, at = cv2.minMaxLoc(m); D[i, j] = at[0] - R, at[1] - R; W[i, j] = max(0, best - .25) * (best - np.median(m) > .15)
-    if W.sum() < 1: return new, 99.
+    if W.sum() < 1: return new, 99., np.zeros((h, w, 2), np.float32)
     n = W[..., None] + 1e-4; far = np.linalg.norm(D - np.median(D[W > 0], 0), axis=-1); W = W * (far < 9); n = soft(W, 1.6)[..., None] + 1e-3 * W.max() + 1e-6; F = soft(D * W[..., None], 1.6) / n
     yy = (np.arange(h) - R - S / 2) / step; xx = (np.arange(w) - R - S / 2) / step; mx, my = np.meshgrid(xx.astype(np.float32), yy.astype(np.float32)); f = cv2.remap(F, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
-    X, Y = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h, dtype=np.float32)); off = float(np.average(np.linalg.norm(D, axis=-1), weights=W + 1e-9))
-    return cv2.remap(new, X + f[..., 0], Y + f[..., 1], cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REPLICATE), off
+    return nudged(new, f), float(np.average(np.linalg.norm(D, axis=-1), weights=W + 1e-9)), f
 
 
 NEAR = 40.      # what stands farther off is landscape: the painter may move a treetop there, and nobody walks up to it
@@ -343,6 +342,43 @@ def verdict(img, stage, z):
     K = tiles(img, stage, z); n = int((K != 0).sum()); t = spread(K, z.shape); return (float((K > 0).sum()) / n if n > 12 else 1.), float((t < .25).mean()), t
 
 
+def nudged(img, f):
+    """a picture with every point taken from f pixels beside it"""
+    h, w = img.shape[:2]; X, Y = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h, dtype=np.float32)); return cv2.remap(img, X + f[..., 0], Y + f[..., 1], cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REPLICATE)
+
+
+def beside(f, step=48):
+    """how far each part of a painting stands beside the set, small enough for its note: every 48 pixels, in quarter pixels"""
+    h, w = f.shape[:2]; g = cv2.resize(f, (w // step + 1, h // step + 1), interpolation=cv2.INTER_AREA); return [g.shape[1], g.shape[0], base64.b64encode(np.clip(np.round(g * 4), -32000, 32000).astype('<i2').tobytes()).decode()]
+
+
+def put_over(img, note):
+    """a finished painting of a room is kept as the painter drew it (take). Where its paint is laid on the set, in another angle or in the game, it goes on this copy, put back over the set.
+    Whoever reads painted/ by itself to lay a ROOM on its set (clean_angles.py with lay_paint.py does so for places outdoors, which need none of this) takes over_set() or all_over()"""
+    b = note.get('beside')
+    if not b: return img
+    h, w = img.shape[:2]; g = np.frombuffer(base64.b64decode(b[2]), '<i2').reshape(b[1], b[0], 2).astype(np.float32) / 4; f = cv2.resize(g, (w, h), interpolation=cv2.INTER_LINEAR); return nudged(img, f * (w / note.get('wide', w)))
+
+
+def note_of(painting):
+    n = painting[:-3] + 'json'; return json.load(open(n)) if os.path.exists(n) else {}
+
+
+def over_set(painting):
+    """the painting (a file in painted/) as it lies on the set"""
+    return put_over(cv2.imread(painting), note_of(painting))
+
+
+def all_over(out):
+    """painted/, or a copy of it with every room painting put back over the set, for the step that lays the paint on the set's own shape"""
+    here = out + '/painted'; to = out + '/over'; shutil.rmtree(to, ignore_errors=True); ks = [k for k in range(99) if note_of('%s/v%03d.png' % (here, k)).get('beside') and os.path.exists('%s/v%03d.png' % (here, k))]
+    if not ks: return here
+    os.makedirs(to)
+    for f in os.listdir(here):
+        if os.path.isfile(here + '/' + f): (cv2.imwrite(to + '/' + f, over_set(here + '/' + f)) if f in ['v%03d.png' % k for k in ks] else shutil.copy2(here + '/' + f, to))
+    return to
+
+
 def kept_here(out, k, img, stage, z):
     """place by place: 1 where nothing says otherwise. Paint from a corner the painter drew elsewhere is carried nowhere. Worked out once for each painting."""
     f, p = '%s/painted/v%03d.fits.png' % (out, k), '%s/painted/v%03d.png' % (out, k)
@@ -379,7 +415,7 @@ def field(A, B, S, step, R, conf=.2):
 
 def pull(new, stage, z):
     """a painter who gets no finished paint draws a room by feel, with things up to 90 pixels beside their places. This finds the shift of the whole picture and of its parts and undoes it.
-    Returns the picture, or None when it finds nothing to go by"""
+    Returns how far to move each point, or None when it finds nothing to go by. It bends straight lines, so nobody gets to see a picture moved this way (DRAFT 6)"""
     k = 3; h, w = z.shape; q = lambda a: np.clip(cv2.resize(soft(np.clip(a, 0, 3).astype(np.float32), 3), (w // k, h // k), interpolation=cv2.INTER_AREA) * 80, 0, 255).astype(np.float32)
     D, W = field(q(soft(edges(z).astype(np.float32), 2) * 2 + lines(stage)), q(lines(new)), 72, 24, 30); on = W > 0
     if on.sum() < 12: return None
@@ -388,7 +424,48 @@ def pull(new, stage, z):
     if M is None or fit_.mean() < .22 or not .8 < abs(np.linalg.det(M[:, :2])) < 1.25: return None
     base = c @ M[:, :2].T + M[:, 2] - c; W = W * (np.linalg.norm(D - base, axis=-1) < 14); F = base + soft((D - base) * W[..., None], 1.4) / (soft(W, 1.4)[..., None] + .02 * W.max() + 1e-6)
     mx, my = np.meshgrid(((np.arange(w) / k - 36) / 24).astype(np.float32), ((np.arange(h) / k - 36) / 24).astype(np.float32)); f = cv2.remap(F.astype(np.float32), mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE) * k
-    X, Y = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h, dtype=np.float32)); return cv2.remap(new, X + f[..., 0], Y + f[..., 1], cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REFLECT_101)
+    return f
+
+
+def in_one(new, stage, z):
+    """the same, but the whole picture moves in one piece, the way a camera would have moved it: a straight line stays straight. Returns how far to move each point, or None"""
+    h, w = z.shape; k = 3; S, step, R = 96, 48, 22; q = lambda a: np.clip(cv2.resize(soft(np.clip(a, 0, 3).astype(np.float32), 3), (w // k, h // k), interpolation=cv2.INTER_AREA) * 80, 0, 255).astype(np.float32); set_ = q(soft(edges(z).astype(np.float32), 2) * 2 + lines(stage)); cv2.setRNGSeed(7)
+    hard = np.clip((lines(stage) + 1.5 * soft(edges(z).astype(np.float32), 1)) * 60, 0, 255).astype(np.uint8).astype(np.float32); X, Y = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h, dtype=np.float32)); rim = np.float32([[0, 0], [w, 0], [w, h], [0, h]]).reshape(-1, 1, 2); best = None
+    small = lambda H: H is not None and np.abs(cv2.perspectiveTransform(rim, H.astype(np.float64)) - rim).max() < .07 * w      # as far as a painter drifts, and no farther
+    D, W = field(set_, q(lines(new)), 72, 24, 30); on = W > 0; j, i = np.meshgrid(np.arange(W.shape[1]), np.arange(W.shape[0])); c = (np.stack([j * 24 + 36, i * 24 + 36], -1).astype(np.float32) + .5) * k - .5; first = [np.eye(3)]
+    if on.sum() >= 12:
+        a, b = c[on], (c + D * k)[on]; H, ok = cv2.findHomography(a, b, cv2.RANSAC, 16, maxIters=6000, confidence=.997); A, ok_ = cv2.estimateAffine2D(a, b, method=cv2.RANSAC, ransacReprojThreshold=16, maxIters=6000, confidence=.997)
+        first += [m for m, n in ((H, ok), (None if A is None else np.vstack([A, [0, 0, 1]]), ok_)) if m is not None and n.mean() >= .2 and small(m)]
+    for H in first:
+        for _ in range(3):                                  # from roughly right to right: what lies within 22 pixels of its place, looked at sharply
+            g = np.clip(lines(cv2.warpPerspective(new, H, (w, h), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REPLICATE)) * 60, 0, 255).astype(np.uint8).astype(np.float32); a, b = [], []
+            for y in range(R, h - S - R, step):
+                for x in range(R, w - S - R, step):
+                    t = hard[y:y + S, x:x + S]
+                    if t.std() < 8: continue
+                    m = cv2.matchTemplate(g[y - R:y + S + R, x - R:x + S + R], t, cv2.TM_CCOEFF_NORMED); _, top, _, at = cv2.minMaxLoc(m)
+                    if top > .28 and top - np.median(m) > .15: a.append((x + S / 2 - .5, y + S / 2 - .5)); b.append((x + S / 2 - .5 + at[0] - R, y + S / 2 - .5 + at[1] - R))
+            if len(a) < 30: break
+            N, ok = cv2.findHomography(np.float32(a), cv2.perspectiveTransform(np.float32(b).reshape(-1, 1, 2), H.astype(np.float64)), cv2.RANSAC, 7, maxIters=4000, confidence=.997)
+            if N is None or ok.mean() < .3 or not small(N): break
+            H = N
+        d = H[2, 0] * X + H[2, 1] * Y + H[2, 2]; f = np.dstack([(H[0, 0] * X + H[0, 1] * Y + H[0, 2]) / d - X, (H[1, 0] * X + H[1, 1] * Y + H[1, 2]) / d - Y]).astype(np.float32); got = verdict(nudged(new, f).astype(np.float32), stage, z)[0]
+        if best is None or got > best[0] + .01: best = (got, f)
+    return best[1]
+
+
+def onto(raw, stage, z):
+    """how a painting of a room lies on the set: (the picture put back over it, how far its parts are still off, how far each point was moved). In one piece where that serves as well, because then even the
+    paint it lends to another angle keeps its straight lines; else part by part"""
+    over, off, f = true_up(raw, stage, z); same = verdict(over.astype(np.float32), stage, z)[0]
+    if same < .6:
+        g = pull(raw, stage, z)
+        if g is not None:
+            p, o, e = true_up(nudged(raw, g), stage, z); s = verdict(p.astype(np.float32), stage, z)[0]
+            if s > same + .04: f = nudged(g, e) + e; over, off, same = nudged(raw, f), o, s
+    g = in_one(raw, stage, z); one = nudged(raw, g); s = verdict(one.astype(np.float32), stage, z)[0]
+    if s >= same - .03 and (s > FITS or same <= FITS): over, off, f = one, true_up(one, stage, z)[1], g
+    return over, off, f
 
 
 def suits(img, out, to, views):
@@ -465,7 +542,7 @@ def built_round(out, plan):
 
 def refit(out, k, plan):
     """a painting that came along to a set built again round it: where it fits is worked out anew. What it was found to have too much of stays out"""
-    p = '%s/painted/v%03d' % (out, k); img = cv2.imread(p + '.png'); h, w = img.shape[:2]; z = cv2.resize(metres('%s/d%03d.png' % (out, k)), (w, h), interpolation=cv2.INTER_NEAREST); same, lost, fits = verdict(img.astype(np.float32), None, z)
+    p = '%s/painted/v%03d' % (out, k); img = over_set(p + '.png'); h, w = img.shape[:2]; z = cv2.resize(metres('%s/d%03d.png' % (out, k)), (w, h), interpolation=cv2.INTER_NEAREST); same, lost, fits = verdict(img.astype(np.float32), None, z)
     if os.path.exists(p + '.json'):
         n = json.load(open(p + '.json')); V = View(out, next(v for v in json.load(open(out + '/views.json')) if v['k'] == k))
         for x, y, a, b in n.get('signs', []): fits[max(0, y - 40):y + b + 40, max(0, x - 60):x + a + 60] = 0
@@ -544,7 +621,7 @@ def fit(picture, w, h):
     H = int(round(new.shape[1] * h / w)); return cv2.resize(new, (w, h), interpolation=cv2.INTER_AREA) if abs(H - new.shape[0]) < 12 else cv2.resize(new[max(0, (new.shape[0] - H) // 2):][:H], (w, h), interpolation=cv2.INTER_AREA)
 
 
-TAKE = 5      # which way of taking a picture in made painted/: 1 laid old paint over it, 2 keeps every stroke the painter sent, 3 no longer takes a street lamp for a second sign and sees what hangs in the sky, 4 pulls a loosely drawn room into place and judges a dark one by which angle it suits, 5 no longer takes a lit cloud for a second sun (fixes/PLACE.json "finish_again" names what 4 spoilt)
+TAKE = 6      # which way of taking a picture in made painted/: 1 laid old paint over it, 2 keeps every stroke the painter sent, 3 no longer takes a street lamp for a second sign and sees what hangs in the sky, 4 pulls a loosely drawn room into place and judges a dark one by which angle it suits, 5 no longer takes a lit cloud for a second sun (fixes/PLACE.json "finish_again" names what 4 spoilt), 6 keeps a painting of a room as it was drawn: 4 and 5 bent its straight lines to lay it over the set
 
 
 def sent(out, k):
@@ -554,22 +631,21 @@ def sent(out, k):
 
 
 def take(out, to, picture, views, plan={}, keep=True, write=True):
-    """a finished picture comes in. Every stroke in it stays: it is only put back over the set where it drifted, and brought to the general light of the angles beside it"""
-    stage = cv2.imread('%s/v%03d.png' % (out, to)); h, w = stage.shape[:2]; raw = fit(picture, w, h); z = metres('%s/d%03d.png' % (out, to)); new, off = true_up(raw, stage, z); loose = suit = None
-    if is_room(plan):
-        was = verdict(new.astype(np.float32), stage, z)[0]
-        if was < .6:
-            q = pull(raw, stage, z)
-            if q is not None:
-                q, o = true_up(q, stage, z)
-                if verdict(q.astype(np.float32), stage, z)[0] > was + .04: new, off = q, o
-        suit = suits(new, out, to, views)
+    """a finished picture comes in. Every stroke in it stays: it is only brought to the general light of the angles beside it, and outdoors put back over the set where it drifted.
+    DRAFT 6 (2026-12-26): in a room the parts were put back over the set too, each by its own way, and the finished pictures of Dante's office came out with bent beams and doubled edges. A room is
+    kept as it was drawn now. The copy that lies over the set is worked out as before, to check the painting and to lend its paint to other angles, and nobody sees it (put_over)"""
+    stage = cv2.imread('%s/v%03d.png' % (out, to)); h, w = stage.shape[:2]; raw = fit(picture, w, h); z = metres('%s/d%03d.png' % (out, to)); room = is_room(plan); new, off, f = onto(raw, stage, z) if room else true_up(raw, stage, z); loose = suit = None
+    if room: suit = suits(new, out, to, views)
     came = new; new = new.astype(np.float32); _, col, some = carry(out, to, views, write); apart = 0.
     if keep and some.mean() > .02:
-        mm = soft(some.astype(np.float32), 160)[..., None] + 1e-3; light = soft((col - new) * some[..., None], 160) / mm * np.clip(mm * 1.5, 0, 1); grey = light.mean(-1, keepdims=True); new = np.clip(new + np.clip(grey, -22, 22) + np.clip(light - grey, -7, 7), 0, 255); apart = float(np.abs(soft(new, 12) - soft(col, 12))[some].mean())
-    same, lost, fits = verdict(new, stage, z); fits = np.maximum(fits, .02); V = View(out, next(v for v in views if v['k'] == to)); odd = strangers(new, V, plan)
+        mm = soft(some.astype(np.float32), 160)[..., None] + 1e-3; light = soft((col - new) * some[..., None], 160) / mm * np.clip(mm * 1.5, 0, 1); grey = light.mean(-1, keepdims=True); light = np.clip(grey, -22, 22) + np.clip(light - grey, -7, 7); new = np.clip(new + light, 0, 255); raw = np.clip(raw + light, 0, 255); apart = float(np.abs(soft(new, 12) - soft(col, 12))[some].mean())
+    same, lost, fits = verdict(new, stage, z); fits = np.maximum(fits, .02)
+    if room: X, Y = np.meshgrid(np.arange(w), np.arange(h)); fits[(X + f[..., 0] < -1) | (Y + f[..., 1] < -1) | (X + f[..., 0] > w) | (Y + f[..., 1] > h)] = 0      # the painting ends there
+    V = View(out, next(v for v in views if v['k'] == to)); odd = strangers(new, V, plan)
     for what, x, y, r in odd:                               # a moon too many is painted out; paint round a second sign is carried nowhere
-        if r == 170: new = clear_sky(new, V, x, y, 90).astype(np.float32)
+        if r == 170:
+            new = clear_sky(new, V, x, y, 90).astype(np.float32)
+            if room: raw = clear_sky(raw, V, int(x + f[min(int(y), h - 1), min(int(x), w - 1), 0]), int(y + f[min(int(y), h - 1), min(int(x), w - 1), 1]), 90).astype(np.float32)
         else: fits[max(0, y - 140):y + 170, max(0, x - 520):x + 520] = 0
     roof = hanging(came, V); fits[cv2.dilate(roof.astype(np.uint8), np.ones((61, 61), np.uint8)) > 0] = 0
     signs = lit_signs(new, V, plan)
@@ -581,9 +657,9 @@ def take(out, to, picture, views, plan={}, keep=True, write=True):
     if loose or unsure: more = [e for e in more if not any((shape_of(e, V, 121) & outline(V, h)).any() for h in hangings(plan) if h['kind'] != 'opening' and on_wall(V, h)[0] > 0)]      # the set's own picture, drawn a little beside its place
     for e in more: fits[shape_of(e, V, 41) > 0] = 0
     fits = not_from(plan, to, fits, out)
-    os.makedirs(out + '/painted', exist_ok=True); cv2.imwrite('%s/painted/v%03d.png' % (out, to), np.clip(new, 0, 255).astype(np.uint8)); cv2.imwrite('%s/painted/v%03d.fits.png' % (out, to), np.clip(fits * 255, 0, 255).astype(np.uint8))
-    json.dump({'outlines': round(same, 2), 'shifted': round(off, 1), 'apart': round(apart, 1), 'elsewhere': round(lost, 2), 'twice': twice, 'hanging': round(float(roof.mean()), 2), 'extra': more, 'signs': signs, 'good': good, 'loose': bool(loose), 'unsure': unsure, 'patched': picture.endswith('.patch.png'), 'as_far': near_of(z), 'take': TAKE}, open('%s/painted/v%03d.json' % (out, to), 'w'))
-    print('view %d: %.0f%% of the outlines are in place (%.0f%% is enough), shifted %.1f px (put back)%s: %s' % (to, 100 * same, 100 * FITS, off, ''.join(', and there is a second %s in it' % t for t in twice) + (', and something solid hangs in the open sky' if roof.any() else '') + (', and something hangs on the %s wall that the set does not have' % ' and '.join(WALL[q] for q in sorted({o[4] for o in more})) if more else '') + (', and there may be a lit sign out of the window: look whether it is this place\'s own' if signs else ''), 'suits this angle best, drawn a little loosely: matches' if loose else 'matches' if good else "can't tell by the outlines, so look at it yourself" if unsure else 'looks more like angle %d: STRAYS from the set' % (suit[2] + 1) if suit and sound and suit[1] >= 1.6 * suit[0] else 'STRAYS from the set')); return good
+    os.makedirs(out + '/painted', exist_ok=True); cv2.imwrite('%s/painted/v%03d.png' % (out, to), np.clip(raw if room else new, 0, 255).astype(np.uint8)); cv2.imwrite('%s/painted/v%03d.fits.png' % (out, to), np.clip(fits * 255, 0, 255).astype(np.uint8))
+    json.dump({'outlines': round(same, 2), 'shifted': round(off, 1), 'apart': round(apart, 1), 'elsewhere': round(lost, 2), 'twice': twice, 'hanging': round(float(roof.mean()), 2), 'extra': more, 'signs': signs, 'good': good, 'loose': bool(loose), 'unsure': unsure, 'patched': picture.endswith('.patch.png'), 'as_far': near_of(z), 'take': TAKE, **({'beside': beside(f), 'wide': w} if room else {})}, open('%s/painted/v%03d.json' % (out, to), 'w'))
+    print('view %d: %.0f%% of the outlines are in place (%.0f%% is enough), %s %.1f px%s: %s' % (to, 100 * same, 100 * FITS, 'kept as it was painted, beside the set by' if room else 'put back by', float(np.median(np.linalg.norm(f, axis=-1))) if room else off, ''.join(', and there is a second %s in it' % t for t in twice) + (', and something solid hangs in the open sky' if roof.any() else '') + (', and something hangs on the %s wall that the set does not have' % ' and '.join(WALL[q] for q in sorted({o[4] for o in more})) if more else '') + (', and there may be a lit sign out of the window: look whether it is this place\'s own' if signs else ''), 'suits this angle best, drawn a little loosely: matches' if loose else 'matches' if good else "can't tell by the outlines, so look at it yourself" if unsure else 'looks more like angle %d: STRAYS from the set' % (suit[2] + 1) if suit and sound and suit[1] >= 1.6 * suit[0] else 'STRAYS from the set')); return good
 
 
 def redo(out, views, plan={}, only=None):
@@ -927,7 +1003,7 @@ def reference(out, to, views, plan):
         got = [best[1]]; rest = {q: float((m & ~knows[best[1]]).mean()) for q, m in knows.items() if q != best[1]}
         if rest and max(rest.values()) > .08: got.append(max(rest, key=rest.get))
         out_ = []
-        for i, q in enumerate(got): n = json.load(open(q[:-3] + 'json')) if os.path.exists(q[:-3] + 'json') else {}; pic = without(cv2.imread(q), View(out, next(v for v in views if '/v%03d.' % v['k'] in q)), T, plan, n.get('extra', [])); f = '%s/ask/v%03d.ref%s.png' % (out, to, '' if i == 0 else '2'); cv2.imwrite(f, pic); out_.append(f)
+        for i, q in enumerate(got): n = json.load(open(q[:-3] + 'json')) if os.path.exists(q[:-3] + 'json') else {}; pic = without(over_set(q), View(out, next(v for v in views if '/v%03d.' % v['k'] in q)), T, plan, n.get('extra', [])); f = '%s/ask/v%03d.ref%s.png' % (out, to, '' if i == 0 else '2'); cv2.imwrite(f, pic); out_.append(f)
         return out_, bool(away), allof
     pic = without(cv2.imread(best[1]), View(out, next(v for v in views if '/v%03d.' % v['k'] in best[1])), T, plan, (json.load(open(best[1][:-3] + 'json')) if os.path.exists(best[1][:-3] + 'json') else {}).get('extra', [])); H, W = pic.shape[:2]; x, y, w, h = best[2]; f = '%s/ask/v%03d.ref.png' % (out, to); cv2.imwrite(f, pic[y * H // 18:(y + h) * H // 18, x * W // 32:(x + w) * W // 32]); return [f], bool(away), allof
 
@@ -977,7 +1053,7 @@ def main():
     if a.do == 'set':                                          # the paint laid on the set's own shape: what the game shows (paint_set.py)
         plan = json.load(open(a.plan)); shape = a.out + '/shape'; godot(a, 'res://tools/splat/PlaceCapture.tscn', where(plan, a) + ['--out', a.out, '--paint', '0', '--mesh', shape], '320x180')
         if not os.path.exists(shape + '.bin'): sys.exit('The set could not be read. Send Claude the lines above.')
-        subprocess.run([sys.executable, os.path.join(HERE, 'paint_set.py'), '--set', shape, '--views', a.out, '--painted', a.out + '/painted', '--out', os.path.join(GODOT, 'assets/3d/splats', a.file or a.name + '.set.bin'), '--fixes', os.path.join(HERE, 'fixes', a.name + '.json'), '--marks', a.out + '/marks.json'] + (['--shots', a.shots] if a.shots else []), check=True); return
+        subprocess.run([sys.executable, os.path.join(HERE, 'paint_set.py'), '--set', shape, '--views', a.out, '--painted', all_over(a.out), '--out', os.path.join(GODOT, 'assets/3d/splats', a.file or a.name + '.set.bin'), '--fixes', os.path.join(HERE, 'fixes', a.name + '.json'), '--marks', a.out + '/marks.json'] + (['--shots', a.shots] if a.shots else []), check=True); shutil.rmtree(a.out + '/over', ignore_errors=True); return
     if a.do == 'look':
         godot(a, 'res://tools/splat/AngleLook.tscn', ['--splat', os.path.join(GODOT, 'assets/3d/splats', a.name + '.walk.bin'), '--plan', os.path.abspath(a.plan), '--out', a.out, '--frames', a.frames], '1280x720'); print(a.frames, 'looks taken'); return
     views = json.load(open(a.out + '/views.json')); plan = dict(read_plan(a.plan), _at=a.out) if a.plan else {}
@@ -1008,7 +1084,7 @@ def main():
         open(tmp, 'wb').write(got[0][0]); print('The picture is back: checking it', flush=True); take(a.out, a.to, tmp, views, plan)
     elif a.do == 'build':
         have = [v for v in views if os.path.exists('%s/painted/v%03d.png' % (a.out, v['k']))]; tmp = a.out + '/fuse'; shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
-        for v in have: shutil.copy('%s/painted/v%03d.png' % (a.out, v['k']), tmp); shutil.copy('%s/d%03d.png' % (a.out, v['k']), tmp)
+        for v in have: cv2.imwrite('%s/v%03d.png' % (tmp, v['k']), over_set('%s/painted/v%03d.png' % (a.out, v['k']))); shutil.copy('%s/d%03d.png' % (a.out, v['k']), tmp)
         json.dump(have, open(tmp + '/views.json', 'w')); open(tmp + '/reach.txt', 'w').write(str(reach_of(a.out))); rest = [v for v in views if v not in have]; more = []
         if rest and a.fill:                                    # where no painted angle looked: the stage in the painting's colours
             fill = a.out + '/fill'; shutil.rmtree(fill, ignore_errors=True); os.makedirs(fill); table = colours(a.out, have); more = ['--fill', fill]

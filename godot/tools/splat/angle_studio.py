@@ -94,7 +94,7 @@ def _place(f):
     for k, v in enumerate(names):
         note = w / "painted" / ("v%03d.json" % k); a.append({"k": k, "name": v["name"], "blocking": _url(w / ("v%03d.png" % k)), "ask": _url(w / "ask" / ("v%03d.png" % k)), "painted": _url(w / "painted" / ("v%03d.png" % k)), "check": json.loads(note.read_text()) if note.exists() else None, **seen.get(str(k), {})})
     blind = lambda c: plan.get("reach", 50) > 100 and not c.get("good") and "as_far" not in c      # an exterior called a stray before the check could judge views from far off
-    old = sum(1 for x in a if x["painted"] and (w / "ask" / ("v%03d.back.png" % x["k"])).exists() and (blind(x["check"] or {}) or (x["check"] or {}).get("take", 1) < (3 if (x["check"] or {}).get("twice") else 4 if plan.get("reach", 50) <= 100 and not (x["check"] or {}).get("good") else 2)))      # finished or checked by an older step (angle_tool.py TAKE): they can be done again for nothing
+    old = sum(1 for x in a if x["painted"] and (w / "ask" / ("v%03d.back.png" % x["k"])).exists() and (blind(x["check"] or {}) or (x["check"] or {}).get("take", 1) < (6 if plan.get("inside") or plan.get("reach", 50) <= 100 else 3 if (x["check"] or {}).get("twice") else 2)))      # finished or checked by an older step (angle_tool.py TAKE): they can be done again for nothing
     splat = SPLATS / (f.stem + ".walk.bin"); looks = [_url(x) for x in sorted(w.glob("look*.jpg"))]
     due = _due(f.stem, w); idle = not older and not (_job["running"] and _job["place"] == f.stem); late = sorted(k for k in paid.owed(w) if k < len(a)) if idle else []; again = [k for k in paid.again(w) if k < len(a) and k not in late] if idle else []
     for x in a: x["patched"] = bool((x["check"] or {}).get("patched"))
