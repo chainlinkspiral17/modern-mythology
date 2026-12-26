@@ -513,6 +513,12 @@ static func hold(thing: String, s: String) -> Dictionary:
 	return {"pose": h["pose"], "at": Transform3D(b.orthonormalized(), Vector3(float(h["pos"][0]) * m, h["pos"][1], h["pos"][2]))}
 
 
+## from the head's joint to between the lips, as the model was made
+static func lips(who: String) -> Vector3:
+	var at: Array = _open().get("lips", {}).get(who.trim_suffix("_live"), [0.0, 0.02, 0.095])
+	return Vector3(at[0], at[1], at[2])
+
+
 ## where a spot of a held thing is, in the hand's own space
 static func point(thing: String, s: String, at: Vector3) -> Vector3:
 	var h := hold(thing, s)

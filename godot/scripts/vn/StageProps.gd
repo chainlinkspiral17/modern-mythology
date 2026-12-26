@@ -310,6 +310,85 @@ static func make(id: String) -> Node3D:
 			var sheet := (n.get_child(0) as MeshInstance3D).material_override as StandardMaterial3D
 			sheet.albedo_texture = load("res://assets/3d/props/bench_plan.jpg")
 			sheet.cull_mode = BaseMaterial3D.CULL_DISABLED
+		"tumbler", "tumbler_low", "tumbler_empty":      # a heavy cut glass, two fingers of bourbon in it (cut_glass.gdshader)
+			_glass(n, [[0.0310, -0.048], [0.0335, -0.045], [0.0350, 0.0], [0.0385, 0.052]], {"tumbler": 0.004, "tumbler_low": -0.010, "tumbler_empty": -0.060}[id.get_slice("#", 0)], 9.0, 40)
+			_stands(n, -0.048, 0.031, Color(0.55, 0.26, 0.07, 0.0 if id.begins_with("tumbler_empty") else 0.32))
+		"decanter", "decanter_open":                     # square shoulders, a round neck; its stopper stands on the cabinet while it pours
+			_glass(n, [[0.040, -0.082], [0.0435, -0.078], [0.0435, 0.030], [0.040, 0.036]], 0.004, 8.0, 4)
+			_glass(n, [[0.040, 0.036], [0.016, 0.054], [0.0140, 0.060], [0.0140, 0.074], [0.021, 0.077], [0.021, 0.080]], -1.0, 8.0, 24)
+			if id.get_slice("#", 0) == "decanter":
+				_glass(n, [[0.010, 0.080], [0.0155, 0.086], [0.018, 0.112], [0.017, 0.114]], -1.0, 6.0, 12)
+		"stopper":
+			_glass(n, [[0.010, -0.017], [0.0155, -0.011], [0.018, 0.015], [0.017, 0.017]], -1.0, 6.0, 12)
+		"pour":                                          # the thread of bourbon from neck to glass
+			_round(n, 0.0016, 0.0032, 0.10, Vector3(0, -0.05, 0), Color(0.86, 0.42, 0.10, 0.92))
+		"smear":                                         # what the new brass leaves on a palm
+			_box(n, Vector3(0.030, 0.0004, 0.012), Vector3.ZERO, Color(0.24, 0.20, 0.10, 0.5))
+		"note":                                          # plain paper, folded once, a corner lifting
+			_box(n, Vector3(0.105, 0.0006, 0.074), Vector3(0, 0.0005, 0), Color(0.80, 0.76, 0.68))
+			_box(n, Vector3(0.105, 0.0006, 0.074), Vector3(0, 0.0060, 0.0004), Color(0.90, 0.87, 0.79), Vector3(-0.145, 0, 0))
+		"hundred":                                       # Mr. Dean's hundred-dollar bill, from Andy's own picture (tools/splat/rooms: "print")
+			_bill(n)
+		"calling_card", "calling_card_back":                 # Mr. D. Dean. Plain stock, nothing embossed
+			_box(n, Vector3(0.089, 0.051, 0.0007), Vector3.ZERO, Color(0.90, 0.87, 0.80))
+			for l: Array in [] if id.begins_with("calling_card_b") else [["Mr. D. Dean", 0.0082, 0.0105, 0], ["555-0142", 0.0048, -0.0005, 0], ["Consulting. Dispute resolution", 0.0040, -0.0095, 1], ["and legacy planning.", 0.0040, -0.0147, 1]]:
+				var t := Label3D.new()
+				t.text = l[0]
+				t.font = load(["res://resources/fonts/Literata-Variable.ttf", "res://resources/fonts/Literata-Italic-Variable.ttf"][l[3]])
+				t.font_size = 96
+				t.outline_size = 0
+				t.pixel_size = float(l[1]) / 96.0
+				t.modulate = Color(0.09, 0.07, 0.06)
+				t.position = Vector3(-0.0045, l[2], 0.0006)      # a little left: whoever reads it has a thumb on the right
+				t.double_sided = false
+				t.render_priority = 5
+				t.texture_filter = BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC
+				n.add_child(t)
+		"lighter", "lighter_lit":         # brass, its lid shut, or thrown back and burning
+			_box(n, Vector3(0.012, 0.038, 0.036), Vector3(0, -0.008, 0), Color(0.62, 0.44, 0.18))
+			if id.get_slice("#", 0) == "lighter":
+				_box(n, Vector3(0.012, 0.017, 0.036), Vector3(0, 0.0205, 0), Color(0.68, 0.49, 0.21))
+			else:
+				_box(n, Vector3(0.012, 0.017, 0.036), Vector3(0, 0.017, 0.030), Color(0.60, 0.42, 0.17), Vector3(1.9, 0, 0))
+				_box(n, Vector3(0.008, 0.012, 0.016), Vector3(0, 0.017, 0.004), Color(0.40, 0.37, 0.33))
+				var f := MeshInstance3D.new()      # the flame: a small leaf of light that always faces the lens
+				var q := QuadMesh.new()
+				q.size = Vector2(0.030, 0.068)
+				q.center_offset = Vector3(0, 0.034, 0)
+				f.mesh = q
+				var fm := ShaderMaterial.new()
+				fm.shader = load("res://assets/shaders/lighter_flame.gdshader")
+				fm.render_priority = 6
+				f.material_override = fm
+				f.position = Vector3(0, 0.021, 0.004)
+				n.add_child(f)
+				var glow := OmniLight3D.new()
+				glow.light_color = Color(1.0, 0.62, 0.26)
+				glow.light_energy = 0.16
+				glow.omni_range = 0.7
+				glow.position = Vector3(0, 0.045, 0.004)
+				n.add_child(glow)
+		"car_lamps":                     # what a car shows of itself in the rain at night; ahead is -z
+			for x: float in [-0.70, 0.70]:
+				_shine(n, Vector3(x, 0.66, 2.12), Color(1.0, 0.10, 0.045), 0.55)
+				_shine(n, Vector3(x, 0.66, 2.13), Color(1.0, 0.12, 0.05), 0.95).set_meta("brake", true)
+				_shine(n, Vector3(x * 0.70, 0.62, 2.13), Color(0.95, 0.93, 0.86), 0.42).set_meta("back", true)
+				_shine(n, Vector3(x * 0.95, 0.66, -2.14), Color(1.0, 0.90, 0.66), 1.1)
+			var dark := _pool(n, Vector3(0, 0.022, 0), Vector2(3.0, 5.6), Color(0, 0, 0, 0.9))      # its own shadow goes with it
+			var dm := dark.material_override as StandardMaterial3D
+			dm.blend_mode = BaseMaterial3D.BLEND_MODE_MIX
+			dm.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+			dm.render_priority = 1
+			(dm.albedo_texture as GradientTexture2D).gradient.colors = PackedColorArray([Color(1, 1, 1, 1), Color(1, 1, 1, 0.9), Color(1, 1, 1, 0.55), Color(1, 1, 1, 0)])
+			_pool(n, Vector3(0, 0.03, 3.5), Vector2(3.2, 3.6), Color(0.42, 0.035, 0.015))
+			_pool(n, Vector3(0, 0.032, 3.2), Vector2(2.6, 2.8), Color(0.20, 0.19, 0.17)).set_meta("back", true)
+			_pool(n, Vector3(0, 0.034, -5.6), Vector2(4.6, 8.0), Color(0.50, 0.40, 0.25))
+		"light":                         # a little of the lamp for what is held near the lens
+			var l := OmniLight3D.new()
+			l.light_color = Color(1.0, 0.74, 0.46)
+			l.light_energy = 0.9
+			l.omni_range = 1.1
+			n.add_child(l)
 		"pen":
 			_round(n, 0.004, 0.003, 0.135, Vector3.ZERO, Color(0.07, 0.07, 0.10))
 		"bills":
@@ -386,6 +465,82 @@ static func _petal(to: Node3D, wide: float, long: float, cup: float, at: Vector3
 
 
 ## the ear of a cup
+## blown and cut: a turned shape from its rings ([radius, height]), see-through (cut_glass.gdshader)
+static func _glass(to: Node3D, rings: Array, level: float, cuts: float, sides: int) -> void:
+	var st := SurfaceTool.new()
+	st.begin(Mesh.PRIMITIVE_TRIANGLES)
+	var square := sides == 4
+	var round_ := 48 if square else sides
+	var spot := func(i: int, k: int) -> Vector3:
+		var a := TAU * i / round_
+		var r := float(rings[k][0])
+		if square:                                   # a square with its corners taken off
+			var c := cos(a)
+			var s := sin(a)
+			r *= pow(pow(absf(c), 7.0) + pow(absf(s), 7.0), -1.0 / 7.0)
+			return Vector3(c * r, float(rings[k][1]), s * r)
+		return Vector3(cos(a) * r, float(rings[k][1]), sin(a) * r)
+	for k in rings.size() - 1:
+		st.set_smooth_group(k if square else 0)
+		for i in round_:
+			for c: Vector2i in [Vector2i(0, 0), Vector2i(1, 0), Vector2i(1, 1), Vector2i(0, 0), Vector2i(1, 1), Vector2i(0, 1)]:
+				st.add_vertex(spot.call(i + c.x, k + c.y))
+	st.generate_normals()
+	var mi := MeshInstance3D.new()
+	mi.mesh = st.commit()
+	var m := ShaderMaterial.new()
+	m.shader = load("res://assets/shaders/cut_glass.gdshader")
+	m.set_shader_parameter("level", level)
+	m.set_shader_parameter("low", float(rings[0][1]))
+	m.set_shader_parameter("high", float(rings[-1][1]))
+	m.set_shader_parameter("cuts", cuts)
+	m.render_priority = 7
+	mi.material_override = m
+	to.add_child(mi)
+	var behind := MeshInstance3D.new()                # the far wall, seen through the near one
+	behind.mesh = mi.mesh
+	var m2 := m.duplicate() as ShaderMaterial
+	m2.shader = Shader.new()
+	m2.shader.code = m.shader.code.replace("cull_back, depth_draw_always", "cull_front, depth_draw_never")
+	m2.render_priority = 6
+	behind.material_override = m2
+	to.add_child(behind)
+
+
+## the dark a small thing leaves right under it on a table, and the light a drink throws beside it; only while it stands there
+static func _stands(to: Node3D, low: float, wide: float, glow: Color) -> void:
+	var under := Node3D.new()
+	under.name = "stands"
+	to.add_child(under)
+	for l: Array in [[Color(0, 0, 0, 0.85), wide * 4.0, Vector3.ZERO, 4], [glow, wide * 3.0, Vector3(wide * 0.9, 0.0005, wide * 0.55), 5]]:
+		var g := GradientTexture2D.new()
+		g.width = 64
+		g.height = 64
+		g.fill = GradientTexture2D.FILL_RADIAL
+		g.fill_from = Vector2(0.5, 0.5)
+		g.fill_to = Vector2(1.0, 0.5)
+		g.gradient = Gradient.new()
+		var c: Color = l[0]
+		g.gradient.offsets = PackedFloat32Array([0.0, 0.62, 1.0])
+		g.gradient.colors = PackedColorArray([c, Color(c.r, c.g, c.b, c.a * 0.55), Color(c.r, c.g, c.b, 0.0)])
+		var q := PlaneMesh.new()
+		q.size = Vector2(l[1], l[1])
+		var m := StandardMaterial3D.new()
+		m.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+		m.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+		m.albedo_texture = g
+		m.render_priority = l[3]
+		m.no_depth_test = false
+		if l[3] == 5:
+			m.blend_mode = BaseMaterial3D.BLEND_MODE_ADD
+		var mi := MeshInstance3D.new()
+		mi.mesh = q
+		mi.material_override = m
+		mi.position = Vector3(0, low + 0.002, 0) + (l[2] as Vector3)
+		mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		under.add_child(mi)
+
+
 static func _ring(to: Node3D, inner: float, outer: float, at: Vector3, color: Color) -> void:
 	var t := TorusMesh.new()
 	t.inner_radius = inner
@@ -410,3 +565,63 @@ static func _piece(to: Node3D, mesh: Mesh, at: Vector3, color: Color, turned: Ve
 	mi.position = at
 	mi.rotation = turned
 	to.add_child(mi)
+
+
+## a lamp seen from where the light goes: a soft round glare
+static func _shine(to: Node3D, at: Vector3, color: Color, wide: float) -> MeshInstance3D:
+	var mi := MeshInstance3D.new()
+	var q := QuadMesh.new()
+	q.size = Vector2.ONE * wide
+	mi.mesh = q
+	var m := StandardMaterial3D.new()
+	m.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	m.blend_mode = BaseMaterial3D.BLEND_MODE_ADD
+	m.billboard_mode = BaseMaterial3D.BILLBOARD_ENABLED
+	m.depth_draw_mode = BaseMaterial3D.DEPTH_DRAW_DISABLED
+	m.albedo_color = color
+	var g := GradientTexture2D.new()
+	g.fill = GradientTexture2D.FILL_RADIAL
+	g.fill_from = Vector2(0.5, 0.5)
+	g.fill_to = Vector2(1.0, 0.5)
+	g.gradient = Gradient.new()
+	g.gradient.offsets = PackedFloat32Array([0.0, 0.16, 0.45, 1.0])
+	g.gradient.colors = PackedColorArray([Color(1, 1, 1, 1), Color(0.8, 0.8, 0.8, 1), Color(0.14, 0.14, 0.14, 1), Color(0, 0, 0, 1)])
+	m.albedo_texture = g
+	m.render_priority = 5
+	mi.material_override = m
+	mi.position = at
+	to.add_child(mi)
+	return mi
+
+
+## light lying on wet ground
+static func _pool(to: Node3D, at: Vector3, wide: Vector2, color: Color) -> MeshInstance3D:
+	var mi := _shine(to, at, color, 1.0)
+	(mi.mesh as QuadMesh).size = wide
+	(mi.material_override as StandardMaterial3D).billboard_mode = BaseMaterial3D.BILLBOARD_DISABLED
+	(mi.material_override as StandardMaterial3D).cull_mode = BaseMaterial3D.CULL_DISABLED
+	((mi.material_override as StandardMaterial3D).albedo_texture as GradientTexture2D).gradient.colors = PackedColorArray([Color(1, 1, 1, 1), Color(0.75, 0.75, 0.75, 1), Color(0.25, 0.25, 0.25, 1), Color(0, 0, 0, 1)])
+	mi.rotation.x = -PI * 0.5
+	return mi
+
+
+## the bill lies a little curled; without its picture (it never goes into the repo) it is a green note like any other
+static func _bill(n: Node3D) -> void:
+	var st := SurfaceTool.new()
+	st.begin(Mesh.PRIMITIVE_TRIANGLES)
+	for i in 24 * 8:
+		for c: Vector2 in [Vector2(0, 0), Vector2(1, 0), Vector2(1, 1), Vector2(0, 0), Vector2(1, 1), Vector2(0, 1)]:
+			var uv := (Vector2(i % 24, i / 24) + c) / Vector2(24, 8)
+			st.set_uv(uv)
+			st.set_smooth_group(0)
+			st.add_vertex(Vector3((uv.x - 0.5) * 0.156, 0.0006 + 0.010 * pow(absf(uv.x - 0.5) * 2.0, 2.6) + 0.0012 * sin(uv.x * 7.0 + uv.y * 2.0), (uv.y - 0.5) * 0.0663))
+	st.generate_normals()
+	_piece(n, st.commit(), Vector3.ZERO, Color(0.42, 0.48, 0.36), Vector3.ZERO)
+	var paper := (n.get_child(0) as MeshInstance3D).material_override as StandardMaterial3D
+	paper.cull_mode = BaseMaterial3D.CULL_DISABLED
+	var pic := Image.new()
+	if FileAccess.file_exists("res://assets/3d/splats/hundred_dollar_bill.webp") and pic.load("res://assets/3d/splats/hundred_dollar_bill.webp") == OK:
+		pic.generate_mipmaps()
+		paper.albedo_texture = ImageTexture.create_from_image(pic)
+		paper.albedo_color = Color(0.92, 0.88, 0.80)
+		paper.texture_filter = BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC

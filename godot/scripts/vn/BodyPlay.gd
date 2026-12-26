@@ -22,7 +22,7 @@ extends RefCounted
 const SIDES := ["l", "r"]
 const MOTION := "res://assets/3d/motion/takes"
 ## a hand that has something in it and stays where the model was made holding it
-const HOLDS := {"frasier_temple": "l"}
+const HOLDS := {"frasier_temple": "l", "dickens_dean": "l"}
 ## who moves how; a list is gone through, one after the other
 const WAYS := {
 	"": {"stand": ["stand", "stand_listen"], "walk": "walk", "talk": ["talk_small", "talk"], "sit": ["sit"], "sit_talk": ["sit_talk"], "big": 0.5},
@@ -80,7 +80,14 @@ var _nod_to := 0.0
 var _speaks_to := 0.0
 var _swell_to := 0.0
 var _sit_to := 0.0
+var heave_by := 0.42            ## how far the back leans for it
+var give := 0.0                 ## seconds an elbow takes to follow its hand (0: at once, as chapters 0 and 1 were staged)
+var _bent := {"l": -1.0, "r": -1.0}
+var _let_go := {"l": {}, "r": {}}
+var rise := 0.0                 ## seconds that getting up or sitting down takes when it is seen; 0: a third of one
+var _rise := {"goal": -1.0, "from": 0.0, "t": 1.0}
 var _by: Dictionary = {"l": {}, "r": {}}
+var _way: Dictionary = {"l": {}, "r": {}}      # a hand on its way in a set time ("takes"): from where, and how long already
 var _roll := {"l": null, "r": null}          # how far each forearm is turned; null is wherever it wants
 var _own_to: Dictionary = {"l": 0.0, "r": 0.0}
 var _seed := 0.0
@@ -274,6 +281,8 @@ func settle() -> void:
 	_nod = nod
 	_sit_to = 1.0 if seat >= 0.0 else 0.0
 	_sit = _sit_to
+	if give > 0.0:                                # (chapters 0 and 1 keep their hands as they were set)
+		_calm_chest = null                        # put into a chair, his hands are on the desk at once, not four seconds later
 
 
 func step(delta: float) -> void:
@@ -292,7 +301,8 @@ func step(delta: float) -> void:
 	_speaks_to = lerpf(_speaks_to, 1.0 if _quiet < 0.7 else 0.0, turns)
 	_speaks = lerpf(_speaks, _speaks_to, turns)
 	# each goes by way of a second one, so that nothing starts at full speed (Andy, 2026-12-24: "some jerkiness" at the cuts)
-	_lean_to = _lean_to.lerp(lean, 1.0 - exp(-4.6 * delta))
+	var heave := heave_by if rise > 0.0 and float(_rise["t"]) < 0.5 and absf(float(_rise["from"]) - float(_rise["goal"])) > 0.5 else 0.0
+	_lean_to = _lean_to.lerp(lean + Vector2(0.0, heave), 1.0 - exp(-4.6 * delta))
 	_lean = _lean.lerp(_lean_to, 1.0 - exp(-4.6 * delta))
 	_gaze_to = _gaze_to.lerp(gaze, 1.0 - exp(-3.8 * delta))
 	_gaze = _gaze.lerp(_gaze_to, 1.0 - exp(-3.8 * delta))
@@ -300,8 +310,17 @@ func step(delta: float) -> void:
 	_turn = lerpf(_turn, _turn_to, 1.0 - exp(-4.6 * delta))
 	_nod_to = lerpf(_nod_to, nod, 1.0 - exp(-5.6 * delta))
 	_nod = lerpf(_nod, _nod_to, 1.0 - exp(-5.6 * delta))
-	_sit_to = lerpf(_sit_to, 1.0 if seat >= 0.0 else 0.0, 1.0 - exp(-7.4 * delta))
-	_sit = lerpf(_sit, _sit_to, 1.0 - exp(-7.4 * delta))
+	var goal := 1.0 if seat >= 0.0 else 0.0
+	if goal != float(_rise["goal"]):
+		_rise = {"goal": goal, "from": _sit, "t": 0.0}
+	if rise > 0.0:                             # the weight goes forward over the feet first, then the knees do the rest
+		_rise["t"] = minf(float(_rise["t"]) + delta / rise, 1.0)
+		var k := float(_rise["t"])
+		_sit = lerpf(float(_rise["from"]), goal, k * k * k * (10.0 - 15.0 * k + 6.0 * k * k))
+		_sit_to = _sit
+	else:
+		_sit_to = lerpf(_sit_to, goal, 1.0 - exp(-7.4 * delta))
+		_sit = lerpf(_sit, _sit_to, 1.0 - exp(-7.4 * delta))
 	if seat >= 0.0:
 		_seat = seat / size
 	_go = lerpf(_go, pace, 1.0 - exp(-7.0 * delta))
@@ -443,6 +462,7 @@ func _arm(s: String, delta: float, breath: float, over: Basis, hips_q: Quaternio
 		if not order.has("elbow"):            # elbows go back and a little out, and down for a hand held high
 			goal["elbow"] = Vector3(0.30 * x, -0.45 - maxf(0.0, (order["at"] as Vector3).y - 1.1) * 3.0, -0.8)
 		var k := 1.0 if own < 0.02 else 1.0 - exp(-float(order.get("ease", 5.0)) * 1.8 * delta)
+		var was_there := n.duplicate()
 		var by_way: Dictionary = _by[s]
 		for key: String in ["at", "curl", "elbow"]:
 			by_way[key] = lerp(by_way.get(key, n[key]), goal[key], k)
@@ -451,13 +471,49 @@ func _arm(s: String, delta: float, breath: float, over: Basis, hips_q: Quaternio
 		by_way["fingers"] = turned * Vector3.UP
 		by_way["palm"] = turned * Vector3.BACK
 		turned = _facing(n["fingers"], n["palm"]).slerp(turned, k)
+		var way: Dictionary = _way[s]
+		if order.has("takes") and own >= 0.02:        # the way a hand really goes: slowly off, quickest half way, softly there
+			if way.get("id") != order.get("id"):
+				way = {"id": order.get("id"), "t": 0.0, "from": was_there}
+				_way[s] = way
+			way["t"] = float(way["t"]) + delta
+			var u := clampf(float(way["t"]) / float(order["takes"]), 0.0, 1.0)
+			u = u * u * u * (10.0 + u * (6.0 * u - 15.0))
+			var from_: Dictionary = way["from"]
+			for key: String in ["at", "curl", "elbow"]:
+				n[key] = lerp(from_[key], goal[key], u)
+				by_way[key] = n[key]
+			turned = _facing(from_["fingers"], from_["palm"]).slerp(_facing(goal["fingers"], goal["palm"]), u)
+			by_way["fingers"] = turned * Vector3.UP
+			by_way["palm"] = turned * Vector3.BACK
+		elif order.has("takes"):
+			_way[s] = {"id": order.get("id"), "t": 99.0, "from": goal}
+		else:
+			_way[s] = {}
 		n["fingers"] = turned * Vector3.UP
 		n["palm"] = turned * Vector3.BACK
 	if tops.is_valid() and not order.has("through"):
 		n = n.duplicate()                      # what is asked for stays as it was
 		_over_the_table(s, n, delta, own)
-	_own_to[s] = lerpf(_own_to[s], 0.0 if order.is_empty() else most, 1.0 - exp(-(5.6 if order.is_empty() else 7.4) * delta))
-	own = lerpf(own, _own_to[s], 1.0 - exp(-(5.6 if order.is_empty() else 7.4) * delta))
+	var takes_on := 5.6 if order.is_empty() else minf(7.4, 5.2 / float(order["takes"])) if order.has("takes") else 7.4
+	_own_to[s] = lerpf(_own_to[s], 0.0 if order.is_empty() else most, 1.0 - exp(-takes_on * delta))
+	own = lerpf(own, _own_to[s], 1.0 - exp(-takes_on * delta))
+	if give > 0.0 and order.is_empty():      # a hand that is let go drifts back to its side, it doesn't drop
+		if not (_let_go[s] as Dictionary).has("free"):
+			_let_go[s] = {"free": true, "t": 0.0, "own": _own[s]}
+		_let_go[s]["t"] = float(_let_go[s]["t"]) + delta / 1.1
+		var gone := minf(float(_let_go[s]["t"]), 1.0)
+		own = float(_let_go[s]["own"]) * (1.0 - gone * gone * gone * (10.0 + gone * (6.0 * gone - 15.0)))
+		_own_to[s] = own
+	elif give > 0.0 and order.has("takes"):  # nor does a free one jump to its work
+		if (_let_go[s] as Dictionary).get("id") != order.get("id"):
+			_let_go[s] = {"id": order.get("id"), "t": 0.0, "own": _own[s]}
+		_let_go[s]["t"] = float(_let_go[s]["t"]) + delta / float(order["takes"])
+		var come := minf(float(_let_go[s]["t"]), 1.0)
+		own = lerpf(float(_let_go[s]["own"]), most, come * come * come * (10.0 + come * (6.0 * come - 15.0)))
+		_own_to[s] = own
+	else:
+		_let_go[s] = {}
 	_own[s] = own
 	# the shoulder gives a little toward a hand that reaches
 	var chest: Basis = _rot["chest"]
@@ -479,6 +535,13 @@ func _arm(s: String, delta: float, breath: float, over: Basis, hips_q: Quaternio
 		var d := clampf(to.length(), absf(la - lb) + 0.02, (la + lb) * 0.997)
 		to = to.normalized()
 		var ca := clampf((la * la + d * d - lb * lb) / (2.0 * la * d), -1.0, 1.0)
+		if give > 0.0:                         # an arm stretched out straight bends a lot for the first inch the hand comes back: the elbow takes a moment over it, and the hand goes with it
+			var bent_ := acos(ca)
+			_bent[s] = bent_ if float(_bent[s]) < 0.0 else lerpf(_bent[s], bent_, 1.0 - exp(-delta / give))
+			ca = cos(_bent[s])
+			var off := la * sin(_bent[s])
+			if off < lb:
+				d = la * ca + sqrt(lb * lb - off * off)
 		var pole: Vector3 = (n["elbow"] as Vector3)
 		pole = (pole - to * pole.dot(to)).normalized()
 		var a := (to * ca + pole * sqrt(1.0 - ca * ca)).normalized()
