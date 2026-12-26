@@ -212,6 +212,15 @@ light_energy = 1.4
 shadow_enabled = false
 omni_range = 4.5
 
+; (pass 856) the counter turned to run N-S off the east wall, Skip's back to it: the tube over his aisle
+; (Tube_Counter) lights his face, the register and the cigarette wall behind him
+[node name="Tube_Counter_Practical" type="OmniLight3D" parent="."]
+position = Vector3(5.050, 2.750, -2.050)
+light_color = Color(0.90, 0.93, 0.96, 1)
+light_energy = 1.3
+shadow_enabled = false
+omni_range = 4.0
+
 [node name="Canopy_Spill" type="OmniLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2, 2.5)
 light_color = Color(0.8, 0.86, 0.95, 1)
@@ -446,9 +455,11 @@ metadata/fov = 45.0
 ; (pass 449) "Skip Donnelly is ... vaping behind the counter": the vape and his phone on the counter top, from his
 ; stool's side. It was `insert counter`, 0.58 m off the floor on a case of bags behind the counter (the part named
 ; "Counter" nearest the lens); the counter itself is the view's own frame.
+; (pass 856) the counter runs N-S now, Skip's side east: from his stool, looking west and down at the phone
+; and the vape on the counter top by the register
 [node name="shot_insert_vape__nexcorp_gas_go" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(3.220, 1.500, -2.450)
-rotation = Vector3(-0.4636, -3.1297, 0.0)
+position = Vector3(5.250, 1.500, -1.950)
+rotation = Vector3(-0.5810, 1.5708, 0.0)
 metadata/fov = 24.0
 
 ; ── THE DREAM'S FACES (pass 449, nexcorp_gas_go_dream): "Sam comes in ... leans across the counter". The set's
@@ -456,18 +467,20 @@ metadata/fov = 24.0
 ; west end by the door, he behind it.
 ; Sam from behind the counter: the glass door and the lit canopy behind her (square to the south wall it was one
 ; window pane 2.2 m off — vantage_obstruction: OBSTRUCTED 56 %)
+; (pass 856) from Skip's aisle behind the turned counter, west-south-west: Sam at the register, the door behind her
 [node name="shot_closeup_sam__nexcorp_gas_go_dream" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(3.600, 1.580, -2.200)
-rotation = Vector3(-0.0200, 2.2036, 0.0)
+position = Vector3(5.150, 1.580, -2.300)
+rotation = Vector3(-0.0200, 2.0757, 0.0)
 metadata/fov = 42.0
 
-; Diego, behind the counter, from where she stands
+; Diego, behind the counter, from where she stands (pass 856: 3.1 m back across the store floor, so the cigarette
+; wall behind him is a background and not the whole frame: at 2.5 m the east wall filled 78 %)
 [node name="shot_closeup_person__nexcorp_gas_go_dream" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(2.070, 1.580, -1.000)
-rotation = Vector3(-0.0200, -0.8412, 0.0)
+position = Vector3(2.900, 1.580, -1.200)
+rotation = Vector3(-0.0200, -1.2220, 0.0)
 metadata/fov = 42.0
 
 [node name="shot_closeup_person_b__nexcorp_gas_go_dream" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(3.600, 1.580, -2.200)
-rotation = Vector3(-0.0200, 2.2036, 0.0)
+position = Vector3(5.150, 1.580, -2.300)
+rotation = Vector3(-0.0200, 2.0757, 0.0)
 metadata/fov = 42.0

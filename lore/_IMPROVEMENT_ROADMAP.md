@@ -3956,6 +3956,22 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-26 · pass 856: the Gas & Go clerk's back to the wall (the user, on a screenshot: "clerks
+don't have their back and the register open to most the store behind them. They're usually with their
+backs to the wall").** The counter ran along the front glass: Skip's side faced the whole store and his
+register looked at the window. Now it runs N-S off the east wall (build_nexcorp_gas_go.py, CTR_*):
+Skip between it and the wall with the cigarettes behind him, facing the door and the aisle, the east
+picture window (the text's "counter window", ch1 n10, n16) at his right hand so he still sees the pumps
+and not the lot behind the car wash; the register and the pump controller screen him, the impulse rack
+and the lottery case face the customer. The tube over his aisle is a practical in the .tscn; the
+camera presets, the vape insert and the dream's two faces moved with him; the ATM, the hiring poster
+and the controller screen's hero-art spots moved in the roster. Room gates clean; rendered day and
+night. New report tool: tools/audit/clerk_back_audit.py (the clerk's side from the cash drawer or the
+stool, and the first tall thing behind them). Clear: the Kwik Stop, Chillwave, both comic shops, El
+Rancho, the Pit Stop, the Salty Tome, the Gas & Go. Draft 2 targets (read each by eye: a counter stool
+can be a customer's): Apple Peddler, the Bindery, Board Lords, the diner, Hans's bakery front, the
+Honolulu game store, the riverboat bar; the supermarket's checkouts are open by design.
+
 **2026-12-25 · pass 855: the light synth, draft 4 (Andy: "the visualizers should also be
 expanded" / "a splat of the album art might be neat as a visualizer").** Three new modes in
 scenes/menu/MusicVisualizer.gd. ALBUM IN DEPTH: the playing track's cover stood up as ~10,800 soft

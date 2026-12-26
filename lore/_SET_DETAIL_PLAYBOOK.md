@@ -84,6 +84,18 @@ henderson) got there by accumulating exactly these layers.
 
 ## Recent lessons
 
+### 2026-12-26 · a clerk stands with the wall behind and the store in front (pass 856)
+
+- A shop counter is placed by where the clerk STANDS: between the counter and a wall (cigarettes,
+  lottery, the back bar behind them), facing the door and the floor, the register's screen and drawer
+  to the clerk. Never the clerk's back to the aisles, never the register looking at the front glass.
+- The text's sightlines decide which wall: the Gas & Go's "counter window" had to stay at Skip's hand,
+  so the counter runs off the east wall by the east picture window, not along the front.
+- Turning a counter moves everything framed on it: the camera presets, the inserts on its top, the
+  faces across it, the practical over the clerk, the hero art spots beside it.
+- `tools/audit/clerk_back_audit.py` reports each register's clerk side and what is behind them; a
+  stool near a register can be a customer's, so read an OPEN by eye before moving anything.
+
 ### 2026-12-20 · real dimensions for the things people use; nothing hangs off glass (pass 798)
 
 **What happened.** The user, on the first renders of two pass-797 sets:

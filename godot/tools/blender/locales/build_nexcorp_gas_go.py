@@ -226,46 +226,63 @@ def build_shell():
 
 
 # ════════════════════════════════════════════════════════════════
-# COUNTER + REGISTER (Skip's post · NE)
+# COUNTER + REGISTER (Skip's post · along the EAST wall, by the front glass)
 # ════════════════════════════════════════════════════════════════
+# (2026-12-25, pass 856 · the user: "clerks don't have their back and the
+# register open to most the store behind them. They're usually with their
+# backs to the wall.") The counter ran along the front glass, Skip's side to
+# the whole store and the register looking at the window. Now it runs N-S off
+# the east wall: Skip stands between it and the wall, the cigarettes behind
+# him, facing the door and the aisle; the east picture window is at his right
+# hand, so "the counter window" (ch1 n10, n16) still shows him the pumps and
+# the street, and the lot behind the car wash is still out of his sight.
+CTR_X, CTR_Y = 4.40, 2.05        # the counter body's centre
+CTR_LEN = 3.60                   # along Y: 0.25 .. 3.85, its south end 0.15 m off the front wall's face
+CTR_BACK = CTR_X + 0.30          # the body's east face: Skip's side (his aisle is 1.2 m, to the wall at 5.90)
+CTR_TOP = 1.07
+
+
 def build_counter():
-    cx, cy = 3.5, 1.4
-    make_box("Counter", (cx, cy, 0.50), (4.0, 0.60, 1.00), COL_COUNTER_LAMINATE)
-    make_box("Counter_Top", (cx, cy, 1.04),
-             (4.10, 0.70, 0.06), COL_METAL_BLACK)
-    # Register
-    make_box("Register_Body", (cx - 1.0, cy + 0.10, 1.23),   # on the top
-             (0.36, 0.40, 0.32), (0.20, 0.20, 0.22, 1.0))
-    make_box("Register_Display", (cx - 1.0, cy + 0.32, 1.40),
-             (0.30, 0.04, 0.10), (0.10, 0.32, 0.16, 1.0))
-    # Fuel-pump controller (NexCorp distinctive — Kwik Stop doesn't have)
-    make_box("PumpController", (cx + 0.5, cy + 0.10, 1.27),   # on the top (2026-09-23: 3 cm over it)
-             (0.80, 0.40, 0.40), (0.32, 0.34, 0.38, 1.0))
-    make_box("PumpController_Screen", (cx + 0.5, cy + 0.32, 1.39),
-             (0.74, 0.04, 0.20), (0.42, 0.62, 0.88, 1.0))
-    # 8 pump-station status LEDs (a row, mostly green, one red)
+    cx, cy = CTR_X, CTR_Y
+    make_box("Counter", (cx, cy, 0.50), (0.60, CTR_LEN, 1.00), COL_COUNTER_LAMINATE)
+    make_box("Counter_Top", (cx - 0.05, cy, 1.04),      # the top overhangs the customer's side
+             (0.70, CTR_LEN + 0.10, 0.06), COL_METAL_BLACK)
+    # Register: the south end, by the window; its screen to Skip (east)
+    ry = 1.30
+    make_box("Register_Body", (cx + 0.05, ry, 1.23),   # on the top
+             (0.40, 0.36, 0.32), (0.20, 0.20, 0.22, 1.0))
+    make_box("Register_Display", (cx + 0.27, ry, 1.40),
+             (0.04, 0.30, 0.10), (0.10, 0.32, 0.16, 1.0))
+    # Fuel-pump controller (NexCorp distinctive — Kwik Stop doesn't have),
+    # beside the register, its screen to Skip
+    pcy = 2.55
+    make_box("PumpController", (cx + 0.05, pcy, 1.27),   # on the top
+             (0.40, 0.80, 0.40), (0.32, 0.34, 0.38, 1.0))
+    make_box("PumpController_Screen", (cx + 0.27, pcy, 1.39),
+             (0.04, 0.74, 0.20), (0.42, 0.62, 0.88, 1.0))
+    # 8 pump-station status LEDs (a row, mostly green, one red), on the face Skip sees
     for i in range(8):
         led_col = (0.96, 0.18, 0.16, 1.0) if i == 3 else (0.32, 0.86, 0.42, 1.0)
         make_box(f"Pump_LED_{i}",
-                 (cx + 0.5 - 0.30 + i * 0.08, cy + 0.3025, 1.17),   # on the controller's face (2026-09-22: 4 cm off it)
-                 (0.04, 0.005, 0.04), led_col)
-    # Stool — BEHIND the counter (Skip's side). At cy+0.32 the seat
-    # was buried 0.14m in the counter body.
-    make_cyl("Stool_Seat", (cx, cy + 0.62, 0.66),
+                 (cx + 0.2525, pcy - 0.30 + i * 0.08, 1.17),
+                 (0.005, 0.04, 0.04), led_col)
+    # Stool — Skip's side, in his aisle
+    sx, sy = CTR_BACK + 0.42, 2.00
+    make_cyl("Stool_Seat", (sx, sy, 0.66),
              0.16, 0.04, COL_LOCKER_GREY, segments=10)
-    make_cyl("Stool_Post", (cx, cy + 0.62, 0.34),
+    make_cyl("Stool_Post", (sx, sy, 0.34),
              0.030, 0.60, COL_METAL_BLACK)
-    make_cyl("Stool_Base", (cx, cy + 0.62, 0.02),   # on the floor
+    make_cyl("Stool_Base", (sx, sy, 0.02),   # on the floor
              0.20, 0.04, COL_METAL_BLACK, segments=8)
-    # Back-wall cigarette + stock shelves — north wall, west of the
-    # office. They used to sit at x≈4.0, y=8.85, which ran them
-    # straight THROUGH the office's west glass partition.
-    cig_x = 0.6
-    cig_y = 8.78
+    # The cigarette wall: behind Skip, on the east wall (it stood on the north
+    # wall, the far side of the store from the register, which no store does)
+    cig_x = 5.79
     for sh in range(3):
         shz = 1.40 + sh * 0.42
-        make_box(f"CigShelf_{sh}", (cig_x, cig_y, shz),
-                 (3.20, 0.22, 0.02), (0.72, 0.60, 0.46, 1.0))
+        make_box(f"CigShelf_{sh}", (cig_x, cy, shz),
+                 (0.22, 3.20, 0.02), (0.72, 0.60, 0.46, 1.0))
+    # the tube over the counter (Tube_Counter_Practical in the .tscn is its light)
+    make_box("Tube_Counter", (5.05, cy, CEIL_Z - 0.03), (0.40, 1.80, 0.06), (0.96, 0.96, 0.92, 1.0))
 
 
 # ════════════════════════════════════════════════════════════════
@@ -494,40 +511,61 @@ def build_merchandise_2026_10():
                      (0.16, 0.30, 0.62, 1.0))
     make_box("Aisle_Endcap_Water_Sign", (ax + 2.78, ay, 0.75), (0.36, 0.02, 0.18), (0.96, 0.86, 0.20, 1.0))
 
-    # Skip's counter (top at 1.07): the lottery case, the impulse rack on the
-    # customer face, and on his side his phone and his vape
-    cx, cy = 3.5, 1.4
-    top = 1.07
-    make_box("Lottery_Case", (cx + 1.45, cy - 0.05, top + 0.18), (0.56, 0.24, 0.36), (0.80, 0.86, 0.90, 1.0))
+    # Skip's counter (top at 1.07; it runs N-S, the customer's face west,
+    # his side east): the lottery case at its north end, the impulse rack on
+    # the customer face, the tip jar by the register, his phone and his vape
+    cx, cy = CTR_X, CTR_Y
+    top = CTR_TOP
+    make_box("Lottery_Case", (cx - 0.20, 3.45, top + 0.18), (0.24, 0.56, 0.36), (0.80, 0.86, 0.90, 1.0))
     for k in range(6):
-        make_box(f"Lottery_Case_Roll_{k}", (cx + 1.24 + k * 0.085, cy - 0.17, top + 0.18), (0.07, 0.004, 0.30),
+        make_box(f"Lottery_Case_Roll_{k}", (cx - 0.32, 3.24 + k * 0.085, top + 0.18), (0.004, 0.07, 0.30),
                  BRAND_TINTS[(k * 3) % len(BRAND_TINTS)])
-    make_box("Impulse_Rack", (cx - 0.20, cy - 0.33, 0.60), (1.10, 0.06, 0.70), COL_METAL_BLACK)
+    make_box("Impulse_Rack", (cx - 0.33, cy, 0.60), (0.06, 1.10, 0.70), COL_METAL_BLACK)
     for r in range(3):
         for k in range(8):
-            make_box(f"Impulse_Rack_Gum_{r}_{k}", (cx - 0.68 + k * 0.135, cy - 0.366, 0.38 + r * 0.22), (0.11, 0.012, 0.16),
+            make_box(f"Impulse_Rack_Gum_{r}_{k}", (cx - 0.366, cy - 0.48 + k * 0.135, 0.38 + r * 0.22), (0.012, 0.11, 0.16),
                      BRAND_TINTS[(r * 5 + k) % len(BRAND_TINTS)])
     from _props.objects import make_smartphone
-    make_smartphone("Skip_Phone", cx - 0.35, cy + 0.22, (top + 0.004) - 0.004, state="lock", along="Y", w=0.075, l=0.150)   # (pass 456) a phone, not a dark slab
-    make_cyl("Skip_Vape", (cx - 0.20, cy + 0.20, top + 0.009), 0.009, 0.11, (0.22, 0.24, 0.30, 1.0), axis='X', segments=6)
-    make_cyl("Skip_Vape_Tip", (cx - 0.14, cy + 0.20, top + 0.009), 0.006, 0.02, (0.70, 0.72, 0.74, 1.0), axis='X', segments=6)
-    make_cyl("Tip_Jar", (cx - 1.55, cy - 0.10, top + 0.08), 0.06, 0.16, (0.80, 0.86, 0.90, 1.0), segments=10)
-    make_box("Tip_Jar_Label", (cx - 1.55, cy - 0.161, top + 0.08), (0.06, 0.002, 0.04), (0.94, 0.92, 0.86, 1.0))
+    make_smartphone("Skip_Phone", cx + 0.22, 1.85, (top + 0.004) - 0.004, state="lock", along="X", w=0.075, l=0.150)   # (pass 456) a phone, not a dark slab
+    make_cyl("Skip_Vape", (cx + 0.20, 2.02, top + 0.009), 0.009, 0.11, (0.22, 0.24, 0.30, 1.0), axis='Y', segments=6)
+    make_cyl("Skip_Vape_Tip", (cx + 0.20, 2.08, top + 0.009), 0.006, 0.02, (0.70, 0.72, 0.74, 1.0), axis='Y', segments=6)
+    make_cyl("Tip_Jar", (cx - 0.18, 1.80, top + 0.08), 0.06, 0.16, (0.80, 0.86, 0.90, 1.0), segments=10)
+    make_box("Tip_Jar_Label", (cx - 0.241, 1.80, top + 0.08), (0.002, 0.06, 0.04), (0.94, 0.92, 0.86, 1.0))
 
-    # the cigarette wall as PACKS, by brand, and the vape row under it
-    cig_x, cig_y = 0.6, 8.78
+    # the cigarette wall as PACKS, by brand, behind Skip on the east wall
+    cig_x, cig_y = 5.79, CTR_Y
     brands = ((0.96, 0.96, 0.94, 1.0), (0.82, 0.16, 0.14, 1.0), (0.86, 0.72, 0.36, 1.0), (0.22, 0.52, 0.32, 1.0),
               (0.16, 0.30, 0.62, 1.0), (0.12, 0.12, 0.14, 1.0))
     for sh in range(3):
         shz = 1.40 + sh * 0.42
         for k in range(26):
-            px = cig_x - 1.50 + k * 0.12
+            py = cig_y - 1.50 + k * 0.12
             col = brands[(k // 4 + sh) % len(brands)]
             for r in range(2):
-                make_box(f"CigShelf_{sh}_Pack_{k}_{r}", (px + r * 0.055, cig_y - 0.05, shz + 0.055), (0.05, 0.025, 0.09), col)
-            make_box(f"CigShelf_{sh}_Pack_{k}_Cap", (px + 0.0275, cig_y - 0.0635, shz + 0.085), (0.105, 0.002, 0.03),
+                make_box(f"CigShelf_{sh}_Pack_{k}_{r}", (cig_x - 0.05, py + r * 0.055, shz + 0.055), (0.025, 0.05, 0.09), col)
+            make_box(f"CigShelf_{sh}_Pack_{k}_Cap", (cig_x - 0.0635, py + 0.0275, shz + 0.085), (0.002, 0.105, 0.03),
                      (0.94, 0.94, 0.92, 1.0) if col != (0.96, 0.96, 0.94, 1.0) else (0.82, 0.16, 0.14, 1.0))
-    make_box("CigShelf_Header", (cig_x, cig_y + 0.11, 2.72), (3.20, 0.02, 0.18), COL_WALL_NEXCORP)
+    make_box("CigShelf_Header", (cig_x + 0.10, cig_y, 2.72), (0.02, 3.20, 0.18), COL_WALL_NEXCORP)
+
+    # where the cigarettes stood (the north wall, between the locker room and
+    # the office): a pair of reach-in drink coolers, as the back of a gas
+    # station is — water, soda and energy drinks behind glass
+    from _props.structure import make_case_shell
+    for u, ux in enumerate((0.05, 1.10)):
+        uy = 8.50
+        make_case_shell(f"DrinkCooler_{u}_Body", (ux, uy, 1.15), (1.00, 0.80, 2.30), (0.42, 0.42, 0.46, 1.0), open_face='-Y')
+        make_box(f"DrinkCooler_{u}_Glint", (ux - 0.26, uy - 0.385, 1.15), (0.03, 0.004, 2.26), (0.86, 0.90, 0.92, 1.0))
+        make_box(f"DrinkCooler_{u}_Header", (ux, uy - 0.40, 2.24), (0.98, 0.004, 0.10), COL_WALL_NEXCORP)
+        for sh in range(4):
+            shz = 0.30 + sh * 0.48
+            make_box(f"DrinkCooler_{u}_Shelf_{sh}", (ux, uy + 0.005, shz), (0.96, 0.75, 0.02), COL_METAL_STEEL)
+            for b in range(5):
+                bx = ux - 0.36 + b * 0.18
+                tint = BRAND_TINTS[(u * 11 + sh * 5 + b) % len(BRAND_TINTS)]
+                tall = 0.24 if (sh + b) % 3 else 0.16          # a bottle or a can
+                make_cyl(f"DrinkCooler_{u}_Drink_{sh}_{b}", (bx, uy - 0.20, shz + 0.01 + tall / 2.0), 0.034, tall, tint, segments=8)
+                make_cyl(f"DrinkCooler_{u}_Drink_{sh}_{b}_Cap", (bx, uy - 0.20, shz + 0.01 + tall + 0.008), 0.016, 0.016,
+                         (0.94, 0.94, 0.92, 1.0), segments=6)
 
     # a roller grill by the coffee: eight rollers, five dogs
     gx, gy = -5.0, 4.55
@@ -550,24 +588,25 @@ def build_skips_side_2026_10():
     drop safe, the receipt rolls, his little cooler, the trash can; the
     fatigue mat he stands on. The east wall: the ice merchandiser, the
     ATM, the hiring poster."""
-    cx, cy = 3.5, 1.4
-    back = cy + 0.30                            # the counter body's north face
+    back = CTR_BACK                             # the counter body's east face (pass 856: it runs N-S now)
     # on the floor against the body's back face (it is a solid box): the
-    # case of bags, the drop safe with the receipt rolls on it
-    make_box("Counter_Back_Bags_Case", (cx - 1.30, back + 0.10, 0.065), (0.50, 0.20, 0.13), (0.94, 0.94, 0.92, 1.0))
-    make_box("Counter_Back_Bags_Case_Logo", (cx - 1.30, back + 0.201, 0.065), (0.20, 0.003, 0.08), COL_WALL_NEXCORP)
-    make_box("Counter_Back_Safe", (cx + 0.60, back + 0.14, 0.21), (0.46, 0.28, 0.42), (0.20, 0.20, 0.22, 1.0))
-    make_cyl("Counter_Back_Safe_Dial", (cx + 0.60, back + 0.285, 0.26), 0.035, 0.012, (0.70, 0.70, 0.68, 1.0), axis='Y', segments=10)
-    make_box("Counter_Back_Safe_Slot", (cx + 0.60, back + 0.282, 0.38), (0.24, 0.004, 0.02), (0.08, 0.08, 0.09, 1.0))
+    # case of bags at the window end, the drop safe with the receipt rolls on
+    # it at the north end (Skip's way out of his aisle passes it: 0.92 m)
+    make_box("Counter_Back_Bags_Case", (back + 0.10, 0.58, 0.065), (0.20, 0.50, 0.13), (0.94, 0.94, 0.92, 1.0))
+    make_box("Counter_Back_Bags_Case_Logo", (back + 0.201, 0.58, 0.065), (0.003, 0.20, 0.08), COL_WALL_NEXCORP)
+    make_box("Counter_Back_Safe", (back + 0.14, 3.58, 0.21), (0.28, 0.46, 0.42), (0.20, 0.20, 0.22, 1.0))
+    make_cyl("Counter_Back_Safe_Dial", (back + 0.285, 3.58, 0.26), 0.035, 0.012, (0.70, 0.70, 0.68, 1.0), axis='X', segments=10)
+    make_box("Counter_Back_Safe_Slot", (back + 0.282, 3.58, 0.38), (0.004, 0.24, 0.02), (0.08, 0.08, 0.09, 1.0))
     for k in range(4):
-        make_cyl(f"Counter_Back_Safe_Receipt_Roll_{k}", (cx + 0.47 + k * 0.09, back + 0.14, 0.46), 0.04, 0.08, (0.96, 0.96, 0.94, 1.0),
-                 axis='Y', segments=10)
-    make_box("Skip_Cooler", (cx + 1.25, back + 0.24, 0.20), (0.46, 0.32, 0.40), (0.86, 0.22, 0.18, 1.0))
-    make_box("Skip_Cooler_Lid", (cx + 1.25, back + 0.24, 0.415), (0.48, 0.34, 0.03), (0.94, 0.94, 0.92, 1.0))
-    make_cyl("Skip_Cooler_Energy_Can", (cx + 1.18, back + 0.24, 0.49), 0.03, 0.12, (0.16, 0.16, 0.18, 1.0), segments=8)
-    make_box("Skip_Fatigue_Mat", (cx, back + 0.55, 0.008), (2.40, 0.70, 0.016), (0.12, 0.12, 0.13, 1.0))
-    make_cyl("Counter_Back_Trash", (cx - 1.75, back + 0.30, 0.28), 0.17, 0.56, (0.26, 0.28, 0.30, 1.0), segments=12)
-    make_cyl("Counter_Back_Trash_Liner", (cx - 1.75, back + 0.30, 0.565), 0.175, 0.03, (0.10, 0.10, 0.10, 1.0), segments=12)
+        make_cyl(f"Counter_Back_Safe_Receipt_Roll_{k}", (back + 0.14, 3.45 + k * 0.09, 0.46), 0.04, 0.08, (0.96, 0.96, 0.94, 1.0),
+                 axis='X', segments=10)
+    # his cooler against the east wall at the window end, the trash in the corner
+    make_box("Skip_Cooler", (5.74, 1.00, 0.20), (0.32, 0.46, 0.40), (0.86, 0.22, 0.18, 1.0))
+    make_box("Skip_Cooler_Lid", (5.74, 1.00, 0.415), (0.34, 0.48, 0.03), (0.94, 0.94, 0.92, 1.0))
+    make_cyl("Skip_Cooler_Energy_Can", (5.74, 0.93, 0.49), 0.03, 0.12, (0.16, 0.16, 0.18, 1.0), segments=8)
+    make_box("Skip_Fatigue_Mat", (back + 0.47, 2.10, 0.008), (0.70, 2.30, 0.016), (0.12, 0.12, 0.13, 1.0))
+    make_cyl("Counter_Back_Trash", (5.66, 0.45, 0.28), 0.17, 0.56, (0.26, 0.28, 0.30, 1.0), segments=12)
+    make_cyl("Counter_Back_Trash_Liner", (5.66, 0.45, 0.565), 0.175, 0.03, (0.10, 0.10, 0.10, 1.0), segments=12)
     # the east wall: the ice merchandiser by the door, the ATM, the poster
     # the ice merchandiser stands OUTSIDE by the door, as gas stations keep
     # it (2026-10-07: inside it left 0.38 m to the counter and 0.90 m to
@@ -579,12 +618,14 @@ def build_skips_side_2026_10():
     for k in range(2):
         make_box(f"Ice_Merchandiser_Door_{k}", (ix - 0.32 + k * 0.64, iy - 0.381, 0.80), (0.60, 0.004, 1.10), (0.84, 0.88, 0.92, 1.0))
         make_box(f"Ice_Merchandiser_Handle_{k}", (ix - 0.08 + k * 0.16, iy - 0.40, 0.95), (0.03, 0.03, 0.30), COL_METAL_STEEL)
-    make_box("ATM_Body", (5.66, 5.05, 0.80), (0.48, 0.60, 1.60), (0.30, 0.32, 0.36, 1.0))
-    make_box("ATM_Screen", (5.418, 5.05, 1.30), (0.004, 0.34, 0.24), (0.36, 0.56, 0.78, 1.0))
-    make_box("ATM_Keypad", (5.38, 5.05, 1.05), (0.08, 0.30, 0.03), (0.60, 0.60, 0.62, 1.0))
-    make_box("ATM_Topper", (5.66, 5.05, 1.70), (0.48, 0.60, 0.20), COL_WALL_NEXCORP)
-    make_box("Hiring_Poster", (5.895, 1.40, 1.55), (0.006, 0.46, 0.62), (0.96, 0.92, 0.36, 1.0))
-    make_box("Hiring_Poster_Header", (5.891, 1.40, 1.78), (0.002, 0.40, 0.10), COL_WALL_NEXCORP)
+    # (pass 856) the ATM up the wall against the office, clear of Skip's way
+    # out of his aisle; the hiring poster beside the counter's north end
+    make_box("ATM_Body", (5.66, 5.62, 0.80), (0.48, 0.60, 1.60), (0.30, 0.32, 0.36, 1.0))
+    make_box("ATM_Screen", (5.418, 5.62, 1.30), (0.004, 0.34, 0.24), (0.36, 0.56, 0.78, 1.0))
+    make_box("ATM_Keypad", (5.38, 5.62, 1.05), (0.08, 0.30, 0.03), (0.60, 0.60, 0.62, 1.0))
+    make_box("ATM_Topper", (5.66, 5.62, 1.70), (0.48, 0.60, 0.20), COL_WALL_NEXCORP)
+    make_box("Hiring_Poster", (5.895, 4.45, 1.55), (0.006, 0.46, 0.62), (0.96, 0.92, 0.36, 1.0))
+    make_box("Hiring_Poster_Header", (5.891, 4.45, 1.78), (0.002, 0.40, 0.10), COL_WALL_NEXCORP)
 
 
 # ════════════════════════════════════════════════════════════════
