@@ -839,6 +839,9 @@ func _fast_forward_to(target: int) -> void:
 	# (2026-10-27) a page panel open at the save point is open after the resume
 	# too: the last [panel:id] not closed by a [panel:off] or a new bg
 	var last_panel: String = ""
+	# (2026-12-25) what a line brought into a painted room ([stage:prop card])
+	# is still there after a resume; a new bg starts bare, as in play
+	var props: Array[String] = []
 	# (pass 447) node index -> "3d:preset" for a line that changed the room
 	# itself ([view:preset]): the resume's bg is the LAST of the bg nodes
 	# and these
@@ -892,6 +895,7 @@ func _fast_forward_to(target: int) -> void:
 					cur_bg = bsrc
 					ff_place = _ff_place_change(ff_place, bsrc)
 					last_panel = ""
+					props.clear()
 					# (2026-11-12, pass 347) a new room starts at its own
 					# frame, as it does in play (VnDirector.on_locale_changed
 					# clears the shot): a resume after a bg cut replayed the
@@ -923,12 +927,16 @@ func _fast_forward_to(target: int) -> void:
 								ff_place = _ff_place_change(ff_place, cur_bg)
 								last_env["bg"] = i
 								last_panel = ""
+								props.clear()
 								last_shot = ""
 								had_shot = false
 								since_shot.clear()
 							"mood": last_mood = arg
 							"air": last_air = arg
 							"fx": fx_cues.append(arg)
+							"stage":
+								if arg.begins_with("prop "):
+									props.append(arg)
 							"shot":
 								last_shot = arg
 								had_shot = true
@@ -960,6 +968,8 @@ func _fast_forward_to(target: int) -> void:
 			"composition": _do_composition(n2)
 			"bgm":         _do_bgm(n2)
 	if _director != null and _stage_plan.is_empty():
+		for p: String in props:
+			_director.call("apply_stage", p)
 		if last_shot != "":
 			_director.call("set_line_speaker", "")
 			_director.call("resume_shot", last_shot, since_shot)

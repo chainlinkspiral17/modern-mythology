@@ -125,7 +125,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]The air hung thick in the helm — a miasma of yesterday's garlic, tomorrow's dread, and the ever-present humidity creeping in from the sluggish river outside.",
+   "text": "[shot:establish rail]The air hung thick in the helm — a miasma of yesterday's garlic, tomorrow's dread, and the ever-present humidity creeping in from the sluggish river outside.",
    "voice": "assets/audio/voice/vol5_ch4_emperor/024.mp3"
   },
   {
@@ -200,7 +200,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]Down on the dining room floor, Nicola finished walking some out-of-town suit to Table 14 and returned to the hostess stand. Dante watched her movements — too fluid, too unaware of the weight she carried.",
+   "text": "[shot:establish floor]Down on the dining room floor, Nicola finished walking some out-of-town suit to Table 14 and returned to the hostess stand. Dante watched her movements — too fluid, too unaware of the weight she carried.",
    "voice": "assets/audio/voice/vol5_ch4_emperor/039.mp3"
   },
   {
@@ -250,7 +250,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert door]He did not go through the front door. He exited through the side entrance, the one nearest the river. He moved with the unhurried economy of a man who knew his way around the boat better than he had any reason to.",
+   "text": "[shot:insert window]He did not go through the front door. He exited through the side entrance, the one nearest the river. He moved with the unhurried economy of a man who knew his way around the boat better than he had any reason to.",
    "voice": "assets/audio/voice/vol5_ch4_emperor/049.mp3"
   },
   {
@@ -329,7 +329,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]He released the button. He returned to the window."
+   "text": "[shot:establish river]He released the button. He returned to the window."
   },
   {
    "t": "narrate",
@@ -421,7 +421,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]Dante nodded, slowly. He set the card on the desk, square to the corner, the way he set things he meant to come back to.",
+   "text": "[stage:prop card][shot:establish desk]Dante nodded, slowly. He set the card on the desk, square to the corner, the way he set things he meant to come back to.",
    "voice": "assets/audio/voice/vol5_ch4_emperor/080.mp3"
   },
   {
@@ -432,7 +432,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]Sammy went back down. The office door clicked shut behind him.",
+   "text": "[shot:establish door]Sammy went back down. The office door clicked shut behind him.",
    "voice": "assets/audio/voice/vol5_ch4_emperor/082.mp3"
   },
   {
@@ -497,7 +497,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]The thought was not regret. The thought was inventory.",
+   "text": "[shot:establish high]The thought was not regret. The thought was inventory.",
    "voice": "assets/audio/voice/vol5_ch4_emperor/095.mp3"
   },
   {

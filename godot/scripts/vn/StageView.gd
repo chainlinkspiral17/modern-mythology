@@ -37,8 +37,24 @@ static func plan(scene_id: String) -> Dictionary:
 		return {}
 	var name_ := String(d["set"])
 	var s: Variant = JSON.parse_string(FileAccess.get_file_as_string(DIR + "sets/" + name_ + ".json"))
-	if not s is Dictionary or not FileAccess.file_exists(String(s["splat"])):
+	if not s is Dictionary:
 		return {}
+	if (s as Dictionary).has("rooms"):           # every picture of the room, or none of it
+		if OS.get_environment("MM_NO_PAINTED") == "1":
+			return {}
+		for n: String in s["rooms"]["pictures"]:
+			var pic: Dictionary = s["rooms"]["pictures"][n]
+			if not SplatStage.PaintedRoom.there(String(pic.get("place", s["rooms"]["place"])), String(pic.get("as", n))):
+				return {}
+	elif not FileAccess.file_exists(String(s["splat"])):
+		return {}
+	for n: String in s.get("wings", {}):          # and the outside, where the chapter goes there
+		var laid: Array = (s["wings"][n] as Dictionary).get("laid", [])
+		if laid.size() == 2 and (s as Dictionary).has("rooms") and not SplatStage.PaintedSet.there(String(laid[0]), String(laid[1])):
+			return {}
+	for who: String in s.get("cast", {}):         # and everybody in it: Andy's figures come from the Drive (tools/splat/chapter_files.py), so one can be missing
+		if not ResourceLoader.exists("%s%s.glb" % [SplatStage.HEROES, String(s["cast"][who]["model"])]):
+			return {}
 	d["set_name"] = name_
 	d["set"] = s
 	return d
@@ -190,6 +206,11 @@ func settle(node: int) -> void:
 func on_node(node: int) -> void:
 	if beats.has(str(node)):
 		stage.call("run", beats[str(node)])
+	var n := 0
+	for k in range(node, node + 14):             # the pictures of the next few lines
+		if beats.has(str(k)) and n < 6:
+			stage.call("ahead", beats[str(k)])
+			n += 1
 
 
 ## see SplatStage.slots

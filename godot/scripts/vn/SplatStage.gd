@@ -32,6 +32,7 @@ const StageBeyond := preload("res://scripts/vn/StageBeyond.gd")
 const StageLife := preload("res://scripts/vn/StageLife.gd")
 const StageImp := preload("res://scripts/vn/StageImp.gd")
 const PaintedSet := preload("res://scripts/vn/PaintedSet.gd")
+const PaintedRoom := preload("res://scripts/vn/PaintedRoom.gd")
 const CityLights := preload("res://scripts/vn/CityLights.gd")
 const HEROES := "res://assets/3d/characters/heroes/"
 const BRUSH := preload("res://assets/shaders/splat_brush.gdshader")
@@ -61,6 +62,7 @@ var _cues: Array = []              # what still happens in this one
 var _props: Dictionary = {}        # name -> Node3D
 var _ear := Callable()             # seconds into the line, when somebody else plays it
 var _noise := AudioStreamPlayer.new()
+var _air := AudioStreamPlayer.new()        # what a room sounds like with people in it: a room's "air": {"file": …, "db": …}
 var pane: ShaderMaterial           # splat_brush over the place: what a shot's "fx" turns
 var _ring := 0.0
 var _fx_clock := 0.0
@@ -76,7 +78,17 @@ func open(spec: Dictionary) -> bool:
 	add_to_group("trip_local")                # the game's own full-screen looks stay off
 	add_child(_voice)
 	add_child(_noise)
-	if String(spec["splat"]) == "":            # an empty grey room, for looking at the figures themselves
+	add_child(_air)
+	if spec.has("rooms"):                      # a room painted from several sides (PaintedRoom.gd): each picture of it is a wing of its own
+		_place = Node3D.new()
+		add_child(_place)
+		camera = Camera3D.new()
+		add_child(camera)
+		var i := 0
+		for n: String in spec["rooms"]["pictures"]:
+			_open_room(n, spec["rooms"], spec["rooms"]["pictures"][n], Vector3(300.0 + 120.0 * i, 0.0, 300.0))
+			i += 1
+	elif String(spec["splat"]) == "":          # an empty grey room, for looking at the figures themselves
 		_place = _grey_room()
 		add_child(_place)
 		for k: Array in spec.get("stools", []):          # [x, z, height]
@@ -101,7 +113,7 @@ func open(spec: Dictionary) -> bool:
 			return false
 		_read_tops(String(spec["splat"]))
 		camera = _place.get("camera")
-	marks = marks_of(String(spec["splat"]))
+	marks = marks_of(String(spec["splat"])) if not spec.has("rooms") else []
 	_spec = spec
 	recut()
 	for d: Dictionary in spec.get("dress", []):    # things always lying about: a drafting sheet over a rough bit of bench
@@ -183,7 +195,7 @@ func _open_wing(id: String, d: Dictionary) -> void:
 	if d.has("laid") and FileAccess.file_exists("res://assets/3d/splats/%s.%s.laid.bin" % d["laid"]):      # a place built from Andy's painted angles (PaintedSet.gd): [its name, the shot it was laid for]
 		p = PaintedSet.new()
 		add_child(p)
-		if not p.call("load_place", String(d["laid"][0]), String(d["laid"][1])):
+		if not bool(d.get("wait", false)) and not p.call("load_place", String(d["laid"][0]), String(d["laid"][1])):
 			p.queue_free()
 			p = null
 	if p == null and d.has("splat"):           # the same place with the paint on its set: every machine can make that one (tools/splat/build_packs.py)
@@ -212,9 +224,154 @@ func _open_wing(id: String, d: Dictionary) -> void:
 		add_child(o)
 		lamps.append(o)
 	_wings[id] = {"place": p, "at": p.position, "lamps": lamps, "ambient": _color(light.get("ambient", [0.1, 0.12, 0.18])), "energy": float(light.get("ambient_energy", 0.5)), "sky": _color(light.get("sky", [0, 0, 0])), "life": null, "spec": d.get("life", {}), "ground": d.get("ground", [])}
+	if p is PaintedSet and bool(d.get("wait", false)):      # a big place seen for a few seconds: read while the lines before it play, and one of these at a time
+		_wings[id]["wait"] = [String(d["laid"][0]), String(d["laid"][1])]
+
+
+## a place that waited is needed now
+func _fetch(id: String) -> void:
+	var w: Dictionary = _wings[id]
+	if not w.has("wait") or bool(w.get("in", false)):
+		return
+	for o: String in _wings:
+		if bool(_wings[o].get("in", false)):
+			(_wings[o]["place"] as PaintedSet).empty()
+			_wings[o]["in"] = false
+	var h := {}
+	if _rooms_coming.has(id):
+		WorkerThreadPool.wait_for_task_completion(_rooms_coming[id]["job"])
+		h = _rooms_coming[id]["box"]["h"]
+		_rooms_coming.erase(id)
+	(w["place"] as PaintedSet).load_place(w["wait"][0], w["wait"][1], h)
+	w["in"] = true
+
+
+# ── one picture of a painted room ──
+# In a set file: "rooms": {"place", "rule": a preset of painted_rooms.json (its lamps), "bright",
+#   "pictures": {name: {"scale": how many of its metres make one of ours, "floor": how high its floor lies,
+#                       "light": {…}, "hum": dB}}}
+# A shot says "wing": name, "focus": a place or somebody, "lens": how open. Loading a picture takes a moment,
+# so the ones to come are read ahead (ahead()); four are kept.
+var _rooms_used: Array[String] = []
+var _rooms_coming := {}
+const ROOMS_KEPT := 4
+
+func _open_room(id: String, all: Dictionary, d: Dictionary, at: Vector3) -> void:
+	var place := String(d.get("place", all["place"]))      # a set may go through more than one painted room
+	var pic := String(d.get("as", id))
+	if not PaintedRoom.there(place, pic):
+		return
+	var frame := Node3D.new()
+	add_child(frame)
+	frame.scale = Vector3.ONE / float(d["scale"])
+	frame.position = at - Vector3(0, float(d["floor"]) / float(d["scale"]), 0)
+	frame.visible = false
+	var rule: Dictionary = {}
+	if FileAccess.file_exists("res://resources/stages/painted_rooms.json"):
+		rule = (JSON.parse_string(FileAccess.get_file_as_string("res://resources/stages/painted_rooms.json")) as Dictionary).get(String(all.get("rule", "")), {})
+	var shades: Array = d.get("lamps", (rule.get("lamps", {}) as Dictionary).get(id, []))
+	var lamps: Array[OmniLight3D] = []
+	var light: Dictionary = d.get("light", {})
+	var by: Array = []                         # which of the picture's lamps each of ours is
+	for l: Dictionary in light.get("lamps", []):
+		var o := OmniLight3D.new()
+		var where := _v(l["at"]) if l.has("at") else frame.transform * _v(shades[int(l["shade"])]["at"]) - at + _v(l.get("off", [0, 0, 0]))
+		o.position = where + at
+		o.light_color = _color(l.get("color", [1.0, 0.66, 0.34])).lerp(Color(1.0, 0.86, 0.72), 0.30)
+		o.light_energy = float(l.get("energy", 1.0))
+		o.set_meta("much", o.light_energy)
+		o.omni_range = float(l.get("range", 4.0))
+		o.omni_attenuation = 1.2
+		add_child(o)
+		lamps.append(o)
+		by.append(int(l.get("shade", -1)))
+	_wings[id] = {"place": frame, "at": at, "lamps": lamps, "by": by, "shades": shades, "room": place, "as": pic, "bright": float(d.get("bright", all.get("bright", 1.0))), "hum": float(d.get("hum", -37.0)), "air": d.get("air", {}), "props": rule.get("props", []),
+		"ambient": _color(light.get("ambient", [0.3, 0.2, 0.13])), "energy": float(light.get("ambient_energy", 0.5)), "sky": Color.BLACK, "life": null, "spec": {}, "ground": []}
+
+
+func _room_of(id: String) -> PaintedRoom:
+	var w: Dictionary = _wings[id]
+	_rooms_used.erase(id)
+	_rooms_used.append(id)
+	if not w.has("shown"):
+		var h := {}
+		if _rooms_coming.has(id):
+			WorkerThreadPool.wait_for_task_completion(_rooms_coming[id]["job"])
+			h = _rooms_coming[id]["box"]["h"]
+			_rooms_coming.erase(id)
+		var r := PaintedRoom.new()
+		(w["place"] as Node3D).add_child(r)
+		r.load_picture(String(w["room"]), String(w["as"]), h)
+		r.led = true
+		r.hum_db = float(w["hum"])
+		r.tint = Vector3.ONE * float(w["bright"])
+		r.light_up(w["shades"])
+		r.let_people_in()
+		w["shown"] = r
+	while _rooms_used.size() > ROOMS_KEPT and _rooms_used[0] != _wing:
+		var old: String = _rooms_used.pop_front()
+		if _wings[old].has("shown"):
+			(_wings[old]["shown"] as Node).queue_free()
+			_wings[old].erase("shown")
+	return w["shown"]
+
+
+## the pictures the next lines will want are unpacked while this one is read
+func ahead(shots: Array) -> void:
+	for s: Dictionary in shots:
+		var id := String(s.get("wing", ""))
+		if _wings.has(id) and _wings[id].has("wait") and not bool(_wings[id].get("in", false)) and not _rooms_coming.has(id) and _rooms_coming.size() < 2:
+			var crate := {"h": {}}
+			var laid: Array = _wings[id]["wait"]
+			_rooms_coming[id] = {"box": crate, "job": WorkerThreadPool.add_task(func() -> void: crate["h"] = PaintedSet.unpack(laid[0], laid[1]))}
+			continue
+		if not _wings.has(id) or not _wings[id].has("room") or _wings[id].has("shown") or _rooms_coming.has(id) or _rooms_coming.size() >= 2:
+			continue
+		var box := {"h": {}}
+		var place := String(_wings[id]["room"])
+		var pic := String(_wings[id]["as"])
+		_rooms_coming[id] = {"box": box, "job": WorkerThreadPool.add_task(func() -> void: box["h"] = PaintedRoom.unpack(place, pic))}
+
+
+func _exit_tree() -> void:
+	for id: String in _rooms_coming:
+		WorkerThreadPool.wait_for_task_completion(_rooms_coming[id]["job"])
+	_rooms_coming.clear()
+
+
+## things the painter drew in every picture that are only there once the story brings them: {"prop": "card", "painted": true}
+var _painted_in := {}
+
+## doors that are on their way
+var _doors := {}
+
+func _hang(delta: float) -> void:
+	for id: String in _doors:
+		var d: Dictionary = _doors[id]
+		if float(d["over"]) > 0.0 and float(d["t"]) < float(d["over"]):
+			d["t"] = float(d["t"]) + delta
+			d["now"] = lerpf(float(d["from"]), float(d["to"]), smoothstep(0.0, 1.0, clampf(float(d["t"]) / float(d["over"]), 0.0, 1.0)))
+		if _wing != "" and _wings[_wing].has("shown"):
+			(_wings[_wing]["shown"] as PaintedRoom).swing(id, float(d["now"]))
+
+
+func _lay_out() -> void:
+	if _wing == "" or not _wings[_wing].has("shown"):
+		return
+	var r: PaintedRoom = _wings[_wing]["shown"]
+	for l: String in _wings[_wing]["props"]:
+		if r.layers.has(l):
+			(r.layers[l] as Node3D).visible = bool(_painted_in.get(l, false))
+	for l: String in _painted_in:                # and what is there until somebody takes it: {"prop": "glass", "painted": false}
+		if r.layers.has(l):
+			(r.layers[l] as Node3D).visible = bool(_painted_in[l])
 
 
 func _to_wing(id: String) -> void:
+	if id != "" and _wings.has(id) and _wings[id].has("room"):
+		_room_of(id)
+	if id != "" and _wings.has(id):
+		_fetch(id)
 	if id == _wing or (id != "" and not _wings.has(id)):
 		return
 	_wing = id
@@ -226,6 +383,8 @@ func _to_wing(id: String) -> void:
 	for n: String in _wings:
 		var w: Dictionary = _wings[n]
 		(w["place"] as Node3D).visible = n == id
+		for o: OmniLight3D in w["lamps"]:        # the renderer takes 32 lamps in all: those of rooms nobody is in would push out the ones beside us
+			o.visible = n == id
 		if w["life"] != null:
 			w["life"].call("away", n != id)
 		elif n == id and not (w["spec"] as Dictionary).is_empty():
@@ -237,6 +396,8 @@ func _to_wing(id: String) -> void:
 			l.position = w["at"]
 			l.call("open", w["spec"], (w["place"] as Node).call("set_material") if made else null, w["lamps"], false)
 			w["life"] = l
+	_lay_out()
+	_hang(0.0)
 	_heights = [] if id == "" else _wings[id]["ground"]
 	for k: String in _who:
 		(_who[k]["body"] as RefCounted).set("ground", Callable() if _heights.is_empty() else ground_at)
@@ -297,7 +458,7 @@ func _there(s: Dictionary) -> Dictionary:
 		return s
 	var by: Vector3 = _wings[id]["at"]
 	var o := s.duplicate(true)
-	for k: String in ["from", "to", "look", "look2", "look_to"]:
+	for k: String in ["from", "to", "look", "look2", "look_to", "focus"]:
 		if o.has(k) and o[k] is Array and o[k].size() == 3:
 			o[k] = [o[k][0] + by.x, o[k][1] + by.y, o[k][2] + by.z]
 	var cues: Array = o.get("cues", []).duplicate()
@@ -306,6 +467,13 @@ func _there(s: Dictionary) -> Dictionary:
 			c = c["then"]
 			cues.append(c)
 	for c: Dictionary in cues:
+		if c.has("drive") and not c.has("leaves"):
+			c["drive"] = (c["drive"] as Array).map(func(w: Array) -> Array: return [w[0], w[1] + by.x, w[2] + by.y, w[3] + by.z, w[4]])
+		for h: String in ["l", "r"]:           # a hand told a place in the room, not one before its owner
+			if c.get(h) is Dictionary and bool(c[h].get("world", false)):
+				c[h] = (c[h] as Dictionary).duplicate()
+				c[h]["at"] = [c[h]["at"][0] + by.x, c[h]["at"][1] + by.y, c[h]["at"][2] + by.z]
+				c[h]["world"] = true
 		for k: String in ["at", "to", "look"]:
 			if c.has(k) and c[k] is Array and c[k].size() == 3 and not c.has("grip") and not c.has("hand"):
 				c[k] = [c[k][0] + by.x, c[k][1] + by.y, c[k][2] + by.z]
@@ -430,7 +598,7 @@ static func _checks() -> Image:
 
 
 func _bring(id: String, c: Dictionary) -> void:
-	var w := {"act": {"do": "stand"}, "at": _v(c["at"]), "yaw": float(c.get("yaw", 0.0)), "aim": null, "aim_now": Vector2.ZERO, "to": null, "speed": 0.0}
+	var w := {"act": {"do": "stand"}, "at": _v(c["at"]), "yaw": float(c.get("yaw", 0.0)), "aim": null, "aim_now": Vector2.ZERO, "to": null, "speed": 0.0, "model": String(c["model"])}
 	var holder := Node3D.new()
 	add_child(holder)
 	w["node"] = holder
@@ -472,6 +640,13 @@ func _bring(id: String, c: Dictionary) -> void:
 					m.roughness = 1.0
 					m.metallic = 0.0
 					m.metallic_specular = 0.1
+					if c.has("tint"):               # clothes from another day, brought down to the light of this room
+						m.albedo_color = Color(c["tint"][0], c["tint"][1], c["tint"][2])
+					if c.has("lift"):               # as the ones with a face have it: nobody goes black with their back to the lamps
+						m.emission_enabled = true
+						m.emission = m.albedo_color * float(c["lift"])
+						m.emission_operator = BaseMaterial3D.EMISSION_OP_MULTIPLY
+						m.emission_texture = m.albedo_texture
 					m.diffuse_mode = BaseMaterial3D.DIFFUSE_LAMBERT_WRAP
 					m.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
 					m.depth_draw_mode = BaseMaterial3D.DEPTH_DRAW_ALWAYS
@@ -527,6 +702,8 @@ func _bring(id: String, c: Dictionary) -> void:
 	for each: Node in holder.find_children("*", "OmniLight3D", true, false):
 		(each as OmniLight3D).light_cull_mask = int(w["layer"])
 		w["own"] = int(w.get("own", 0)) + 1
+	if w.get("body") != null:
+		(w["body"] as RefCounted).set("give", float(c.get("give", 0.0)))
 	_who[id] = w
 	holder.visible = bool(c.get("here", true))
 
@@ -558,6 +735,25 @@ func here(id: String, yes: bool) -> void:
 	(_who[id]["node"] as Node3D).visible = yes
 
 
+## the sound of a room full of people comes up as the room does, and goes with it
+func _breathe(delta: float) -> void:
+	var a: Dictionary = {} if _wing == "" else _wings[_wing].get("air", {})
+	if a.is_empty() and not _air.playing:
+		return
+	if not a.is_empty() and (_air.stream == null or _air.stream.resource_path != String(a["file"])) and ResourceLoader.exists(String(a["file"])):
+		_air.stream = load(String(a["file"]))
+		if _air.stream is AudioStreamOggVorbis:
+			(_air.stream as AudioStreamOggVorbis).loop = true
+		_air.volume_db = -60.0
+	if _air.stream == null:
+		return
+	if not a.is_empty() and not _air.playing:
+		_air.play(fposmod(_clock * 7.3, 30.0))
+	_air.volume_linear = move_toward(_air.volume_linear, 0.0 if a.is_empty() else db_to_linear(float(a.get("db", -24.0))), delta * 0.12)
+	if a.is_empty() and _air.volume_linear <= 0.0:
+		_air.stop()
+
+
 ## what somebody does until told otherwise: stand, wipe, lean, sit, walk, hold; "at" and "yaw" put them there at once
 func act(id: String, a: Dictionary) -> void:
 	var w: Dictionary = _who[id]
@@ -587,6 +783,8 @@ func act(id: String, a: Dictionary) -> void:
 	w["act"] = a
 	b.set("seat", -1.0)
 	b.set("pace", 0.0)
+	b.set("rise", float(a.get("rise", 0.0)))
+	b.set("heave_by", float(a.get("heave", 0.42)))
 	b.set("lean", Vector2(float(a.get("side", 0.0)), float(a.get("lean", 0.0))))      # whoever reaches down bends to it
 	b.set("turn", 0.0)
 	b.set("nod", 0.0)
@@ -598,6 +796,9 @@ func act(id: String, a: Dictionary) -> void:
 		"walk":
 			w["to"] = _v(a["to"])
 			w["speed"] = float(a.get("speed", 1.05))
+			if bool(a.get("eases", false)):       # from standing: the first step is a slow one
+				w["from_way"] = Vector3.ZERO
+				w["bend"] = 0.0
 		"sit":
 			b.set("seat", float(a.get("seat", 0.77)))
 			for k: String in ["knees", "feet_out", "feet_up"]:
@@ -618,11 +819,14 @@ func act(id: String, a: Dictionary) -> void:
 
 
 func say(line: String) -> void:
-	var src := VOICE + line + ".mp3"
+	var src := VOICE + line + ("" if line.get_extension() == "ogg" else ".mp3")
 	_track = LipSync.track(src)
 	_said = 0.0
 	_ear = Callable()
 	_voice.stream = load("res://" + src)
+	if _voice.stream == null:                  # that line was never recorded
+		_track = {}
+		return
 	if not _track.has("len"):
 		_track = {"len": _voice.stream.get_length()}
 	_voice.play()
@@ -645,6 +849,7 @@ func run(shots: Array) -> void:
 		for c: Dictionary in s.get("cues", []):
 			_do(c, true)
 	_reel = _shown(shots)
+	_arrive({} if _reel.is_empty() else _reel[0])
 	_next()
 
 
@@ -658,8 +863,23 @@ func leap(all: Array) -> void:
 	for s: Dictionary in shots:
 		for c: Dictionary in s.get("cues", []):
 			_do(c, true)
+	_late = false
 	if not shots.is_empty():
-		shot(shots[-1])
+		_left_at = shots[-1]
+
+
+## where a leap ended is only set up once somebody looks: passing through a chapter would read every painted room of it
+var _left_at := {}
+
+func _arrive(next := {}) -> void:
+	if _left_at.is_empty():
+		return
+	var s := _left_at
+	_left_at = {}
+	if not next.is_empty() and String(next.get("id", "")) != String(s.get("id", "-")):
+		return
+	_late = true
+	shot(s)
 	_late = false
 
 
@@ -693,6 +913,8 @@ func _do(c: Dictionary, late: bool) -> void:
 		return
 	if c.has("say"):
 		say(String(c["say"]))
+	if c.has("sfx"):                           # one of the game's own small sounds (SFXBank): {"sfx": "vn_car_door", "level": 0.5}
+		SFXBank.play(String(c["sfx"]), float(c.get("level", 0.6)))
 	if c.has("sound") and ResourceLoader.exists(String(c["sound"])):
 		_noise.stream = load(String(c["sound"]))
 		_noise.volume_db = float(c.get("db", -8.0))
@@ -703,6 +925,18 @@ func _do(c: Dictionary, late: bool) -> void:
 func _prop(id: String, c: Dictionary) -> void:
 	if id == "imp":
 		_imp(c)
+		return
+	if c.has("swing"):                         # a painted door: {"prop": "door", "swing": 78, "over": 1.2}; "over" 0 is at once
+		var d: Dictionary = _doors.get(id, {"now": 0.0})
+		_doors[id] = {"now": float(c["swing"]) if float(c.get("over", 0.0)) <= 0.0 or _late else float(d["now"]), "from": float(d["now"]), "to": float(c["swing"]), "over": 0.0 if _late else float(c.get("over", 0.0)), "t": 0.0}
+		_hang(0.0)
+		return
+	if c.has("leaves"):                        # a painted thing that can go (PaintedSet.thing), as its wing has it: ways are counted from where it was painted
+		_leaves(id, c)
+		return
+	if c.has("painted"):
+		_painted_in[id] = bool(c["painted"])
+		_lay_out()
 		return
 	if _props.has(id):
 		(_props[id] as Node3D).queue_free()
@@ -718,6 +952,8 @@ func _prop(id: String, c: Dictionary) -> void:
 	elif c.has("held"):
 		(_who[String(c["held"]["by"])]["node"] as Node3D).add_child(p)
 		p.set_meta("held", c["held"])
+		if p.has_node("stands"):                 # in a hand it throws no shadow on a table
+			(p.get_node("stands") as Node3D).hide()
 		_props[id] = p
 	elif c.has("hand"):
 		var sk: Skeleton3D = _who[String(c["hand"][0])]["bones"]
@@ -730,6 +966,11 @@ func _prop(id: String, c: Dictionary) -> void:
 		add_child(p)
 		_props[id] = p
 	p.position = _v(c.get("off", c.get("at", [0, 0, 0])))
+	if c.has("drive"):                         # goes its way by itself: [[seconds, x, y, z, yaw°], …]
+		p.set_meta("drive", c["drive"])
+		p.set_meta("went", 999.0 if _late else 0.0)
+	if c.has("size"):                          # a painting whose room is larger than life
+		p.scale = Vector3.ONE * float(c["size"])
 	var tip := _v(c.get("tip", [0, 0, 0])) * (PI / 180.0)
 	p.rotation = Vector3(tip.x, tip.y + deg_to_rad(float(c.get("yaw", 0.0))), tip.z)
 	_carry(p)                                  # in the hand from its first picture
@@ -921,9 +1162,12 @@ func drawn() -> Dictionary:
 			continue
 		var at := face_of(id)
 		var far := -(camera.global_transform.affine_inverse() * at).z
-		if far < 0.1 or absf(camera.unproject_position(at).x / maxf(1.0, camera.get_viewport().get_visible_rect().size.x) - 0.5) > 0.6:
+		if far < 0.1:
 			continue
 		var tall := 0.24 / (2.0 * far * tan(deg_to_rad(camera.fov * 0.5)))
+		var on := camera.unproject_position(at) / camera.get_viewport().get_visible_rect().size.max(Vector2.ONE) - Vector2(0.5, 0.5)
+		if absf(on.x) > 0.6 or absf(on.y) > 0.5 + tall * 0.6:      # a head below the picture, right at the lens, once set the brush for everybody in it
+			continue
 		if tall > float(best["tall"]):
 			best["tall"] = tall
 			best["look"] = w["portrait"].get("_look_now") if w.has("portrait") else {}
@@ -939,13 +1183,26 @@ func _process(real: float) -> void:
 	var delta := minf(real, most_step)
 	_clock += delta
 	_said = float(_ear.call()) if _ear.is_valid() else _said + real
+	_arrive()
 	_people(delta)
 	for p: Node3D in _props.values():
 		_carry(p)
+		if p.has_meta("drive"):
+			_drive(p, delta)
+	for p: Node3D in _going:
+		_drive(p, delta)
 	if _props.has("imp"):
 		_live(_props["imp"], delta)
 	if _wing != "" and _wings[_wing]["place"] is PaintedSet:
 		_wings[_wing]["place"].set("clock", _clock)
+	if _wing != "" and _wings[_wing].has("shown"):
+		var w: Dictionary = _wings[_wing]
+		(w["shown"] as PaintedRoom).clock = _clock
+		for i in w["by"].size():                   # the light on people drops with the lamp it comes from
+			if int(w["by"][i]) >= 0:
+				(w["lamps"][i] as OmniLight3D).light_energy = float((w["lamps"][i] as OmniLight3D).get_meta("much")) * (1.0 + 1.3 * PaintedRoom.wavers(w["shades"][w["by"][i]]["kind"], w["by"][i], _clock))
+	_hang(delta)
+	_breathe(delta)
 	_deal_lamps()
 	if city != null:
 		city.set("talking", _said < float(_track.get("len", 0.0)) and _speaker not in ["", "narrator"])
@@ -975,6 +1232,15 @@ func _measure(id: String) -> void:
 	b.set("off", Vector3(by.origin.x, 0.0, by.origin.z))
 
 
+## between somebody's lips, and which way the face looks, in the figure's own space
+func _lips(id: String) -> Transform3D:
+	var sk: Skeleton3D = _who[id]["bones"]
+	var at := Fingers.lips(String(_who[id]["model"]))
+	var pose := sk.get_bone_global_pose(sk.find_bone("head"))
+	var t := _bones_to(id) * pose
+	return Transform3D(t.basis.orthonormalized(), t * at)
+
+
 func _bones_to(id: String) -> Transform3D:
 	return (_who[id]["node"] as Node3D).global_transform.affine_inverse() * (_who[id]["bones"] as Skeleton3D).global_transform
 
@@ -990,16 +1256,32 @@ func _people(delta: float) -> void:
 			var way: Vector3 = (w["to"] as Vector3) - node.position
 			way.y = 0.0
 			var far := way.length()
-			if far < 0.03:
+			var bends := float((w["act"] as Dictionary).get("round", 0.0))      # the next leg begins this far before the corner, and the way there is a curve
+			if bends > 0.0 and far < bends:
+				var was: Vector3 = w.get("went", Vector3.ZERO)
+				act(id, w["act"]["then"])
+				b.set("pace", was.length())
+				w["from_way"] = was
+				w["bend"] = 0.0
+				node.position += was * delta
+				if not _heights.is_empty():
+					node.position.y = ground_at(node.position)
+			elif far < 0.03:
 				w["to"] = null
 				b.set("pace", 0.0)
 				if (w["act"] as Dictionary).has("then"):
 					act(id, w["act"]["then"])
 			else:
 				var off := absf(wrapf(atan2(way.x, way.z) - node.rotation.y, -PI, PI))      # first round, then off
-				var v := minf(float(w["speed"]), far * 1.7 + 0.12) * clampf(cos(off), 0.12, 1.0)
-				b.set("pace", v)
-				node.position += way / far * minf(v * delta, far)
+				var v := minf(float(w["speed"]), far * 1.7 + 0.12 if bends == 0.0 else 9.0) * (clampf(cos(off), 0.12, 1.0) if float(w.get("bend", 9.0)) > 1.0 or (w["from_way"] as Vector3).length() < 0.05 else 1.0)
+				var goes := way / far * minf(v, far / maxf(delta, 0.0001))
+				if float(w.get("bend", 9.0)) < 0.9:
+					w["bend"] = float(w["bend"]) + delta
+					goes = (w["from_way"] as Vector3).lerp(goes, smoothstep(0.0, 0.9, float(w["bend"])))
+				b.set("pace", goes.length())
+				node.position += goes * delta
+				w["went"] = goes
+				way = goes
 				if not _heights.is_empty():
 					node.position.y = ground_at(node.position)
 				w["yaw"] = atan2(way.x, way.z)
@@ -1049,6 +1331,70 @@ func _people(delta: float) -> void:
 			var sk: Skeleton3D = w["bones"]
 			sk.set_bone_pose_rotation(sk.find_bone("neck"), ((b.call("level") as Basis) * Basis.from_euler(Vector3(aim.x * 0.4, aim.y * 0.4, 0))).get_rotation_quaternion())
 			sk.set_bone_pose_rotation(sk.find_bone("head"), Quaternion.from_euler(Vector3(aim.x * 0.6 + sin(_clock * 0.7) * 0.015, aim.y * 0.6 + sin(_clock * 0.43) * 0.02, 0)))
+
+
+## {"prop": "sedan", "leaves": wing, "lit": true, "drive": [[seconds, x, y, z, yaw°], …]}; without a way it stands where it was painted
+func _leaves(id: String, c: Dictionary) -> void:
+	if not _wings.has(String(c["leaves"])):
+		return
+	var t: Node3D = (_wings[String(c["leaves"])]["place"] as Node3D).get("thing")
+	if t == null or String(t.name) != id:
+		return
+	t.visible = not bool(c.get("gone", false))
+	if bool(c.get("lit", false)) and not t.has_node("lamps"):
+		var l: Node3D = StageProps.make("car_lamps")
+		l.name = "lamps"
+		l.rotation.y = -PI * 0.5
+		t.add_child(l)
+	if t.has_node("lamps"):
+		t.get_node("lamps").visible = bool(c.get("lit", false))
+	_going.erase(t)
+	t.position = t.get_meta("stands")
+	t.rotation.y = 0.0
+	if c.has("drive"):
+		t.set_meta("drive", (c["drive"] as Array).map(func(w: Array) -> Array: return [w[0], w[1] + t.position.x, w[2] + t.position.y, w[3] + t.position.z, w[4]]))
+		t.set_meta("went", 999.0 if _late else 0.0)
+		_going.append(t)
+		_drive(t, 0.0)
+
+var _going: Array[Node3D] = []
+
+
+## a car (or anything) along its way, never faster than its own seconds say, turning as it goes
+func _drive(p: Node3D, delta: float) -> void:
+	var t := float(p.get_meta("went")) + delta
+	p.set_meta("went", t)
+	var way: Array = p.get_meta("drive")
+	var i := 0
+	while i < way.size() - 2 and t > float(way[i + 1][0]):
+		i += 1
+	var a: Array = way[i]
+	var b: Array = way[mini(i + 1, way.size() - 1)]
+	var long := maxf(float(b[0]) - float(a[0]), 0.001)
+	var u := clampf((t - float(a[0])) / long, 0.0, 1.0)
+	var at := func(k: int) -> Vector3:
+		var w: Array = way[clampi(k, 0, way.size() - 1)]
+		return Vector3(w[1], w[2], w[3])
+	var when := func(k: int) -> float: return float(way[clampi(k, 0, way.size() - 1)][0])
+	var slope := func(k: int) -> Vector3:                # a stop is a stop, everything else is passed through
+		if k <= 0 or k >= way.size() - 1 or at.call(k) == at.call(k + 1) or at.call(k) == at.call(k - 1):
+			return Vector3.ZERO
+		return (at.call(k + 1) - at.call(k - 1)) / maxf(when.call(k + 1) - when.call(k - 1), 0.001)
+	var p0: Vector3 = at.call(i)
+	var p1: Vector3 = at.call(i + 1)
+	var m0: Vector3 = slope.call(i) * long
+	var m1: Vector3 = slope.call(i + 1) * long
+	p.position = p0 * (2.0 * u * u * u - 3.0 * u * u + 1.0) + m0 * (u * u * u - 2.0 * u * u + u) + p1 * (-2.0 * u * u * u + 3.0 * u * u) + m1 * (u * u * u - u * u)
+	p.rotation.y = lerp_angle(deg_to_rad(float(a[4])), deg_to_rad(float(b[4])), smoothstep(0.0, 1.0, u))
+	if p.has_node("lamps"):                          # its white lamps while it goes backwards, the red ones brighter while it brakes
+		var l: Node3D = p.get_node("lamps")
+		var behind := l.global_basis.z
+		var pace := (p1 - p0).length() / long
+		for k: Node3D in l.get_children():
+			if k.has_meta("back"):
+				k.visible = pace > 0.05 and (p1 - p0).dot(behind) > 0.02
+			if k.has_meta("brake"):
+				k.visible = pace < 0.05 or smoothstep(0.0, 1.0, u) > 0.8 and slope.call(i + 1) == Vector3.ZERO
 
 
 ## what is held goes with the hand
@@ -1112,7 +1458,7 @@ func _hands(id: String) -> void:
 				b.call("lay", String(a["arm"]), _v(a.get("arm_at", [-0.16, top, 0.36])), _v(a.get("arm_to", [0.9, 0, 0.4])), 0.25)
 	# any hand can be told exactly where to be: {"r": {"at": [x,y,z], "fingers": …, "palm": …, "curl": …, "elbow": …, "jig": [x,y,z,beats a second]}}
 	for h: String in ["l", "r"]:
-		if a.has(h):
+		if a.has(h) and (a[h] as Dictionary).has("at"):
 			var o: Dictionary = a[h]
 			var at := _v(o["at"])
 			if o.has("of"):                                  # on somebody: {"of": ["john", "arm_r"], "at": so far from that joint, in the room's directions}
@@ -1123,10 +1469,15 @@ func _hands(id: String) -> void:
 				var j: Array = o["jig"]
 				var c := _clock * float(j[3]) * TAU
 				at += Vector3(sin(c) * float(j[0]), absf(sin(c * 0.5)) * float(j[1]), cos(c * 0.63) * float(j[2]))
+			if o.has("lips"):                                # to the mouth, wherever the head has it: {"lips": [aside, up, out]} from between the lips
+				at = _lips(id) * _v(o["lips"])
 			var order := {}
 			for k: String in ["fingers", "palm", "elbow"]:
 				if o.has(k):
 					order[k] = _v(o[k])
+			if o.has("puts"):                                # that spot of what it holds is what goes there: {"puts": ["tumbler", [x, y, z]]}
+				at -= b.call("reach_of", h, order["fingers"], order["palm"], Fingers.point(String(o["puts"][0]), h, _v(o["puts"][1]))) as Vector3
+				order["through"] = true
 			if o.has("writes"):                              # the point of the pen is what goes where it was told, and the wrist follows
 				at -= b.call("reach_of", h, order["fingers"], order["palm"], (Fingers.point("iron", h, Vector3(0, -0.139, 0)) if String(o["writes"]) == "iron" else Fingers.point("pen", h, Vector3(0, -0.0675, 0)))) as Vector3
 				order["through"] = true
@@ -1135,9 +1486,11 @@ func _hands(id: String) -> void:
 				if o.has(k):
 					order[k] = o[k]
 			order["with"] = float(o.get("with", 0.0 if o.has("jig") or o.has("of") or bool(o.get("world", false)) else 0.9))
-			for k: String in ["curl", "ease", "thumb"]:
+			for k: String in ["curl", "ease", "thumb", "takes"]:
 				if o.has(k):
 					order[k] = float(o[k])
+			if o.has("takes"):
+				order["id"] = o.hash()
 			b.call("hand", h, order)
 	if a.has("bow"):
 		b.set("nod", float(a["bow"]))
@@ -1238,10 +1591,20 @@ func _aim_camera() -> void:
 	var roll: Array = _shot.get("roll", [0.0, 0.0])
 	var fov: Array = _shot.get("fov", [40.0, 40.0])
 	camera.fov = lerpf(float(fov[0]), float(fov[1]), u)      # before the room for the words is measured by it
+	if _shot.has("shift"):                      # a piece of the painting, straight on: the lens slides instead of turning, as a view camera's does
+		var a0 := Vector2(_shot["shift"][0][0], _shot["shift"][0][1])
+		var a1 := Vector2(_shot["shift"][1][0], _shot["shift"][1][1])
+		camera.set_frustum(2.0 * camera.near * tan(deg_to_rad(camera.fov) * 0.5), a0.lerp(a1, u) * camera.near, camera.near, camera.far)
+	elif camera.projection != Camera3D.PROJECTION_PERSPECTIVE:
+		camera.projection = Camera3D.PROJECTION_PERSPECTIVE
 	if talk_room > 0.0:
 		camera.rotate_object_local(Vector3(1, 0, 0), -_head_room(deg_to_rad(camera.fov * talk_room * float(_shot.get("room", 1.0)))))
 	camera.rotate_object_local(Vector3(0, 0, 1), deg_to_rad(lerpf(float(roll[0]), float(roll[1]), u) + sin(_clock * 0.61) * 0.12 * hand))
 	_turn_fx(u)
+	if _wing != "" and _wings[_wing].has("shown"):
+		var open_: Variant = _shot.get("lens", 0.0)
+		var wide: float = lerpf(float(open_[0]), float(open_[1]), u) if open_ is Array else float(open_)
+		(_wings[_wing]["shown"] as PaintedRoom).focus(camera.position.distance_to(_point(_shot.get("focus", _shot["look"]))) * float((_wings[_wing]["place"] as Node3D).scale.x) ** -1.0, wide)
 	if not _ride.is_empty():
 		_ride["t"] = float(_ride["t"]) + minf(get_process_delta_time(), 0.1)
 		var k := clampf(float(_ride["t"]) / float(_ride["over"]), 0.0, 1.0)

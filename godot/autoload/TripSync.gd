@@ -96,6 +96,9 @@ var music_present: bool = false
 # is 0.45 while any node sits in "trip_soft" (the main menu — text-
 # heavy surfaces the global layer still covers).
 var mood_scale: float = 1.0
+# (2026-12-25) one of Andy's own paintings is the whole picture (Background3D.
+# show_painted): the layer steps back to a hint over it. "Hints. Not sledgehammers."
+var picture_scale: float = 1.0
 var surface_scale: float = 1.0
 # The DIRECTOR's per-beat dial (draft 4): a `[trip:0.4]` / `[trip:1.3]`
 # cue in a chapter sets it; `[trip:reset]` or a new scene clears it.
@@ -865,7 +868,7 @@ func _push_to(mat: ShaderMaterial) -> void:
 
 # ── Public helpers ────────────────────────────────────────────────
 func effective_amount() -> float:
-	return clampf(amount * mood_scale * surface_scale * scene_scale, 0.0, 1.0)
+	return clampf(amount * mood_scale * surface_scale * scene_scale * picture_scale, 0.0, 1.0)
 
 
 # GameEngine's `[trip:X]` directive (X = 0..1.5, "reset", "off", "full").

@@ -513,7 +513,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:night][shot:closeup dante]On the spectral deck of his sinking riverboat kingdom, the phantom of Dante D'Ambrosio felt the last mooring lines snap.",
+      "text": "[stage:prop card][mood:night][shot:closeup dante]On the spectral deck of his sinking riverboat kingdom, the phantom of Dante D'Ambrosio felt the last mooring lines snap.",
       "voice": "assets/audio/voice/vol5_ch20_judgement/093.ogg"
     },
     {

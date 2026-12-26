@@ -11146,7 +11146,10 @@ func load_location(preset_id: String) -> bool:
 		last_load_error = "unknown preset"
 		_unload_for_missing(preset_id, "unknown preset")
 		return false
-	return load_spec(preset_id, CAMERA_PRESETS[preset_id])
+	var done: bool = load_spec(preset_id, CAMERA_PRESETS[preset_id])
+	if done:
+		_open_painted(preset_id)
+	return done
 
 
 # (2026-12-23) THE GAUNTLET'S ROOMS IN THE VN'S LOOK. A spec shaped like a
@@ -11161,6 +11164,7 @@ func load_spec(preset_id: String, spec: Dictionary) -> bool:
 	_pending_preset = ""
 	if preset_id == _loaded_preset and _location_instance != null:
 		return true
+	_close_painted()
 	# Pre-check the required GLB BEFORE asking Godot to parse the
 	# .tscn — locale .glb files are build artifacts (not committed),
 	# so a fresh checkout that hasn't run the Blender builders yet
@@ -11274,6 +11278,68 @@ func load_spec(preset_id: String, spec: Dictionary) -> bool:
 		call_deferred("_reapply_locale_state")
 	call_deferred("_tell_mood_painted")    # after the locale's PostProcess _ready
 	return true
+
+
+# ── PAINTED ROOMS (2026-12-25) ──────────────────────────────────────────
+# A locale whose shots Andy has painted (resources/stages/painted_rooms.json,
+# and the pictures made on this machine by tools/splat/lay_room.py) shows the
+# paintings, each from the spot it was painted from. A shot that has none, or a
+# machine without the pictures, plays the built set as before.
+const PaintedRoomsScript := preload("res://scripts/vn/PaintedRooms.gd")
+const PAINTED_TRIP := 0.15                # how much of the trip lies over a painting
+var _painted_rooms: Node3D = null
+
+
+func _close_painted() -> void:
+	if _painted_rooms != null and is_instance_valid(_painted_rooms):
+		show_painted(null)
+		_painted_rooms.queue_free()
+	_painted_rooms = null
+
+
+func _open_painted(preset_id: String) -> void:
+	_close_painted()
+	var rule: Dictionary = PaintedRoomsScript.of(preset_id)
+	if rule.is_empty():
+		return
+	_painted_rooms = PaintedRoomsScript.new()
+	_painted_rooms.name = "PaintedRooms"
+	_anchor.add_child(_painted_rooms)
+	_painted_rooms.call("open", rule, _camera)
+	restore_preset_vantage()
+
+
+## The director cut to this marker: a painted one brings its painting up and
+## puts the built set away, any other brings the set back.
+func show_painted(marker: Node3D) -> bool:
+	var on := false
+	if _painted_rooms != null and is_instance_valid(_painted_rooms):
+		on = bool(_painted_rooms.call("cut_to", marker))
+	if _location_instance != null and is_instance_valid(_location_instance):
+		if _location_instance is Node3D:
+			(_location_instance as Node3D).visible = not on
+		var pp: Node = _location_instance.get_node_or_null("PostProcess")
+		if pp is CanvasLayer:
+			(pp as CanvasLayer).visible = not on and OS.get_environment("MM_NO_POST") != "1"
+	var wash: Node = get_node_or_null("SubViewport/PaintedPass")
+	if wash is CanvasLayer:
+		(wash as CanvasLayer).visible = not on
+	var trip: Node = get_node_or_null("/root/TripSync")
+	if trip != null:
+		trip.set("picture_scale", PAINTED_TRIP if on else 1.0)
+	return on
+
+
+func _exit_tree() -> void:
+	var trip: Node = get_node_or_null("/root/TripSync")
+	if trip != null:
+		trip.set("picture_scale", 1.0)
+
+
+func painted_marker(marker_name: String) -> Node3D:
+	if _painted_rooms == null or not is_instance_valid(_painted_rooms):
+		return null
+	return _painted_rooms.call("marker", marker_name) as Node3D
 
 
 # PER-PRESET ENVIRONMENT (2026-10-09): one set, two times of day. A preset
@@ -11593,6 +11659,9 @@ func has_locale_loaded() -> bool:
 func find_shot_marker(marker_name: String) -> Node3D:
 	if not has_locale_loaded():
 		return null
+	var painted: Node3D = painted_marker(marker_name)
+	if painted != null:
+		return painted
 	# PER-PRESET MARKERS (2026-09-12). One .tscn serves several
 	# presets in different AREAS of the same geometry — salty_tome_
 	# interior.tscn is the shop, the kitchenette and the alley; the
@@ -11621,6 +11690,9 @@ func find_shot_marker(marker_name: String) -> Node3D:
 func find_establish_marker(marker_name: String) -> Node3D:
 	if not has_locale_loaded():
 		return null
+	var painted: Node3D = painted_marker(marker_name)
+	if painted != null:
+		return painted
 	if _loaded_preset != "":
 		var local: Node3D = _location_instance.find_child(
 			marker_name + "__" + _loaded_preset, true, false) as Node3D
@@ -11738,6 +11810,12 @@ const CAST_ENABLED := false
 
 
 func stage_character(char_id: String, spot: String) -> bool:
+	# (2026-12-25) [stage:prop card] / [stage:prop -card]: a thing of a painted
+	# room that comes and goes with the story; a built set has none to move
+	if char_id == "prop":
+		if _painted_rooms != null and is_instance_valid(_painted_rooms):
+			_painted_rooms.call("bring", spot.trim_prefix("-"), not spot.begins_with("-"))
+		return true
 	if not CAST_ENABLED:
 		return false
 	if not has_locale_loaded():
@@ -11840,6 +11918,12 @@ func preset_has_track() -> bool:
 func restore_preset_vantage() -> void:
 	if _loaded_preset == "" or not CAMERA_PRESETS.has(_loaded_preset):
 		return
+	if _painted_rooms != null and is_instance_valid(_painted_rooms):
+		var m: Node3D = _painted_rooms.call("first") as Node3D
+		if m != null:
+			set_camera_vantage(m.position, m.rotation, float(m.get_meta("fov")))
+			show_painted(m)
+			return
 	var spec: Dictionary = CAMERA_PRESETS[_loaded_preset]
 	set_camera_vantage(
 		spec.get("camera_origin", Vector3.ZERO),
@@ -11911,6 +11995,10 @@ var _scene_light_preset: String = ""
 func get_scene_light() -> Dictionary:
 	if _location_instance == null or not is_instance_valid(_location_instance):
 		return {}
+	if _painted_rooms != null and is_instance_valid(_painted_rooms) and String(_painted_rooms.get("showing")) != "":
+		var lit: Dictionary = _painted_rooms.call("light")
+		if not lit.is_empty():
+			return lit
 	var now: int = Time.get_ticks_msec()
 	if _scene_light_preset == _loaded_preset and now - _scene_light_ms < 1500:
 		return _scene_light

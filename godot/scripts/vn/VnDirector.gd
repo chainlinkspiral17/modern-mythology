@@ -104,6 +104,7 @@ var _panel_words: PackedStringArray = PackedStringArray()
 
 var _drifting: bool = false
 var _cam_settled: bool = false      # a frame has been shown in this locale (a move needs a "from")
+var _painted_shot: bool = false     # one of Andy's paintings is on screen, not the built set
 var _last_shot_type: String = ""     # the frame on screen: establish / closeup / insert / wide
 var _move_tween: Tween = null
 var _drift_floor: float = 50.0
@@ -621,6 +622,19 @@ func _cut_to_marker(marker: Node3D, shot_type: String, drift: bool) -> void:
 	if cam == null:
 		return
 	_kill_move()
+	# (2026-12-25) a painted shot stands exactly where it was painted from: no
+	# tilt, no levelling, and always a cut (Background3D.show_painted)
+	if _bg3d.has_method("show_painted"):
+		var was_painted: bool = _painted_shot
+		_painted_shot = bool(_bg3d.call("show_painted", marker))
+		if _painted_shot or was_painted:
+			_cam_settled = false
+		if _painted_shot:
+			cam.global_transform = marker.global_transform
+			cam.fov = float(marker.get_meta("fov", 50.0))
+			cam.make_current()
+			_move_or_cut(cam, cam.global_transform, cam.fov, cam.global_transform, cam.fov, drift, shot_type)
+			return
 	var from_tf: Transform3D = cam.global_transform
 	var from_fov: float = cam.fov
 	cam.global_transform = marker.global_transform
@@ -706,7 +720,7 @@ func _kill_move() -> void:
 func _return_to_wide(drift: bool) -> void:
 	var cam: Camera3D = _bg3d.get_camera() if _bg3d.has_method("get_camera") else null
 	_kill_move()
-	if cam != null and _cam_settled and _bg3d.has_method("preset_vantage_transform") \
+	if cam != null and _cam_settled and not _painted_shot and _bg3d.has_method("preset_vantage_transform") \
 			and not bool(_bg3d.call("preset_has_track")):
 		var to_tf: Transform3D = _bg3d.call("preset_vantage_transform")
 		var to_fov: float = float(_bg3d.call("preset_vantage_fov"))
