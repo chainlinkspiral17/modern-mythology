@@ -94,6 +94,12 @@ if command -v git >/dev/null 2>&1 && git -C "$ROOT" rev-parse --git-dir >/dev/nu
 		fi
 	fi
 fi
+# (2026-12-26) what a staged chapter needs and git doesn't hold (its moving
+# figures, its painted rooms): copied from the Drive once, before Godot reads
+# the models in. Without them the chapter plays the way it did before.
+if command -v python3 >/dev/null 2>&1; then
+	python3 "$ROOT/godot/tools/splat/chapter_files.py" || echo "  !! some of a chapter's files did not come (the lines above say why) — send Claude those lines"
+fi
 # (2026-12-22) every model wears its OWN pictures: Godot extracts a model's
 # maps once and never replaces them, so a re-cut, re-made or pulled model kept
 # the first maps it was given (white or scrambled on a new model). This

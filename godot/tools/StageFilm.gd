@@ -4,7 +4,7 @@ extends Node
 ##   … --write-movie OUT.avi --fixed-fps 24 res://tools/StageFilm.tscn -- --film resources/stages/NAME.json [--only 3,5]
 ##   … res://tools/StageFilm.tscn -- --scene vol5_ch0_booth6 --stills DIR [--only 4,5]     (no movie: two stills a shot)
 ## --cap 3: no line longer than that many seconds (a reel).
-## --fine 2 draws it finer; --room .1 leaves the words their place; --brush 0.
+## --fine 2 draws it finer (--rough 1: quickly, to watch how things move); --room .1 leaves the words their place; --brush 0.
 
 const SplatStage := preload("res://scripts/vn/SplatStage.gd")
 const StageView := preload("res://scripts/vn/StageView.gd")
@@ -45,6 +45,8 @@ func _ready() -> void:
 	view.soft = not args.has("stills")
 	if args.has("fine"):                       # drawn this many times finer than shown
 		view.fine(float(args["fine"]))
+	if args.has("rough"):                      # --rough 1: edges as they come, for watching how things move
+		view.get("_view").set("msaa_3d", Viewport.MSAA_DISABLED)
 	view.people_level = float(args.get("people", 1.0))
 	for kv: String in String(args.get("set", "")).split(",", false):
 		view.tune[kv.get_slice("=", 0)] = float(kv.get_slice("=", 1))
@@ -79,9 +81,11 @@ func _ready() -> void:
 			if r[3] != "":
 				st.call("say", r[3])
 			var t := 0.0
-			var said := "res://assets/audio/voice/%s.mp3" % r[3]
+			var said := "res://assets/audio/voice/" + String(r[3]) + ("" if String(r[3]).get_extension() == "ogg" else ".mp3")
 			if r[3] != "" and ResourceLoader.exists(said):      # as long as the voice, and a breath
-				r[2] = (load(said) as AudioStream).get_length() + 0.7
+				r[2] = maxf((load(said) as AudioStream).get_length() + 0.7, float(args.get("least", 2.1)))      # a one-word line still gets its picture and its pause
+			if r[0] == (reels.back()[0] if only.is_empty() else only[only.size() - 1]):      # the last picture may stay a while
+				r[2] += float(args.get("tail", 0.0))
 			while t < float(r[2]):
 				await get_tree().process_frame
 				t += get_process_delta_time()
