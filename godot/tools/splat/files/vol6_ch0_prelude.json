@@ -2,9 +2,9 @@
  "title": "Volume 6, the prologue",
  "files": {
   "assets/3d/characters/heroes/ben_kowalski_live.glb": {
-   "size": 15191728,
-   "md5": "0ae842a579ef6a00414b93f67c1cd6a0",
-   "parts": 3
+   "size": 10758540,
+   "md5": "cbacc7599477e8edde80e7a976144c1c",
+   "parts": 2
   },
   "assets/3d/characters/heroes/chief_miller_live.glb": {
    "size": 18854868,
@@ -22,13 +22,13 @@
    "parts": 2
   },
   "assets/3d/characters/heroes/maya_daigle_live.glb": {
-   "size": 17060900,
-   "md5": "206ab1c051d7f42d2d76dabf5fb8584b",
-   "parts": 3
+   "size": 13784828,
+   "md5": "8c9ca42bbe703535dacf5d9cf824f76f",
+   "parts": 2
   },
   "assets/3d/characters/heroes/sam_miller_night_live.glb": {
-   "size": 16551668,
-   "md5": "4f069d6ea0cd80124f9b3937fb0e9acc",
+   "size": 14905284,
+   "md5": "e6199bd5a0ca0fe5457851607fe0bbe0",
    "parts": 3
   },
   "assets/3d/characters/heroes/thomas_ackerly_live.glb": {
