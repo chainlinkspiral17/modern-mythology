@@ -474,8 +474,10 @@ def build_back():
     # the DAIRY case holds dairy (2026-10-07: it held beer six-packs and soda
     # cans) — gallons low, half-gallons, eggs and butter, yogurt and cheese
     make_cooler_row("Cooler", COOLER_WALL_Y, DAIRY_DOORS, cz=1.25, shelves=5, stock="dairy")
-    make_box("Dairy_Sign", (DAIRY_DOORS[5], YN - 0.03, 3.20), (6.0, 0.06, 0.60), COL_ACCENT)
-    make_box("Dairy_Sign_Letters", (DAIRY_DOORS[5], YN - 0.065, 3.20), (3.4, 0.01, 0.30), PAPER)
+    # (2026-12-26: "Fix the signs") the department boards are as tall as the design on
+    # their pictures: at 0.60 m the game cut the tops and feet off the letters
+    make_box("Dairy_Sign", (DAIRY_DOORS[5], YN - 0.03, 3.30), (4.0, 0.06, 1.05), COL_ACCENT)
+    make_box("Dairy_Sign_Letters", (DAIRY_DOORS[5], YN - 0.065, 3.30), (3.4, 0.01, 0.30), PAPER)
     # the propped door, its crate, Russell's thermometer on its inner face
     dx = DAIRY_DOORS[PROPPED]
     # hinged at the frame's west edge, swung 45 degrees into the aisle; the
@@ -540,7 +542,7 @@ def build_back():
         if mi < 11:   # the parsley line between trays
             make_box(f"Meat_Parsley_{mi}", (tx + 0.265, my, 1.125), (0.05, 0.58, 0.03), (0.28, 0.52, 0.22, 1.0))
     make_box("Meat_Back_Counter", ((mx0 + mx1) / 2.0, YN - 0.30, 0.46), (mx1 - mx0, 0.55, 0.92), (0.72, 0.74, 0.76, 1.0))
-    make_box("Meat_Sign", ((mx0 + mx1) / 2.0, YN - 0.03, 3.20), (4.0, 0.06, 0.60), (0.62, 0.18, 0.16, 1.0))
+    make_box("Meat_Sign", ((mx0 + mx1) / 2.0, YN - 0.03, 3.20), (3.8, 0.06, 1.04), (0.62, 0.18, 0.16, 1.0))
     make_box("Meat_Sign_Letters", ((mx0 + mx1) / 2.0, YN - 0.065, 3.20), (2.2, 0.01, 0.30), PAPER)
     make_wall_clock("Clock", (-2.0, YN, 3.10), frozen_hour=3, frozen_min=14, facing='-Y')
 
@@ -558,7 +560,7 @@ def build_east():
     make_box("Deli_Slicer", (XE - 0.32, dy0 + 1.0, 1.05), (0.40, 0.50, 0.26), STEEL)
     make_cyl("Deli_Slicer_Blade", (XE - 0.48, dy0 + 1.0, 1.10), 0.15, 0.02, (0.84, 0.86, 0.88, 1.0), axis='X', segments=14)
     make_box("Deli_Scale", (XE - 0.32, dy0 + 2.4, 0.97), (0.34, 0.30, 0.10), (0.88, 0.88, 0.86, 1.0))
-    make_box("Deli_Sign", (XE - 0.03, (dy0 + dy1) / 2.0, 3.20), (0.06, 3.6, 0.60), (0.80, 0.52, 0.20, 1.0))
+    make_box("Deli_Sign", (XE - 0.03, (dy0 + dy1) / 2.0, 3.20), (0.06, 3.4, 1.05), (0.80, 0.52, 0.20, 1.0))
     make_box("Deli_Sign_Letters", (XE - 0.065, (dy0 + dy1) / 2.0, 3.20), (0.01, 2.0, 0.30), PAPER)
     # the bakery: a pastry case, the bread racks and the coffee pots
     by0, by1 = 12.6, 15.0
@@ -582,14 +584,14 @@ def build_east():
     # the bread racks along the west wall's north run
     stock_gondola("Bread_Rack", (XW + 0.36, 16.5, 0.0), length=7.0, levels=G_LEVELS[:4], plan="bread", sides=(-1,),
                   axis='Y', seed=2, base_col=DARK, metal=STEEL, tag_col=PAPER, end_panels=True, lean=True)
-    make_box("Bread_Sign", (XW + 0.03, 16.5, 3.20), (0.06, 3.0, 0.60), (0.80, 0.56, 0.30, 1.0))
-    make_box("Produce_Sign", (-20.4, 6.5, 3.40), (4.0, 0.06, 0.70), COL_ACCENT)
+    make_box("Bread_Sign", (XW + 0.03, 16.5, 3.20), (0.06, 3.0, 0.84), (0.80, 0.56, 0.30, 1.0))
+    make_box("Produce_Sign", (-20.4, 6.5, 3.285), (4.0, 0.06, 0.93), COL_ACCENT)
     for e in (-1, 1):
         make_cyl(f"Produce_Sign_Wire_{e:+d}", (-20.4 + e * 1.8, 6.5, (3.75 + CEIL) / 2.0), 0.006, CEIL - 3.75, STEEL, segments=4)
-    make_box("Produce_Sign_Letters", (-20.4, 6.465, 3.40), (2.6, 0.01, 0.34), PAPER)
+    make_box("Produce_Sign_Letters", (-20.4, 6.465, 3.285), (2.6, 0.01, 0.34), PAPER)
     # the staff calendar on the east wall's face, faced into the store (-X)
-    make_box("Calendar_Body", (XE - 0.003, 5.4, 1.70), (0.005, 0.40, 0.50), (0.78, 0.62, 0.46, 1.0))
-    make_box("Calendar_Grid", (XE - 0.006, 5.4, 1.55), (0.001, 0.34, 0.20), PAPER)
+    make_box("Calendar_Body", (XE - 0.003, 5.4, 1.70), (0.005, 0.35, 0.62), (0.78, 0.62, 0.46, 1.0))
+    make_box("Calendar_Grid", (XE - 0.006, 5.4, 1.55), (0.001, 0.32, 0.26), PAPER)
 
 
 # ── outside the glass ──────────────────────────────────────────────

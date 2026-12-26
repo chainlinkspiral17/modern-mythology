@@ -14815,7 +14815,7 @@
       "keys": [
         "centro_grocery_aisle_bread_sign"
       ],
-      "tag": "sign · centro_grocery_aisle · 3 x 0.6 m · 428 lines play here, 2 mention it",
+      "tag": "sign · centro_grocery_aisle · 3 x 0.84 m · 428 lines play here, 2 mention it",
       "prompt": "Flat, straight-on face of a wall-mounted supermarket category sign: a long horizontal panel in toasted orange-brown (about RGB 204,143,77) with BREAD in big cream-white rounded sans-serif capitals and a smaller PAN beneath, a simple loaf pictogram at the left. Printed vinyl on aluminium composite, matte, evenly lit, edges a little scuffed and the colour faded unevenly where it has hung for years over the packaged-bread racks (sandwich loaves, tortillas, hamburger buns). Same design family as the other Centro department signs: plain chain-store graphics, no photography. Centro Foods is a regional Gulf Coast Texas grocery chain store on an industrial corridor outside New Auburn, summer 2026; the sign hangs high over a 30 m sales floor under open bar joists and fluorescent strips.",
       "canon": [],
       "prompt_mode": "fallback",
@@ -14834,9 +14834,15 @@
           ],
           "size": [
             3.0,
-            0.6
+            0.84
           ],
           "facing": "+x",
+          "crop": [
+            0.0,
+            -0.019,
+            1.0,
+            0.981
+          ],
           "hide": [
             "Bread_Sign"
           ]
@@ -14895,7 +14901,7 @@
       "keys": [
         "centro_grocery_aisle_dairy_sign"
       ],
-      "tag": "sign · centro_grocery_aisle · 6 x 0.6 m · 428 lines play here, 2 mention it",
+      "tag": "sign · centro_grocery_aisle · 4 x 1.05 m · 428 lines play here, 2 mention it",
       "prompt": "Flat, straight-on face of a wide supermarket department sign mounted high on the back wall above a run of reach-in glass cooler doors: a long Centro-green panel (about RGB 61,133,87) with DAIRY in large cream-white rounded sans-serif capitals and LÁCTEOS in a smaller line beneath, a simple milk-jug pictogram at each end. Printed vinyl on aluminium composite, matte and evenly lit, a little faded and with a fine bloom of condensation spotting along the lower edge from the coolers below. Plain chain-store graphics, nothing photographic. Centro Foods is a regional Gulf Coast Texas grocery chain store on an industrial corridor outside New Auburn, summer 2026; the sign hangs high over a 30 m sales floor under open bar joists and fluorescent strips.",
       "canon": [],
       "prompt_mode": "fallback",
@@ -14910,13 +14916,19 @@
           "center": [
             -5.74,
             21.859,
-            3.2
+            3.3
           ],
           "size": [
-            6.0,
-            0.6
+            4.0,
+            1.05
           ],
           "facing": "-y",
+          "crop": [
+            0.0,
+            -0.098,
+            1.0,
+            0.902
+          ],
           "hide": [
             "Dairy_Sign",
             "Dairy_Sign_Letters"
@@ -14936,7 +14948,7 @@
       "keys": [
         "centro_grocery_aisle_deli_sign"
       ],
-      "tag": "sign · centro_grocery_aisle · 3.6 x 0.6 m · 428 lines play here, 2 mention it",
+      "tag": "sign · centro_grocery_aisle · 3.4 x 1.05 m · 428 lines play here, 2 mention it",
       "prompt": "Flat, straight-on face of a supermarket department sign: a long panel in warm pumpkin orange (about RGB 204,133,51) with DELI in big cream-white rounded sans-serif capitals, a smaller line SALCHICHONERÍA beneath, and a simple sliced-ham pictogram at the left. Printed vinyl on aluminium composite, matte, evenly lit, slightly faded, a faint grease haze near the bottom edge from the slicer counter below. It hangs on the east wall over a glass service case of sliced meats and cheeses. Centro Foods is a regional Gulf Coast Texas grocery chain store on an industrial corridor outside New Auburn, summer 2026; the sign hangs high over a 30 m sales floor under open bar joists and fluorescent strips.",
       "canon": [],
       "prompt_mode": "fallback",
@@ -14954,10 +14966,16 @@
             3.2
           ],
           "size": [
-            3.6,
-            0.6
+            3.4,
+            1.05
           ],
           "facing": "-x",
+          "crop": [
+            0.0,
+            -0.028,
+            1.0,
+            0.972
+          ],
           "hide": [
             "Deli_Sign",
             "Deli_Sign_Letters"
@@ -15100,7 +15118,7 @@
       "keys": [
         "centro_grocery_aisle_meat_sign"
       ],
-      "tag": "sign · centro_grocery_aisle · 4 x 0.6 m · 428 lines play here, 2 mention it",
+      "tag": "sign · centro_grocery_aisle · 3.8 x 1.04 m · 428 lines play here, 2 mention it",
       "prompt": "Flat, straight-on face of a supermarket department sign: a long brick-red panel (about RGB 158,46,41) with MEAT in big cream-white rounded sans-serif capitals, CARNES in a smaller line beneath, and a simple steer-head pictogram at the left end. Printed vinyl on aluminium composite, matte, evenly lit, a little faded toward pink at the top edge. It hangs high on the back wall over a white service case of steel trays (steaks, chops, links, chicken) with a parsley line between them. Centro Foods is a regional Gulf Coast Texas grocery chain store on an industrial corridor outside New Auburn, summer 2026; the sign hangs high over a 30 m sales floor under open bar joists and fluorescent strips.",
       "canon": [],
       "prompt_mode": "fallback",
@@ -15118,10 +15136,16 @@
             3.2
           ],
           "size": [
-            4.0,
-            0.6
+            3.8,
+            1.04
           ],
           "facing": "-y",
+          "crop": [
+            0.0,
+            0.009,
+            1.0,
+            1.009
+          ],
           "hide": [
             "Meat_Sign",
             "Meat_Sign_Letters"
@@ -15141,7 +15165,7 @@
       "keys": [
         "centro_grocery_aisle_produce_sign"
       ],
-      "tag": "sign · centro_grocery_aisle · 2.0 x 0.35 m · 428 lines play here, 2 mention it",
+      "tag": "sign · centro_grocery_aisle · 4 x 0.93 m · 428 lines play here, 2 mention it",
       "prompt": "Flat, straight-on face of a large hanging supermarket department sign: a wide Centro-green panel (about RGB 61,133,87) with PRODUCE in big cream-white rounded sans-serif capitals and FRUTAS Y VERDURAS in a smaller line beneath, simple pictograms of a tomato and a lettuce head at the ends. Printed vinyl on aluminium composite, matte, evenly lit, faintly mottled by mist from the wet wall's spray bars. It hangs on wires over three wooden produce islands and the misted greens wall. Centro Foods is a regional Gulf Coast Texas grocery chain store on an industrial corridor outside New Auburn, summer 2026; the sign hangs high over a 30 m sales floor under open bar joists and fluorescent strips.",
       "canon": [],
       "prompt_mode": "fallback",
@@ -15156,13 +15180,19 @@
           "center": [
             -20.4,
             6.47,
-            3.4
+            3.285
           ],
           "size": [
             4.0,
-            0.7
+            0.93
           ],
           "facing": "-y",
+          "crop": [
+            0.0,
+            -0.039,
+            1.0,
+            0.961
+          ],
           "hide": [
             "Produce_Sign",
             "Produce_Sign_Letters"
@@ -20710,7 +20740,7 @@
       "keys": [
         "el_rancho_taqueria_sign"
       ],
-      "tag": "sign · el_rancho_taqueria · 6.42 x 1.4 m · 133 lines play here, 2 mention it · same picture on all 6 surfaces",
+      "tag": "sign · el_rancho_taqueria · 4.4 x 1.89 m · 133 lines play here, 2 mention it · same picture on all 6 surfaces",
       "prompt": "The big rooftop sign of a small family-run drive-thru taqueria on a side road on the Texas Gulf Coast, seen flat and straight-on: a wide painted sheet-metal board in warm sunflower yellow (matching the yellow-painted building) with TAQUERIA on the upper line and EL RANCHO on the larger lower line, in hand-painted tomato-red sign-writer's capitals with a slight western slab flavour and thin black drop shadows. Twenty-some Texas summers on it: red faded toward orange at the top, yellow chalky, rust weeping from the bolt holes, a bird-dropping streak, one corner dented. Unlit painted sign. Wide (about 4.6:1), evenly lit.",
       "canon": [
         {
@@ -20728,17 +20758,18 @@
           "locale": "el_rancho_taqueria",
           "label": "Sign",
           "center": [
-            0.02,
+            0.0,
             -0.212,
-            4.11
+            4.515
           ],
           "size": [
-            6.42,
-            1.4
+            4.4,
+            1.89
           ],
           "facing": "-y",
           "hide": [
             "Sign_Board",
+            "Sign_El_Rancho_Letter_0",
             "Sign_El_Rancho_Letter_1",
             "Sign_El_Rancho_Letter_2",
             "Sign_El_Rancho_Letter_3",
@@ -20746,96 +20777,15 @@
             "Sign_El_Rancho_Letter_5",
             "Sign_El_Rancho_Letter_6",
             "Sign_El_Rancho_Letter_7",
+            "Sign_El_Rancho_Letter_8",
+            "Sign_Taqueria_Letter_0",
+            "Sign_Taqueria_Letter_1",
             "Sign_Taqueria_Letter_2",
             "Sign_Taqueria_Letter_3",
             "Sign_Taqueria_Letter_4",
             "Sign_Taqueria_Letter_5",
-            "Sign_Taqueria_Letter_6"
-          ]
-        },
-        {
-          "locale": "el_rancho_taqueria",
-          "label": "Sign",
-          "center": [
-            -2.2,
-            -0.212,
-            4.36
-          ],
-          "size": [
-            0.42,
-            0.4
-          ],
-          "facing": "-y",
-          "hide": [
-            "Sign_Taqueria_Letter_0"
-          ]
-        },
-        {
-          "locale": "el_rancho_taqueria",
-          "label": "Sign",
-          "center": [
-            -1.58,
-            -0.212,
-            4.36
-          ],
-          "size": [
-            0.42,
-            0.4
-          ],
-          "facing": "-y",
-          "hide": [
-            "Sign_Taqueria_Letter_1"
-          ]
-        },
-        {
-          "locale": "el_rancho_taqueria",
-          "label": "Sign",
-          "center": [
-            2.14,
-            -0.212,
-            4.36
-          ],
-          "size": [
-            0.42,
-            0.4
-          ],
-          "facing": "-y",
-          "hide": [
+            "Sign_Taqueria_Letter_6",
             "Sign_Taqueria_Letter_7"
-          ]
-        },
-        {
-          "locale": "el_rancho_taqueria",
-          "label": "Sign",
-          "center": [
-            -2.0,
-            -0.212,
-            3.84
-          ],
-          "size": [
-            0.34,
-            0.32
-          ],
-          "facing": "-y",
-          "hide": [
-            "Sign_El_Rancho_Letter_0"
-          ]
-        },
-        {
-          "locale": "el_rancho_taqueria",
-          "label": "Sign",
-          "center": [
-            2.0,
-            -0.212,
-            3.84
-          ],
-          "size": [
-            0.34,
-            0.32
-          ],
-          "facing": "-y",
-          "hide": [
-            "Sign_El_Rancho_Letter_8"
           ]
         }
       ],
@@ -25369,7 +25319,7 @@
       "keys": [
         "centro_grocery_aisle_calendar"
       ],
-      "tag": "picture · centro_grocery_aisle · 0.2 x 0.33 m · 428 lines play here, 0 mention it",
+      "tag": "picture · centro_grocery_aisle · 0.35 x 0.62 m · 428 lines play here, 0 mention it",
       "prompt": "Flat, straight-on view of a promotional wall calendar pinned to a supermarket's back-of-counter wall: the top half a glossy photo of a Rio Grande Valley citrus grove with ruby-red grapefruit on the trees under a hot white sky, framed by a kraft-tan border printed with a produce distributor's name; the bottom half the month grid for AUGUST 2026 on cream paper. Ballpoint and Sharpie notes in the boxes: shift initials, 'truck 6AM', a Saturday in the third week circled in red marker with INVENTORY written across it. Curled corners, a coffee ring, a pushpin hole; evenly lit, no perspective.",
       "canon": [],
       "prompt_mode": "fallback",
@@ -25387,8 +25337,8 @@
             1.7
           ],
           "size": [
-            0.4,
-            0.5
+            0.35,
+            0.62
           ],
           "facing": "-x",
           "hide": [
@@ -25807,7 +25757,7 @@
       "keys": [
         "pit_stop_interior_menuboard_1"
       ],
-      "tag": "picture · pit_stop_interior · 2.8 x 0.6 m · 336 lines play here, 0 mention it",
+      "tag": "picture · pit_stop_interior · 2.6 x 0.74 m · 336 lines play here, 0 mention it",
       "prompt": "Part of the menu board above the kitchen pass-through at the Pit Stop, a small-town diner on the state highway through New Auburn, Texas: a matte black board (about RGB 0.14/0.14/0.14) with two cream panels (0.86/0.84/0.76) side by side. Left panel BURGERS: CHEESEBURGER 9.25, PATTY MELT 9.75, BACON JALAPEÑO 10.50. Right panel PLATES: CHICKEN FRIED STEAK 13.95, ENCHILADA PLATE 11.50, CATFISH 12.95. Black changeable-letter or vinyl lettering in a plain diner sans-serif, prices in red, a few letters slightly crooked, one price patched with a newer sticker. Grease haze and fly-specks. Flat, straight-on, evenly lit.",
       "canon": [],
       "prompt_mode": "fallback",
@@ -25822,13 +25772,19 @@
           "center": [
             0.7,
             5.872,
-            2.45
+            2.535
           ],
           "size": [
-            2.8,
-            0.6
+            2.6,
+            0.74
           ],
           "facing": "-y",
+          "crop": [
+            0.0,
+            -0.015,
+            1.0,
+            0.985
+          ],
           "hide": [
             "MenuBoard",
             "MenuBoard_Line_1",
@@ -26828,6 +26784,12 @@
             0.26
           ],
           "facing": "+y",
+          "crop": [
+            0.0,
+            -0.381,
+            1.0,
+            0.619
+          ],
           "hide": [
             "BackBar_Neon_2"
           ],
@@ -31199,7 +31161,7 @@
       "keys": [
         "nexcorp_fueling_station_canopy_logo"
       ],
-      "tag": "sign · nexcorp_fueling_station · 3.4 x 0.3 m · 64 lines play here, 0 mention it",
+      "tag": "sign · nexcorp_fueling_station · 3.4 x 0.38 m · 64 lines play here, 0 mention it",
       "prompt": "Flat front view of the corporate wordmark on the fascia band of a gas-station canopy. NexCorp Gas & Go, the volume's glossy corporate fuel chain on the Texas Gulf Coast, 2026. Navy field edge to edge (RGB ~46,82,128, matching the canopy's navy band) with a crisp white wordmark in a clean geometric sans: 'NexCorp' with a small forward-leaning chevron mark before it, and 'GAS & GO' in lighter spaced capitals after a thin divider. Internally illuminated acrylic, slight sheen, a faint film of road dust. Extremely wide 11:1 strip, text centered, flat, evenly lit.",
       "canon": [],
       "prompt_mode": "fallback",
@@ -31214,13 +31176,19 @@
           "center": [
             0.5,
             -21.06,
-            5.42
+            5.4
           ],
           "size": [
             3.4,
-            0.3
+            0.38
           ],
           "facing": "-y",
+          "crop": [
+            0.0,
+            -0.058,
+            1.0,
+            0.942
+          ],
           "hide": [
             "Canopy_Logo"
           ],
@@ -31735,7 +31703,7 @@
       "keys": [
         "nexcorp_fueling_station_store_parapet_logo"
       ],
-      "tag": "sign · nexcorp_fueling_station · 3 x 0.36 m · 64 lines play here, 0 mention it",
+      "tag": "sign · nexcorp_fueling_station · 3 x 0.46 m · 64 lines play here, 0 mention it",
       "prompt": "Flat front view of the wordmark on the parapet band above a convenience store's glass front. NexCorp Gas & Go, the volume's glossy corporate fuel chain on the Texas Gulf Coast, 2026. Navy field (RGB ~46,82,128) edge to edge, white channel letters 'NexCorp' with the small chevron mark, a thin vertical divider, then 'GAS & GO' in spaced capitals, all crisp, slightly raised, with a faint shadow line under each letter. A streak of grime from the roof edge. Very wide 8:1, evenly lit.",
       "canon": [],
       "prompt_mode": "fallback",
@@ -31754,9 +31722,15 @@
           ],
           "size": [
             3.0,
-            0.36
+            0.46
           ],
           "facing": "-y",
+          "crop": [
+            0.0,
+            -0.084,
+            1.0,
+            0.916
+          ],
           "hide": [
             "Store_Parapet_Logo"
           ],

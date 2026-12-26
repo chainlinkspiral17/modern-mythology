@@ -256,12 +256,14 @@ def build_exterior_2026_10():
     make_box("Roof_Slab", (0.0, ROOM_D / 2.0, CEIL + 0.18), (ROOM_W + 0.40, ROOM_D + 0.40, 0.16), (0.40, 0.38, 0.36, 1.0))
     make_box("Parapet_Cap_S", (0.0, -0.13, H + 0.03), (ROOM_W + 0.48, 0.06, 0.06), (0.86, 0.84, 0.80, 1.0))
     # the sign over the front: red letters on the yellow, a board above the parapet
-    make_box("Sign_Board", (0.0, -0.16, H + 0.62), (5.6, 0.08, 1.10), yel)
-    make_box("Sign_Board_Legs", (0.0, -0.16, H + 0.03), (5.0, 0.06, 0.06), (0.30, 0.30, 0.32, 1.0))
+    # (2026-12-26: "Fix the signs") the board is its picture's shape, 21:9: at 5.6 x 1.1 m
+    # the game cut TAQUERIA in half
+    make_box("Sign_Board", (0.0, -0.16, H + 1.015), (4.4, 0.08, 1.89), yel)
+    make_box("Sign_Board_Legs", (0.0, -0.16, H + 0.03), (4.0, 0.06, 0.06), (0.30, 0.30, 0.32, 1.0))
     for i in range(8):
-        make_box(f"Sign_Taqueria_Letter_{i}", (-2.2 + i * 0.62, -0.205, H + 0.86), (0.42, 0.01, 0.40), red)
+        make_box(f"Sign_Taqueria_Letter_{i}", (-1.68 + i * 0.48, -0.205, H + 1.47), (0.34, 0.01, 0.42), red)
     for i in range(9):
-        make_box(f"Sign_El_Rancho_Letter_{i}", (-2.0 + i * 0.50, -0.205, H + 0.34), (0.34, 0.01, 0.32), red)
+        make_box(f"Sign_El_Rancho_Letter_{i}", (-1.92 + i * 0.48, -0.205, H + 0.72), (0.36, 0.01, 0.56), red)
     # the steer's head on the W side, under a painted name — faded to orange
     hx, hy, hz = -ox - 0.012, 3.0, 1.75
     make_box("Steer_Head_Painted_Face", (hx, hy, hz), (0.004, 0.62, 0.72), faded)
