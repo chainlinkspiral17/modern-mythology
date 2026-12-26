@@ -1781,10 +1781,13 @@ func _do_say(n: Dictionary) -> void:
 		# does NOT, and the dialogue column treats that side as taken
 		var occ: Array = _chars.call("occupied_slots")
 		var phone_side: String = "left" if (occ.has("right") or occ.has("center")) and not occ.has("left") else "right"
-		_phone.call("set_side", phone_side)
-		_phone.call("push", char_name, _directive_rx.sub(text, "", true).strip_edges(), outgoing, via)
-		_dlg.call("set_extra_occupied", phone_side)
-		_phone_idle = 0
+		# (2026-12-26) a stage that shows the message on the phone in somebody's
+		# own hand ("phone_in_hand" in its file) needs no second phone beside it
+		if not (_stage_on() and bool(_stage_plan.get("phone_in_hand", false))):
+			_phone.call("set_side", phone_side)
+			_phone.call("push", char_name, _directive_rx.sub(text, "", true).strip_edges(), outgoing, via)
+			_dlg.call("set_extra_occupied", phone_side)
+			_phone_idle = 0
 	elif via == "letter":
 		# (2026-12-18) a LETTER or a note read on the page ("via": "letter"):
 		# the writer is not in the room. F.T.'s note to Rick stood F.T. in the

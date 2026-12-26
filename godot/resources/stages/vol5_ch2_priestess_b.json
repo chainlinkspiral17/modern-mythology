@@ -1,6 +1,7 @@
 {
  "set": "elicia_bungalow",
  "from": 0,
+ "phone_in_hand": true,
  "beats": {
   "2": [
    {
