@@ -35,6 +35,27 @@ static func plan(scene_id: String) -> Dictionary:
 	var d: Variant = JSON.parse_string(FileAccess.get_file_as_string(path))
 	if not d is Dictionary or not (d as Dictionary).has("beats"):
 		return {}
+	return _with_set(d)
+
+
+## a scene that goes from place to place (2026-12-26): "acts" in its file, each from a node on: a set with its
+## beats, or a way through a painted street ("opening": a file PlaceOpening.gd plays). [] when it has none
+static func acts(scene_id: String) -> Array:
+	var path := DIR + scene_id + ".json"
+	if not FileAccess.file_exists(path):
+		return []
+	var d: Variant = JSON.parse_string(FileAccess.get_file_as_string(path))
+	return d["acts"] if d is Dictionary and (d as Dictionary).has("acts") else []
+
+
+## what plan() gives, for one act; {} where something of it is not on this disk
+static func act(a: Dictionary) -> Dictionary:
+	if a.has("opening"):
+		return {"beats": {}, "from": 1 << 30, "opening": String(a["opening"]), "start": int(a["from"])}
+	return _with_set(a.duplicate())
+
+
+static func _with_set(d: Dictionary) -> Dictionary:
 	var name_ := String(d["set"])
 	var s: Variant = JSON.parse_string(FileAccess.get_file_as_string(DIR + "sets/" + name_ + ".json"))
 	if not s is Dictionary:
@@ -46,11 +67,13 @@ static func plan(scene_id: String) -> Dictionary:
 			var pic: Dictionary = s["rooms"]["pictures"][n]
 			if not SplatStage.PaintedRoom.there(String(pic.get("place", s["rooms"]["place"])), String(pic.get("as", n))):
 				return {}
-	elif not FileAccess.file_exists(String(s["splat"])):
+	elif not (FileAccess.file_exists(String(s["splat"])) or FileAccess.file_exists(String(s["splat"]).replace(".walk.bin", ".set.bin"))):
 		return {}
 	for n: String in s.get("wings", {}):          # and the outside, where the chapter goes there
 		var laid: Array = (s["wings"][n] as Dictionary).get("laid", [])
 		if laid.size() == 2 and (s as Dictionary).has("rooms") and not SplatStage.PaintedSet.there(String(laid[0]), String(laid[1])):
+			return {}
+		if (s["wings"][n] as Dictionary).has("relief") and not SplatStage.ReliefSet.there(String(s["wings"][n]["relief"][0]), String(s["wings"][n]["relief"][1])):
 			return {}
 	for who: String in s.get("cast", {}):         # and everybody in it: Andy's figures come from the Drive (tools/splat/chapter_files.py), so one can be missing
 		if not ResourceLoader.exists("%s%s.glb" % [SplatStage.HEROES, String(s["cast"][who]["model"])]):
@@ -167,6 +190,8 @@ func _let_go(delta: float) -> void:
 	(_was.material as ShaderMaterial).set_shader_parameter("over", 1.0 - smoothstep(0.0, 1.0, _gone))
 
 
+var _face := 0.0                             # how tall the brush last took the face to be
+
 func _process(delta: float) -> void:
 	_let_go(delta)
 	if stage == null or stage.get("camera") == null:
@@ -182,6 +207,7 @@ func _process(delta: float) -> void:
 		set_[k] = float(set_[k]) * float(MORE[k])
 	set_.merge(tune, true)
 	var slow := 1.0 if _fresh or not soft else 1.0 - exp(-1.6 * minf(delta, 0.1))      # another face coming into the picture changes the hand that draws it, but not at once
+	var cut := _fresh
 	_fresh = false
 	for k: String in set_:
 		_drawn[k] = lerpf(float(_drawn.get(k, set_[k])), float(set_[k]), slow)
@@ -190,7 +216,10 @@ func _process(delta: float) -> void:
 	people.set_shader_parameter("look", AMOUNT * people_level)
 	# one brush for everybody: fine enough for the smallest face that matters, or its eyes run together
 	var face := clampf(float(d["small"]), float(d["tall"]) * 0.35, float(d["tall"])) * _view.size.y
-	people.set_shader_parameter("reach", clampf(face / 300.0, 0.35, 2.2))
+	if float(d["tall"]) <= 0.0 and not cut:      # the face has gone out of the picture and the camera runs on: the same hand goes on drawing
+		face = _face
+	_face = face
+	people.set_shader_parameter("reach", clampf(face / 300.0, 0.35, 2.2) * float((stage.get("_shot") as Dictionary).get("fine", 1.0)))      # "fine": a shot of writing or a hand, with a face half in it
 	var far := 1.0 - smoothstep(60.0, 190.0, face)
 	people.set_shader_parameter("look_ink", float(set_["look_ink"]) * lerpf(1.0, 0.55, far))
 	people.set_shader_parameter("look_wash", float(set_["look_wash"]) * lerpf(1.0, 0.5, far))

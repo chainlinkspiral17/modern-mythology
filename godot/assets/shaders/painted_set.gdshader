@@ -21,6 +21,29 @@ uniform vec3 energy_high;
 uniform float street = 0.72;             // how high its streets are
 uniform float clock = 0.0;
 uniform float streams = 0.0;             // what only he can see ("overlaid now with streams of pulsing data"): a shot's fx "streams"
+uniform float dayed = 0.0;               // the hour in the room (StageDay.gd): the paint has one light in it, this is another
+uniform vec4 glass = vec4(-0.8, 0.8, 0.8, 2.3);
+uniform float glass_z = -1000.0;
+uniform vec3 sun_way = vec3(0.0, 0.0, 1.0);
+uniform vec3 sun_tone = vec3(0.0);
+uniform vec3 in_gain = vec3(1.0);
+uniform float in_sat = 1.0;
+uniform vec3 out_gain = vec3(1.0);
+uniform float out_sat = 1.0;
+uniform vec3 out_lift = vec3(0.0);
+uniform float fan = 0.0;                 // how dark the shadow of a ceiling fan is on the ceiling (StageLife "spin", its "shade")
+uniform sampler2D fan_cast : filter_linear, repeat_disable;      // the whole of it, blades, arms, housing and rod, thrown up from below (StageLife draws it each frame)
+uniform vec4 fan_over;                   // where on the ceiling that picture lies: middle x and z, half its width, how high the ceiling is
+uniform float fan_soft = 0.05;
+uniform int leaves = 0;                  // painted shadows of leaves that stir a little (StageLife "leaves"): boxes round them; the wall's own grain stays where it is
+uniform vec3 leaf_low[8];
+uniform vec3 leaf_high[8];
+uniform float leaf_far = 0.014;          // metres
+uniform int sways = 0;                   // curtains: they hang from the top of their box and stir at the hem
+uniform vec3 sway_low[4];
+uniform vec3 sway_high[4];
+uniform float sway_far = 0.012;
+uniform float wind = 0.0;                // its own clock
 varying vec3 at;
 
 float h1(float n) { return fract(sin(n * 91.3458) * 47453.5453); }
@@ -41,6 +64,14 @@ float run(float along, float line, float t) {
 
 void vertex() {
 	at = VERTEX + from;
+	for (int k = 0; k < sways; k++) {
+		if (all(greaterThan(at, sway_low[k])) && all(lessThan(at, sway_high[k]))) {
+			float hang = (sway_high[k].y - at.y) / (sway_high[k].y - sway_low[k].y);
+			float blow = 0.55 + 0.45 * sin(wind * 0.31 + float(k) * 1.9);
+			VERTEX.z += sway_far * hang * hang * blow * (sin(wind * 0.83 + at.x * 3.1 + float(k)) + 0.4 * sin(wind * 1.37 + at.x * 8.0));
+			VERTEX.x += sway_far * 0.35 * hang * hang * blow * sin(wind * 0.67 + at.x * 5.0);
+		}
+	}
 }
 
 void fragment() {
@@ -75,6 +106,67 @@ void fragment() {
 		vec3 to = at - light_at[k].xyz;
 		float near = exp(-dot(to, to) / (light_at[k].w * light_at[k].w) * 2.0) * light_on[k];
 		r += r * mix(vec3(1.0), light_colour[k], 0.5) * near + light_colour[k] * max(near, 0.0) * 0.018;
+	}
+	if (leaves > 0) {
+		vec3 face_ = abs(normalize(cross(dFdx(at), dFdy(at))));
+		vec2 p = face_.x > 0.8 ? at.zy : face_.z > 0.8 ? at.xy : at.xz;
+		float in_ = 0.0;
+		for (int k = 0; k < leaves; k++) {
+			vec3 e = min(at - leaf_low[k], leaf_high[k] - at) / max(min(leaf_high[k] - leaf_low[k], vec3(0.16)) * 0.5, vec3(1e-4));
+			in_ = max(in_, clamp(min(e.x, min(e.y, e.z)), 0.0, 1.0));
+		}
+		if (in_ > 0.0) {
+			float gust = 0.35 + 0.65 * smoothstep(0.25, 0.75, n2(vec2(wind * 0.16, 3.7)));
+			vec2 away = vec2(n2(p * 6.0 + vec2(wind * 0.55, 0.0)), n2(p * 6.0 + vec2(41.3, wind * 0.47))) - 0.5;      // one twig against the next
+			away += 0.8 * (vec2(n2(p * 15.0 + vec2(0.0, wind * 1.15)), n2(p * 15.0 + vec2(wind * 1.05, 17.9))) - 0.5);          // and leaf against leaf
+			away += 0.5 * vec2(sin(wind * 0.45), 0.4 * sin(wind * 0.62));                                                       // and the bough they hang on
+			away *= leaf_far * 1.6 * gust * in_;
+			mat2 pic = mat2(dFdx(UV), dFdy(UV));
+			mat2 room = mat2(dFdx(p), dFdy(p));
+			if (abs(determinant(room)) > 1e-12) {
+				vec2 to = pic * inverse(room) * away;
+				float fine = length(to * grid) / max(length(away), 1e-5);          // spots of paint to a metre
+				float lod = log2(max(fine * 0.012, 1.0));
+				vec3 now = textureLod(paint, UV + to, lod).rgb;
+				vec3 was = textureLod(paint, UV, lod).rgb;
+				r *= clamp((now * now + 0.002) / (was * was + 0.002), vec3(0.3), vec3(3.2));
+			}
+		}
+	}
+	if (fan > 0.0 && abs(at.y - fan_over.w) < 0.03) {
+		vec2 p = (at.xz - fan_over.xy) / fan_over.z;
+		if (max(abs(p.x), abs(p.y)) < 0.98) {
+			float turn = h2(floor(FRAGCOORD.xy)) * 6.2831853;
+			float dark = 0.0;
+			for (int k = 0; k < 28; k++) {
+				float far = sqrt((float(k) + 0.5) / 28.0) * fan_soft / fan_over.z;
+				float a = float(k) * 2.3999632 + turn;
+				vec2 q = p + far * vec2(cos(a), sin(a));
+				dark += texture(fan_cast, q * 0.5 + 0.5).r;
+			}
+			r *= 1.0 - fan * dark / 28.0;
+		}
+	}
+	if (dayed > 0.5) {
+		float grey = dot(r, vec3(0.30, 0.59, 0.11));
+		if (at.z < glass_z) {
+			r = mix(vec3(grey), r, out_sat) * out_gain + out_lift;
+		} else {
+			vec3 bare = r;
+			r = mix(vec3(grey), r, in_sat) * in_gain;
+			if (sun_tone.r > 0.001 && sun_way.z > 0.05) {          // the first sun, in the shape of the window it came through
+				vec3 face = normalize(cross(dFdx(at), dFdy(at)));
+				face *= sign(dot(face, (INV_VIEW_MATRIX[3].xyz - at)));
+				float t = (at.z - glass_z) / sun_way.z;
+				vec2 h = at.xy - sun_way.xy * t;
+				float soft = 0.012 + 0.022 * t;
+				vec2 a = smoothstep(glass.xy - soft, glass.xy + soft, h) * smoothstep(glass.zw + soft, glass.zw - soft, h);
+				vec2 mid = abs(h - (glass.xy + glass.zw) * 0.5);
+				float bars = smoothstep(0.02, 0.02 + soft * 1.6, mid.x) * smoothstep(0.02, 0.02 + soft * 1.6, mid.y);
+				float leaf = 0.72 + 0.28 * smoothstep(0.3, 0.6, n2(h * 5.0 + vec2(TIME * 0.05, 0.0)));     // a tree stands before it
+				r += (bare + 0.012) * sun_tone * a.x * a.y * bars * leaf * max(dot(face, -sun_way), 0.0);
+			}
+		}
 	}
 	if (energy > 0.0 && all(greaterThan(at, energy_low)) && all(lessThan(at, energy_high))) {
 		vec3 up = normalize(cross(dFdx(at), dFdy(at)));

@@ -37,10 +37,15 @@ var turn := 0.0                  ## how far the chest turns to the left, radians
 var gaze := Vector2.ZERO         ## where the head is going (pitch, yaw): the chest comes along a little, later
 var clock := 0.0
 var hold := ""                   ## "l" or "r": that hand keeps its place at the hip
+var heavy := 1.0                 ## 1: up from a chair, or into it, as ever; .5: half as quick, somebody who has not slept
 var seat := -1.0                 ## the height of what it sits on, or below 0: it stands
 var knees := 0.10                ## how far apart, sitting (0.3 straddles a stool)
 var feet_out := 0.36             ## how far before the seat its feet stand
 var feet_up := 0.0               ## on a foot ring
+var cross := 0.0                 ## the legs crossed under them, on a bed or a floor (0..1)
+var bed := -1.0                  ## the height of the mattress it lies on, or below 0: it is up. Its hips are over the figure's middle, its feet toward +z
+var sat_up := 0.0                ## in bed: 0 on its back, 1 sitting up with its legs before it. It goes there head first, then the chest, then the hips
+var prop_up := 0.0               ## in bed: how much the pillows lift the shoulders, radians
 var pace := 0.0                  ## walking, metres a second; whoever moves the figure says how fast
 var nod := 0.0                   ## the head bent to the work, radians
 var place := Transform3D.IDENTITY     ## where the skeleton stands in the world, its size included
@@ -94,6 +99,10 @@ var _seed := 0.0
 var _sit := 0.0
 var _seat := 0.5
 var _go := 0.0
+var _bed := 0.0
+var _bed_top := 0.5
+var _sat := 0.0
+var _sat_v := 0.0
 var _legs := 0.85
 var _calm_chest: Variant = null
 var _calm_at := Vector3.ZERO
@@ -283,6 +292,9 @@ func settle() -> void:
 	_sit = _sit_to
 	if give > 0.0:                                # (chapters 0 and 1 keep their hands as they were set)
 		_calm_chest = null                        # put into a chair, his hands are on the desk at once, not four seconds later
+	_bed = 1.0 if bed >= 0.0 else 0.0
+	_sat = sat_up
+	_sat_v = 0.0
 
 
 func step(delta: float) -> void:
@@ -319,10 +331,16 @@ func step(delta: float) -> void:
 		_sit = lerpf(float(_rise["from"]), goal, k * k * k * (10.0 - 15.0 * k + 6.0 * k * k))
 		_sit_to = _sit
 	else:
-		_sit_to = lerpf(_sit_to, goal, 1.0 - exp(-7.4 * delta))
-		_sit = lerpf(_sit, _sit_to, 1.0 - exp(-7.4 * delta))
+		_sit_to = lerpf(_sit_to, goal, 1.0 - exp(-7.4 * heavy * delta))
+		_sit = lerpf(_sit, _sit_to, 1.0 - exp(-7.4 * heavy * delta))
 	if seat >= 0.0:
 		_seat = seat / size
+	_bed = lerpf(_bed, 1.0 if bed >= 0.0 else 0.0, 1.0 - exp(-7.4 * delta))
+	if bed >= 0.0:
+		_bed_top = bed / size
+	var pull := clampf((sat_up - _sat) * 3.4, -0.48, 0.48)          # sitting up takes about two and a half seconds, and starts and ends softly
+	_sat_v = lerpf(_sat_v, pull, 1.0 - exp(-4.0 * delta))
+	_sat += _sat_v * delta
 	_go = lerpf(_go, pace, 1.0 - exp(-7.0 * delta))
 	var walk := smoothstep(0.03, 0.7, _go) * (1.0 - _sit)
 	# the recording underneath: standing, walking or sitting
@@ -353,13 +371,22 @@ func step(delta: float) -> void:
 	var hq: Quaternion = (lean_q.call(0.5, 0.15, 0.0) as Quaternion) * hips_q
 	_rot["hips"] = Basis(hq)
 	var mid: Vector3 = ((_rest["thigh_l"] as Vector3) + (_rest["thigh_r"] as Vector3)) * 0.5
+	var abed := _bed > 0.001
+	if abed:
+		_rot["hips"] = Basis(hq.slerp(_abed("hips"), _bed))
 	var at: Vector3 = (pose[1] as Vector3) * _legs + Vector3(0, (_rest["foot_l"] as Vector3).y, 0) - (_rot["hips"] as Basis) * (mid - (_rest["hips"] as Vector3))
 	at += Vector3(_lean.x * 0.35, -_lean.y * 0.03, _lean.y * 0.10)
 	if _sit > 0.0:
 		at = at.lerp(Vector3(_lean.x * 0.2, _seat + 0.085, 0.0), _sit)
+	if abed:
+		at = at.lerp(Vector3(_lean.x * 0.2, _bed_top + lerpf(0.095, 0.10, _sat), 0.0), _bed)
 	_pos["hips"] = at
 	_put("spine", Basis((lean_q.call(0.75, 0.35, 0.9) as Quaternion) * hips_q * up[1]))
+	if abed:
+		_put("spine", Basis((_rot["spine"] as Basis).get_rotation_quaternion().slerp(_abed("spine"), _bed)))
 	_put("chest", Basis((lean_q.call(0.55 + 0.75, 0.85, 1.4) as Quaternion) * hips_q * up[2] * Quaternion.from_euler(Vector3(-breath * 0.010 + _swell * 0.010, 0, 0))))
+	if abed:
+		_put("chest", Basis((_rot["chest"] as Basis).get_rotation_quaternion().slerp(_abed("chest") * Quaternion.from_euler(Vector3(-breath * 0.022, 0, 0)), _bed)))
 	# where the chest usually is just now: a slow follower, so what is held rides on breath, a turn, a lean
 	if _calm_chest == null:
 		_calm_chest = _rot["chest"]
@@ -380,9 +407,32 @@ func step(delta: float) -> void:
 	_sk.set_bone_pose_position(_id["hips"], _pos["hips"] - _pos["root"])
 
 
+## how a part of the back lies, in bed: from flat to sitting up
+func _abed(part: String) -> Quaternion:
+	var k := 0.0
+	var a := 0.0
+	var b := 0.0
+	match part:
+		"head":
+			k = smoothstep(0.0, 0.62, _sat); a = -1.02 - 0.25 * (0.3 - prop_up); b = 0.05
+		"chest":
+			k = smoothstep(0.02, 0.78, _sat); a = -1.52 + prop_up; b = 0.20
+		"spine":
+			k = smoothstep(0.08, 0.90, _sat); a = -1.54 + prop_up * 0.55; b = 0.04
+		"hips":
+			k = smoothstep(0.16, 1.0, _sat); a = -1.54 + prop_up * 0.15; b = -0.24
+	var turned := 0.0 if part == "hips" else _turn * (0.4 if part == "spine" else 0.9) + _gaze.y * (0.0 if part == "head" else 0.18)
+	return Quaternion.from_euler(Vector3(lerpf(a, b, k), 0, 0)) * Quaternion.from_euler(Vector3(_lean.y * 0.5, turned if part != "head" else 0.0, -_lean.x * 0.6))
+
+
+## which way the head would look if nothing turned it: ahead, or at the ceiling
+func ahead() -> Basis:
+	return Basis(Quaternion.IDENTITY.slerp(_abed("head"), _bed))
+
+
 ## the turn that keeps a head level, with a share of what the recorded head did; Portrait3D multiplies its own look on top
 func level() -> Basis:
-	return (_rot.get("chest", Basis.IDENTITY) as Basis).inverse() * Basis.from_euler(Vector3(_nod, 0, 0)) * Basis(_head)
+	return (_rot.get("chest", Basis.IDENTITY) as Basis).inverse() * ahead() * Basis.from_euler(Vector3(_nod, 0, 0)) * Basis(_head.slerp(Quaternion.IDENTITY, _bed))
 
 
 func _put(b: String, r: Basis) -> void:
@@ -562,7 +612,8 @@ func _arm(s: String, delta: float, breath: float, over: Basis, hips_q: Quaternio
 		var cm: float = cost.call(at_ - h_)
 		var bow := cp + cm - 2.0 * c0
 		var go := -h_ * (cp - cm) * 0.5 / bow if bow > 0.01 else signf(cm - cp) * h_
-		_swing_to[s] = clampf(at_ + clampf(go, -h_, h_) * minf(1.0, 12.0 * delta), -0.6, 0.6)
+		var most_: float = n.get("steady", 0.6)            # "steady": the elbow stays where it was asked to be, give or take this
+		_swing_to[s] = clampf(at_ + clampf(go, -h_, h_) * minf(1.0, 12.0 * delta), -most_, most_)
 		_swing[s] = lerpf(_swing[s], _swing_to[s], 1.0 - exp(-4.6 * delta))       # it comes along as calmly as the rest
 		var by_ := Basis(to, _swing[s])
 		a = by_ * a
@@ -761,7 +812,7 @@ func _leg(s: String, delta: float, pose: Array, walk: float) -> void:
 	var sole := Basis(pose[0][j0 + 2] as Quaternion)
 	var toe := sole * Vector3(0, 0, 1)
 	var pole: Vector3 = Basis(pose[0][j0] as Quaternion) * Vector3(0, 0, 1)
-	if _sit < 0.4:
+	if _sit < 0.4 and _bed < 0.4:
 		var tr := _tread(s, delta, foot, float(pose[4 if s == "l" else 5]) > 0.5, walk, place.basis.orthonormalized().get_euler().y + atan2(toe.x, toe.z))
 		foot = place.affine_inverse() * (tr[0] as Vector3)
 		sole = Basis(Vector3.UP, tr[1]) * sole * Basis(Vector3(1, 0, 0), float(tr[2]) * 0.18)
@@ -771,6 +822,18 @@ func _leg(s: String, delta: float, pose: Array, walk: float) -> void:
 		foot = foot.lerp(Vector3((0.10 + knees) * x, ground + feet_up, (_rest[ft] as Vector3).z + feet_out), _sit)
 		pole = pole.lerp(Vector3(knees * 1.6 * x, 0.75, 1.0), _sit)
 		sole = Basis(sole.get_rotation_quaternion().slerp(Quaternion.from_euler(Vector3(0, x * 0.12, 0)), _sit))
+		if cross > 0.001:                     # each foot under the other shin, on its outer edge, the knees out and low
+			var c := cross * _sit
+			foot = foot.lerp(Vector3(-0.065 * x, _seat + 0.050, 0.270 if s == "l" else 0.195), c)
+			pole = pole.lerp(Vector3(x, 0.30, 0.30), c)
+			var y := Vector3(-0.96 * x, -0.05, 0.16).normalized()      # along the foot: across, a little forward
+			var up := Vector3(0.0, 0.62, 0.78)
+			up = (up - y * up.dot(y)).normalized()
+			sole = Basis(sole.get_rotation_quaternion().slerp(Basis(up.cross(y), up, y).get_rotation_quaternion(), c))
+	if _bed > 0.001:                          # along the mattress, the knees a little up, the toes to the ceiling
+		foot = foot.lerp(from * Vector3(1, 0, 1) + Vector3(0.03 * x, _bed_top + 0.07, (ra.length() + rb.length()) * (0.975 - 0.02 * (x + 1.0))), _bed)
+		pole = pole.lerp(Vector3(0.18 * x, 1.0, 0.0), _bed)
+		sole = Basis(sole.get_rotation_quaternion().slerp(Quaternion.from_euler(Vector3(-1.05, x * 0.35, 0)), _bed))
 	var to: Vector3 = foot - from
 	var la := ra.length()
 	var lb := rb.length()

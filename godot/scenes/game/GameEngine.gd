@@ -774,7 +774,13 @@ func _load_scene(scene_id: String, start_at: int = 0) -> void:
 	# the last mood/shot direction, so the resumed line lands in the
 	# world the reader left.
 	_opening_over()
-	_stage_plan = StageView.plan(scene_id) if OS.get_environment("MM_NO_STAGE") != "1" and not _no_renderer() else {}
+	_stage_plan = {}
+	_stage_acts = []
+	_stage_act = -1
+	if OS.get_environment("MM_NO_STAGE") != "1" and not _no_renderer():
+		_stage_acts = StageView.acts(scene_id)
+		if _stage_acts.is_empty():
+			_stage_plan = StageView.plan(scene_id)
 	_stage_tick(start_at, true)
 	if start_at > 0:
 		_fast_forward_to(start_at)
@@ -1132,7 +1138,22 @@ func _run_next() -> void:
 const StageView := preload("res://scripts/vn/StageView.gd")
 var _stage_plan: Dictionary = {}
 var _stage_view: SubViewportContainer = null
+var _stage_acts: Array = []               # a scene that goes from place to place: each with its own set, or a way through a street
+var _stage_act: int = -1
 
+
+## the act this node is in; a new one puts its own stage up (_stage_tick)
+func _stage_act_at(idx: int) -> void:
+	var k: int = -1
+	for i in _stage_acts.size():
+		if idx >= int(_stage_acts[i]["from"]):
+			k = i
+	if k == _stage_act or k < 0:
+		return
+	_stage_act = k
+	_stage_plan = StageView.act(_stage_acts[k])
+	if _stage_plan.is_empty() or _stage_plan.has("opening"):      # with nothing to put up, the last way in doesn't stay either
+		_opening_over()
 
 func _stage_on() -> bool:
 	return _stage_view != null and is_instance_valid(_stage_view) and _stage_view.visible
@@ -1140,6 +1161,7 @@ func _stage_on() -> bool:
 
 ## `opening`: the scene is only being laid out, its line is not running yet
 func _stage_tick(idx: int, opening: bool = false) -> void:
+	_stage_act_at(idx)
 	var on: bool = not _stage_plan.is_empty() and idx >= int(_stage_plan.get("from", 0))
 	if not on:
 		if _stage_on():
@@ -2419,6 +2441,12 @@ func _lay_next_room_under_card(card: CanvasItem) -> void:
 	if nxt < 0:
 		return
 	var nodes: Array = _scene_data.get("nodes", [])
+	if not _stage_acts.is_empty():
+		_stage_tick(nxt, true)
+		if _stage_on() or _opening != null:
+			if card != null and is_instance_valid(card):
+				card.visible = true
+			await _xf_wait_ready()
 	var nd: Dictionary = nodes[nxt]
 	var src: String = resolve_bg(_s(nd, "src"), _scene_id) if _s(nd, "t") == "bg" \
 		else "3d:" + _inline_view(nd).split(" ", false)[0]
@@ -2561,7 +2589,7 @@ func _xf_register() -> String:
 func _xf_wait_ready() -> void:
 	for i in XF_READY_MAX:
 		await get_tree().process_frame
-		var loaded: bool = _stage_on() or _bg_3d_node == null or not is_instance_valid(_bg_3d_node) \
+		var loaded: bool = _stage_on() or (_opening != null and _stage_act >= 0) or _bg_3d_node == null or not is_instance_valid(_bg_3d_node) \
 			or not _bg_3d_node.has_method("has_locale_loaded") \
 			or bool(_bg_3d_node.call("has_locale_loaded"))
 		if loaded and i >= 2:
@@ -2749,7 +2777,7 @@ func _apply_bg_3d(preset_id: String) -> bool:
 	# whether or not the GLB is built, so tint before the GLB check.
 	if _chars != null:
 		_chars.call("set_locale_tint", preset_id)
-	if _stage_on():                          # the staged view stands in for this room
+	if _stage_on() or (_opening != null and _stage_act >= 0):      # the staged view stands in for this room
 		_bg.texture = null
 		_bg_3d_node.visible = false
 		return true

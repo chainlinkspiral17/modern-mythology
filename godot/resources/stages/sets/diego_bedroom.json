@@ -1,0 +1,299 @@
+{
+ "_note": "Diego's empty bedroom at sunrise, from Andy's thirteen paintings. Metres are the 3D set's; the window is on the north, the bed's head on the west wall, the desk on the east.",
+ "splat": "res://assets/3d/splats/v6_diego_bedroom.walk.bin",
+ "light": {
+  "ambient": [
+   0.74,
+   0.66,
+   0.58
+  ],
+  "ambient_energy": 0.4,
+  "lamps": []
+ },
+ "locale": "diego_bedroom",
+ "preset": "diego_bedroom",
+ "cast": {},
+ "outlook": {
+  "picture": "res://assets/3d/splats/v6_diego_bedroom.out.png",
+  "eye": [
+   0,
+   1.62,
+   -4.2
+  ],
+  "panes": [
+   -0.92,
+   -0.86,
+   1.045,
+   0.65
+  ],
+  "ground": -3.0,
+  "far": 38,
+  "past": -4.905,
+  "gain": [
+   1.02,
+   1.02,
+   1.02
+  ],
+  "sat": 0.9,
+  "curve": 1.25
+ },
+ "life": {
+  "grain": 0.45,
+  "spin": [
+   {
+    "name": "fan",
+    "turns": -0.42,
+    "shade": {
+     "of": [
+      "fan",
+      "fan_body"
+     ],
+     "ceiling": 2.6,
+     "light": [
+      -0.35,
+      0.35,
+      -3.9
+     ],
+     "much": 0.42,
+     "soft": 0.045,
+     "wide": 1.35
+    }
+   }
+  ],
+  "leaves": {
+   "far": 0.021,
+   "boxes": [
+    [
+     -2.13,
+     0.42,
+     -2.52,
+     -2.05,
+     1.46,
+     -1.74
+    ],
+    [
+     0.12,
+     0.05,
+     -0.14,
+     0.54,
+     1.02,
+     -0.06
+    ],
+    [
+     2.06,
+     0.75,
+     -3.95,
+     2.12,
+     1.27,
+     -3.35
+    ]
+   ]
+  },
+  "sway": {
+   "far": 0.012,
+   "boxes": [
+    [
+     -1.02,
+     0.4,
+     -4.6,
+     -0.24,
+     2.33,
+     -4.34
+    ],
+    [
+     0.26,
+     0.25,
+     -4.6,
+     1.1,
+     2.33,
+     -4.34
+    ]
+   ]
+  },
+  "dust": [
+   {
+    "from": [
+     -1.6,
+     0.4,
+     -4.2
+    ],
+    "to": [
+     1.6,
+     2.2,
+     -0.8
+    ],
+    "count": 170
+   }
+  ]
+ },
+ "wings": {
+  "r1": {
+   "relief": [
+    "v6_diego_bedroom",
+    "r1"
+   ],
+   "at": [
+    0,
+    40,
+    0
+   ],
+   "life": {
+    "dust": [
+     {
+      "from": [
+       -1.6,
+       0.4,
+       -4.2
+      ],
+      "to": [
+       1.6,
+       2.2,
+       -0.8
+      ],
+      "count": 170
+     }
+    ]
+   }
+  },
+  "r2": {
+   "relief": [
+    "v6_diego_bedroom",
+    "r2"
+   ],
+   "at": [
+    0,
+    80,
+    0
+   ],
+   "life": {
+    "dust": [
+     {
+      "from": [
+       -1.6,
+       0.4,
+       -4.2
+      ],
+      "to": [
+       1.6,
+       2.2,
+       -0.8
+      ],
+      "count": 170
+     }
+    ]
+   }
+  },
+  "r3": {
+   "relief": [
+    "v6_diego_bedroom",
+    "r3"
+   ],
+   "at": [
+    0,
+    120,
+    0
+   ],
+   "life": {
+    "dust": [
+     {
+      "from": [
+       -1.6,
+       0.4,
+       -4.2
+      ],
+      "to": [
+       1.6,
+       2.2,
+       -0.8
+      ],
+      "count": 170
+     }
+    ]
+   }
+  },
+  "r4": {
+   "relief": [
+    "v6_diego_bedroom",
+    "r4"
+   ],
+   "at": [
+    0,
+    160,
+    0
+   ],
+   "life": {
+    "dust": [
+     {
+      "from": [
+       -1.6,
+       0.4,
+       -4.2
+      ],
+      "to": [
+       1.6,
+       2.2,
+       -0.8
+      ],
+      "count": 170
+     }
+    ]
+   }
+  },
+  "r5": {
+   "relief": [
+    "v6_diego_bedroom",
+    "r5"
+   ],
+   "at": [
+    0,
+    200,
+    0
+   ],
+   "life": {
+    "dust": [
+     {
+      "from": [
+       -1.6,
+       0.4,
+       -4.2
+      ],
+      "to": [
+       1.6,
+       2.2,
+       -0.8
+      ],
+      "count": 170
+     }
+    ]
+   }
+  },
+  "r6": {
+   "relief": [
+    "v6_diego_bedroom",
+    "r6"
+   ],
+   "at": [
+    0,
+    240,
+    0
+   ],
+   "life": {
+    "dust": [
+     {
+      "from": [
+       -1.6,
+       0.4,
+       -4.2
+      ],
+      "to": [
+       1.6,
+       2.2,
+       -0.8
+      ],
+      "count": 170
+     }
+    ]
+   }
+  }
+ }
+}

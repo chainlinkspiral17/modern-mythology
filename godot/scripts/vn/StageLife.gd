@@ -19,6 +19,10 @@ const MOST := 10
 var mat: ShaderMaterial                    # the painted set, or null while the place is still dots
 var level := 1.0
 var _lights: Array = []
+var glows: Array = []                      # the sheets of one of Andy's paintings (ReliefSet): their paint swells and sinks with the lights
+var beam := {}                             # "beam": {"from", "to", "x", "glass": [z0, y0, z1, y1], "colour"}: headlights that go by outside once, when a cue sends them ("life_beam" seconds)
+var _beam_t := -1.0
+var _beam_s := 4.0
 var _t := 0.0
 var _now := 1.0
 var _lamp_of: Array = []                   # for each light the stage lamp that follows it, and that lamp's own strength
@@ -27,6 +31,10 @@ var _bulbs: Array = []
 var _dust: Array[MultiMeshInstance3D] = []
 var _steam: Array[MeshInstance3D] = []
 
+var _spin: Array = []
+var _shade: Array = []                     # the pieces of a fan and their doubles that throw its shadow: [[piece, double], …]
+var _windy := false
+var _sprays: Array[ShaderMaterial] = []
 var _swing: Array = []                     # [node, where it hangs, how long, how far, seed, light or -1]
 var _energy := 0.0
 var _moved := PackedVector4Array()
@@ -248,6 +256,18 @@ func open(spec: Dictionary, set_mat: ShaderMaterial, lamps: Array, silent: bool)
 		mat.set_shader_parameter("light_at", at)
 		mat.set_shader_parameter("light_colour", col)
 		mat.set_shader_parameter("lights", _lights.size())
+	for m: ShaderMaterial in glows:
+		var many := PackedFloat32Array()
+		many.resize(MOST)
+		m.set_shader_parameter("glow_at", at)
+		m.set_shader_parameter("glow_on", many)
+		m.set_shader_parameter("glows", _lights.size())
+	beam = spec.get("beam", {})
+	if not beam.is_empty():
+		for m: ShaderMaterial in glows:
+			var gl: Array = beam["glass"]
+			m.set_shader_parameter("beam_x", float(beam["x"]))
+			m.set_shader_parameter("beam_glass", Vector4(gl[0], gl[1], gl[2], gl[3]))
 	for d: Dictionary in spec.get("dust", []):
 		var mm := MultiMesh.new()
 		mm.transform_format = MultiMesh.TRANSFORM_2D
@@ -288,6 +308,22 @@ func open(spec: Dictionary, set_mat: ShaderMaterial, lamps: Array, silent: bool)
 		add_child(w)
 		_steam.append(w)
 	var loose: Dictionary = get_meta("loose", {})
+	for d: Dictionary in spec.get("spin", []):           # what turns about where it hangs: {"name", "turns" a second}: a ceiling fan
+		if loose.has(String(d["name"])):
+			_spin.append([loose[String(d["name"])], float(d.get("turns", 0.6)) * TAU])
+			if d.has("shade") and (d["shade"] as Dictionary).has("of") and mat != null:
+				_open_shade(d["shade"], loose)
+	if mat != null and spec.has("grain"):                 # how much of the brush shows where a camera goes nearer than the paintings did (1)
+		mat.set_shader_parameter("grain", float(spec["grain"]))
+	if mat != null and spec.has("leaves"):
+		_boxes("leaves", "leaf_low", "leaf_high", spec["leaves"]["boxes"], 8)
+		mat.set_shader_parameter("leaf_far", float(spec["leaves"].get("far", 0.014)))
+	if mat != null and spec.has("sway"):
+		_boxes("sways", "sway_low", "sway_high", spec["sway"]["boxes"], 4)
+		mat.set_shader_parameter("sway_far", float(spec["sway"].get("far", 0.012)))
+	_windy = mat != null and (spec.has("leaves") or spec.has("sway"))
+	for d: Dictionary in spec.get("spray", []):
+		_open_spray(d)
 	for d: Dictionary in spec.get("swing", []):
 		if loose.has(String(d["name"])):
 			var n: Node3D = loose[String(d["name"])]
@@ -411,8 +447,17 @@ func away(yes: bool) -> void:
 			(a as AudioStreamPlayer3D).stream_paused = yes
 
 
+## the headlights go by, in so many seconds
+func pass_by(seconds: float) -> void:
+	_beam_t = 0.0
+	_beam_s = seconds
+
+
 func _wave(kind: String, t: float) -> float:
 	match kind:
+		"flame":                               # a candle in glass: it stands, leans in a breath of air, and stands again
+			var air := smoothstep(0.15, 0.95, sin(t * 0.53) * 0.6 + sin(t * 0.29 + 1.7) * 0.5)
+			return 0.35 * sin(t * 1.9) + 0.25 * sin(t * 4.3 + 0.8) + air * (0.5 * sin(t * 9.7) + 0.35 * sin(t * 14.9 + 2.0)) - 0.4 * air
 		"juke":                                # colour turning behind glass, and a transformer that is never quite steady
 			return 0.62 * sin(t * 0.9) + 0.30 * sin(t * 2.3 + 1.0) + 0.10 * sin(t * 13.0) * maxf(0.0, sin(t * 0.7))
 		"tube":                                # steady, steady, and then not
@@ -436,6 +481,29 @@ func _process(delta: float) -> void:
 		var o: OmniLight3D = _lamp_of[i][0]
 		if o != null:
 			o.light_energy = float(_lamp_of[i][1]) * (1.0 + x * 0.8)
+	if not glows.is_empty():
+		on.resize(MOST)
+	for m: ShaderMaterial in glows:
+		m.set_shader_parameter("glow_on", on)
+	if _beam_t >= 0.0 and not beam.is_empty():
+		_beam_t += delta / _beam_s
+		var k := smoothstep(0.0, 0.16, _beam_t) * (1.0 - smoothstep(0.72, 1.0, _beam_t))
+		var c: Array = beam.get("colour", [1.0, 0.90, 0.70])
+		var from := Vector3(beam["from"][0], beam["from"][1], beam["from"][2])
+		var to := Vector3(beam["to"][0], beam["to"][1], beam["to"][2])
+		for m: ShaderMaterial in glows:
+			m.set_shader_parameter("beam_at", from.lerp(to, minf(_beam_t, 1.0)))
+			m.set_shader_parameter("beam_tone", Vector3(c[0], c[1], c[2]) * k)
+		if _beam_t > 1.0:
+			_beam_t = -1.0
+	for w: Array in _spin:
+		(w[0] as Node3D).rotation.y = fposmod(_t * float(w[1]), TAU)
+	for w: Array in _shade:
+		(w[1] as Node3D).transform = (w[0] as Node3D).transform
+	if _windy:
+		mat.set_shader_parameter("wind", _t)
+	for m: ShaderMaterial in _sprays:
+		m.set_shader_parameter("clock", _t)
 	for w: Array in _swing:                        # a pendulum's own time, two ways at once, and a draught that comes and goes
 		var beat := sqrt(9.8 / maxf(0.3, float(w[2])))
 		var t := _t + float(w[4])
@@ -471,8 +539,161 @@ func _process(delta: float) -> void:
 		(w.material_override as ShaderMaterial).set_shader_parameter("much", clampf(_now, 0.0, 1.4))
 
 
+## a lawn sprinkler that is broken: water thrown from one place to another, in beats, not in a line
+const SPRAY := """
+shader_type spatial;
+render_mode unshaded, blend_mix, depth_draw_never, cull_disabled, shadows_disabled, fog_disabled;
+uniform float clock = 0.0;
+uniform vec3 by = vec3(0.0);
+uniform vec3 from;
+uniform vec3 to;
+uniform float high = 0.5;
+uniform float beat = 1.35;
+uniform vec3 tone : source_color = vec3(0.86, 0.90, 0.94);
+varying float a;
+varying vec2 q;
+float h(float n) { return fract(sin(n * 91.3458) * 47453.5453); }
+void vertex() {
+	float i = float(INSTANCE_ID);
+	float fly = 0.62;
+	float when = clock - h(i + 3.0) * 3.0;
+	float age = fract(when / (fly * 1.7)) * 1.7;              // 0..1 in the air, past 1 it lies on the ground a moment
+	float born = when - age * fly;
+	float gust = smoothstep(0.05, 0.30, fract(born * beat)) * (1.0 - smoothstep(0.55, 0.80, fract(born * beat)));
+	float strong = mix(0.55, 1.0, gust) * mix(0.82, 1.06, h(i + 9.0));
+	float u = min(age, 1.0);
+	vec3 side = normalize(cross(to - from, vec3(0.0, 1.0, 0.0)));
+	vec3 p = mix(from, from + (to - from) * strong, u);
+	p.y += 4.0 * high * strong * strong * u * (1.0 - u) + (to.y - from.y) * u * (1.0 - strong);
+	p += side * (h(i + 21.0) - 0.5) * 0.34 * u + vec3(0.0, (h(i + 27.0) - 0.5) * 0.10 * u, 0.0);
+	if (age > 1.0) { float k = (age - 1.0) / 0.7; p += vec3(h(i + 5.0) - 0.5, 0.5 * k * (1.0 - k), h(i + 6.0) - 0.5) * vec3(0.3, 0.35, 0.3) * k; }
+	vec3 v = (VIEW_MATRIX * vec4(p + by, 1.0)).xyz;
+	float size = max(0.013, -v.z * 0.0010);
+	vec3 way = (VIEW_MATRIX * vec4(to - from + vec3(0.0, 4.0 * high * (1.0 - 2.0 * u), 0.0), 0.0)).xyz;
+	vec2 d = normalize(way.xy + vec2(1e-4));
+	float len = age > 1.0 ? 1.0 : 2.6;
+	q = VERTEX.xy;
+	a = mix(0.18, 1.0, gust) * (age > 1.0 ? 1.0 - (age - 1.0) / 0.7 : 1.0) * smoothstep(0.0, 0.08, age);
+	POSITION = PROJECTION_MATRIX * vec4(v + vec3(d * VERTEX.y * len + vec2(-d.y, d.x) * VERTEX.x, 0.0) * size, 1.0);
+}
+void fragment() {
+	ALBEDO = tone;
+	ALPHA = a * (1.0 - smoothstep(0.2, 1.0, length(q))) * 0.85;
+}
+"""
+
+func _open_spray(d: Dictionary) -> void:
+	var mm := MultiMesh.new()
+	mm.transform_format = MultiMesh.TRANSFORM_2D
+	var quad := QuadMesh.new()
+	quad.size = Vector2(2, 2)
+	mm.mesh = quad
+	mm.instance_count = int(d.get("count", 420))
+	var mi := MultiMeshInstance3D.new()
+	mi.multimesh = mm
+	var m := ShaderMaterial.new()
+	m.shader = Shader.new()
+	m.shader.code = SPRAY
+	var a := Vector3(d["from"][0], d["from"][1], d["from"][2])
+	var b := Vector3(d["to"][0], d["to"][1], d["to"][2])
+	m.set_shader_parameter("by", position)
+	m.set_shader_parameter("from", a)
+	m.set_shader_parameter("to", b)
+	m.set_shader_parameter("high", float(d.get("high", 0.5)))
+	if d.has("tone"):
+		m.set_shader_parameter("tone", Color(d["tone"][0], d["tone"][1], d["tone"][2]))
+	m.render_priority = 1
+	mi.material_override = m
+	mi.custom_aabb = AABB(a, Vector3.ZERO).expand(b).grow(1.5)
+	add_child(mi)
+	_sprays.append(m)
+
+
 func close() -> void:
 	for l: Array in _lamp_of:
 		if l[0] != null:
 			(l[0] as OmniLight3D).light_energy = float(l[1])
 	queue_free()
+
+
+func _boxes(many: String, low: String, high: String, of: Array, most: int) -> void:
+	var a := PackedVector3Array()
+	var b := PackedVector3Array()
+	for x: Array in of.slice(0, most):
+		a.append(Vector3(x[0], x[1], x[2]))
+		b.append(Vector3(x[3], x[4], x[5]))
+	mat.set_shader_parameter(many, a.size())
+	a.resize(most)
+	b.resize(most)
+	mat.set_shader_parameter(low, a)
+	mat.set_shader_parameter(high, b)
+
+
+## A ceiling fan's shadow, thrown up at the ceiling (Andy, 2026-12-25: "the
+## shadows just look like the blades, the whole fan unit gets a shadow cast up").
+## Its pieces are drawn once more as they would fall on the ceiling from the
+## light, all into one picture, and painted_set.gdshader lays that on softly.
+##   "shade": {"of": [names of loose pieces], "ceiling": y, "light": [x,y,z] below it, "wide": half the picture in metres, "much", "soft"}
+const CAST := """
+shader_type spatial;
+render_mode unshaded, cull_disabled, depth_test_disabled, shadows_disabled, fog_disabled;
+uniform vec3 light;
+uniform vec4 over;
+void vertex() {
+	vec3 p = (MODEL_MATRIX * vec4(VERTEX, 1.0)).xyz;
+	vec3 q = light + (p - light) * (over.w - light.y) / max(p.y - light.y, 0.01);
+	POSITION = vec4((q.xz - over.xy) / over.z, 0.5, 1.0);
+}
+void fragment() { ALBEDO = vec3(1.0); }
+"""
+
+func _open_shade(h: Dictionary, loose: Dictionary) -> void:
+	var from := Vector3(h["light"][0], h["light"][1], h["light"][2])
+	var pieces: Array = []
+	for n: String in h["of"]:
+		if loose.has(n):
+			pieces.append(loose[n])
+	if pieces.is_empty():
+		return
+	var hub: Vector3 = (pieces[0] as Node3D).position
+	var c := float(h["ceiling"])
+	var mid := from + (hub - from) * (c - from.y) / maxf(hub.y - from.y, 0.01)
+	var over := Vector4(mid.x, mid.z, float(h.get("wide", 1.3)), c)
+	var v := SubViewport.new()
+	v.size = Vector2i(640, 640)
+	v.own_world_3d = true
+	v.transparent_bg = false
+	v.msaa_3d = Viewport.MSAA_4X
+	v.render_target_update_mode = SubViewport.UPDATE_ALWAYS
+	add_child(v)
+	var e := WorldEnvironment.new()
+	e.environment = Environment.new()
+	e.environment.background_mode = Environment.BG_COLOR
+	e.environment.background_color = Color.BLACK
+	v.add_child(e)
+	var eye := Camera3D.new()
+	v.add_child(eye)
+	eye.current = true
+	var m := ShaderMaterial.new()
+	m.shader = Shader.new()
+	m.shader.code = CAST
+	m.set_shader_parameter("light", from)
+	m.set_shader_parameter("over", over)
+	for p: Node3D in pieces:
+		var twin := Node3D.new()
+		v.add_child(twin)
+		twin.transform = p.transform
+		var those: Array = [p] if p is MeshInstance3D else []
+		those.append_array(p.find_children("*", "MeshInstance3D", true, false))
+		for g: MeshInstance3D in those:
+			var x := MeshInstance3D.new()
+			x.mesh = g.mesh
+			x.transform = Transform3D.IDENTITY if g == p else g.transform
+			x.material_override = m
+			x.extra_cull_margin = 16000.0
+			twin.add_child(x)
+		_shade.append([p, twin])
+	mat.set_shader_parameter("fan", float(h.get("much", 0.4)))
+	mat.set_shader_parameter("fan_soft", float(h.get("soft", 0.05)))
+	mat.set_shader_parameter("fan_over", over)
+	mat.set_shader_parameter("fan_cast", v.get_texture())

@@ -137,13 +137,35 @@ def main():
             up = cv2.resize((v.z > .98 * v.reach).astype(np.uint8), (im.shape[1], im.shape[0]), interpolation=cv2.INTER_NEAREST) > 0; im, mended = sky_beside(im, up, fix['sky'][str(v.k)]); v.im = im.astype('f'); v.low = cv2.GaussianBlur(v.im, (0, 0), im.shape[1] / 90); v.ok = np.where(cv2.resize(mended.astype(np.uint8), (v.w, v.h), interpolation=cv2.INTER_NEAREST) > 0, 1, v.ok)
     behind(V, a.painted, fix)
     # the glare of one painting against the next: each is brought to what they agree on, slowly over the picture (draft 2: more than one number a painting)
+    # two paintings of one wall never hang its pictures in quite the same place, and six of one street are six streets. "taken": [{"box": [x0, y0, z0, x1, y1, z1], "from": [angles, from 0]}]:
+    # what lies in that box is painted by the first of these that sees it; the next only where the ones before it saw nothing; no other at all. The first box that holds a spot counts (2026-12-25)
+    taken = [(np.array(b['box'], float), b['from']) for b in fix.get('taken', [])]
+    def share(Q, k):
+        out, free = np.ones(len(Q)), np.ones(len(Q), bool)
+        for b, of in taken: m = free & ((Q > b[:3]) & (Q < b[3:])).all(1); free &= ~m; out[m] = .001 ** of.index(k) if k in of else 0
+        return out
+    thin = [(b['angle'], np.array(b['box'], float), float(b.get('loose', .25))) for b in fix.get('bend', []) if b.get('through')]      # "loose": how far before the wall that thing stood, metres
     def seen(Q, N, two, v):
         """how well this painting saw these spots, and where in it they are"""
         x, y, z = v.look(Q); ins = (z > .12) & (x > 1) & (y > 1) & (x < v.w - 2) & (y < v.h - 2); s = np.zeros(len(Q), 'f'); i = np.where(ins)[0]
         if len(i):
             X, Y, z_ = x[i], y[i], z[i]; xi, yi = X.astype(int), Y.astype(int); D = np.stack([v.z[yi, xi], v.z[yi, xi + 1], v.z[yi + 1, xi], v.z[yi + 1, xi + 1]]); r = v.pos - Q[i]; r /= np.linalg.norm(r, axis=1, keepdims=True); c = (r * N[i]).sum(1); c = np.where(two[i], np.abs(c), c)
-            tol = .012 + .006 * z_ + .02 * z_ / v.f * 3 / np.maximum(np.abs(c), .08); near = (np.abs(D - z_) < tol).any(0) & (c > .04); up = np.linalg.norm(Q[i] - home, axis=1) > 1.02 * a_far; near = np.where(up, (D > .98 * v.reach).all(0), near); fine = v.f / z_ * np.maximum(c, 0); rim = np.minimum.reduce([X, Y, v.w - X, v.h - Y]) / (.07 * v.w); e = np.clip(v.edge[yi, xi] / 5, 0, 1); s[i] = near * fine * np.clip(rim, .02, 1) * (.12 + .88 * e) * v.ok[yi, xi]
+            tol = .012 + .006 * z_ + .02 * z_ / v.f * 3 / np.maximum(np.abs(c), .08); near = (np.abs(D - z_) < tol).any(0) & (c > .04)
+            for k_, b_, *_ in thin: near |= (k_ == v.k) & ((Q[i] > b_[:3]) & (Q[i] < b_[3:])).all(1) & (D > z_ - (_[0] if _ else .25)).all(0)      # something thin stood before it that is dropped now: the painting shows it flat on the door
+            up = np.linalg.norm(Q[i] - home, axis=1) > 1.02 * a_far; near = np.where(up, (D > .98 * v.reach).all(0), near); fine = v.f / z_ * np.maximum(c, 0); rim = np.minimum.reduce([X, Y, v.w - X, v.h - Y]) / (.07 * v.w); e = np.clip(v.edge[yi, xi] / 5, 0, 1); s[i] = near * fine * np.clip(rim, .02, 1) * (.12 + .88 * e) * v.ok[yi, xi]
         return s, x, y
+    # a door the painting drew leaning ("bend": [{"angle", "box", "axis": 0 for a wall that faces east or west, 2 north or south, "by": [[along the wall, up, how far beside that place the painting has it, how far above], …]}]): its paint is fetched from where it is
+    from scipy.interpolate import RBFInterpolator
+    bends = [(b['angle'], np.array(b['box'], float), 2 - b['axis'], RBFInterpolator(np.array(b['by'], float)[:, :2], np.array(b['by'], float)[:, 2:], kernel='linear')) for b in fix.get('bend', []) if b['axis'] != 1]
+    # a floor ("axis": 1) is bent the same way, "by": [[x, z, how far beside in x, above, in z], …]
+    bends += [(b['angle'], np.array(b['box'], float), None, RBFInterpolator(np.array(b['by'], float)[:, :2], np.array(b['by'], float)[:, 2:], kernel='linear')) for b in fix.get('bend', []) if b['axis'] == 1]
+    def bent(Q, v, x, y):
+        for k, b, al, by in bends:
+            if k != v.k: continue
+            m = ((Q > b[:3]) & (Q < b[3:])).all(1)
+            if m.any() and al is None: q = Q[m] + np.concatenate([by(Q[m][s_:s_ + 40000][:, [0, 2]]) for s_ in range(0, int(m.sum()), 40000)]); x, y = x.copy(), y.copy(); x[m], y[m], _ = v.look(q)
+            elif m.any(): q = Q[m].copy(); o = np.concatenate([by(q[s_:s_ + 40000][:, [al, 1]]) for s_ in range(0, len(q), 40000)]); q[:, al] += o[:, 0]; q[:, 1] += o[:, 1]; x, y = x.copy(), y.copy(); x[m], y[m], _ = v.look(q)
+        return x, y
     N = np.cross(P[:, 1] - P[:, 0], P[:, 2] - P[:, 0]); N /= -np.linalg.norm(N, axis=1, keepdims=True)                          # Godot winds its fronts clockwise
     two = both[obj]; c, uv, _ = charts(P, obj, eyes); nc = c.max() + 1; probe = np.concatenate([P.mean(1), (P[:, 0] + P.mean(1)) / 2, (P[:, 1] + P.mean(1)) / 2, (P[:, 2] + P.mean(1)) / 2]); best = np.zeros(len(P), 'f')
     for v in V: best = np.maximum(best, seen(probe, np.tile(N, (4, 1)), np.tile(two, 4), v)[0].reshape(4, -1).max(0))
@@ -179,11 +201,12 @@ def main():
         got = got[sharp.argmax(0), np.arange(nc)] / np.maximum(np.bincount(c[own[some]], minlength=nc), 1)      # how much of a side its own painting looked at
         sharp = (sharp / np.maximum(sharp.max(0), 1e-9)) ** 16; sharp[:, ~small] = 1; say('%d small sides, each from one painting' % small.sum())
     def job(s):
-        cc = cell[s:s + (1 << 19)]; Q, t = place(cc); NN, TW = nn[t], two[t]; sh = np.zeros((len(cc), 3), 'f'); wh = np.zeros(len(cc), 'f') + 1e-9; sl = sh.copy(); wl = wh.copy(); ws = wh.copy(); top = np.zeros(len(cc), 'f')
+        cc = cell[s:s + (1 << 19)]; Q, t = place(cc); NN, TW = nn[t], two[t]; sh = np.zeros((len(cc), 3)); wh = np.zeros(len(cc)) + 1e-90; sl = sh.copy(); wl = wh.copy(); ws = wh.copy(); top = np.zeros(len(cc), 'f')
         for k_, v in enumerate(V):
-            q, x, y = seen(Q, NN, TW, v); i = np.where(q > 0)[0]
+            q, x, y = seen(Q, NN, TW, v); x, y = bent(Q, v, x, y); i = np.where(q > 0)[0]
             if not len(i): continue
-            n_ = len(i); ii = np.concatenate([i, np.full(-n_ % 1024, i[-1])]); X, Y = (x[ii] + .5) * v.sx - .5, (y[ii] + .5) * v.sy - .5; im = pick(v.im, X, Y)[:n_]; low = pick(v.low, X, Y)[:n_]; q = q[i]; pull = sharp[k_, c[t[i]]] + 1e-7; a1 = np.where(small[c[t[i]]], q * 1e-3, q ** 6 * 1e-9) * pull; a2 = q ** 1.2 * pull ** .5
+            n_ = len(i); ii = np.concatenate([i, np.full(-n_ % 1024, i[-1])]); X, Y = (x[ii] + .5) * v.sx - .5, (y[ii] + .5) * v.sy - .5; im = pick(v.im, X, Y)[:n_]; low = pick(v.low, X, Y)[:n_]; q = q[i]; part_ = share(Q[i], v.k); pull = sharp[k_, c[t[i]]] + 1e-7; a1 = np.where(small[c[t[i]]], q * 1e-3, q ** 6 * 1e-9) * pull; a2 = q ** 1.2 * pull ** .5
+            a1 = a1 * part_ ** 2; a2 = a2 * part_ ** 1.5; q = q * (part_ > 0)
             if v.lead == 1: top[i] = np.maximum(top[i], q)
             else: g = np.clip((q / np.maximum(top[i], 1e-6) - 6) / 12, 0, 1); a1 = a1 * g; a2 = a2 * g      # of the earlier set (behind): only where the new ones see nothing, or hardly graze it
             sh[i] += (im - low) * a1[:, None]; wh[i] += a1; sl[i] += low * a2[:, None]; wl[i] += a2; ws[i] += q ** 1.2
@@ -200,7 +223,16 @@ def main():
     if a.hold: np.savez(a.hold, rgb=rgb, sure=sure)
     for b in fix.get('twins', []) if small.any() else []: twins(rgb, sure, cell, c[own[cell]], lo, size, x0, y0, d, W, uv, P, N, c, b, got)
     fill(a, rgb, sure, cell, place, own, c, nn, W, (np.linalg.norm(P.mean(1) - home, axis=1) < 60).astype('f')); say('the rest filled')
+    for b in fix.get('unlit', []):                              # a lamp that was painted burning and is off in the scene: its light is taken out of the paint before a wall is painted anew ("unlit": [{"at", "reach", "much"}])
+        for s in range(0, len(cell), 1 << 21): cc = cell[s:s + (1 << 21)]; Q, _ = place(cc); g = 1 - b['much'] * np.exp(-2 * ((Q - b['at']) ** 2).sum(1) / b['reach'] ** 2); w_ = g < .995; rgb[cc[w_]] = np.clip(rgb[cc[w_]] * g[w_, None] + .5, 0, 255).astype(np.uint8)
+    for b in fix.get('copy', []): copy(rgb, b, place, cell, nn)
     for b in fix.get('plain', []): plain(rgb, b, place, cell, nn)
+    for b in fix.get('bare', []): bare(rgb, b, place, cell, nn)
+    for b in fix.get('floor', []): bare_floor(rgb, b, place, cell, nn, P, obj, J)
+    for b in fix.get('only', []): only(rgb, b, place, cell, nn)
+    for b in fix.get('field', []): field(rgb, b, place, cell, nn)
+    for b in fix.get('crown', []): crown(rgb, b, place, cell, nn)
+    for b in fix.get('tint', []): tint(rgb, b, place, cell, nn)
     # out past the edges of every chart, so that smaller sizes do not take the dark in
     img = rgb.reshape(H, W, 3); have = (own >= 0).reshape(H, W).astype(np.uint8)
     for _ in range(6):
@@ -263,11 +295,130 @@ def lines_up(f):
     except (OSError, ValueError): return True
 
 
+def copy(rgb, b, place, cell, nn):
+    """paint from beside, as a painter lifts it: what lies in the box wears what is "by" metres away ("copy": [{"box", "by": [x, y, z], "soft": metres its edge takes, "of": [x, y, z] only sides that face this way,
+    "from": [x, y, z] take it from sides that face this way, "gain": so much brighter}]). For a thing that was painted lying on a cloth and is in somebody's hands in the scene (2026-12-25)"""
+    from scipy.spatial import cKDTree
+    lo, hi, by, soft = np.array(b['box'][:3], float), np.array(b['box'][3:], float), np.array(b['by'], float), b.get('soft', .03); pad = .03; to, fr, tq, fq = [], [], [], []
+    for s in range(0, len(cell), 1 << 21):
+        cc = cell[s:s + (1 << 21)]; Q, t = place(cc); m = ((Q > lo) & (Q < hi)).all(1)
+        if 'of' in b: m &= (nn[t] @ np.array(b['of'], float)) > .6
+        to.append(cc[m]); tq.append(Q[m]); m = ((Q > lo + by - pad) & (Q < hi + by + pad)).all(1) & ~((Q > lo) & (Q < hi)).all(1)
+        if 'from' in b: m &= (nn[t] @ np.array(b['from'], float)) > .6
+        fr.append(cc[m]); fq.append(Q[m])
+    to, fr, tq, fq = np.concatenate(to), np.concatenate(fr), np.concatenate(tq), np.concatenate(fq)
+    if not len(to) or not len(fr): say('nothing to copy for', b['box']); return
+    far, i = cKDTree(fq).query(tq + by, k=3, workers=-1); w = 1 / (far + 1e-4); w /= w.sum(1, keepdims=True); new = (rgb[fr[i]].astype('f') * w[..., None]).sum(1) * b.get('gain', 1)
+    e = np.minimum(tq - lo, hi - tq); e = np.where(hi - lo > 3 * soft, e, 9).min(1); g = np.clip(e / soft, 0, 1)[:, None] if soft > 0 else 1; g = g * g * (3 - 2 * g); rgb[to] = np.clip(rgb[to] * (1 - g) + new * g + .5, 0, 255).astype(np.uint8)
+
+
+def bare(flat, b, place, cell, nn):
+    """a piece of wall with nothing on it, where every painting left the ghost of something that stands elsewhere ("bare": [{"box", "axis": 0 for a wall that faces east or west, 2 north or south, "like": [low, high]}]):
+    it takes the wall's own colour from the clean band between those two heights, straight up or down from there, and a little of its unevenness. "melt": over how many metres it goes over into what is above the box; "along": take that colour from this stretch of the wall instead; "rough": how much more uneven; "flat": 0 takes the edges of things in the box too; "by": so much darker; "top": [[along, height], …] where it ends above, when that slopes"""
+    lo, hi = np.array(b['box'][:3], float), np.array(b['box'][3:], float); ax = b['axis']; al = 2 - ax; y0, y1 = b['like']; cc, q = [], []; bc, bq = [], []
+    for s in range(0, len(cell), 1 << 21):
+        c = cell[s:s + (1 << 21)]; Q, t = place(c); flat_on = np.abs(nn[t, ax]) > b.get('flat', .8) - 1e-3; w = (Q > lo) & (Q < hi); k = w.all(1) & flat_on; cc.append(c[k]); q.append(Q[k]); k = w[:, ax] & (((Q[:, al] > b['along'][0]) & (Q[:, al] < b['along'][1])) if 'along' in b else w[:, al]) & (Q[:, 1] > y0) & (Q[:, 1] < y1) & flat_on; bc.append(c[k]); bq.append(Q[k])
+    cc, q, bc, bq = map(np.concatenate, (cc, q, bc, bq))
+    if not len(cc) or not len(bc): return
+    if 'along' in b: bq = bq.copy(); bq[:, al] = lo[al] + (hi[al] - lo[al]) * (np.arange(len(bq)) % 997) / 997     # one colour for all of it
+    n = int((hi[al] - lo[al]) / .02) + 1; i = ((bq[:, al] - lo[al]) / .02).astype(int); row = np.array([[np.median(flat[bc[i == j], k]) if (i == j).any() else np.nan for k in range(3)] for j in range(n)]); g = ~np.isnan(row[:, 0]); row = np.stack([np.interp(np.arange(n), np.where(g)[0], row[g, k]) for k in range(3)], 1); row = np.stack([np.convolve(np.pad(row[:, k], 8, 'edge'), np.hanning(19)[1:-1] / np.hanning(19)[1:-1].sum(), 'valid') for k in range(3)], 1)
+    u = np.clip((q[:, al] - lo[al]) / .02, 0, n - 1.001); a = u.astype(int); f = (u - a)[:, None]; want = (row[a] * (1 - f) + row[np.minimum(a + 1, n - 1)] * f) * b.get('by', 1)
+    rng = np.random.default_rng(5); S = .012; h, w = int((hi[1] - lo[1]) / S) + 3, int((hi[al] - lo[al]) / S) + 3; no = sum(cv2.GaussianBlur(rng.standard_normal((h, w)).astype('f'), (0, 0), r) * r * m for r, m in ((.8, 1.2), (3, 1.5), (9, 2.2))) * b.get('rough', 1); want += cv2.remap(no, (q[:, al] / S - lo[al] / S).astype('f').reshape(-1, 1), ((q[:, 1] - lo[1]) / S).astype('f').reshape(-1, 1), cv2.INTER_LINEAR) if len(q) < 32000 else no[((q[:, 1] - lo[1]) / S).astype(int), ((q[:, al] - lo[al]) / S).astype(int)][:, None]
+    e = np.minimum.reduce([q[:, al] - lo[al], hi[al] - q[:, al]]) if b.get('soft_sides', True) else 1; k = np.clip(e / .03, 0, 1) * (np.clip((hi[1] - q[:, 1]) / b['melt'], 0, 1) if 'melt' in b else 1) * (np.clip((np.interp(q[:, al], *np.array(b['top'], float).T) - q[:, 1]) / b['melt'], 0, 1) if 'top' in b else 1); k = np.broadcast_to(k, len(q))[:, None]; old = flat[cc].astype('f'); flat[cc] = np.clip(old + (want - old) * k + .5, 0, 255); say('%d spots of bare wall' % len(cc))
+
+
+def bare_floor(flat, b, place, cell, nn, P, obj, J):
+    """a piece of floor where the paintings left the legs of a chair that stands elsewhere ("floor": [{"box", "like": [x0, x1] a clean strip beside it, "grain": [x0, z0, x1, z1] a clean piece, "sun": [x, y, z] the way
+    the light goes, "of": [names that throw a shadow], "much": how dark, "under": [x0, x1, how much darker by there]}]): the colour of the strip at the same z, the grain of the clean piece, and one shadow of each leg"""
+    lo, hi = np.array(b['box'][:3], float), np.array(b['box'][3:], float); g = b['grain']; cc, q, sc, sq, gc, gq = [], [], [], [], [], []
+    for s in range(0, len(cell), 1 << 21):
+        c = cell[s:s + (1 << 21)]; Q, t = place(c); up = (np.abs(nn[t, 1]) > .8) & (Q[:, 1] > lo[1]) & (Q[:, 1] < hi[1]); k = up & ((Q > lo) & (Q < hi)).all(1); cc.append(c[k]); q.append(Q[k])
+        k = up & (Q[:, 0] > b['like'][0]) & (Q[:, 0] < b['like'][1]) & (Q[:, 2] > lo[2] - .1) & (Q[:, 2] < hi[2] + .1); sc.append(c[k]); sq.append(Q[k]); k = up & (Q[:, 0] > g[0]) & (Q[:, 0] < g[2]) & (Q[:, 2] > g[1]) & (Q[:, 2] < g[3]); gc.append(c[k]); gq.append(Q[k])
+    cc, q, sc, sq, gc, gq = map(np.concatenate, (cc, q, sc, sq, gc, gq))
+    if min(len(cc), len(sc), len(gc)) < 100: say('floor: nothing to take it from'); return
+    n = int((hi[2] - lo[2]) / .04) + 6; i = ((sq[:, 2] - lo[2] + .1) / .04).astype(int); row = np.array([np.median(flat[sc[i == j]], 0) if (i == j).any() else [np.nan] * 3 for j in range(n)]); ok = ~np.isnan(row[:, 0]); row = np.stack([np.interp(np.arange(n), np.where(ok)[0], row[ok, k]) for k in range(3)], 1); row = np.stack([np.convolve(np.pad(row[:, k], 3, 'edge'), np.hanning(9)[1:-1] / np.hanning(9)[1:-1].sum(), 'valid') for k in range(3)], 1)
+    S = .0035; gw, gh = int((g[2] - g[0]) / S), int((g[3] - g[1]) / S); pic, have = np.zeros((gh, gw, 3), 'f'), np.zeros((gh, gw), 'f'); u, v = ((gq[:, 0] - g[0]) / S).astype(int).clip(0, gw - 1), ((gq[:, 2] - g[1]) / S).astype(int).clip(0, gh - 1)
+    np.add.at(pic, (v, u), flat[gc].astype('f')); np.add.at(have, (v, u), 1); f = cv2.GaussianBlur(have, (0, 0), 1.2) + 1e-4; pic = cv2.GaussianBlur(pic, (0, 0), 1.2) / f[..., None] * (have == 0)[..., None] + pic / np.maximum(have, 1)[..., None]; slow = cv2.GaussianBlur(pic, (0, 0), 22); rough = np.clip(pic / np.maximum(slow, 4), .5, 1.6)
+    fold = lambda x, m: (m - 1) - np.abs(x % (2 * m - 2) - (m - 1)); grain = rough[fold(((q[:, 2] - lo[2]) / S).astype(int), gh), fold(((q[:, 0] - lo[0]) / S).astype(int), gw)]
+    want = np.stack([np.interp((q[:, 2] - lo[2] + .1) / .04, np.arange(n), row[:, k]) for k in range(3)], 1) * grain
+    if b.get('under'): a0, a1, d = b['under']; want *= (1 - (1 - d) * np.clip((q[:, 0] - a0) / (a1 - a0), 0, 1))[:, None]
+    if b.get('of'):
+        sun = np.array(b['sun'], float); sun /= -sun[1]; T = P[np.r_[np.array([any(w in j['name'] for w in b['of']) for j in J]), False][np.minimum(obj, len(J))]]; W, H = int((hi[0] - lo[0] + 1) / .004), int((hi[2] - lo[2] + 1) / .004); dark = np.zeros((H, W), 'f')
+        for a, z, soft in ((0, .12, 2), (.12, .3, 5), (.3, .6, 10), (.6, 2, 20)):              # the higher a thing, the softer its shadow
+            m = np.zeros((H, W), np.uint8); L = T[(T[:, :, 1].mean(1) >= a) & (T[:, :, 1].mean(1) < z)]
+            for t_ in L: e = t_ + sun * t_[:, 1:2]; cv2.fillConvexPoly(m, np.round(np.stack([(e[:, 0] - lo[0] + .5) / .004, (e[:, 2] - lo[2] + .5) / .004], 1)).astype(np.int32), 255)
+            dark = np.maximum(dark, cv2.GaussianBlur(m.astype('f') / 255, (0, 0), soft))
+        want *= (1 - b.get('much', .4) * dark[((q[:, 2] - lo[2] + .5) / .004).astype(int), ((q[:, 0] - lo[0] + .5) / .004).astype(int)])[:, None]
+    e = np.minimum.reduce([q[:, 0] - lo[0], hi[2] - q[:, 2]]); k = np.clip(e / b.get('melt', .05), 0, 1)[:, None]; old = flat[cc].astype('f'); flat[cc] = np.clip(old + (want - old) * k + .5, 0, 255); say('%d spots of bare floor' % len(cc))
+
+
+def only(flat, b, place, cell, nn):
+    """a thing that wears paint of what lies behind it, for the painted one stands a little beside it ("only": [{"box", "ratio": [low, high] of red to blue, "light": [low, high]}]): what is not of its own colour takes the nearest that is"""
+    from scipy.spatial import cKDTree
+    lo, hi = np.array(b['box'][:3], float), np.array(b['box'][3:], float); cc, q, tt = [], [], []
+    for s in range(0, len(cell), 1 << 21): c = cell[s:s + (1 << 21)]; Q, t = place(c); k = ((Q > lo) & (Q < hi)).all(1); cc.append(c[k]); q.append(Q[k]); tt.append(t[k])
+    cc, q, tt = map(np.concatenate, (cc, q, tt)); col = flat[cc].astype('f'); rb = (col[:, 0] + 4) / (col[:, 2] + 4); lum = col.mean(1); r, l = b.get('ratio', [0, 99]), b.get('light', [0, 255]); good = (rb > r[0]) & (rb < r[1]) & (lum > l[0]) & (lum < l[1])
+    if good.sum() < 200 or good.all(): say('only: %d of %d are its own' % (good.sum(), len(cc))); return
+    key = np.concatenate([q * b.get('stretch', [1, 1, 1]), nn[tt] * .05], 1); g = np.where(good)[0]; g = np.random.default_rng(3).permutation(g)[:400000]; d, i = cKDTree(key[g]).query(key[~good], k=8, workers=-1); w = np.exp(-d / (d[:, :1] + .004)); w /= w.sum(1, keepdims=True); mean = (col[g][i] * w[..., None]).sum(1); flat[cc[~good]] = np.clip(mean * .55 + col[g][i[:, 0]] * .45 + .5, 0, 255); say('only: %d of %d were not its own' % ((~good).sum(), len(cc)))
+
+
+def picked(b, place, cell, nn, box, ax, side):
+    lo, hi = np.array(box[:3], float), np.array(box[3:], float); cc, q = [], []
+    for s in range(0, len(cell), 1 << 21):
+        c = cell[s:s + (1 << 21)]; Q, t = place(c); k = ((Q > lo) & (Q < hi)).all(1) & (np.abs(nn[t, ax]) > .8 if side == 0 else nn[t, ax] * side > .8); cc.append(c[k]); q.append(Q[k])
+    return np.concatenate(cc), np.concatenate(q)
+
+
+def tooth(u, v, amp, seed=7):
+    """the unevenness of plaster: broad, middling and fine, so that a dark gradient does not band"""
+    rng = np.random.default_rng(seed); S = .006; w = 1024; out = np.zeros(len(u), 'f')
+    pic = sum(cv2.GaussianBlur(np.pad(rng.standard_normal((w, w)).astype('f'), 64, 'wrap'), (0, 0), r)[64:-64, 64:-64] * r * m for r, m in ((.7, 1.1), (2.2, .9), (7, .8), (22, 1.1)))
+    for s in range(0, len(u), 1 << 20): a = (u[s:s + (1 << 20)] / S) % w; c = (v[s:s + (1 << 20)] / S) % w; out[s:s + (1 << 20)] = pic[c.astype(int) % w, a.astype(int) % w]
+    return out * amp
+
+
+def field(flat, b, place, cell, nn):
+    """a whole stretch of ceiling or wall that is only itself ("field": [{"box", "axis": 0 east or west, 1 up or down, 2 north or south, "side": which way it faces, "from": another box to take the colour from, "blue": true for these walls}]):
+    ("clamp": past the box it is taken from the colour stays as it was at its edge.) Paintings that hang their mouldings, fans and shadows a hand apart leave shreds of all of them there. One slow change of light and colour is fitted to what most of it agrees on, and it is painted anew with that (Andy, 2026-12-25: "the roof needs to be cleaned up, lots of errors in it")"""
+    ax = b['axis']; u_, v_ = [i for i in range(3) if i != ax]; cc, q = picked(b, place, cell, nn, b['box'], ax, b.get('side', 0)); fc, fq = picked(b, place, cell, nn, b.get('from', b['box']), ax, b.get('side', 0))
+    if not len(cc) or len(fc) < 500: return
+    rng = np.random.default_rng(3); k = rng.permutation(len(fc))[:200000]; C = flat[fc[k]].astype('f'); X = fq[k]; lum = C @ [.3, .59, .11]
+    ok = lum > 4
+    if b.get('blue'): ok &= (C[:, 2] > C[:, 0] * 1.12)
+    m = np.median(lum[ok]); ok &= (lum > .72 * m) & (lum < 1.45 * m); c0 = np.array(b.get('from', b['box']), float).reshape(2, 3).mean(0); far = 1. if b.get('clamp') else 9.; r0 = np.maximum(np.ptp(np.array(b.get('from', b['box']), float).reshape(2, 3), 0) / 2, .05)
+    B = lambda Q: (lambda a, c: np.stack([np.ones_like(a), a, c, a * c, a * a, c * c], 1)[:, :b.get('terms', 6)])(np.clip((Q[:, u_] - c0[u_]) / r0[u_], -far, far), np.clip((Q[:, v_] - c0[v_]) / r0[v_], -far, far)).astype('f')
+    A = B(X); w = ok.astype('f')
+    for _ in range(12):
+        R = A.T @ (A * w[:, None]) + np.diag([1e-3] + [40.] * (A.shape[1] - 1)).astype('f'); K = np.linalg.solve(R, A.T @ (C * w[:, None])); d = (C - A @ K) @ np.array([.3, .59, .11], 'f'); sd = 1.4826 * np.median(np.abs(d[ok])) + .5; w = ok / (1 + (d / sd) ** 2 * (1 + 2 * (d < 0))) ** 1.5
+    want = np.concatenate([B(q[s:s + (1 << 20)]) @ K for s in range(0, len(q), 1 << 20)]); g = want @ np.array([.3, .59, .11], 'f'); want *= (1 + tooth(q[:, u_], q[:, v_], b.get('tooth', .020)))[:, None]
+    lo, hi = np.array(b['box'][:3], float), np.array(b['box'][3:], float); soft = b.get('soft', [.04, .04, .04, .04]); e = np.ones(len(q), 'f')
+    for x, l, h, s0, s1 in ((q[:, u_], lo[u_], hi[u_], soft[0], soft[1]), (q[:, v_], lo[v_], hi[v_], soft[2], soft[3])):
+        if s0: e = np.minimum(e, np.clip((x - l) / s0, 0, 1))
+        if s1: e = np.minimum(e, np.clip((h - x) / s1, 0, 1))
+    e = (e * e * (3 - 2 * e))[:, None]; old = flat[cc].astype('f'); flat[cc] = np.clip(old + (want - old) * e + rng.random((len(cc), 1)), 0, 255); say('%d spots painted anew, %s (%.0f%% of what was there agreed)' % (len(cc), K[0].round().tolist(), 100 * (w > .3).mean()))
+
+
+def tint(flat, b, place, cell, nn):
+    """a wall that came out greyer than its neighbour at the corner ("tint": [{"box", "axis", "gain": [r, g, b]}]): only what is wall there, not the wood and paper that hang on it"""
+    cc, q = picked(b, place, cell, nn, b['box'], b['axis'], 0); C = flat[cc].astype('f'); k = np.clip((C[:, 2] - C[:, 0]) / 5, 0, 1)[:, None]; flat[cc] = np.clip(C * (1 + (np.array(b['gain'], 'f') - 1) * k) + .5, 0, 255)
+
+
+def crown(flat, b, place, cell, nn):
+    """a moulding along the ceiling ("crown": [{"box": the room inside it, "y": [low, high], "deep": how far it stands out}]): the same wood all the way round, lit by which way each of its faces looks"""
+    lo, hi = np.array(b['box'][:3], float), np.array(b['box'][3:], float); y0, y1 = b['y']; cc, q, n = [], [], []
+    for s in range(0, len(cell), 1 << 21):
+        c = cell[s:s + (1 << 21)]; Q, t = place(c); e = np.minimum.reduce([Q[:, 0] - lo[0], hi[0] - Q[:, 0], Q[:, 2] - lo[2], hi[2] - Q[:, 2]]); k = (Q[:, 1] > y0) & (Q[:, 1] < y1) & (e > .002) & (e < b['deep']) & (Q > lo - .01).all(1) & (Q < hi + .2).all(1); cc.append(c[k]); q.append(Q[k]); n.append(nn[t[k]])
+    cc, q, n = map(np.concatenate, (cc, q, n)); C = flat[cc].astype('f'); lum = C @ [.3, .59, .11]; warm = (C[:, 2] < C[:, 0] * 1.05) & (lum > np.quantile(lum, .5)); base = np.median(C[warm], 0) if warm.any() else np.array([150, 140, 125.])
+    room = (lo + hi) / 2; to = room - q; to[:, 1] = 0; to /= np.linalg.norm(to, axis=1)[:, None]; out = np.abs((n * to).sum(1)); down = np.abs(n[:, 1]); f = .66 + .30 * out + .10 * down * (q[:, 1] < y0 + .03)
+    x = q[:, 1]; line = lambda y, w, m: 1 - m * np.exp(-((x - y) / w) ** 2); f = f * line(y0 + .002, .004, .30) * line(2.7315, .0035, .20) * line(2.7505, .003, .22)
+    along = np.where(np.abs(to[:, 0]) > .7, q[:, 2], q[:, 0]); f = f * (1 + tooth(along, q[:, 1] * 1.7, .022, 11)); flat[cc] = np.clip(base[None] * f[:, None] + np.random.default_rng(4).random((len(cc), 1)), 0, 255); say('%d spots of moulding, %s' % (len(cc), base.round().tolist()))
+
+
 def plain(flat, b, place, cell, nn):
     """a table top that is only itself: paintings leave the ghosts of what stood on it, and seams where two of them meet. Its light and colour stay, its small marks go down to a hint (Andy: "lots of areas missing texture or detail"; the grain up close is painted_set.gdshader's)"""
     lo, hi = np.array(b['box'][:3]), np.array(b['box'][3:]); S = b.get('spot', .008); wide = b.get('soft', .05); cc = []; at = []
     for s in range(0, len(cell), 1 << 21):
-        c = cell[s:s + (1 << 21)]; Q, t = place(c); k = ((Q > lo) & (Q < hi)).all(1) & (nn[t, 1] > .8); cc.append(c[k]); at.append(Q[k][:, [0, 2]])
+        c = cell[s:s + (1 << 21)]; Q, t = place(c); k = ((Q > lo) & (Q < hi)).all(1) & (nn[t, 1] * b.get('side', 1) > .8); cc.append(c[k]); at.append(Q[k][:, [0, 2]])
     cc, at = np.concatenate(cc), np.concatenate(at)
     if not len(cc): return
     g = ((at - lo[[0, 2]]) / S); w, h = (np.ceil((hi - lo)[[0, 2]] / S).astype(int) + 1); i = g.astype(int); i = i[:, 1] * w + i[:, 0]; n = np.bincount(i, minlength=w * h).astype('f'); pic = np.stack([np.bincount(i, flat[cc, k], minlength=w * h) for k in range(3)], 1).astype('f') / np.maximum(n, 1)[:, None]; pic, on = pic.reshape(h, w, 3), (n > 0).astype('f').reshape(h, w)

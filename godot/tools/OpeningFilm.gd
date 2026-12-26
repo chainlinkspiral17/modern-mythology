@@ -23,12 +23,19 @@ func _ready() -> void:
 		get_tree().quit(1)
 		return
 	o.line.connect(func(_n: int, voice: String) -> void:
-		if voice != "" and ResourceLoader.exists(voice):
+		var said: AudioStream = o.call("_heard", voice, true) if voice != "" else null
+		if said != null:
 			var a := AudioStreamPlayer.new()
-			a.stream = load(voice)
+			a.stream = said
 			a.volume_db = -3.0
 			add_child(a)
 			a.play())
+	var card: Control = null                   # an interlude of the scene over the picture, as the game lays it ("cards" in the plan)
+	if not (o.plan.get("cards", []) as Array).is_empty():
+		card = load("res://scenes/game/InterludePanel.tscn").instantiate()
+		card.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		add_child(card)
+		card.visible = false
 	if args.has("frames"):                     # every picture from one moment to another, by its number: --frames DIR --from 12 --to 14
 		for n in range(int(ceilf(float(args.get("from", "0")) * 24.0)), int(float(args.get("to", "1")) * 24.0)):
 			o.clock = n / 24.0
@@ -52,6 +59,12 @@ func _ready() -> void:
 	o.clock = float(args.get("from", "0"))
 	var end := float(args.get("to", "9999"))
 	o.done.connect(func() -> void: get_tree().quit(0))
+	var shown := {}
 	while o.clock < end:
+		for c: Dictionary in o.plan.get("cards", []):
+			if o.clock >= float(c["at"]) and o.clock < float(c["at"]) + 1.0 and not shown.has(c["at"]):
+				shown[c["at"]] = true
+				card.visible = true
+				card.call("present", c["text"], c["sub"], int(c["ms"]), func() -> void: card.visible = false)
 		await get_tree().process_frame
 	get_tree().quit(0)

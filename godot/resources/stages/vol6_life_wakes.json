@@ -1,0 +1,193 @@
+{
+ "_note": "What moves while the town wakes (nodes 114 to 118). PlaceLife.gd reads it.",
+ "place": "v6_meadowlark_circle",
+ "sun": [
+  0.93,
+  0.06,
+  0.36
+ ],
+ "sprays": [
+  {
+   "in": [
+    "crack",
+    "still"
+   ],
+   "at": [
+    25.798,
+    0.275,
+    -5.582
+   ],
+   "lands": [
+    24.828,
+    0.019,
+    -4.229
+   ],
+   "rise": 26.4,
+   "start": -6.0,
+   "drops": 1100,
+   "_": "the cracked one: along the painted arc",
+   "stop": 12.2
+  }
+ ],
+ "doors": [
+  {
+   "corners": [
+    [
+     59.442,
+     2.221,
+     -14.445
+    ],
+    [
+     61.803,
+     2.234,
+     -12.756
+    ],
+    [
+     61.881,
+     0.079,
+     -12.701
+    ],
+    [
+     59.499,
+     0.038,
+     -14.404
+    ]
+   ],
+   "spill": [
+    [
+     59.197,
+     0.03,
+     -13.783
+    ],
+    [
+     61.552,
+     0.03,
+     -12.545
+    ],
+    [
+     55.434,
+     0.03,
+     -5.249
+    ],
+    [
+     53.059,
+     0.03,
+     -6.116
+    ]
+   ],
+   "in": [
+    "garage"
+   ],
+   "door": "res://assets/art/hero/meadowlark_garage_door.png",
+   "inside": "res://assets/art/hero/meadowlark_garage_inside.png",
+   "start": 18.3,
+   "take": 5.2,
+   "morning": 0.8
+  }
+ ],
+ "winks": [
+  {
+   "in": [
+    "sedan"
+   ],
+   "at": [
+    -35.26,
+    0.86,
+    -8.66
+   ],
+   "size": 0.42,
+   "times": [
+    [
+     26.75,
+     26.91
+    ],
+    [
+     27.11,
+     27.27
+    ]
+   ]
+  },
+  {
+   "in": [
+    "sedan"
+   ],
+   "at": [
+    -34.9,
+    0.66,
+    -13.2
+   ],
+   "size": 0.34,
+   "times": [
+    [
+     26.75,
+     26.91
+    ],
+    [
+     27.11,
+     27.27
+    ]
+   ]
+  }
+ ],
+ "birds": [
+  {
+   "at": [
+    14,
+    16,
+    8
+   ],
+   "fly": [
+    4.6,
+    0.2,
+    -1.6
+   ],
+   "first": 36,
+   "many": 11,
+   "wide": 6.5,
+   "size": 0.42,
+   "in": [
+    "street"
+   ]
+  },
+  {
+   "at": [
+    0,
+    17,
+    -10
+   ],
+   "fly": [
+    -3.4,
+    0.2,
+    1.2
+   ],
+   "first": 50,
+   "many": 8,
+   "wide": 6,
+   "size": 0.4,
+   "seed": 5,
+   "in": [
+    "avenue"
+   ]
+  },
+  {
+   "at": [
+    6,
+    25,
+    80
+   ],
+   "fly": [
+    -4.4,
+    0.3,
+    -1.0
+   ],
+   "first": 68,
+   "many": 9,
+   "wide": 7,
+   "size": 0.45,
+   "seed": 8,
+   "in": [
+    "fence"
+   ]
+  }
+ ]
+}

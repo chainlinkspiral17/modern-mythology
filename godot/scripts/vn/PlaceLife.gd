@@ -7,7 +7,8 @@ extends Node3D
 ##         the shot's name finds PLACE.SHOT.life.bin (tools/splat/place_life.py)
 ##   tick(clock, camera)      everything stands where this clock puts it: the same clock,
 ##                            the same picture, so a film can be taken in pieces
-##   part("rain", 0.5)        one of rain splash people far smoke, 0 (off) to 1
+##   said                     where the opening's own clock is, set before tick: a sprinkler starts by it
+##   part("rain", 0.5)        one of rain splash people far smoke spray, 0 (off) to 1
 ##   haze = Vector4(r, g, b, per metre)      as the set's own haze
 ##
 ## No particles, no screen reads, no light: nine draws, all from one clock.
@@ -27,6 +28,10 @@ var _many := {}                           # name -> its MultiMesh
 var _parts := {}                          # part -> its nodes
 var _lights: Array = []                   # what shines where: {at, tint, look, plane}
 var _barge: Node3D
+var said := 0.0
+var _heads: Array = []                    # the sprinklers: what the file says of each
+var _ups: Array = []                      # the doors that go up: [material, what the file says]
+var _runs := PackedVector4Array()         # its nozzle, and since when it runs
 
 
 func raise(path: String, painted: Node3D, shot := "") -> bool:
@@ -37,7 +42,7 @@ func raise(path: String, painted: Node3D, shot := "") -> bool:
 	var more: Variant = JSON.parse_string(FileAccess.get_file_as_string(path.get_basename() + ".roads.json")) if FileAccess.file_exists(path.get_basename() + ".roads.json") else null
 	if more is Dictionary:                                                    # the cars' own file: nothing is made again from the paintings when it changes
 		life.merge(more, true)
-	for what: String in ["people", "smoke", "blink", "flare", "roads", "strips", "blinds"]:      # a part may live in some shots only: "in": ["yard"]
+	for what: String in ["people", "smoke", "blink", "flare", "roads", "strips", "blinds", "sprays", "birds", "doors", "winks"]:      # a part may live in some shots only: "in": ["yard"]
 		if life.has(what):
 			life[what] = (life[what] as Array).filter(func(e: Dictionary) -> bool: return shot == "" or not e.has("in") or shot in e["in"])
 	for r: Dictionary in life.get("roads", []):
@@ -53,6 +58,9 @@ func raise(path: String, painted: Node3D, shot := "") -> bool:
 		_windows(h["panes"], painted.get("mat"))
 	_smoke()
 	_far()
+	_sprays()
+	_birds()
+	_doors()
 	return true
 
 
@@ -71,7 +79,102 @@ func tick(clock: float, cam: Camera3D = null) -> void:
 	for m: ShaderMaterial in _mats.values():
 		m.set_shader_parameter("clock", clock)
 		m.set_shader_parameter("tall", tall)      # (VIEWPORT_SIZE is not to be trusted here)
+	for i in _heads.size():
+		if _runs[i].w > 1.0e5 and said >= float(_heads[i].get("start", 0.0)):
+			_runs[i].w = clock - (said - float(_heads[i].get("start", 0.0)))
+			_mats["spray"].set_shader_parameter("at", _runs)
+	for u: Array in _ups:
+		var since := said - float(u[1].get("start", 0.0))
+		var up := clampf(since / float(u[1].get("take", 6.0)), 0.0, 1.0)
+		up = up * up * (3.0 - 2.0 * up) * 0.35 + up * 0.65            # a motor: even, but soft at both ends
+		(u[0] as ShaderMaterial).set_shader_parameter("open", up * float(u[1].get("far", 0.94)))
+		(u[0] as ShaderMaterial).set_shader_parameter("lit", smoothstep(-0.1, 0.35, since))
 	_drive(clock, cam)
+
+
+## garage doors that go up: "corners" [top left, top right, bottom right, bottom left], "door" and "inside" (pictures),
+## "start" by the opening's clock, "take" seconds; "spill": the wet ground before it, [near left, near right, far right, far left] from the door
+func _doors() -> void:
+	for d: Dictionary in life.get("doors", []):
+		for part_: String in ["door", "spill"]:
+			if part_ == "spill" and not d.has("spill"):
+				continue
+			var q: Array = d["corners"] if part_ == "door" else d["spill"]
+			var a := []
+			a.resize(Mesh.ARRAY_MAX)
+			a[Mesh.ARRAY_VERTEX] = PackedVector3Array([_v(q[0]), _v(q[1]), _v(q[2]), _v(q[3])])
+			a[Mesh.ARRAY_TEX_UV] = PackedVector2Array([Vector2(0, 0), Vector2(1, 0), Vector2(1, 1), Vector2(0, 1)])
+			a[Mesh.ARRAY_INDEX] = PackedInt32Array([0, 1, 2, 0, 2, 3])
+			var mesh := ArrayMesh.new()
+			mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, a)
+			var m := ShaderMaterial.new()
+			m.shader = load(HOW % part_)
+			if part_ == "door":
+				for k: String in ["door", "inside"]:
+					m.set_shader_parameter(k, load(d[k]))
+				m.set_shader_parameter("morning", float(d.get("morning", 0.0)))
+			m.render_priority = -30
+			var mi := MeshInstance3D.new()
+			mi.mesh = mesh
+			mi.material_override = m
+			mi.extra_cull_margin = 50.0
+			add_child(mi)
+			_mats["%s%d" % [part_, _mats.size()]] = m
+			_ups.append([m, d])
+
+
+## a flock: "at" where its middle is at "first" seconds, "fly" metres a second, "many", "wide" metres, "size" half a span
+func _birds() -> void:
+	var all := []
+	for f: Dictionary in life.get("birds", []):
+		var luck := RandomNumberGenerator.new()
+		luck.seed = int(f.get("seed", 3))
+		var way := _v(f["fly"])
+		for i in int(f.get("many", 9)):
+			var o := Vector3(luck.randf_range(-1, 1), luck.randf_range(-0.25, 0.25), luck.randf_range(-1, 1)) * float(f.get("wide", 9.0))
+			var near := luck.randf_range(0.94, 1.06)
+			all.append([Transform3D(Basis.IDENTITY.scaled(Vector3.ONE * float(f.get("size", 0.34)) * luck.randf_range(0.85, 1.15)), _v(f["at"]) + o), Color(way.x * near, way.y, way.z * near, float(f.get("first", 0.0)))])
+	if not all.is_empty():
+		_crowd("bird", "bird", _sheets([0.0]), all, "bird", 1)
+
+
+## sprinklers: "at" the nozzle, "arc" [from, to] in degrees from east round by north, "start" by the opening's clock;
+## "stop": when its water is shut off, by the same clock: it coughs, and what is in the air still falls;
+## or "lands" [x, y, z]: a jammed one, whose thin arc comes down there. "drops": how many are in the air
+func _sprays() -> void:
+	_heads = life.get("sprays", [])
+	if _heads.is_empty():
+		return
+	_heads = _heads.slice(0, 32)
+	var all := []
+	var arcs := PackedVector4Array()
+	var lands := PackedVector4Array()
+	var stops := PackedFloat32Array()
+	for i in _heads.size():
+		var s: Dictionary = _heads[i]
+		var at := _v(s["at"])
+		var up := deg_to_rad(float(s.get("rise", 24.0)))
+		_runs.append(Vector4(at.x, at.y, at.z, 1.0e6))
+		var drops := int(s.get("drops", 420))
+		stops.append(float(s["stop"]) - float(s.get("start", 0.0)) if s.has("stop") else 1.0e6)
+		if s.has("lands"):
+			var to := _v(s["lands"])
+			var d := Vector2(to.x - at.x, to.z - at.z).length()
+			var way := atan2(-(to.z - at.z), to.x - at.x)
+			arcs.append(Vector4(way, way, sqrt(9.8 * d * d / (2.0 * cos(up) * cos(up) * (at.y - to.y + d * tan(up)))), up))
+			lands.append(Vector4(to.x, to.y, to.z, 1.0))
+		else:
+			arcs.append(Vector4(deg_to_rad(float(s["arc"][0])), deg_to_rad(float(s["arc"][1])), float(s.get("speed", 7.0)), up))
+			lands.append(Vector4(0.0, float(s.get("ground", 0.02)), 0.0, 0.0))
+		for k in drops:
+			var u := float(k) / drops
+			all.append([Transform3D.IDENTITY, Color(i, (0.0 if u < 0.62 else (1.0 if u < 0.80 else 3.0)) if s.has("lands") else (0.0 if u < 0.52 else (1.0 if u < 0.95 else 2.0)), 0, 0)])
+	_crowd("spray", "spray", _sheets([0.0]), all, "spray", 25)
+	for k: Array in [["at", _runs], ["arc", arcs], ["land", lands]]:
+		_mat("spray").set_shader_parameter(k[0], k[1])
+	_mat("spray").set_shader_parameter("stop", stops)
+	if life.has("sun"):
+		_mat("spray").set_shader_parameter("sun", _v(life["sun"]))
 
 
 ## how far the evening has gone on (PaintedSet.dusk): the road laid through goes with it
@@ -240,6 +343,9 @@ func _far() -> void:
 	for b: Dictionary in life.get("blink", []):
 		_lights.append({"kind": "blink", "of": b, "glow": glows.size()})
 		glows.append(_dot(_v(b["at"]), float(b.get("size", 1.0))))
+	for w: Dictionary in life.get("winks", []):             # a car that answers its key: "times" [[from, to], ...] by the opening's clock, "tint"
+		_lights.append({"kind": "wink", "of": w, "glow": glows.size()})
+		glows.append(_dot(_v(w["at"]), float(w.get("size", 0.5))))
 	for f: Dictionary in life.get("flare", []):
 		_lights.append({"kind": "flare", "of": f, "glow": glows.size()})
 		glows.append(_dot(_v(f["at"]), float(f.get("size", 2.0))))
@@ -353,6 +459,12 @@ func _drive(clock: float, cam: Camera3D) -> void:
 				var u := fposmod(clock - float(of.get("first", 0.0)), float(of["every"])) / float(of["every"])
 				var on := smoothstep(0.0, 0.12, u) * (1.0 - smoothstep(0.34, 0.62, u))
 				_put("glow", l["glow"], _v(of["at"]), Color(1.0, 0.10, 0.05) * (0.12 + 0.95 * on))
+			"wink":
+				var lit := 0.0
+				for w: Array in of["times"]:
+					lit = maxf(lit, smoothstep(float(w[0]) - 0.03, float(w[0]) + 0.05, said) * (1.0 - smoothstep(float(w[1]), float(w[1]) + 0.12, said)))
+				var tint := _v(of.get("tint", [1.0, 0.42, 0.08])) * lit
+				_put("glow", l["glow"], _v(of["at"]), Color(tint.x, tint.y, tint.z))
 			"flare":
 				var f := 0.72 + 0.16 * sin(clock * 5.3) + 0.12 * sin(clock * 8.9 + 1.0) + 0.10 * sin(clock * 2.1 + 2.0) + 0.08 * sin(clock * 14.7)
 				_put("glow", l["glow"], _v(of["at"]) + Vector3(0, 0.25 * f, 0.10 * sin(clock * 3.1)), Color(1.0, 0.50, 0.16) * f * 0.9, float(of.get("size", 2.0)) * (0.8 + 0.35 * f))

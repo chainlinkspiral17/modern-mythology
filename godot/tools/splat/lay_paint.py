@@ -118,6 +118,7 @@ def lay(T, W, C, names, cams, P, mend, L, log=print, rounds=14, eyes=None, ghost
         f5, f12, n3 = grow(far, 4), grow(far, 12), grow(near, 4); mine = lambda m: pick(m, u, v); s *= np.where(mine(f5), .04 if eyes is None else .3, np.where(mine(f12), .35 if eyes is None else .85, 1)) * np.where(mine(n3), .6, 1); s *= mend.get('trust', {}).get(str(k), 1)
         if eyes is not None:                                 # a shot: the painting taken from most nearly the same side
             r2 = np.stack([e - V for e in eyes]); r2 /= np.maximum(np.linalg.norm(r2, axis=2, keepdims=True), 1e-6); turn = np.arccos(np.clip((r2 * ray).sum(2), -1, 1)).max(0); s = s * np.exp(-turn / np.where(wet, .07, .16)) * np.maximum(px, 1e-6) ** .4
+        if k in mend.get('through', []): s = np.maximum(s, np.where((z > .1) & (abs(x) < .999) & (abs(y) < .999), 1e-9, 0))      # what this painting hides behind something, and nobody else shows: more of what hides it, rather than a dark hole
         if lost is not None: s = np.where(mine(lost), 0, s)
         bad = mend.get('not', {}).get(str(k)); s = np.where(pick(box_mask((h, w), bad), u, v), 0, s) if bad else s
         if just is not None: s = np.where(just[thing] == (k in mend['plate_of']), s, 0) if clean or k in mend['plate_of'] else np.where(just[thing], 0, s)
@@ -158,8 +159,9 @@ def sky(P, cams, open_sky, mend, H=2048, first=None, skip=()):
     K, h, w = P.shape[:3]; W2 = 2 * H; v, u = np.mgrid[0:H, 0:W2]; th = (v + .5) / H * np.pi; ph = ((u + .5) / W2 - .5) * 2 * np.pi; D = np.stack([np.sin(ph) * np.sin(th), np.cos(th), -np.cos(ph) * np.sin(th)], -1).astype(np.float32); out = np.zeros((H, W2, 3), np.float32); low = out.copy(); sumw = np.zeros((H, W2, 1), np.float32); lows = []; trust = lambda k: 40. if first is not None and k in first else mend.get('sky_trust', {}).get(str(k), 1)
     for k in range(K):
         if k in skip: continue
-        m = open_sky[k].copy(); m &= ~grow(~m, 6); pic = P[k]
-        if first is not None and k in first and mend.get('sky_mend'): hole = cv2.morphologyEx(np.pad(m, 80, mode='edge').astype(np.uint8), cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (91, 91)))[80:-80, 80:-80].astype(bool) & ~m; pic = without(P[k], hole, never=~m); m |= hole
+        m = open_sky[k].copy(); m &= ~grow(~m, 6); pic = P[k]; whole = first is not None and k in first and mend.get('sky_whole')
+        if whole: m[:] = True                                # a camera that hardly leaves this painting: its tree tops stay in its sky, and what a step to the side lets out is more of the same tree
+        elif first is not None and k in first and mend.get('sky_mend'): hole = cv2.morphologyEx(np.pad(m, 80, mode='edge').astype(np.uint8), cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (91, 91)))[80:-80, 80:-80].astype(bool) & ~m; pic = without(P[k], hole, never=~m); m |= hole
         kept = blur((~box_mask((h, w), mend.get('sky_not', {}).get(str(k), []))).astype(np.float32), 34); q = D @ cams[k][3:12].reshape(3, 3).astype(np.float32); z = -q[..., 2]; ok = z > .05; s = np.where(ok, z, 1); x, y = q[..., 0] / s / cams[k][12], q[..., 1] / s / cams[k][13]; ok &= (abs(x) < .995) & (abs(y) < .995); a, b = (x + 1) * w / 2 - .5, (1 - y) * h / 2 - .5
         soft = np.clip(blur(m.astype(np.float32), 5) * 2 - 1, 0, 1) * np.clip(kept * 2 - 1, 0, 1); wt = np.where(ok, smooth_tap(np.dstack([soft] * 3), a, b)[..., 0] * np.clip((1 - abs(x)) * 6, 0, 1) * np.clip((1 - abs(y)) * 6, 0, 1), 0)
         if wt.max() <= 0: continue
@@ -211,18 +213,19 @@ def ahead(T, looks, wide=1.12):
     return ok
 
 
-def build(place, painted, model=None, looks=None, fine=.016, log=print, first=None, use=None, gone_too=(), just=(), sky_not=None, lends=None, own_mend=None, front=()):
+def build(place, painted, model=None, looks=None, fine=.016, log=print, first=None, use=None, gone_too=(), just=(), sky_not=None, lends=None, own_mend=None, front=(), front_of=None):
     """the whole place, or (looks: cameras along a shot) only what that shot sees, painted for that shot"""
     L = lib(); plan = json.load(open(os.path.join(HERE, 'plans', place + '.json'))); mend, made = mends_of(place); P, cams = paintings(plan, painted, mend.get('paintings')); P = made.better(P) if made and hasattr(made, 'better') else P; plan['drop'] = [d for d in plan.get('drop', []) if not glob([d.rstrip('*')], mend.get('ghost', []))[0]]; T, C, W, names, glass = set_mesh.load(plan, model or os.path.join(GODOT, 'assets/3d/locales', mend['model'] + '.glb'), mend.get('drop', []))
+    T = made.shape(T, W, names) if made and hasattr(made, 'shape') else T      # what the paint has larger than the set
     for name, kind, a, b in mend.get('call', []):            # shapes the plan adds have numbers for names
         names = [name + '_' + n.rsplit('_', 1)[1] if n.startswith(kind) and a <= int(n.rsplit('_', 1)[1]) < b else n for n in names]
     if 'within' in mend: lo, hi = np.array(mend['within']).reshape(2, 3); m = T.mean(1); q = ((m > lo) & (m < hi)).all(1); T, C, W = T[q], C[q], W[q]
     n0 = len(cams); plates = made.plates(P, cams, L, T, W, names) if made and hasattr(made, 'plates') else []      # paintings with what stands in front taken out, for what lies behind it
     if len(front):                                           # what stands before everything else in a shot's own painting, taken out of it for what lies behind
         h, w = P.shape[1:3]; TF = np.ascontiguousarray(T, np.float32); hit = glob(names, list(front)); just = list(just) + list(front)
-        for of in first: Z, I = np.empty((h, w), np.float32), np.empty((h, w), np.int32); L.see(F(TF), len(TF), F(cams[of]), w, h, F(Z), F(I)); plates.append((of, without(P[of], grow((I >= 0) & hit[W[np.maximum(I, 0)]], 11))))
+        for of in front_of or first: Z, I = np.empty((h, w), np.float32), np.empty((h, w), np.int32); L.see(F(TF), len(TF), F(cams[of]), w, h, F(Z), F(I)); plates.append((of, without(P[of], grow((I >= 0) & hit[W[np.maximum(I, 0)]], mend.get('front_grow', 11)))))
     for of, pic in plates: mend.setdefault('plate', {})[of] = len(cams); mend.setdefault('not', {})[str(len(cams))] = mend.get('not', {}).get(str(of), []); P = np.concatenate([P, pic[None]]); cams = np.concatenate([cams, cams[of][None]])
-    if len(front): use = None if use is None else list(use) + [mend['plate'][k] for k in first]; first = [mend['plate'][k] for k in first]
+    if len(front): use = None if use is None else list(use) + [mend['plate'][k] for k in front_of or first if front_of is None or k in use]; first = [mend['plate'][k] for k in first]
     if sky_not: mend.setdefault('sky_not', {}).update(sky_not)
     mend.update(own_mend or {})                              # what only this shot mends its own way
     lends = {int(k): v for k, v in (lends or {}).items()}; mend['lends'] = lends      # a painting that gives a shot only certain things
@@ -271,7 +274,7 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--place', required=True); ap.add_argument('--painted', required=True); ap.add_argument('--model'); ap.add_argument('--work', required=True); ap.add_argument('--fine', type=float, default=.016); ap.add_argument('--shots', help='a json: {"name": {"looks": [[x,y,z,pitch,yaw,fov], ...]}}'); ap.add_argument('--only'); a = ap.parse_args()
     if not a.shots: keep(build(a.place, a.painted, a.model, fine=a.fine), a.work); return
     for n, s in json.load(open(a.shots)).items():
-        if n[0] != '_' and (not a.only or n in a.only.split(',')): print(n); keep(build(a.place, a.painted, a.model, looks=s['looks'], fine=s.get('fine', a.fine), first=s.get('first'), use=s.get('use'), gone_too=s.get('gone', ()), just=s.get('just', ()), sky_not=s.get('sky_not'), lends=s.get('lends'), own_mend=s.get('mend'), front=s.get('front', ())), a.work + '/' + n)
+        if n[0] != '_' and (not a.only or n in a.only.split(',')): print(n); keep(build(a.place, a.painted, a.model, looks=s['looks'], fine=s.get('fine', a.fine), first=s.get('first'), use=s.get('use'), gone_too=s.get('gone', ()), just=s.get('just', ()), sky_not=s.get('sky_not'), lends=s.get('lends'), own_mend=s.get('mend'), front=s.get('front', ()), front_of=s.get('front_of')), a.work + '/' + n)
 
 
 if __name__ == '__main__': main()

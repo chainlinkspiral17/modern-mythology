@@ -1,0 +1,38 @@
+{
+ "_note": "Meadowlark Circle at dawn, for the prologue's opening (resources/stages/vol6_open_meadowlark.json). The painted jet over the cracked head's walk is taken out of painting 22 (v6_meadowlark_circle.py), because PlaceLife throws a moving one there.",
+ "model": "meadowlark_circle",
+ "drop": [
+  "Wear_*",
+  "Corolla_Body",
+  "Home_Corolla*",
+  "Ben_Truck_Body",
+  "White_Sedan_Body",
+  "Vigil_Thermos",
+  "Patrol_*",
+  "Maya_Bike",
+  "Bike_Chain",
+  "Driveway_Puddle",
+  "Black_Cat*",
+  "Don_*",
+  "Miller_Arc_Splash",
+  "Sidewalk_Etch_Stripe",
+  "land_box_222",
+  "land_box_223",
+  "land_box_224",
+  "land_box_225",
+  "land_box_226",
+  "land_box_227",
+  "land_box_228",
+  "land_box_229",
+  "land_box_230",
+  "land_box_231"
+ ],
+ "wet": [
+  "Meadowlark_*",
+  "*_Driveway",
+  "Geller_Walk",
+  "Center_Dash"
+ ],
+ "sky_mend": true,
+ "front_grow": 20
+}

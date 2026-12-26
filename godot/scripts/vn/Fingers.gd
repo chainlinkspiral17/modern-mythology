@@ -41,6 +41,24 @@ static func shape(p: Variant) -> Dictionary:
 	return _open()["poses"].get(String(p), _open()["poses"].get("easy", {}))
 
 
+## the shape with its thumb going from letter to letter: `ways` are the two ends of the keys, three directions each, with a fourth number a row that says how far the tip dips when it strikes
+static func tapping(p: Variant, ways: Array, t: float) -> Dictionary:
+	var out := shape(p).duplicate()
+	var n := floorf(t)
+	var f := t - n
+	var from := fposmod(sin(n * 12.9898) * 43758.5, 1.0)
+	var to := fposmod(sin((n + 1.0) * 12.9898) * 43758.5, 1.0)
+	var k := lerpf(from, to, smoothstep(0.0, 0.62, f))
+	var dip := smoothstep(0.62, 0.80, f) * (1.0 - smoothstep(0.84, 1.0, f))
+	var th := []
+	for i in 3:
+		var a: Array = ways[0][i]
+		var b: Array = ways[1][i]
+		th.append([lerpf(a[0], b[0], k), lerpf(a[1], b[1], k), lerpf(a[2], b[2], k) - dip * (0.0 if i == 0 else 0.10 * i)])
+	out["thumb"] = th
+	return out
+
+
 static func mix(a: Dictionary, b: Dictionary, k: float) -> Dictionary:
 	var out := {}
 	for f: String in LONG:

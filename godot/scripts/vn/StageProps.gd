@@ -39,7 +39,7 @@ void fragment() {
 """
 
 
-static func _steam(to: Node3D, at: Vector3, size: Vector2) -> void:
+static func _steam(to: Node3D, at: Vector3, size: Vector2, much := 1.4) -> void:
 	var mi := MeshInstance3D.new()
 	var quad := QuadMesh.new()
 	quad.size = size
@@ -47,11 +47,115 @@ static func _steam(to: Node3D, at: Vector3, size: Vector2) -> void:
 	var m := ShaderMaterial.new()
 	m.shader = Shader.new()
 	m.shader.code = STEAM
+	m.set_shader_parameter("much", much)
 	m.render_priority = 4
 	mi.material_override = m
 	mi.position = at
 	mi.extra_cull_margin = 0.3
 	to.add_child(mi)
+
+
+## Sam's two texts to Diego ("Two texts, both delivered, neither read"), as her phone shows them
+static func _texts() -> SubViewport:
+	var v := SubViewport.new()
+	v.size = Vector2i(528, 1104)
+	v.disable_3d = true
+	v.render_target_update_mode = SubViewport.UPDATE_ONCE
+	var put := func(at: Rect2, tone: Color, round_: int) -> void:
+		var p := Panel.new()
+		var b := StyleBoxFlat.new()
+		b.bg_color = tone
+		b.set_corner_radius_all(round_)
+		p.add_theme_stylebox_override("panel", b)
+		p.position = at.position
+		p.size = at.size
+		v.add_child(p)
+	var word := func(t: String, at: Rect2, size: int, tone: Color, side: int) -> void:
+		var l := Label.new()
+		l.text = t
+		l.position = at.position
+		l.size = at.size
+		l.horizontal_alignment = side as HorizontalAlignment
+		l.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+		l.add_theme_font_size_override("font_size", size)
+		l.add_theme_color_override("font_color", tone)
+		var f := SystemFont.new()
+		f.font_names = PackedStringArray(["Inter", "Noto Sans", "DejaVu Sans", "sans-serif"])
+		l.add_theme_font_override("font", f)
+		v.add_child(l)
+	put.call(Rect2(0, 0, 528, 1104), Color(0.045, 0.055, 0.075), 0)
+	put.call(Rect2(0, 0, 528, 150), Color(0.085, 0.10, 0.13), 0)
+	put.call(Rect2(36, 58, 68, 68), Color(0.30, 0.42, 0.55), 34)
+	word.call("D", Rect2(36, 58, 68, 68), 36, Color(0.92, 0.95, 1.0), 1)
+	word.call("Diego", Rect2(124, 58, 340, 68), 42, Color(0.90, 0.93, 0.98), 0)
+	put.call(Rect2(210, 420, 282, 92), Color(0.20, 0.42, 0.72), 40)
+	word.call("you alive?", Rect2(210, 420, 282, 92), 44, Color(0.97, 0.98, 1.0), 1)
+	word.call("Delivered", Rect2(292, 514, 200, 44), 26, Color(0.55, 0.60, 0.68), 2)
+	put.call(Rect2(284, 640, 208, 92), Color(0.20, 0.42, 0.72), 40)
+	word.call("DIEGO", Rect2(284, 640, 208, 92), 44, Color(0.97, 0.98, 1.0), 1)
+	word.call("Delivered", Rect2(292, 734, 200, 44), 26, Color(0.55, 0.60, 0.68), 2)
+	put.call(Rect2(28, 1000, 472, 74), Color(0.10, 0.12, 0.155), 37)
+	word.call("Message", Rect2(60, 1000, 300, 74), 30, Color(0.42, 0.46, 0.54), 0)
+	return v
+
+
+## the words on the Chief's phone: what Carla Reyes sent, and how far his answer is (0 none, 1 typed, 2 sent)
+static func _carla(answer: int) -> SubViewport:
+	var v := SubViewport.new()
+	v.size = Vector2i(528, 1104)
+	v.disable_3d = true
+	v.render_target_update_mode = SubViewport.UPDATE_ONCE
+	var put := func(at: Rect2, tone: Color, round_: int) -> void:
+		var p := Panel.new()
+		var b := StyleBoxFlat.new()
+		b.bg_color = tone
+		b.set_corner_radius_all(round_)
+		p.add_theme_stylebox_override("panel", b)
+		p.position = at.position
+		p.size = at.size
+		v.add_child(p)
+	var word := func(t: String, at: Rect2, size: int, tone: Color, side: int) -> void:
+		var l := Label.new()
+		l.autowrap_mode = TextServer.AUTOWRAP_WORD
+		l.clip_text = true
+		l.text = t
+		l.horizontal_alignment = side as HorizontalAlignment
+		l.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+		l.add_theme_constant_override("line_spacing", 1)
+		l.add_theme_font_size_override("font_size", size)
+		l.add_theme_color_override("font_color", tone)
+		var f := SystemFont.new()
+		f.font_names = PackedStringArray(["Inter", "Noto Sans", "DejaVu Sans", "sans-serif"])
+		l.add_theme_font_override("font", f)
+		v.add_child(l)
+		l.position = at.position
+		l.size = at.size
+	var dark := Color(0.10, 0.11, 0.13)
+	put.call(Rect2(0, 0, 528, 1104), Color(0.90, 0.91, 0.93), 0)
+	put.call(Rect2(0, 0, 528, 112), Color(0.80, 0.82, 0.85), 0)
+	word.call("Unknown number", Rect2(30, 34, 468, 64), 34, dark, 1)
+	var y := 128.0
+	for m: Array in [["Chief — this is Carla Reyes at the Statesman. I know it's early. I've been working on something I think you need to know about before it goes to print.", 236.0], ["It involves NexCorp and a series of property acquisitions in your town going back to January. I have documentation. I'd like to talk to you before we publish. This is a courtesy call, not a request for comment.", 336.0], ["Please call me back.", 70.0]]:
+		if answer > 0 and (m[0] as String).begins_with("Chief"):      # by the time he answers, her first words have gone up out of sight
+			continue
+		put.call(Rect2(22, y, 440, m[1]), Color(0.99, 0.99, 1.0), 26)
+		word.call(m[0], Rect2(42, y + 6, 404, float(m[1]) - 12), 26, dark, 0)
+		y += float(m[1]) + 14.0
+	if answer == 2:
+		put.call(Rect2(0, 0, 528, 112), Color(0.80, 0.82, 0.85), 0)
+		word.call("Unknown number", Rect2(30, 34, 468, 64), 34, dark, 1)
+		put.call(Rect2(96, y + 6, 410, 104), Color(0.60, 0.76, 0.98), 26)
+		word.call("Understood. Give me the week.", Rect2(116, y + 12, 372, 92), 30, dark, 0)
+	var low := y + 40.0 if answer == 1 else 984.0          # with the keys up, what he types stands right over them
+	put.call(Rect2(0, low, 528, 1104.0 - low), Color(0.80, 0.82, 0.85), 0)
+	put.call(Rect2(22, low + 18.0, 484, 82), Color(0.99, 0.99, 1.0), 38)
+	word.call("Understood. Give me the week." if answer == 1 else "Message", Rect2(44, low + 18.0, 440, 82), 28, dark if answer == 1 else Color(0.55, 0.57, 0.61), 0)
+	if answer == 1:
+		for r: int in 4:
+			for c: int in [10, 9, 9, 3][r]:
+				var wide: float = [46.0, 46.0, 46.0, 160.0][r]
+				put.call(Rect2(14.0 + (0.0 if r % 3 == 0 else 24.0) + c * (wide + 5.0), low + 122.0 + r * 74.0, wide, 62), Color(0.97, 0.97, 0.98), 9)
+	return v
 
 
 static func make(id: String) -> Node3D:
@@ -99,6 +203,105 @@ static func make(id: String) -> Node3D:
 			glow.omni_range = 0.8
 			glow.position.z = 0.14
 			n.add_child(glow)
+		"sams_phone", "sams_phone_dark":      # whole, a plain case; two texts on it that nobody has read, or asleep
+			for part: Array in [[Vector3(0.066, 0.146, 0.0095), Vector3.ZERO], [Vector3(0.072, 0.134, 0.0095), Vector3.ZERO]]:
+				_box(n, part[0], part[1], Color(0.10, 0.13, 0.17))
+			for cx in [-1.0, 1.0]:
+				for cy in [-1.0, 1.0]:
+					_round(n, 0.006, 0.006, 0.0095, Vector3(cx * 0.030, cy * 0.067, 0), Color(0.10, 0.13, 0.17), Vector3(PI / 2, 0, 0))
+			_box(n, Vector3(0.026, 0.028, 0.003), Vector3(-0.017, 0.054, -0.0058), Color(0.06, 0.07, 0.09))
+			for c_: Vector2 in [Vector2(-0.023, 0.060), Vector2(-0.011, 0.048)]:
+				_round(n, 0.0048, 0.0048, 0.003, Vector3(c_.x, c_.y, -0.0078), Color(0.02, 0.03, 0.05), Vector3(PI / 2, 0, 0))
+			var lit := id == "sams_phone"
+			var pane_ := MeshInstance3D.new()
+			var pq := QuadMesh.new()
+			pq.size = Vector2(0.066, 0.138)
+			pane_.mesh = pq
+			pane_.position.z = 0.0050
+			var pm := StandardMaterial3D.new()
+			pm.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+			pm.render_priority = 4
+			if lit:
+				var page := _texts()
+				n.add_child(page)
+				pm.albedo_texture = page.get_texture()
+				var shine := OmniLight3D.new()
+				shine.light_color = Color(0.84, 0.90, 1.0)
+				shine.light_energy = 0.20
+				shine.omni_range = 0.9
+				shine.position.z = 0.12
+				n.add_child(shine)
+			else:
+				pm.albedo_color = Color(0.012, 0.014, 0.02)
+			pane_.material_override = pm
+			n.add_child(pane_)
+		"chief_phone", "chief_phone_typed", "chief_phone_sent":      # Chief Miller's: silver edge, light screen, the reporter's words on it
+			_box(n, Vector3(0.076, 0.158, 0.0088), Vector3.ZERO, Color(0.52, 0.51, 0.50))
+			_box(n, Vector3(0.072, 0.154, 0.0094), Vector3.ZERO, Color(0.10, 0.10, 0.11))
+			_box(n, Vector3(0.026, 0.030, 0.0024), Vector3(-0.020, 0.055, -0.0054), Color(0.05, 0.05, 0.055))
+			for cy in [0.062, 0.048]:
+				_round(n, 0.0048, 0.0048, 0.003, Vector3(-0.022, cy, -0.0070), Color(0.03, 0.04, 0.07), Vector3(PI / 2, 0, 0))
+			var words := _carla(0 if id == "chief_phone" else (1 if id == "chief_phone_typed" else 2))
+			n.add_child(words)
+			var pane := MeshInstance3D.new()
+			var pq := QuadMesh.new()
+			pq.size = Vector2(0.070, 0.1464)
+			pane.mesh = pq
+			pane.position.z = 0.0049
+			var pm := StandardMaterial3D.new()
+			pm.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+			pm.albedo_texture = words.get_texture()
+			pm.albedo_color = Color(0.92, 0.93, 0.95)
+			pm.texture_filter = BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
+			pane.material_override = pm
+			n.add_child(pane)
+			var on_face := OmniLight3D.new()
+			on_face.light_color = Color(0.88, 0.92, 1.0)
+			on_face.light_energy = 0.15
+			on_face.omni_range = 0.8
+			on_face.position.z = 0.12
+			n.add_child(on_face)
+		"chief_mug", "chief_mug_full":    # his blue stoneware mug, as it is painted by the coffee maker
+			var blue := Color(0.20, 0.27, 0.37)
+			_round(n, 0.040, 0.043, 0.100, Vector3(0, 0.050, 0), blue)
+			_round(n, 0.0385, 0.0385, 0.002, Vector3(0, 0.1005, 0), Color(0.12, 0.16, 0.22) if id == "chief_mug" else Color(0.07, 0.035, 0.02))
+			_ring(n, 0.017, 0.027, Vector3(0.050, 0.052, 0), blue)
+			if id == "chief_mug_full":
+				_steam(n, Vector3(0, 0.165, 0), Vector2(0.085, 0.13), 0.45)
+		"coffee_stream":                  # what runs from the pot into the mug
+			_round(n, 0.0030, 0.0046, 0.146, Vector3(0, 0.073, 0), Color(0.10, 0.05, 0.028))
+		"coffee_pot":                     # the glass pot out of the machine: black band, black handle, half full
+			_round(n, 0.062, 0.070, 0.070, Vector3(0, 0.036, 0), Color(0.055, 0.028, 0.018))
+			_round(n, 0.066, 0.050, 0.055, Vector3(0, 0.098, 0), Color(0.30, 0.27, 0.24))
+			_round(n, 0.053, 0.053, 0.018, Vector3(0, 0.134, 0), Color(0.04, 0.04, 0.045))
+			_round(n, 0.071, 0.071, 0.008, Vector3(0, 0.016, 0), Color(0.42, 0.40, 0.38))
+			_box(n, Vector3(0.050, 0.016, 0.022), Vector3(0.075, 0.132, 0), Color(0.04, 0.04, 0.045))
+			_box(n, Vector3(0.018, 0.105, 0.024), Vector3(0.102, 0.084, 0), Color(0.04, 0.04, 0.045))
+			_box(n, Vector3(0.034, 0.014, 0.022), Vector3(0.086, 0.034, 0), Color(0.04, 0.04, 0.045))
+		"work_phone":                     # Ackerly's: black, flat, somebody's messages on it, too small to read
+			_box(n, Vector3(0.066, 0.150, 0.0085), Vector3.ZERO, Color(0.035, 0.036, 0.04))
+			_box(n, Vector3(0.074, 0.142, 0.0085), Vector3.ZERO, Color(0.035, 0.036, 0.04))
+			for cx in [-1.0, 1.0]:
+				for cy in [-1.0, 1.0]:
+					_round(n, 0.004, 0.004, 0.0085, Vector3(cx * 0.033, cy * 0.071, 0), Color(0.035, 0.036, 0.04), Vector3(PI / 2, 0, 0))
+			_box(n, Vector3(0.026, 0.026, 0.0024), Vector3(-0.020, 0.054, -0.0052), Color(0.02, 0.02, 0.024))
+			for c_: Vector2 in [Vector2(-0.026, 0.060), Vector2(-0.014, 0.048)]:
+				_round(n, 0.0046, 0.0046, 0.003, Vector3(c_.x, c_.y, -0.0068), Color(0.03, 0.04, 0.07), Vector3(PI / 2, 0, 0))
+			_glow(n, Vector3(0.069, 0.144, 0.0004), Vector3(0, 0, 0.0044), Color(0.62, 0.68, 0.76))
+			for m_: Array in [[-0.012, 0.050, 0.040, 0.012, 0], [-0.010, 0.030, 0.044, 0.020, 0], [0.010, 0.006, 0.042, 0.018, 1], [-0.014, -0.014, 0.036, 0.012, 0]]:
+				_glow(n, Vector3(m_[2], m_[3], 0.0003), Vector3(m_[0], m_[1], 0.0047), Color(0.20, 0.42, 0.78) if m_[4] == 1 else Color(0.80, 0.83, 0.87))
+				for i in int(m_[3] / 0.006):
+					_glow(n, Vector3(m_[2] * (0.80 if i % 2 == 0 else 0.55), 0.0014, 0.0002), Vector3(m_[0] - m_[2] * (0.02 if i % 2 == 0 else 0.14), m_[1] + m_[3] * 0.5 - 0.0042 - 0.0056 * i, 0.0049), Color(0.86, 0.91, 1.0) if m_[4] == 1 else Color(0.30, 0.32, 0.36))
+			_glow(n, Vector3(0.069, 0.040, 0.0003), Vector3(0, -0.052, 0.0047), Color(0.44, 0.48, 0.55))
+			for r_ in 4:
+				for k_ in 9:
+					_glow(n, Vector3(0.0058, 0.0072, 0.0002), Vector3(-0.0296 + 0.0074 * k_, -0.0385 - 0.0090 * r_, 0.0049), Color(0.74, 0.77, 0.82))
+			var face := OmniLight3D.new()
+			face.light_color = Color(0.80, 0.88, 1.0)
+			face.light_energy = 0.34
+			face.omni_range = 0.85
+			face.position.z = 0.12
+			n.add_child(face)
 		"bbs":                            # the back of the old machine on the bench: vents, sockets, a row of lamps that have never stopped blinking
 			_box(n, Vector3(0.44, 0.34, 0.004), Vector3.ZERO, Color(0.35, 0.315, 0.235))
 			_box(n, Vector3(0.425, 0.325, 0.004), Vector3(0, 0, 0.002), Color(0.41, 0.37, 0.275))
@@ -392,12 +595,117 @@ static func make(id: String) -> Node3D:
 			l.light_energy = 0.9
 			l.omni_range = 1.1
 			n.add_child(l)
+		"sams_picture":                   # the print from the Walgreens on Fifth, in the corner of Diego's mirror
+			_picture(n, "res://assets/art/hero/sam_photo_diego_brown.png", Vector2(0.087, 0.140), 0.0035, Color(0.60, 0.50, 0.41), 0.93)
+		"diegos_calendar":                # Diego's calendar: crossed off up to the day he stopped
+			_picture(n, "res://assets/art/hero/calendar_diego.png", Vector2(0.405, 0.720), 0.0, Color(0.56, 0.45, 0.36), 1.0)
+		"diegos_glass":                   # a real glass, a finger of water in it, Andy's painted one half seen over it
+			_painted_glass(n, "res://assets/art/hero/glass_diego.png", 0.0270, 0.0345, 0.108, 0.030)
+		"paper":                          # a sheet of photographic paper, nothing on it yet
+			_sheet(n, Vector2(0.254, 0.203), null, Color(0.47, 0.19, 0.155))
+		"first_print":                    # what came up on it: Andy's picture of the print in the tray, taken out of the picture and laid flat
+			_sheet(n, Vector2(0.254, 0.203), "res://assets/cg/panel_vol6_first_print.jpg", Color(1.35, 1.30, 1.25), [Vector2(268, 83), Vector2(800, 212), Vector2(718, 625), Vector2(97, 437)], Vector2(922, 691.5))
+		"clothespin":
+			for side: float in [-1.0, 1.0]:
+				_box(n, Vector3(0.0085, 0.058, 0.0052), Vector3(0, 0, 0.0036 * side), Color(0.62, 0.42, 0.24), Vector3(0.05 * side, 0, 0))
+			_round(n, 0.0036, 0.0036, 0.0105, Vector3(0, 0.004, 0), Color(0.45, 0.43, 0.42), Vector3(0, 0, PI * 0.5))
 		"pen":
-			_round(n, 0.004, 0.003, 0.135, Vector3.ZERO, Color(0.07, 0.07, 0.10))
+			_round(n, 0.0037, 0.004, 0.121, Vector3(0, 0.007, 0), Color(0.07, 0.07, 0.10))
+			_round(n, 0.0006, 0.0036, 0.014, Vector3(0, -0.0605, 0), Color(0.30, 0.29, 0.30))      # its point
 		"bills":
 			_box(n, Vector3(0.155, 0.002, 0.066), Vector3.ZERO, Color(0.36, 0.42, 0.30), Vector3(0, 0.3, 0))
 			_box(n, Vector3(0.155, 0.002, 0.066), Vector3(0.02, 0.002, 0.012), Color(0.40, 0.46, 0.33), Vector3(0, 0.05, 0))
 	return n
+
+
+const GLASS := """
+shader_type spatial;
+render_mode unshaded, cull_disabled, depth_draw_never, shadows_disabled, fog_disabled;
+uniform sampler2D behind : hint_screen_texture, repeat_disable, filter_linear_mipmap;
+uniform sampler2D paint : source_color, filter_linear_mipmap, repeat_disable;
+uniform float tall;
+uniform float water;
+uniform float much = 0.62;                     // of the painted glass, over what is seen through it
+varying float up;
+void vertex() { up = VERTEX.y; }
+void fragment() {
+	vec3 n = normalize(NORMAL);
+	if (!FRONT_FACING) n = -n;
+	float edge = pow(1.0 - abs(n.z), 2.2);
+	float wet = smoothstep(water + 0.0006, water - 0.0006, up);
+	float size = 0.5 * PROJECTION_MATRIX[1][1] * 0.034 / max(-VERTEX.z, 0.05);        // its half width on the screen
+	vec2 by = vec2(n.x * VIEWPORT_SIZE.y / VIEWPORT_SIZE.x, -n.y) * size;
+	vec2 look = SCREEN_UV - by * mix(0.16 + 0.5 * edge, 1.35, wet);                     // water in a round glass turns what is behind it about
+	vec3 r = textureLod(behind, clamp(look, 0.001, 0.999), 0.0).rgb;
+	r *= mix(vec3(0.97, 0.98, 0.96), vec3(0.62, 0.60, 0.55), edge * 0.8);
+	vec3 art = texture(paint, vec2(n.x * 0.49 + 0.5, 1.0 - clamp(up / tall, 0.0, 1.0))).rgb;
+	float line = exp(-pow((up - water) / 0.0011, 2.0)) * 0.35;
+	r = mix(r, art, much * (0.75 + 0.25 * edge));
+	r += vec3(1.0, 0.86, 0.66) * (line + 0.16 * edge * smoothstep(0.1, 0.8, n.x) + 0.22 * exp(-pow((n.x + 0.62) / 0.07, 2.0)) * (0.5 + 0.5 * wet));
+	ALBEDO = r;
+	ALPHA = 1.0;
+}
+"""
+
+
+## a tumbler that is seen through: "low" and "high" its half widths, how tall, how high the water stands
+static func _painted_glass(n: Node3D, art: String, low: float, high: float, tall: float, water: float) -> void:
+	var st := SurfaceTool.new()
+	st.begin(Mesh.PRIMITIVE_TRIANGLES)
+	var ring := 40
+	var rise := 14
+	for k in rise:
+		for i in ring:
+			for c: Vector2i in [Vector2i(0, 0), Vector2i(0, 1), Vector2i(1, 1), Vector2i(0, 0), Vector2i(1, 1), Vector2i(1, 0)]:
+				var a := TAU * float(i + c.x) / ring
+				var h := tall * float(k + c.y) / rise
+				var wide := lerpf(low, high, h / tall)
+				st.set_normal(Vector3(cos(a), -(high - low) / tall, sin(a)).normalized())
+				st.add_vertex(Vector3(cos(a) * wide, h, sin(a) * wide))
+	var look := ShaderMaterial.new()
+	look.shader = Shader.new()
+	look.shader.code = GLASS
+	look.set_shader_parameter("tall", tall)
+	look.set_shader_parameter("water", water)
+	if ResourceLoader.exists(art):
+		look.set_shader_parameter("paint", load(art))
+	else:
+		look.set_shader_parameter("much", 0.0)
+	look.render_priority = 3
+	var m := MeshInstance3D.new()
+	m.mesh = st.commit()
+	m.material_override = look
+	n.add_child(m)
+	var rim := TorusMesh.new()                         # the lip and the thick foot catch the light
+	rim.inner_radius = high - 0.0011
+	rim.outer_radius = high + 0.0004
+	rim.rings = 48
+	rim.ring_segments = 6
+	var lit := StandardMaterial3D.new()
+	lit.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	lit.albedo_color = Color(0.93, 0.82, 0.68, 0.55)
+	lit.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+	lit.render_priority = 4
+	for y: float in [tall, water]:
+		var t := MeshInstance3D.new()
+		t.mesh = rim
+		t.material_override = lit
+		t.position.y = y
+		var s := 1.0 if y == tall else lerpf(low, high, y / tall) / high * 0.97
+		t.scale = Vector3(s, 0.6, s)
+		n.add_child(t)
+
+## one of Andy's own pictures as a flat thing in the room, in the room's light ("tint"); nothing at all on a machine that doesn't have the picture. It faces +z; "edge" is its paper border, "of" how much of the picture's width shows
+static func _picture(n: Node3D, art: String, size: Vector2, edge: float, tint: Color, of: float) -> void:
+	if not ResourceLoader.exists(art): return
+	var face := QuadMesh.new(); face.size = size
+	var look := StandardMaterial3D.new()
+	look.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	look.albedo_texture = with_mips(art); look.albedo_color = tint
+	look.uv1_scale = Vector3(of, 1, 1); look.uv1_offset = Vector3((1 - of) / 2, 0, 0)
+	look.texture_filter = BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC
+	var m := MeshInstance3D.new(); m.mesh = face; m.material_override = look; n.add_child(m)
+	if edge > 0: _box(n, Vector3(size.x + edge * 2, size.y + edge * 2, 0.0006), Vector3(0, 0, -0.0006), tint * 0.72)
 
 
 static func _box(to: Node3D, size: Vector3, at: Vector3, color: Color, turned := Vector3.ZERO) -> void:
@@ -628,3 +936,127 @@ static func _bill(n: Node3D) -> void:
 		paper.albedo_texture = ImageTexture.create_from_image(pic)
 		paper.albedo_color = Color(0.92, 0.88, 0.80)
 		paper.texture_filter = BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC
+
+
+## a sheet of paper that isn't quite flat, its face to +z; with a picture, the four corners of it there (clockwise from the top left)
+static func _sheet(n: Node3D, size: Vector2, picture: Variant, tone: Color, corners: Array = [], whole := Vector2.ONE) -> void:
+	var st := SurfaceTool.new()
+	st.begin(Mesh.PRIMITIVE_TRIANGLES)
+	var h := _corner_map(corners, whole) if not corners.is_empty() else []
+	const NX := 14
+	const NY := 10
+	for i in NX * NY:
+		for c: Vector2 in [Vector2(0, 0), Vector2(1, 0), Vector2(1, 1), Vector2(0, 0), Vector2(1, 1), Vector2(0, 1)]:
+			var uv := (Vector2(i % NX, i / NX) + c) / Vector2(NX, NY)
+			var bend := 0.006 * sin(uv.x * PI) + 0.010 * pow(uv.y, 3.0) * (uv.x - 0.35)
+			var w := 1.0
+			var at := uv
+			if not h.is_empty():
+				w = h[6] * uv.x + h[7] * uv.y + 1.0
+				at = Vector2(h[0] * uv.x + h[1] * uv.y + h[2], h[3] * uv.x + h[4] * uv.y + h[5]) / w
+			st.set_uv(at)
+			st.set_smooth_group(0)
+			st.add_vertex(Vector3((uv.x - 0.5) * size.x, (0.5 - uv.y) * size.y, bend))
+	st.generate_normals()
+	_piece(n, st.commit(), Vector3.ZERO, tone, Vector3.ZERO)
+	var m := (n.get_child(n.get_child_count() - 1) as MeshInstance3D).material_override as StandardMaterial3D
+	m.cull_mode = BaseMaterial3D.CULL_DISABLED
+	m.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED          # both are the color of paper in the red light already
+	if picture != null and ResourceLoader.exists(String(picture)):
+		m.albedo_texture = load(String(picture))
+
+
+## a flat thing that stands in the room as it is painted: a table's top, a keyboard. {"size": [wide, high, deep], "paint": its top from over it, "tone", "soft": how far out of focus}
+const SLAB := """
+shader_type spatial;
+render_mode unshaded, shadows_disabled, fog_disabled;
+uniform sampler2D paint : source_color, filter_linear_mipmap_anisotropic, repeat_disable;
+uniform vec3 tone : source_color = vec3(1.0);
+uniform float soft = 0.0;
+uniform vec3 size;
+varying vec3 at;
+varying vec3 way;
+void vertex() { at = VERTEX / size + 0.5; way = NORMAL; }
+void fragment() {
+	vec3 c = soft > 0.0 ? textureLod(paint, at.xz, soft).rgb : texture(paint, at.xz).rgb;
+	ALBEDO = c * tone * (way.y > 0.5 ? 1.0 : 0.42);
+}
+"""
+
+
+const LIT := """
+shader_type spatial;
+render_mode unshaded, shadows_disabled, fog_disabled, cull_disabled;
+uniform vec3 tone = vec3(1.0);
+varying vec3 at;
+float knot(vec3 p) { return fract(sin(dot(p, vec3(12.9898, 78.233, 37.719))) * 43758.5453); }
+float blot(vec3 p) {
+	vec3 i = floor(p);
+	vec3 f = smoothstep(0.0, 1.0, fract(p));
+	return mix(mix(mix(knot(i), knot(i + vec3(1, 0, 0)), f.x), mix(knot(i + vec3(0, 1, 0)), knot(i + vec3(1, 1, 0)), f.x), f.y), mix(mix(knot(i + vec3(0, 0, 1)), knot(i + vec3(1, 0, 1)), f.x), mix(knot(i + vec3(0, 1, 1)), knot(i + vec3(1, 1, 1)), f.x), f.y), f.z);
+}
+void vertex() { at = VERTEX; }
+void fragment() {
+	float worn = blot(at * vec3(60.0, 90.0, 60.0)) * 0.6 + blot(at * vec3(170.0, 210.0, 170.0)) * 0.4;
+	ALBEDO = COLOR.rgb * (0.93 + 0.14 * worn) * tone;
+}
+"""
+
+
+static func slab(c: Dictionary) -> Node3D:
+	var n := Node3D.new()
+	if c.has("model"):                          # a thing made whole, its light already in its color (the front of a van)
+		if ResourceLoader.exists(String(c["model"])):
+			var whole := (load(String(c["model"])) as PackedScene).instantiate() as Node3D
+			var lit := ShaderMaterial.new()
+			lit.shader = Shader.new()
+			lit.shader.code = LIT
+			var tint: Array = c.get("tone", [1, 1, 1])
+			lit.set_shader_parameter("tone", Vector3(tint[0], tint[1], tint[2]))
+			for m_: Node in whole.find_children("*", "MeshInstance3D", true, false):
+				(m_ as MeshInstance3D).material_override = lit
+			n.add_child(whole)
+		return n
+	var mi := MeshInstance3D.new()
+	var box := BoxMesh.new()
+	box.size = Vector3(c["size"][0], c["size"][1], c["size"][2])
+	mi.mesh = box
+	var m := ShaderMaterial.new()
+	m.shader = Shader.new()
+	m.shader.code = SLAB
+	m.set_shader_parameter("size", box.size)
+	m.set_shader_parameter("soft", float(c.get("soft", 0.0)))
+	var t: Array = c.get("tone", [1, 1, 1])
+	m.set_shader_parameter("tone", Color(t[0], t[1], t[2]))
+	if ResourceLoader.exists(String(c["paint"])):
+		m.set_shader_parameter("paint", with_mips(String(c["paint"])))
+	else:
+		n.visible = false
+	mi.material_override = m
+	n.add_child(mi)
+	return n
+
+
+## a picture with its smaller copies, whatever way this machine's Godot read it in: a soft or a far one shimmers without them
+static func with_mips(path: String) -> Texture2D:
+	var t := load(path) as Texture2D
+	var pic := t.get_image() if t != null else null
+	if pic == null or pic.has_mipmaps(): return t
+	if pic.is_compressed(): pic.decompress()
+	pic.generate_mipmaps()
+	return ImageTexture.create_from_image(pic)
+
+
+## the plane that takes the unit square to four points of a picture
+static func _corner_map(p: Array, whole: Vector2) -> Array:
+	var a: Vector2 = p[0] / whole
+	var b: Vector2 = p[1] / whole
+	var c: Vector2 = p[2] / whole
+	var d: Vector2 = p[3] / whole
+	var s := a - b + c - d
+	var u := b - c
+	var v := d - c
+	var k := u.x * v.y - v.x * u.y
+	var g := (s.x * v.y - v.x * s.y) / k
+	var h := (u.x * s.y - s.x * u.y) / k
+	return [b.x - a.x + g * b.x, d.x - a.x + h * d.x, a.x, b.y - a.y + g * b.y, d.y - a.y + h * d.y, a.y, g, h]

@@ -18,6 +18,7 @@ signal done
 signal line(node: int, voice: String)
 
 const PaintedSet := preload("res://scripts/vn/PaintedSet.gd")
+const ReliefSet := preload("res://scripts/vn/ReliefSet.gd")      # a shot that stands in one painting: "relief": "r18"
 const PlaceLife := preload("res://scripts/vn/PlaceLife.gd")
 const PlacePeople := preload("res://scripts/vn/PlacePeople.gd")
 
@@ -57,13 +58,15 @@ func raise(path: String) -> bool:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
 	for s: Dictionary in plan["shots"]:
-		if not PaintedSet.there(plan["place"], s["set"]):
+		if s.has("relief") and not ReliefSet.there(s.get("place", plan["place"]), s["relief"]):
+			return false
+		if not s.has("relief") and not PaintedSet.there(plan["place"], s["set"]):
 			return false
 	for s: Dictionary in plan["shots"]:
 		var what: String = s["set"]
 		if not _coming.has(what):              # unpacked behind the picture, one shot ahead of the reader
 			var box := {}
-			_coming[what] = {"box": box, "job": WorkerThreadPool.add_task(func() -> void: box["h"] = PaintedSet.unpack(plan["place"], what))}
+			_coming[what] = {"box": box, "relief": s.get("relief", ""), "place": s.get("place", plan["place"]), "job": WorkerThreadPool.add_task(func() -> void: box["h"] = ReliefSet.unpack(s.get("place", plan["place"]), s["relief"]) if s.has("relief") else PaintedSet.unpack(plan["place"], what))}
 		_ends.append((0.0 if _ends.is_empty() else _ends[-1]) + float(s["t"]))
 	if plan.has("life"):
 		var said: Variant = JSON.parse_string(FileAccess.get_file_as_string("res://resources/stages/%s.json" % plan["life"]))
@@ -118,17 +121,25 @@ func _for_shot(what: String, key: String) -> Dictionary:
 
 
 ## the set of a shot, with what moves in it; waits for it where it isn't unpacked yet
-func _set_of(what: String) -> PaintedSet:
+func _set_of(what: String) -> Node3D:
 	if _sets.has(what):
 		return _sets[what]
 	var c: Dictionary = _coming[what]
 	if int(c["job"]) >= 0:
 		WorkerThreadPool.wait_for_task_completion(c["job"])
 		c["job"] = -1
-	var one := PaintedSet.new()
-	one.load_place(plan["place"], what, c["box"].get("h", {}))
+	var one: Node3D = PaintedSet.new() if c["relief"] == "" else ReliefSet.new()
+	one.load_place(c["place"], what if c["relief"] == "" else c["relief"], c["box"].get("h", {}))
 	(c["box"] as Dictionary).clear()
 	_sets[what] = one
+	var stir_ := _for_shot(what, "sway")       # cloth in the wind: "sway": {"by": pixels}
+	if stir_.has("by") and one is ReliefSet:
+		for m: ShaderMaterial in one.mats:
+			m.set_shader_parameter("sway", float(stir_["by"]))
+	var sun_up := _for_shot(what, "morning")   # a street painted before sunrise, after it: "morning": {"by": 0 to 1}
+	if sun_up.has("by") and one is ReliefSet:
+		for m: ShaderMaterial in one.mats:
+			m.set_shader_parameter("morning", float(sun_up["by"]))
 	var air := _for_shot(what, "air")
 	one.air = air
 	if plan.has("life"):
@@ -174,10 +185,15 @@ func _heard(src: String, once: bool) -> AudioStream:
 	elif FileAccess.file_exists(src):
 		if src.ends_with(".ogg"):
 			a = AudioStreamOggVorbis.load_from_file(src)
+		elif src.ends_with(".mp3"):
+			a = AudioStreamMP3.new()
+			(a as AudioStreamMP3).data = FileAccess.get_file_as_bytes(src)
 		else:                                  # .wav, or .sound.bin (tools/splat/city_sounds.py)
 			a = AudioStreamWAV.load_from_buffer(FileAccess.get_file_as_bytes(src))
 	if not once and a is AudioStreamOggVorbis:
 		(a as AudioStreamOggVorbis).loop = true
+	elif not once and a is AudioStreamMP3:
+		(a as AudioStreamMP3).loop = true
 	elif not once and a is AudioStreamWAV:
 		var w := a as AudioStreamWAV
 		w.loop_mode = AudioStreamWAV.LOOP_FORWARD
@@ -226,6 +242,10 @@ func over() -> void:
 			s.free()
 	_sets.clear()
 	PaintedSet.forget(String(plan.get("place", "")))
+	ReliefSet.forget(String(plan.get("place", "")))
+	for s: Dictionary in plan.get("shots", []):
+		if s.has("place"):                     # a shot of another place: "place"
+			ReliefSet.forget(String(s["place"]))
 
 
 ## the last of it: to black, and out of the black whatever stands behind it by then
@@ -404,7 +424,7 @@ func _show(i: int, k: int, much: float, then: float) -> void:
 	var s: Dictionary = plan["shots"][k]
 	e["shot"] = k
 	var view: SubViewport = e["view"]
-	var it: PaintedSet = _set_of(s["set"])
+	var it := _set_of(s["set"])
 	if it.get_parent() != view:
 		if _sets.has(e["holds"]) and (_sets[e["holds"]] as Node).get_parent() == view:
 			view.remove_child(_sets[e["holds"]])
@@ -428,6 +448,7 @@ func _show(i: int, k: int, much: float, then: float) -> void:
 	if s.has("near_soft") or it.air.has("near_soft"):
 		it.mat.set_shader_parameter("near_soft", float(s.get("near_soft", it.air.get("near_soft", 0.0))))
 	if _lives.has(s["set"]):
+		_lives[s["set"]].said = clock
 		_lives[s["set"]].tick(_life, cam)
 
 

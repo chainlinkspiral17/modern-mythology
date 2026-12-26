@@ -1,0 +1,291 @@
+{
+ "_note": "What moves on Meadowlark Circle at dawn besides the camera: the sprinklers, lot by lot. scripts/vn/PlaceLife.gd reads it; a head starts by the opening's own clock.",
+ "place": "v6_meadowlark_circle",
+ "sun": [
+  0.93,
+  0.06,
+  0.36
+ ],
+ "birds": [
+  {
+   "at": [
+    24,
+    17,
+    6
+   ],
+   "fly": [
+    -5.4,
+    0.25,
+    -2.6
+   ],
+   "first": 6,
+   "many": 11,
+   "wide": 6.5,
+   "size": 0.42,
+   "in": [
+    "west"
+   ]
+  },
+  {
+   "at": [
+    62,
+    19,
+    30
+   ],
+   "fly": [
+    -6.0,
+    0.3,
+    2.0
+   ],
+   "first": 24.0,
+   "many": 9,
+   "wide": 7,
+   "size": 0.45,
+   "seed": 5,
+   "in": [
+    "tower"
+   ]
+  },
+  {
+   "at": [
+    40,
+    20,
+    50
+   ],
+   "fly": [
+    -6.4,
+    0.1,
+    -1.0
+   ],
+   "first": 67.5,
+   "many": 12,
+   "wide": 8,
+   "size": 0.45,
+   "seed": 8,
+   "in": [
+    "fence"
+   ]
+  }
+ ],
+ "sprays": [
+  {
+   "in": [
+    "lawn"
+   ],
+   "at": [
+    -38.6,
+    0.17,
+    -5.438
+   ],
+   "arc": [
+    112,
+    170
+   ],
+   "start": 58.0,
+   "speed": 6.9,
+   "rise": 20,
+   "drops": 1100
+  },
+  {
+   "in": [
+    "lawn"
+   ],
+   "at": [
+    -32.431,
+    0.12,
+    -5.598
+   ],
+   "arc": [
+    6,
+    80
+   ],
+   "start": 58.8,
+   "speed": 6.9,
+   "rise": 20,
+   "drops": 1100
+  },
+  {
+   "in": [
+    "east"
+   ],
+   "at": [
+    -19.21,
+    0.16,
+    -5.666
+   ],
+   "arc": [
+    112,
+    170
+   ],
+   "start": 87.0,
+   "speed": 6.9,
+   "rise": 20,
+   "drops": 1100
+  },
+  {
+   "in": [
+    "east"
+   ],
+   "at": [
+    -13.306,
+    0.14,
+    -5.694
+   ],
+   "arc": [
+    6,
+    80
+   ],
+   "start": 87.4,
+   "speed": 6.9,
+   "rise": 20,
+   "drops": 1100
+  },
+  {
+   "in": [
+    "east"
+   ],
+   "at": [
+    -1.003,
+    0.12,
+    -5.687
+   ],
+   "arc": [
+    104,
+    170
+   ],
+   "start": 88.6,
+   "speed": 6.9,
+   "rise": 20,
+   "drops": 1100
+  },
+  {
+   "in": [
+    "east"
+   ],
+   "at": [
+    4.8,
+    0.14,
+    -5.7
+   ],
+   "arc": [
+    0,
+    180
+   ],
+   "start": 88.9,
+   "speed": 6.9,
+   "rise": 20,
+   "drops": 700
+  },
+  {
+   "in": [
+    "east"
+   ],
+   "at": [
+    8.0,
+    0.14,
+    -5.7
+   ],
+   "arc": [
+    0,
+    115
+   ],
+   "start": 90.9,
+   "speed": 6.9,
+   "rise": 20,
+   "drops": 700
+  },
+  {
+   "in": [
+    "east"
+   ],
+   "at": [
+    16.7,
+    0.14,
+    -5.7
+   ],
+   "arc": [
+    65,
+    180
+   ],
+   "start": 91.2,
+   "speed": 6.9,
+   "rise": 20,
+   "drops": 700
+  },
+  {
+   "in": [
+    "fence"
+   ],
+   "at": [
+    41.844,
+    0.1,
+    21.951
+   ],
+   "arc": [
+    -12,
+    16
+   ],
+   "start": 50.0,
+   "speed": 8.4,
+   "rise": 24,
+   "drops": 700
+  },
+  {
+   "in": [
+    "fence"
+   ],
+   "at": [
+    25.864,
+    0.1,
+    18.812
+   ],
+   "arc": [
+    168,
+    192
+   ],
+   "start": 50.0,
+   "speed": 6.3,
+   "rise": 34,
+   "drops": 600
+  },
+  {
+   "in": [
+    "miller",
+    "pane"
+   ],
+   "at": [
+    30.317,
+    0.1,
+    -12.949
+   ],
+   "arc": [
+    128,
+    186
+   ],
+   "start": 80.0,
+   "speed": 5.6,
+   "rise": 34,
+   "drops": 1100
+  },
+  {
+   "in": [
+    "head",
+    "walk"
+   ],
+   "at": [
+    25.798,
+    0.275,
+    -5.582
+   ],
+   "lands": [
+    24.828,
+    0.019,
+    -4.229
+   ],
+   "rise": 26.4,
+   "start": 80.0,
+   "drops": 1100,
+   "_": "the cracked one: along the painted arc"
+  }
+ ]
+}

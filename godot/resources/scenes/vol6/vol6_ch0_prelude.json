@@ -82,8 +82,11 @@
     },
     {
       "t": "narrate",
-      "text": "She woke in the dark out of a dream that is already leaving — water, and [wave amp=6 freq=2]a door that wouldn't close[/wave] — and the dream went, and the feeling it left behind did not: something is wrong.",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/015.mp3"
+      "text": "She woke in the dark out of a dream that is already leaving — water, and [wave amp=6 freq=2]a door that wouldn't close[/wave] — and the dream went, and the feeling it left behind did not.",
+      "voice": "assets/audio/voice/vol6_ch0_prelude/015.mp3",
+      "voice_part": {
+        "to": 10.8
+      }
     },
     {
       "t": "think",

@@ -32,9 +32,8 @@ func _ready() -> void:
 			var shots: Array = plan["beats"].get(str(i), [])
 			if shots.is_empty() and not nodes[i].has("text"):
 				continue
-			var say := String(nodes[i].get("voice", "")).trim_prefix("assets/audio/voice/").trim_suffix(".mp3")
-			var part: Dictionary = nodes[i].get("voice_part", {})
-			reels.append([str(i), shots, minf(String(nodes[i].get("text", "")).length() / 15.5 + 0.6, float(args.get("cap", 99.0))), say, part])
+			var say := String(nodes[i].get("voice", "")).trim_prefix("assets/audio/voice/").trim_suffix(".mp3").trim_suffix(".ogg")
+			reels.append([str(i), shots, minf(String(nodes[i].get("text", "")).length() / 15.5 + 0.6, float(args.get("cap", 99.0))), say, nodes[i].get("voice_part", {})])
 	else:
 		spec = JSON.parse_string(FileAccess.get_file_as_string("res://" + String(args["film"])))
 		for i in (spec["shots"] as Array).size():
@@ -83,14 +82,18 @@ func _ready() -> void:
 				st.call("say", r[3], r[4])
 			var t := 0.0
 			var said := "res://assets/audio/voice/" + String(r[3]) + ("" if String(r[3]).get_extension() == "ogg" else ".mp3")
-			if r[3] != "" and ResourceLoader.exists(said):      # as long as the voice, and a breath
-				var part: Dictionary = r[4]          # a line may have only a part of its take
-				var end := float(part.get("to", (load(said) as AudioStream).get_length()))
-				r[2] = maxf(end - float(part.get("from", 0.0)) + 0.7, float(args.get("least", 2.1)))      # a one-word line still gets its picture and its pause
-			if r[0] == (reels.back()[0] if only.is_empty() else only[only.size() - 1]):      # the last picture may stay a while
-				r[2] += float(args.get("tail", 0.0))
+			if not ResourceLoader.exists(said):
+				said = said.trim_suffix(".mp3") + ".ogg"
+			var part: Dictionary = r[4] if r.size() > 4 and r[4] is Dictionary else {}
+			if r[3] != "" and ResourceLoader.exists(said):      # as long as the voice, or as much of it as is the line's own, and a breath
+				r[2] = maxf(minf((load(said) as AudioStream).get_length(), float(part.get("to", 99.0))) - float(part.get("from", 0.0)) + 0.7, float(args.get("least", 2.1)))      # a one-word line still gets its picture and its pause
+			if String(r[0]) == (String(reels[-1][0]) if only.is_empty() else String(only[-1])):      # the last picture may stay a while
+				r[2] = float(r[2]) + float(args.get("tail", 0.0))
+			var last := float(part.get("to", 0.0)) - float(part.get("from", 0.0))
 			while t < float(r[2]):
 				await get_tree().process_frame
+				if last > 0.0 and t >= last and st.get("_voice").playing:
+					st.get("_voice").stop()
 				t += get_process_delta_time()
 	get_tree().quit(0)
 
