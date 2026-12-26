@@ -26,6 +26,9 @@ func _ready() -> void:
 	if args.has("scene"):
 		var id := String(args["scene"])
 		var plan: Dictionary = StageView.plan(id)
+		for act: Dictionary in StageView.acts(id):          # a scene in acts: the place that holds the first node asked for
+			if plan.is_empty() or int(act["from"]) <= int(only[0] if not only.is_empty() else "0"):
+				plan = StageView.act(act)
 		spec = plan["set"]
 		var nodes: Array = JSON.parse_string(FileAccess.get_file_as_string("res://resources/scenes/%s/%s.json" % [id.get_slice("_", 0), id]))["nodes"]
 		for i in nodes.size():
