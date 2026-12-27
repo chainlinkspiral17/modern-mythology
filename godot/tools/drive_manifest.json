@@ -1800,6 +1800,46 @@
    "md5": "f0037365f4aa7acc90d15aebc1431e82",
    "size": 17043
   },
+  "godot/assets/3d/characters/heroes/ben_kowalski_live.glb": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "2a4e8bf8f4dafc8eeaa33f0bd9bbb9a8",
+   "size": 10758544
+  },
+  "godot/assets/3d/characters/heroes/ben_kowalski_live_collar.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "45099b310a9b6382f849744b7035b963",
+   "size": 59441
+  },
+  "godot/assets/3d/characters/heroes/ben_kowalski_live_eyes.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "71859c53f8353f1c96700d0e7333d929",
+   "size": 39841
+  },
+  "godot/assets/3d/characters/heroes/ben_kowalski_live_hero.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "1651fc370e9ac1ec560ea97d35bbb07d",
+   "size": 1592560
+  },
+  "godot/assets/3d/characters/heroes/ben_kowalski_live_hero_mr.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "009346575d25a047038db414dcaa1d4d",
+   "size": 78385
+  },
+  "godot/assets/3d/characters/heroes/ben_kowalski_live_hero_normal.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "5dd159cea39bf882964da93462ea601f",
+   "size": 287884
+  },
+  "godot/assets/3d/characters/heroes/ben_kowalski_live_lid_L.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "7e6ec158a3cabee1f20be8972372dad0",
+   "size": 19169
+  },
+  "godot/assets/3d/characters/heroes/ben_kowalski_live_lid_R.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "1d774a18b1732f5640677350d0495050",
+   "size": 18676
+  },
   "godot/assets/3d/characters/heroes/bernard.glb": {
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "f1d376d8eec1e4eaaf42705c25166006",
@@ -2425,6 +2465,46 @@
    "md5": "a807b3b4f8ee96b2c9f8d7a8e70558de",
    "size": 17026
   },
+  "godot/assets/3d/characters/heroes/chief_miller_live.glb": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "96ee77b466f64034935a5e15ee5f8735",
+   "size": 18854868
+  },
+  "godot/assets/3d/characters/heroes/chief_miller_live_eyes.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "da0b84cc45523dec03a233c4ef1646b3",
+   "size": 41108
+  },
+  "godot/assets/3d/characters/heroes/chief_miller_live_hands.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "4db192fda2d9ced9546c2010b5746fcd",
+   "size": 116944
+  },
+  "godot/assets/3d/characters/heroes/chief_miller_live_hero.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "6d591ad1a2a54e63d8cd97c11023277d",
+   "size": 774174
+  },
+  "godot/assets/3d/characters/heroes/chief_miller_live_hero_mr.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "2db212a69ea3149cf00c1375fde985e7",
+   "size": 68461
+  },
+  "godot/assets/3d/characters/heroes/chief_miller_live_hero_normal.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "df5560640bfad3c6adb5c7a700d49b49",
+   "size": 277275
+  },
+  "godot/assets/3d/characters/heroes/chief_miller_live_lid_L.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "2caf2c9dcf6bd2c06728f52ec02f2602",
+   "size": 20116
+  },
+  "godot/assets/3d/characters/heroes/chief_miller_live_lid_R.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "2621af4f0492595921f104be4191a30b",
+   "size": 20660
+  },
   "godot/assets/3d/characters/heroes/chief_miller_offduty.glb": {
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "68c05eb76ca4495c5643676d3872a527",
@@ -2800,6 +2880,71 @@
    "md5": "9d0428fd69882571d4e667374e0dccb6",
    "size": 17066
   },
+  "godot/assets/3d/characters/heroes/dante_dambrosio_live.glb": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "8e99b7f4247cde17709a16c16b2e3f75",
+   "size": 13074036
+  },
+  "godot/assets/3d/characters/heroes/dante_dambrosio_live_eyes.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "95fefeac64ddcde4caf72b1ffe1903c4",
+   "size": 42783
+  },
+  "godot/assets/3d/characters/heroes/dante_dambrosio_live_hero.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "f6cc429603159a118061f7e0657b8707",
+   "size": 453917
+  },
+  "godot/assets/3d/characters/heroes/dante_dambrosio_live_hero_mr.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "c51dee650bbabc5832d6a38dad468536",
+   "size": 77436
+  },
+  "godot/assets/3d/characters/heroes/dante_dambrosio_live_hero_normal.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "5a1a3c7c14bb3b56b09fa3a531bab934",
+   "size": 150868
+  },
+  "godot/assets/3d/characters/heroes/dante_dambrosio_live_lashes.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "19057cb6a1ef4bb6183eeb9c90087667",
+   "size": 631
+  },
+  "godot/assets/3d/characters/heroes/dante_dambrosio_live_lid0.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "41731bd46373afb6435009afbd801d17",
+   "size": 1448
+  },
+  "godot/assets/3d/characters/heroes/dante_dambrosio_live_lid1.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "de0ed27a2fda876d0dbff309347964ea",
+   "size": 1457
+  },
+  "godot/assets/3d/characters/heroes/dante_dambrosio_live_mouth.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "b32aa080eeb50e26f0c9f288e2c3f8ea",
+   "size": 1133
+  },
+  "godot/assets/3d/characters/heroes/dante_dambrosio_live_rim.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "98854afd8d069972029aa1ffb9d4ef7d",
+   "size": 685
+  },
+  "godot/assets/3d/characters/heroes/dante_dambrosio_live_teeth0.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "c1dcb6b7db366675ca343930081234fc",
+   "size": 7759
+  },
+  "godot/assets/3d/characters/heroes/dante_dambrosio_live_teeth1.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "044e61a8bff4594f4bf18dc988af5d68",
+   "size": 9170
+  },
+  "godot/assets/3d/characters/heroes/dante_dambrosio_live_tongue.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "367875353d929730bf06091d46c14183",
+   "size": 929
+  },
   "godot/assets/3d/characters/heroes/david_jarvis.glb": {
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "af6d22495bfe31056c87d32276a302ab",
@@ -2949,6 +3094,71 @@
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "489c5d3f58c01e7d76b08d5dfb0ff9ef",
    "size": 180933
+  },
+  "godot/assets/3d/characters/heroes/dickens_dean_live.glb": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "bfa3674badaaeb8278b1e2bce02cc97f",
+   "size": 12299616
+  },
+  "godot/assets/3d/characters/heroes/dickens_dean_live_eyes.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "83ea080cee03b3e072e809b0e048cc54",
+   "size": 41514
+  },
+  "godot/assets/3d/characters/heroes/dickens_dean_live_hero.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "b130cbf24001cfa994d0f75d8e421ef9",
+   "size": 293343
+  },
+  "godot/assets/3d/characters/heroes/dickens_dean_live_hero_mr.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "2004cac245998dfc24816339e9b0982c",
+   "size": 44287
+  },
+  "godot/assets/3d/characters/heroes/dickens_dean_live_hero_normal.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "f7865e018e7381083dbce81e41469efa",
+   "size": 107922
+  },
+  "godot/assets/3d/characters/heroes/dickens_dean_live_lashes.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "19057cb6a1ef4bb6183eeb9c90087667",
+   "size": 631
+  },
+  "godot/assets/3d/characters/heroes/dickens_dean_live_lid0.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "938df93bd3ba258a68c6209999b61860",
+   "size": 1507
+  },
+  "godot/assets/3d/characters/heroes/dickens_dean_live_lid1.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "11f629f869824be7eb7a32a5c50867c9",
+   "size": 1535
+  },
+  "godot/assets/3d/characters/heroes/dickens_dean_live_mouth.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "f4de2736e4378a4091d0d73cc4174bf5",
+   "size": 1155
+  },
+  "godot/assets/3d/characters/heroes/dickens_dean_live_rim.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "98854afd8d069972029aa1ffb9d4ef7d",
+   "size": 685
+  },
+  "godot/assets/3d/characters/heroes/dickens_dean_live_teeth0.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "c1dcb6b7db366675ca343930081234fc",
+   "size": 7759
+  },
+  "godot/assets/3d/characters/heroes/dickens_dean_live_teeth1.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "044e61a8bff4594f4bf18dc988af5d68",
+   "size": 9170
+  },
+  "godot/assets/3d/characters/heroes/dickens_dean_live_tongue.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "367875353d929730bf06091d46c14183",
+   "size": 929
   },
   "godot/assets/3d/characters/heroes/diego_ramos.glb": {
    "at": "2026-12-22T17:50:48+00:00",
@@ -3219,6 +3429,71 @@
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "680d118b6f14b3db55e51e9ebed5af97",
    "size": 85986
+  },
+  "godot/assets/3d/characters/heroes/elicia_live.glb": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "11e2f6c741af314d4d855e2ec96155e5",
+   "size": 13502352
+  },
+  "godot/assets/3d/characters/heroes/elicia_live_eyes.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "a7311b6f7b61b28e0b067698afb3b3d4",
+   "size": 45321
+  },
+  "godot/assets/3d/characters/heroes/elicia_live_hero.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "289b549588b23144a9075a1dd8538c6d",
+   "size": 880256
+  },
+  "godot/assets/3d/characters/heroes/elicia_live_hero_mr.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "9884cca6f3a8a0821b40caf2f6fc93ec",
+   "size": 70944
+  },
+  "godot/assets/3d/characters/heroes/elicia_live_hero_normal.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "c27bd15b1b15a1fbdfdb808a54b5737c",
+   "size": 143928
+  },
+  "godot/assets/3d/characters/heroes/elicia_live_lashes.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "19057cb6a1ef4bb6183eeb9c90087667",
+   "size": 631
+  },
+  "godot/assets/3d/characters/heroes/elicia_live_lid0.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "61bd902f522690645bfdfe01338bde9c",
+   "size": 1495
+  },
+  "godot/assets/3d/characters/heroes/elicia_live_lid1.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "5ddd8aa9bbcdc3c069f051d5d3ad0bcb",
+   "size": 1455
+  },
+  "godot/assets/3d/characters/heroes/elicia_live_mouth.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "a3b3d5e519bd98b958f226be618e90bd",
+   "size": 1165
+  },
+  "godot/assets/3d/characters/heroes/elicia_live_rim.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "98854afd8d069972029aa1ffb9d4ef7d",
+   "size": 685
+  },
+  "godot/assets/3d/characters/heroes/elicia_live_teeth0.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "c1dcb6b7db366675ca343930081234fc",
+   "size": 7759
+  },
+  "godot/assets/3d/characters/heroes/elicia_live_teeth1.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "044e61a8bff4594f4bf18dc988af5d68",
+   "size": 9170
+  },
+  "godot/assets/3d/characters/heroes/elicia_live_tongue.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "367875353d929730bf06091d46c14183",
+   "size": 929
   },
   "godot/assets/3d/characters/heroes/elicia_temple.glb": {
    "at": "2026-12-22T17:50:48+00:00",
@@ -3875,6 +4150,41 @@
    "md5": "56fa1f575e463f9c77c0362a00a1a34f",
    "size": 17072
   },
+  "godot/assets/3d/characters/heroes/graciela_ramos_live.glb": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "de80e979d7b1752e3cfc870b242e5b50",
+   "size": 10628136
+  },
+  "godot/assets/3d/characters/heroes/graciela_ramos_live_eyes.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "1f3f3d1c46bffc5df06f8f410a5a4d03",
+   "size": 39271
+  },
+  "godot/assets/3d/characters/heroes/graciela_ramos_live_hero.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "d628c7a63ca32b3f26ae5c74fcb872e8",
+   "size": 532683
+  },
+  "godot/assets/3d/characters/heroes/graciela_ramos_live_hero_mr.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "df5414f5f6db8d27c545e8367b32a65a",
+   "size": 66913
+  },
+  "godot/assets/3d/characters/heroes/graciela_ramos_live_hero_normal.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "6ef574d5d13780a2a46133604ea0fa4e",
+   "size": 165539
+  },
+  "godot/assets/3d/characters/heroes/graciela_ramos_live_lid_L.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "1ddf5e6ab654dcba731a90d2eb5cb884",
+   "size": 19603
+  },
+  "godot/assets/3d/characters/heroes/graciela_ramos_live_lid_R.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "7ab0d60f31eba7bd3082e7ccdf3ffccf",
+   "size": 19982
+  },
   "godot/assets/3d/characters/heroes/greta.glb": {
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "4b24daf829e08219ed02612eaffe6548",
@@ -3919,6 +4229,66 @@
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "f2534659c739b4cacfe7199995d53d0a",
    "size": 17139
+  },
+  "godot/assets/3d/characters/heroes/guest_karras_live.glb": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "21495995e28756c3f7ff3b4103539d76",
+   "size": 17416176
+  },
+  "godot/assets/3d/characters/heroes/guest_karras_live_Image_0.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "acf97254ba9d57a37e44d8c09c38e1d1",
+   "size": 583138
+  },
+  "godot/assets/3d/characters/heroes/guest_karras_live_Image_1.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "63f0d00304955a47d12ebe645334a40a",
+   "size": 73315
+  },
+  "godot/assets/3d/characters/heroes/guest_karras_live_Image_2.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "6db3f44de91563cee0f9297bdbddf4e9",
+   "size": 217656
+  },
+  "godot/assets/3d/characters/heroes/guest_phone_live.glb": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "75f49cbfea245e962194ccc2545b9d1a",
+   "size": 13715880
+  },
+  "godot/assets/3d/characters/heroes/guest_phone_live_Image_0.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "e1b94285439beb1b197697ceda78ffb0",
+   "size": 1090758
+  },
+  "godot/assets/3d/characters/heroes/guest_phone_live_Image_1.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "9f13a3464965adeb61a68118e216e971",
+   "size": 66128
+  },
+  "godot/assets/3d/characters/heroes/guest_phone_live_Image_2.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "23fbb707d978d0454ab21cbee035686b",
+   "size": 198844
+  },
+  "godot/assets/3d/characters/heroes/guest_suit_live.glb": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "b67b37d71099e3cdf580bce53d81f34a",
+   "size": 15851316
+  },
+  "godot/assets/3d/characters/heroes/guest_suit_live_Image_0.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "94ce585d42daddfc5e96bfe3d277314e",
+   "size": 644036
+  },
+  "godot/assets/3d/characters/heroes/guest_suit_live_Image_1.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "7168feb882f4575fa78030c669e56095",
+   "size": 56127
+  },
+  "godot/assets/3d/characters/heroes/guest_suit_live_Image_2.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "387858254f8d5b720465b1dd58dbfb53",
+   "size": 215236
   },
   "godot/assets/3d/characters/heroes/guitar_gal.glb": {
    "at": "2026-12-22T17:50:48+00:00",
@@ -4574,6 +4944,41 @@
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "9d626f6e4dd76c4d87664b9fbb2f3cdc",
    "size": 81514
+  },
+  "godot/assets/3d/characters/heroes/jim_henderson_live.glb": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "403e1726bd40903e2834e7356095fb3c",
+   "size": 8970232
+  },
+  "godot/assets/3d/characters/heroes/jim_henderson_live_eyes.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "1f3f3d1c46bffc5df06f8f410a5a4d03",
+   "size": 39271
+  },
+  "godot/assets/3d/characters/heroes/jim_henderson_live_hero.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "c2732d87b059d5b8691cc631347be44a",
+   "size": 379108
+  },
+  "godot/assets/3d/characters/heroes/jim_henderson_live_hero_mr.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "cce89a0a5b9013a5c8538ad0d3fd3863",
+   "size": 68706
+  },
+  "godot/assets/3d/characters/heroes/jim_henderson_live_hero_normal.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "dbf7f48b619b8ad0c778c8b733839820",
+   "size": 138691
+  },
+  "godot/assets/3d/characters/heroes/jim_henderson_live_lid_L.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "d0d7faea51ebfef323fbfdf7f99cdb13",
+   "size": 19274
+  },
+  "godot/assets/3d/characters/heroes/jim_henderson_live_lid_R.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "82b9f617e07aacda19fb2e551cd21944",
+   "size": 17953
   },
   "godot/assets/3d/characters/heroes/jimmy_daigle.glb": {
    "at": "2026-12-22T17:50:48+00:00",
@@ -5565,6 +5970,41 @@
    "md5": "6062531a8922fe9e1288435869ad0e72",
    "size": 17036
   },
+  "godot/assets/3d/characters/heroes/maya_daigle_live.glb": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "8c9ca42bbe703535dacf5d9cf824f76f",
+   "size": 13784828
+  },
+  "godot/assets/3d/characters/heroes/maya_daigle_live_eyes.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "01eb4e3c11c6a81d03cc45d16ef7fbc1",
+   "size": 39165
+  },
+  "godot/assets/3d/characters/heroes/maya_daigle_live_hero.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "f464647d2bd2da647de2a71de717173b",
+   "size": 922300
+  },
+  "godot/assets/3d/characters/heroes/maya_daigle_live_hero_mr.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "b0cd3e4b17e1d8404bcb31cfbbe23636",
+   "size": 75751
+  },
+  "godot/assets/3d/characters/heroes/maya_daigle_live_hero_normal.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "50934cded46b2b73ab1bd3b4c3874a6d",
+   "size": 167998
+  },
+  "godot/assets/3d/characters/heroes/maya_daigle_live_lid_L.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "a4f5157d6e668fa30809f93303d2db69",
+   "size": 23516
+  },
+  "godot/assets/3d/characters/heroes/maya_daigle_live_lid_R.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "4d0ee1c2ef0b41d04b7c81a6839cedb0",
+   "size": 27828
+  },
   "godot/assets/3d/characters/heroes/melody.glb": {
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "2c43041b15552db251d59e13db0ad85d",
@@ -5849,6 +6289,71 @@
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "d92323b2e4d85f4645f0c3d1f06b8ecd",
    "size": 17087
+  },
+  "godot/assets/3d/characters/heroes/nicola_live.glb": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "ef966b394fe7e8ec8f47e0d99b1dcae1",
+   "size": 12861320
+  },
+  "godot/assets/3d/characters/heroes/nicola_live_eyes.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "70faa402be16abb5fe98cf6a3d383418",
+   "size": 43050
+  },
+  "godot/assets/3d/characters/heroes/nicola_live_hero.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "f345e2d2f9cec313226957058777ab47",
+   "size": 457304
+  },
+  "godot/assets/3d/characters/heroes/nicola_live_hero_mr.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "1b996abeae49ef75f70387301b99a306",
+   "size": 72411
+  },
+  "godot/assets/3d/characters/heroes/nicola_live_hero_normal.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "49386f8deac7d4e8c196493038cd1661",
+   "size": 175606
+  },
+  "godot/assets/3d/characters/heroes/nicola_live_lashes.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "19057cb6a1ef4bb6183eeb9c90087667",
+   "size": 631
+  },
+  "godot/assets/3d/characters/heroes/nicola_live_lid0.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "f70799a1e2979aaafedf9e7d95e96769",
+   "size": 1476
+  },
+  "godot/assets/3d/characters/heroes/nicola_live_lid1.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "4a76ef4100d1afd982ac6dfdba6e3058",
+   "size": 1486
+  },
+  "godot/assets/3d/characters/heroes/nicola_live_mouth.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "51118d7461cd6470a981cc02d027ca74",
+   "size": 1111
+  },
+  "godot/assets/3d/characters/heroes/nicola_live_rim.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "98854afd8d069972029aa1ffb9d4ef7d",
+   "size": 685
+  },
+  "godot/assets/3d/characters/heroes/nicola_live_teeth0.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "c1dcb6b7db366675ca343930081234fc",
+   "size": 7759
+  },
+  "godot/assets/3d/characters/heroes/nicola_live_teeth1.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "044e61a8bff4594f4bf18dc988af5d68",
+   "size": 9170
+  },
+  "godot/assets/3d/characters/heroes/nicola_live_tongue.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "367875353d929730bf06091d46c14183",
+   "size": 929
   },
   "godot/assets/3d/characters/heroes/niles.glb": {
    "at": "2026-12-22T17:50:48+00:00",
@@ -6545,6 +7050,61 @@
    "md5": "367875353d929730bf06091d46c14183",
    "size": 929
   },
+  "godot/assets/3d/characters/heroes/sam_miller_night_live.glb": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "e6199bd5a0ca0fe5457851607fe0bbe0",
+   "size": 14905284
+  },
+  "godot/assets/3d/characters/heroes/sam_miller_night_live_brow.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "1452e0a48592f37122e90bae0406ed93",
+   "size": 633
+  },
+  "godot/assets/3d/characters/heroes/sam_miller_night_live_eyes.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "913717ebaf70b17e7ffae36cf1dc1e6d",
+   "size": 43772
+  },
+  "godot/assets/3d/characters/heroes/sam_miller_night_live_face.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "6fbd3ee0fd275e74adf918264ce8f458",
+   "size": 332100
+  },
+  "godot/assets/3d/characters/heroes/sam_miller_night_live_hero.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "4aa82378813546fa769fd9be379dedd6",
+   "size": 1149479
+  },
+  "godot/assets/3d/characters/heroes/sam_miller_night_live_hero_mr.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "03b5c0a7b1c914475a98e113fb7b379e",
+   "size": 71313
+  },
+  "godot/assets/3d/characters/heroes/sam_miller_night_live_hero_normal.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "7289115e74cf93827776b5f09221c91d",
+   "size": 227508
+  },
+  "godot/assets/3d/characters/heroes/sam_miller_night_live_lashes.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "19057cb6a1ef4bb6183eeb9c90087667",
+   "size": 631
+  },
+  "godot/assets/3d/characters/heroes/sam_miller_night_live_teeth0.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "c1dcb6b7db366675ca343930081234fc",
+   "size": 7759
+  },
+  "godot/assets/3d/characters/heroes/sam_miller_night_live_teeth1.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "044e61a8bff4594f4bf18dc988af5d68",
+   "size": 9170
+  },
+  "godot/assets/3d/characters/heroes/sam_miller_night_live_tongue.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "367875353d929730bf06091d46c14183",
+   "size": 929
+  },
   "godot/assets/3d/characters/heroes/sammy.glb": {
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "133f8cfde144602b567523fa946a2d93",
@@ -6589,6 +7149,71 @@
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "0af14b74e4a22db26e2441eb017d070f",
    "size": 17044
+  },
+  "godot/assets/3d/characters/heroes/sammy_live.glb": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "584b4082534fb61d8878d42bf98f89d7",
+   "size": 19221452
+  },
+  "godot/assets/3d/characters/heroes/sammy_live_eyes.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "561d041d8f069f4b1423dbf7b68504ee",
+   "size": 43204
+  },
+  "godot/assets/3d/characters/heroes/sammy_live_hero.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "32e2f920d87f714abb12ce444b18580b",
+   "size": 632096
+  },
+  "godot/assets/3d/characters/heroes/sammy_live_hero_mr.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "51ba6c3de1035859203a1c764f4491b6",
+   "size": 79076
+  },
+  "godot/assets/3d/characters/heroes/sammy_live_hero_normal.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "a00a9bcbb147c14632de7b49fe12f107",
+   "size": 132772
+  },
+  "godot/assets/3d/characters/heroes/sammy_live_lashes.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "19057cb6a1ef4bb6183eeb9c90087667",
+   "size": 631
+  },
+  "godot/assets/3d/characters/heroes/sammy_live_lid0.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "5929945a5fd697d0c85175fc6af736b7",
+   "size": 1487
+  },
+  "godot/assets/3d/characters/heroes/sammy_live_lid1.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "ffa6fcdca84570d76492ae4312736154",
+   "size": 1455
+  },
+  "godot/assets/3d/characters/heroes/sammy_live_mouth.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "e1a251947998b7af78063540ec2153a1",
+   "size": 1169
+  },
+  "godot/assets/3d/characters/heroes/sammy_live_rim.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "98854afd8d069972029aa1ffb9d4ef7d",
+   "size": 685
+  },
+  "godot/assets/3d/characters/heroes/sammy_live_teeth0.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "c1dcb6b7db366675ca343930081234fc",
+   "size": 7759
+  },
+  "godot/assets/3d/characters/heroes/sammy_live_teeth1.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "044e61a8bff4594f4bf18dc988af5d68",
+   "size": 9170
+  },
+  "godot/assets/3d/characters/heroes/sammy_live_tongue.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "367875353d929730bf06091d46c14183",
+   "size": 929
   },
   "godot/assets/3d/characters/heroes/shannon.glb": {
    "at": "2026-12-22T17:50:48+00:00",
@@ -7259,6 +7884,41 @@
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "e26770ce760bb4fef9716ffae5071608",
    "size": 17043
+  },
+  "godot/assets/3d/characters/heroes/thomas_ackerly_live.glb": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "e0eaa9a974138d1e17946312cae23135",
+   "size": 9763780
+  },
+  "godot/assets/3d/characters/heroes/thomas_ackerly_live_eyes.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "3fa5f131794147b1161518421dc03435",
+   "size": 41299
+  },
+  "godot/assets/3d/characters/heroes/thomas_ackerly_live_hero.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "5f75b0e4d226013c23cd3b0af3a4e14c",
+   "size": 687606
+  },
+  "godot/assets/3d/characters/heroes/thomas_ackerly_live_hero_mr.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "68f3e7d30bb78f0b37dd651c630ef92b",
+   "size": 54202
+  },
+  "godot/assets/3d/characters/heroes/thomas_ackerly_live_hero_normal.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "a1c60cbf0ba35272ed8cccd194aa1721",
+   "size": 121823
+  },
+  "godot/assets/3d/characters/heroes/thomas_ackerly_live_lid_L.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "e850957c83a88dd21cf72a1d31ecae5e",
+   "size": 17768
+  },
+  "godot/assets/3d/characters/heroes/thomas_ackerly_live_lid_R.jpg": {
+   "at": "2026-12-27T00:39:50+00:00",
+   "md5": "3fb9068f13f8771ab44f0c7259e4b4fd",
+   "size": 17987
   },
   "godot/assets/3d/characters/heroes/thomas_henderson.glb": {
    "at": "2026-12-22T17:50:48+00:00",
@@ -8050,6 +8710,11 @@
    "md5": "cc1cea25aab8a8b600aad27b2bc9cdff",
    "size": 212355
   },
+  "godot/assets/3d/props/van_cab.glb": {
+   "at": "2026-12-27T00:39:54+00:00",
+   "md5": "acbee71b48b3cdc5eeb3fb84ea0b9b7f",
+   "size": 11415284
+  },
   "godot/assets/3d/props/workbench_props.glb": {
    "at": "2026-12-20T19:20:49+00:00",
    "md5": "2db30026141e740f25958aa633affdc2",
@@ -8129,6 +8794,11 @@
    "at": "2026-10-14T02:24:58+00:00",
    "md5": "d930563b65155abd1aeecd5973b71964",
    "size": 3066412
+  },
+  "godot/assets/art/hero/ben_pad.png": {
+   "at": "2026-12-27T00:40:00+00:00",
+   "md5": "6249a3f70617c9f09567a44cb7ccc3f0",
+   "size": 206387
   },
   "godot/assets/art/hero/bindery_display.png": {
    "at": "2026-10-14T02:24:58+00:00",
@@ -9635,6 +10305,11 @@
    "md5": "5e913ed9837636a5378cdb381e759f9a",
    "size": 2049424
   },
+  "godot/assets/art/hero/glass_diego.png": {
+   "at": "2026-12-27T00:40:00+00:00",
+   "md5": "7ce4d9fe3f47a36a1cad42366cd291ee",
+   "size": 162960
+  },
   "godot/assets/art/hero/graciela_bedroom_altar_photo.png": {
    "at": "2026-10-14T02:24:58+00:00",
    "md5": "655f0b5b6adc31037d4415a9daa15596",
@@ -10470,6 +11145,31 @@
    "md5": "1958b01b6db121b7129222c92b65b93b",
    "size": 3556742
   },
+  "godot/assets/art/hero/maya_page.png": {
+   "at": "2026-12-27T00:40:00+00:00",
+   "md5": "207303e7c156cd981afc599b306a4671",
+   "size": 178141
+  },
+  "godot/assets/art/hero/meadowlark_garage_door.png": {
+   "at": "2026-12-27T00:40:00+00:00",
+   "md5": "153b6c90e630090d60e22fd0bae53768",
+   "size": 186080
+  },
+  "godot/assets/art/hero/meadowlark_garage_inside.png": {
+   "at": "2026-12-27T00:40:00+00:00",
+   "md5": "d200124aa456e03949f360f5d5f0f4cd",
+   "size": 250702
+  },
+  "godot/assets/art/hero/miller_counter.png": {
+   "at": "2026-12-27T00:40:00+00:00",
+   "md5": "0a780f88919a0b15f3e21e5074c46b43",
+   "size": 315881
+  },
+  "godot/assets/art/hero/miller_floor.png": {
+   "at": "2026-12-27T00:40:00+00:00",
+   "md5": "6afc3dd37e524eab675b5403538a01ae",
+   "size": 407593
+  },
   "godot/assets/art/hero/miller_kitchen_diego_notebook.png": {
    "at": "2026-10-27T15:18:39+00:00",
    "md5": "ff0e9cfbd257c5c3012b5c757a6441d0",
@@ -11270,6 +11970,16 @@
    "md5": "6768e86066cd498623e47fa9353729d0",
    "size": 1679241
   },
+  "godot/assets/art/hero/pit_desk_top.png": {
+   "at": "2026-12-27T00:40:00+00:00",
+   "md5": "afd1f3f1d38379a19a4e98f531842c3e",
+   "size": 1472145
+  },
+  "godot/assets/art/hero/pit_keys.png": {
+   "at": "2026-12-27T00:40:00+00:00",
+   "md5": "e8d8d967dd68f78b4c6ca6a03657e926",
+   "size": 358793
+  },
   "godot/assets/art/hero/pit_stop_interior_menuboard_1.png": {
    "at": "2026-10-14T02:24:58+00:00",
    "md5": "d7c0c735a3b5b783e8abbe82a0fb0aff",
@@ -11694,6 +12404,11 @@
    "at": "2026-10-14T02:24:58+00:00",
    "md5": "a3be421ddea384811d0f3726216fe3d4",
    "size": 2365925
+  },
+  "godot/assets/art/hero/sam_photo_diego_brown.png": {
+   "at": "2026-12-27T00:40:00+00:00",
+   "md5": "59fc7e38ef82d4b76d7d949c70d84172",
+   "size": 2360886
   },
   "godot/assets/art/hero/sapo_falls_tepui_far.png": {
    "at": "2026-10-14T02:24:58+00:00",
