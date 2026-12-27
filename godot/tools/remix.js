@@ -441,6 +441,7 @@
     const o = { seed: ctx.seed, style, form: 'song', mode: srcPl.mode, key, bpm, density: +density.toFixed(2), motif: theme.motif || undefined,
       textures: recipe === 'intense' ? undefined : src.textures, fx: recipe === 'underscore' || recipe === 'dream' ? 'none' : undefined, graft };
     if (src.tune === 'inside' && recipe !== 'cover') o.tune = 'inside';       // a source with no lead on top keeps it that way; a cover sings the tune
+    if (src.build && ['restyle', 'variations', 'blend'].includes(recipe)) o.build = src.build;       // and one that builds goes on building
     const label = RECIPES[recipe].name + ' · ' + st.name + (op !== 'none' ? ' · theme ' + op : '') + (key !== srcPl.key ? ' · in ' + S.NOTE_NAMES[key] : '');
     return { o, style, op, key, srcKey: srcPl.key, srcPlan: srcPl, label, sections };
   }
@@ -458,7 +459,7 @@
       try { out.project = JSON.parse(await G.readText(ref.dir + 'project.json')); } catch (e) {}
       const mo = out.meta.mood || {}, g = out.project && out.project.gen && out.project.gen.o;
       out.opts = g && g.style ? Object.assign({}, g) : { seed: mo.seed, style: mo.style, form: mo.form, mode: mo.mode, bpm: mo.bpm, density: mo.density, key: mo.key,
-        motif: mo.motif, motifSpec: mo.motifSpec, shape: mo.shape, textures: mo.textures, fx: mo.fx, hit: mo.hit, voices: mo.voices, tune: mo.tune };
+        motif: mo.motif, motifSpec: mo.motifSpec, shape: mo.shape, textures: mo.textures, fx: mo.fx, hit: mo.hit, voices: mo.voices, tune: mo.tune, build: mo.build };
       // an edit in the DAW may have changed the tempo
       if (out.project && +out.project.bpm > 0) out.opts.bpm = +out.project.bpm;
       out.known = { bpm: +(out.project && out.project.bpm) || +mo.bpm, key: mo.key, mode: mo.mode, phase: 0 };

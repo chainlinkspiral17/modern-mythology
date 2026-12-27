@@ -220,10 +220,10 @@
   // electric guitars and strings, the mirror's worn piano. They download the first time. Made for a tune INSIDE the music.
   ENSEMBLES.band = { name: 'worn band', short: 'band', fits: ['post_rock', 'trip_hop', 'lofi', 'boom_bap', 'noir', 'minimal', 'motorik', 'folk'],
     roles: { drums: ['patch:virtuosity:programs_08_vintage_mic', 'patch:rusty:programs_02_basic'], bass: ['patch:growly:growlybass_clean'],
-      chords: ['patch:bgguitars:programs_04_green_twang', 'patch:bgguitars:programs_07_black_twang'], pad: ['patch:vsco:violaenssusvib_quiet', 'strings_silver'], texture: ['amb_vinyl', 'amb_tape_hiss'] } };
+      chords: ['patch:bgguitars:programs_04_green_twang', 'patch:bgguitars:programs_07_black_twang'], pad: ['patch:vsco:violaenssusvib_quiet', 'strings_silver'], arp: ['keys_tape_ep', 'pluck_nylon'], texture: ['amb_vinyl', 'amb_tape_hiss'] } };
   ENSEMBLES.haunted = { name: 'haunted room', short: 'haunted', fits: ['trip_hop', 'dark_drone', 'synth_horror', 'noir', 'ambient', 'piano', 'lofi'],
     roles: { drums: ['patch:virtuosity:programs_08_vintage_mic', 'kit:trip_hop'], bass: ['patch:growly:growlybass_clean', 'bass_sub'],
-      chords: ['patch:vsco:uprightpiano', 'patch:jrhodes:st'], pad: ['strings_noir', 'pad_tape_wobble', 'choir_crypt'], texture: ['amb_vinyl', 'drone_engine'] } };
+      chords: ['patch:vsco:uprightpiano', 'patch:jrhodes:st'], pad: ['strings_noir', 'pad_tape_wobble', 'choir_crypt'], arp: ['keys_tape_ep', 'keys_felt'], texture: ['amb_vinyl', 'drone_engine'] } };
   // dB on top of the role's starting level: these recordings are much quieter than the synths they stand in for (measured
   // stem against stem, 2026-12-27). Only where an ensemble or the score names them; an INSTRUMENTS pick plays as it did
   const PATCH_TRIM = { 'patch:virtuosity:programs_08_vintage_mic': 7, 'patch:rusty:programs_02_basic': 5, 'patch:bgguitars:programs_04_green_twang': 9,
@@ -377,6 +377,7 @@
       t.patterns = part.patterns; t.clips = part.clips;
       dev.mix.vol = ROLE_LEVEL[key] ?? 0.3;
     }
+    applyBuild(E, song);
     E.applyMix();
     if (emuDev) emuDev.clock = true;
     E.applyMaster(); E.emit('project');
@@ -427,6 +428,8 @@
     if (o.tape && TMg() && TMg().MACHINES[o.tape]) r.tape = o.tape;
     // TUNE: 'inside' (the melody is played by the chords, no lead on top) or 'lead'; absent → the score bible's
     if (o.tune === 'inside' || o.tune === 'lead') r.tune = o.tune;
+    // BUILD: 'auto' (one of the three by seed) · rise · walls · burn · 'flat' (every section full from its first bar); absent → the score's
+    if (o.build === 'auto' || o.build === 'flat' || S.BUILDS[o.build]) r.build = o.build;
     // SOUND MAP: the patches the score bible gives this chapter / character play their parts
     if (o.soundMap) r.soundMap = true;
     if (/^vol\d+_ch\d+$/.test(o.chapter || '')) r.chapter = o.chapter;      // written for this chapter (a track the scenes play in several leans toward one of them by seed otherwise)
@@ -459,6 +462,11 @@
     if (o.hit !== undefined) m.hit = o.hit;
     // TUNE: the panel's choice; else a lead asked for by hand (an instrument for it, "a sax lead" in the direction, PARTS
     // with a lead and nothing to carry the line) keeps its lead; else the score bible's
+    // BUILD: the panel's, else the score's. Most tracks are guessed to be a bed or a loop, one level block played over and
+    // over: a build makes a song of those. A seamless loop, a form asked for, a bed the score writes as one and a cue with
+    // its own layout keep theirs; a build asked for by name wins over the last two
+    if (o.build) m.build = o.build; else if (m.build && (o.loop || m.shape)) delete m.build;
+    if (m.build && m.build !== 'flat' && !o.loop && !o.form) { m.form = 'song'; if (o.build) delete m.shape; }
     if (o.tune) m.tune = o.tune;
     else if (m.tune === 'inside' && ((o.instruments && o.instruments.lead) || (o.roles && o.roles.includes('lead') && !o.roles.includes('chords') && !o.roles.includes('pad')) || (o.description && (S.soundsFromText(o.description).voices || {}).lead))) m.tune = 'lead';
     return m;
@@ -535,6 +543,7 @@
     if (m.kit) s.kit = m.kit;
     if (m.ensemble) s.ensemble = m.ensemble;
     if (m.tune === 'inside') s.tune = 'inside';
+    if (m.build && m.build !== 'flat') s.build = m.build;
     return s;
   }
   // the score bible: every resources/music/score/*.json merged (soundtrack / volumes / chapters / characters / tracks)
@@ -636,6 +645,24 @@
   function texturePreset(song, k, mainPreset) {
     const pads = forgePresets().filter(p => /pad|ambient|drone|string|choir/i.test(p.category + ' ' + p.id) && p.id !== mainPreset);
     return pads.length ? pads[SG().hash(song.seed + ':' + k) % pads.length].id : mainPreset;
+  }
+  // BUILD: the song's energy (SeqGen.energyAt) as automation: every part's volume rises with it, and the chords, pad and arp
+  // open from behind a low-pass. Ordinary lanes the DAW shows and edits. Safe to call again: it replaces its own
+  const BUILD_DB = { drums: 4, perc: 4, texture: 2, texture2: 2 }, BUILD_OPEN = { chords: 1, pad: 1, pad2: 1, pad3: 1, arp: 1 };
+  function applyBuild(E, song) {
+    const b = song && song.build, SGx = SG(), FX = root.DawFX, bar = BAR(); if (!b) return;
+    const ts = []; b.curve.forEach((c, i) => { const a = c[0] * bar, z = (i + 1 < b.curve.length ? b.curve[i + 1][0] : b.bars) * bar; ts.push(a, Math.round((a + z) / 2), z - 1); });
+    for (const t of E.project.tracks) {
+      const d = E.dev(t.deviceId); if (!d || d.type === 'emu' || d.type === 'hw' || t.role === 'fx') continue;
+      const old = (t.auto || []).find(l => l.by === 'build' && l.target === 'strip.vol'), base = old ? old.base : d.mix.vol, G = BUILD_DB[t.role] ?? 6;
+      t.auto = (t.auto || []).filter(l => l.by !== 'build');
+      const pts = f => ts.map(x => ({ t: x, v: +f(SGx.energyAt(b, x)).toFixed(4) }));
+      t.auto.push({ by: 'build', base, on: true, target: 'strip.vol', points: pts(e => Math.min(1, base * Math.pow(10, -G * (1 - e) / 20) / 1.4)) });
+      if (BUILD_OPEN[t.role] && FX && FX.spec('filter')) {
+        let f = (d.mix.fx || []).find(x => x.by === 'build'); if (!f) { f = E.addFx(d.id, 'filter', { type: 'lowpass', cutoff: 16000, res: 0 }); if (f) f.by = 'build'; }
+        const sp = f && FX.spec('filter').cutoff; if (sp) t.auto.push({ by: 'build', on: true, target: 'fx.' + f.id + '.cutoff', points: pts(e => FX.toNorm(sp, 900 * Math.pow(18, Math.min(1, e / 0.9)))) });
+      }
+    }
   }
   // a request's PARTS / EXTRA PADS / INSTRUMENTS applied to the generated project → { role: instrument } for the take's meta
   async function shapeArrangement(E, song, o) {
@@ -794,7 +821,7 @@
           let bars = o.length && o.length.bars;
           if (o.length && o.length.sec) { bars = Math.max(1, Math.round(o.length.sec * m.bpm / 240)); m.bpm = bars * 240 / o.length.sec; }
           if (E.project) E.project.name = t.id;
-          song = await compose(E, Object.assign(songOpts(m), { shape: o.length ? undefined : m.shape, arrange: arrangeOf(o) }), ctx.inst || 'forge');
+          song = await compose(E, Object.assign(songOpts(m), { shape: o.length ? undefined : m.shape, arrange: arrangeOf(o) }, m.build && m.build !== 'flat' ? { bars: bars || undefined, only: ot.roles } : {}), ctx.inst || 'forge');
           const P = E.project; P.name = t.id;
           const instruments = await shapeArrangement(E, song, ot);
           if (o.variety === 'close' && !lock) {
@@ -806,7 +833,7 @@
           }
           // the game plays a track once, then the next: with no length asked, repeat to at least TEMP_MIN_SEC
           if (!bars) { const secs = song.bars * BAR() * E.spt(); bars = song.bars * Math.max(1, Math.ceil(TEMP_MIN_SEC / secs)); }
-          const plan = arrangeTo(E, song, bars);
+          const plan = arrangeTo(E, song, bars); applyBuild(E, song);
           P.loop = { on: false, a: 0, b: bars };
           E.emit('project');
           await E.whenReady();
@@ -823,7 +850,7 @@
             voices: m.voices || undefined, motifSpec: m.motifSpec || undefined, shape: m.shape || undefined, scored: m.scored || undefined, vocab: song.vocab,
             // what this take got from the panel's choices (absent when nothing was asked) — ⟳ AGAIN / loadTake rebuild from it
             ensemble: m.ensemble || undefined, kit: m.kit || undefined, drop: m.drop || undefined, feel: m.feel || undefined, harmony: m.harmony || undefined,
-            ext: m.ext || undefined, prog: m.progFamily || undefined, tune: song.tune || undefined, variety: o.variety || undefined, tape: o.tape || undefined };
+            ext: m.ext || undefined, prog: m.progFamily || undefined, tune: song.tune || undefined, build: song.build ? song.build.arc : undefined, variety: o.variety || undefined, tape: o.tape || undefined };
           const entry = { id: t.id, style: song.style, mode: song.mode, bpm: mood.bpm, sec: +sec.toFixed(3), bars, lufs: r.mastered ? +r.mastered.after.toFixed(1) : null, seed: song.seed };
           say('write', 'saving…');
           // the recordings the grains came from, and a flag when one isn't cleared (a release build then never plays the take)
@@ -868,12 +895,13 @@
     if (proj && proj.v) { await E.load(proj); E.project.name = meta.id; E.emit('project'); return { meta, song: null, exact: true }; }
     const mo = meta.mood || {};
     if (E.project) E.project.name = meta.id;
-    const song = await compose(E, Object.assign(songOpts(Object.assign({}, mo, { progFamily: mo.prog })), { arrange: arrangeOf(normOpts(meta.request)) }), 'forge');
+    const song = await compose(E, Object.assign(songOpts(Object.assign({}, mo, { progFamily: mo.prog })), { arrange: arrangeOf(normOpts(meta.request)) }, mo.build ? { bars: meta.bars, only: mo.drop && !(meta.request || {}).roles ? ALL_ROLES.filter(x => !mo.drop.includes(x)) : (meta.request || {}).roles } : {}), 'forge');
     E.project.name = meta.id;
     const ro = normOpts(meta.request);
     if (mo.drop && !ro.roles) { const rs = ALL_ROLES.filter(x => !mo.drop.includes(x)); if (rs.length) ro.roles = rs; }
     await shapeArrangement(E, song, ro);
     if (meta.bars) arrangeTo(E, song, meta.bars);
+    applyBuild(E, song);
     E.project.loop = { on: false, a: 0, b: meta.bars || E.songBars() };
     E.emit('project');
     return { meta, song, exact: false };

@@ -259,6 +259,7 @@
       <div class="row"><label>FORM</label><select id="g-form"><option value="song">song (intro · A · B · A · outro)</option><option value="short">short (A · B)</option><option value="loop">loop (8 bars)</option><option value="bed">game bed (16, seamless)</option></select></div>
       <div class="row"><label>KEY</label><select id="g-key"><option value="">any</option></select><select id="g-mode"><option value="">style's mode</option></select></div>
       <div class="row"><label>TUNE</label><select id="g-tune" title="inside: the chords and the pad carry the melody, lower down and with rests. On top: a lead plays it"><option value="inside">inside the music</option><option value="lead">a lead on top</option></select></div>
+      <div class="row"><label>BUILD</label><select id="g-build" title="how the song grows (form: song). Its volume and filter lanes are ordinary automation you can edit"><option value="auto">auto</option><option value="rise">one long rise</option><option value="walls">two walls</option><option value="burn">slow burn</option><option value="flat">flat</option></select></div>
       <div class="row"><label>BPM</label><input type="number" id="g-bpm" min="0" max="240" value="0" title="0 = the style picks"><label style="min-width:0">DENSITY</label><input type="range" id="g-dens" min="0" max="1" step="0.05" value="0.6" style="width:80px"></div>
       <div class="row"><label>SEED</label><input type="number" id="g-seed" style="width:110px" value="1"><button class="dim" id="g-dice">⚄</button></div>
       <div class="row"><label>PLAY ON</label><select id="g-inst" style="flex:1">
@@ -1521,7 +1522,7 @@ async function generate(opts) {
   const o = Object.assign({
     seed: +$('g-seed').value || 1, style: $('g-style').value, form: $('g-form').value,
     key: $('g-key').value === '' ? undefined : +$('g-key').value, mode: $('g-mode').value || undefined,
-    bpm: +$('g-bpm').value || undefined, density: +$('g-dens').value, tune: $('g-tune').value,
+    bpm: +$('g-bpm').value || undefined, density: +$('g-dens').value, tune: $('g-tune').value, build: $('g-build').value,
   }, opts || {});
   delete o.force;
   const inst = $('g-inst').value, rt = { patch: inst === 'patch' };
@@ -1576,7 +1577,7 @@ async function refreshWanted() {
     d.addEventListener('click', () => {
       [...$('g-wanted').children].forEach(c => c.classList.toggle('sel', c === d)); tempPick = t;
       $('g-style').value = m.style; $('g-form').value = m.form; $('g-mode').value = m.mode; $('g-key').value = ''; $('g-bpm').value = b ? m.bpm : 0;
-      $('g-seed').value = m.seed; $('g-dens').value = m.density; $('g-tune').value = m.tune || 'inside';
+      $('g-seed').value = m.seed; $('g-dens').value = m.density; $('g-tune').value = m.tune || 'inside'; $('g-build').value = m.build || 'auto';
       P.name = t.id; $('pname').value = t.id;
       if (![...$('b-target').options].some(o => o.value === t.id)) $('b-target').add(new Option('fill: ' + t.title, t.id));
       $('b-target').value = t.id;

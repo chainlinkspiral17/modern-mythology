@@ -212,6 +212,31 @@ suite('data · registries, composer, MIDI files', async t => {
     t.eq([TM.normOpts({ tune: 'sideways' }), TM.songOpts({ seed: 1, tune: 'inside' }).tune, 'tune' in TM.songOpts({ seed: 1, tune: 'lead' })], [{}, 'inside', false]);
     t.ok(SG.checkScore({ soundtrack: { tune: 'sideways' } }).length, 'a wrong word is refused');
   });
+  await t.test('BUILD: a quiet start, parts that arrive, the fullest bars late, a thin tail; exact length; never empty; without it nothing changes', async () => {
+    for (const style of Object.keys(SG.STYLES)) for (const seed of [3, 77]) {
+      const o = { style, form: 'song', seed }, was = JSON.stringify(SG.song(o));
+      t.eq(JSON.stringify(SG.song(Object.assign({ build: 'flat' }, o))), was, style + ': flat is the song as it was');
+      t.eq(JSON.stringify(SG.song(Object.assign({}, o, { form: 'loop', build: 'rise' }))), JSON.stringify(SG.song(Object.assign({}, o, { form: 'loop' }))), style + ': a loop stays level');
+      for (const build of Object.keys(SG.BUILDS)) for (const tune of ['inside', undefined]) {
+        const s = SG.song(Object.assign({ build, tune }, o)), w = style + '/' + seed + '/' + build + '/' + tune, sum = Array(s.bars).fill(0), pitched = Array(s.bars).fill(false);
+        t.eq(JSON.stringify(SG.song(Object.assign({ build, tune }, o))), JSON.stringify(s), w + ' repeats');
+        const sec = s.bars * 240 / s.bpm; t.ok(sec >= 90 && sec <= 190, w + ' lasts ' + sec.toFixed(0) + ' s');
+        for (const [r, p] of Object.entries(s.parts)) { if (p.sound) continue; for (const c of p.clips) for (const n of p.patterns[c.pid].notes) {
+          t.ok(n.d > 0 && n.t + n.d <= p.patterns[c.pid].lenBars * 384, w + ' ' + r + ' spills'); const b = c.bar + Math.floor(n.t / 384); sum[b] += n.v; if (!/drums|perc/.test(r)) for (let k = b; k <= Math.min(s.bars - 1, c.bar + Math.floor((n.t + n.d - 1) / 384)); k++) pitched[k] = true; } }
+        for (let b = 0; b < s.bars; b += 4) t.ok(pitched.slice(b, b + 4).some(Boolean), w + ' is empty at bar ' + b);
+        const mean = (a, z) => sum.slice(a, z).reduce((q, x) => q + x, 0) / (z - a), last = s.sections[s.sections.length - 2], out = s.sections[s.sections.length - 1], peak = mean(last.bar, last.bar + last.bars);
+        t.ok(last.bar / s.bars > 0.6, w + ' peaks at ' + last.bar + ' of ' + s.bars); t.ok(peak > 1.4 * mean(0, 4) && peak > 1.2 * mean(out.bar, s.bars), w + ' does not grow: ' + [mean(0, 4), peak, mean(out.bar, s.bars)].map(x => x.toFixed(1)));
+        t.ok(!s.parts.drums.clips.some(c => c.bar === 0), w + ' drums from bar 1');
+        for (const r of ['drums', 'bass', 'chords', 'pad']) { const p = SG.part(r, s, { seed: 5 }), lens = Object.fromEntries(s.sections.map(q => [r + '_' + q.name, q.bars])); for (const c of p.clips) t.eq(p.patterns[c.pid].lenBars, lens[c.pid], w + ' re-rolled ' + r + ' fits the layout'); if (r === 'drums') t.ok(!p.clips.some(c => c.bar === 0), w + ' re-roll fills the quiet start'); }
+      }
+    }
+    for (const bars of [24, 33, 40, 64, 97]) for (const build of Object.keys(SG.BUILDS)) { const s = SG.song({ seed: 5, style: 'trip_hop', form: 'song', build, bars }); if (s.build) t.eq(s.bars, bars, build + ' ' + bars); else t.ok(bars < 32, build + ' gave up at ' + bars); }
+  });
+  await t.test('BUILD through a request: the score asks, a guessed bed becomes a song, a written bed, a seamless loop and a cue\'s own layout stay level', async () => {
+    const tr = { id: 'vol5_x', vol: 5, title: 'X', desc: 'Wind over the marina, a drone.', chapters: ['vol5_ch2_a'] }, sc = { soundtrack: { build: 'auto' }, tracks: { vol5_bed: { form: 'bed' }, vol5_cue: { shape: [['A', 8, ['pad']]] } } }, q = (r, id = 'vol5_x', s = sc) => { const m = TM.takeMood(Object.assign({}, tr, { id }), null, TM.normOpts(r), s); return [m.form, m.build]; };
+    t.eq(q({}, 'vol5_x', null), ['bed', undefined], 'no score: as before'); t.eq(q({}), ['song', 'auto']); t.eq(q({}, 'vol5_bed'), ['bed', undefined]); t.eq(q({}, 'vol5_cue')[1], undefined); t.eq(q({ loop: true, length: { bars: 16 } })[1], undefined); t.eq(q({ form: 'loop' })[0], 'loop'); t.eq(q({ build: 'rise' }, 'vol5_bed'), ['song', 'rise']); t.eq(q({ build: 'flat' }), ['bed', 'flat']);
+    t.eq([TM.normOpts({ build: 'up' }), TM.songOpts({ seed: 1, build: 'walls' }).build, 'build' in TM.songOpts({ seed: 1, build: 'flat' })], [{}, 'walls', false]); t.ok(SG.checkScore({ soundtrack: { build: 'up' } }).length, 'a wrong word is refused');
+  });
   await t.test('default requests compose exactly as before: no new option → varyTake changes nothing, songOpts = the old option list, same song per seed', async () => {
     const legacy = m => ({ seed: m.seed, style: m.style, form: m.form, mode: m.mode, bpm: m.bpm, density: m.density, key: m.key, motif: m.motif, motifSpec: m.motifSpec, shape: m.shape, textures: m.textures, fx: m.fx, hit: m.hit, voices: m.voices });
     for (const tr of TR) for (const seed of [1, 4242, 987654321]) for (const b of [null, BRIEF]) for (const req of [{}, { description: 'slower, a lonely piano', energy: 0.2 }, { style: 'jazz', key: 4 }]) {

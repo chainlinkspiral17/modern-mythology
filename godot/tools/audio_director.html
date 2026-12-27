@@ -212,7 +212,8 @@
           <span class="lb">FEEL</span><select id="r-feel"><option value="">auto</option></select>
           <span class="lb">HARMONY</span><select id="r-harm"><option value="">auto</option></select>
           <span class="lb">PROG</span><select id="r-prog" title="the progression family the chords are drawn from"><option value="">auto</option></select>
-          <span class="lb">TUNE</span><select id="r-tune" title="where the melody lives. Inside: the chords and the pad play it, lower down and with rests, and nothing solos on top. Auto: what the score bible says (inside, unless a chapter or a cue asks for a lead)"><option value="">auto</option><option value="inside">inside the music</option><option value="lead">a lead on top</option></select></div>
+          <span class="lb">TUNE</span><select id="r-tune" title="where the melody lives. Inside: the chords and the pad play it, lower down and with rests, and nothing solos on top. Auto: what the score bible says (inside, unless a chapter or a cue asks for a lead)"><option value="">auto</option><option value="inside">inside the music</option><option value="lead">a lead on top</option></select>
+          <span class="lb">BUILD</span><select id="r-build" title="how the take grows. Auto: what the score bible says (one of the three, picked by the seed). Flat: every section full from its first bar"><option value="">auto</option><option value="rise">one long rise</option><option value="walls">two walls</option><option value="burn">slow burn</option><option value="flat">flat</option></select></div>
         <div class="row"><label>ENERGY</label><input type="range" id="r-energy" min="-0.5" max="0.5" step="0.05" value="0" data-default="0" style="width:140px" title="nudges tempo / density from the brief"><b id="r-energyv" style="min-width:40px">±0</b>
           <span class="lb">DENSITY</span><label class="note"><input type="checkbox" id="r-densauto" checked> auto</label><input type="range" id="r-dens" min="0.1" max="0.95" step="0.05" value="0.55" data-default="0.55" style="width:120px" disabled><b id="r-densv">auto</b></div>
         <div class="row"><label>LENGTH</label><select id="r-lenmode"><option value="">auto (≥ 90 s)</option><option value="sec">seconds</option><option value="bars">bars</option></select><input type="number" id="r-len" min="1" max="900" value="90" disabled><label class="note" title="a seamless loop: the game then loops it forever (the loop goes in the Ogg temp's manifest) — only for beds"><input type="checkbox" id="r-loop"> seamless loop points</label></div>
@@ -550,7 +551,7 @@ function reqText(r) {
 }
 // what the panel's choices gave this take (from its mood): ensemble, feel, harmony colour, progression family
 const takeChoices = mo => [mo.ensemble && TempMaker.ENSEMBLES[mo.ensemble] ? TempMaker.ENSEMBLES[mo.ensemble].name : mo.ensemble, mo.feel && (TempMaker.FEELS[mo.feel] || {}).name,
-  mo.harmony && (TempMaker.HARMONY[mo.harmony] || {}).name, mo.prog && 'prog ' + mo.prog, mo.tune === 'inside' && 'tune inside'].filter(Boolean).map(x => ' · ' + x).join('');
+  mo.harmony && (TempMaker.HARMONY[mo.harmony] || {}).name, mo.prog && 'prog ' + mo.prog, mo.tune === 'inside' && 'tune inside', mo.build && (SeqGen.BUILDS[mo.build] || {}).name].filter(Boolean).map(x => ' · ' + x).join('');
 function renderTakes() {
   const st = DIR.state[DIR.sel]; if (!st) return;
   rxRender();
@@ -1079,7 +1080,7 @@ function setFlavour(f, label) {
   $('r-energy').value = f.energy || 0;
   $('r-feel').value = f.feel && selOk('r-feel', f.feel) ? f.feel : '';
   $('r-harm').value = f.harmony && selOk('r-harm', f.harmony) ? f.harmony : '';
-  $('r-prog').value = f.prog && selOk('r-prog', f.prog) ? f.prog : ''; $('r-tune').value = f.tune && selOk('r-tune', f.tune) ? f.tune : '';
+  $('r-prog').value = f.prog && selOk('r-prog', f.prog) ? f.prog : ''; $('r-tune').value = f.tune && selOk('r-tune', f.tune) ? f.tune : ''; $('r-build').value = f.build && selOk('r-build', f.build) ? f.build : '';
   const tx = f.textures === 'none' ? ['none'] : f.textures || [];
   $('r-tex').value = tx[0] && selOk('r-tex', tx[0]) ? tx[0] : ''; $('r-tex2').value = tx[1] && selOk('r-tex2', tx[1]) ? tx[1] : '';
   $('r-fx').value = f.fx && selOk('r-fx', f.fx) ? f.fx : ''; $('r-hit').value = f.hit && selOk('r-hit', f.hit) ? f.hit : '';
@@ -1094,6 +1095,7 @@ function setFlavour(f, label) {
   if (o.harmony) set.push('harmony ' + TempMaker.HARMONY[o.harmony].name);
   if (o.prog) set.push('progression ' + o.prog);
   if (o.tune) set.push(o.tune === 'inside' ? 'the tune inside the music' : 'a lead on top');
+  if (o.build) set.push(SeqGen.BUILDS[o.build] ? SeqGen.BUILDS[o.build].name : 'no build');
   if (o.textures) set.push('texture ' + (o.textures === 'none' ? 'none' : o.textures.join(' + ')));
   if (o.fx) set.push('fx ' + o.fx); if (o.hit) set.push('hit ' + o.hit);
   if (o.tape) set.push('tape: ' + TapeModel.MACHINES[o.tape].name);
@@ -1164,7 +1166,7 @@ $('instr').addEventListener('click', e => { const b = e.target.closest('[data-in
 $('resetregen').addEventListener('click', () => {
   Object.assign(RG, { n: 2, roles: ROLES.slice(), pads: 0, instruments: {}, ensemble: '', variety: '' });
   $('desc').value = ''; $('r-style').value = $('r-mode').value = $('r-form').value = ''; $('r-energy').value = 0; $('r-densauto').checked = true; $('r-lenmode').value = ''; $('r-loop').checked = false; $('r-seed').value = '';
-  for (const id of ['r-key', 'r-bpm', 'r-feel', 'r-harm', 'r-prog', 'r-tune', 'r-tex', 'r-tex2', 'r-fx', 'r-hit', 'r-tape']) $(id).value = '';
+  for (const id of ['r-key', 'r-bpm', 'r-feel', 'r-harm', 'r-prog', 'r-tune', 'r-build', 'r-tex', 'r-tex2', 'r-fx', 'r-hit', 'r-tape']) $(id).value = '';
   $('quickmsg').textContent = ''; document.querySelectorAll('#quick [data-quick]').forEach(x => x.className = 'dim');
   renderRegen();
 });
@@ -1192,6 +1194,7 @@ function regenForm() {
   if ($('r-harm').value) o.harmony = $('r-harm').value;
   if ($('r-prog').value) o.prog = $('r-prog').value;
   if ($('r-tune').value) o.tune = $('r-tune').value;
+  if ($('r-build').value) o.build = $('r-build').value;
   const t1 = $('r-tex').value, t2 = $('r-tex2').value;
   if (t1 === 'none') o.textures = 'none'; else if (t1) o.textures = t2 && t2 !== t1 ? [t1, t2] : [t1];
   if ($('r-fx').value) o.fx = $('r-fx').value;
@@ -1205,7 +1208,7 @@ function regenForm() {
 // VARIETY is not re-applied (its picks — style, ensemble — are in the mood); the ensemble the take got is.
 function regenOpts(m) {
   const mo = m.mood || {}, r = Object.assign({}, m.request || {});
-  Object.assign(r, { style: mo.style, form: mo.form, mode: mo.mode, bpm: mo.bpm, density: mo.density, seed: mo.seed, tune: mo.tune || 'lead' });      // a take from before TUNE had its lead on top
+  Object.assign(r, { style: mo.style, form: mo.form, mode: mo.mode, bpm: mo.bpm, density: mo.density, seed: mo.seed, tune: mo.tune || 'lead', build: mo.build || 'flat' });      // a take from before TUNE had its lead on top
   if (m.request && m.request.key === undefined) delete r.key;
   delete r.variety;
   if (mo.ensemble) r.ensemble = mo.ensemble;

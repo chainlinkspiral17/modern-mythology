@@ -18,6 +18,8 @@
  *
  * tune: 'inside' (o.tune) writes the lead's line INTO the chords instead of on top of them: no lead, no double, no
  *   counter-melody — see insideTune(). Absent or 'lead': a lead on top, exactly as before.
+ * build: 'auto' | 'rise' | 'walls' | 'burn' (o.build) lays the song out as one long build and thins it to match — see
+ *   the BUILDS table. Absent or 'flat': the song shapes and full sections, exactly as before. bars (o.bars): its length.
  *
  * Notes are { t, d, n, v } — start tick, duration ticks, MIDI note,
  * velocity 0..1 — at SeqGen.PPQ ticks per quarter note.
@@ -1473,6 +1475,7 @@
     const bpm = o.bpm || R.int(st.bpm[0], st.bpm[1]);
     const custom = Array.isArray(o.shape) && o.shape.length ? o.shape.filter(x => Array.isArray(x) && x[0] && +x[1] > 0) : null;
     const formId = FORMS[o.form] ? o.form : custom ? 'song' : (st.bed ? 'bed' : 'song');
+    const grown = !custom && formId === 'song' ? buildShape(o.seed === undefined ? Object.assign({}, o, { seed }) : o, bpm) : null;
     const density = Math.max(0, Math.min(1, o.density ?? 0.6));
     // a style's own family (drone, modal, folk, hymn, jazz, blues, horror, surf); 'minor' / 'major' follow the mode
     const own = PROGS[st.prog] && st.prog !== 'minor' && st.prog !== 'major' ? st.prog : null;
@@ -1481,7 +1484,7 @@
     const P = k => rng(seed * 7 + hash('plan:' + k));
     const HP = harmonyPlan(P('harm'), st, fam, o.progression, o);
     // a score cue's own layout ([name, bars, roles?]) wins; else a song picks one of the shapes
-    const shape = custom ? custom.map(([n, b, r]) => [String(n), Math.round(+b), Array.isArray(r) ? r : null]) : formId === 'song' ? P('shape').pick(SONG_SHAPES) : FORMS[formId].map(([n, b]) => [n, b]);
+    const shape = grown || (custom ? custom.map(([n, b, r]) => [String(n), Math.round(+b), Array.isArray(r) ? r : null]) : formId === 'song' ? P('shape').pick(SONG_SHAPES) : FORMS[formId].map(([n, b]) => [n, b]));
     const sparse = density < 0.45;
     const sections = []; let bar = 0;
     const SR = P('roles');
@@ -1514,7 +1517,7 @@
     const fxPreset = want(o.fx) ? (o.fx || SD.pick(FX_FOR[styleId] || ['fx_noise_sweep'])) : null;
     const hitPreset = want(o.hit) ? (o.hit || (SD.chance(0.6) ? SD.pick(HIT_FOR[styleId] || ['fx_impact']) : null)) : null;
     const arr = arrangePlan(P, o, st, styleId, sections, { formId, sparse, density, gi, gB, perc });
-    const out = { seed, R, styleId, st, mode, scale, key, bpm, formId, density, fam, HP, sections, gi, gB, bassA, bassB, compA, compB, padA, padB, leadKind, perc, range, spread, fills,
+    const out = { grown: !!grown, seed, R, styleId, st, mode, scale, key, bpm, formId, density, fam, HP, sections, gi, gB, bassA, bassB, compA, compB, padA, padB, leadKind, perc, range, spread, fills,
       motifA, motifB, phraseA, phraseB, textures, fxPreset, hitPreset, motif: o.motif || null, voices: o.voices || {}, arr, arrange: o.arrange ?? null,
       soundBy: shape.some(x => x[2] && x[2].some(r => r === 'texture' || r === 'fx')) };
     // a remix (remix.js) grafts another song's material onto this plan: its harmony, sections, motif (fields of `out`)
@@ -1584,6 +1587,85 @@
     if (role === 'hit') return genHit(RR, sec, { on0: (base === 'B' || base === 'C') && formId === 'song' });
     return [];
   }
+  // ── builds ───────────────────────────────────────────────────────
+  // Andy, 2026-12-26: "not featuring rich sounds and builds of melody or beat". The composer's sections were each full from
+  // their first bar, so a whole take sat at one loudness. A build is a layout of its own (the pieces Andy kept: a quiet
+  // start, a wall, a collapse, a bigger wall near the end, a thin tail) with an energy from 0 to 1 for every moment. The
+  // energy decides which parts have come in, how busy they are and how hard they play; temp_maker turns the same curve into
+  // volume and filter lanes. [section, share of the length, energy at its start, at its end]
+  const BUILDS = {
+    rise: { name: 'one long rise', blocks: [['intro', 0.12, 0.10, 0.24], ['A', 0.19, 0.36, 0.5], ['A2', 0.19, 0.56, 0.74], ['brk', 0.1, 0.3, 0.42], ['B', 0.18, 0.9, 1], ['B2', 0.12, 1, 1], ['outro', 0.1, 0.3, 0.08]] },
+    walls: { name: 'two walls', blocks: [['intro', 0.14, 0.08, 0.22], ['A', 0.15, 0.36, 0.52], ['B', 0.16, 0.8, 0.86], ['brk', 0.12, 0.16, 0.26], ['A2', 0.14, 0.45, 0.68], ['B2', 0.19, 1, 1], ['outro', 0.1, 0.24, 0.08]] },
+    burn: { name: 'slow burn', blocks: [['intro', 0.13, 0.06, 0.2], ['A', 0.23, 0.28, 0.46], ['A2', 0.22, 0.5, 0.72], ['B', 0.22, 0.8, 0.95], ['B2', 0.12, 1, 1], ['outro', 0.08, 0.2, 0.06]] },
+  };
+  const BUILD_SEC = 120, BUILD_BARS = 40, BUILD_MAX_SEC = 170, BUILD_MIN_BARS = 24, PHRASE = 4;
+  const NAME_E = { intro: [0.1, 0.24], A: [0.38, 0.55], C: [0.55, 0.7], B: [0.85, 0.95], brk: [0.2, 0.32], outro: [0.28, 0.08] };
+  const buildOf = o => (o.build && o.build !== 'flat' && (o.build === 'auto' || BUILDS[o.build]) ? (o.build === 'auto' ? Object.keys(BUILDS)[hash('build:' + o.seed) % 3] : o.build) : null);
+  // the layout: whole phrases, exactly `bars` long. A short song (under BUILD_MIN_BARS) has no room for one → null
+  function buildShape(o, bpm) {
+    const arc = buildOf(o); if (!arc) return null;
+    const N = Math.round(+o.bars) > 0 ? Math.round(+o.bars) : Math.min(Math.max(BUILD_BARS, Math.ceil(BUILD_SEC * bpm / 240 / PHRASE) * PHRASE), Math.max(BUILD_MIN_BARS, Math.floor(BUILD_MAX_SEC * bpm / 240 / PHRASE) * PHRASE)); if (N < BUILD_MIN_BARS) return null;
+    const B = BUILDS[arc].blocks, len = B.map(b => Math.max(PHRASE, Math.round(b[1] * N / PHRASE) * PHRASE)); let over = len.reduce((a, x) => a + x, 0) - N;
+    while (over > 0) { let k = 0; for (let i = 1; i < len.length; i++) if (len[i] - B[i][1] * N > len[k] - B[k][1] * N && len[i] > PHRASE || len[k] <= PHRASE) k = i; if (len[k] <= PHRASE) return null; const d = Math.min(over, PHRASE); len[k] -= d; over -= d; }
+    while (over < 0) { let k = 0; for (let i = 1; i < len.length; i++) if (B[i][1] * N - len[i] > B[k][1] * N - len[k]) k = i; const d = Math.min(-over, PHRASE); len[k] += d; over += d; }
+    const R = rng(hash('build-roles:' + o.seed)), arp = R.chance(0.6), all = ['drums', 'bass', 'chords', 'pad'];
+    return B.map(([name], i) => [name, len[i], all.concat(['A2', 'B', 'B2'].includes(name) || o.tune === 'inside' ? ['lead'] : [], arp && /^(A2|B|B2)$/.test(name) ? ['arp'] : [], /^(B|B2)$/.test(name) ? ['perc'] : [])]);
+  }
+  // the energy curve of a finished song's sections, and who comes in when
+  function makeBuild(o, s) {
+    const arc = buildOf(o); if (!arc || s.form !== 'song' || s.bars < BUILD_MIN_BARS) return null;
+    const B = BUILDS[arc].blocks, mine = B.length === s.sections.length && B.every((b, i) => b[0] === s.sections[i].name), seen = {}, R = rng(hash('build:who:' + s.seed));
+    const curve = s.sections.map((q, i) => { if (mine) return [q.bar, B[i][2], B[i][3]]; const b = baseOf(q.name), e = NAME_E[b] || NAME_E.A, k = (seen[b] = (seen[b] || 0) + 1) - 1, up = /^[ABC]$/.test(b) ? 0.12 * k + (/\d$/.test(q.name) && !k ? 0.1 : 0) : 0; return [q.bar, Math.min(1, e[0] + up), Math.min(1, e[1] + up)]; });
+    const only = Array.isArray(o.only) ? o.only : null, has = r => s.parts[r] && s.parts[r].clips.length && (!only || only.includes(r));
+    const open = has('pad') && has('chords') ? R.pick(['pad', 'chords', 'chords']) : has('chords') ? 'chords' : has('pad') ? 'pad' : has('bass') ? 'bass' : has('lead') ? 'lead' : null;
+    const beatFirst = R.chance(0.3), enter = { chords: 0.27, pad: 0.27, bass: beatFirst ? 0.45 : 0.33, drums: beatFirst ? 0.33 : 0.44, lead: 0.5, arp: 0.58, counter: 0.66, perc: 0.7, double: 0.85, texture: 0, texture2: 0.3, fx: 0, hit: 0 };
+    if (open) enter[open] = 0;
+    return { arc, bars: s.bars, curve, open, enter, hole: R.chance(0.65), roll: R.chance(0.6) };
+  }
+  // 0..1 at a tick of the song
+  function energyAt(b, t) {
+    const c = b.curve; let i = 0; while (i + 1 < c.length && c[i + 1][0] * BAR <= t) i++;
+    const a = c[i][0] * BAR, z = (i + 1 < c.length ? c[i + 1][0] : b.bars) * BAR; return c[i][1] + (c[i][2] - c[i][1]) * Math.max(0, Math.min(1, (t - a) / Math.max(1, z - a)));
+  }
+  const isLift = (b, bar) => { const i = b.curve.findIndex(x => x[0] === bar); return i > 0 && b.curve[i][1] >= 0.78 && b.curve[i][1] - b.curve[i - 1][2] > 0.04; };
+  // one part's notes in one section, thinned to the energy. Pure: the same song and part always carve the same
+  function carve(s, role, sec, notes) {
+    const b = s.build; if (!b || role === 'texture' || role === 'texture2' || role === 'fx' || role === 'hit') return notes;
+    const at0 = sec.bar * BAR, line = ((s.inner || {})[sec.name] || {}).line || [], kept = [];
+    const phrases = Math.ceil(sec.bars / PHRASE), en = Array.from({ length: phrases }, (_, p) => energyAt(b, at0 + Math.min(sec.bars * BAR - 1, (p + 0.5) * PHRASE * BAR)));
+    const bass0 = role === 'bass', chord0 = role === 'chords', GMh = [GM.kick, GM.hat_c, GM.ride, GM.shaker, GM.rim];
+    const first0 = (g, cell) => notes.reduce((q, x) => (x.t >= cell && x.t < cell + g && x.t < q ? x.t : q), Infinity);   // the first strike of its bar or half bar
+    for (const x of notes) {
+      const p = Math.min(phrases - 1, Math.floor(x.t / (PHRASE * BAR))), e = en[p]; if (e < (b.enter[role] ?? 0.5)) continue;
+      const step = x.t % BAR, y = Object.assign({}, x);
+      if (role === 'drums' && e < 0.56 && !GMh.includes(x.n)) continue;                                   // the backbeat waits
+      if (role === 'drums' && e < 0.5 && x.n !== GM.kick && step % (BEAT / 2) > 8 && step % (BEAT / 2) < BEAT / 2 - 8) continue;
+      if ((bass0 && e < 0.5) || (chord0 && e < 0.4)) {                                                     // long notes first: the figure comes later
+        const g = bass0 ? BAR : BAR / 2, cell = x.t - (step % g), first = first0(g, cell); if (x.t - first > 12 && !line.some(l => l.n === x.n && Math.abs(l.t - x.t) <= S16)) continue;
+        if (x.t - first <= 12) y.d = Math.max(x.d, cell + g - x.t);
+      }
+      y.v = clampV(+(x.v * (0.68 + 0.32 * energyAt(b, at0 + x.t))).toFixed(3)); kept.push(y);
+    }
+    if (role === 'pad') for (const x of kept.slice()) if (en[Math.min(phrases - 1, Math.floor(x.t / (PHRASE * BAR)))] >= 0.88 && x.n + 12 <= 86) kept.push(Object.assign({}, x, { n: x.n + 12, v: clampV(+(x.v * 0.6).toFixed(3)) }));   // the wall: an octave more on top, softly
+    if (role === 'drums' && en.some(e => e >= 0.98) && s.bpm <= 126 && !kept.some(x => x.n === GM.ride)) for (let t = S16; t < sec.bars * BAR; t += BEAT / 2) {       // the last wall: sixteenths in between
+      if (energyAt(b, at0 + t) >= 0.98 && kept.some(x => x.n === GM.hat_c) && !kept.some(x => (x.n === GM.hat_c || x.n === GM.hat_o) && Math.abs(x.t - t) < 10)) kept.push({ t, d: 12, n: GM.hat_c, v: 0.34 });
+    }
+    // into a wall: a rising snare roll, then a held breath
+    let out = kept; const end = sec.bars * BAR;
+    if (isLift(b, sec.bar + sec.bars)) {
+      const cut = b.hole ? end - BEAT : end;
+      if (role === 'drums' && b.roll && kept.length) { out = out.filter(x => x.t < end - BAR || x.n === GM.kick); for (let t = end - BAR, i = 0; t < cut; t += i < 8 ? BEAT / 2 : S16, i++) out.push({ t, d: 12, n: GM.snare, v: clampV(+(0.28 + 0.5 * (t - end + BAR) / BAR).toFixed(3)) }); }
+      if (b.hole) out = out.filter(x => x.t < cut).map(x => (x.t + x.d > cut ? Object.assign({}, x, { d: Math.max(6, cut - x.t) }) : x));
+    }
+    return sortNotes(clampLen(out, sec.bars));
+  }
+  function buildUp(o, s) {
+    const b = makeBuild(o, s); if (!b) return s;
+    s.build = b;
+    for (const [role, p] of Object.entries(s.parts)) for (const sec of s.sections) { const pid = role + '_' + sec.name, q = p.patterns[pid]; if (!q) continue; q.notes = carve(s, role, sec, q.notes); if (!q.notes.length) { delete p.patterns[pid]; p.clips = p.clips.filter(c => c.pid !== pid); } }
+    return s;
+  }
+
   // ── the tune inside the music ────────────────────────────────────
   // Andy, 2026-12-27, on six finished pieces: "there is always this lead element that feels half baked". What the leads
   // shared: one solo sound pinned on top, high up, as loud as the drums, never resting. So here the lead part is written as
@@ -1714,7 +1796,8 @@
       arrange: pl.arrange,
       harmony: Object.fromEntries(Object.entries(pl.HP).map(([k, h]) => [k, { prog: h.prog, hr: h.hr, ext: h.ext }])),
     };
-    return o.tune === 'inside' ? insideTune(out) : out;
+    if (o.tune === 'inside') insideTune(out);
+    return pl.grown || (o.build && (typeof o.graft === 'function' || Array.isArray(o.shape))) ? buildUp(Object.assign({}, o, { seed }), out) : out;
   }
   // the chord tones (pitch classes) under tick `t` of a section of a song() result
   function chordTonesAt(s, secName, t) {
@@ -1732,7 +1815,7 @@
   function part(role, s, o = {}) {
     const seed = o.seed ?? Math.floor(Math.random() * 1e9);
     const pl = plan({ seed: s.seed, style: s.style, key: s.key, mode: s.mode, bpm: s.bpm, form: s.form, density: o.density ?? s.density, progression: s.progression, motif: s.motif,
-      textures: s.textures && s.textures.length ? s.textures : 'none', fx: s.fx || 'none', hit: s.hit || 'none', arrange: s.arrange ?? undefined });
+      textures: s.textures && s.textures.length ? s.textures : 'none', fx: s.fx || 'none', hit: s.hit || 'none', arrange: s.arrange ?? undefined, build: s.build ? s.build.arc : undefined, bars: s.build ? s.build.bars : undefined, tune: s.tune });
     const pl2 = Object.assign({}, pl, { seed });                // new note dice, same structure
     if (role === 'lead') { pl2.motifA = s.motif ? pl.motifA : makeMotif(rng(seed * 13 + 5), pl.leadKind, pl.density); pl2.motifB = makeMotif(rng(seed * 13 + 9), pl.leadKind, pl.density); }
     const harm = { key: pl.key, scale: pl.scale, prevVoicing: null };
@@ -1746,9 +1829,10 @@
       const pid = role + '_' + sec.name;
       p.patterns[pid] = { name: role + ' ' + sec.name, lenBars: sec.bars, notes: sortNotes(clampLen(notes, sec.bars)) };
       if (s.tune === 'inside' && (role === 'chords' || role === 'pad')) p.patterns[pid].notes = insidePart(s, role, sec.name, p.patterns[pid].notes, sec.bars, role === 'chords' || !(s.parts.chords && s.parts.chords.patterns['chords_' + sec.name]));
+      if (s.build) { if (role === 'arp' && s.tune === 'inside') lowArp({ patterns: { x: p.patterns[pid] } }); p.patterns[pid].notes = carve(s, role, sec, p.patterns[pid].notes); if (!p.patterns[pid].notes.length) { delete p.patterns[pid]; return; } }
       p.clips.push({ bar: sec.bar, pid });
     });
-    if (s.tune === 'inside') { if (role === 'arp') lowArp(p); if (['lead', 'double', 'counter'].includes(role)) Object.assign(p, { patterns: {}, clips: [] }); }
+    if (s.tune === 'inside') { if (role === 'arp' && !s.build) lowArp(p); if (['lead', 'double', 'counter'].includes(role)) Object.assign(p, { patterns: {}, clips: [] }); }
     return p;
   }
 
@@ -2021,6 +2105,8 @@
       // `soundMap`), so every score written before them composes and sounds as it did. Picked without touching R's dice
       if (L.grains) { m.grains = Object.assign({}, m.grains || {}); for (const [r, v] of Object.entries(L.grains)) m.grains[r] = Array.isArray(v) ? v[hash(t.id + ':grains:' + r + ':' + (m.seed || 0)) % v.length] : v; }
       if (L.tune === 'inside' || L.tune === 'lead') m.tune = L.tune;      // where the melody lives (insideTune)
+      if ((L.form === 'bed' || L.form === 'loop') && !L.build) delete m.build;      // written as a level bed or loop: it stays one
+      if (L.build) { const l = [].concat(L.build), v = l[hash(t.id + ':build:' + (m.seed || 0)) % l.length]; if (BUILDS[v] || v === 'auto' || v === 'flat') m.build = v; }      // picked without touching R's dice
       if (L.feel) feel.push(String(L.feel));
     };
     for (const L of layers) take(L);
@@ -2059,6 +2145,7 @@
         else if (sec[2] !== undefined && sec[2] !== null) for (const r of arr(sec[2])) if (!SHAPE_ROLES.includes(r)) bad.push(where + ': shape ' + sec[0] + ' role ' + r);
       }
       if (L.tune !== undefined && L.tune !== 'inside' && L.tune !== 'lead') bad.push(where + ': tune ' + L.tune);
+      if (L.build !== undefined) for (const v of [].concat(L.build)) if (!BUILDS[v] && v !== 'auto' && v !== 'flat') bad.push(where + ': build ' + v);
       if (L.motifSpec && !(Array.isArray(L.motifSpec.rhythm) && Array.isArray(L.motifSpec.degrees))) bad.push(where + ': motifSpec');
     };
     layer('soundtrack', score.soundtrack);
@@ -2179,7 +2266,7 @@
     return m;
   }
 
-  const API = { INSIDE, insideTune, PPQ, BAR, S16, GM, SCALES, STYLES, FORMS, PROGS, NOTE_NAMES, FORGE_POOLS, SONG_SHAPES, SOUNDS, SOUND_FALLBACK, TEXTURE_FOR, FX_FOR, HIT_FOR, PERC_FOR, rng, hash, deg2midi, chordPCs, song, part, presetFor,
+  const API = { BUILDS, energyAt, INSIDE, insideTune, PPQ, BAR, S16, GM, SCALES, STYLES, FORMS, PROGS, NOTE_NAMES, FORGE_POOLS, SONG_SHAPES, SOUNDS, SOUND_FALLBACK, TEXTURE_FOR, FX_FOR, HIT_FOR, PERC_FOR, rng, hash, deg2midi, chordPCs, song, part, presetFor,
     ROLES, ARR_ROLES, SHAPE_ROLES, ARRANGE, PERC_KITS, chordTonesAt,
     moodFromText, moodFromBrief, applyDirection, romanFor, soundsFromText, motifOf, volumeKey, keyOf, applyScore, checkScore, chapterOf, inScale };
   API.plan = plan;                                           // remix.js: a song's plan without its notes

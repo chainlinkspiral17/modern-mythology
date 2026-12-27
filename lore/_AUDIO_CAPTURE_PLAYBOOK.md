@@ -1469,6 +1469,23 @@ fallback. `locale_ambient_audit` counts a bed covered by the same order.
 - **Not tested:** a real browser, and how the composer's own pieces sound to a person. Next targets: Andy's ear on one, then
   the layered synths from the same night as instruments the composer can pick.
 
+### 2026-12-27 — The composer learns to build (draft 1)
+
+- **What Andy asked for:** music with "builds of melody or beat". The no-lead test piece moved 1.4 dB from start to end.
+- **Why it was flat:** 435 of the catalog's 556 tracks were a bed or a loop, most of them by guess, so a take was one full
+  block played over and over until it was long enough. 392 of those now build. No mixing fixes that; the layout had to change first.
+- **What the composer does now:** `build` in the score, BUILD in the Audio Director and the DAW: one long rise, two walls, or a
+  slow burn. An energy curve decides who has come in, how busy they are and how hard they play. Long chords and bass notes
+  come first, the snare waits, the pad gains an octave at the top. The same curve drives volume and low-pass lanes.
+- **Copy the shape of what was liked.** John, Whispers, Grow Light and The Mirror were measured in 8 second steps: quiet start,
+  a dip, the peak about three quarters in, a thin tail. The two new test pieces move about 15 and 19 dB and peak at 81%.
+- **Too quiet is a fault too.** The first lanes put an opening at -35 dB. Parts arriving already does most of the work, so the
+  volume lanes only move 6 dB.
+- **Stays level on purpose:** seamless loops, beds the score writes as beds, cues with their own layout, chapter 4's music, and
+  any old take made again. With BUILD flat, 1,248 songs came out byte for byte the same as before.
+- **Not tested:** a real browser, and how the builds sound to a person. Next targets: Andy's ear on the two test pieces, the
+  cues with their own layouts, then the layered synths as instruments the composer can pick.
+
 ## TEMPLATE
 
 ```
