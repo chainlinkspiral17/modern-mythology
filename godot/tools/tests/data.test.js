@@ -159,11 +159,13 @@ suite('data · registries, composer, MIDI files', async t => {
       { drums: 'kit:jazz', bass: 'kit', lead: 'forge:lead_saw', chords: 'patch:gugs:0.4' });
   });
   await t.test('ENSEMBLES name only presets FORGE has (by role kind), real kit styles, well-formed PATCH ids; every style has PATCH picks and compatible neighbours', async () => {
-    const bad = [], cat = Object.fromEntries((globalThis.FORGE_PRESETS || []).map(p => [p.id, p.category])), PATCH = /^(gugs:(0|128)\.\d{1,3}|jrhodes:st|vsco:[a-z0-9_]+)$/;
+    const bad = [], cat = Object.fromEntries((globalThis.FORGE_PRESETS || []).map(p => [p.id, p.category])), PATCH = /^(gugs:(0|128)\.\d{1,3}|jrhodes:st|vsco:[a-z0-9_]+)$/,
+      REC = require('fs').readFileSync(require('path').join(TOOLS, 'patch_sources.js'), 'utf8'), rec = x => { const m = /^patch:([a-z0-9]+):([a-z0-9_]+)$/.exec(x); return !!m && REC.includes('"id":"' + m[2] + '"'); };
     t.ok(Object.keys(TM.ENSEMBLES).length >= 17, 'ensembles (+ auto): ' + Object.keys(TM.ENSEMBLES).length);
     for (const [id, e] of Object.entries(TM.ENSEMBLES)) {
       if (!e.name || !e.short) bad.push(id + ': name');
       for (const [role, list] of Object.entries(e.roles)) for (const x of list) {
+        if (/^patch:/.test(x)) { if (!rec(x)) bad.push(id + ' ' + role + ' ' + x + ' (not in the PATCH BANK)'); continue; }
         if (role === 'drums') { if (!/^kit(:[a-z_]+)?$/.test(x) || (x.includes(':') && !SG.STYLES[x.split(':')[1]])) bad.push(id + ' drums ' + x); continue; }
         if (!FORGE.has(x)) { bad.push(id + ' ' + role + ' ' + x + ' (no such FORGE preset)'); continue; }
         if (role === 'texture' ? cat[x] !== 'ambient' : ['drums', 'fx'].includes(cat[x]) || (cat[x] === 'ambient' && !/^drone_/.test(x))) bad.push(id + ' ' + role + ' ' + x + ' is ' + cat[x]);
@@ -184,6 +186,32 @@ suite('data · registries, composer, MIDI files', async t => {
   const TR = [{ id: 'vol5_alberto_theme', vol: 5, title: 'Alberto', desc: 'A character theme. Warm, a little tired. Piano over rain.' }, { id: 'vol2_diner', vol: 2, title: 'Diner', desc: 'Jukebox at the diner, saturday.' },
     { id: 'vol7_sinkhole', vol: 7, title: 'Sinkhole', desc: 'Low rumble, a demon under the floor.' }, { id: 'vol3_hymn', vol: 3, title: 'Hymn', desc: 'Kitchen fire crackle, distant German hymn fragment.' }];
   const BRIEF = { scene_count: 4, roles: { leitmotif: 4 }, energy: 0.7, darkness: 0.3, intensity: { p10: 0.2, mean: 0.5, p90: 0.8 }, stems: true, chars: ['alberto'], words: [], locales: [] };
+  await t.test('TUNE inside: no lead, no double, no counter; the line sits in the chords\' octave on chord tones, rests, and never outruns its host; without TUNE nothing changes', async () => {
+    for (const style of Object.keys(SG.STYLES)) for (const form of ['song', 'loop']) for (const seed of [3, 77]) {
+      const o = { style, form, seed }, was = SG.song(o), s = SG.song(Object.assign({ tune: 'inside' }, o)), w = style + '/' + form + '/' + seed;
+      t.eq(JSON.stringify(SG.song(Object.assign({ tune: 'lead' }, o))), JSON.stringify(was), w + ': a lead on top is the song as it always was');
+      t.eq(JSON.stringify(SG.song(Object.assign({ tune: 'inside' }, o))), JSON.stringify(s), w + ': same seed, same song');
+      for (const r of ['lead', 'double', 'counter']) t.ok(!s.parts[r] || !s.parts[r].clips.length, w + ' still has a ' + r);
+      t.eq([s.sections, s.progression, s.parts.bass, s.parts.drums], [was.sections, was.progression, was.parts.bass, was.parts.drums], w + ': form, harmony, bass and drums untouched');
+      for (const [name, L] of Object.entries(s.inner)) {
+        const bars = s.sections.find(q => q.name === name).bars, per = Array(bars).fill(0);
+        for (const n of L.line) { per[Math.floor(n.t / 384)]++; t.ok(n.n >= SG.INSIDE.lo && n.n <= SG.INSIDE.hi, w + ' line at ' + n.n); t.ok(SG.chordTonesAt(s, name, n.t).includes(n.n % 12), w + ' off the chord'); }
+        t.ok(per.every((c, b) => c <= (b % 4 === 3 ? 1 : 2)), w + ' ' + name + ' too busy: ' + per);
+      }
+      for (const r of ['chords', 'pad']) for (const [pid, p] of Object.entries((s.parts[r] || {}).patterns || {})) {
+        const top = Math.max(0, ...((was.parts[r].patterns[pid] || {}).notes || []).map(n => n.v)), by = {};
+        for (const n of p.notes) { t.ok(n.d > 0 && n.t >= 0 && n.t + n.d <= p.lenBars * 384, w + ' ' + pid + ' spills'); if (top) t.ok(n.v <= Math.min(1, top * 1.13) + 0.01, w + ' ' + pid + ' louder than its part'); (by[n.n] = by[n.n] || []).push(n); }
+        for (const l of Object.values(by)) { l.sort((x, y) => x.t - y.t); for (let i = 1; i < l.length; i++) t.ok(l[i - 1].t + l[i - 1].d <= l[i].t, w + ' ' + pid + ' strikes a note that is still sounding'); }
+      }
+      for (const r of ['chords', 'pad', 'lead', 'arp']) { const p = SG.part(r, s, { seed: 5 }); if (r === 'lead') t.eq(p.clips.length, 0, w + ' re-roll brought the lead back'); }
+    }
+  });
+  await t.test('TUNE through a request: the score asks for it, the panel wins, a lead asked for by hand stays', async () => {
+    const tr = { id: 'vol5_x', vol: 5, title: 'X', desc: 'Night road.', chapters: ['vol5_ch2_a'] }, sc = { soundtrack: { tune: 'inside' }, chapters: { vol5_ch4: { tune: 'lead' } } }, q = (r, s = sc, x = tr) => TM.takeMood(x, null, TM.normOpts(r), s).tune;
+    t.eq([q({}), q({ tune: 'lead' }), q({}, null), q({}, sc, Object.assign({}, tr, { chapters: ['vol5_ch4_a'] })), q({ instruments: { lead: 'forge:lead_saw' } }), q({ roles: ['drums', 'lead'] }), q({ roles: ['chords', 'lead'] })], ['inside', 'lead', undefined, 'lead', 'lead', 'lead', 'inside']);
+    t.eq([TM.normOpts({ tune: 'sideways' }), TM.songOpts({ seed: 1, tune: 'inside' }).tune, 'tune' in TM.songOpts({ seed: 1, tune: 'lead' })], [{}, 'inside', false]);
+    t.ok(SG.checkScore({ soundtrack: { tune: 'sideways' } }).length, 'a wrong word is refused');
+  });
   await t.test('default requests compose exactly as before: no new option → varyTake changes nothing, songOpts = the old option list, same song per seed', async () => {
     const legacy = m => ({ seed: m.seed, style: m.style, form: m.form, mode: m.mode, bpm: m.bpm, density: m.density, key: m.key, motif: m.motif, motifSpec: m.motifSpec, shape: m.shape, textures: m.textures, fx: m.fx, hit: m.hit, voices: m.voices });
     for (const tr of TR) for (const seed of [1, 4242, 987654321]) for (const b of [null, BRIEF]) for (const req of [{}, { description: 'slower, a lonely piano', energy: 0.2 }, { style: 'jazz', key: 4 }]) {

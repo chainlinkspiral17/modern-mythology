@@ -58,6 +58,7 @@
    "key": "A",
    "mode": "minor",
    "style": "chamber",
+   "tune": "lead",
    "density": 0.45,
    "textures": ["amb_clock", "drone_engine"],
    "voices": {

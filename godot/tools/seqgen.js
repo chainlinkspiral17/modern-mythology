@@ -16,6 +16,9 @@
  *   SeqGen.moodFromBrief(track, brief, text)  + the MusicDirector's per-track brief (temp_briefs.json)
  *                                             + optional creative direction typed in the AUDIO DIRECTOR
  *
+ * tune: 'inside' (o.tune) writes the lead's line INTO the chords instead of on top of them: no lead, no double, no
+ *   counter-melody — see insideTune(). Absent or 'lead': a lead on top, exactly as before.
+ *
  * Notes are { t, d, n, v } — start tick, duration ticks, MIDI note,
  * velocity 0..1 — at SeqGen.PPQ ticks per quarter note.
  * Drums use General MIDI notes (36 kick, 38 snare, 39 clap, 42/46 hats,
@@ -1581,6 +1584,99 @@
     if (role === 'hit') return genHit(RR, sec, { on0: (base === 'B' || base === 'C') && formId === 'song' });
     return [];
   }
+  // ── the tune inside the music ────────────────────────────────────
+  // Andy, 2026-12-27, on six finished pieces: "there is always this lead element that feels half baked". What the leads
+  // shared: one solo sound pinned on top, high up, as loud as the drums, never resting. So here the lead part is written as
+  // always (same dice, same motif) and then taken apart: its two strongest notes a bar drop to the chords' own octave, onto
+  // chord tones, and are played BY the chords (or the pad) as accents. The lead, its double and the counter-melody go. In
+  // the big sections a slow inner line — one note a chord, moving by the smallest step — gives the ear something to follow.
+  const INSIDE = { lo: 50, hi: 69, perBar: 2, slow: [52, 67], arpTop: 77 };
+  function innerLine(lead, bars, chordAtTick) {
+    const out = [];
+    for (let b = 0; b < bars; b++) {
+      const w = x => x.d + (x.t % BEAT === 0 ? BEAT / 2 : 0) + (x.t % BAR === 0 ? BEAT / 2 : 0);
+      const ns = lead.filter(x => x.t >= b * BAR && x.t < (b + 1) * BAR).sort((a, c) => w(c) - w(a) || a.t - c.t), kept = [];
+      for (const x of ns) { if (kept.length >= (b % 4 === 3 ? 1 : INSIDE.perBar)) break; if (kept.every(k => Math.abs(k.t - x.t) >= BEAT) && !(out.length && x.t - out[out.length - 1].t < BEAT)) kept.push(x); }      // the phrase's last bar breathes
+      for (const x of kept.sort((a, c) => a.t - c.t)) {
+        const pcs = chordAtTick(x.t); if (!pcs.length) continue;
+        let n = x.n - 12; while (n > INSIDE.hi) n -= 12; while (n < INSIDE.lo) n += 12;
+        out.push({ t: x.t, d: Math.max(x.d, Math.round(BEAT * 0.9)), n: nearestPC(n, pcs, INSIDE.lo, INSIDE.hi), v: x.v });
+      }
+    }
+    for (let i = 0; i + 1 < out.length; i++) out[i].d = Math.min(out[i].d, out[i + 1].t - out[i].t);
+    return out;
+  }
+  // the line played by a host part: where the host strikes, its chord's accent is the tune's note; where it rests, a soft touch
+  function weave(notes, line) {
+    let ns = notes.map(x => Object.assign({}, x)); const mean = ns.length ? ns.reduce((a, x) => a + x.v, 0) / ns.length : 0.5;
+    for (const a of line) {
+      const on = ns.filter(x => Math.abs(x.t - a.t) <= S16), rub = x => x.n !== a.n && Math.abs(x.n - a.n) <= 1;
+      if (on.length) {
+        const top = Math.max(...on.map(x => x.v)), same = on.find(x => x.n === a.n), v = clampV(top * 1.12);
+        ns = ns.filter(x => !(on.includes(x) && rub(x)));
+        if (same) { same.v = v; continue; }
+        ns.push({ t: on[0].t, d: Math.max(6, Math.round(on.reduce((q, x) => q + x.d, 0) / on.length)), n: a.n, v });
+      } else {
+        const ringing = ns.filter(x => x.t < a.t && x.t + x.d > a.t); if (ringing.some(rub)) continue;
+        for (const x of ringing) if (x.n === a.n) x.d = Math.max(6, a.t - x.t);
+        ns.push({ t: a.t, d: a.d, n: a.n, v: clampV(mean * 0.9) });
+      }
+    }
+    return ns;
+  }
+  // one note a chord, always the nearest other chord tone: what the strings do under the guitars in "John"
+  function slowLine(bars, chordAtTick) {
+    const out = []; let n = Math.round((INSIDE.slow[0] + INSIDE.slow[1]) / 2);
+    for (let b = 0; b < bars; b++) for (const half of [0, 1]) {
+      const t = b * BAR + half * BAR / 2, pcs = chordAtTick(t), last = out[out.length - 1];
+      if (!pcs.length) continue;
+      if (last && last.key === pcs.join()) { if (last.t + last.d === t && last.d < BAR * 2) { last.d += BAR / 2; continue; } }
+      const near = []; for (let k = INSIDE.slow[0]; k <= INSIDE.slow[1]; k++) if (pcs.includes(k % 12)) near.push(k);
+      near.sort((a, c) => Math.abs(a - n) - Math.abs(c - n) || a - c); n = near.find(k => k !== n) ?? n;
+      out.push({ t, d: BAR / 2, n, key: pcs.join() });
+    }
+    return out;
+  }
+  function weaveSlow(notes, line) {
+    let ns = notes.map(x => Object.assign({}, x)); const v = clampV(ns.length ? Math.max(...ns.map(x => x.v)) : 0.45);
+    for (const a of line) {
+      ns = ns.filter(x => !(Math.abs(x.n - a.n) === 1 && x.t < a.t + a.d && x.t + x.d > a.t));       // it never leans on a neighbour
+      for (const x of ns) if (x.n === a.n && x.t < a.t && x.t + x.d > a.t) x.d = a.t - x.t;
+      ns.push({ t: a.t, d: a.d, n: a.n, v });
+    }
+    return ns;
+  }
+  const lowArp = part => { for (const p of Object.values((part || {}).patterns || {})) if (p.notes.some(x => x.n > INSIDE.arpTop)) for (const x of p.notes) x.n -= 12; };
+  const BIG = { B: 1, C: 1, loop: 1 };
+  // s: a finished song() result, changed in place. s.inner keeps each section's lines, so one part can be re-rolled later
+  function insideTune(s) {
+    s.tune = 'inside'; s.inner = {};
+    const seen = new Set();
+    for (const sec of s.sections) {
+      if (seen.has(sec.name)) continue; seen.add(sec.name);
+      const at = t => chordTonesAt(s, sec.name, t), get = r => s.parts[r] && s.parts[r].patterns[r + '_' + sec.name];
+      const lead = get('lead'), line = lead ? innerLine(lead.notes, sec.bars, at) : [], slow = BIG[baseOf(sec.name)] ? slowLine(sec.bars, at) : [];
+      s.inner[sec.name] = { line, slow };
+      let host = get('chords') ? 'chords' : get('pad') ? 'pad' : null;
+      if (line.length && !host) {                              // only a lead here: its line becomes the chords' own, soft
+        host = 'chords'; s.parts.chords.patterns['chords_' + sec.name] = { name: 'chords ' + sec.name, lenBars: sec.bars, notes: [] };
+        for (const q of s.sections) if (q.name === sec.name) s.parts.chords.clips.push({ bar: q.bar, pid: 'chords_' + sec.name });
+        s.parts.chords.clips.sort((a, b) => a.bar - b.bar);
+      }
+      for (const r of ['chords', 'pad']) { const p = get(r); if (p) p.notes = insidePart(s, r, sec.name, p.notes, sec.bars, r === host); }
+    }
+    for (const r of ['lead', 'double', 'counter']) if (s.parts[r]) { if (ROLES.includes(r)) Object.assign(s.parts[r], { patterns: {}, clips: [] }); else delete s.parts[r]; }
+    lowArp(s.parts.arp);
+    if (s.vocab && s.vocab.arrange) Object.assign(s.vocab.arrange, { counter: null, double: null });
+    return s;
+  }
+  function insidePart(s, role, name, notes, bars, host) {
+    const L = (s.inner || {})[name]; if (!L) return notes;
+    let ns = notes; if (host && L.line.length) ns = weave(ns, L.line);
+    if (role === 'pad' && L.slow.length) ns = weaveSlow(ns, L.slow);
+    return ns === notes ? notes : sortNotes(clampLen(ns, bars));
+  }
+
   function song(o = {}) {
     const pl = plan(o), { seed, st, styleId, mode, key, scale, bpm, formId, density, sections } = pl;
     const harm = { key, scale, prevVoicing: null };
@@ -1608,7 +1704,7 @@
       }
     });
     const A = pl.HP.A;
-    return {
+    const out = {
       v: 2, seed, style: styleId, styleName: st.name, key, keyName: NOTE_NAMES[key], mode, bpm, swing: st.swing, form: formId, density,
       progression: A.prog, progressionText: A.prog.map(d => romanFor(d, mode)).join(' – ') + (A.hr !== 1 ? ' (' + (A.hr < 1 ? 'two per bar' : A.hr + ' bars each') + ')' : ''),
       sections: sections.map(({ name, bar, bars }) => ({ name, bar, bars })), bars: sections.reduce((n, s) => n + s.bars, 0), parts,
@@ -1618,6 +1714,7 @@
       arrange: pl.arrange,
       harmony: Object.fromEntries(Object.entries(pl.HP).map(([k, h]) => [k, { prog: h.prog, hr: h.hr, ext: h.ext }])),
     };
+    return o.tune === 'inside' ? insideTune(out) : out;
   }
   // the chord tones (pitch classes) under tick `t` of a section of a song() result
   function chordTonesAt(s, secName, t) {
@@ -1648,8 +1745,10 @@
       if (!notes.length) return;
       const pid = role + '_' + sec.name;
       p.patterns[pid] = { name: role + ' ' + sec.name, lenBars: sec.bars, notes: sortNotes(clampLen(notes, sec.bars)) };
+      if (s.tune === 'inside' && (role === 'chords' || role === 'pad')) p.patterns[pid].notes = insidePart(s, role, sec.name, p.patterns[pid].notes, sec.bars, role === 'chords' || !(s.parts.chords && s.parts.chords.patterns['chords_' + sec.name]));
       p.clips.push({ bar: sec.bar, pid });
     });
+    if (s.tune === 'inside') { if (role === 'arp') lowArp(p); if (['lead', 'double', 'counter'].includes(role)) Object.assign(p, { patterns: {}, clips: [] }); }
     return p;
   }
 
@@ -1921,6 +2020,7 @@
       // the SOUND MAP patches this layer is written for. Only noted here: they play when a take asks for them (temp_maker
       // `soundMap`), so every score written before them composes and sounds as it did. Picked without touching R's dice
       if (L.grains) { m.grains = Object.assign({}, m.grains || {}); for (const [r, v] of Object.entries(L.grains)) m.grains[r] = Array.isArray(v) ? v[hash(t.id + ':grains:' + r + ':' + (m.seed || 0)) % v.length] : v; }
+      if (L.tune === 'inside' || L.tune === 'lead') m.tune = L.tune;      // where the melody lives (insideTune)
       if (L.feel) feel.push(String(L.feel));
     };
     for (const L of layers) take(L);
@@ -1958,6 +2058,7 @@
         if (!Array.isArray(sec) || !sec[0] || !(+sec[1] > 0)) bad.push(where + ': shape ' + JSON.stringify(sec));
         else if (sec[2] !== undefined && sec[2] !== null) for (const r of arr(sec[2])) if (!SHAPE_ROLES.includes(r)) bad.push(where + ': shape ' + sec[0] + ' role ' + r);
       }
+      if (L.tune !== undefined && L.tune !== 'inside' && L.tune !== 'lead') bad.push(where + ': tune ' + L.tune);
       if (L.motifSpec && !(Array.isArray(L.motifSpec.rhythm) && Array.isArray(L.motifSpec.degrees))) bad.push(where + ': motifSpec');
     };
     layer('soundtrack', score.soundtrack);
@@ -2078,7 +2179,7 @@
     return m;
   }
 
-  const API = { PPQ, BAR, S16, GM, SCALES, STYLES, FORMS, PROGS, NOTE_NAMES, FORGE_POOLS, SONG_SHAPES, SOUNDS, SOUND_FALLBACK, TEXTURE_FOR, FX_FOR, HIT_FOR, PERC_FOR, rng, hash, deg2midi, chordPCs, song, part, presetFor,
+  const API = { INSIDE, insideTune, PPQ, BAR, S16, GM, SCALES, STYLES, FORMS, PROGS, NOTE_NAMES, FORGE_POOLS, SONG_SHAPES, SOUNDS, SOUND_FALLBACK, TEXTURE_FOR, FX_FOR, HIT_FOR, PERC_FOR, rng, hash, deg2midi, chordPCs, song, part, presetFor,
     ROLES, ARR_ROLES, SHAPE_ROLES, ARRANGE, PERC_KITS, chordTonesAt,
     moodFromText, moodFromBrief, applyDirection, romanFor, soundsFromText, motifOf, volumeKey, keyOf, applyScore, checkScore, chapterOf, inScale };
   API.plan = plan;                                           // remix.js: a song's plan without its notes

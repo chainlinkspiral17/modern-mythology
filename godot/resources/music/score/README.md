@@ -18,6 +18,7 @@ Any layer may set (all optional; a list or `[lo, hi]` is picked per take seed):
 | `density` | 0–1, or `[lo, hi]` (how busy the parts are) |
 | `voices` | `{ role: FORGE preset id or [ids] }` — roles: drums (`kit`), bass, chords, lead, pad, counter, arp, double, perc (`kit`), texture, fx |
 | `grains` | `{ role: "grain:<patch id>" or [ids] }` — SOUND MAP patches (`tools/sound_map.html`, `resources/music/sound_map/patches.json`). Played only when a take is made with the SOUND MAP on; otherwise ignored. `sound_map.json` is written by that page |
+| `tune` | `"inside"`: the melody is played by the chords and the pad, in their own octave, with rests, and nothing solos on top (`SeqGen.insideTune`); `"lead"`: a lead plays it. The whole soundtrack asks for `inside` since 2026-12-27; Volume 5 chapter 4 keeps its lead. Absent everywhere: a lead |
 | `textures` | `[ambience preset ids]` (≤ 2 play) or `"none"` |
 | `fx` / `hit` | a transition / hit preset id, or `"none"` |
 | `motif` | a character key (their leitmotif), or `null` |

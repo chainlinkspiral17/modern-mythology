@@ -1449,6 +1449,26 @@ fallback. `locale_ambient_audit` counts a bed covered by the same order.
 - **Not tested:** a real browser, a MIDI keyboard, and how it sounds to a person. Next targets: Andy's ear on the chapter 2
   sample, more patches for characters, the rest of the game's tracks on the map.
 
+### 2026-12-27 — The tune goes inside the music, not on top of it (composer, draft 1)
+
+- **What Andy heard, on six finished pieces:** "there is always this lead element that feels half baked and not at all
+  appropriate across most three tracks." The leads shared one fault: a single solo sound pinned on top, high up, as loud as
+  the drums, never resting. New drafts of the same pieces with that part gone were "fine".
+- **What the composer does now:** `tune: "inside"` in the score, TUNE in the Audio Director and the DAW. The lead is still
+  written, then its two strongest notes a bar drop into the chords' octave, onto chord tones, and the chords or the pad play
+  them as accents. The lead, its double and the counter-melody go. Big sections get a slow inner line on the pad.
+- **It is the default for the whole soundtrack.** Volume 5 chapter 4 keeps its lead, because Andy said "the music fits ch 4."
+  Asking for a lead by hand still gets one, and an old take made again keeps the one it had.
+- **Do the job after composing, not during.** The new step takes a finished song apart, so with TUNE off 1,248 songs came out
+  byte for byte the same as before.
+- **Measure a bare lead:** the share of time one tone holds half of 450 to 2500 Hz. Same trip-hop song, same seed: 52% with a
+  lead on top, 32% with the tune inside.
+- **Recorded instruments sit far below the synths they replace.** The upright piano was 14 dB under; the tune was in the file and
+  could not be heard. Two new ensembles, worn band and haunted room, carry measured trims (`PATCH_TRIM`).
+- **Slower, darker and chopped does not rescue a piece with nothing working.** Three drafts of one went that way: "Don't bother."
+- **Not tested:** a real browser, and how the composer's own pieces sound to a person. Next targets: Andy's ear on one, then
+  the layered synths from the same night as instruments the composer can pick.
+
 ## TEMPLATE
 
 ```

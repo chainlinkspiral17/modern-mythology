@@ -216,6 +216,18 @@
         lead: ['pluck_kalimba', 'keys_vibes', 'bell_music_box', 'winds_flute', 'keys_celesta'], pad: ['pad_tape_wobble', 'pad_dusk', 'pad_velvet'], texture: ['amb_vinyl', 'amb_tape_hiss', 'amb_rain'] },
       patch: { drums: ['gugs:128.40', 'gugs:128.8'], bass: ['gugs:0.33', 'gugs:0.32', 'gugs:0.35'], chords: ['jrhodes:st', 'gugs:0.4', 'gugs:0.5', 'gugs:0.0'], lead: ['gugs:0.11', 'gugs:0.12', 'gugs:0.10', 'gugs:0.108', 'gugs:0.73'], pad: ['gugs:0.49', 'gugs:0.89', 'gugs:0.52'] } },
   };
+  // Recorded instruments (PATCH BANK ids, all CC0) for the two rooms Andy's six pieces were built in (2026-12-27): John's
+  // electric guitars and strings, the mirror's worn piano. They download the first time. Made for a tune INSIDE the music.
+  ENSEMBLES.band = { name: 'worn band', short: 'band', fits: ['post_rock', 'trip_hop', 'lofi', 'boom_bap', 'noir', 'minimal', 'motorik', 'folk'],
+    roles: { drums: ['patch:virtuosity:programs_08_vintage_mic', 'patch:rusty:programs_02_basic'], bass: ['patch:growly:growlybass_clean'],
+      chords: ['patch:bgguitars:programs_04_green_twang', 'patch:bgguitars:programs_07_black_twang'], pad: ['patch:vsco:violaenssusvib_quiet', 'strings_silver'], texture: ['amb_vinyl', 'amb_tape_hiss'] } };
+  ENSEMBLES.haunted = { name: 'haunted room', short: 'haunted', fits: ['trip_hop', 'dark_drone', 'synth_horror', 'noir', 'ambient', 'piano', 'lofi'],
+    roles: { drums: ['patch:virtuosity:programs_08_vintage_mic', 'kit:trip_hop'], bass: ['patch:growly:growlybass_clean', 'bass_sub'],
+      chords: ['patch:vsco:uprightpiano', 'patch:jrhodes:st'], pad: ['strings_noir', 'pad_tape_wobble', 'choir_crypt'], texture: ['amb_vinyl', 'drone_engine'] } };
+  // dB on top of the role's starting level: these recordings are much quieter than the synths they stand in for (measured
+  // stem against stem, 2026-12-27). Only where an ensemble or the score names them; an INSTRUMENTS pick plays as it did
+  const PATCH_TRIM = { 'patch:virtuosity:programs_08_vintage_mic': 7, 'patch:rusty:programs_02_basic': 5, 'patch:bgguitars:programs_04_green_twang': 9,
+    'patch:bgguitars:programs_07_black_twang': 5, 'patch:vsco:uprightpiano': 14, 'patch:jrhodes:st': 7, 'patch:vsco:violaenssusvib_quiet': 13 };
   // ── TODO(new FORGE presets) — the ONE place to append them after the FORGE preset merge (guitars, orchestral solos /
   // sections, world instruments, pianos / organs, choirs, synths): { ensemble id: { role: [preset ids …] } } is added onto
   // ENSEMBLES[id].roles below, after the ids already there. Safe to add before a preset ships: ids FORGE doesn't have are
@@ -339,7 +351,7 @@
       const part = song.parts[role]; if (!part || !part.clips.length) continue;
       let dev, ch = 1;
       if (rt.map[role] && (emuDev || hwDev)) { dev = emuDev || hwDev; ch = rt.map[role]; }
-      else if (/^grain:/.test(part.preset || '')) dev = await deviceFor(E, role, part.preset);   // a SOUND MAP patch named as a voice
+      else if (/^(grain|patch):/.test(part.preset || '') && (!/^patch:/.test(part.preset) || root.PatchBank)) { dev = await deviceFor(E, role, part.preset); if (!/^(drums|perc)$/.test(role)) monoVoice(E, dev, role); }   // a SOUND MAP patch or a recorded instrument named as a voice
       else if (rt.patch && root.PatchBank && ((PATCH_POOLS[song.style] || {})[role] || (PATCH_PICKS[song.style] || PATCH_PICKS.lofi)[role])) {   // arrangement parts: no picks → FORGE / KIT
         const pool = (PATCH_POOLS[song.style] || {})[role], base = (PATCH_PICKS[song.style] || PATCH_PICKS.lofi)[role];
         const ep = ens && ens.patch && ens.patch[role];        // an ensemble's own PATCH BANK family for this role
@@ -352,7 +364,7 @@
       else { const pr = havePreset(part.preset) ? part.preset : SG().presetFor(song.style, role, song.seed); dev = await E.addDevice(typeof root.ForgeSynth === 'function' ? 'forge' : 'basic', { name: role.toUpperCase() + ' · ' + pr, preset: pr }); monoVoice(E, dev, role); }
       const t = E.addTrack('midi', { name: role, role, deviceId: dev.id, channel: ch, color: COLORS[role] });
       t.patterns = part.patterns; t.clips = part.clips;
-      if (dev !== emuDev && dev !== hwDev) dev.mix.vol = ROLE_LEVEL[role];   // a starting balance with headroom
+      if (dev !== emuDev && dev !== hwDev) dev.mix.vol = ROLE_LEVEL[role] * Math.pow(10, (dev.type === 'patch' && PATCH_TRIM[part.preset] || 0) / 20);   // a starting balance with headroom
       else t.vel = ROLE_VEL[role];
     }
     // the sound-design layer: always FORGE (beds / risers / hits); a preset this FORGE lacks → its nearest older sound
@@ -413,6 +425,8 @@
     if (o.seed !== undefined && o.seed !== null && o.seed !== '' && Number.isFinite(+o.seed)) r.seed = Math.round(+o.seed);
     // TAPE: the whole take through a tape machine (tape_model.js) after rendering
     if (o.tape && TMg() && TMg().MACHINES[o.tape]) r.tape = o.tape;
+    // TUNE: 'inside' (the melody is played by the chords, no lead on top) or 'lead'; absent → the score bible's
+    if (o.tune === 'inside' || o.tune === 'lead') r.tune = o.tune;
     // SOUND MAP: the patches the score bible gives this chapter / character play their parts
     if (o.soundMap) r.soundMap = true;
     if (/^vol\d+_ch\d+$/.test(o.chapter || '')) r.chapter = o.chapter;      // written for this chapter (a track the scenes play in several leans toward one of them by seed otherwise)
@@ -443,6 +457,10 @@
     if (o.textures !== undefined) m.textures = o.textures === 'none' ? 'none' : o.textures.slice();
     if (o.fx !== undefined) m.fx = o.fx;
     if (o.hit !== undefined) m.hit = o.hit;
+    // TUNE: the panel's choice; else a lead asked for by hand (an instrument for it, "a sax lead" in the direction, PARTS
+    // with a lead and nothing to carry the line) keeps its lead; else the score bible's
+    if (o.tune) m.tune = o.tune;
+    else if (m.tune === 'inside' && ((o.instruments && o.instruments.lead) || (o.roles && o.roles.includes('lead') && !o.roles.includes('chords') && !o.roles.includes('pad')) || (o.description && (S.soundsFromText(o.description).voices || {}).lead))) m.tune = 'lead';
     return m;
   }
   // a take's own choices on top of its mood (needs the take's seed): VARIETY (its style), ENSEMBLE (its line-up), FEEL
@@ -489,7 +507,7 @@
     const out = {}, forge = root.FORGE_PRESETS ? havePreset : () => true;
     for (const [role, list] of Object.entries(ens.roles || {})) {
       if (skip[role] || !Array.isArray(list)) continue;
-      const ok = role === 'drums' ? list.filter(x => /^kit(:[a-z_]+)?$/.test(x)) : list.filter(forge);
+      const rec = x => /^patch:/.test(x), ok = list.filter(x => rec(x) ? !root.FORGE_PRESETS || !!root.PatchBank : role === 'drums' ? /^kit(:[a-z_]+)?$/.test(x) : forge(x));
       if (ok.length) out[role] = ok[mixHash(String(seed) + ':ens:' + role) % ok.length];
     }
     for (const [role, from] of Object.entries(ens.link || {})) if (!skip[role] && out[from]) out[role] = out[from];
@@ -500,7 +518,7 @@
     const p = ensemblePicks(ens, seed, skip);
     m.voices = Object.assign({}, m.voices || {});
     for (const [role, v] of Object.entries(p)) {
-      if (role === 'drums') m.kit = v.split(':')[1] || 'standard';
+      if (role === 'drums' && !/^patch:/.test(v)) m.kit = v.split(':')[1] || 'standard';
       else if (role === 'texture') { if (m.textures === undefined) m.textures = [v]; }
       else m.voices[role] = v;
     }
@@ -516,6 +534,7 @@
     if (m.feel) s.feel = m.feel;
     if (m.kit) s.kit = m.kit;
     if (m.ensemble) s.ensemble = m.ensemble;
+    if (m.tune === 'inside') s.tune = 'inside';
     return s;
   }
   // the score bible: every resources/music/score/*.json merged (soundtrack / volumes / chapters / characters / tracks)
@@ -804,7 +823,7 @@
             voices: m.voices || undefined, motifSpec: m.motifSpec || undefined, shape: m.shape || undefined, scored: m.scored || undefined, vocab: song.vocab,
             // what this take got from the panel's choices (absent when nothing was asked) — ⟳ AGAIN / loadTake rebuild from it
             ensemble: m.ensemble || undefined, kit: m.kit || undefined, drop: m.drop || undefined, feel: m.feel || undefined, harmony: m.harmony || undefined,
-            ext: m.ext || undefined, prog: m.progFamily || undefined, variety: o.variety || undefined, tape: o.tape || undefined };
+            ext: m.ext || undefined, prog: m.progFamily || undefined, tune: song.tune || undefined, variety: o.variety || undefined, tape: o.tape || undefined };
           const entry = { id: t.id, style: song.style, mode: song.mode, bpm: mood.bpm, sec: +sec.toFixed(3), bars, lufs: r.mastered ? +r.mastered.after.toFixed(1) : null, seed: song.seed };
           say('write', 'saving…');
           // the recordings the grains came from, and a flag when one isn't cleared (a release build then never plays the take)
@@ -889,6 +908,6 @@
     routing, compose, loadBriefs, loadScore, normOpts, takeMood, readApprovals, seedsUsed, nextSeed, arrangeTo, deviceFor, setInstrument,
     padLayer, texturePreset, shapeArrangement, instrumentsOf, loadTake, stageEdit, stemGroups, sumChannels, render, takeStamp, writeTake, writeTempToGame, makeTakes,
     // the MAKE TAKES panel's choices: instrument families, take variety, feel, harmony colour, sound design
-    ENSEMBLES, ENSEMBLE_MORE, STYLE_COMPAT, VARIETY, FEELS, HARMONY, INSTR_SPEC, progFamilies, homeKey, soundChoices, varyTake, restyle, ensemblePicks, applyEnsemble, songOpts, specOf,
+    ENSEMBLES, PATCH_TRIM, ENSEMBLE_MORE, STYLE_COMPAT, VARIETY, FEELS, HARMONY, INSTR_SPEC, progFamilies, homeKey, soundChoices, varyTake, restyle, ensemblePicks, applyEnsemble, songOpts, specOf,
   };
 })(typeof window !== 'undefined' ? window : globalThis);
