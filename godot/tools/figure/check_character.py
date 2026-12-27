@@ -32,6 +32,7 @@ def film(model, tall=1.75, face=True):
     shots = [shot('front', front, [0, .92, 0], 27, [cue()]), shot('left', [4.6, 1.05, 0], [0, .92, 0], 27, [cue()]), shot('back', [0, 1.05, -4.6], [0, .92, 0], 27, [cue()]),
              shot('head left and right', close, [0, 1.6, 0], 24, [cue(look=[4, 1.55, 2.6], now=True), cue(look=[-4, 1.55, 2.6], now=False, at_s=1.6)]),
              shot('back of the head', [.7, 1.75, -1.1], [0, 1.6, 0], 26, [cue()]),
+             *[shot('hair: ' + n, [x, 1.5, z], [0, 1.52, .03], 24, [cue(look=v)]) for n, x, z, v in (('looking left, the right side', -.6, .72, [4, 1.5, .6]), ('looking right, the left side', .6, .72, [-4, 1.5, .6]), ('looking up, from the right', -.7, .55, [2, 3, 1.2]), ('looking down, from behind', .6, -.75, [-.7, .8, .5]))],
              shot('hands', [0, 1.3, 2.3], [0, 1.15, 0], 30, [cue(do='hands', r=hand(-1, [-.16, 1.15, .42], [.2, .1, 1], [0, 1, .1]), l=hand(1, [.16, 1.15, .42], [-.2, 0, 1], [0, -1, .1])), cue(do='hands', now=False, at_s=1.2, r=hand(-1, [-.24, 1.42, .30], [0, 1, .2], [0, -.2, 1]), l=hand(1, [.30, 1.02, .30], [0, .2, 1], [-1, 0, 0]))], 4),
              shot('reaching', [2.0, 1.4, 1.9], [0, 1.2, .1], 32, [cue(do='hands', r=hand(-1, [-.25, 1.35, .55], [0, 0, 1], [0, -1, 0]), l=hand(1, [.12, 1.62, .16], [-.4, .8, 0], [-.8, -.1, -.3]))]),
              shot('sitting', [1.7, 1.1, 2.6], [0, .75, 0], 32, [cue(do='sit', seat=.46)]), shot('walking', [2.6, 1.0, 2.6], [0, .9, 0], 32, [cue(at=[-1.3, 0, 0], yaw=1.5708, do='walk', to=[1.3, 0, 0], speed=.95, look=None)], 2.6),
@@ -61,7 +62,7 @@ def main():
 
     miss = [v for v in NEED if v not in s['shapes']]; say('mouth', not miss, 'nine speech shapes, matched to the voice' if not miss else 'it cannot speak: no %s. wrap_hero.py gives it a mouth' % ', '.join(miss))
     for what, ok, words in hp.tell(hp.judge(a.skin or glb, hard, [x['name'] for x in hp.shots(tall)])[0]): say(what, ok, words)
-    say('head and hood', True, 'yours to judge: look at the back of the head in the pictures, for frayed hair or half a hood')
+    say('head and hood', True, 'yours to judge: look at the back of the head in the pictures, for frayed hair or half a hood, and at the four of the hair: no scrap of skin in it, no lock left on the shoulder, no slit under the jaw')
     say('hands', True, '%d finger bones a hand%s' % (s['fingers'] // 2, '' if s['fingers'] > 8 else ': the fingers move together'))
     thin, far = {}, {}
     for row in rows:

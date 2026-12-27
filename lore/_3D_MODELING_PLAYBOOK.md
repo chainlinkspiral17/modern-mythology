@@ -399,6 +399,16 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2026-12-27 · a body that passes on the grey floor can still tear in its room (Graciela, Mr. Henderson, Maya, Ben, Sam)
+
+- **Test the poses the scenes use.** `scene_poses.py` plays every beat of a staged chapter without its set and measures each person in it. Eighteen people had passed 23 made-up poses; five still showed faults in the prologue, all from behind or with the head up.
+- **Look from behind, hands out, old and new side by side.** Numbers missed what a page of pictures showed at once: a rule that mended one man's shirt left half a sleeve hanging on six others, and grey patches on a plaid one. Whoever changes `solid_body.py` looks at all of them again.
+- **A cardigan over the arms is one sheet, not two sleeves.** With no groove between back and arm it stays whole and only the forearm is cut free (`drape`).
+- **Loose sleeve or coat front? No number tells.** `hard_poses.py` finds the cloth ("sheet"), somebody looks, and the answer is written in `SLEEVES`.
+- **Hair on a shoulder is hair.** By colour and by what it hangs from, not by how near the shirt is.
+- **The shadow painted in the crease of a collar belongs to the collar.** On the neck it turns with the head and reads as torn scraps (`ledges`).
+- **A hand sculpted on a thigh leaves its print in the paint** (`handprint`); but beige slacks and a flowered dress are no print.
+
 ### 2026-12-27 · one step makes a body solid, and it is judged by what people do (Dante, then seventeen others)
 
 Andy: "when characters lean their heads down to look at something, their jaws/necks collapse", "Fix one character first then apply it
