@@ -704,6 +704,7 @@ func _bring(id: String, c: Dictionary) -> void:
 		var sk := fig.find_children("*", "Skeleton3D", true, false)[0] as Skeleton3D
 		var b := BodyPlay.new()
 		b.wear(sk, 11.0, String(c["model"]).trim_suffix("_live"))
+		b.hold = String(BodyPlay.HOLDS.get(String(c["model"]).trim_suffix("_live"), ""))
 		w["body"] = b
 		w["bones"] = sk
 		for mi: MeshInstance3D in fig.find_children("*", "MeshInstance3D", true, false):
@@ -1510,8 +1511,13 @@ func _people(delta: float) -> void:
 			b.set("talking", 0.35 + 0.2 * sin(_clock * 9.0) if talks else 0.0)
 			b.call("step", delta)
 			var sk: Skeleton3D = w["bones"]
-			sk.set_bone_pose_rotation(sk.find_bone("neck"), ((b.call("level") as Basis) * Basis.from_euler(Vector3(aim.x * 0.4, aim.y * 0.4, 0))).get_rotation_quaternion())
-			sk.set_bone_pose_rotation(sk.find_bone("head"), Quaternion.from_euler(Vector3(aim.x * 0.6 + sin(_clock * 0.7) * 0.015, aim.y * 0.6 + sin(_clock * 0.43) * 0.02, 0)))
+			var on_neck := ((b.call("level") as Basis) * Basis.from_euler(Vector3(aim.x * 0.4, aim.y * 0.4, 0))).get_rotation_quaternion()
+			var on_head := Quaternion.from_euler(Vector3(aim.x * 0.6 + sin(_clock * 0.7) * 0.015, aim.y * 0.6 + sin(_clock * 0.43) * 0.02, 0))
+			if b.call("has_neck"):
+				b.call("head_to", on_neck * on_head)
+			else:
+				sk.set_bone_pose_rotation(sk.find_bone("neck"), on_neck)
+				sk.set_bone_pose_rotation(sk.find_bone("head"), on_head)
 
 
 ## {"prop": "sedan", "leaves": wing, "lit": true, "drive": [[seconds, x, y, z, yaw°], …]}; without a way it stands where it was painted

@@ -1000,7 +1000,10 @@ func _move_face(delta: float) -> void:
 		body.talking = clampf(loud, 0.0, 1.0)
 		body.step(delta)
 		level = body.level().get_rotation_quaternion()
-	for part: Array in [["neck", NECK_SHARE], ["head", 1.0 - NECK_SHARE]]:
+	if body != null and body.has_neck():       # a neck of its own bones: the whole turn at once, and it deals it out itself
+		var t := Quaternion.from_euler(h * NECK_SHARE + Vector3(aim.x, aim.y, 0.0) * 0.42) * Quaternion.from_euler(h * (1.0 - NECK_SHARE) + Vector3(aim.x, aim.y, 0.0) * 0.58)
+		body.head_to(level * t)
+	for part: Array in [["neck", NECK_SHARE], ["head", 1.0 - NECK_SHARE]] if body == null or not body.has_neck() else []:
 		if int(_bone.get(part[0], -1)) >= 0:
 			var own := Quaternion.from_euler(h * float(part[1]) + Vector3(aim.x, aim.y, 0.0) * (0.42 if part[0] == "neck" else 0.58))
 			_bones.set_bone_pose_rotation(int(_bone[part[0]]), level * own if part[0] == "neck" else own)

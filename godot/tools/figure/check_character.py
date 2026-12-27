@@ -9,17 +9,22 @@ each way, hands turned, sitting, walking, saying a recorded line. Out come
 check.json (what was measured, what to mend) and sheet.jpg (what it looks like),
 which the Hero Tool shows before anybody puts the figure into a scene.
 
+DRAFT 2 (2026-12-27): it passed people whose necks folded when they looked down,
+because nobody looked down here. hard_poses.py adds what it had left out: down,
+up, over both shoulders, bowing, leaning, talking with the head down, sitting,
+reaching, gripping. What it finds, solid_body.py mends.
+
   python3 godot/tools/figure/check_character.py john_frank_live --out DIR [--godot godot]
 """
 import argparse, glob, json, os, shutil, subprocess, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); GODOT = os.path.normpath(os.path.join(HERE, '..', '..')); sys.path.insert(0, HERE)
-import joints as jt
+import joints as jt, hard_poses as hp
 from rig_body import read
 NEED = ['v_aa', 'v_eh', 'v_ee', 'v_oh', 'v_oo', 'v_mm', 'v_ff', 'v_ll', 'v_ss']; LINE = 'vol5_ch0_frasier/012'; ME = 'frasier'          # one line for everybody; the track says who speaks it
 
 
-def film(model):
+def film(model, tall=1.75, face=True):
     cue = lambda **k: dict({'who': ME, 'at': [0, 0, 0], 'yaw': 0, 'do': 'stand', 'look': [0, 1.55, 6], 'now': True}, **k)
     shot = lambda name, frm, look, fov, cues, t=3: dict(name=name, **{'from': frm}, look=look, fov=[fov, fov], t=t, hand=0, fx={'lens': 0}, cues=cues)
     hand = lambda x, at, f, p, c=.2: {'at': at, 'fingers': f, 'palm': p, 'curl': c}
@@ -30,9 +35,9 @@ def film(model):
              shot('hands', [0, 1.3, 2.3], [0, 1.15, 0], 30, [cue(do='hands', r=hand(-1, [-.16, 1.15, .42], [.2, .1, 1], [0, 1, .1]), l=hand(1, [.16, 1.15, .42], [-.2, 0, 1], [0, -1, .1])), cue(do='hands', now=False, at_s=1.2, r=hand(-1, [-.24, 1.42, .30], [0, 1, .2], [0, -.2, 1]), l=hand(1, [.30, 1.02, .30], [0, .2, 1], [-1, 0, 0]))], 4),
              shot('reaching', [2.0, 1.4, 1.9], [0, 1.2, .1], 32, [cue(do='hands', r=hand(-1, [-.25, 1.35, .55], [0, 0, 1], [0, -1, 0]), l=hand(1, [.12, 1.62, .16], [-.4, .8, 0], [-.8, -.1, -.3]))]),
              shot('sitting', [1.7, 1.1, 2.6], [0, .75, 0], 32, [cue(do='sit', seat=.46)]), shot('walking', [2.6, 1.0, 2.6], [0, .9, 0], 32, [cue(at=[-1.3, 0, 0], yaw=1.5708, do='walk', to=[1.3, 0, 0], speed=.95, look=None)], 2.6),
-             shot('speaking', close, [0, 1.58, 0], 17, [cue(), {'at_s': .1, 'say': LINE}], 4.4)]
+             shot('speaking', close, [0, 1.58, 0], 17, [cue(), {'at_s': .1, 'say': LINE}], 4.4)] + hp.shots(tall)
     return {'splat': '', 'brush': False, 'light': {'ambient': [.75, .8, .9], 'ambient_energy': .55, 'lamps': [{'at': [1.6, 2.6, 2.6], 'energy': 2.2, 'range': 9, 'color': [1, .95, .88]}, {'at': [-2.2, 2.4, -2.4], 'energy': 1.2, 'range': 9, 'color': [.8, .88, 1]}]},
-            'cast': {ME: {'model': model, 'at': [0, 0, 0], 'yaw': 0, 'key': [1.0, 1, .9, .8], 'lift': .3}}, 'shots': shots}
+            'cast': {ME: {'model': model, **({} if face else {'face': False}), 'at': [0, 0, 0], 'yaw': 0, 'key': [1.0, 1, .9, .8], 'lift': .3}}, 'shots': shots}
 
 
 def shell(glb):
@@ -48,17 +53,14 @@ def main():
     say = lambda what, ok, words: (tell.append(dict(what=what, ok=bool(ok), says=words)), print(('ok    ' if ok else 'MEND  ') + what + ': ' + words))
     J = json.loads(open(glb, 'rb').read()[20:20 + int.from_bytes(open(glb, 'rb').read(16)[12:16], 'little')]); names = [n.get('name') for n in J['nodes']]
     if 'arm_l' not in names: raise SystemExit('%s has no body bones the game knows: tools/figure/rig_body.py or adopt_rig.py first' % a.model)
-    s = shell(a.skin or glb); f = s['fig']; name = '_check_' + a.model; spec = os.path.join(GODOT, 'resources/stages', name + '.json'); json.dump(film(a.model), open(spec, 'w')); tmp = os.path.join(a.out, 'stills'); shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp); poses = os.path.join(a.out, 'poses.jsonl')
+    s = shell(a.skin or glb); f = s['fig']; tall = float(f.P[:, 1].max()); easy = len(film(a.model)['shots']) - len(hp.shots()); name = '_check_' + a.model; spec = os.path.join(GODOT, 'resources/stages', name + '.json'); json.dump(film(a.model, tall, bool(s['shapes'])), open(spec, 'w')); tmp = os.path.join(a.out, 'stills'); shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp); poses = os.path.join(a.out, 'poses.jsonl')
     cmd = a.godot.split() + ['--path', GODOT, '--rendering-driver', 'opengl3', '--audio-driver', 'Dummy', '--resolution', a.size, 'res://tools/StageFilm.tscn', '--', '--film', 'resources/stages/%s.json' % name, '--stills', os.path.abspath(tmp), '--poses', os.path.abspath(poses), '--room', '0']
     r = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, errors='replace'); os.remove(spec); pics = sorted(glob.glob(tmp + '/*.jpg'))
     if len(pics) < 10: print(r.stdout[-1500:]); raise SystemExit('Godot took no pictures')
-    rows = [json.loads(l) for l in open(poses) if l.endswith('}\n')]
+    rows = [json.loads(l) for l in open(poses) if l.endswith('}\n')]; hard = [dict(x, node=int(x['node']) - easy) for x in rows if int(x['node']) >= easy]; rows = [x for x in rows if int(x['node']) < easy]
 
     miss = [v for v in NEED if v not in s['shapes']]; say('mouth', not miss, 'nine speech shapes, matched to the voice' if not miss else 'it cannot speak: no %s. wrap_hero.py gives it a mouth' % ', '.join(miss))
-    # the jaw goes with the head: points round the mouth, seen from the head's bone, in every pose
-    head, neck = f.at[f.id['head']], f.at[f.id['neck']]; top = f.P[:, 1].max(); near = f.P[(f.P[:, 1] > head[1] - .03) & (f.P[:, 2] > head[2] + .03) & (np.abs(f.P[:, 0]) < .06)]; chin = near[:, 1].min() if len(near) else head[1]; k = np.where((f.P[:, 1] > head[1] - .01) & (f.P[:, 1] < head[1] + .13) & (f.P[:, 2] > head[2] + .05) & (np.abs(f.P[:, 0] - head[0]) < .05))[0]
-    lag = 1000 * max((np.linalg.norm((f.pose(row['who'][ME], k) - np.array(row['who'][ME]['head'][:3])) @ jt.qmat(np.array([row['who'][ME]['head'][3:]]))[0] - (f.P[k] - head), axis=1).max() for row in rows), default=0) if len(k) else 0
-    say('jaw', lag < 6, 'chin and mouth stay with the skull (%.0f mm at most)' % lag if lag < 6 else 'part of the face stays behind by %.0f mm when the head turns: fix_neck.py' % lag)
+    for what, ok, words in hp.tell(hp.judge(a.skin or glb, hard, [x['name'] for x in hp.shots(tall)])[0]): say(what, ok, words)
     say('head and hood', True, 'yours to judge: look at the back of the head in the pictures, for frayed hair or half a hood')
     say('hands', True, '%d finger bones a hand%s' % (s['fingers'] // 2, '' if s['fingers'] > 8 else ': the fingers move together'))
     thin, far = {}, {}
@@ -80,7 +82,7 @@ def main():
     say('joints', not bad, 'every limb keeps its thickness (thinnest: %s %.0f%%)' % min(((k_, v) for k_, v in worst.items()), key=lambda x: x[1]) if not bad else 'it deflates at the ' + ', '.join('%s (%.0f%%)' % x for x in bad.items()) + ': soft_joints.py')
 
     import cv2
-    order = [json.loads(json.dumps(x))['name'] for x in film(a.model)['shots']]; tiles = []
+    order = [x['name'] for x in film(a.model)['shots']]; tiles = []
     for i, nm in enumerate(order):
         for ab in ('ab' if nm in ('head left and right', 'hands', 'speaking') else 'b'):
             p = os.path.join(tmp, 'n%02d_0%s.jpg' % (i, ab)); im = cv2.resize(cv2.imread(p), (480, 480), interpolation=cv2.INTER_AREA); cv2.putText(im, nm, (12, 466), cv2.FONT_HERSHEY_SIMPLEX, .6, (235, 235, 235), 1, cv2.LINE_AA); tiles.append(im)

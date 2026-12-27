@@ -67,7 +67,10 @@ def _work(what, m, mp, key):
             url = (d.get("output") or d.get("result") or {}).get("rigged_character_glb_url")
             if not url: raise RuntimeError("Meshy finished without a model: %s" % json.dumps(d)[:300])
             got = RIGS / (m + ".glb"); mp.http_download(url, got); live = m + ("_live" if not (HEROES / (m + "_live.glb")).exists() else "_rig_live"); to = HEROES / (live + ".glb")
-            an._say("Giving it the bones this game moves"); an._run([an.python(), str(HERE / "adopt_rig.py"), str(got), str(to)]); an._run([an.python(), str(HERE / "soft_joints.py"), str(to)]); _import(); m = live
+            an._say("Giving it the bones this game moves"); an._run([an.python(), str(HERE / "adopt_rig.py"), str(got), str(to)]); an._run([an.python(), str(HERE / "soft_joints.py"), str(to)])
+            try: an._say("Making neck, arms and collar solid"); an._run([an.python(), str(HERE / "solid_body.py"), str(to)])
+            except Exception as ex: an._say("The neck step could not read this figure (%s); the checks will say what that means" % ex)      # noqa: BLE001
+            _import(); m = live
         _check(m)
         with an._lock: an._job.update(running=False, ok=True, place=m)
         an._say("Done.")

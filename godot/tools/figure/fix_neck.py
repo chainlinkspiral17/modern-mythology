@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """fix_neck.py — the jaw belongs to the skull (draft 1, 2026-12-24).
 
+SUPERSEDED (2026-12-27) by solid_body.py, which needs no numbers. Kept for figures made with it.
+
 Andy: "John's model is looking deformed. His jaw looks broken, too." The split
 between the neck bone and the head bone ran level through the chin, so chin,
 lower teeth and tongue stayed behind when a head turned. A skull ends along a

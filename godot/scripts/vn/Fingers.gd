@@ -140,6 +140,10 @@ static func _part(sk: Skeleton3D, who: String) -> void:
 	if raw.size() != n * 15 or raws.size() != ns * 18:
 		push_warning("Fingers: %s could not be read" % file)
 		return
+	if sk.find_bone("nk1") >= 0:           # tools/figure/solid_body.py has parted arm and coat in the figure itself
+		n = 0
+		if ns == 0:
+			return
 	var cell := _cells(raw, n)
 	var cells := _cells(raws, ns)
 	var low := float(j.get("cut_below", -9.0))

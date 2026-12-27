@@ -399,6 +399,33 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2026-12-27 · one step makes a body solid, and it is judged by what people do (Dante, then seventeen others)
+
+Andy: "when characters lean their heads down to look at something, their jaws/necks collapse", "Fix one character first then apply it
+to others. Don't keep solving the same problem over and over."
+
+- **A check that never looks down finds nothing.** Every one of these bodies had passed `check_character.py`: it turned heads left and
+  right and asked whether the chin came along. Put the fault itself into the check before mending it. `hard_poses.py` has 23 poses now;
+  it fails the old Dante on jaw, collar and seams and passes the new one.
+- **The cause was one crease.** `neck` and `head` sit 6 cm apart right under the chin, so all of a look down folded there. A neck
+  bends from the collar to between the ears: four small bones (`nk1` to `nk4`), the skin stretched evenly between chest and skull.
+  Moving the crease about for each figure (`fix_neck.py`) could never end.
+- **Measure the figure, don't type numbers for it.** Chin, throat, collar, hair and arms are found from shape and colour. When a figure
+  came out wrong, the rule was wrong for all of them: the man with the phone lost his shirt because pale blue was a small part of his clothes.
+- **A sculpt is one skin.** Arms are grown to ribs, hands to hips, trouser legs to each other. Cut along a smooth line, close both
+  sides, let the hold change over a hand's breadth. Only what starts at the shoes is two legs; an apron or a coat hem is one cloth.
+- **Points on the same spot need the same bones**, or a seam opens where nothing looks wrong at rest. A grid of rounded places misses
+  some of them; ask for the neighbours within a hundredth of a millimetre instead.
+- **Cloth moves with the chest, hair with the head, and a gap shows a neck.** Collar paint that got onto the neck or onto the wrapped
+  face shows as soon as he turns: it gets plain skin. A plain neck under the skin fills what still opens.
+- **Look for a second hand on the same body.** The stranger's sleeves were right in the file and wrong in the game, because
+  `resources/figures/*.skin.json` laid older weights over them (`Fingers.gd`). Solid bodies skip that part.
+- **Judge pictures of the final bodies, all poses, every time the step changes.** Three "small" repairs each broke somebody else.
+- **Then watch them move.** A piece of jacket that rises stiffly with a hand is no torn skin, so no number saw it; the clip did. What
+  hangs beside an arm (a strap, a hem at the wrist) is the coat's; what runs along the hand is held and stays.
+- **Write the file once more at the end.** Every step had laid new lists beside the old ones: 1.3 GB for eighteen people, 244 MB without them.
+- New order for a figure: `rig_body.py` or `adopt_rig.py`, `soft_joints.py`, `solid_body.py`, `check_character.py`. The Studio does all of it.
+
 ### 2026-12-25 · a set that will be painted is judged by its pale shape (Volume 6's prologue)
 
 - **Look at the clay, not the colours.** The painter gets the set as pale shapes with a breath of tint. What only colour told apart

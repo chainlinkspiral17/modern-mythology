@@ -22,7 +22,7 @@ extends RefCounted
 const SIDES := ["l", "r"]
 const MOTION := "res://assets/3d/motion/takes"
 ## a hand that has something in it and stays where the model was made holding it
-const HOLDS := {"frasier_temple": "l", "dickens_dean": "l"}
+const HOLDS := {"frasier_temple": "l", "dickens_dean": "l", "guest_karras": "l"}
 ## who moves how; a list is gone through, one after the other
 const WAYS := {
 	"": {"stand": ["stand", "stand_listen"], "walk": "walk", "talk": ["talk_small", "talk"], "sit": ["sit"], "sit_talk": ["sit_talk"], "big": 0.5},
@@ -108,6 +108,7 @@ var _calm_chest: Variant = null
 var _calm_at := Vector3.ZERO
 var _head := Quaternion.IDENTITY
 var _soft := false                                 # it has the small bones between the big ones (tools/figure/soft_joints.py)
+var _neck := false                                 # it has a neck that bends along its length (tools/figure/solid_body.py)
 var _round: Dictionary = {"l": 0.0, "r": 0.0}
 var asks: Dictionary = {}                          # what each wrist was asked: bend and turn, degrees, before the limits (StageFilm --poses)
 var _swing_to: Dictionary = {"l": 0.0, "r": 0.0}
@@ -120,6 +121,7 @@ func wear(skeleton: Skeleton3D, seed_: float = 0.0, who: String = "") -> bool:
 	if _sk == null or _sk.find_bone("arm_l") < 0:
 		return false
 	_soft = _sk.find_bone("elbb_l") >= 0
+	_neck = _sk.find_bone("nk4") >= 0
 	if Fingers.fit(_sk, who):
 		for s_: String in SIDES:
 			if _sk.find_bone("fi_index1_" + s_) >= 0:
@@ -381,10 +383,12 @@ func step(delta: float) -> void:
 	if abed:
 		at = at.lerp(Vector3(_lean.x * 0.2, _bed_top + lerpf(0.095, 0.10, _sat), 0.0), _bed)
 	_pos["hips"] = at
-	_put("spine", Basis((lean_q.call(0.75, 0.35, 0.9) as Quaternion) * hips_q * up[1]))
+	# a look far down is not the neck's alone: past a quarter of a turn's half the upper back rounds with it
+	var stoop := maxf(0.0, _gaze.x + _nod * 0.6 - 0.22) * 0.42 * (1.0 - _bed) if _neck else 0.0
+	_put("spine", Basis((lean_q.call(0.75, 0.35, 0.9) as Quaternion) * Quaternion(Vector3.RIGHT, stoop * 0.35) * hips_q * up[1]))
 	if abed:
 		_put("spine", Basis((_rot["spine"] as Basis).get_rotation_quaternion().slerp(_abed("spine"), _bed)))
-	_put("chest", Basis((lean_q.call(0.55 + 0.75, 0.85, 1.4) as Quaternion) * hips_q * up[2] * Quaternion.from_euler(Vector3(-breath * 0.010 + _swell * 0.010, 0, 0))))
+	_put("chest", Basis((lean_q.call(0.55 + 0.75, 0.85, 1.4) as Quaternion) * Quaternion(Vector3.RIGHT, stoop) * hips_q * up[2] * Quaternion.from_euler(Vector3(-breath * 0.010 + _swell * 0.010, 0, 0))))
 	if abed:
 		_put("chest", Basis((_rot["chest"] as Basis).get_rotation_quaternion().slerp(_abed("chest") * Quaternion.from_euler(Vector3(-breath * 0.022, 0, 0)), _bed)))
 	# where the chest usually is just now: a slow follower, so what is held rides on breath, a turn, a lean
@@ -433,6 +437,41 @@ func ahead() -> Basis:
 ## the turn that keeps a head level, with a share of what the recorded head did; Portrait3D multiplies its own look on top
 func level() -> Basis:
 	return (_rot.get("chest", Basis.IDENTITY) as Basis).inverse() * ahead() * Basis.from_euler(Vector3(_nod, 0, 0)) * Basis(_head.slerp(Quaternion.IDENTITY, _bed))
+
+
+const NECK := ["nk1", "nk2", "nk3", "nk4"]
+const NECK_BEND := [0.22, 0.48, 0.72, 0.88]        # how much of a nod has happened that far up: the lower neck does most of it
+const NECK_TURN := [0.14, 0.32, 0.52, 0.76]        # and of a turn: half of it is between the two topmost bones
+
+func has_neck() -> bool:
+	return _neck
+
+
+## the head as it stands on the chest. The neck bends a little at every step from
+## its root to between the ears, and the head goes round that place, not round its chin
+func head_to(q: Quaternion) -> void:
+	if q.w < 0.0:
+		q = -q
+	var twist := Quaternion(0.0, q.y, 0.0, q.w).normalized() if absf(q.y) + absf(q.w) > 1e-5 else Quaternion.IDENTITY
+	var swing := q * twist.inverse()
+	var far := swing.get_angle()
+	if far > 0.80:                            # as far as a neck goes, and softly there
+		swing = Quaternion(swing.get_axis(), 0.80 + 0.22 * (1.0 - exp(-(far - 0.80) / 0.22)))
+	q = swing * twist
+	var c: Vector3 = _rest["chest"]
+	var at := (_rest["nk1"] as Vector3) - c
+	for i in 4:
+		var r := Quaternion.IDENTITY.slerp(swing, NECK_BEND[i]) * Quaternion.IDENTITY.slerp(twist, NECK_TURN[i])
+		_sk.set_bone_pose_position(_id[NECK[i]], at)
+		_sk.set_bone_pose_rotation(_id[NECK[i]], r)
+		if i < 3:
+			at += r * ((_rest[NECK[i + 1]] as Vector3) - (_rest[NECK[i]] as Vector3))
+	var mid := Quaternion.IDENTITY.slerp(swing, NECK_BEND[1]) * Quaternion.IDENTITY.slerp(twist, NECK_TURN[1])
+	var n: Vector3 = (_rest["neck"] as Vector3) - c
+	_sk.set_bone_pose_position(_id["neck"], n)
+	_sk.set_bone_pose_rotation(_id["neck"], mid)
+	_sk.set_bone_pose_position(_id["head"], mid.inverse() * (at + q * ((_rest["head"] as Vector3) - (_rest["nk4"] as Vector3)) - n))
+	_sk.set_bone_pose_rotation(_id["head"], mid.inverse() * q)
 
 
 func _put(b: String, r: Basis) -> void:
