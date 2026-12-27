@@ -20,6 +20,8 @@ each file's place under godot/, its size and its md5. On the Drive they lie at
 chapter-files/SCENE/ under those same names. What Claude puts there may not be
 bigger than about 7 MB, so a bigger file lies there in pieces ("parts": 3 is
 NAME.part1 to NAME.part3) and is joined here; only the whole one is kept.
+A file that changed goes up under a new name ("v": 2 is NAME.v2.part1 …): the
+Drive keeps two files of one name side by side, and either could come back.
 
 THE PEOPLE have a list of their own, people.json (2026-12-27): they walk
 through several chapters, and a figure in two lists would be fetched back and
@@ -46,7 +48,10 @@ def md5(p):
 def right(p, want): return p.is_file() and p.stat().st_size == want["size"] and md5(p) == want["md5"]
 
 
-def pieces(n, w): return ["%s.part%d" % (n, i + 1) for i in range(w["parts"])] if w.get("parts") else [n]
+def pieces(n, w):
+    """a file's names on the Drive; a newer version lies beside the old one as NAME.v2, since the Drive would keep two of the same name"""
+    n = "%s.v%d" % (n, w["v"]) if w.get("v", 1) > 1 else n
+    return ["%s.part%d" % (n, i + 1) for i in range(w["parts"])] if w.get("parts") else [n]
 
 
 def listed(l):
@@ -59,7 +64,7 @@ def listed(l):
 def join(box, names, want):
     for n in names:
         q = [box / p for p in pieces(n, want[n])]
-        if len(q) < 2 or not all(p.is_file() for p in q): continue
+        if q == [box / n] or not all(p.is_file() for p in q): continue
         with open(box / n, "wb") as f:
             for p in q: f.write(p.read_bytes())
         for p in q: p.unlink()
@@ -100,6 +105,10 @@ def main():
         d = {f: {"size": (GODOT / f).stat().st_size, "md5": md5(GODOT / f)} for f in sorted(files)}
         for v in d.values():
             if v["size"] > PIECE: v["parts"] = -(-v["size"] // PIECE)
+        was = json.loads(old.read_text())["files"] if old.exists() else {}
+        for f, v in d.items():
+            n = was.get(f, {}).get("v", 1) + (f in was and was[f]["md5"] != v["md5"])
+            if n > 1: v["v"] = n
         old.parent.mkdir(exist_ok=True); old.write_text(json.dumps({"title": title, "files": d}, indent=1) + "\n"); say("%d files, %.0f MB" % (len(d), sum(v["size"] for v in d.values()) / 1e6)); return 0
     bad = 0
     for l in sorted(LISTS.glob("*.json")):

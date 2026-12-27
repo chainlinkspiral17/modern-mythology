@@ -2,9 +2,10 @@
  "title": "The people",
  "files": {
   "assets/3d/characters/heroes/ben_kowalski_live.glb": {
-   "size": 14246488,
-   "md5": "66a2d614f5b0b6895109db78b5c46b3d",
-   "parts": 3
+   "size": 14256476,
+   "md5": "dd9fa17776ce6fd08ac361b05a45920d",
+   "parts": 3,
+   "v": 2
   },
   "assets/3d/characters/heroes/chief_miller_live.glb": {
    "size": 11070788,
@@ -22,14 +23,16 @@
    "parts": 2
   },
   "assets/3d/characters/heroes/elicia_live.glb": {
-   "size": 12935084,
-   "md5": "bfdb3d8c2c9857c1a3bd5079d9c62040",
-   "parts": 2
+   "size": 12988316,
+   "md5": "5a5865068c0640bfec98749f7f50d082",
+   "parts": 2,
+   "v": 2
   },
   "assets/3d/characters/heroes/graciela_ramos_live.glb": {
-   "size": 14158712,
-   "md5": "45bb04f82a863008b81a5db10db2bc19",
-   "parts": 3
+   "size": 11032412,
+   "md5": "1d4d7735e9faba3a8168e91436345e76",
+   "parts": 2,
+   "v": 2
   },
   "assets/3d/characters/heroes/guest_karras_live.glb": {
    "size": 16343544,
@@ -47,14 +50,16 @@
    "parts": 3
   },
   "assets/3d/characters/heroes/jim_henderson_live.glb": {
-   "size": 13336092,
-   "md5": "36910d17e7e81b719f4c2d55b1f3a7e4",
-   "parts": 2
+   "size": 14035096,
+   "md5": "7f9e5a5853a6ed7fc76ecbc7e5fd539c",
+   "parts": 3,
+   "v": 2
   },
   "assets/3d/characters/heroes/maya_daigle_live.glb": {
-   "size": 26954468,
-   "md5": "87d4de4b12ad09d6ef606552e7a41990",
-   "parts": 4
+   "size": 26922764,
+   "md5": "a54856072cd034a62e4210bce0318e98",
+   "parts": 4,
+   "v": 2
   },
   "assets/3d/characters/heroes/nicola_live.glb": {
    "size": 11432024,
@@ -62,9 +67,10 @@
    "parts": 2
   },
   "assets/3d/characters/heroes/sam_miller_night_live.glb": {
-   "size": 13766548,
-   "md5": "f09cb3b1a6b089f41a08f10e870a7c16",
-   "parts": 2
+   "size": 13795768,
+   "md5": "6cab08b13190771e4d63c7e6ea98527c",
+   "parts": 2,
+   "v": 2
   },
   "assets/3d/characters/heroes/sammy_live.glb": {
    "size": 12178556,
@@ -82,9 +88,10 @@
    "parts": 2
   },
   "assets/3d/characters/heroes/solid/the_stranger_live.glb": {
-   "size": 12961300,
-   "md5": "b109c28a4627f4e4ec628a51dd66c570",
-   "parts": 2
+   "size": 12998968,
+   "md5": "75c17d536d4cfd8198dc7d89c6f1a7f4",
+   "parts": 2,
+   "v": 2
   },
   "assets/3d/characters/heroes/thomas_ackerly_live.glb": {
    "size": 16060892,
