@@ -127,6 +127,8 @@
     get SMF() { return typeof SMF !== 'undefined' ? SMF : root.SMF; },
     get PatchBank() { return typeof PatchBank !== 'undefined' ? PatchBank : root.PatchBank; },
     get DawFX() { return typeof DawFX !== 'undefined' ? DawFX : root.DawFX; },
+    get SoundMap() { return root.SoundMap; },
+    get GrainSynth() { return root.GrainSynth; },
     get DawPerf() { return typeof DawPerf !== 'undefined' ? DawPerf : root.DawPerf; },
   };
 
@@ -325,6 +327,43 @@
     getState() { return this.inner && this.inner.getState ? this.inner.getState() : this.pendingState; }
     setState(st) { if (this.inner) { try { this.inner.setState(st); } catch (e) {} } else this.pendingState = st; }
     mountEditor(el) { return this.inner && this.inner.mountEditor ? this.inner.mountEditor(el) : null; }
+    dispose() { if (this.inner) { try { this.inner.dispose(); } catch (e) {} } }
+  }
+
+  // ── a patch of the SOUND MAP (sound_map.js + grain_synth.js): grains of recordings ──
+  // Loads in the background like a PATCH BANK instrument. A recording that isn't on this machine never makes a silent
+  // part: the patch's own FORGE preset (or a warm pad) plays instead, and `fallback` says so.
+  class GrainDevice {
+    constructor(ctx, { output, engine, patch, devId, max }) { this.ctx = ctx; this.engine = engine; this.patch = patch; this.devId = devId; this.output = output; this.max = max || 14; this.inner = null; this.pendingState = null; this.fallback = ''; this.error = ''; this.bpmV = 90; }
+    init() { this.ready = this._load(); }
+    async _load() {
+      let p = null;
+      try {
+        if (!G.SoundMap || !G.GrainSynth) throw new Error('sound_map.js / grain_synth.js not loaded');
+        const bank = await G.SoundMap.shared(); p = bank.patches[this.patch]; if (!p) throw new Error('no such patch on the sound map');
+        const s = new G.GrainSynth(this.ctx, { output: this.output, maxVoices: this.max, seed: G.SoundMap.hash(this.patch) % 9973 }); this.def = p; this.slices = await bank.slices(p, this.ctx); await s.load(p, this.slices); s.bpm = this.bpmV; this.inner = s;
+        if (this.pendingState) { await s.setState(this.pendingState); this.pendingState = null; }
+      } catch (e) {
+        this.error = e.message || String(e); this.fallback = (p && p.synth) || 'pad_warm';
+        if (typeof G.ForgeSynth === 'function') { const f = new G.ForgeSynth(this.ctx, { output: this.output, maxVoices: this.max }); await f.init(); try { f.loadPreset(this.fallback); } catch (x) {} this.inner = f; }
+        this.engine.emit('error', 'sound map ' + this.patch + ': ' + this.error + ' (playing ' + this.fallback + ' instead)');
+      }
+      this.engine.emit('device-progress', { id: this.devId, p: { phase: 'ready' } });
+    }
+    // the same instrument in an offline render: the slices are shared, nothing is decoded twice
+    async offline(off, { output, worklet }) {
+      await this.ready; let s;
+      if (this.fallback || !this.slices) { s = new G.ForgeSynth(off, { output, maxVoices: 16, worklet }); await s.init(); if (this.inner) s.setState(this.inner.getState()); return s; }
+      s = new G.GrainSynth(off, { output, maxVoices: 32, seed: this.inner.seed, forge: { worklet } }); await s.load(this.def, this.slices); await s.setState(this.inner.getState()); s.bpm = this.engine.project.bpm; return s;
+    }
+    get bpm() { return this.bpmV; } set bpm(v) { this.bpmV = v; if (this.inner) this.inner.bpm = v; }
+    noteOn(n, v, when) { if (this.inner) this.inner.noteOn(n, v, when); }
+    noteOff(n, when) { if (this.inner) this.inner.noteOff(n, when); }
+    allOff(when) { if (this.inner) this.inner.allOff(when); }
+    cc(num, v, when) { if (this.inner && this.inner.cc) this.inner.cc(num, v, when); }
+    pitchBend(v, when) { if (this.inner && this.inner.pitchBend) this.inner.pitchBend(v, when); }
+    getState() { return this.inner && !this.fallback ? this.inner.getState() : this.pendingState; }
+    setState(st) { if (this.inner && !this.fallback) this.inner.setState(st); else this.pendingState = st; }
     dispose() { if (this.inner) { try { this.inner.dispose(); } catch (e) {} } }
   }
 
@@ -633,6 +672,7 @@ registerProcessor('mm-daw-rec', MMDawRec);
       else if (d.type === 'emu' && typeof G.FM1Emu === 'function') inst = new G.FM1Emu(this.ctx, { id: d.emuId || 'felucca', output: strip.in });
       else if (d.type === 'hw') inst = new HwDevice(this.ctx, { output: strip.in, engine: this });
       else if (d.type === 'patch') inst = new PatchDevice(this.ctx, { output: strip.in, engine: this, patch: d.patch, devId: d.id });
+      else if (d.type === 'grain') inst = new GrainDevice(this.ctx, { output: strip.in, engine: this, patch: d.patch, devId: d.id });
       else inst = new BasicSynth(this.ctx, { output: strip.in });
       inst.__type = d.type;
       this.devices.set(d.id, inst);
@@ -1413,7 +1453,7 @@ registerProcessor('mm-daw-rec', MMDawRec);
     // FORGE's bitcrush / downsample use their waveshaper fallback in chunks.
     chunkable() {
       const P = this.project; if (!P) return false;
-      if (P.devices.some(d => !['forge', 'kit', 'basic'].includes(d.type))) return false;
+      if (P.devices.some(d => !['forge', 'kit', 'basic', 'grain'].includes(d.type))) return false;
       const mixes = [...P.devices.map(d => d.mix), ...P.tracks.filter(t => t.kind === 'audio').map(t => t.mix)].filter(Boolean);
       return !mixes.some(m => m.duck || (m.fx || []).some(f => f.on !== false && (f.type === 'gate' || f.type === 'machine')));
     }
@@ -1920,7 +1960,7 @@ registerProcessor('mm-daw-rec', MMDawRec);
       const P = this.project;
       return P.tracks.filter(t => !trackIds || trackIds.includes(t.id)).every(t => {
         if (t.kind === 'audio') return true;
-        const d = this.dev(t.deviceId); return !d || ['forge', 'kit', 'basic', 'patch'].includes(d.type) || !t.clips.length;
+        const d = this.dev(t.deviceId); return !d || ['forge', 'kit', 'basic', 'patch', 'grain'].includes(d.type) || !t.clips.length;
       });
     }
     async _offlineDevice(off, d, output, o = {}) {
@@ -1935,6 +1975,7 @@ registerProcessor('mm-daw-rec', MMDawRec);
         else { inst = new inner.constructor(off, { output, maxVoices: 64 }); await inst.init(); await inst.load(inner.instrument); inst.setState(inner.getState()); }
         if ('bpm' in inst) inst.bpm = this.project.bpm;
       }
+      else if (d.type === 'grain') inst = await live.offline(off, { output, worklet });
       else { inst = new BasicSynth(off, { output }); if (live && live.getState) inst.setState(live.getState()); }
       return inst;
     }
@@ -2152,8 +2193,21 @@ registerProcessor('mm-daw-rec', MMDawRec);
     // ── credits for every PATCH BANK instrument the project uses ─────
     async credits() {
       const PB = G.PatchBank, ids = this.project.devices.filter(d => d.type === 'patch' && d.patch && this.project.tracks.some(t => t.deviceId === d.id)).map(d => d.patch);
-      if (!PB || !ids.length) return { lines: [], worst: 'free', text: '' };
-      return PB.credits(ids);
+      const out = !PB || !ids.length ? { lines: [], worst: 'free', text: '' } : PB.credits(ids), used = this.grainSources();
+      if (!used.length) return out;
+      // recordings the SOUND MAP's grains come from: public domain / CC0 free, CC BY needs its line, anything else is flagged
+      const rank = { free: 0, credit: 1, 'share-alike': 2, uncleared: 3 }, lines = used.map(u => ({ line: 'grains of "' + u.title + '"' + (u.artist ? ' by ' + u.artist : '') + ' (' + (u.license || 'license unknown') + ')', game: !u.cleared ? 'uncleared' : /^CC[- ]BY/i.test(u.license) ? 'credit' : 'free' }));
+      let worst = out.worst; for (const l of lines) if (rank[l.game] > (rank[worst] || 0)) worst = l.game;
+      return { lines: out.lines.concat(lines), worst, text: [out.text, ...lines.map(l => l.line + (l.game === 'uncleared' ? '  ** NOT CLEARED: swap before a public release **' : ''))].filter(Boolean).join('\n') };
+    }
+    // every recording this project's grain instruments draw from: [{ source, title, artist, license, url, cleared, patches }]
+    grainSources() {
+      const m = new Map(), b = G.SoundMap && G.SoundMap._shared; if (!b) return [];
+      for (const d of this.project.devices) {
+        const inst = this.devices.get(d.id); if (d.type !== 'grain' || !inst || inst.fallback || !inst.def || !this.project.tracks.some(t => t.deviceId === d.id && t.clips.length)) continue;
+        for (const c of b.credits(inst.def)) { const e = m.get(c.source) || m.set(c.source, Object.assign({}, c, { patches: [] })).get(c.source); e.patches.push(d.patch); }
+      }
+      return [...m.values()];
     }
     async setPatch(devId, patch, name) {      // swap a patch device's instrument, keeping its mixer strip
       const d = this.dev(devId); if (!d) return;

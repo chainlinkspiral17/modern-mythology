@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SOUND MAP · Modern Mythology</title>
+<script src="tool_store.js" data-keys="mm_sound_map_patches mm_forge_user_presets"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- SOUND MAP: recordings laid out by what they sound like. Circle a patch, play it in key, give it to a character or a
+     chapter; the composer writes with it. Engine: sound_map.js (listening + layout) + grain_synth.js (the player). -->
+<style>
+  :root {
+    --bg-0: #050304; --bg-1: #0e0908; --ink: #1a1410;
+    --rule: #553318; --gold: #d8a060; --gold-hi: #ffd896;
+    --text: #c8a878; --text-dim: #a07a48;
+    --emerald: #4ea060; --emerald-hi: #a8e89c; --rust: #c87633;
+    --red: #e07a68; --amber: #f0b94a; --violet: #c8a4f0; --blue: #8ab4f0;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100vh; overflow: hidden; background: var(--bg-0); color: var(--text); font-family: "Courier New", monospace; font-size: 13px; }
+  body { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+  header { padding: 6px 12px; border-bottom: 1px solid var(--rule); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  h1 { margin: 0 6px 0 0; font-size: 16px; letter-spacing: 0.2em; color: var(--gold-hi); font-weight: normal; }
+  .badge { font-size: 11px; padding: 3px 7px; border: 1px solid var(--rule); color: var(--text-dim); white-space: nowrap; }
+  .badge.ok { color: var(--emerald-hi); border-color: var(--emerald); } .badge.warn { color: var(--amber); border-color: var(--amber); }
+  button, select, input[type=text] { background: var(--ink); color: var(--gold-hi); border: 1px solid var(--gold); font-family: inherit; font-size: 12px; min-height: 36px; padding: 4px 10px; }
+  button { cursor: pointer; letter-spacing: 0.05em; touch-action: manipulation; }
+  button:hover:not(:disabled) { background: var(--gold); color: var(--ink); }
+  button:focus-visible, select:focus-visible, input:focus-visible, canvas:focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 1px; }
+  button:disabled { opacity: 0.4; cursor: default; }
+  button.dim, select, input[type=text] { border-color: var(--rule); } button.dim { color: var(--text); }
+  button.on { background: var(--rust); color: #140c06; border-color: var(--gold-hi); }
+  button.go { border-color: var(--emerald); color: var(--emerald-hi); }
+  input[type=range] { accent-color: var(--rust); min-height: 32px; width: 100%; margin: 0; }
+  input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--rust); vertical-align: middle; }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) 420px; min-height: 0; }
+  .mapside { position: relative; min-height: 0; min-width: 0; display: grid; grid-template-rows: minmax(0, 1fr) auto; }
+  .mapbox { position: relative; min-height: 0; }
+  #map { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+  #info { border-top: 1px solid var(--rule); padding: 6px 12px; min-height: 46px; line-height: 1.4; background: var(--bg-1); }
+  #info b { color: var(--gold-hi); font-weight: normal; }
+  .free { color: var(--emerald-hi); } .loose { color: var(--amber); }
+  .panel { border-left: 1px solid var(--rule); overflow-y: auto; padding: 4px 14px 20px; min-height: 0; }
+  h2 { margin: 14px 0 6px; color: var(--gold); font-size: 12px; letter-spacing: 0.14em; border-bottom: 1px solid var(--rule); padding-bottom: 3px; font-weight: normal; }
+  .row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin: 5px 0; } .row > select, .row > input[type=text] { flex: 1; min-width: 0; }
+  .four { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; } .four button { padding: 4px 2px; }
+  .sl { display: grid; grid-template-columns: 78px 1fr 62px; gap: 8px; align-items: center; } .sl span:last-child { color: var(--gold-hi); text-align: right; font-size: 12px; }
+  .note { color: var(--text-dim); font-size: 12px; line-height: 1.45; margin: 3px 0; }
+  #msg { flex: 1; min-width: 160px; color: var(--emerald-hi); font-size: 12px; } #msg.err { color: var(--red); }
+  #recs { font-size: 12px; line-height: 1.5; margin: 0; padding: 0; list-style: none; max-height: 150px; overflow-y: auto; }
+  .keys { border-top: 1px solid var(--rule); background: var(--bg-1); padding: 6px 12px 8px; }
+  .keybar { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin-bottom: 6px; }
+  #piano { position: relative; height: 84px; display: flex; touch-action: none; user-select: none; }
+  .wk { flex: 1; border: 1px solid #3a2616; background: #d9c7a4; color: #5a4426; font-size: 10px; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 4px; }
+  .bk { position: absolute; top: 0; height: 52px; background: #1a120c; border: 1px solid #000; z-index: 2; }
+  .wk.off { background: #6b5c44; } .bk.off { background: #3b332a; } .wk.down { background: var(--rust); } .bk.down { background: var(--gold); }
+  #meter { width: 110px; height: 8px; border: 1px solid var(--rule); } #meter i { display: block; height: 100%; width: 0; background: var(--emerald); }
+  dialog { background: var(--bg-0); color: var(--text); border: 1px solid var(--gold); width: min(560px, 94vw); padding: 14px 18px; } dialog::backdrop { background: rgba(0,0,0,0.75); }
+  a { color: var(--gold); }
+  @media (min-width: 2200px) { main { grid-template-columns: minmax(0, 1fr) 560px; } #recs { max-height: none; } }
+  @media (max-width: 1000px) { main { grid-template-columns: minmax(0, 1fr) 330px; } .panel { padding: 4px 8px 16px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>SOUND MAP</h1>
+  <button id="audio">▶ START SOUND</button>
+  <button id="link" class="dim">⌂ LINK GAME FOLDER</button><span class="badge" id="b-folder">GAME FOLDER: not linked</span>
+  <button id="add">＋ ADD SOUNDS…</button>
+  <button id="scan" class="dim" title="listen to every track in the game folder that isn't on the map yet">MAP THE GAME'S MUSIC</button>
+  <span class="badge" id="b-count">no sounds yet</span>
+  <span id="msg" role="status" aria-live="polite"></span>
+  <a href="index.html">tools</a>
+</header>
+<main>
+  <div class="mapside">
+    <div class="mapbox"><canvas id="map" tabindex="0" aria-label="the sound map: drag to circle a patch"></canvas></div>
+    <div id="info">Drag on the map to circle a patch, then play the keys below. Tap a dot to hear it as it was recorded.</div>
+  </div>
+  <div class="panel">
+    <h2>PATCH</h2>
+    <div class="row"><select id="patches" aria-label="saved patches"></select><button id="new" class="dim">NEW</button><button id="del" class="dim">DELETE</button></div>
+    <div class="row"><input type="text" id="pname" placeholder="name this patch" aria-label="patch name"><button id="save" class="go">SAVE</button></div>
+    <div class="row"><button id="addc" class="dim" title="a second or third circle, played together">＋ CIRCLE</button><button id="clr" class="dim">CLEAR CIRCLES</button>
+      <label class="note"><input type="checkbox" id="cleared"> cleared recordings only</label></div>
+    <div class="row"><select id="only" aria-label="take sounds from"></select></div>
+    <h2>HOW IT PLAYS</h2>
+    <div class="four" id="beh"></div>
+    <div class="note" id="behnote"></div>
+    <div id="sliders"></div>
+    <h2>THE CIRCLE MOVES</h2>
+    <div class="four" id="mot"></div>
+    <div id="motsl"></div>
+    <div class="note" id="motnote"></div>
+    <h2>BLEND WITH A FORGE SYNTH</h2>
+    <div class="row"><select id="synth" aria-label="FORGE preset"></select></div>
+    <div id="blendsl"></div>
+    <h2>GIVE IT TO THE COMPOSER</h2>
+    <div class="row"><select id="who" aria-label="character or chapter"></select><select id="role" aria-label="part" style="flex:0 0 110px"></select><button id="give" class="go">GIVE</button></div>
+    <div class="note" id="given"></div>
+    <div class="row"><select id="track" aria-label="track to write for"></select><button id="write" class="go">⚄ WRITE A PIECE</button></div>
+    <div class="row"><button id="play" disabled>▶ PLAY IT</button><button id="dl" class="dim" disabled>⇣ SAVE AS A FILE</button></div>
+    <div class="note" id="wnote">Writes a take for that track with the patches its chapter and character were given. It waits in the AUDIO DIRECTOR for you to approve; nothing changes in the game.</div>
+    <h2>RECORDINGS IN THIS PATCH</h2>
+    <ul id="recs"></ul>
+  </div>
+</main>
+<div class="keys">
+  <div class="keybar">
+    <span class="note">KEY</span><select id="key" aria-label="key"></select><select id="scale" aria-label="scale"></select>
+    <label class="note"><input type="checkbox" id="lock" checked> stay in key</label>
+    <label class="note"><input type="checkbox" id="chord"> one key plays a chord</label>
+    <button id="od" class="dim">OCT −</button><button id="ou" class="dim">OCT ＋</button>
+    <label class="note"><input type="checkbox" id="hold"> hold</label>
+    <span class="note">TEMPO</span><input type="text" id="bpm" value="84" inputmode="numeric" aria-label="tempo" style="width:56px">
+    <span class="note">keys A to ; on your keyboard, or a MIDI keyboard</span>
+    <div id="meter" title="level"><i></i></div>
+  </div>
+  <div id="piano"></div>
+</div>
+<dialog id="adddlg">
+  <h2 style="margin-top:0">ADD SOUNDS</h2>
+  <p class="note">Pick files or a whole folder, or drop them anywhere on this page. Only stretches that hold one steady note go on the map; drums, noise and full chords are left out.</p>
+  <div class="row"><span class="note">WHOSE ARE THEY?</span><select id="rights"><option value="">not cleared, or I'm not sure</option><option value="own">I recorded or made them</option><option value="CC0 1.0">public domain / CC0</option><option value="CC BY 4.0">Creative Commons BY (credit needed)</option></select></div>
+  <div class="row"><button id="pickf">FILES…</button><button id="pickd">FOLDER…</button><button id="picktakes" class="dim">MY FIELD RECORDER TAKES</button><button id="addx" class="dim">CLOSE</button></div>
+  <p class="note">Cutting a recording into grains doesn't clear its rights. Sounds that aren't cleared are drawn as rings, and every piece lists the recordings it used.</p>
+  <input type="file" id="ff" multiple accept="audio/*" hidden><input type="file" id="fd" webkitdirectory hidden>
+</dialog>
+<script src="audio_kit.js"></script>
+<script src="seqgen.js"></script>
+<script src="forge_synth.js"></script>
+<script src="patch_sources.js"></script>
+<script src="sampler.js"></script>
+<script src="dx7_synth.js"></script>
+<script src="patch_bank.js"></script>
+<script src="tape_model.js"></script>
+<script src="daw_fx.js"></script>
+<script src="daw_perf.js"></script>
+<script src="smf.js"></script>
+<script src="daw_engine.js"></script>
+<script src="temp_maker.js"></script>
+<script src="sound_map.js"></script>
+<script src="grain_synth.js"></script>
+<script>
+'use strict';
+const $ = id => document.getElementById(id), esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const SM = SoundMap, NOTE = ['C', 'C♯', 'D', 'E♭', 'E', 'F', 'F♯', 'G', 'A♭', 'A', 'B♭', 'B'], CIRC = ['#a8e89c', '#f0b94a', '#c8a4f0'], AUDIO_EXT = /\.(mp3|ogg|oga|wav|flac|m4a|opus|aif|aiff)$/i;
+const noteName = m => NOTE[((Math.round(m) % 12) + 12) % 12] + (Math.floor(Math.round(m) / 12) - 1);
+const bank = SM._shared || (SM._shared = new SM.Bank());
+const ST = { circles: [], p: Object.assign({}, SM.PATCH_DEFAULTS), id: '', dirty: false, frozen: null, hover: null, drag: null, oct: 4, down: new Map(), key: 1, scale: 'dorian', path: null, score: null, cat: [], briefs: null, lit: new Map(), take: null };
+function msg(t, err) { $('msg').textContent = t || ''; $('msg').className = err ? 'err' : ''; }
+
+// ── sound ───────────────────────────────────────────────────────────
+let ctx = null, synth = null, master = null, meter = null, loadN = 0;
+async function audio() {
+  if (!ctx) {
+    ctx = new AudioContext({ latencyHint: 'interactive' }); master = ctx.createGain(); master.gain.value = 0.55;
+    const lim = ctx.createDynamicsCompressor(); lim.threshold.value = -4; lim.knee.value = 3; lim.ratio.value = 12; lim.attack.value = 0.003; lim.release.value = 0.12; master.connect(lim); lim.connect(ctx.destination);
+    meter = ctx.createAnalyser(); meter.fftSize = 1024; lim.connect(meter);
+    synth = new GrainSynth(ctx, { output: master }); await synth.init(); synth.bpm = +$('bpm').value || 84; midi();
+  }
+  if (ctx.state !== 'running') { try { await ctx.resume(); } catch (e) {} }
+  $('audio').textContent = '● SOUND ON'; $('audio').className = 'on';
+}
+const usable = s => (!$('cleared').checked || SM.licenceOk((bank.sources[s.source] || {}).license)) && (!$('only').value || s.source === $('only').value), pool = () => bank.sounds.filter(usable);
+function current() {                                    // what is circled now, as a patch
+  if (ST.frozen) return Object.assign({}, ST.frozen, ST.p, { path: ST.path || undefined });
+  const p = SM.makePatch(Object.assign({}, ST.p, { id: ST.id || 'unsaved', name: $('pname').value.trim(), circles: ST.circles, sounds: pool(), only: $('only').value ? [$('only').value] : null })); p.rev = bank.rev; if (ST.path) p.path = ST.path; if ($('cleared').checked) p.clearedOnly = true; return p;
+}
+async function reload() {                               // new circle → decode what it needs, hand it to the player
+  const p = current(), me = ++loadN; recordings(p); draw(); if (!p.sounds.length) { if (synth) synth.set = []; return; }
+  if (!ctx) return; const todo = p.sounds.filter(s => !bank.cut.has(s.id)).length; if (todo) msg('reading the recordings…');
+  const sl = await bank.slices(p, ctx, (k, n, t) => { if (me === loadN) msg('reading ' + (k + 1) + ' of ' + n + ': ' + t); }); if (me !== loadN) return;
+  if (!sl.length) { if (synth) synth.set = []; msg(bank.game ? 'these recordings aren\'t on this machine yet: run the game once, it fetches them from your Drive' : 'link the game folder so I can read these recordings', true); return; }
+  await synth.load(p, sl); msg(sl.length < p.sounds.length ? (p.sounds.length - sl.length) + ' of ' + p.sounds.length + ' sounds aren\'t on this machine; playing the rest' : '');
+}
+let relT = null; const reloadSoon = () => { clearTimeout(relT); relT = setTimeout(() => reload().catch(e => msg(e.message, true)), 60); };
+async function hear(s) { await audio(); const c = await bank.slice(s, ctx); if (!c) { msg('that recording isn\'t on this machine', true); return; } const b = ctx.createBuffer(1, c.pcm.length, c.sr); b.getChannelData(0).set(c.pcm); const g = ctx.createGain(), n = ctx.createBufferSource(); let pk = 1e-4; for (const v of c.pcm) pk = Math.max(pk, Math.abs(v)); const t = ctx.currentTime, d = c.pcm.length / c.sr, a = Math.min(4, 0.5 / pk); n.buffer = b; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(a, t + 0.01); g.gain.setValueAtTime(a, t + Math.max(0.01, d - 0.03)); g.gain.linearRampToValueAtTime(0, t + d); n.connect(g); g.connect(master); n.start(t); ST.lit.set(s.id, performance.now()); }
+
+// ── the map ─────────────────────────────────────────────────────────
+const cv = $('map'), g2 = cv.getContext('2d'); let VW = 0, VH = 0; const PADX = 34, PADY = 30;
+const X = x => PADX + x * (VW - 2 * PADX), Y = y => VH - PADY - y * (VH - 2 * PADY), RX = r => r * (VW - 2 * PADX), RY = r => r * (VH - 2 * PADY);
+const unX = p => (p - PADX) / (VW - 2 * PADX), unY = p => (VH - PADY - p) / (VH - 2 * PADY);
+// a circle is measured in the map's own units, so on a wide screen it is drawn as wide as it really reaches
+const span = (c, px, py) => Math.hypot(unX(px) - c.x, unY(py) - c.y), ring = (c, x, y, r) => { c.beginPath(); c.ellipse(X(x), Y(y), Math.max(2, RX(r)), Math.max(2, RY(r)), 0, 0, 7); };
+function tint(m) { const t = Math.max(0, Math.min(1, (m - 32) / 60)), a = t < 0.5 ? [[192, 86, 52], [240, 192, 110]] : [[240, 192, 110], [138, 180, 240]], u = t < 0.5 ? t * 2 : t * 2 - 1; return a[0].map((v, i) => Math.round(v + (a[1][i] - v) * u)).join(','); }
+function size() { const r = cv.getBoundingClientRect(), d = window.devicePixelRatio || 1; VW = Math.max(200, r.width); VH = Math.max(160, r.height); cv.width = Math.round(VW * d); cv.height = Math.round(VH * d); g2.setTransform(d, 0, 0, d, 0, 0); draw(); }
+// the ground (grid, words, glow under the dots) is drawn once and kept: hundreds of soft glows a frame would starve the sound
+const back = document.createElement('canvas'); let backKey = '';
+function ground(c) {
+  c.fillStyle = '#070405'; c.fillRect(0, 0, VW, VH);
+  c.strokeStyle = 'rgba(85,51,24,0.35)'; c.lineWidth = 1; for (let i = 1; i < 8; i++) { c.beginPath(); c.moveTo(X(i / 8), PADY); c.lineTo(X(i / 8), VH - PADY); c.moveTo(PADX, Y(i / 8)); c.lineTo(VW - PADX, Y(i / 8)); c.stroke(); }
+  c.fillStyle = '#a07a48'; c.font = '12px "Courier New", monospace'; c.textAlign = 'left'; c.fillText('← darker', PADX, VH - 10); c.textAlign = 'right'; c.fillText('brighter →', VW - PADX, VH - 10);
+  c.save(); c.translate(14, VH - PADY); c.rotate(-Math.PI / 2); c.textAlign = 'left'; c.fillText('← purer', 0, 0); c.textAlign = 'right'; c.fillText('rougher →', VH - 2 * PADY, 0); c.restore();
+  if (bank.sounds.length < 1200) for (const s of bank.sounds) { const x = X(s.x), y = Y(s.y), q = c.createRadialGradient(x, y, 0, x, y, 30); q.addColorStop(0, 'rgba(' + tint(s.midi) + ',0.07)'); q.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = q; c.fillRect(x - 30, y - 30, 60, 60); }
+}
+let raf = 0; const draw = () => { if (!raf) raf = requestAnimationFrame(paint); };
+function paint() {
+  raf = 0; const c = g2, now = performance.now(), d = window.devicePixelRatio || 1, want = [VW, VH, d, bank.sounds.length, bank.rev].join();
+  if (backKey !== want) { backKey = want; back.width = cv.width; back.height = cv.height; const b = back.getContext('2d'); b.setTransform(d, 0, 0, d, 0, 0); ground(b); }
+  c.drawImage(back, 0, 0, VW, VH);
+  const sel = new Set(ST.sel || []), rad = bank.sounds.length > 500 ? 4 : 5;
+  for (const s of bank.sounds) {
+    const ok = SM.licenceOk((bank.sources[s.source] || {}).license), dim = !usable(s), x = X(s.x), y = Y(s.y), a = dim ? 0.2 : sel.size && !sel.has(s.id) ? 0.5 : 1; c.beginPath(); c.arc(x, y, sel.has(s.id) ? rad + 1.5 : rad, 0, 7);
+    if (ok) { c.fillStyle = 'rgba(' + tint(s.midi) + ',' + a + ')'; c.fill(); } else { c.strokeStyle = 'rgba(' + tint(s.midi) + ',' + a + ')'; c.lineWidth = 1.7; c.stroke(); }
+    const l = ST.lit.get(s.id); if (l !== undefined) { const u = (now - l) / 420; if (u > 1) ST.lit.delete(s.id); else { c.beginPath(); c.arc(x, y, rad + 3 + u * 13, 0, 7); c.strokeStyle = 'rgba(255,232,180,' + (0.9 * (1 - u)) + ')'; c.lineWidth = 2; c.stroke(); } }
+  }
+  if (!ST.old) ST.circles.forEach((q, k) => {
+    ring(c, q.x, q.y, q.r); c.fillStyle = CIRC[k] + '1c'; c.fill(); c.strokeStyle = CIRC[k]; c.lineWidth = 2; c.stroke(); c.beginPath(); c.arc(X(q.x), Y(q.y), 3, 0, 7); c.fillStyle = CIRC[k]; c.fill();
+    c.beginPath(); c.arc(X(q.x) + RX(q.r) * 0.7071, Y(q.y) - RY(q.r) * 0.7071, 6, 0, 7); c.fillStyle = CIRC[k]; c.fill();
+    const v = synth && synth.voices.find(z => !z.cut); if (v && ST.p.motion !== 'still') { const m = v.core.centre(k, v.core.at / ctx.sampleRate + v.core.clock); c.setLineDash([5, 5]); ring(c, m.x, m.y, m.r); c.lineWidth = 1.2; c.stroke(); c.setLineDash([]); }
+  });
+  if (ST.path && ST.p.motion === 'path') { c.beginPath(); ST.path.forEach((q, i) => (i ? c.lineTo(X(q[1]), Y(q[2])) : c.moveTo(X(q[1]), Y(q[2])))); c.strokeStyle = 'rgba(255,216,150,0.7)'; c.lineWidth = 1.5; c.stroke(); }
+  if (ST.hover) { const s = ST.hover; c.beginPath(); c.arc(X(s.x), Y(s.y), rad + 4, 0, 7); c.strokeStyle = '#ffd896'; c.lineWidth = 2; c.stroke(); }
+  if (!bank.sounds.length) { c.fillStyle = '#c8a878'; c.textAlign = 'center'; c.font = '14px "Courier New", monospace'; c.fillText('Link the game folder to open the map, or drop a folder of recordings here.', VW / 2, VH / 2); }
+  if (synth && synth.voices.length || ST.lit.size) draw();
+}
+// dots that sound right now light up, and the level meter
+setInterval(() => {
+  if (!synth) return; const now = performance.now(); for (const v of synth.voices) for (const g of v.core.g) if (!g.seen) { g.seen = 1; ST.lit.set(g.s.id, now); } if (ST.lit.size) draw();
+  if (meter) { const b = new Float32Array(1024); meter.getFloatTimeDomainData(b); let p = 0; for (const v of b) p = Math.max(p, Math.abs(v)); $('meter').firstElementChild.style.width = Math.min(100, p * 100) + '%'; $('meter').firstElementChild.style.background = p > 0.98 ? 'var(--red)' : 'var(--emerald)'; }
+}, 60);
+const at = e => { const r = cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+const nearest = (px, py, d) => { let b = null, m = d * d; for (const s of bank.sounds) { const q = (X(s.x) - px) ** 2 + (Y(s.y) - py) ** 2; if (q < m) { m = q; b = s; } } return b; };
+const thaw = () => { if (ST.old) ST.circles = []; ST.frozen = null; ST.old = false; };   // from here on the circle decides, not the saved patch
+cv.addEventListener('pointerdown', e => {
+  audio().then(() => { if (!synth.set.length && ST.circles.length) reloadSoon(); }); try { cv.setPointerCapture(e.pointerId); } catch (x) {} const [px, py] = at(e), k = ST.old ? -1 : ST.circles.findIndex(c => span(c, px, py) <= c.r + 0.015), dot = nearest(px, py, 11);
+  if (k >= 0) { const c = ST.circles[k], hx = X(c.x) + RX(c.r) * 0.7071, hy = Y(c.y) - RY(c.r) * 0.7071; ST.drag = { k, mode: Math.hypot(hx - px, hy - py) < 16 ? 'size' : 'move', dx: X(c.x) - px, dy: Y(c.y) - py, dot, px, py, moved: false, t0: performance.now() }; if (ST.recPath && ST.drag.mode === 'move') { ST.path = [[0, c.x, c.y]]; ST.p.motion = 'path'; } }
+  else ST.drag = { k: -1, mode: 'new', px, py, dot, moved: false };
+});
+cv.addEventListener('pointermove', e => {
+  const [px, py] = at(e), D = ST.drag; if (!D) { const h = nearest(px, py, 12); if (h !== ST.hover) { ST.hover = h; about(h); draw(); } return; }
+  if (!D.moved && Math.hypot(px - D.px, py - D.py) < 5) return; D.moved = true; if (D.mode !== 'new') thaw();
+  if (D.mode === 'new') { if (D.k < 0) { thaw(); if (!ST.adding || ST.circles.length >= 3) ST.circles = []; ST.adding = false; $('addc').className = 'dim'; ST.circles.push({ x: unX(D.px), y: unY(D.py), r: 0.02 }); D.k = ST.circles.length - 1; ST.path = null; if (ST.p.motion === 'path') ST.p.motion = 'breathe'; } ST.circles[D.k].r = Math.max(0.02, Math.min(0.6, span(ST.circles[D.k], px, py))); }
+  else if (D.mode === 'size') ST.circles[D.k].r = Math.max(0.02, Math.min(0.6, span(ST.circles[D.k], px, py)));
+  else { const c = ST.circles[D.k]; c.x = Math.max(0, Math.min(1, unX(px + D.dx))); c.y = Math.max(0, Math.min(1, unY(py + D.dy))); if (ST.recPath && ST.path) ST.path.push([(performance.now() - D.t0) / 1000, c.x, c.y].map(v => Math.round(v * 1000) / 1000)); }
+  touched(); ST.sel = current().sounds.map(s => s.id); if (synth && synth.patch) for (const v of synth.voices) v.core.circles = ST.circles; draw();
+});
+const up = () => { const D = ST.drag; ST.drag = null; if (!D) return; if (!D.moved) { if (D.dot) { hear(D.dot); about(D.dot); } return; } if (ST.recPath) { ST.recPath = false; ui(); } reloadSoon(); };
+cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up); cv.addEventListener('pointerleave', () => { if (!ST.drag) { ST.hover = null; draw(); } });
+function lic(s) { const ok = SM.licenceOk(s.license); return `<span class="${ok ? 'free' : 'loose'}">${esc(s.license === 'own' ? 'yours' : s.license || 'license unknown')}${ok ? '' : ' · not cleared'}</span>`; }
+function about(s) { if (!s) return; const r = bank.sources[s.source] || {}; $('info').innerHTML = `<b>${esc(r.title || s.source)}</b>${r.artist ? ' · ' + esc(r.artist) : ''} · ${lic(r)}<br>${noteName(s.midi)} · ${(s.t1 - s.t0).toFixed(1)} s, from ${Math.floor(s.t0 / 60)}:${String(Math.floor(s.t0 % 60)).padStart(2, '0')}`; }
+function recordings(p) {
+  ST.sel = p.sounds.map(s => s.id); const m = new Map(); for (const s of p.sounds) m.set(s.source, (m.get(s.source) || 0) + 1); const ns = [...new Set(p.sounds.map(s => Math.round(s.midi)))].sort((a, b) => a - b);
+  $('recs').innerHTML = [...m].sort((a, b) => b[1] - a[1]).map(([n, k]) => { const r = bank.sources[n] || {}; return `<li>${esc(r.title || n)}${r.artist ? ', ' + esc(r.artist) : ''} · ${k} sound${k > 1 ? 's' : ''} · ${lic(r)}</li>`; }).join('') || '<li>Circle a patch to see what is in it.</li>';
+  if (p.sounds.length) $('info').innerHTML = `<b>${p.sounds.length} sounds</b> from ${m.size} recording${m.size > 1 ? 's' : ''}, ${noteName(ns[0])} to ${noteName(ns[ns.length - 1])}. ${ST.old ? 'Made on an earlier map: its sounds are the bright dots. Draw a circle to start a new one.' : 'Drag the circle to move it, or its round handle to resize it.'}`;
+}
+
+// ── the panel ───────────────────────────────────────────────────────
+const SL = [['size', 'GRAIN', 0.3, 3, 0.05, v => '×' + v.toFixed(2)], ['density', 'DENSITY', 0.3, 2.5, 0.05, v => '×' + v.toFixed(2)], ['scatter', 'SCATTER', 0, 1, 0.01, v => Math.round(v * 100) + '%'], ['width', 'WIDTH', 0, 1, 0.01, v => Math.round(v * 100) + '%'], ['tone', 'TONE', 0.2, 1, 0.01, v => Math.round(500 * Math.pow(40, v)) + ' Hz'], ['attack', 'ATTACK', 0.005, 3, 0.005, v => v.toFixed(2) + ' s'], ['release', 'RELEASE', 0.05, 6, 0.05, v => v.toFixed(2) + ' s'], ['gain', 'LEVEL', 0.2, 2, 0.05, v => '×' + v.toFixed(2)]];
+const MSL = [['motionRate', 'SPEED', 0.05, 2, 0.05, v => '×' + v.toFixed(2)], ['motionDepth', 'DEPTH', 0, 1, 0.01, v => Math.round(v * 100) + '%']], BSL = [['blend', 'SYNTH', 0, 1, 0.01, v => Math.round(v * 100) + '%']];
+const MOT = { still: 'stays where you put it', breathe: 'opens and closes with the tempo', wander: 'drifts around inside its own space', path: 'repeats a path you draw: press DRAW, then drag the circle' };
+const mk = (box, L) => { $(box).innerHTML = L.map(([k, n, a, b, s]) => `<label class="sl"><span class="note">${n}</span><input type="range" data-k="${k}" min="${a}" max="${b}" step="${s}" aria-label="${n.toLowerCase()}"><span data-v="${k}"></span></label>`).join(''); };
+mk('sliders', SL); mk('motsl', MSL); mk('blendsl', BSL);
+$('beh').innerHTML = Object.entries(GrainSynth.BEHAVIOURS).map(([k, b]) => `<button data-b="${k}">${b.name}</button>`).join('');
+$('mot').innerHTML = Object.keys(MOT).map(k => `<button data-m="${k}">${k === 'path' ? '● DRAW' : k.toUpperCase()}</button>`).join('');
+$('synth').innerHTML = '<option value="">grains alone</option>' + [...new Set((window.FORGE_PRESETS || []).map(p => p.category || 'other'))].filter(c => c !== 'drums' && c !== 'fx').map(c => `<optgroup label="${esc(c)}">` + window.FORGE_PRESETS.filter(p => (p.category || 'other') === c).map(p => `<option value="${p.id}">${esc(p.name)}</option>`).join('') + '</optgroup>').join('');
+$('key').innerHTML = NOTE.map((n, i) => `<option value="${i}">${n}</option>`).join(''); $('scale').innerHTML = Object.keys(SeqGen.SCALES).map(s => `<option>${s}</option>`).join('');
+const ROLES = { pad: 'pad', chords: 'chords', lead: 'lead', counter: 'answer', arp: 'arpeggio', double: 'doubling', bass: 'bass' }; $('role').innerHTML = Object.entries(ROLES).map(([k, v]) => `<option value="${k}">${v}</option>`).join('');
+function ui() {
+  const p = ST.p; for (const [k, , , , , f] of [...SL, ...MSL, ...BSL]) { const i = document.querySelector(`[data-k="${k}"]`); i.value = p[k]; document.querySelector(`[data-v="${k}"]`).textContent = f(+p[k]); }
+  document.querySelectorAll('#beh button').forEach(b => { b.className = b.dataset.b === p.behaviour ? 'on' : 'dim'; b.setAttribute('aria-pressed', b.dataset.b === p.behaviour); }); $('behnote').textContent = GrainSynth.BEHAVIOURS[p.behaviour].what;
+  document.querySelectorAll('#mot button').forEach(b => { b.className = ST.recPath ? (b.dataset.m === 'path' ? 'on' : 'dim') : b.dataset.m === p.motion ? 'on' : 'dim'; }); $('motnote').textContent = ST.recPath ? 'Now drag the circle along the path you want.' : MOT[p.motion]; $('synth').value = p.synth || '';
+  document.querySelector('[data-k="blend"]').disabled = !p.synth; $('key').value = ST.key; $('scale').value = ST.scale; $('addc').className = ST.adding ? 'on' : 'dim';
+  const ids = Object.keys(bank.patches); $('patches').innerHTML = '<option value="">' + (ids.length ? 'saved patches (' + ids.length + ')…' : 'no saved patches yet') + '</option>' + ids.map(i => `<option value="${i}">${esc(bank.patches[i].name || i)}</option>`).join(''); $('patches').value = bank.patches[ST.id] ? ST.id : '';
+  const was = $('only').value; $('only').innerHTML = '<option value="">sounds from every recording</option>' + Object.entries(bank.sources).filter(([, r]) => r.kept).sort((a, b) => String(a[1].title).localeCompare(String(b[1].title))).map(([k, r]) => `<option value="${esc(k)}">only ${esc(r.title)}${SM.licenceOk(r.license) ? '' : ' (not cleared)'}</option>`).join(''); $('only').value = was;
+  $('save').textContent = ST.dirty ? 'SAVE •' : 'SAVE'; const n = bank.sounds.length, loose = bank.sounds.filter(s => !SM.licenceOk((bank.sources[s.source] || {}).license)).length; $('b-count').textContent = n ? n + ' sounds · ' + Object.keys(bank.sources).length + ' recordings' + (loose ? ' · ' + loose + ' not cleared' : '') : 'no sounds yet'; keysUi(); givenUi();
+}
+const touched = () => { ST.dirty = true; $('save').textContent = 'SAVE •'; };
+const setP = o => { Object.assign(ST.p, o); touched(); if (synth) synth.setState(o).catch(e => msg(e.message, true)); ui(); draw(); };
+document.querySelector('.panel').addEventListener('input', e => { const k = e.target.dataset.k; if (k) setP({ [k]: +e.target.value }); });
+$('beh').addEventListener('click', e => { const b = e.target.closest('[data-b]'); if (b) { audio(); setP({ behaviour: b.dataset.b }); } });
+$('mot').addEventListener('click', e => { const b = e.target.closest('[data-m]'); if (!b) return; if (b.dataset.m === 'path') { if (!ST.circles.length || ST.old) { msg('draw a circle first', true); return; } ST.recPath = !ST.recPath; ui(); } else { ST.recPath = false; ST.path = null; setP({ motion: b.dataset.m }); } });
+$('synth').addEventListener('change', () => { audio(); setP({ synth: $('synth').value || null, blend: $('synth').value && !ST.p.blend ? 0.35 : ST.p.blend }); });
+for (const i of ['cleared', 'only']) $(i).addEventListener('change', () => { thaw(); touched(); reloadSoon(); }); $('addc').addEventListener('click', () => { if (ST.circles.length >= 3) { msg('three circles is the most', true); return; } ST.adding = !ST.adding; ui(); msg(ST.adding ? 'drag another circle on the map' : ''); });
+$('clr').addEventListener('click', () => { thaw(); ST.circles = []; ST.path = null; ST.sel = []; if (synth) { synth.allOff(); synth.set = []; } recordings({ sounds: [] }); draw(); });
+$('new').addEventListener('click', () => { ST.id = ''; thaw(); ST.circles = []; ST.path = null; ST.p = Object.assign({}, SM.PATCH_DEFAULTS); $('pname').value = ''; $('only').value = ''; ST.dirty = false; if (synth) { synth.allOff(); synth.set = []; synth.setState(Object.assign({ synth: null }, ST.p)); } recordings({ sounds: [] }); ui(); draw(); });
+async function openPatch(id) {
+  const p = bank.patches[id]; if (!p) return; ST.id = id; ST.p = Object.assign({}, SM.PATCH_DEFAULTS); for (const k of Object.keys(ST.p)) if (p[k] !== undefined) ST.p[k] = p[k]; ST.path = p.path || null; $('pname').value = p.name || id; $('cleared').checked = !!p.clearedOnly; $('only').value = (p.only || [])[0] || '';
+  ST.circles = p.circles.map(c => Object.assign({}, c)); ST.frozen = p; ST.old = p.rev !== bank.rev; ST.dirty = false; if (synth) synth.allOff(); ui(); await reload();
+}
+$('patches').addEventListener('change', () => { if ($('patches').value) audio().then(() => openPatch($('patches').value)).catch(e => msg(e.message, true)); });
+const slug = s => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 40);
+async function savePatch() {
+  const p = current(), name = $('pname').value.trim(); if (!p.sounds.length) { msg('circle some sounds first', true); return null; } if (!name) { msg('give the patch a name first', true); $('pname').focus(); return null; }
+  const id = ST.id && bank.patches[ST.id] ? ST.id : slug(name); if (!id) { msg('that name needs a letter or a number', true); return null; } if (id !== ST.id && bank.patches[id]) { msg('there is already a patch called ' + bank.patches[id].name + ': pick another name', true); return null; }
+  p.id = id; p.name = name; bank.patches[id] = p; ST.id = id; await store({ map: false }); ST.dirty = false; ui(); return id;
+}
+// everything he makes goes to files: the game folder when it is linked. Until then a working copy waits (tool_store.js puts
+// it in a file too while Hero Studio runs) and moves into the game folder the moment that is linked
+const KEEP = 'mm_sound_map_patches', kept = () => { try { return JSON.parse(localStorage.getItem(KEEP) || '{}') || {}; } catch (e) { return {}; } };
+async function store(o) {
+  const keep = v => { try { localStorage.setItem(KEEP, JSON.stringify(v)); } catch (e) {} };
+  if (bank.game) { await bank.save(o); keep({}); msg('saved in the game folder'); } else { keep(bank.patches); msg('kept as a working copy: link the game folder and it goes into the game', true); }
+}
+$('del').addEventListener('click', async () => { try { const p = bank.patches[ST.id]; if (!p) { msg('open the patch you want to delete first', true); return; } const used = ['characters', 'chapters'].flatMap(k => Object.entries(own[k] || {}).filter(([, v]) => Object.values(v.grains || {}).includes('grain:' + ST.id)).map(([n]) => n)); if (!confirm('Delete the patch "' + p.name + '"?' + (used.length ? ' ' + used.join(', ') + ' plays it and will go back to its synth.' : ''))) return; delete bank.patches[ST.id]; await store({ map: false }); $('new').click(); } catch (e) { msg(e.message, true); } });
+$('save').addEventListener('click', () => savePatch().catch(e => msg('not saved: ' + e.message, true)));
+
+// ── keys ────────────────────────────────────────────────────────────
+const WHITE = [0, 2, 4, 5, 7, 9, 11], QK = { a: 0, w: 1, s: 2, e: 3, d: 4, f: 5, t: 6, g: 7, y: 8, h: 9, u: 10, j: 11, k: 12, o: 13, l: 14, p: 15, ';': 16 };
+const inKey = n => SeqGen.inScale(n, ST.key, SeqGen.SCALES[ST.scale]); function snap(n) { if (!$('lock').checked) return n; for (let d = 0; d < 7; d++) { if (inKey(n - d)) return n - d; if (inKey(n + d)) return n + d; } return n; }
+function stack(n) { n = snap(n); if (!$('chord').checked) return [n]; const out = [n]; let m = n, k = 0; while (out.length < 3 && k++ < 30) { let s = 0; while (s < 2) { m++; if (inKey(m)) s++; } out.push(m); } return out; }
+async function press(id, n, v = 0.8) { if (ST.down.has(id)) return; const L = stack(n); ST.down.set(id, L); keysUi(); await audio(); if (!synth.set.length) { if (ST.circles.length || ST.frozen) await reload(); else msg('circle a patch on the map first', true); } if (!ST.down.has(id) && !$('hold').checked) return; for (const x of L) synth.noteOn(x, v); draw(); }
+function lift(id) { const L = ST.down.get(id); if (!L || $('hold').checked) return; ST.down.delete(id); keysUi(); const still = new Set([...ST.down.values()].flat()); if (synth) for (const x of L) if (!still.has(x)) synth.noteOff(x); }
+function pianoBuild() { const lo = 12 * ST.oct, W = 15; let h = ''; for (let i = 0; i < W; i++) { const n = lo + 12 * Math.floor(i / 7) + WHITE[i % 7] + 12; h += `<div class="wk" data-n="${n}">${i % 7 ? '' : noteName(n)}</div>`; } for (let i = 0; i < W - 1; i++) if (![2, 6].includes(i % 7)) { const n = lo + 12 * Math.floor(i / 7) + WHITE[i % 7] + 13; h += `<div class="bk" data-n="${n}" style="left:${(i + 0.68) / W * 100}%;width:${0.64 / W * 100}%"></div>`; } $('piano').innerHTML = h; keysUi(); }
+function keysUi() { const d = new Set([...ST.down.values()].flat()), l = $('lock').checked; document.querySelectorAll('#piano [data-n]').forEach(e => { const n = +e.dataset.n; e.classList.toggle('down', d.has(n)); e.classList.toggle('off', l && !inKey(n)); }); }
+$('piano').addEventListener('pointerdown', e => { const k = e.target.closest('[data-n]'); if (!k) return; e.preventDefault(); press('p' + e.pointerId, +k.dataset.n, 0.55 + 0.4 * Math.min(1, e.offsetY / k.clientHeight || 0.6)); });
+$('piano').addEventListener('pointermove', e => { const id = 'p' + e.pointerId; if (!ST.down.has(id) || $('hold').checked) return; const el = document.elementFromPoint(e.clientX, e.clientY), k = el && el.closest('#piano [data-n]'); if (k && ST.lastKey !== k) { ST.lastKey = k; const n = snap(+k.dataset.n); if (ST.down.get(id)[0] !== n) { lift(id); press(id, n); } } });
+for (const t of ['pointerup', 'pointercancel']) window.addEventListener(t, e => lift('p' + e.pointerId));
+const typing = e => e.target.closest && e.target.closest('input[type=text], select, dialog');
+window.addEventListener('keydown', e => { if (typing(e) || e.repeat || e.ctrlKey || e.metaKey || e.altKey) return; const q = QK[e.key.toLowerCase()]; if (q !== undefined) { e.preventDefault(); press('k' + e.key.toLowerCase(), 12 * (ST.oct + 1) + q); } else if (e.key === 'Escape') panic(); });
+window.addEventListener('keyup', e => { const k = 'k' + e.key.toLowerCase(); if (ST.down.has(k)) lift(k); }); window.addEventListener('blur', () => { if (!$('hold').checked) panic(); });
+function panic() { ST.down.clear(); keysUi(); if (synth) synth.allOff(); }
+$('hold').addEventListener('change', () => { if (!$('hold').checked) panic(); }); for (const i of ['lock', 'chord']) $(i).addEventListener('change', keysUi);
+$('key').addEventListener('change', () => { ST.key = +$('key').value; keysUi(); }); $('scale').addEventListener('change', () => { ST.scale = $('scale').value; keysUi(); });
+$('od').addEventListener('click', () => { panic(); ST.oct = Math.max(1, ST.oct - 1); pianoBuild(); }); $('ou').addEventListener('click', () => { panic(); ST.oct = Math.min(6, ST.oct + 1); pianoBuild(); }); $('bpm').addEventListener('change', () => { const v = Math.max(40, Math.min(200, +$('bpm').value || 84)); $('bpm').value = v; if (synth) synth.bpm = v; }); $('audio').addEventListener('click', () => audio().catch(e => msg(e.message, true)));
+async function midi() { try { if (!navigator.requestMIDIAccess) return; const m = await navigator.requestMIDIAccess(), on = i => { i.onmidimessage = e => { const [s, n, v] = e.data, c = s & 0xf0; if (c === 0x90 && v) press('m' + n, n, v / 127); else if (c === 0x80 || c === 0x90) lift('m' + n); else if (c === 0xe0 && synth) synth.pitchBend(((v << 7 | n) - 8192) / 8192); else if (c === 0xb0 && synth) synth.cc(n, v); }; }; m.inputs.forEach(on); m.onstatechange = e => { if (e.port.type === 'input' && e.port.state === 'connected') on(e.port); }; } catch (e) { /* no MIDI here */ } }
+
+// ── adding recordings ───────────────────────────────────────────────
+let busy = false;
+async function listen(items) {                          // [{ name, info, file | channels+sr }]
+  if (busy) { msg('still listening to the last batch', true); return; } busy = true; let made = 0, bad = 0, before = bank.sounds.length; const added = [];
+  try {
+    await audio(); for (let i = 0; i < items.length; i++) {
+      const it = items[i]; msg('listening to ' + (i + 1) + ' of ' + items.length + ': ' + it.info.title);
+      try {
+        let x, sr; if (it.channels) { x = SM.toMono({ length: it.channels[0].length, numberOfChannels: it.channels.length, getChannelData: c => it.channels[c] }); sr = it.sr; } else { const b = await ctx.decodeAudioData(await (it.file || await bank.game.readFile(it.info.path)).arrayBuffer()); x = SM.toMono(b); sr = b.sampleRate; }
+        const r = await SM.analyzeAsync(x, sr, { source: it.name }); if (it.file && bank.game && !it.info.path) { it.info.path = 'assets/audio/library/sound_map/' + it.name + (/\.[a-z0-9]+$/i.exec(it.file.name) || ['.wav'])[0].toLowerCase(); await bank.game.write(it.info.path, it.file); }
+        bank.addSource(it.name, it.info, r); if (it.file) bank.files.set(it.name, it.file); bank.cutUp(it.name, x, sr); made++; added.push(...r.sounds.map(s => s.id)); SM.layout(bank.sounds, { keep: true }); ui(); draw();
+      } catch (e) { bad++; console.warn(it.name, e); }
+    }
+    if (before < 12) { SM.layout(bank.sounds); bank.rev++; } const now = performance.now(); added.forEach(i => ST.lit.set(i, now)); await store({ map: true, patches: false });
+    msg(made + ' recording' + (made === 1 ? '' : 's') + ' heard, ' + (bank.sounds.length - before) + ' new sounds on the map' + (bad ? '; ' + bad + ' couldn\'t be read' : '') + (bank.game ? '' : '. Link the game folder to keep them.'));
+  } catch (e) { msg(e.message, true); } finally { busy = false; ui(); draw(); }
+}
+const fromFiles = fl => { const L = [...fl].filter(f => AUDIO_EXT.test(f.name)); if (!L.length) { msg('no audio files in there', true); return; } $('adddlg').close && $('adddlg').open && $('adddlg').close(); const lic = $('rights').value; listen(L.map(f => ({ file: f, name: slug(f.name.replace(/\.[^.]+$/, '')) + '_' + SM.hash(f.name + f.size).toString(36).slice(0, 4), info: { title: f.name.replace(/\.[^.]+$/, ''), artist: lic === 'own' ? 'Andy' : '', license: lic } }))); };
+$('add').addEventListener('click', () => $('adddlg').showModal()); $('addx').addEventListener('click', () => $('adddlg').close()); $('pickf').addEventListener('click', () => $('ff').click()); $('pickd').addEventListener('click', () => $('fd').click());
+for (const i of ['ff', 'fd']) $(i).addEventListener('change', () => { fromFiles($(i).files); $(i).value = ''; });
+$('picktakes').addEventListener('click', async () => { try { const L = (await AK.lib.list()).filter(t => t.frames && t.durationSec < 1200 && !bank.sources['take_' + t.id]); if (!L.length) { msg('no new FIELD RECORDER takes in this browser', true); return; } $('adddlg').close(); const it = []; for (const t of L.slice(0, 60)) { const c = await AK.lib.pcm(t.id); if (c) it.push({ name: 'take_' + t.id, channels: c, sr: t.sampleRate, info: { title: t.name || 'take', artist: 'Andy', license: 'own', path: t.archived || undefined } }); } listen(it); } catch (e) { msg(e.message, true); } });
+window.addEventListener('dragover', e => e.preventDefault()); window.addEventListener('drop', async e => { e.preventDefault(); const out = [], walk = async en => { if (en.isFile) out.push(await new Promise((r, j) => en.file(r, j))); else { const rd = en.createReader(); for (;;) { const b = await new Promise((r, j) => rd.readEntries(r, j)); if (!b.length) break; for (const q of b) await walk(q); } } }; const en = [...(e.dataTransfer.items || [])].map(i => i.webkitGetAsEntry && i.webkitGetAsEntry()).filter(Boolean); if (en.length) for (const q of en) await walk(q); else out.push(...e.dataTransfer.files); fromFiles(out); });
+// every placeholder in the game with its license from pd_cc_placements.json; uncleared ones too (Andy, 2026-12-26: "Noncleared tracks are fine for granular.")
+$('scan').addEventListener('click', async () => {
+  try { if (!bank.game) { msg('link the game folder first', true); return; } const P = JSON.parse(await AK.game.readText('resources/music/pd_cc_placements.json')).placements, have = new Set(Object.values(bank.sources).flatMap(s => [s.path, ...(s.paths || [])])), ids = new Set(), L = []; let gone = 0;
+    for (const p of P) { if (ids.has(p.file_id)) continue; ids.add(p.file_id); const base = p.src.replace(/\.[^.\/]+$/, ''), path = base + '.' + p.ext; if (have.has(path)) continue; if (!(await AK.game.exists(path))) { gone++; continue; } L.push({ name: base.split('/').pop(), info: { title: p.title, artist: p.artist, license: p.license, path, url: p.source_url || undefined } }); }
+    if (!L.length) { msg(gone ? gone + ' tracks aren\'t on this machine yet; everything that is here is on the map' : 'everything is on the map already'); return; } await listen(L);
+  } catch (e) { msg(e.message, true); }
+});
+
+// ── the composer ────────────────────────────────────────────────────
+const SCORE = 'resources/music/score/sound_map.json'; let own = { chapters: {}, characters: {} }, E = null;
+function whoUi() { const S = ST.score || {}, h = (o, l) => Object.entries(o || {}).map(([k, v]) => `<option value="${l}:${k}">${esc(k.replace(/^vol(\d+)_ch(\d+)$/, 'volume $1, chapter $2').replace(/_/g, ' '))}${v.feel ? ' · ' + esc(v.feel.slice(0, 34)) : ''}</option>`).join(''); $('who').innerHTML = '<optgroup label="characters">' + h(S.characters, 'characters') + '</optgroup><optgroup label="chapters">' + h(S.chapters, 'chapters') + '</optgroup>'; if ((S.characters || {}).elicia) $('who').value = 'characters:elicia'; }
+function givenUi() { const v = $('who').value; if (!v) { $('given').textContent = 'Link the game folder to see the characters and chapters.'; return; } const [k, id] = v.split(':'), g = ((own[k] || {})[id] || {}).grains || {}, L = Object.entries(g).map(([r, p]) => (ROLES[r] || r) + ': ' + ((bank.patches[p.slice(6)] || {}).name || p.slice(6))); $('given').textContent = L.length ? 'Has ' + L.join(' · ') : 'Nothing from the map yet.'; }
+$('who').addEventListener('change', givenUi);
+$('give').addEventListener('click', async () => { try { if (!bank.game) { msg('link the game folder first', true); return; } const id = ST.dirty || !ST.id ? await savePatch() : ST.id; if (!id) return; const [k, w] = $('who').value.split(':'), r = $('role').value; own[k] = own[k] || {}; own[k][w] = own[k][w] || {}; own[k][w].grains = Object.assign({}, own[k][w].grains, { [r]: 'grain:' + id }); await writeOwn(); msg(bank.patches[id].name + ' now plays the ' + ROLES[r] + ' for ' + w.replace(/_/g, ' ')); } catch (e) { msg(e.message, true); } });
+async function writeOwn() { await AK.game.write(SCORE, new Blob([JSON.stringify(Object.assign({ _doc: 'Which SOUND MAP patch plays which part for a character or a chapter. Written by sound_map.html. Heard only in takes made with the SOUND MAP on; every other take composes as before.' }, own), null, 1) + '\n'], { type: 'application/json' })); ST.score = await TempMaker.loadScore(); givenUi(); }
+$('write').addEventListener('click', async () => {
+  const t = ST.cat.find(q => q.id === $('track').value); if (!t || busy) return; busy = true; $('write').disabled = true;
+  try { await audio(); panic(); if (!E) { E = new DAW.Engine(); await E.start(); } const ev = e => { if (e.type === 'progress') msg(e.text.replace(/^.*? — /, '')); };
+    const [wk, wid] = $('who').value.split(':'), plays = [...(t.chapters || []), ...(((ST.briefs || {})[t.id] || {}).scenes || [])].map(SeqGen.chapterOf), mine = plays.filter(c => (((own.chapters || {})[c]) || {}).grains), opts = { soundMap: true, chapter: wk === 'chapters' && plays.includes(wid) ? wid : mine[0] };   // the chapter picked above, else the first one that was given a patch
+    const r = await TempMaker.makeTakes(E, [t], { takes: 1, review: true, stems: true, opts }, { briefs: ST.briefs, score: ST.score, onEvent: ev, stems: true }), d = r[0]; if (!d || d.error) throw new Error(d ? d.error : 'nothing was made');
+    ST.take = d; $('play').disabled = $('dl').disabled = false; const g = d.grains || [], loose = g.filter(x => !x.cleared); msg('written: ' + Math.round(d.sec) + ' s, ' + d.style + ' in ' + NOTE[r.song.key] + ' ' + d.mode);
+    $('wnote').innerHTML = g.length ? 'Recordings used: ' + g.map(x => esc(x.title) + ' (' + lic(x) + ')').join(', ') + '.' + (loose.length ? ' <span class="loose">Swap the uncleared ones before a public release.</span>' : '') : 'No map patches were given to this track\'s chapter or character, so this take uses the synths alone.';
+  } catch (e) { msg('couldn\'t write it: ' + e.message, true); } finally { busy = false; $('write').disabled = false; }
+});
+let pl = null; $('play').addEventListener('click', async () => { await audio(); if (pl) { pl.stop(); pl = null; $('play').textContent = '▶ PLAY IT'; return; } const r = ST.take.render, b = ctx.createBuffer(2, r.channels[0].length, r.sampleRate); r.channels.forEach((c, i) => b.getChannelData(i).set(c)); pl = ctx.createBufferSource(); pl.buffer = b; pl.connect(ctx.destination); const me = pl; pl.onended = () => { if (pl === me) { pl = null; $('play').textContent = '▶ PLAY IT'; } }; pl.start(); $('play').textContent = '■ STOP'; });
+$('dl').addEventListener('click', () => { const r = ST.take.render, a = document.createElement('a'); a.href = URL.createObjectURL(AK.wav.encode(r.channels, r.sampleRate, { bitDepth: 16 })); a.download = ST.take.id + '-sound-map.wav'; a.click(); });
+
+// ── start ───────────────────────────────────────────────────────────
+async function openFolder() {
+  const ok = !!bank.game; $('b-folder').textContent = ok ? 'GAME FOLDER: linked' : AK.game._pending ? 'GAME FOLDER: tap to allow' : 'GAME FOLDER: not linked'; $('b-folder').className = 'badge ' + (ok ? 'ok' : 'warn'); $('link').textContent = AK.game._pending && !ok ? '⌂ ALLOW GAME FOLDER' : '⌂ LINK GAME FOLDER'; if (!ok) return;
+  const mine = Object.assign({}, kept(), bank.loaded ? {} : bank.patches), added = [bank.sources, bank.sounds]; await bank.load();
+  for (const s of added[1]) if (!bank.sounds.some(q => q.id === s.id)) { bank.sounds.push(s); bank.sources[s.source] = added[0][s.source]; }      // recordings and patches from before the folder was linked
+  if (Object.keys(mine).length) { Object.assign(bank.patches, mine); await store({ map: added[1].length > 0 }); }
+  try { own = Object.assign({ chapters: {}, characters: {} }, JSON.parse(await AK.game.readText(SCORE))); delete own._doc; } catch (e) {}
+  try { ST.score = await TempMaker.loadScore(); ST.briefs = await TempMaker.loadBriefs(); const c = await AK.game.catalog(); ST.cat = Array.isArray(c) ? c : c.tracks; $('track').innerHTML = ST.cat.map(t => `<option value="${t.id}">vol ${t.vol} · ${esc(t.title)}</option>`).join(''); if (ST.cat.some(t => t.id === 'vol5_cicadas_dusk')) $('track').value = 'vol5_cicadas_dusk'; whoUi(); } catch (e) { msg('the score couldn\'t be read: ' + e.message, true); }
+  ui(); size();
+}
+$('link').addEventListener('click', async () => { try { if (!(AK.game._pending && await AK.game.restore(true))) await AK.game.link(); await openFolder(); } catch (e) { msg(e.name === 'AbortError' ? '' : e.message, true); } });
+pianoBuild(); ui(); size(); window.addEventListener('resize', size); if (typeof ResizeObserver !== 'undefined') new ResizeObserver(size).observe(cv.parentElement);
+Object.assign(bank.patches, kept());
+(async () => { try { await AK.game.restore(false); } catch (e) {} await openFolder(); if (window.SOUND_MAP_DEMO) await window.SOUND_MAP_DEMO({ bank, ui, size, openPatch, ST }); })().catch(e => msg(e.message, true));
+</script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+ "_doc": "Which SOUND MAP patch plays which part for a character or a chapter. Written by sound_map.html. Heard only in takes made with the SOUND MAP on; every other take composes as before.",
+ "chapters": {
+  "vol5_ch2": {
+   "grains": {
+    "pad": "grain:screen_door_dusk",
+    "arp": "grain:mirror_cracks"
+   }
+  }
+ },
+ "characters": {
+  "elicia": {
+   "grains": {
+    "lead": "grain:elicia_reel"
+   }
+  }
+ }
+}

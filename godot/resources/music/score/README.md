@@ -17,6 +17,7 @@ Any layer may set (all optional; a list or `[lo, hi]` is picked per take seed):
 | `bpm` | a number, or `[lo, hi]` |
 | `density` | 0–1, or `[lo, hi]` (how busy the parts are) |
 | `voices` | `{ role: FORGE preset id or [ids] }` — roles: drums (`kit`), bass, chords, lead, pad, counter, arp, double, perc (`kit`), texture, fx |
+| `grains` | `{ role: "grain:<patch id>" or [ids] }` — SOUND MAP patches (`tools/sound_map.html`, `resources/music/sound_map/patches.json`). Played only when a take is made with the SOUND MAP on; otherwise ignored. `sound_map.json` is written by that page |
 | `textures` | `[ambience preset ids]` (≤ 2 play) or `"none"` |
 | `fx` / `hit` | a transition / hit preset id, or `"none"` |
 | `motif` | a character key (their leitmotif), or `null` |

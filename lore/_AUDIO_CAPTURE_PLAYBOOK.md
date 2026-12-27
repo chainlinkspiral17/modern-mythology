@@ -1428,6 +1428,27 @@ fallback. `locale_ambient_audit` counts a bed covered by the same order.
 - The melody line takes the STRONGEST note in 52–96 per 16th (ties → the higher), not the highest: the highest is
   usually a surviving partial or a cymbal-ish bleed.
 
+### 2026-12-26 — SOUND MAP: grains of recordings, played in key (draft 1)
+
+- **What it is:** `godot/tools/sound_map.html`. `sound_map.js` listens to recordings and lays the playable moments out by
+  likeness; `grain_synth.js` plays a circled patch as cloud, drift, chop or hum; a score layer names a patch per part with
+  `grains`. Map and patches are measurements in `resources/music/sound_map/`; the audio stays in Drive.
+- **A clear pitch is not enough to keep a sound.** A full mix can read as one low note. Keep a stretch only when its loudest
+  partials belong to the note and two separate measures agree, and correct pitch every 50 ms, not once per sound.
+- **Two grains deep flutters.** Long stretched notes wobbled about 5 dB at the grain rate; three deep steadied them. Four
+  deep was worse on some sounds: each grain is lined up only with the one before it.
+- **Match a new instrument's level to the FORGE presets, soft notes included.** FORGE loses about 2 dB when velocity halves. The
+  first grain player lost 6, and the mirror part sat at -50 dB in the mix: present in the file, inaudible in the piece.
+- **A device that falls back quietly hides a dead link.** The first take rendered fine on the stand-in synth, with no grains in
+  it. Check that a take's recordings list is not empty before calling the link working.
+- **Draw a big map's still parts once.** Redrawing 879 soft glows every frame starved the sound and left gaps in the test rig.
+- **Old scores stay as they were:** patches play only when a take asks (`soundMap`). 1,112 compositions over the whole catalog,
+  written with the code before and after, came out the same.
+- **Rights:** Andy, 2026-12-26: "Noncleared tracks are fine for granular." Uncleared sounds are drawn as rings, a take that uses
+  one is flagged so a release build never plays it, and every take lists its recordings.
+- **Not tested:** a real browser, a MIDI keyboard, and how it sounds to a person. Next targets: Andy's ear on the chapter 2
+  sample, more patches for characters, the rest of the game's tracks on the map.
+
 ## TEMPLATE
 
 ```

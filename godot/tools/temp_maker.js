@@ -302,7 +302,7 @@
 
   const havePreset = id => !!id && (root.FORGE_PRESETS || []).some(p => p.id === id);
   // an instrument spec a request may carry per role: the FORGE kit (standard or a style's pieces), a FORGE preset, a patch
-  const INSTR_SPEC = /^(kit(:[a-z_]+)?|forge:.+|patch:.+)$/;
+  const INSTR_SPEC = /^(kit(:[a-z_]+)?|forge:.+|patch:.+|grain:[a-z0-9_]+)$/;
   // counter / arp / double: a FORGE device plays them as one mono voice (any preset; the line is monophonic anyway)
   function monoVoice(E, dev, role) {
     const inst = dev && MONO_ROLES.includes(role) && dev.type === 'forge' && E.devices.get(dev.id);
@@ -339,6 +339,7 @@
       const part = song.parts[role]; if (!part || !part.clips.length) continue;
       let dev, ch = 1;
       if (rt.map[role] && (emuDev || hwDev)) { dev = emuDev || hwDev; ch = rt.map[role]; }
+      else if (/^grain:/.test(part.preset || '')) dev = await deviceFor(E, role, part.preset);   // a SOUND MAP patch named as a voice
       else if (rt.patch && root.PatchBank && ((PATCH_POOLS[song.style] || {})[role] || (PATCH_PICKS[song.style] || PATCH_PICKS.lofi)[role])) {   // arrangement parts: no picks → FORGE / KIT
         const pool = (PATCH_POOLS[song.style] || {})[role], base = (PATCH_PICKS[song.style] || PATCH_PICKS.lofi)[role];
         const ep = ens && ens.patch && ens.patch[role];        // an ensemble's own PATCH BANK family for this role
@@ -412,6 +413,9 @@
     if (o.seed !== undefined && o.seed !== null && o.seed !== '' && Number.isFinite(+o.seed)) r.seed = Math.round(+o.seed);
     // TAPE: the whole take through a tape machine (tape_model.js) after rendering
     if (o.tape && TMg() && TMg().MACHINES[o.tape]) r.tape = o.tape;
+    // SOUND MAP: the patches the score bible gives this chapter / character play their parts
+    if (o.soundMap) r.soundMap = true;
+    if (/^vol\d+_ch\d+$/.test(o.chapter || '')) r.chapter = o.chapter;      // written for this chapter (a track the scenes play in several leans toward one of them by seed otherwise)
     return r;
   }
   // the arrangement parts a request names in PARTS (a subset): those are always written; no PARTS → the style's odds
@@ -424,7 +428,7 @@
     // brief → the score's written direction (volume → chapter → character → track cue) → typed direction
     let m = S.moodFromBrief(t, bb);
     // the chapters a track plays in: the catalog's own list plus every scene the MusicDirector's brief plays it under
-    if (score && S.applyScore) m = S.applyScore(m, score, Object.assign({}, t, { chapters: [...(t.chapters || []), ...((b && b.scenes) || [])] }));
+    if (score && S.applyScore) m = S.applyScore(m, score, Object.assign({}, t, { chapters: o.chapter ? [o.chapter] : [...(t.chapters || []), ...((b && b.scenes) || [])] }));
     if (o.description) m = S.applyDirection(m, o.description);
     if (!b && o.energy) { const [lo, hi] = S.STYLES[m.style].bpm; m.bpm = Math.round(clamp(m.bpm + o.energy * (hi - lo), lo, hi)); m.density = +clamp(m.density + o.energy * 0.4, 0.15, 0.95).toFixed(2); }
     if (o.style && o.style !== m.style) { const a = S.STYLES[m.style].bpm, z = S.STYLES[o.style].bpm, pos = clamp((m.bpm - a[0]) / Math.max(1, a[1] - a[0]), 0, 1); m.style = o.style; m.bpm = Math.round(z[0] + pos * (z[1] - z[0])); }
@@ -434,6 +438,7 @@
     if (o.density !== undefined) m.density = o.density;
     if (o.key === 'home') { const h = homeKey(t.vol); if (h !== undefined) m.key = h; }   // the volume's tonic itself
     else if (o.key !== undefined) m.key = o.key;            // else the mood's own (its volume's tonal home)
+    if (o.soundMap && m.grains) { const b = root.SoundMap && root.SoundMap._shared; m.voices = Object.assign({}, m.voices || {}, Object.fromEntries(Object.entries(m.grains).filter(([, v]) => !b || !b.loaded || b.patches[String(v).slice(6)]))); }   // a patch he deleted: the synth plays again
     // SOUND DESIGN typed in the panel: wins over the catalog's / score's / direction's sound words
     if (o.textures !== undefined) m.textures = o.textures === 'none' ? 'none' : o.textures.slice();
     if (o.fx !== undefined) m.fx = o.fx;
@@ -586,6 +591,10 @@
       const it = await root.PatchBank.item(id).catch(() => null);
       return E.addDevice('patch', { name: it ? it.name : id, patch: id });
     }
+    if (kind === 'grain') {
+      const b = root.SoundMap && await root.SoundMap.shared(), g = b && b.patches[id];
+      return E.addDevice('grain', { name: 'MAP · ' + (g ? g.name : id), patch: id });
+    }
     throw new Error('unknown instrument ' + spec);
   }
   async function setInstrument(E, t, spec) {
@@ -635,7 +644,7 @@
   // a track's instrument as a request spec: kit · kit:<style> · forge:<preset> · patch:<id> · emu:… · audio · none
   function specOf(E, t) {
     const d = E.dev(t.deviceId);
-    return !d ? (t.kind === 'audio' ? 'audio' : 'none') : d.type === 'forge' ? 'forge:' + (d.preset || '') : d.type === 'patch' ? 'patch:' + d.patch
+    return !d ? (t.kind === 'audio' ? 'audio' : 'none') : d.type === 'forge' ? 'forge:' + (d.preset || '') : d.type === 'patch' ? 'patch:' + d.patch : d.type === 'grain' ? 'grain:' + d.patch
       : d.type === 'kit' ? (d.kit ? 'kit:' + d.kit : 'kit') : d.type === 'emu' ? 'emu:' + (d.emuId || '') + ' ch' + t.channel : d.type;
   }
   // { role (or track name): instrument } of the project as it stands — a take's meta.instruments
@@ -723,11 +732,11 @@
   }
   // "straight into game (skip review)": the temp as Ogg Vorbis — the files APPROVE writes (AK.game.writeMusic). An older
   // .wav temp at the same base would shadow it (a .wav comes before the .temp.ogg), so it goes; a real .wav stays.
-  async function writeTempToGame(E, base, r, stems, credits, title, loop, onProgress) {
+  async function writeTempToGame(E, base, r, stems, credits, title, loop, onProgress, more = {}) {
     const G = AKg().game;
     const out = await G.writeMusic(base, { mix: r, loop, title: title + ' (temp)', credits: credits.worst !== 'free' ? credits.text : '',
       stems: (stems || []).map(st => ({ name: st.name, role: st.role || '', layer: STEM_LAYER[st.name] ?? 0, pcm: { channels: st.channels, sampleRate: st.sampleRate || r.sampleRate } })),
-      extra: { bpm: E.project.bpm, bars: r.bars, lufs: r.mastered ? +r.mastered.after.toFixed(1) : null, credits: credits.text || '' }, onProgress });
+      extra: { ...more, bpm: E.project.bpm, bars: r.bars, lufs: r.mastered ? +r.mastered.after.toFixed(1) : null, credits: credits.text || '' }, onProgress });
     if ((await G.wavKind(base + '.wav')) === 'temp') { await G.remove(base + '.wav'); await G.remove(base + '.wav.credits.txt'); }
     return out.files;
   }
@@ -740,6 +749,7 @@
     const on = ctx.onEvent || (() => {}), S = SG(), AK = AKg();
     const briefs = ctx.briefs !== undefined ? ctx.briefs : await loadBriefs();
     const score = ctx.score !== undefined ? ctx.score : await loadScore();
+    if (o.soundMap && root.SoundMap) await root.SoundMap.shared();
     const done = [], total = list.length * nTakes; let k = 0, song = null;
     for (const t of list) {
       const b = req.useBriefs === false ? null : (briefs && briefs[t.id]) || null;
@@ -797,6 +807,10 @@
             ext: m.ext || undefined, prog: m.progFamily || undefined, variety: o.variety || undefined, tape: o.tape || undefined };
           const entry = { id: t.id, style: song.style, mode: song.mode, bpm: mood.bpm, sec: +sec.toFixed(3), bars, lufs: r.mastered ? +r.mastered.after.toFixed(1) : null, seed: song.seed };
           say('write', 'saving…');
+          // the recordings the grains came from, and a flag when one isn't cleared (a release build then never plays the take)
+          const grains = E.grainSources ? E.grainSources() : [], loose = grains.filter(g => !g.cleared);
+          const tp = loose.length ? { kind: 'grains', title: loose.map(g => g.title).join(', '), note: 'grains of recordings that are not cleared: ' + loose.map(g => g.title + ' (' + (g.license || 'license unknown') + ')').join('; ') } : undefined;
+          entry.grains = grains;
           if (review) {
             const take = takeStamp() + '-s' + song.seed, dir = REVIEW_DIR + '/' + t.id + '/' + take + '/';
             const meta = { v: 1, id: t.id, take, created: new Date().toISOString(), status: 'candidate', title: t.title, vol: t.vol, src: t.src,
@@ -805,12 +819,14 @@
               seconds: entry.sec, bars, sample_rate: r.sampleRate, credits: credits.text || '', credits_worst: credits.worst || 'free',
               brief: b ? { scene_count: b.scene_count, roles: b.roles, energy: b.energy, darkness: b.darkness, intensity: b.intensity, stems: b.stems, chars: b.chars, words: (b.words || []).slice(0, 6), locales: b.locales, scenes: (b.scenes || []).slice(0, 6) } : null,
               stems: [] };
+            if (grains.length) meta.grains = grains;
+            if (tp) meta.third_party = tp;
             entry.files = await writeTake(E, dir, r, r.stems, credits, meta);
             entry.take = take; entry.dir = dir;
             on({ type: 'take', id: t.id, take, seed: song.seed });
           } else {
             entry.files = await writeTempToGame(E, t.src.replace(/\.[^.\/]+$/, ''), r, r.stems, credits, t.title, o.loop ? r.loop : null,
-              (f, what) => say('write', 'encoding Ogg Vorbis (' + what + ') ' + Math.round(f * 100) + '%'));
+              (f, what) => say('write', 'encoding Ogg Vorbis (' + what + ') ' + Math.round(f * 100) + '%'), Object.assign({}, tp ? { third_party: tp } : {}, grains.length ? { grains } : {}));
             on({ type: 'take', id: t.id, seed: song.seed, game: true });
           }
           entry.render = r; entry.credits = credits;

@@ -7,6 +7,17 @@ novel needs the most work.** Update this doc when an item ships or a
 blocking decision lands; future sessions should read it alongside
 CLAUDE.md's playbook list.
 
+## SOUND MAP: a granular instrument for the soundtrack (2026-12-26, night, draft 1)
+
+Andy: "I'd like to build something like crte's granular synthesis with music generation for modern mythology."
+
+Circle a patch on a map of recordings, play it in key, give it to a character or a chapter; the composer writes with it. 879
+sounds from 47 of the game's recordings, six starter patches, one two-minute sample for Major Arcana chapter 2. Lessons in
+`_AUDIO_CAPTURE_PLAYBOOK.md`.
+
+Draft 2 targets: Andy's notes on the sample; a check in his own browser; patches for more characters; the other 280 tracks on the
+map (MAP THE GAME'S MUSIC on his machine does it).
+
 ## Volume 6, chapters 1 to 3: the first four sets built deep (2026-12-24, night)
 
 Andy: "Can we get multiple agents working on building out those 3D backgrounds as reference for the splats, starting with the

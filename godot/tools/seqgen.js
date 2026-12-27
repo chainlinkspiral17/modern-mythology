@@ -1918,6 +1918,9 @@
       if (L.motif !== undefined) m.motif = L.motif || null;
       if (L.shape) m.shape = L.shape;
       if (L.stems !== undefined) m.stems = !!L.stems;
+      // the SOUND MAP patches this layer is written for. Only noted here: they play when a take asks for them (temp_maker
+      // `soundMap`), so every score written before them composes and sounds as it did. Picked without touching R's dice
+      if (L.grains) { m.grains = Object.assign({}, m.grains || {}); for (const [r, v] of Object.entries(L.grains)) m.grains[r] = Array.isArray(v) ? v[hash(t.id + ':grains:' + r + ':' + (m.seed || 0)) % v.length] : v; }
       if (L.feel) feel.push(String(L.feel));
     };
     for (const L of layers) take(L);
@@ -1927,6 +1930,7 @@
       if (ch.motifSpec) m.motifSpec = ch.motifSpec;
       const cue = (score.tracks || {})[t.id] || {};
       if (ch.instrument && !(cue.voices && cue.voices.lead)) m.voices = Object.assign({}, m.voices || {}, { lead: pickOne(ch.instrument) });
+      if (ch.grains) m.grains = Object.assign({}, m.grains || {}, Object.fromEntries(Object.entries(ch.grains).filter(([r]) => !(cue.grains || {})[r]).map(([r, v]) => [r, Array.isArray(v) ? v[hash(t.id + ':grains:' + r + ':' + (m.seed || 0)) % v.length] : v])));
       if (ch.mode && !cue.mode && SCALES[ch.mode] && /_theme$/.test(t.id)) m.mode = ch.mode;
       if (ch.feel) feel.push(String(ch.feel));
     }
@@ -1936,8 +1940,8 @@
   // the roles a cue's shape may place (texture / fx: the sound layer) and the roles `voices` may name
   const SHAPE_ROLES = ROLES.concat(ARR_ROLES, ['texture', 'fx']), PART_ROLES = SHAPE_ROLES.concat(['texture2', 'hit']);
   // the score's referential integrity — styles, modes, keys, presets (FORGE or a known fallback), catalog ids, roles
-  function checkScore(score, { catalog = [], presets = [] } = {}) {
-    const bad = [], ids = new Set(catalog.map(t => t.id)), P = new Set(presets), okPreset = v => v === 'none' || v === 'kit' || P.has(v) || (/^patch:/.test(v)) || SOUND_FALLBACK[v] !== undefined;
+  function checkScore(score, { catalog = [], presets = [], grains = null } = {}) {   // grains: the SOUND MAP's patch ids, when known
+    const bad = [], ids = new Set(catalog.map(t => t.id)), P = new Set(presets), okPreset = v => v === 'none' || v === 'kit' || P.has(v) || (/^patch:/.test(v)) || (/^grain:[a-z0-9_]+$/.test(v) && (!grains || grains.includes(v.slice(6)))) || SOUND_FALLBACK[v] !== undefined;
     const arr = v => (Array.isArray(v) ? v : [v]);
     const layer = (where, L) => {
       if (!L || typeof L !== 'object') return;
@@ -1946,6 +1950,7 @@
       if (L.form) for (const s of arr(L.form)) if (!FORMS[s]) bad.push(where + ': form ' + s);
       if (L.key !== undefined) for (const k of arr(L.key)) if (keyOf(k) === undefined) bad.push(where + ': key ' + k);
       for (const [r, v] of Object.entries(L.voices || {})) { if (!PART_ROLES.includes(r)) bad.push(where + ': voices role ' + r); for (const x of arr(v)) if (!okPreset(x)) bad.push(where + ': voice ' + r + ' ' + x); }
+      for (const [r, v] of Object.entries(L.grains || {})) { if (!PART_ROLES.includes(r)) bad.push(where + ': grains role ' + r); for (const x of arr(v)) if (!/^grain:/.test(x) || !okPreset(x)) bad.push(where + ': grains ' + r + ' ' + x); }
       if (L.textures && L.textures !== 'none') for (const x of arr(L.textures)) if (!okPreset(x)) bad.push(where + ': texture ' + x);
       for (const k of ['fx', 'hit']) if (L[k]) for (const x of arr(L[k])) if (!okPreset(x)) bad.push(where + ': ' + k + ' ' + x);
       if (L.instrument) for (const x of arr(L.instrument)) if (!okPreset(x)) bad.push(where + ': instrument ' + x);
@@ -2075,7 +2080,7 @@
 
   const API = { PPQ, BAR, S16, GM, SCALES, STYLES, FORMS, PROGS, NOTE_NAMES, FORGE_POOLS, SONG_SHAPES, SOUNDS, SOUND_FALLBACK, TEXTURE_FOR, FX_FOR, HIT_FOR, PERC_FOR, rng, hash, deg2midi, chordPCs, song, part, presetFor,
     ROLES, ARR_ROLES, SHAPE_ROLES, ARRANGE, PERC_KITS, chordTonesAt,
-    moodFromText, moodFromBrief, applyDirection, romanFor, soundsFromText, motifOf, volumeKey, keyOf, applyScore, checkScore, chapterOf };
+    moodFromText, moodFromBrief, applyDirection, romanFor, soundsFromText, motifOf, volumeKey, keyOf, applyScore, checkScore, chapterOf, inScale };
   API.plan = plan;                                           // remix.js: a song's plan without its notes
   if (typeof module !== 'undefined' && module.exports) module.exports = API;
   root.SeqGen = API;

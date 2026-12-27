@@ -216,6 +216,7 @@
           <span class="lb">DENSITY</span><label class="note"><input type="checkbox" id="r-densauto" checked> auto</label><input type="range" id="r-dens" min="0.1" max="0.95" step="0.05" value="0.55" data-default="0.55" style="width:120px" disabled><b id="r-densv">auto</b></div>
         <div class="row"><label>LENGTH</label><select id="r-lenmode"><option value="">auto (≥ 90 s)</option><option value="sec">seconds</option><option value="bars">bars</option></select><input type="number" id="r-len" min="1" max="900" value="90" disabled><label class="note" title="a seamless loop: the game then loops it forever (the loop goes in the Ogg temp's manifest) — only for beds"><input type="checkbox" id="r-loop"> seamless loop points</label></div>
         <div class="row"><label title="the whole take through a tape machine after it renders: magnetic hysteresis, head losses at the tape speed, wow &amp; flutter, hiss and wear — a physical model after CHOW Tape (tape_model.js)">TAPE</label><select id="r-tape"><option value="">no tape</option></select><span class="note" id="r-tapenote">every stem through the same machine, so the layers still line up in the game</span></div>
+        <div class="row"><label title="parts the score bible gives to SOUND MAP patches are played by grains of recordings (sound_map.html). Off: every take composes and sounds as before"><input type="checkbox" id="r-map"> SOUND MAP</label><span class="note">the patches given to this chapter and character play their parts</span></div>
         <details id="more"><summary>MORE — sound design · parts · extra pads · seed <span class="note" id="moresum"></span></summary>
           <div class="row"><label title="ambience beds under the music (up to two)">TEXTURE</label><select id="r-tex"></select><select id="r-tex2"></select>
             <span class="lb" title="risers / swells into a lift">FX</span><select id="r-fx"></select><span class="lb" title="one-shots on a lift">HIT</span><select id="r-hit"></select></div>
@@ -304,6 +305,8 @@
 <script src="smf.js"></script>
 <script src="daw_engine.js"></script>
 <script src="temp_maker.js"></script>
+<script src="sound_map.js"></script>
+<script src="grain_synth.js"></script>
 <script src="remix.js"></script>
 <script src="transcribe_notes.js"></script>
 <script>
@@ -1079,7 +1082,7 @@ function setFlavour(f, label) {
   const tx = f.textures === 'none' ? ['none'] : f.textures || [];
   $('r-tex').value = tx[0] && selOk('r-tex', tx[0]) ? tx[0] : ''; $('r-tex2').value = tx[1] && selOk('r-tex2', tx[1]) ? tx[1] : '';
   $('r-fx').value = f.fx && selOk('r-fx', f.fx) ? f.fx : ''; $('r-hit').value = f.hit && selOk('r-hit', f.hit) ? f.hit : '';
-  $('r-tape').value = f.tape && selOk('r-tape', f.tape) ? f.tape : '';
+  $('r-tape').value = f.tape && selOk('r-tape', f.tape) ? f.tape : ''; $('r-map').checked = !!f.soundMap;
   renderRegen();
   const o = regenForm(), set = [];
   if (o.description) set.push('direction “' + o.description + '”');
@@ -1145,6 +1148,7 @@ function instLabel(v) {
   if (k === 'kit') return 'KIT · ' + (SeqGen.STYLES[id] ? SeqGen.STYLES[id].name : id);
   if (k === 'forge') { const p = (window.FORGE_PRESETS || []).find(x => x.id === id); return 'FORGE ' + (p ? p.name : id); }
   if (k === 'patch') return 'PATCH ' + (DIR.patchNames && DIR.patchNames[id] || id);
+  if (k === 'grain') { const g = SoundMap._shared && SoundMap._shared.patches[id]; return 'MAP ' + (g ? g.name : id); }
   return v;
 }
 $('ntakes').addEventListener('click', e => { const b = e.target.closest('[data-n]'); if (b) { RG.n = +b.dataset.n; renderRegen(); studioUI(); } });
@@ -1190,6 +1194,7 @@ function regenForm() {
   if ($('r-fx').value) o.fx = $('r-fx').value;
   if ($('r-hit').value) o.hit = $('r-hit').value;
   if ($('r-tape').value) o.tape = $('r-tape').value;
+  if ($('r-map').checked) o.soundMap = true;
   return o;
 }
 // the settings a take was made with, for an identical take: the request + the mood it resolved to + its
@@ -1475,6 +1480,7 @@ async function instrumentChoices(role) {
   const fp = (window.FORGE_PRESETS || []).filter(p => drums ? false : p.category !== 'drums');
   const fcats = [...new Set(fp.map(p => p.category || 'other'))];
   for (const c of fcats) groups.push({ name: 'FORGE · ' + c, items: fp.filter(p => (p.category || 'other') === c).map(p => ({ v: 'forge:' + p.id, name: p.name })) });
+  if (!drums) { const g = Object.values((await SoundMap.shared()).patches); if (g.length) groups.splice(el && el.length ? 2 : 1, 0, { name: 'SOUND MAP', items: g.map(p => ({ v: 'grain:' + p.id, name: p.name })) }); }     // grains of recordings (sound_map.html)
   let items = [];
   try { if (typeof PatchBank !== 'undefined') items = await PatchBank.all(); } catch (e) {}
   DIR.patchNames = DIR.patchNames || {};
