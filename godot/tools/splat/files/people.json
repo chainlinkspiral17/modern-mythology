@@ -1,0 +1,95 @@
+{
+ "title": "The people",
+ "files": {
+  "assets/3d/characters/heroes/ben_kowalski_live.glb": {
+   "size": 14246488,
+   "md5": "66a2d614f5b0b6895109db78b5c46b3d",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/chief_miller_live.glb": {
+   "size": 11070788,
+   "md5": "0cd4218e350985a294d32dd9a109fc80",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/dante_dambrosio_live.glb": {
+   "size": 11779332,
+   "md5": "82e46a991adc2b8b6bfc7eaa95ffbb88",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/dickens_dean_live.glb": {
+   "size": 12105596,
+   "md5": "77646dc7e5ea3fc9c6cbbfa1c89f8368",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/elicia_live.glb": {
+   "size": 12935084,
+   "md5": "bfdb3d8c2c9857c1a3bd5079d9c62040",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/graciela_ramos_live.glb": {
+   "size": 14158712,
+   "md5": "45bb04f82a863008b81a5db10db2bc19",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/guest_karras_live.glb": {
+   "size": 16343544,
+   "md5": "36fd62411ab61caecc093e1cd33e1a50",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/guest_phone_live.glb": {
+   "size": 14654300,
+   "md5": "e4c6b8ff777829508f012f7886011e61",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/guest_suit_live.glb": {
+   "size": 14930756,
+   "md5": "55e0fa09622ea505d0aa641af4cb6e6d",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/jim_henderson_live.glb": {
+   "size": 13336092,
+   "md5": "36910d17e7e81b719f4c2d55b1f3a7e4",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/maya_daigle_live.glb": {
+   "size": 26954468,
+   "md5": "87d4de4b12ad09d6ef606552e7a41990",
+   "parts": 4
+  },
+  "assets/3d/characters/heroes/nicola_live.glb": {
+   "size": 11432024,
+   "md5": "146bd9152de211c189233084e36693ed",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/sam_miller_night_live.glb": {
+   "size": 13766548,
+   "md5": "f09cb3b1a6b089f41a08f10e870a7c16",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/sammy_live.glb": {
+   "size": 12178556,
+   "md5": "510bd86ef50ad8237813559915c89f9b",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/solid/frasier_temple_live.glb": {
+   "size": 14278764,
+   "md5": "60df3535cab4ff9361208154db688bb1",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/solid/john_frank_live.glb": {
+   "size": 12111836,
+   "md5": "c0607a3aba9389e08805abe2b0d5cbd9",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/solid/the_stranger_live.glb": {
+   "size": 12961300,
+   "md5": "b109c28a4627f4e4ec628a51dd66c570",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/thomas_ackerly_live.glb": {
+   "size": 16060892,
+   "md5": "95e40edefe0e5da63c713873c352b5f4",
+   "parts": 3
+  }
+ }
+}

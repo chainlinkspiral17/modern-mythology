@@ -1,11 +1,6 @@
 {
  "title": "Chapter 2, The High Priestess",
  "files": {
-  "assets/3d/characters/heroes/elicia_live.glb": {
-   "size": 13502352,
-   "md5": "11e2f6c741af314d4d855e2ec96155e5",
-   "parts": 2
-  },
   "assets/3d/splats/v5_bungalow.boxes.room.bin": {
    "size": 1881991,
    "md5": "3609c97a4f5963298633eb7c05eb4285"

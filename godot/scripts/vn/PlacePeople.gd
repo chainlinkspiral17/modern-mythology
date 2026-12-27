@@ -73,7 +73,9 @@ func picture() -> Texture2D:
 
 func _come(p: Dictionary, ground: float, black: Material, i: int) -> void:
 	var fig: Node3D
-	var path: String = WHO % p["who"]
+	var path: String = WHO % ("solid/" + String(p["who"]))      # the newer body from the Drive, where there is one (SplatStage.figure)
+	if not ResourceLoader.exists(path):
+		path = WHO % p["who"]
 	if ResourceLoader.exists(path):
 		fig = (load(path) as PackedScene).instantiate()
 	else:

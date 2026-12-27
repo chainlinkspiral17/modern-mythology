@@ -671,12 +671,19 @@ static func _checks() -> Image:
 	return im
 
 
+## where a figure lies: heroes/solid/ first. John, Frasier and the stranger have their first bodies in git,
+## and a pull trips over a changed tracked file, so their newer ones come from the Drive to a folder beside it.
+static func figure(model: String) -> String:
+	var newer := HEROES + "solid/" + model + ".glb"
+	return newer if ResourceLoader.exists(newer) else HEROES + model + ".glb"
+
+
 func _bring(id: String, c: Dictionary) -> void:
 	var w := {"act": {"do": "stand"}, "at": _v(c["at"]), "yaw": float(c.get("yaw", 0.0)), "aim": null, "aim_now": Vector2.ZERO, "to": null, "speed": 0.0, "model": String(c["model"])}
 	var holder := Node3D.new()
 	add_child(holder)
 	w["node"] = holder
-	var path := HEROES + String(c["model"]) + ".glb"
+	var path := figure(String(c["model"]))
 	if bool(c.get("face", true)):             # a face that moves: Portrait3D keeps it alive, the figure itself stands here
 		var p := PORTRAIT.instantiate() as SubViewportContainer
 		add_child(p)

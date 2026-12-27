@@ -76,7 +76,7 @@ static func _with_set(d: Dictionary) -> Dictionary:
 		if (s["wings"][n] as Dictionary).has("relief") and not SplatStage.ReliefSet.there(String(s["wings"][n]["relief"][0]), String(s["wings"][n]["relief"][1])):
 			return {}
 	for who: String in s.get("cast", {}):         # and everybody in it: Andy's figures come from the Drive (tools/splat/chapter_files.py), so one can be missing
-		if not ResourceLoader.exists("%s%s.glb" % [SplatStage.HEROES, String(s["cast"][who]["model"])]):
+		if not ResourceLoader.exists(SplatStage.figure(String(s["cast"][who]["model"]))):
 			return {}
 	d["set_name"] = name_
 	d["set"] = s

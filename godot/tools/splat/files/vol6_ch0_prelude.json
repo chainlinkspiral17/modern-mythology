@@ -1,41 +1,6 @@
 {
  "title": "Volume 6, the prologue",
  "files": {
-  "assets/3d/characters/heroes/ben_kowalski_live.glb": {
-   "size": 10758544,
-   "md5": "2a4e8bf8f4dafc8eeaa33f0bd9bbb9a8",
-   "parts": 2
-  },
-  "assets/3d/characters/heroes/chief_miller_live.glb": {
-   "size": 18854868,
-   "md5": "96ee77b466f64034935a5e15ee5f8735",
-   "parts": 3
-  },
-  "assets/3d/characters/heroes/graciela_ramos_live.glb": {
-   "size": 10628136,
-   "md5": "de80e979d7b1752e3cfc870b242e5b50",
-   "parts": 2
-  },
-  "assets/3d/characters/heroes/jim_henderson_live.glb": {
-   "size": 8970232,
-   "md5": "403e1726bd40903e2834e7356095fb3c",
-   "parts": 2
-  },
-  "assets/3d/characters/heroes/maya_daigle_live.glb": {
-   "size": 13784828,
-   "md5": "8c9ca42bbe703535dacf5d9cf824f76f",
-   "parts": 2
-  },
-  "assets/3d/characters/heroes/sam_miller_night_live.glb": {
-   "size": 14905284,
-   "md5": "e6199bd5a0ca0fe5457851607fe0bbe0",
-   "parts": 3
-  },
-  "assets/3d/characters/heroes/thomas_ackerly_live.glb": {
-   "size": 9763780,
-   "md5": "e0eaa9a974138d1e17946312cae23135",
-   "parts": 2
-  },
   "assets/3d/props/van_cab.glb": {
    "size": 11415284,
    "md5": "acbee71b48b3cdc5eeb3fb84ea0b9b7f",

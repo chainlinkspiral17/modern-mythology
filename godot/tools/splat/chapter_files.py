@@ -20,10 +20,16 @@ each file's place under godot/, its size and its md5. On the Drive they lie at
 chapter-files/SCENE/ under those same names. What Claude puts there may not be
 bigger than about 7 MB, so a bigger file lies there in pieces ("parts": 3 is
 NAME.part1 to NAME.part3) and is joined here; only the whole one is kept.
+
+THE PEOPLE have a list of their own, people.json (2026-12-27): they walk
+through several chapters, and a figure in two lists would be fetched back and
+forth. What stands there is left out of every chapter's list. A figure that
+comes new also gets its pictures laid beside it anew (meshy_pipeline.py
+sync_model_maps), or Godot would paint it with the old ones.
 """
 import argparse, hashlib, json, shutil, subprocess, sys
 from pathlib import Path
-HERE = Path(__file__).resolve().parent; GODOT = HERE.parent.parent; LISTS = HERE / "files"; PIECE = 6900000
+HERE = Path(__file__).resolve().parent; GODOT = HERE.parent.parent; LISTS = HERE / "files"; PIECE = 6900000; PEOPLE = "people"
 sys.path[:0] = [str(HERE.parent)]
 
 
@@ -41,6 +47,13 @@ def right(p, want): return p.is_file() and p.stat().st_size == want["size"] and 
 
 
 def pieces(n, w): return ["%s.part%d" % (n, i + 1) for i in range(w["parts"])] if w.get("parts") else [n]
+
+
+def listed(l):
+    """a list without what the people's own list holds"""
+    r = json.loads(l.read_text()); p = LISTS / (PEOPLE + ".json")
+    if l.stem != PEOPLE and p.exists(): own = json.loads(p.read_text())["files"]; r["files"] = {n: w for n, w in r["files"].items() if n not in own}
+    return r
 
 
 def join(box, names, want):
@@ -90,7 +103,7 @@ def main():
         old.parent.mkdir(exist_ok=True); old.write_text(json.dumps({"title": title, "files": d}, indent=1) + "\n"); say("%d files, %.0f MB" % (len(d), sum(v["size"] for v in d.values()) / 1e6)); return 0
     bad = 0
     for l in sorted(LISTS.glob("*.json")):
-        r = json.loads(l.read_text()); lack = [n for n, w in r["files"].items() if not right(GODOT / n, w)]
+        r = listed(l); lack = [n for n, w in r["files"].items() if not right(GODOT / n, w)]
         if not lack: say("%s: everything is here" % r["title"]); continue
         mb = sum(r["files"][n]["size"] for n in lack) / 1e6
         if a.check: say("%s: %d files (%.0f MB) are missing or older" % (r["title"], len(lack), mb)); bad = 1; continue
@@ -99,6 +112,10 @@ def main():
         why = fetch(l.stem, lack, box, a.folder, r["files"]); came = [n for n in lack if right(box / n, r["files"][n])]
         for n in came: (GODOT / n).parent.mkdir(parents=True, exist_ok=True); shutil.move(str(box / n), str(GODOT / n))
         shutil.rmtree(box, ignore_errors=True)
+        if any(n.endswith(".glb") for n in came):
+            import meshy_pipeline as mp
+            for n in came:
+                if n.endswith(".glb"): mp.sync_model_maps(GODOT / n, log=lambda *_: None)
         if [n for n in came if Path(n).suffix in (".glb", ".wav", ".ogg", ".webp", ".png", ".jpg")]: (GODOT / ".godot" / "models_changed").write_text("chapter files\n")      # play.sh has Godot read them in first
         if len(came) < len(lack): bad = 1; say("%s: %d of them didn't come%s. The chapter plays the way it did before." % (r["title"], len(lack) - len(came), ", " + why if why else ""))
         else: say("%s: all here" % r["title"])

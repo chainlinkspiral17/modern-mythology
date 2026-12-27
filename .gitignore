@@ -65,6 +65,7 @@ godot/tools/.gdrive_client
 # `meshy_pipeline.py drive-pull` fetches what a checkout lacks. Models
 # git already tracked stay tracked; new ones are ignored.
 godot/assets/3d/characters/heroes/*.glb
+godot/assets/3d/characters/heroes/solid/
 godot/assets/3d/characters/demons/*.glb
 godot/assets/3d/props/*.glb
 godot/assets/concept/meshy/*
