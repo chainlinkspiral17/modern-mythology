@@ -399,6 +399,23 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2026-12-28 · a painting thrown at a set from a camera is a cut-out with extra steps (Meadowlark Circle)
+
+Andy, on the ultrawide street: "that's not 3D, that's still faking it 2D. … I am being explicit. Don't do this ever again. … You have the mostly built set in 3D. Why isn't that being dressed up with splats and the art?"
+
+- **RULE: no picture is projected from a camera onto a set.** It looks right from one spot, so every shot ends up standing on that spot (the fourteen street shots moved 0.4 to 2.6 m). A place is dressed once, in itself: each wall, roof, lawn and car gets its own surface, and the camera goes where it likes.
+- **Look at the bare set first.** The street's model already had porches, windows, mailboxes, cars and the tower; the paint was hiding them.
+- **What the paintings give is colour, light and surface.** His greens go into the leaves and the grass, his brick and lit rooms into the surfaces, his skies into the one flat thing there is, the sky. The street picture is what the finished frame is held against.
+- **Three proofs before anybody writes "real 3D":** the bare model of the shot, a picture of how far everything is, and one long move (ten meters and forty degrees or more) looked at as moving pictures at full size. They go out with the clip.
+- **Light is reckoned once in the real shape** and kept in the corners of the mesh (`tools/splat/real/bake.py`): the dawn and the lamps apart. Small bright lamp glass makes blotches; a true point light in its place does not.
+- **Leaves and grass as small solid splats**, 16 bytes each, in blocks. Far blocks show a part of them, each a little larger, shrinking away and never blinking (`grown()`).
+- **A wet road is a mirror of the place**, laid at the road's height. A drive that lies higher needs its own shift, or cars hover over their reflections.
+- **Water covers, it does not glow.** Drops that add their light to the picture burn like sparks where many lie over each other (`life_spray`); drops in the color of the sky they show stay water (`real_spray`).
+- **Water starts at the head.** A sprinkler's stream takes the nozzle from the head in the set by its name; no head, no water. Never type its place in.
+- **What the camera passes within three meters is drawn again**, in the same place and outline (`fine_car.py`): cars, pickups, mailboxes. A box is fine at twenty meters and a toy at two.
+- **Film a few pictures up close at full size before the whole take.** A first take of 713 pictures was thrown away for water, a pickup and a mailbox that a dozen stills would have shown.
+- **Rooms have a check of their own:** `tools/PlaceProof.tscn` takes the three proofs of any staged room.
+
 ### 2026-12-27 · a body that passes on the grey floor can still tear in its room (Graciela, Mr. Henderson, Maya, Ben, Sam)
 
 - **Test the poses the scenes use.** `scene_poses.py` plays every beat of a staged chapter without its set and measures each person in it. Eighteen people had passed 23 made-up poses; five still showed faults in the prologue, all from behind or with the head up.

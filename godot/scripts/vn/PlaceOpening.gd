@@ -19,6 +19,7 @@ signal line(node: int, voice: String)
 
 const PaintedSet := preload("res://scripts/vn/PaintedSet.gd")
 const ReliefSet := preload("res://scripts/vn/ReliefSet.gd")      # a shot that stands in one painting: "relief": "r18"
+const RealPlace := preload("res://scripts/vn/RealPlace.gd")      # a shot in a place that is really there: "real": true (one move, no dissolve inside the same place)
 const PlaceLife := preload("res://scripts/vn/PlaceLife.gd")
 const PlacePeople := preload("res://scripts/vn/PlacePeople.gd")
 
@@ -58,6 +59,10 @@ func raise(path: String) -> bool:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
 	for s: Dictionary in plan["shots"]:
+		if s.has("real"):
+			if not RealPlace.there(s.get("place", plan["place"])):
+				return false
+			continue
 		if s.has("relief") and not ReliefSet.there(s.get("place", plan["place"]), s["relief"]):
 			return false
 		if not s.has("relief") and not PaintedSet.there(s.get("place", plan["place"]), s["set"]):
@@ -66,6 +71,10 @@ func raise(path: String) -> bool:
 		var what: String = s["set"]
 		if not _coming.has(what):              # unpacked behind the picture, one shot ahead of the reader
 			var box := {}
+			if s.has("real"):
+				_coming[what] = {"box": box, "relief": "", "place": s.get("place", plan["place"]), "job": WorkerThreadPool.add_task(func() -> void: box["h"] = RealPlace.unpack(s.get("place", plan["place"]))), "real": s}
+				_ends.append((0.0 if _ends.is_empty() else _ends[-1]) + float(s["t"]))
+				continue
 			_coming[what] = {"box": box, "relief": s.get("relief", ""), "place": s.get("place", plan["place"]), "job": WorkerThreadPool.add_task(func() -> void: box["h"] = ReliefSet.unpack(s.get("place", plan["place"]), s["relief"]) if s.has("relief") else PaintedSet.unpack(s.get("place", plan["place"]), what))}
 		_ends.append((0.0 if _ends.is_empty() else _ends[-1]) + float(s["t"]))
 	if plan.has("life"):
@@ -128,6 +137,15 @@ func _set_of(what: String) -> Node3D:
 	if int(c["job"]) >= 0:
 		WorkerThreadPool.wait_for_task_completion(c["job"])
 		c["job"] = -1
+	if c.has("real"):
+		var there_ := RealPlace.new()
+		there_.load_place(c["place"], RealPlace.WHERE, c["box"].get("h", {}))
+		(c["box"] as Dictionary).clear()
+		there_.sprinklers(c["real"].get("sprinklers", {}))
+		for k: String in c["real"].get("look", {}):
+			there_.set_all(k, float(c["real"]["look"][k]))
+		_sets[what] = there_
+		return there_
 	var one: Node3D = PaintedSet.new() if c["relief"] == "" else ReliefSet.new()
 	one.load_place(c["place"], what if c["relief"] == "" else c["relief"], c["box"].get("h", {}))
 	(c["box"] as Dictionary).clear()
@@ -449,6 +467,9 @@ func _show(i: int, k: int, much: float, then: float) -> void:
 	cam.rotation = Vector3(float(v[3]) + sin(_life * 0.29) * 0.0012, float(v[4]) + float(w.get("turn", 0.0)) * how + sin(_life * 0.21 + 2.0) * 0.0014, 0.0)
 	cam.fov = float(v[5]) * lerpf(1.0, float(w.get("lens", 1.0)), how)
 	cam.current = true
+	if it is RealPlace:
+		(it as RealPlace).look(cam)
+		return
 	if s.has("near_soft") or it.air.has("near_soft"):
 		it.mat.set_shader_parameter("near_soft", float(s.get("near_soft", it.air.get("near_soft", 0.0))))
 	if _lives.has(s["set"]):
