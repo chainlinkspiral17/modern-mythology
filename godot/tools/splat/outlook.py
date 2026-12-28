@@ -17,9 +17,9 @@ from angle_tool import View
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('name'); ap.add_argument('angle', type=int); ap.add_argument('--panes', required=True, help='what of the picture is glass: left, low, right, high'); ap.add_argument('--bars', required=True, help='the bars across it: a pair of edges for each, x0:x1 upright or y0:y1 level, as u:-.03:.03,v:-.1:-.05'); ap.add_argument('--fine', type=int, default=1500, help='pixels to a unit'); ap.add_argument('--out'); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument('name'); ap.add_argument('angle', type=int); ap.add_argument('--panes', required=True, help='what of the picture is glass: left, low, right, high'); ap.add_argument('--bars', required=True, help='the bars across it: a pair of edges for each, x0:x1 upright or y0:y1 level, as u:-.03:.03,v:-.1:-.05'); ap.add_argument('--fine', type=int, default=1500, help='pixels to a unit'); ap.add_argument('--out'); ap.add_argument('--turn', type=float, default=0, help='a window in another wall than the north one: how far left of north it looks, in radians (1.571: west)'); a = ap.parse_args()
     A = '%s/assets/concept/scenes/angles/%s' % (GODOT, a.name); v = next(q for q in json.load(open(A + '/views.json')) if q['k'] == a.angle); V = View(A, v); im = cv2.imread('%s/painted/v%03d.png' % (A, a.angle)); s = im.shape[1] / V.w
-    u0, v0, u1, v1 = map(float, a.panes.split(',')); W, H = int((u1 - u0) * a.fine), int((v1 - v0) * a.fine); U, Y = np.meshgrid(np.linspace(u0, u1, W), np.linspace(v1, v0, H)); D = np.stack([U, Y, -np.ones_like(U)], -1); x, y, _ = V.look(V.pos + D * 100)
+    u0, v0, u1, v1 = map(float, a.panes.split(',')); W, H = int((u1 - u0) * a.fine), int((v1 - v0) * a.fine); U, Y = np.meshgrid(np.linspace(u0, u1, W), np.linspace(v1, v0, H)); t = a.turn; D = np.stack([U * np.cos(t) - np.sin(t), Y, -U * np.sin(t) - np.cos(t)], -1); x, y, _ = V.look(V.pos + D * 100)
     o = cv2.remap(im, ((x + .5) * s - .5).astype('f'), ((y + .5) * s - .5).astype('f'), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
     for b in a.bars.split(','):                       # over each bar: what is on its one side runs into what is on its other
         k, p, q = b.split(':'); p, q = float(p), float(q); T = o if k == 'u' else o.transpose(1, 0, 2)[:, ::1]
@@ -33,7 +33,7 @@ def main():
         k = np.clip((x - mid) / (.22 * w) + .5, 0, 1)[None, :, None]; k = k * k * (3 - 2 * k); A, B = get(lx), get(rx); c = int(mid); e = np.stack([np.convolve(np.pad((B[:, c:c + 6].mean(1) - A[:, c - 6:c].mean(1))[:, q], 40, 'edge'), np.hanning(83)[1:-1] / np.hanning(83)[1:-1].sum(), 'valid') for q in range(3)], 1)[:, None]
         fade = np.clip(1 - d / (3 * w), 0, 1)[None, :, None] ** 2; T = (A + e * fade / 2) * (1 - k) + (B - e * fade / 2) * k      # and one light over the join
         o = np.clip(T if b[0] == 'u' else T.transpose(1, 0, 2), 0, 255).astype(np.uint8)
-    f = a.out or '%s/assets/3d/splats/%s.out.png' % (GODOT, a.name); cv2.imwrite(f, o); print('"outlook": %s' % json.dumps({'picture': 'res://assets/3d/splats/%s.out.png' % a.name, 'eye': [round(float(q), 3) for q in V.pos], 'panes': [u0, v0, u1, v1]}), o.shape)
+    f = a.out or '%s/assets/3d/splats/%s.out.png' % (GODOT, a.name); cv2.imwrite(f, o); print('"outlook": %s' % json.dumps({'picture': 'res://assets/3d/splats/%s.out.png' % a.name, 'eye': [round(float(q), 3) for q in V.pos], 'panes': [u0, v0, u1, v1], **({'turn': a.turn} if a.turn else {})}), o.shape)
 
 
 if __name__ == '__main__': main()

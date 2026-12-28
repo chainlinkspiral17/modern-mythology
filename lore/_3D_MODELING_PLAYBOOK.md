@@ -438,6 +438,95 @@ to others. Don't keep solving the same problem over and over."
   leaves them out. A new version goes up under chapter-files/people/ and its line changes there, nowhere else.
 - New order for a figure: `rig_body.py` or `adopt_rig.py`, `soft_joints.py`, `solid_body.py`, `check_character.py`. The Studio does all of it.
 
+### 2026-12-26 · no cut-outs: the paint goes on the real set, thing by thing (Volume 6's prologue)
+
+Andy, after playing it: "Still disappointed we are not painting the 3d sets with the splats and art. I don't like the cut out on
+planes look at all." / "I asked not to." / "Keep the vibe and direction but stop cheating." He had said it on December 23 too.
+
+- **RULE: no painting is cut into layers and stood up behind the actors.** Not as sheets, not as relief, not under another name.
+  Every painted angle goes on the shape of the real set (`paint_set.py`), as chapters 0 and 1 do. If a room can't be shown that
+  way yet, say what is missing (an angle, a hole in the set).
+- **Why the prologue left that road, and why it needn't have.** One bend for a whole painting put each thing back in its place and
+  made frames and roofs wavy. A painter shifts the poster ten pixels one way and the lamp eight the other. So each thing is
+  lined up by itself now, in every painting, with one flat move (`thing_fit.py`): a straight frame stays straight.
+- **One painting leads on each thing.** Four paintings of one quilt are four quilts; mixed they are a patchwork. The one that
+  shows most of it gives the paint, and the next only fills what that one doesn't see.
+- **A thing's rim takes its paint from just inside the rim**, and a wall takes none from close beside a thing.
+- **Find out who painted what.** `paint_set.py --who` gives every painting one flat colour. A smear on a wall is then a green patch in
+  a red wall: that painting is told to stay off that thing (`"not"`), or another one is told to lead (`"lead"`).
+- **A floor, a rug, a wall is laid flat and made whole first** (`tools/splat/plate.py`). Sixteen paintings of Sam's room had wood on
+  some floors and carpet on others, and a chair a hand away from the set's: all their legs lay on the carpet as shreds. One
+  painting leads, everything that isn't floor is cut out with room to spare, and what nobody shows grows from the clean part.
+  Tiles are moved by whole tiles, so the joints stay straight.
+- **Then line up the edges by colour** (`rims.py`). After `thing_fit.py` an outline can still sit ten to forty pixels beside the
+  painted lamp, and the lamp wears a pale rim of wall. The outline is laid on what is really painted there, and the last few
+  pixels that show wall or floor are given back. Only those: a deeper cut tore the bedding to shreds.
+- **Bedding, a poster, a plaid: one clean painting laid on whole**, never the best pixel of several.
+- **Check the set for gaps the paint can't hide.** Sam's headboard stood thirty centimetres wider than her bed's rails. No cut-out
+  ever showed it; the first camera over the bed did. Look at each joint once before painting (`"move"` in the fixes closes one).
+- **Compare with the version before, side by side, full size.** Alone, the new room looked fine; beside the old one the nightstand
+  had lost its handles.
+- **What no painting shows still needs to be something.** The back of a pillow, the inside of a window frame, a bed's rail under the
+  blanket: they wear the room's own cloth or wood, taken from where it is painted well (`"onto"`). Left alone they go black.
+- **A window is a real frame with the street behind it.** Leave the glass out of the bake (six paintings show six streets on it),
+  and let `StageOutlook` put one street outside, wide enough for the whole screen.
+- **Look at ultrawide, full size, off the painters' spots.** "The prologue doesn't work on the steam machine in ultrawide. All
+  the seams show." / "I couldn't see it in the small vids." Every check had been at 1280 x 720, from where the painting was made:
+  the one size and the one spot where a cut-out looks right. `StageFilm.gd -- --screen ultrawide` films at 3440 x 1440.
+- **A picture made wider is carried on, never mirrored.** A mirror shows at once in clouds, driveways and cars. Use another part of
+  the same picture, let the kerbs meet, and keep one lamp, one car and one sun.
+- **A tree's crown lets the sky through.** The set's crown is rounder than the painted one, so sky was painted on it and drew a pale
+  ring round every tree. The game now leaves out the sky on a crown (`"as_painted"` in the street's fixes).
+- **Outside is the same, laid once for every shot** (`lay_paint.py --shots`, then `pack_place.py`). A shot lists the places its camera
+  passes, wide enough for ultrawide, which painting leads and which may fill in. In a scene with people the shot names it as its
+  wing: `{"laid": [place, shot]}`. A room, by contrast, is painted once for all its cameras (`paint_set.py`).
+- **A camera that isn't where a painter stood gets the cleaned sky** (`"sky_whole": false`). With the whole painting as its sky, the
+  water tower stood in the van's windscreen twice: once as a shape, once in the sky.
+- **Letters come from one painting only.** Two paintings of a tower write HARMONY CREEEFK where they meet. The others lend everything
+  but the tower (`"lends"`).
+- **Seat people in the set's own car.** Ackerly's cab stood three metres beside the van that the street shows, and nobody could see it
+  while the street was a picture. His cab, his seat and its cameras moved by one step into the real van, its glass taken out.
+- **A camera behind a desk's screen** looks through it: `"clear": [[box]]` on the shot lifts it out of the way for that shot.
+- **A leg, a hem, a board that no painting shows cleanly wears a material**: a plate with `"onto"` takes a clean stretch of the same
+  wood, cloth or wall boards from the painting that sees it straight on and runs it along the grain. Keep its light near what is next
+  to it, and stop it where the painted part is good; whole legs in one bright grain look new.
+- **What is outside a window comes from the painting that stands at the glass** (`outlook.py`, `--turn 1.5` for a west window; `"turn"`
+  and `"cut"` in the set's `"outlook"`). The set's own yard, painted from inside, is slivers.
+- **A thing in somebody's hand is not on the counter too**: `"clear"` the set's jug while the prop's jug pours.
+- **A far row of houses is the painting's, not the set's.** From one shot's spot the built houses across the street stood a few
+  steps beside the painted ones, and both showed in stripes; the ground behind them caught paint at a grazing angle. Name them
+  `"gone"` for that shot and let the leading painting, whole on the sky (`"sky_whole": true`), show them. Same for the view out of a
+  van's side window. Only for what stays about forty metres off and what the camera never passes.
+- **Look at the props when lines are clicked through fast.** A phone swapped five seconds into a line was swapped by nobody when the
+  reader went on after two, and Sam had two. The next line says again what is in the hand, at 0 seconds.
+- **Quiet dark walls**: 5 and 6 bits a colour round a plain wall into greenish and reddish patches. `bc1()` tries three pairs of ends
+  and weighs each little square's mean; rebake a room once to have it.
+- **Write down the numbers of a good fit.** Millers' kitchen, Pit Stop and Gallatin Avenue line up within a few pixels as they are,
+  because their paintings were made over the set's own pictures. Rooms painted freely need every step above.
+- **Take a thin thing out thinly.** A wide hole cut round a streetlamp beside the sun was filled with a second sun (`"thin"`).
+- **An ultrawide sees past the paintings outside too.** A shot takes `"wide": {"turn", "lens"}`: a small turn and a slightly
+  longer lens that only work on a wide screen. At normal widescreen nothing changes.
+
+### 2026-12-26 · staging: the camera, hands, and what repeats
+
+- **The camera travels.** Andy: "It looks like only still shots often, which I don't like. I like depth and motion and using the
+  space." Something near passes in front of something far in most shots, and no two shots in a row stand alike.
+- **Hands are looked at full size, in motion, across the cut.** What went wrong most: a thumb over the words on a phone, a pen
+  through a thumb, fingers through a jaw, a body sunk into a bed. A still hides all four.
+- **Between lines people do something small**: a hand to the forehead, a turn to the window. Turn a head less far than seems
+  right, or the neck shows its seam.
+- **A second phone, pen or cup** appears when the painting has one and the actor holds another. Take the painted one out.
+- **Lines that share one recording** each say their own part of it (`voice_part`).
+- **What a chapter needs beside its code goes to the Drive** (paint, figures, small sounds), listed in
+  `tools/splat/files/SCENE.json`; a machine without the sounds would have been silent.
+
+### 2026-12-25 · counters and signs
+
+- **A clerk's back is to a wall.** Andy: "clerks never have their backs and the register exposed to the whole of the store". The
+  Gas & Go's and The Bindery's counters were turned. Check it before a shop is painted.
+- **A sign's panel has its picture's shape.** The game never stretches a picture, so a panel of another shape shows only the middle
+  band and cuts letters off. Thirteen signs in six shops had lost some. Compare the two shapes when a sign is built.
+
 ### 2026-12-25 · a set that will be painted is judged by its pale shape (Volume 6's prologue)
 
 - **Look at the clay, not the colours.** The painter gets the set as pale shapes with a breath of tint. What only colour told apart

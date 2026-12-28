@@ -137,7 +137,7 @@ def lay(T, W, C, names, cams, P, mend, L, log=print, rounds=14, eyes=None, ghost
     wt = S ** 2; wt /= np.maximum(wt.sum(1, keepdims=True), 1e-20); mean = (wt[..., None] * col).sum(1); mean[~has] = 0
     for _ in range(10):                                      # one quiet light over every surface
         s = G @ mean; c = G @ has.astype(np.float32)[:, None]; mean = np.where(has[:, None], .5 * mean + .5 * (s + mean) / (c + 1), 0).astype(np.float32)
-    lum = lambda a: a @ np.array([.3, .5, .2], np.float32) + 9; off = np.where(S > 0, np.clip(lum(mean)[:, None] / lum(col), .5, 1.9), 1).astype(np.float32)
+    lum = lambda a: a @ np.array([.3, .5, .2], np.float32) + 9; off = np.where(S > 0, np.clip(lum(mean)[:, None] / lum(col), .5, 1.9), 1).astype(np.float32); off[glob(names, mend.get('as_painted', []))[thing]] = 1      # a tree's crown has sky between its leaves: evening its light out draws the crown's outline on the sky
     # what no painting shows: from the same thing, then from things of its name, then from its neighbours
     import re
     stem = np.unique([re.sub(r'[\d_.]+', '', x) for x in names], return_inverse=True)[1][thing]; fill = np.zeros((n, 3), np.float32); know = has.copy(); fill[has] = mean[has]
@@ -177,6 +177,15 @@ def sky(P, cams, open_sky, mend, H=2048, first=None, skip=()):
     for dx, dy in ((420, 0), (-420, 0), (700, 40), (-700, -40), (1100, 0), (-1100, 60), (300, 200), (-300, -200), (1500, 0)):      # … and clouds from farther along
         g = hole & ~have & np.roll(known, (dy, dx), (0, 1)); fill[g] = np.clip(np.roll(fine, (dy, dx), (0, 1))[g] * .6, -14, 14); have |= g
     edge = blur(hole.astype(np.float32), 6)[..., None]; out = out + fill * edge * np.clip((H * .52 - v) / 60, 0, 1)[..., None]; return np.clip(out, 0, 255).astype(np.uint8)
+
+
+def slim(pic, near, wide=27):
+    """only the lamp post itself, inside the ground it stands on: what is thin, darker than both sides and long, and the small bright lamp. A wide hole beside the sun would be filled with a second sun"""
+    a = pic.astype(np.uint8); hat = lambda how, w, h: cv2.morphologyEx(a, how, np.ones((h, w), np.uint8)); line = lambda m, w, h: cv2.morphologyEx(m.astype(np.uint8), cv2.MORPH_OPEN, np.ones((h, w), np.uint8)) > 0
+    post = line(hat(cv2.MORPH_BLACKHAT, wide, 1).max(2) > 34, 1, 41); arm = line(hat(cv2.MORPH_BLACKHAT, 1, wide).max(2) > 34, 11, 1); hot = (a.min(2) > 120) & (hat(cv2.MORPH_TOPHAT, wide * 2, 1).max(2) > 60) & (hat(cv2.MORPH_TOPHAT, 1, wide).max(2) > 60); up = np.zeros_like(near)
+    n, lab, st, _ = cv2.connectedComponentsWithStats(near.astype(np.uint8), connectivity=8)
+    for x, y, w, h, _ in st[1:]: up[y:y + int(h * .34), x:x + w] = True      # an arm and a lamp are only at the top of it
+    return grow((post | ((arm | line(hot, 5, 3)) & up)) & near, 4)
 
 
 def without(src, m, ways=(60, -60, 100, -100, 150, -150, 210, -210, 280, -280), never=None):
@@ -222,8 +231,8 @@ def build(place, painted, model=None, looks=None, fine=.016, log=print, first=No
     if 'within' in mend: lo, hi = np.array(mend['within']).reshape(2, 3); m = T.mean(1); q = ((m > lo) & (m < hi)).all(1); T, C, W = T[q], C[q], W[q]
     n0 = len(cams); plates = made.plates(P, cams, L, T, W, names) if made and hasattr(made, 'plates') else []      # paintings with what stands in front taken out, for what lies behind it
     if len(front):                                           # what stands before everything else in a shot's own painting, taken out of it for what lies behind
-        h, w = P.shape[1:3]; TF = np.ascontiguousarray(T, np.float32); hit = glob(names, list(front)); just = list(just) + list(front)
-        for of in front_of or first: Z, I = np.empty((h, w), np.float32), np.empty((h, w), np.int32); L.see(F(TF), len(TF), F(cams[of]), w, h, F(Z), F(I)); plates.append((of, without(P[of], grow((I >= 0) & hit[W[np.maximum(I, 0)]], mend.get('front_grow', 11)))))
+        h, w = P.shape[1:3]; TF = np.ascontiguousarray(T, np.float32); hit = glob(names, list(front)); thin = glob(names, mend.get('thin', [])); just = list(just) + list(front)
+        for of in front_of or first: Z, I = np.empty((h, w), np.float32), np.empty((h, w), np.int32); L.see(F(TF), len(TF), F(cams[of]), w, h, F(Z), F(I)); m = grow((I >= 0) & (hit & ~thin)[W[np.maximum(I, 0)]], mend.get('front_grow', 11)); post = slim(P[of], grow((I >= 0) & (hit & thin)[W[np.maximum(I, 0)]], 26)) if thin.any() else np.zeros((h, w), bool); plates.append((of, without(cv2.inpaint(P[of], post.astype(np.uint8), 7, cv2.INPAINT_TELEA) if post.any() else P[of], m)))
     for of, pic in plates: mend.setdefault('plate', {})[of] = len(cams); mend.setdefault('not', {})[str(len(cams))] = mend.get('not', {}).get(str(of), []); P = np.concatenate([P, pic[None]]); cams = np.concatenate([cams, cams[of][None]])
     if len(front): use = None if use is None else list(use) + [mend['plate'][k] for k in front_of or first if front_of is None or k in use]; first = [mend['plate'][k] for k in first]
     if sky_not: mend.setdefault('sky_not', {}).update(sky_not)
@@ -260,7 +269,7 @@ def build(place, painted, model=None, looks=None, fine=.016, log=print, first=No
                 for s in (-1, 1): o = np.zeros(3); o[ax] = s; hot.append(cells(m + o * (2. ** (lv / 2))[:, None] * .5, lv))
             h = np.concatenate(hot); hot = np.zeros(0x4000000, bool); hot[h & 0x3ffffff] = True; log('paintings meet in %.0f%% of it' % (100 * meet.mean()))
     if len(OT): OT, OW, _ = refine(OT, OW, np.zeros((len(OT), 3), np.float32), lambda m: np.maximum(size(m), .3)); t = OT[..., :3]; n = np.repeat(normals(t), 3, 0); l = made.light(t.reshape(-1, 3), n).reshape(-1, 3, 1); T = np.concatenate([T, t]); W = np.concatenate([W, OW]); ids = np.concatenate([ids, np.full((len(t), 3), 254, np.uint8)]); M = np.concatenate([M, np.ones((len(t), 3, 3), np.float32)]); fill = np.concatenate([fill, np.concatenate([OT[..., 3:5], l], 2)]).astype(np.float32); P = np.concatenate([P, made.atlas(P)[None]])
-    wet = np.zeros(len(names), np.uint8); wet[glob(names, mend.get('wet', []))] = 1; wet[glob(names, mend.get('water', []))] = 2
+    wet = np.zeros(len(names), np.uint8); wet[glob(names, mend.get('wet', []))] = 1; wet[glob(names, mend.get('water', []))] = 2; wet[glob(names, mend.get('as_painted', []))] = 3
     return dict(wet=wet[W], T=np.ascontiguousarray(T, np.float32), W=W, ids=ids, M=M.astype(np.float32), fill=fill.astype(np.float32), cams=cams, names=names, P=P, neon=made.neon(P) if made and hasattr(made, 'neon') and 'Neon_*' not in gone_too else None, NEON=getattr(made, 'NEON', None), sky=sky(P[:len(cams)], cams, skies, mend, first=first, skip=list(mend['plate_of'] if just else range(n0, len(cams))) + list(lends)) if mend.get('sky', True) else None)
 
 

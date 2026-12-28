@@ -151,6 +151,15 @@ Position note: lamp omnis are placed AT the lamp-head mesh position
 
 ## Recent lessons
 
+### 2026-12-26 · shadows that move, and a morning that only gets lighter (Volume 6's prologue)
+
+- **A fan throws one shadow**: blades, arms, motor and rod joined, turning the way the blades turn. Loose blades read as blades
+  painted on the ceiling, and a shadow that turns the other way is noticed at once (Andy noticed both).
+- **Leaf shadows on a wall rustle a little.** A room with no window has none: the darkroom's door had one.
+- **Light goes one way through a morning.** Shot by shot each picture was right, and in a row the sun went down again. Lay
+  the shots side by side in story order and look only at the light.
+- **One sun**, in one place in the sky, in every shot of a street.
+
 ### 2026-12-18 · height fog is a veil, not a distance (pass 747)
 
 - Godot's HEIGHT fog (`fog_height`, `fog_height_density`) does not grow

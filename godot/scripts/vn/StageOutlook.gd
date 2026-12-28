@@ -5,6 +5,7 @@ extends Node3D
 ## painted, so it moves as a street does when the camera goes to and fro. Past
 ## its edges it goes on mirrored.
 ##   "outlook": {"picture", "eye": [x,y,z], "panes": [u0,v0,u1,v1], "ground": -3.4, "far": 36, "past": -5.72, optional "gain": [r,g,b], "sat" and "curve"}
+##   a window in another wall: "turn" (radians left of north) and "cut": [x0,y0,z0,x1,y1,z1], the set's own outside, in place of "past"
 ## The set's own outside past `past` is cut away (SplatStage.recut).
 
 const SHADER := """
@@ -45,13 +46,18 @@ func open(d: Dictionary) -> bool:
 	mat.shader.code = SHADER
 	mat.set_shader_parameter("picture", ImageTexture.create_from_image(img))
 	var eye := Vector3(d["eye"][0], d["eye"][1], d["eye"][2])
+	var low := float(d.get("ground", -3.4))
+	if d.has("turn"):                 # a window in another wall than the north one: how far left of north it looks, in radians
+		position = eye
+		rotation.y = float(d["turn"])
+		low -= eye.y
+		eye = Vector3.ZERO
 	mat.set_shader_parameter("eye", eye)
 	mat.set_shader_parameter("panes", Vector4(d["panes"][0], d["panes"][1], d["panes"][2], d["panes"][3]))
 	if d.has("gain"):                 # a room whose hour stands still: how bright and how strong in colour its outside is
 		mat.set_shader_parameter("out_gain", Vector3(d["gain"][0], d["gain"][1], d["gain"][2]))
 		mat.set_shader_parameter("curve", float(d.get("curve", 2.2)))
 		mat.set_shader_parameter("out_sat", float(d.get("sat", 1.0)))
-	var low := float(d.get("ground", -3.4))
 	var far := float(d.get("far", 36.0))
 	var st := SurfaceTool.new()
 	st.begin(Mesh.PRIMITIVE_TRIANGLES)

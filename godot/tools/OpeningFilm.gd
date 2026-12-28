@@ -7,11 +7,15 @@ const PlaceOpening := preload("res://scripts/vn/PlaceOpening.gd")
 
 func _ready() -> void:
 	get_window().content_scale_aspect = Window.CONTENT_SCALE_ASPECT_EXPAND
+	add_to_group("wide_ready")
 	var args := {}
 	var ua := OS.get_cmdline_user_args()
 	for i in ua.size() - 1:
 		if ua[i].begins_with("--"):
 			args[ua[i].trim_prefix("--")] = ua[i + 1]
+	if args.has("screen"):                     # --screen ultrawide (Settings.gd): the size comes a few frames later
+		for i in 8:
+			await get_tree().process_frame
 	var o: Control = PlaceOpening.new()
 	o.fine = float(args.get("fine", "1"))
 	if args.has("smooth"):
@@ -55,6 +59,8 @@ func _ready() -> void:
 			get_viewport().get_texture().get_image().save_jpg("%s/t%05.1f.jpg" % [args["stills"], float(t)], 0.93)
 		get_tree().quit(0)
 		return
+	if args.has("full"):                       # the picture as large as the window, straight to ffmpeg, as StageFilm.gd does it
+		_full(String(args["full"]))
 	o.play()
 	o.clock = float(args.get("from", "0"))
 	var end := float(args.get("to", "9999"))
@@ -68,3 +74,25 @@ func _ready() -> void:
 				card.call("present", c["text"], c["sub"], int(c["ms"]), func() -> void: card.visible = false)
 		await get_tree().process_frame
 	get_tree().quit(0)
+
+
+var _pipe := {}
+func _full(out: String) -> void:
+	var n := 0
+	while true:
+		await RenderingServer.frame_post_draw
+		if not _pipe.is_empty() and not (_pipe["stdio"] as FileAccess).is_open():
+			return
+		var img := get_viewport().get_texture().get_image()
+		img.convert(Image.FORMAT_RGB8)
+		if _pipe.is_empty():
+			print("[full] from %d, %s" % [Engine.get_frames_drawn(), img.get_size()])
+			_pipe = OS.execute_with_pipe("ffmpeg", ["-y", "-loglevel", "quiet", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "%dx%d" % [img.get_width(), img.get_height()], "-r", "24", "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "12", "-pix_fmt", "yuv420p", out])
+			if _pipe.is_empty():
+				push_error("--full: no ffmpeg")
+				return
+		(_pipe["stdio"] as FileAccess).store_buffer(img.get_data())
+		n += 1
+
+
+## a third in and near the end of every shot, the time between played without being drawn

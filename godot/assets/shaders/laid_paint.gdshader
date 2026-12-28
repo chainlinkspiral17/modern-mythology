@@ -11,6 +11,7 @@ uniform vec3 across[24];                 // the picture's right and up over the 
 uniform vec3 above[24];
 uniform vec3 back[24];                   // and what lies behind the camera
 uniform float own = -1.0;                // the layer with the things made anew
+uniform float sky_from = 0.27;           // paint lighter than this on a tree's crown is sky, not leaves
 uniform float neon = 1.0;                // the sign's strength now: its red on wet boards goes with it
 uniform vec3 sign_at = vec3(0.0, -999.0, 0.0);
 uniform float clock = 0.0;
@@ -21,6 +22,7 @@ uniform vec4 haze = vec4(0.052, 0.064, 0.094, 0.0);   // the night air: its colo
 uniform float mist = 0.0;                // the same, lying on the river
 uniform float cold = 0.0;                // how far the unlit parts turn from brown to blue
 uniform float dusk = 0.0;                // how far the evening has gone on since it was painted: lamps stay
+uniform float morning = 0.0;             // the sun is up: 1 takes the purple of just before it to gold
 uniform float swell = 1.0;               // the river's own movement
 uniform float near_soft = 0.0;           // things nearer than this many metres are out of focus
 uniform sampler2D mirror : filter_linear_mipmap_anisotropic, repeat_disable;   // the river by direction (tools/splat/water_mirror.py)
@@ -34,6 +36,7 @@ varying vec3 share;
 varying vec3 gain;
 varying vec3 fill;
 varying float wet;                       // 0 dry, 1 wet ground, 2 the river
+varying float crown;                     // a tree's crown: the sky painted between and round its leaves is let through
 varying flat vec3 lens;                  // where we look from, in the set's own measure: a set may stand anywhere in the world
 
 void vertex() {
@@ -46,6 +49,8 @@ void vertex() {
 	bool anew = which.x == 254;
 	int c = anew ? 3 : int(UV.x + 0.5) % 4;
 	wet = anew ? 0.0 : floor((UV.x + 0.5) / 4.0);
+	crown = wet > 2.5 ? 1.0 : 0.0;
+	wet *= 1.0 - crown;
 	int f = anew ? 0 : int(UV.y + 0.5);
 	fill = vec3(float(f % 256), float((f / 256) % 256), float(f / 65536)) / 255.0;
 	share = vec3(c == 1 || c == 2 ? 0.0 : 1.0, c == 1 ? 1.0 : 0.0, c == 2 ? 1.0 : 0.0);
@@ -60,6 +65,17 @@ vec3 seen(int k, vec3 p, float soft) {
 float rise(vec2 p) {                      // small water: a few long waves crossing
 	float t = clock;
 	return sin(dot(p, vec2(0.9, 2.3)) + t * 0.9) * 0.45 + sin(dot(p, vec2(-2.1, 1.3)) - t * 1.15) * 0.3 + sin(dot(p, vec2(4.3, 3.1)) + t * 1.7) * 0.15 + sin(dot(p, vec2(-5.2, 6.1)) - t * 2.3) * 0.1;
+}
+
+// the sun is up: a street that was painted just before it, a little later (as relief.gdshader has it)
+vec3 later(vec3 c, float k) {
+	float m = max(0.0, min(c.r, c.b) - c.g);
+	c += m * k * vec3(0.10, 0.82, -0.30);
+	c.g += max(0.0, c.r - c.g) * 0.13 * k;
+	c *= 1.0 + k * vec3(0.42, 0.34, 0.10);
+	c.b -= 0.55 * k * max(0.0, c.b - max(c.r, c.g));
+	c = pow(max(c, vec3(0.0)), vec3(1.0 - 0.16 * k));
+	return min(c, vec3(0.82)) + 0.18 * (1.0 - exp(-max(c - 0.82, vec3(0.0)) / 0.18));
 }
 
 void fragment() {
@@ -112,6 +128,9 @@ void fragment() {
 				c += share[j] * (which[j] == 255 ? fill * bare : seen(which[j], p, soft) * gain[j]);
 			}
 		}
+		if (crown > 0.5 && which.x != 255 && dot(c, vec3(0.3, 0.5, 0.2)) > sky_from + 0.06 && dot(seen(which.x, p, 3.6), vec3(0.3, 0.5, 0.2)) > sky_from) {      // light among the leaves, but only where it is open sky and no glint inside the crown
+			discard;
+		}
 		if (far_water > 0.0) {
 			c = mix(c, texture(mirror, river, soft - sharp).rgb, far_water);
 		}
@@ -134,5 +153,8 @@ void fragment() {
 	c = mix(c, haze.rgb, air * (1.0 - 0.62 * smoothstep(0.22, 0.75, lum)));
 	c = mix(c, c * vec3(0.46, 0.52, 0.70), dusk * (1.0 - smoothstep(0.40, 0.78, dot(c, vec3(0.45, 0.45, 0.1)))));
 	c = clamp(c, 0.0, 1.0);
+	if (morning > 0.0) {
+		c = later(c, morning);
+	}
 	ALBEDO = c;
 }

@@ -22,7 +22,10 @@ def better(P):
         if n in STAYS: a, b, c, d = (int(v * k) for v in STAYS[n]); head[max(0, b - int(23 * k)):d, a - 8:c] = True; m[b:d, a:c] = 0
         if n == 22: m[:, int(1336 * k):] = 0
         P[n] = without(P[n], m > 60, ways=(0, 70, -70, 110, -110, 160, -160, 220, -220, 300, -300), never=head)
-    return P
+    import os, sys
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from harmony_creek_sign import onto
+    return onto(P)      # HARMONY CREEK on the tank, wherever a painting has a tree there
 
 
 def shape(T, W, names):

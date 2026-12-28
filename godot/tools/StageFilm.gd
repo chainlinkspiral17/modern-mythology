@@ -3,6 +3,7 @@ extends Node
 ## game around it (draft 2, 2026-12-24: whole scenes by their node numbers).
 ##   … --write-movie OUT.avi --fixed-fps 24 res://tools/StageFilm.tscn -- --film resources/stages/NAME.json [--only 3,5]
 ##   … res://tools/StageFilm.tscn -- --scene vol5_ch0_booth6 --stills DIR [--only 4,5]     (no movie: two stills a shot)
+## --screen ultrawide --full OUT.mkv --write-movie SOUND.avi: a clip at the full size of the screen.
 ## --cap 3: no line longer than that many seconds (a reel).
 ## --fine 2 draws it finer (--rough 1: quickly, to watch how things move); --room .1 leaves the words their place; --brush 0.
 
@@ -16,10 +17,14 @@ var _now_node := ""
 
 func _ready() -> void:
 	get_window().content_scale_aspect = Window.CONTENT_SCALE_ASPECT_EXPAND      # the whole width of an ultrawide
+	add_to_group("wide_ready")                  # ScreenMgr.gd puts the bars back twice a second for whoever isn't in it
 	var ua := OS.get_cmdline_user_args()
 	for i in ua.size() - 1:
 		if ua[i].begins_with("--"):
 			args[ua[i].trim_prefix("--")] = ua[i + 1]
+	if args.has("screen"):                     # --screen ultrawide (Settings.gd): the size comes a few frames later
+		for i in 8:
+			await get_tree().process_frame
 	var only := String(args.get("only", "")).split(",", false)
 	var spec: Dictionary
 	var reels: Array = []                      # [name, shots, seconds, line]
@@ -72,6 +77,8 @@ func _ready() -> void:
 		_joins = FileAccess.open(String(args["joins"]), FileAccess.WRITE)
 	if args.has("poses"):
 		_poses = FileAccess.open(String(args["poses"]), FileAccess.WRITE)
+	if args.has("full"):
+		_full(String(args["full"]))
 	for r: Array in reels:
 		if not only.is_empty() and not only.has(r[0]):
 			st.call("leap", r[1])
@@ -98,7 +105,32 @@ func _ready() -> void:
 				if last > 0.0 and t >= last and st.get("_voice").playing:
 					st.get("_voice").stop()
 				t += get_process_delta_time()
+	if _pipe:
+		(_pipe["stdio"] as FileAccess).close()
+		while OS.is_process_running(int(_pipe["pid"])):
+			await get_tree().process_frame
 	get_tree().quit(0)
+
+
+## --full OUT.mkv (with --write-movie, which writes 1280 x 720 whatever the window is, and is only wanted for its sound then): every picture as large as the window, straight to ffmpeg.
+## [full] from N: how many frames of the movie came before it
+var _pipe := {}
+func _full(out: String) -> void:
+	var n := 0
+	while true:
+		await RenderingServer.frame_post_draw
+		if not _pipe.is_empty() and not (_pipe["stdio"] as FileAccess).is_open():
+			return
+		var img := get_viewport().get_texture().get_image()
+		img.convert(Image.FORMAT_RGB8)
+		if _pipe.is_empty():
+			print("[full] from %d, %s" % [Engine.get_frames_drawn(), img.get_size()])
+			_pipe = OS.execute_with_pipe("ffmpeg", ["-y", "-loglevel", "quiet", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "%dx%d" % [img.get_width(), img.get_height()], "-r", str(args.get("fps", 24)), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "12", "-pix_fmt", "yuv420p", out])
+			if _pipe.is_empty():
+				push_error("--full: no ffmpeg")
+				return
+		(_pipe["stdio"] as FileAccess).store_buffer(img.get_data())
+		n += 1
 
 
 ## a third in and near the end of every shot, the time between played without being drawn

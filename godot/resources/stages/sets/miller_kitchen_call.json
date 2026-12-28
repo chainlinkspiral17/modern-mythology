@@ -1,6 +1,6 @@
 {
  "_note": "The Millers' kitchen before sunrise, from Andy's untouched paintings.",
- "splat": "res://assets/3d/splats/v6_graciela_bedroom.walk.bin",
+ "splat": "res://assets/3d/splats/v6_miller_kitchen.walk.bin",
  "light": {
   "ambient": [
    0.7,
@@ -136,114 +136,5 @@
  "life": {
   "grain": 0.45
  },
- "wings": {
-  "r9": {
-   "relief": [
-    "v6_miller_kitchen",
-    "r9"
-   ],
-   "at": [
-    0,
-    0,
-    0
-   ],
-   "life": {
-    "dust": [
-     {
-      "from": [
-       -6.3,
-       0.4,
-       -6.0
-      ],
-      "to": [
-       -4.8,
-       2.4,
-       3.0
-      ],
-      "count": 50
-     }
-    ]
-   },
-   "light": {
-    "ambient": [
-     0.78,
-     0.66,
-     0.54
-    ],
-    "ambient_energy": 0.85
-   }
-  },
-  "r9a": {
-   "relief": [
-    "v6_miller_kitchen",
-    "r9a"
-   ],
-   "at": [
-    0,
-    0,
-    0
-   ],
-   "life": {
-    "dust": [
-     {
-      "from": [
-       -6.3,
-       0.4,
-       -6.0
-      ],
-      "to": [
-       -4.8,
-       2.4,
-       3.0
-      ],
-      "count": 50
-     }
-    ]
-   },
-   "light": {
-    "ambient": [
-     0.78,
-     0.66,
-     0.54
-    ],
-    "ambient_energy": 0.85
-   }
-  },
-  "r12": {
-   "relief": [
-    "v6_miller_kitchen",
-    "r12"
-   ],
-   "at": [
-    0,
-    0,
-    0
-   ],
-   "life": {
-    "dust": [
-     {
-      "from": [
-       -6.3,
-       0.4,
-       -6.0
-      ],
-      "to": [
-       -4.8,
-       2.4,
-       3.0
-      ],
-      "count": 50
-     }
-    ]
-   },
-   "light": {
-    "ambient": [
-     0.78,
-     0.66,
-     0.54
-    ],
-    "ambient_energy": 0.85
-   }
-  }
- }
+ "wings": {}
 }

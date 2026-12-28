@@ -60,13 +60,13 @@ func raise(path: String) -> bool:
 	for s: Dictionary in plan["shots"]:
 		if s.has("relief") and not ReliefSet.there(s.get("place", plan["place"]), s["relief"]):
 			return false
-		if not s.has("relief") and not PaintedSet.there(plan["place"], s["set"]):
+		if not s.has("relief") and not PaintedSet.there(s.get("place", plan["place"]), s["set"]):
 			return false
 	for s: Dictionary in plan["shots"]:
 		var what: String = s["set"]
 		if not _coming.has(what):              # unpacked behind the picture, one shot ahead of the reader
 			var box := {}
-			_coming[what] = {"box": box, "relief": s.get("relief", ""), "place": s.get("place", plan["place"]), "job": WorkerThreadPool.add_task(func() -> void: box["h"] = ReliefSet.unpack(s.get("place", plan["place"]), s["relief"]) if s.has("relief") else PaintedSet.unpack(plan["place"], what))}
+			_coming[what] = {"box": box, "relief": s.get("relief", ""), "place": s.get("place", plan["place"]), "job": WorkerThreadPool.add_task(func() -> void: box["h"] = ReliefSet.unpack(s.get("place", plan["place"]), s["relief"]) if s.has("relief") else PaintedSet.unpack(s.get("place", plan["place"]), what))}
 		_ends.append((0.0 if _ends.is_empty() else _ends[-1]) + float(s["t"]))
 	if plan.has("life"):
 		var said: Variant = JSON.parse_string(FileAccess.get_file_as_string("res://resources/stages/%s.json" % plan["life"]))
@@ -141,6 +141,8 @@ func _set_of(what: String) -> Node3D:
 		for m: ShaderMaterial in one.mats:
 			m.set_shader_parameter("morning", float(sun_up["by"]))
 	var air := _for_shot(what, "air")
+	if sun_up.has("by") and one is PaintedSet:
+		air["morning"] = float(sun_up["by"])
 	one.air = air
 	if plan.has("life"):
 		var stir := PlaceLife.new()
@@ -442,8 +444,10 @@ func _show(i: int, k: int, much: float, then: float) -> void:
 			v[j] = lerpf(float(_push[j]), float(v[j]), smoothstep(0.0, 1.0, _push_u))
 	var cam: Camera3D = e["cam"]
 	cam.position = Vector3(v[0], v[1], v[2]) + Vector3(sin(_life * 0.31), sin(_life * 0.23 + 1.0), sin(_life * 0.27 + 2.0)) * Vector3(0.012, 0.008, 0.012)
-	cam.rotation = Vector3(float(v[3]) + sin(_life * 0.29) * 0.0012, float(v[4]) + sin(_life * 0.21 + 2.0) * 0.0014, 0.0)
-	cam.fov = float(v[5])
+	var w: Dictionary = s.get("wide", {})       # "wide": {"turn": radians, "lens": a share of its lens}: on an ultrawide a shot sees past the edge of its paintings; full from 21:9 on, nothing at 16:9
+	var how := clampf((size.x / maxf(size.y, 1.0) - 16.0 / 9.0) / 0.55, 0.0, 1.0) if not w.is_empty() else 0.0
+	cam.rotation = Vector3(float(v[3]) + sin(_life * 0.29) * 0.0012, float(v[4]) + float(w.get("turn", 0.0)) * how + sin(_life * 0.21 + 2.0) * 0.0014, 0.0)
+	cam.fov = float(v[5]) * lerpf(1.0, float(w.get("lens", 1.0)), how)
 	cam.current = true
 	if s.has("near_soft") or it.air.has("near_soft"):
 		it.mat.set_shader_parameter("near_soft", float(s.get("near_soft", it.air.get("near_soft", 0.0))))

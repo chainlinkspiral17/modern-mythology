@@ -38,7 +38,8 @@ def moved(P, J, obj, fix):
     """P with everything that was moved where it stands now; obj below 0: belongs to nothing with a name"""
     P = P.copy()
     for m in fix.get('move', []):
-        c = P.mean(1); b = np.array(m['box'], float); k = ((c > b[:3]) & (c < b[3:])).all(1); k[obj >= 0] &= ~named(J, obj[obj >= 0], m.get('but', [])); k[obj >= len(J)] = False
-        if 'squeeze' in m: a, old, new = m['squeeze']; x = P[k][..., 0]; far = x.min(1) > a; tall = P[k].max(1) - P[k].min(1); x = np.where(x > a, a + (x - a) * (new - a) / (old - a), x); q = P[k]; q[..., 0] = x; P[k] = q
-        P[k] += np.array(m['by'], float)
+        c = P.mean(1); b = np.array(m['box'], float); k = ((c > b[:3]) & (c < b[3:])).all(1); k[obj >= len(J)] = False; o = (obj >= 0) & (obj < len(J)); k[o] &= ~named(J, obj[o], m.get('but', []))
+        if 'squeeze' in m:      # [from, where its end stands, where it should stand, axis]: longer or shorter, the near end stays
+            a, old, new = m['squeeze'][:3]; ax = int(m['squeeze'][3]) if len(m['squeeze']) > 3 else 0; q = P[k]; x = q[..., ax]; q[..., ax] = np.where((x - a) * (old - a) > 0, a + (x - a) * (new - a) / (old - a), x); P[k] = q
+        P[k] += np.array(m.get('by', [0, 0, 0]), float)
     return P

@@ -52,6 +52,7 @@ var marks: Array = []             # what the splat studio marked
 var _spec: Dictionary = {}
 var _patches: Array[Node3D] = []
 var _cuts := 0
+var _aside: Array = []              # a shot's own "clear": [[x0, y0, z0, x1, y1, z1], …]
 const CUTS := 14                   # painted_set.gdshader's clear boxes
 var life: Node3D                   # what moves when nobody does
 var city: Node3D                   # the places of the Arcana, where the place has a model city ("city" in its file)
@@ -174,6 +175,7 @@ func open(spec: Dictionary) -> bool:
 	env.environment.background_color = Color.BLACK
 	env.environment.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
 	var light: Dictionary = spec.get("light", {})
+	env.environment.background_color = _color(light.get("sky", [0, 0, 0]))
 	env.environment.ambient_light_color = _color(light.get("ambient", [0.30, 0.17, 0.08]))
 	env.environment.ambient_light_energy = float(light.get("ambient_energy", 0.5))
 	add_child(env)
@@ -283,6 +285,8 @@ func _open_wing(id: String, d: Dictionary) -> void:
 	_wings[id] = {"place": p, "at": _v(d["at"]), "lamps": lamps, "ambient": _color(light.get("ambient", [0.1, 0.12, 0.18])), "energy": float(light.get("ambient_energy", 0.5)), "sky": _color(light.get("sky", [0, 0, 0])), "life": null, "spec": d.get("life", {}), "ground": d.get("ground", []), "keep": bool(d.get("keep", false))}
 	if p is PaintedSet and bool(d.get("wait", false)):      # a big place seen for a few seconds: read while the lines before it play, and one of these at a time
 		_wings[id]["wait"] = [String(d["laid"][0]), String(d["laid"][1])]
+		if d.has("moves"):
+			_wings[id]["moves"] = d["moves"]
 
 
 ## a place that waited is needed now
@@ -301,6 +305,14 @@ func _fetch(id: String) -> void:
 		_rooms_coming.erase(id)
 	(w["place"] as PaintedSet).load_place(w["wait"][0], w["wait"][1], h)
 	w["in"] = true
+	if w.has("moves") and not (w["place"] as Node3D).has_meta("stir"):      # what moves out there (PlaceLife.gd), as for a painting on its own
+		var stir := PlaceLife.new()
+		if stir.raise("res://resources/stages/%s.json" % w["moves"][0], w["place"], String(w["moves"][1])):
+			(w["place"] as Node3D).add_child(stir)
+			stir.said = 1.0e4
+			(w["place"] as Node3D).set_meta("stir", stir)
+		else:
+			stir.free()
 
 
 # ── one picture of a painted room ──
@@ -476,7 +488,7 @@ func _to_wing(id: String) -> void:
 	var light: Dictionary = _spec.get("light", {})
 	_env.ambient_light_color = _color(light.get("ambient", [0.30, 0.17, 0.08])) if id == "" else _wings[id]["ambient"]
 	_env.ambient_light_energy = float(light.get("ambient_energy", 0.5)) if id == "" else float(_wings[id]["energy"])
-	_env.background_color = Color.BLACK if id == "" else _wings[id]["sky"]
+	_env.background_color = _color(light.get("sky", [0, 0, 0])) if id == "" else _wings[id]["sky"]      # "sky": what is past everything built outside a window
 	if _day != null and (id == "" or bool(_spec["wings"][id].get("day", false))):
 		_day.call("_show")                       # the same room at the same hour: people keep the light they had
 
@@ -584,7 +596,7 @@ static func marks_of(splat: String) -> Array:
 ## the paint left out: [[x0, y0, z0, x1, y1, z1], …]: loose bits where somebody
 ## stands, the glass of the windows, what the studio marked
 func recut() -> void:
-	var out: Array = ([[-400, -60, -400, 400, 90, float(_spec["outlook"].get("past", -5.72))]] if _outlook != null else []) + (_spec.get("clear", []) as Array) + (_spec.get("beyond", {}).get("panes", []) as Array)
+	var out: Array = ([_spec["outlook"].get("cut", [-400, -60, -400, 400, 90, float(_spec["outlook"].get("past", -5.72))])] if _outlook != null else []) + (_spec.get("clear", []) as Array) + _aside + (_spec.get("beyond", {}).get("panes", []) as Array)
 	for q: Node3D in _patches:
 		q.queue_free()
 	_patches.clear()
@@ -1217,6 +1229,9 @@ func shot(s: Dictionary) -> void:
 	_shot = s
 	_shot_t = 0.0
 	_to_wing(String(s.get("wing", "")))
+	if (s.get("clear", []) as Array) != _aside:       # what is lifted out of this shot's way: a screen the camera looks through from behind
+		_aside = s.get("clear", [])
+		recut()
 	if _day != null and s.has("day"):
 		_day.call("go", s["day"], float(s.get("day_s", s.get("t", s.get("over", 8.0)))))
 	if life != null:
@@ -1656,7 +1671,7 @@ func _hands(id: String) -> void:
 				b.call("lay", String(a["arm"]), _v(a.get("arm_at", [-0.16, top, 0.36])), _v(a.get("arm_to", [0.9, 0, 0.4])), 0.25)
 	# any hand can be told exactly where to be: {"r": {"at": [x,y,z], "fingers": …, "palm": …, "curl": …, "elbow": …, "jig": [x,y,z,beats a second]}}
 	for h: String in ["l", "r"]:
-		if a.has(h) and (a[h] as Dictionary).has("at"):
+		if a.has(h) and ((a[h] as Dictionary).has("at") or (a[h] as Dictionary).has("page")):
 			var o: Dictionary = a[h]
 			var at := _v(o.get("at", [0, 0, 0]))
 			if o.has("of"):                                  # on somebody: {"of": ["john", "arm_r"], "at": so far from that joint, in the room's directions}

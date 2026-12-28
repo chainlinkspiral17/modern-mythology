@@ -1,0 +1,7 @@
+{
+ "_note": "Gallatin Avenue at sunrise, for Ackerly and his van (vol6_ch0_prelude nodes 87 to 95) and for two shots of the town waking up. The shots: tools/splat/shots/v6_water_tower.json.",
+ "model": "gallatin_water_tower",
+ "drop": ["Water_Tower_Letters"],
+ "as_painted": ["Live_Oak*", "Treeline*", "Creek_Wood*", "Street_Oaks_Far"],
+ "sky_mend": true
+}

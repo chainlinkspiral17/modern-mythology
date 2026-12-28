@@ -18,6 +18,15 @@ sounds from 47 of the game's recordings, six starter patches, one two-minute sam
 Draft 2 targets: Andy's notes on the sample; a check in his own browser; patches for more characters; the other 280 tracks on the
 map (MAP THE GAME'S MUSIC on his machine does it).
 
+## Volume 6's prologue on its real sets, draft 1 (2026-12-26, evening)
+
+Andy: "Fix the prologue and any other scenes like this. ... I like how ch 0/1 look. Not pleased with prologue. Keep the vibe and
+direction but stop cheating." Order, pacing, camera, light and movement stay; every cut-out goes.
+
+- `tools/splat/thing_fit.py` lines each thing of a set up with each painting by itself; `paint_set.py --things` lays the paint.
+- Next: the nine places one after another, then the whole prologue at 3440 x 1440, start to finish. Major Arcana chapters 2, 3 and
+  4 stand on cut paintings too and follow with the same tools.
+
 ## Volume 6, chapters 1 to 3: the first four sets built deep (2026-12-24, night)
 
 Andy: "Can we get multiple agents working on building out those 3D backgrounds as reference for the splats, starting with the

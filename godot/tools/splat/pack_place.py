@@ -35,7 +35,7 @@ def shown(Z, cams, K, size):
         for k in range(K):
             has = (z['ids'] == k).any(1)
             if not has.any(): continue
-            for r, q in ((14, has), (44, has & (z['wet'] > 0))):
+            for r, q in ((14, has), (44, has & (z['wet'] > 0) & (z['wet'] < 3))):
                 if q.any(): t = np.ascontiguousarray(T[q]); L.see(F(t), len(t), F(np.ascontiguousarray(cams[k], np.float32)), w, h, F(A), F(I)); out[k] |= cv2.dilate((I >= 0).astype(np.uint8), ball(r))
     return out > 0
 

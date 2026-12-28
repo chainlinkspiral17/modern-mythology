@@ -1,4 +1,5 @@
 {
+  "thin": ["Streetlamp_*"],
  "_note": "Meadowlark Circle at dawn, for the prologue's opening (resources/stages/vol6_open_meadowlark.json). The painted jet over the cracked head's walk is taken out of painting 22 (v6_meadowlark_circle.py), because PlaceLife throws a moving one there.",
  "model": "meadowlark_circle",
  "drop": [

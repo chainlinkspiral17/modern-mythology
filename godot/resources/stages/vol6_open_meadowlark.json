@@ -9,7 +9,6 @@
   {
    "name": "up from the walk at the west end: the whole block, the tower, the sun on its way",
    "set": "west",
-   "relief": "r20",
    "t": 11.6,
    "path": [
     [
@@ -44,12 +43,15 @@
      -1.965,
      51
     ]
-   ]
+   ],
+   "wide": {
+    "turn": -0.07,
+    "lens": 0.9
+   }
   },
   {
    "name": "low over the wet street at the end of it",
    "set": "bulb",
-   "relief": "r21",
    "t": 8.4,
    "path": [
     [
@@ -84,12 +86,15 @@
      -0.33,
      45
     ]
-   ]
+   ],
+   "wide": {
+    "turn": 0.03,
+    "lens": 0.93
+   }
   },
   {
    "name": "from the sun to the water tower and its little tree",
    "set": "tower",
-   "relief": "r17",
    "t": 7.4,
    "path": [
     [
@@ -124,12 +129,15 @@
      -2.4,
      46
     ]
-   ]
+   ],
+   "wide": {
+    "turn": -0.04,
+    "lens": 0.9
+   }
   },
   {
    "name": "along the first lawns: porches, cars, lit windows, nobody",
    "set": "homes",
-   "relief": "r18",
    "t": 8.6,
    "path": [
     [
@@ -164,12 +172,15 @@
      -1.49,
      44
     ]
-   ]
+   ],
+   "wide": {
+    "turn": -0.04,
+    "lens": 0.92
+   }
   },
   {
    "name": "one of the 4,891 mailboxes, the sun behind it",
    "set": "post",
-   "relief": "r17",
    "t": 6.8,
    "path": [
     [
@@ -204,12 +215,15 @@
      -2.02,
      41
     ]
-   ]
+   ],
+   "wide": {
+    "turn": -0.04,
+    "lens": 0.93
+   }
   },
   {
    "name": "the houses round the bulb, asleep",
    "set": "south",
-   "relief": "r13",
    "t": 10.4,
    "path": [
     [
@@ -249,7 +263,6 @@
   {
    "name": "6:12: the first lawn comes on",
    "set": "lawn",
-   "relief": "r18",
    "t": 11.4,
    "path": [
     [
@@ -289,7 +302,6 @@
   {
    "name": "the tower over its fence, across the wet drive",
    "set": "fence",
-   "relief": "r15",
    "t": 7.2,
    "path": [
     [
@@ -324,12 +336,15 @@
      -2.965,
      48
     ]
-   ]
+   ],
+   "wide": {
+    "turn": -0.08,
+    "lens": 0.9
+   }
   },
   {
    "name": "past a neighbour's front, still dry",
    "set": "front",
-   "relief": "r8",
    "t": 8.6,
    "path": [
     [
@@ -364,12 +379,15 @@
      0.21,
      39.5
     ]
-   ]
+   ],
+   "wide": {
+    "turn": -0.03,
+    "lens": 0.85
+   }
   },
   {
    "name": "up and over the lawns, coming on one lot after another",
    "set": "east",
-   "relief": "r20",
    "t": 12.4,
    "path": [
     [
@@ -404,12 +422,15 @@
      -1.83,
      42
     ]
-   ]
+   ],
+   "wide": {
+    "turn": -0.07,
+    "lens": 0.9
+   }
   },
   {
    "name": "the Millers'",
    "set": "miller",
-   "relief": "r3",
    "t": 5.0,
    "path": [
     [
@@ -444,12 +465,15 @@
      -0.42,
      49.5
     ]
-   ]
+   ],
+   "wide": {
+    "turn": -0.06,
+    "lens": 0.92
+   }
   },
   {
    "name": "the head with the hairline crack",
    "set": "head",
-   "relief": "r22",
    "t": 8.0,
    "path": [
     [
@@ -484,12 +508,15 @@
      0.885,
      49
     ]
-   ]
+   ],
+   "wide": {
+    "turn": 0.06,
+    "lens": 0.92
+   }
   },
   {
    "name": "where its arc comes down on the walk",
    "set": "walk",
-   "relief": "r22",
    "t": 8.8,
    "path": [
     [
@@ -524,12 +551,15 @@
      1.18,
      41
     ]
-   ]
+   ],
+   "wide": {
+    "turn": -0.06,
+    "lens": 0.93
+   }
   },
   {
    "name": "in to the Millers' lit window",
    "set": "pane",
-   "relief": "r3",
    "t": 8.4,
    "path": [
     [
@@ -624,7 +654,7 @@
    "at": 52.2,
    "ms": 1800,
    "text": "Harmony Creek Estates",
-   "sub": "Sunday \u00b7 early June \u00b7 before anyone's up"
+   "sub": "Sunday · early June · before anyone's up"
   }
  ],
  "sounds": [

@@ -8,8 +8,7 @@
  "shots": [
   {
    "name": "crack",
-   "set": "crack",
-   "relief": "r22",
+   "set": "head",
    "t": 12.9,
    "path": [
     [
@@ -47,12 +46,15 @@
    ],
    "morning": {
     "by": 0.76
+   },
+   "wide": {
+    "turn": 0.06,
+    "lens": 0.92
    }
   },
   {
    "name": "still",
-   "set": "still",
-   "relief": "r22dry",
+   "set": "walk",
    "t": 4.3,
    "path": [
     [
@@ -90,12 +92,15 @@
    ],
    "morning": {
     "by": 0.76
+   },
+   "wide": {
+    "turn": -0.06,
+    "lens": 0.93
    }
   },
   {
    "name": "garage",
-   "set": "garage",
-   "relief": "r21",
+   "set": "bulb",
    "t": 7.2,
    "path": [
     [
@@ -133,12 +138,15 @@
    ],
    "morning": {
     "by": 0.8
+   },
+   "wide": {
+    "turn": 0.15,
+    "lens": 0.93
    }
   },
   {
    "name": "sedan",
-   "set": "sedan",
-   "relief": "r18",
+   "set": "homes",
    "t": 7.0,
    "path": [
     [
@@ -176,12 +184,15 @@
    ],
    "morning": {
     "by": 0.84
+   },
+   "wide": {
+    "turn": -0.05,
+    "lens": 0.92
    }
   },
   {
    "name": "street",
-   "set": "street",
-   "relief": "r20",
+   "set": "east",
    "t": 11.6,
    "path": [
     [
@@ -219,12 +230,15 @@
    ],
    "morning": {
     "by": 0.88
+   },
+   "wide": {
+    "turn": -0.07,
+    "lens": 0.9
    }
   },
   {
    "name": "homes",
-   "set": "homes",
-   "relief": "r13",
+   "set": "south",
    "t": 6.2,
    "path": [
     [
@@ -267,7 +281,6 @@
   {
    "name": "avenue",
    "set": "avenue",
-   "relief": "r3",
    "t": 8.2,
    "path": [
     [
@@ -307,8 +320,7 @@
   },
   {
    "name": "fence",
-   "set": "fence",
-   "relief": "r1w",
+   "set": "wfence",
    "t": 17.0,
    "path": [
     [
