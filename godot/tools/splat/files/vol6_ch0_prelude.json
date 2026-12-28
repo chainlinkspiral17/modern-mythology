@@ -6,305 +6,196 @@
    "md5": "acbee71b48b3cdc5eeb3fb84ea0b9b7f",
    "parts": 2
   },
-  "assets/3d/splats/v6_darkroom.panel.relief.bin": {
-   "size": 2353806,
-   "md5": "7be9e64334440b14fda3d52e4c3e06aa"
-  },
-  "assets/3d/splats/v6_darkroom.r0.relief.bin": {
-   "size": 3631107,
-   "md5": "7691e0dbd4f5851b81bb47054c44d826"
-  },
-  "assets/3d/splats/v6_darkroom.r10a.relief.bin": {
-   "size": 2231444,
-   "md5": "e8397d0db66b86320c620b4c52e956ce"
-  },
-  "assets/3d/splats/v6_darkroom.r3.relief.bin": {
-   "size": 3397123,
-   "md5": "8a3c2b978e11d11f1d189023275fc5d3"
-  },
-  "assets/3d/splats/v6_darkroom.r4.relief.bin": {
-   "size": 3538000,
-   "md5": "15e0df0ce8f59f6f34b003fc35872182"
-  },
-  "assets/3d/splats/v6_darkroom.r6.relief.bin": {
-   "size": 3268862,
-   "md5": "fcfa7108b1f81facedf2981d395accdb"
-  },
-  "assets/3d/splats/v6_darkroom.r6a.relief.bin": {
-   "size": 2680868,
-   "md5": "e95bb053b457b0ff18ede1308f63f052"
-  },
-  "assets/3d/splats/v6_darkroom.r9.relief.bin": {
-   "size": 3542428,
-   "md5": "00f8ce525c4810e03cd2dc9b8352b05d"
+  "assets/3d/splats/v6_darkroom.set.bin": {
+   "size": 11937865,
+   "md5": "f2e1ebf23a1e008fa83ac86f4ac7450c",
+   "parts": 2
   },
   "assets/3d/splats/v6_diego_bedroom.out.png": {
    "size": 8151950,
    "md5": "d41bcd4cb60b79b05e63f1c1bdeed9ad",
    "parts": 2
   },
-  "assets/3d/splats/v6_diego_bedroom.r1.relief.bin": {
-   "size": 2761123,
-   "md5": "538cfc6719bf26651748ecbcb11b1c27"
-  },
-  "assets/3d/splats/v6_diego_bedroom.r2.relief.bin": {
-   "size": 2891341,
-   "md5": "98a89f3590faab7d0c1f30d6d3af3b5f"
-  },
-  "assets/3d/splats/v6_diego_bedroom.r3.relief.bin": {
-   "size": 2777356,
-   "md5": "f517c2039c2fbf588aeaeacee7e7abbe"
-  },
-  "assets/3d/splats/v6_diego_bedroom.r4.relief.bin": {
-   "size": 3562039,
-   "md5": "2a1f7916a3c4359c840d220072e4542d"
-  },
-  "assets/3d/splats/v6_diego_bedroom.r5.relief.bin": {
-   "size": 2967457,
-   "md5": "f1649d2a58a2e37a684c56d5cf93c85c"
-  },
-  "assets/3d/splats/v6_diego_bedroom.r6.relief.bin": {
-   "size": 2420348,
-   "md5": "a80bff532fe541d8fd14a8ea1dd80c9a"
-  },
   "assets/3d/splats/v6_diego_bedroom.set.bin": {
-   "size": 15724978,
-   "md5": "2c9404707dc41196f08a059603b982dc",
-   "parts": 3
+   "size": 15347360,
+   "md5": "60adf419f579fd85a827e455d486c065",
+   "parts": 3,
+   "v": 2
   },
-  "assets/3d/splats/v6_graciela_bedroom.r0.relief.bin": {
-   "size": 3974778,
-   "md5": "bad079078116d2d6eaecb6c0fc17c07d"
-  },
-  "assets/3d/splats/v6_graciela_bedroom.r0a.relief.bin": {
-   "size": 3266186,
-   "md5": "27fd7a27770ea84bc2ea2253b56e4b31"
-  },
-  "assets/3d/splats/v6_graciela_bedroom.r12.relief.bin": {
-   "size": 3217495,
-   "md5": "108f4e804c9c68ff7dc45b1fc8bb9e37"
-  },
-  "assets/3d/splats/v6_graciela_bedroom.r2.relief.bin": {
-   "size": 3044939,
-   "md5": "60696488955a97180a3ccf66eafae1df"
-  },
-  "assets/3d/splats/v6_graciela_bedroom.r3a.relief.bin": {
-   "size": 4124743,
-   "md5": "48df3d88b07e575f6a2b6a92d5b8702b"
-  },
-  "assets/3d/splats/v6_graciela_bedroom.r3b.relief.bin": {
-   "size": 4257020,
-   "md5": "aeb35b9da4aeecd14c9cf5f38b4e4f1f"
-  },
-  "assets/3d/splats/v6_graciela_bedroom.r4.relief.bin": {
-   "size": 3741795,
-   "md5": "3b58be2ca4319faca933d90c7e79a147"
+  "assets/3d/splats/v6_graciela_bedroom.out.png": {
+   "size": 4740542,
+   "md5": "bd440dadb2d299d9676f84da7099c45e"
   },
   "assets/3d/splats/v6_graciela_bedroom.set.bin": {
-   "size": 24544142,
-   "md5": "0a3d9b7bf525482aef092128255a6997",
+   "size": 20445155,
+   "md5": "da55109bf52c0ed83a31fec63c345c9f",
+   "parts": 3,
+   "v": 2
+  },
+  "assets/3d/splats/v6_maya_bedroom.out.png": {
+   "size": 5414487,
+   "md5": "0dfcda7f9ec2ba9dc41813caefd3bcc9"
+  },
+  "assets/3d/splats/v6_maya_bedroom.set.bin": {
+   "size": 24301367,
+   "md5": "b3172b0ac2547c27dfeeeec4b29e0de8",
    "parts": 4
   },
-  "assets/3d/splats/v6_maya_bedroom.r10.relief.bin": {
-   "size": 4175743,
-   "md5": "2c4e4475a70d687835c385605d8e8897"
+  "assets/3d/splats/v6_meadowlark_circle.bulb.laid.bin": {
+   "size": 2402501,
+   "md5": "7c6ea7f4e2b10a0160255a26fce60cfd"
   },
-  "assets/3d/splats/v6_maya_bedroom.r10a.relief.bin": {
-   "size": 3413942,
-   "md5": "f672de3d71590661087f5e2ebeb2a112"
+  "assets/3d/splats/v6_meadowlark_circle.east.laid.bin": {
+   "size": 3859902,
+   "md5": "2e4f0161a20a6175cddb9d661ab2a4d8"
   },
-  "assets/3d/splats/v6_maya_bedroom.r11.relief.bin": {
-   "size": 4703954,
-   "md5": "9988ea34505fa1e9c940134dc15666a3"
+  "assets/3d/splats/v6_meadowlark_circle.fence.laid.bin": {
+   "size": 2691662,
+   "md5": "8b598d99068bf0ba145051404b5cff76"
   },
-  "assets/3d/splats/v6_maya_bedroom.r8.relief.bin": {
-   "size": 4354012,
-   "md5": "42ddc117cd2bea5e7f174aeacd91b7ee"
+  "assets/3d/splats/v6_meadowlark_circle.front.laid.bin": {
+   "size": 2003947,
+   "md5": "c67df50a854ce7193c522825b9c9c0c4"
   },
-  "assets/3d/splats/v6_maya_bedroom.r8a.relief.bin": {
-   "size": 3062619,
-   "md5": "784bcb6d46e3b77553a16f8df1f1e8c2"
+  "assets/3d/splats/v6_meadowlark_circle.head.laid.bin": {
+   "size": 3572043,
+   "md5": "b7845e6734a85933aec6861a0dbf97f6"
   },
-  "assets/3d/splats/v6_maya_bedroom.r9.relief.bin": {
-   "size": 3859940,
-   "md5": "3c4f0ce84c8598371c7a0685d46158d4"
+  "assets/3d/splats/v6_meadowlark_circle.homes.laid.bin": {
+   "size": 2874541,
+   "md5": "4a1996c1e41fc556a5d13db06e292d1e"
   },
-  "assets/3d/splats/v6_meadowlark_circle.r13.relief.bin": {
-   "size": 2507213,
-   "md5": "9d1d1ee08c7aac7bc41abf04cabb3628"
+  "assets/3d/splats/v6_meadowlark_circle.lawn.laid.bin": {
+   "size": 2650233,
+   "md5": "287bdc154d634bebe45813b3b4a2831b"
   },
-  "assets/3d/splats/v6_meadowlark_circle.r15.relief.bin": {
-   "size": 2182319,
-   "md5": "294b9a03247060fa3ee9cc18a1c1edb4"
+  "assets/3d/splats/v6_meadowlark_circle.miller.laid.bin": {
+   "size": 2428088,
+   "md5": "e5ec2a2a91dc9785a5d6245bf63b3757"
   },
-  "assets/3d/splats/v6_meadowlark_circle.r17.relief.bin": {
-   "size": 2341052,
-   "md5": "e0570357a5db5dcb17d1fe2c0da1c4c0"
+  "assets/3d/splats/v6_meadowlark_circle.paints.bin": {
+   "size": 8503688,
+   "md5": "bd55e696da5c0c1d9e73c865d9bb6ee6",
+   "parts": 2
   },
-  "assets/3d/splats/v6_meadowlark_circle.r18.relief.bin": {
-   "size": 2875644,
-   "md5": "c4812943004d10df1d6bdcc1ee9593cc"
+  "assets/3d/splats/v6_meadowlark_circle.pane.laid.bin": {
+   "size": 1818901,
+   "md5": "65f60df44a51e49889331cc2cd2f93b3"
   },
-  "assets/3d/splats/v6_meadowlark_circle.r20.relief.bin": {
-   "size": 2842088,
-   "md5": "1f91b87155e633ee9c1a6b668ef659a1"
+  "assets/3d/splats/v6_meadowlark_circle.post.laid.bin": {
+   "size": 2310382,
+   "md5": "82c68ad180e59b164610702182323288"
   },
-  "assets/3d/splats/v6_meadowlark_circle.r21.relief.bin": {
-   "size": 2526675,
-   "md5": "e4c29137645c5f351873cd867a349dce"
+  "assets/3d/splats/v6_meadowlark_circle.south.laid.bin": {
+   "size": 2302141,
+   "md5": "3be98d829d57d6dfe8320490b741dd11"
   },
-  "assets/3d/splats/v6_meadowlark_circle.r22.relief.bin": {
-   "size": 2628935,
-   "md5": "db343b49ff034984775d8bf364787ab6"
+  "assets/3d/splats/v6_meadowlark_circle.tower.laid.bin": {
+   "size": 2954068,
+   "md5": "36d0245d3ff4c1404aa21a1379868e45"
   },
-  "assets/3d/splats/v6_meadowlark_circle.r22dry.relief.bin": {
-   "size": 2497698,
-   "md5": "2d53e5803d448e36c9b3d0d0990cae7a"
+  "assets/3d/splats/v6_meadowlark_circle.walk.laid.bin": {
+   "size": 3471224,
+   "md5": "eb74c7f557e11f057e45fb319680f6e5"
   },
-  "assets/3d/splats/v6_meadowlark_circle.r3.relief.bin": {
-   "size": 2877132,
-   "md5": "d7c23184e887e284332534313f4ef45a"
+  "assets/3d/splats/v6_meadowlark_circle.west.laid.bin": {
+   "size": 4369435,
+   "md5": "8acaf9d30e5a1da6ee433602622cdc52"
   },
-  "assets/3d/splats/v6_meadowlark_circle.r8.relief.bin": {
-   "size": 2479586,
-   "md5": "867d5d7eb8d0b5e24c3fce4df03ac531"
+  "assets/3d/splats/v6_miller_kitchen.out.png": {
+   "size": 2150470,
+   "md5": "e7f85282cf0b87501bb6356387dd9e24"
   },
-  "assets/3d/splats/v6_miller_kitchen.r1.relief.bin": {
-   "size": 3094391,
-   "md5": "5ada9ad5a37130b82a404f4ab5940f5f"
+  "assets/3d/splats/v6_miller_kitchen.set.bin": {
+   "size": 28822177,
+   "md5": "45f09b5f2db155925d6edc33e41a85d6",
+   "parts": 5
   },
-  "assets/3d/splats/v6_miller_kitchen.r12.relief.bin": {
-   "size": 2392693,
-   "md5": "3188f7e528988ff089d6a0d82693e603"
-  },
-  "assets/3d/splats/v6_miller_kitchen.r3a.relief.bin": {
-   "size": 1958096,
-   "md5": "00afd6cceaa14f11b0b414107049396f"
-  },
-  "assets/3d/splats/v6_miller_kitchen.r8.relief.bin": {
-   "size": 2629757,
-   "md5": "a4ca7563e208d33ecddc17981f953271"
-  },
-  "assets/3d/splats/v6_miller_kitchen.r8a.relief.bin": {
-   "size": 2237536,
-   "md5": "d7d44dc40301570444458bf0fea56fc1"
-  },
-  "assets/3d/splats/v6_miller_kitchen.r9.relief.bin": {
-   "size": 2266353,
-   "md5": "8a8832d0eb7c6d74157e78ed8d018113"
-  },
-  "assets/3d/splats/v6_miller_kitchen.r9a.relief.bin": {
-   "size": 1892441,
-   "md5": "8ed44a590a58eafb12caf2aaef5ed181"
-  },
-  "assets/3d/splats/v6_pit_stop_office.r0.relief.bin": {
-   "size": 3381884,
-   "md5": "f0d3f1fdf55a3c8ec1225c43c6cf58eb"
-  },
-  "assets/3d/splats/v6_pit_stop_office.r1.relief.bin": {
-   "size": 4527457,
-   "md5": "299b23ba4548e8dbfb9a7503e8295ce6"
-  },
-  "assets/3d/splats/v6_pit_stop_office.r10.relief.bin": {
-   "size": 3509283,
-   "md5": "8df179537a74e003d622d5e652976c1a"
-  },
-  "assets/3d/splats/v6_pit_stop_office.r1a.relief.bin": {
-   "size": 3415138,
-   "md5": "62bb2c734993aa757c340f820a8e0603"
-  },
-  "assets/3d/splats/v6_pit_stop_office.r4.relief.bin": {
-   "size": 3306691,
-   "md5": "20f85432ffa63f0e58db8bb7135e501c"
-  },
-  "assets/3d/splats/v6_pit_stop_office.r8.relief.bin": {
-   "size": 3886523,
-   "md5": "5b1230d2268f0df8e47e462f89cce6c4"
-  },
-  "assets/3d/splats/v6_pit_stop_office.r9.relief.bin": {
-   "size": 2660410,
-   "md5": "445452d9825005e9c5888ccc46108860"
+  "assets/3d/splats/v6_pit_stop_office.set.bin": {
+   "size": 27779506,
+   "md5": "e310c8875f2796fae4581ac4adef87c0",
+   "parts": 5
   },
   "assets/3d/splats/v6_sam_bedroom.cover.png": {
-   "size": 2744000,
-   "md5": "69c4424c6386ca251e236077c51c3fb3"
+   "size": 2719840,
+   "md5": "3e60b824f415889fa74a660ba28138ee",
+   "v": 2
   },
   "assets/3d/splats/v6_sam_bedroom.out.png": {
-   "size": 3409646,
-   "md5": "1a89bc6a6178150440fb11b39e770a96"
-  },
-  "assets/3d/splats/v6_sam_bedroom.r10.relief.bin": {
-   "size": 3227776,
-   "md5": "0c48a4ba75fa0a7a2aa87b997a805e30"
-  },
-  "assets/3d/splats/v6_sam_bedroom.r11.relief.bin": {
-   "size": 1836873,
-   "md5": "4a42c64c03072063a368c09ce947023c"
-  },
-  "assets/3d/splats/v6_sam_bedroom.r12.relief.bin": {
-   "size": 3906704,
-   "md5": "7e05d6489284d2267a5660683d1ef52b"
-  },
-  "assets/3d/splats/v6_sam_bedroom.r13.relief.bin": {
-   "size": 2953088,
-   "md5": "a9268deed4f030ab073c07b3c80a8bc7"
-  },
-  "assets/3d/splats/v6_sam_bedroom.r14.relief.bin": {
-   "size": 3869935,
-   "md5": "f6c869ca51308495b4cb3b81b8fd10ad"
-  },
-  "assets/3d/splats/v6_sam_bedroom.r4.relief.bin": {
-   "size": 4158047,
-   "md5": "fa256aef9c3fcf830f1d4ac6da99459d"
-  },
-  "assets/3d/splats/v6_sam_bedroom.r8.relief.bin": {
-   "size": 3815878,
-   "md5": "8e6e7424453cdb16ad64df8a31179427"
+   "size": 6913001,
+   "md5": "3a9325cf5927c676bf2e45f212718274",
+   "parts": 2,
+   "v": 2
   },
   "assets/3d/splats/v6_sam_bedroom.set.bin": {
-   "size": 21447032,
-   "md5": "3f568c112a9a4d3393c3ed4a38b70d8d",
-   "parts": 4
+   "size": 21249718,
+   "md5": "b952a85bbdc54901a6d3b9199dadca9c",
+   "parts": 4,
+   "v": 2
   },
-  "assets/3d/splats/v6_water_tower.r0.relief.bin": {
-   "size": 2769823,
-   "md5": "b34e0e270f43216d83d2aa22162f55aa"
+  "assets/3d/splats/v6_water_tower.avenue.laid.bin": {
+   "size": 3795532,
+   "md5": "ab60f068767006e51de9f4cc397079ec"
   },
-  "assets/3d/splats/v6_water_tower.r1.relief.bin": {
-   "size": 1875643,
-   "md5": "3aa31ce6e6fb6ae2caf298c6147add3e"
+  "assets/3d/splats/v6_water_tower.away.laid.bin": {
+   "size": 2011391,
+   "md5": "ef0753e4c01e7de4d60d09330c120509"
   },
-  "assets/3d/splats/v6_water_tower.r11.relief.bin": {
-   "size": 2958031,
-   "md5": "5314dd5fa60f227f288f872d467c8b1e"
+  "assets/3d/splats/v6_water_tower.fence.laid.bin": {
+   "size": 737227,
+   "md5": "5475fded8a943f450e43e55c83a46c8b"
   },
-  "assets/3d/splats/v6_water_tower.r1a.relief.bin": {
-   "size": 1233398,
-   "md5": "71d473055337ace7af0ee03c56eb9809"
+  "assets/3d/splats/v6_water_tower.front.laid.bin": {
+   "size": 1055155,
+   "md5": "9453fb04bd2a34232a02920af7674d64"
   },
-  "assets/3d/splats/v6_water_tower.r1w.relief.bin": {
-   "size": 1878783,
-   "md5": "07326cae69a1902663d95a324996a41f"
+  "assets/3d/splats/v6_water_tower.gate.laid.bin": {
+   "size": 3531160,
+   "md5": "d92bfba4510b3840c7af305aa564b24b"
   },
-  "assets/3d/splats/v6_water_tower.r3.relief.bin": {
-   "size": 3118610,
-   "md5": "9860171427f8045280c255624b763b2d"
+  "assets/3d/splats/v6_water_tower.open.laid.bin": {
+   "size": 3416841,
+   "md5": "12979747037b37310fec042b4f13293b"
   },
-  "assets/3d/splats/v6_water_tower.r4.relief.bin": {
-   "size": 3166467,
-   "md5": "d94c122bab16bed94ecaa82303bdf988"
+  "assets/3d/splats/v6_water_tower.paints.bin": {
+   "size": 4678903,
+   "md5": "f3b2ebfc8db404f65caa1cbb1843b32c"
   },
-  "assets/3d/splats/v6_water_tower.r6a.relief.bin": {
-   "size": 1580464,
-   "md5": "78790008fb6ab60894f73fed6e133a70"
+  "assets/3d/splats/v6_water_tower.pocket.laid.bin": {
+   "size": 1043752,
+   "md5": "85168b42cdbfb60b6af83f12d9f2072d"
   },
-  "assets/3d/splats/v6_water_tower.r7.relief.bin": {
-   "size": 2687468,
-   "md5": "63c36aa74e85d32a5d60f956574b8ada"
+  "assets/3d/splats/v6_water_tower.reads.laid.bin": {
+   "size": 875158,
+   "md5": "aeda75211d4aa16598201c9465411843"
   },
-  "assets/3d/splats/v6_water_tower.r8a.relief.bin": {
-   "size": 1579601,
-   "md5": "8bc8c93502c6b79795484a9c233c8f6c"
+  "assets/3d/splats/v6_water_tower.seat.laid.bin": {
+   "size": 854693,
+   "md5": "895c19fdbec177fe44e366ba7c37004e"
+  },
+  "assets/3d/splats/v6_water_tower.sent.laid.bin": {
+   "size": 873797,
+   "md5": "775c6dac00363adff6b005004b7e6fe6"
+  },
+  "assets/3d/splats/v6_water_tower.thumb.laid.bin": {
+   "size": 870582,
+   "md5": "58cd0cacda3ab3f19f79c20b8c76beab"
+  },
+  "assets/3d/splats/v6_water_tower.van.laid.bin": {
+   "size": 2987154,
+   "md5": "fe01c353954463f23151bdc174c2024d"
+  },
+  "assets/3d/splats/v6_water_tower.wfence.laid.bin": {
+   "size": 3105259,
+   "md5": "6f6aa0aec0116b927ce34dbd6e937fa2"
+  },
+  "assets/3d/splats/v6_water_tower.window.laid.bin": {
+   "size": 2663903,
+   "md5": "34d5ea30e3fb2fb92d396587698186bd"
+  },
+  "assets/3d/splats/v6_water_tower.words.laid.bin": {
+   "size": 957954,
+   "md5": "5b7e44a583b1ebb80ede932cd7a91ade"
   },
   "assets/art/hero/ben_pad.png": {
    "size": 206387,
@@ -313,6 +204,14 @@
   "assets/art/hero/calendar_diego.png": {
    "size": 2474330,
    "md5": "c1129b2ed1f7526a637972ffad2af799"
+  },
+  "assets/art/hero/darkroom_blank.png": {
+   "size": 110206,
+   "md5": "fb19135bd5e07b36bd7355f82d305dc5"
+  },
+  "assets/art/hero/darkroom_print.png": {
+   "size": 3414049,
+   "md5": "002da4a685aa95d3be2888b93794f47e"
   },
   "assets/art/hero/glass_diego.png": {
    "size": 162960,
