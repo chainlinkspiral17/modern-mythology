@@ -46,7 +46,7 @@ for ob,k in ((o,'solid'),(lo,'leaf'),(wo,'wood')):
 old=dict(np.load('light_%s.npz'%what)) if len(only)<3 or fresh else {}
 if 'solid' in only: full=np.zeros((len(P),3),np.float32); full[u]=out['solid']; 
 if 'solid' in only and fresh:
-    from scipy.spatial import cKDTree; O=np.load('look/solid_old.npz'); k=lambda q: np.column_stack([q['P'],q['N']*.05,q['K'][:,None]*1.]); d,i=cKDTree(k(O)).query(k(S)); hit=d<1e-3; nw=np.zeros(len(P),bool); nw[u]=True; print('kept',int((hit&~nw).sum()),'new',int(nw.sum()),'lost',int((~hit&~nw).sum())); full=np.where(nw[:,None],full,old['solid'][i])
+    from scipy.spatial import cKDTree; O=np.load('solid_old.npz'); k=lambda q: np.column_stack([q['P'],q['N']*.05,q['K'][:,None]*1.]); d,i=cKDTree(k(O)).query(k(S)); hit=d<1e-3; nw=np.zeros(len(P),bool); nw[u]=True; print('kept',int((hit&~nw).sum()),'new',int(nw.sum()),'lost',int((~hit&~nw).sum())); full=np.where(nw[:,None],full,old['solid'][i])
 if 'solid' in only: old['solid']=full
 if 'leaf' in only: old['leaf']=out['leaf'].reshape(-1,4,3).mean(1); old['at']=p
 if 'wood' in only: old['wood']=out['wood']

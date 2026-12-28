@@ -25,10 +25,18 @@ void vertex() {
 	vec3 across = cross(n, along);
 	vec3 w = p + (along * VERTEX.x + across * VERTEX.y + n * VERTEX.z) * size;
 	float d = distance(w, CAMERA_POSITION_WORLD);
-	vec3 lit = c.rgb * c.rgb * 0.6 * dawn + e.g * e.g * 0.8 * vec3(1.0, 0.60, 0.20) * lamps;
+	vec3 sky_ = calm(c.rgb * c.rgb * 0.6);
 	vec3 to = normalize(CAMERA_POSITION_WORLD - w);
 	float edge = pow(1.0 - abs(dot(n, to)), 3.0);
-	lit += (vec3(0.30, 0.14, 0.17) * dawn * (0.35 * step(0.80, e.b) + 0.10) * edge + vec3(1.0, 0.55, 0.18) * e.g * e.g * lamps * step(0.86, e.b) * 0.6) * 0.35;
+	float open_ = clamp(dot(c.rgb * c.rgb, vec3(0.33)) * 26.0, 0.0, 1.0);
+	float through = pow(max(dot(-to, sun_way), 0.0), 3.0);              // the low sun behind a leaf shines through it, in front of one glances off
+	float high = smoothstep(1.6, 5.5, p.y);
+	vec3 lamp_ = e.g * e.g * 0.8 * vec3(1.0, 0.60, 0.20) * lamps;
+	vec3 lit = sky_ * dawn * mix(1.5, 3.4, e.b * e.b) * mix(vec3(0.74, 1.10, 1.02), vec3(1.10, 1.02, 0.80), step(0.70, e.b)) + lamp_ * 2.1;
+	lit += sun_light * sun * high * open_ * (0.42 * max(dot(n, sun_way), 0.0) * step(0.30, e.b) + 0.55 * through * step(0.45, e.b) + 0.09 * step(0.86, e.b)) * 0.8;
+	lit += vec3(0.30, 0.24, 0.30) * dawn * open_ * (0.22 * step(0.72, e.b) + 0.05) * edge;
+	lit += vec3(1.0, 0.55, 0.18) * e.g * e.g * lamps * smoothstep(0.55, 0.9, e.b) * 1.5;
+	if (p.y < 0.25) { lit = (sky_ * dawn * 1.5 + lamp_) * vec3(1.25, 0.72, 0.42) * mix(0.35, 1.5, e.b); }      // fallen: brown, wet, no light through them
 	paint = clay > 1.5 ? depth_grey(d) : (clay > 0.5 ? vec3(pow(dot(c.rgb * c.rgb * 0.6, vec3(0.33)) * 9.0 * dawn + e.g * e.g * 2.0, 0.4545)) : shown(lit, d));
 	POSITION = PROJECTION_MATRIX * VIEW_MATRIX * vec4(w, 1.0);
 }

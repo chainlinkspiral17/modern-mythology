@@ -14,6 +14,9 @@ def tube(pts,rad,seg=5):
 WOOD=[];LEAF=[]
 def leaves(c,rad,flat,n,size,out,kind):                 # n dabs round c
     d=norm(R.normal(size=(n,3))); r=rad*R.random(n)**(1/2.2); p=c+d*r[:,None]*np.array([1,flat,1]); nr=norm(d*.55+np.array(out)*.5+np.array([0,.75,0])+R.normal(size=(n,3))*.55); LEAF.append(np.column_stack([p,nr,size*R.uniform(.7,1.25,n),R.random(n)*6.2832,np.full(n,kind)]))
+def trunk(o,tr,fork,near):                              # a foot that spreads into roots, ridges that wander up and part into the limbs
+    if near: WOOD.append(tube(np.array([[0,-.2,0],[.0,.06,0],[.03,fork*.3,.02],[.01,fork*.7,.0],[0,fork+.05,0]])+o,[tr*2.0,tr*1.45,tr*1.08,tr*.98,tr*.9],7)); return
+    seg=72; hh=np.linspace(-.12,fork+.12,64); a=np.arange(seg)/seg*2*np.pi; foot=np.exp(-np.maximum(hh,0)/.16); root=1+.55*foot[:,None]*(1+.55*np.sin(a*5+1.1)+.3*np.sin(a*3)); rid=.050*np.abs(np.sin(a*9+1.3*np.sin(hh*2.1)[:,None]+.8*np.sin(hh[:,None]*5.3+a[None]*2)))**.6+.018*np.sin(a*23+hh[:,None]*7)*np.sin(hh*9)[:,None]; top=1+.22*np.exp(-np.maximum(fork+.1-hh,0)/.18)[:,None]*(1+.5*np.sin(a*4+.6)); R_=tr*.98*root*top*(1-.10*np.clip(hh/fork,0,1))[:,None]*(.94+rid); V=np.stack([R_*np.cos(a)+.03*np.sin(hh*1.7)[:,None],np.repeat(hh[:,None],seg,1),R_*np.sin(a)],-1)+o; W_=np.roll(V,-1,1); WOOD.append(np.concatenate([np.stack([V[:-1],V[1:],W_[:-1]],2).reshape(-1,3,3),np.stack([W_[:-1],V[1:],W_[1:]],2).reshape(-1,3,3)]))
 def tree(x,z,h,rings,limbs,near):
     rg=np.array(rings,float)/100; hs=rg[:,0]; n=rg.shape[1]-3; o=np.array([x,0,z],float)
     def reach(y,a):                                     # the crown's room at that height, that way (Blender y = -z)
@@ -26,10 +29,12 @@ def tree(x,z,h,rings,limbs,near):
         if len(C)>520: break
     C=np.array(C); mid=np.array([0,(lo*.6+hi*.4),0]); 
     base=[np.array([0,fork-.05,0])]; L=[]
-    for q in limbs: e=np.array([q[0],q[2],-q[1]],float); b0=np.array([0,fork-.05,0]); k=np.array([e[0]*.42,fork+(e[1]-fork)*.6,e[2]*.42]); t=np.linspace(0,1,8)[:,None]; c_=(1-t)**2*b0+2*t*(1-t)*k+t*t*e; c_+=np.cumsum(R.normal(size=(8,3))*.05,0)*t; WOOD.append(tube(c_+o,np.linspace(tr*.62,tr*.14,8),7 if near==0 else 5)); L.append(c_)
+    for q in limbs: e=np.array([q[0],q[2],-q[1]],float); b0=np.array([0,fork-.05,0]); k=np.array([e[0]*.42,fork+(e[1]-fork)*.6,e[2]*.42]); t=np.linspace(0,1,8)[:,None]; c_=(1-t)**2*b0+2*t*(1-t)*k+t*t*e; c_+=np.cumsum(R.normal(size=(8,3))*.05,0)*t; WOOD.append(tube(c_+o,np.linspace(tr*.66,tr*.16,8),14 if near==0 else 5)); L.append(c_)
     Lp=np.concatenate(L)
-    WOOD.append(tube(np.array([[0,-.2,0],[.0,.06,0],[.03,fork*.3,.02],[.01,fork*.7,.0],[0,fork+.05,0]])+o,[tr*2.0,tr*1.45,tr*1.08,tr*.98,tr*.9],12 if near==0 else 7))
+    trunk(o,tr,fork,near)
     for p in C:
+        q_=np.hypot(p[0],p[2])/max(np.abs(X[:,[0,2]]).max(),1); f_=(p[1]-lo)/max(hi-lo,1)
+        if near<2 and q_<.52 and f_<.42: continue       # open underneath: his oaks show their limbs
         if near<2:
             j=np.argmin(np.sum((Lp-p)**2,1)+np.maximum(Lp[:,1]-p[1]+.1,0)*2); q=Lp[j]; k=(p+q)/2+np.array([0,.15,0])+R.normal(size=3)*.12; t=np.linspace(0,1,5)[:,None]; WOOD.append(tube((1-t)**2*q+2*t*(1-t)*k+t*t*p+o,np.linspace(.026,.007,5)*(h/8),4 if near==0 else 3))
         nl={0:620,1:150,2:34}[near]; leaves(p+o,gap*R.uniform(.42,.86),.55,nl,{0:.052,1:.092,2:.19}[near],norm(p-mid),0)
@@ -54,8 +59,8 @@ if __name__=='__main__':
     # the woods beyond, as crowns of big dabs over the set's own ribbon
     for nm,n,sz in (('FarTrees_Near',70000,.42),('FarTrees_Far',36000,.95)):
         q=B.S.glb(G+'assets/3d/locales/meadowlark_circle.glb')[0][W==N.index(nm)]; q=q[q.mean(1)[:,0]>-70]; a=np.linalg.norm(np.cross(q[:,1]-q[:,0],q[:,2]-q[:,0]),axis=1); j=R.choice(len(q),n,p=a/a.sum()); u=np.sort(R.random((n,2)),1); p=q[j,0]*u[:,:1]+q[j,1]*(u[:,1:]-u[:,:1])+q[j,2]*(1-u[:,1:]); nr=norm(np.cross(q[j,1]-q[j,0],q[j,2]-q[j,0])); nr*=np.where(nr[:,1:2]<-.2,-1,1); bump=np.sin(p[:,0]*1.9)*np.sin(p[:,2]*2.3)+np.sin(p[:,0]*.9+p[:,1]*1.3); p=p+nr*(R.uniform(-.8,.6,n)+bump*.35)[:,None]*sz; LEAF.append(np.column_stack([p,norm(nr+R.normal(size=(n,3))*.5),sz*R.uniform(.6,1.2,n),R.random(n)*6.28,np.full(n,3)]))
-    n=7500; fx=R.uniform(-50,24,n); w=R.random(n); fz=np.where(w<.45,-3.42-np.abs(R.normal(size=n))*.10,np.where(w<.75,-3.62-R.random(n)*1.9,np.where(w<.85,3.42+np.abs(R.normal(size=n))*.12,R.uniform(-3.4,-2.2,n)))); fy=np.where((fz<-3.55),.085,.0)+.012; clump=np.sin(fx*1.3)+np.sin(fx*.37+2)+R.normal(size=n)*.8>.1; ok=clump; n=ok.sum(); LEAF.append(np.column_stack([fx[ok],fy[ok],fz[ok],norm(np.column_stack([R.normal(size=n)*.22,np.ones(n),R.normal(size=n)*.22])),R.uniform(.028,.058,n),R.random(n)*6.28,np.full(n,4)]))
+    n=26000; fx=R.uniform(-50,24,n); w=R.random(n); e_=np.abs(R.normal(size=n)); fz=np.where(w<.40,-3.42+e_*.10-.05,np.where(w<.62,-4.99+e_*.05-.03,np.where(w<.70,-3.72-R.random(n)*1.25,np.where(w<.80,-5.05-R.random(n)*4.,np.where(w<.92,3.42-e_*.11,R.uniform(-3.3,-1.4,n)))))); fy=np.where((fz<-3.55),.080,.0)+np.where(fz<-5.03,.06,.010); clump=np.sin(fx*1.3)+np.sin(fx*.37+2)+np.sin(fx*4.1+fz)+R.normal(size=n)*.9; ok=clump>np.where(w<.62,.1,.9); n=ok.sum(); LEAF.append(np.column_stack([fx[ok],fy[ok],fz[ok],norm(np.column_stack([R.normal(size=n)*.38,np.ones(n),R.normal(size=n)*.38])),R.uniform(.018,.044,n),R.random(n)*6.28,np.full(n,4)]))
     L=np.concatenate(LEAF); k=L[:,8].astype(int); col=np.zeros((len(L),3))
-    pt=palette(18,(500,60,980,330),len(L)); pb=palette(3,(300,570,1300,700),len(L)); base={0:(.040,.118,.040),1:(.045,.122,.036),2:(.42,.10,.16),3:(.040,.060,.030),4:(.115,.048,.022)}
+    pt=palette(18,(500,60,980,330),len(L)); pb=palette(3,(300,570,1300,700),len(L)); base={0:(.040,.118,.040),1:(.045,.122,.036),2:(.42,.10,.16),3:(.040,.060,.030),4:(.210,.088,.036)}
     for i in range(5): m=k==i; l=(pt if i in(0,3) else pb)[m]@np.array([.3,.6,.1]); hue=(pt if i in (0,3) else pb)[m]/np.maximum(l[:,None],1e-3); g=np.array([.3,.6,.1])@np.array(base[i]); col[m]=np.array(base[i])*np.clip(l,.3,3)[:,None]**.35*np.clip(hue/np.median(hue,0),.6,1.6)**.5
     np.savez('leaf.npz',P=L[:,:3].astype(np.float32),N=L[:,3:6].astype(np.float32),S=L[:,6].astype(np.float32),A=L[:,7].astype(np.float32),K=k.astype(np.uint8),C=col.astype(np.float32)); wd=np.concatenate(WOOD); np.savez('wood.npz',T=wd.astype(np.float32)); print('leaves',np.bincount(k),'branch triangles',len(wd))

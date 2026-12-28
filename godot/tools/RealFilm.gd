@@ -25,7 +25,7 @@ func _initialize():
 	await process_frame
 	var place := P.new(); root.add_child(place)
 	if not place.load_place("street", a[5] + "/"): quit(1)
-	place.show_as(int(a[1])); place.set_all("dawn", 2.5); place.set_all("lamps", 8.0); place.set_all("exposure", 1.12)
+	place.show_as(int(a[1])); place.set_all("dawn", 3.6); place.set_all("lamps", 12.0); place.set_all("exposure", 1.12)
 	place.sprinklers(mv["heads"])
 	var c := Camera3D.new(); root.add_child(c); c.current = true; c.near = 0.08; c.far = 4000.0; c.fov = float(mv["fov"])
 	var n := int(a[2]); var last := int(a[3]); var step := int(a[4]); var warm := true; var both := a.size() > 6

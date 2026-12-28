@@ -1,0 +1,36 @@
+{
+ "title": "Meadowlark Circle, the street in 3D",
+ "files": {
+  "assets/3d/splats/real_band.png": {
+   "size": 2184019,
+   "md5": "1e6a345b8c5ece737cb26f5fc0a98d2c"
+  },
+  "assets/3d/splats/real_panes.png": {
+   "size": 1609079,
+   "md5": "f53d318b3b7c57c3d453693826ccdd80"
+  },
+  "assets/3d/splats/real_slope.png": {
+   "size": 11696982,
+   "md5": "ced07a99a9087ec950b4bbf1a3b21731",
+   "parts": 2
+  },
+  "assets/3d/splats/real_surf.png": {
+   "size": 17669042,
+   "md5": "03b53be0242cdc44fb04a055fa38a655",
+   "parts": 3
+  },
+  "assets/3d/splats/real_tones.png": {
+   "size": 376,
+   "md5": "1bd7a73b07cf27d4d6569484f4ab0f75"
+  },
+  "assets/3d/splats/street.real.bin": {
+   "size": 41382995,
+   "md5": "36dcdf46459a525984c64efcdba85342",
+   "parts": 6
+  },
+  "assets/3d/splats/street.sky.png": {
+   "size": 5031086,
+   "md5": "afa6f2ec21c2ff62c26ea388d69c87c8"
+  }
+ }
+}

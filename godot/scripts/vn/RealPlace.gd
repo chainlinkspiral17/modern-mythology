@@ -20,6 +20,7 @@ const WHERE := "res://assets/3d/splats/"
 const SHADERS := "res://assets/shaders/"
 const GROUND_LAYER := 2                    # what the mirror must not see: the ground it lies on
 const GRASS_LAYER := 4
+const MIRROR_LAYER := 8                    # what only the wet road sees: its lamps, bright as they are and not as a screen can show them
 
 var head := {}
 var mats: Array[ShaderMaterial] = []
@@ -46,6 +47,7 @@ var _crowds: Array[Array] = []             # [crowd, its look, its box]
 var fullness := 1.0
 ## up to here (meters) a block of leaves or grass is drawn in full; farther off it thins out
 var full_until := 13.0
+var fine_until := 5.5                      # and up to here every blade and leaf has all its corners
 var mirror_share := 0.5                    # the mirror's size against the screen's
 
 
@@ -75,7 +77,7 @@ static func _layers(path: String) -> Texture2DArray:
 
 
 static func there(place: String, where := WHERE) -> bool:
-	for what in [place + ".real.bin", place + ".sky.png", "real_surf.png", "real_slope.png", "real_panes.png"]:
+	for what in [place + ".real.bin", place + ".sky.png", "real_surf.png", "real_slope.png", "real_panes.png", "real_tones.png", "real_band.png"]:
 		if not FileAccess.file_exists(where + what):
 			return false
 	return true
@@ -109,16 +111,25 @@ func load_place(place: String, where := WHERE, h := {}) -> bool:
 	var surf := _layers(where + "real_surf.png")
 	var slope := _layers(where + "real_slope.png")
 	var panes := _layers(where + "real_panes.png")
+	var tones := ImageTexture.create_from_image(_picture(where + "real_tones.png", false))
+	var band := ImageTexture.create_from_image(_picture(where + "real_band.png"))
 	for part: String in ["ground", "solid", "wood"]:
 		var m := _mat("real_solid")
 		m.set_shader_parameter("surf", surf)
 		m.set_shader_parameter("slope", slope)
 		m.set_shader_parameter("sky", sky)
 		m.set_shader_parameter("panes", panes)
+		m.set_shader_parameter("tones", tones)
+		m.set_shader_parameter("band", band)
 		m.set_shader_parameter("is_ground", part == "ground")
 		_solid(part, body, m, GROUND_LAYER if part == "ground" else 1)
-	_leafs("leaf", body, "real_leaf", [_leaf(true), _leaf(false), _leaf(false), _leaf(true)], 1)
-	_leafs("grass", body, "real_grass", [_tuft(9, 2), _tuft(6, 2), _tuft(4, 1)], GRASS_LAYER)
+	var whole := _leaf(true)
+	var plain := _leaf(false)
+	_leafs("leaf", body, "real_leaf", [[whole, plain, plain], [plain, plain, plain], [plain, plain, plain], [whole, plain, plain]], 1)
+	var near_ := _tuft(6, 2)
+	var mid_ := _tuft(4, 1)
+	var far_ := _tuft(3, 1)
+	_leafs("grass", body, "real_grass", [[near_, mid_, far_], [near_, mid_, far_], [far_, far_, far_]], GRASS_LAYER)
 	_glows()
 	_sky = MeshInstance3D.new()
 	var ball := SphereMesh.new()
@@ -158,19 +169,39 @@ func _slice(body: PackedByteArray, key: String) -> PackedByteArray:
 
 
 func _solid(part: String, body: PackedByteArray, m: ShaderMaterial, layer: int) -> void:
+	var v := _slice(body, part + ".v").to_vector3_array()
+	var n := _slice(body, part + ".n").to_vector3_array()
+	var u := _slice(body, part + ".u").to_vector2_array()
+	var o := _slice(body, part + ".o").to_vector2_array()
+	var c0 := _slice(body, part + ".a").to_float32_array()
+	var c1 := _slice(body, part + ".s").to_float32_array()
+	var c2 := _slice(body, part + ".l").to_float32_array()
+	var f: Array[PackedInt32Array] = []
+	for i in 3:
+		f.append(_slice(body, "%s.f%d" % [part, i]).to_int32_array())
+	for b: Array in head["cells"][part]:       # by blocks of the street: what is behind the camera is not drawn
+		var v0 := int(b[0])
+		var v1 := v0 + int(b[1])
+		_block(v.slice(v0, v1), n.slice(v0, v1), u.slice(v0, v1), o.slice(v0, v1), c0.slice(v0 * 4, v1 * 4), c1.slice(v0 * 4, v1 * 4), c2.slice(v0 * 4, v1 * 4), f[0].slice(int(b[2]), int(b[2]) + int(b[3])), {0.014: f[1].slice(int(b[4]), int(b[4]) + int(b[5])), 0.06: f[2].slice(int(b[6]), int(b[6]) + int(b[7]))}, m, layer)
+
+
+func _block(v: PackedVector3Array, n: PackedVector3Array, u: PackedVector2Array, o: PackedVector2Array, c0: PackedFloat32Array, c1: PackedFloat32Array, c2: PackedFloat32Array, f: PackedInt32Array, far_: Dictionary, m: ShaderMaterial, layer: int) -> void:
+	for k in far_.keys():      # a lighter version only counts when it is lighter
+		if far_[k].size() < 3 or far_[k].size() >= f.size():
+			far_.erase(k)
 	var a := []
 	a.resize(Mesh.ARRAY_MAX)
-	a[Mesh.ARRAY_VERTEX] = _slice(body, part + ".v").to_vector3_array()
-	a[Mesh.ARRAY_NORMAL] = _slice(body, part + ".n").to_vector3_array()
-	a[Mesh.ARRAY_TEX_UV] = _slice(body, part + ".u").to_vector2_array()
-	a[Mesh.ARRAY_TEX_UV2] = _slice(body, part + ".o").to_vector2_array()
-	a[Mesh.ARRAY_CUSTOM0] = _slice(body, part + ".a").to_float32_array()
-	a[Mesh.ARRAY_CUSTOM1] = _slice(body, part + ".s").to_float32_array()
-	a[Mesh.ARRAY_CUSTOM2] = _slice(body, part + ".l").to_float32_array()
-	a[Mesh.ARRAY_INDEX] = _slice(body, part + ".f").to_int32_array()
+	a[Mesh.ARRAY_VERTEX] = v
+	a[Mesh.ARRAY_NORMAL] = n
+	a[Mesh.ARRAY_TEX_UV] = u
+	a[Mesh.ARRAY_TEX_UV2] = o
+	a[Mesh.ARRAY_CUSTOM0] = c0
+	a[Mesh.ARRAY_CUSTOM1] = c1
+	a[Mesh.ARRAY_CUSTOM2] = c2
+	a[Mesh.ARRAY_INDEX] = f
 	var mesh := ArrayMesh.new()
 	var bytes := Mesh.ARRAY_CUSTOM_RGBA_FLOAT       # (the Deck's renderer hands on only half of the smaller kinds)
-	mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, a, [], {}, (bytes << Mesh.ARRAY_FORMAT_CUSTOM0_SHIFT) | (bytes << Mesh.ARRAY_FORMAT_CUSTOM1_SHIFT) | (bytes << Mesh.ARRAY_FORMAT_CUSTOM2_SHIFT))
+	mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, a, [], far_, (bytes << Mesh.ARRAY_FORMAT_CUSTOM0_SHIFT) | (bytes << Mesh.ARRAY_FORMAT_CUSTOM1_SHIFT) | (bytes << Mesh.ARRAY_FORMAT_CUSTOM2_SHIFT))
 	var mi := MeshInstance3D.new()
 	mi.mesh = mesh
 	mi.material_override = m
@@ -230,7 +261,7 @@ static func _tuft(blades: int, joints: int) -> ArrayMesh:
 		ix.append_array([at + joints * 2 - 2, at + joints * 2 - 1, at + joints * 2])
 	var uv2 := PackedVector2Array()
 	uv2.resize(v.size())
-	for b in (3 if joints > 1 else 0):         # dew: a drop on three of the blades
+	for b in (2 if joints > 1 else 1):         # dew: a drop on three of the blades
 		var at := v.size()
 		var foot := v[(joints * 2 + 1) * (b * 2) + joints * 2]
 		for o: Vector2 in [Vector2(-1, 0), Vector2(0, 1), Vector2(1, 0), Vector2(0, -1)]:
@@ -255,7 +286,7 @@ func _leafs(what: String, body: PackedByteArray, look: String, shapes: Array, la
 		m.set_shader_parameter("span", Vector3(h["span"][0], h["span"][1], h["span"][2]))
 		var mm := MultiMesh.new()
 		mm.transform_format = MultiMesh.TRANSFORM_3D
-		mm.mesh = shapes[int(b[4])]
+		mm.mesh = shapes[int(b[4])][0]
 		mm.instance_count = int(b[1])
 		var mi := MultiMeshInstance3D.new()
 		mi.multimesh = mm
@@ -266,7 +297,7 @@ func _leafs(what: String, body: PackedByteArray, look: String, shapes: Array, la
 		mi.custom_aabb = AABB(lo, Vector3(b[3][0], b[3][1], b[3][2]) + Vector3(0.4, 0.4, 0.4) - lo)
 		add_child(mi)
 		m.set_shader_parameter("many", float(b[1]))
-		_crowds.append([mm, m, mi.custom_aabb, mm.mesh.surface_get_array_index_len(0) / 3, [0.14, 0.5, 0.85, 0.14][int(b[4])] if what == "leaf" else 0.14])
+		_crowds.append([mm, m, mi.custom_aabb, mm.mesh.surface_get_array_index_len(0) / 3, [0.14, 0.5, 0.85, 0.14][int(b[4])] if what == "leaf" else 0.14, shapes[int(b[4])]])
 		_splats += int(b[1])
 		_drawn += int(b[1]) * (mm.mesh.surface_get_array_index_len(0) / 3)
 
@@ -292,6 +323,24 @@ func _glows() -> void:
 	mi.custom_aabb = AABB(Vector3(-400, -50, -400), Vector3(800, 200, 800))
 	mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	add_child(mi)
+	var hot := MultiMeshInstance3D.new()
+	var lit: Array = all + (head.get("panes", []) as Array)
+	var mh := MultiMesh.new()
+	mh.transform_format = MultiMesh.TRANSFORM_3D
+	mh.use_custom_data = true
+	mh.mesh = q
+	mh.instance_count = lit.size()
+	for i in lit.size():
+		var l: Array = lit[i]
+		mh.set_instance_transform(i, Transform3D(Basis.IDENTITY.scaled(Vector3.ONE * float(l[3])), Vector3(l[0], l[1], l[2])))
+		mh.set_instance_custom_data(i, Color(float(l[4]), 0, 0, 1.0))
+	hot.multimesh = mh
+	hot.material_override = _mat("real_glow")
+	(hot.material_override as ShaderMaterial).set_shader_parameter("hot", 1.0)
+	hot.layers = MIRROR_LAYER
+	hot.custom_aabb = mi.custom_aabb
+	hot.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	add_child(hot)
 
 
 ## lawn sprinklers: {the head's name in the set: when it comes on, by the clock}. The water starts at that head's own nozzle, as the set has it: no head, no water.
@@ -346,7 +395,7 @@ func count() -> Dictionary:
 	for c: Array in _crowds:
 		var mm := c[0] as MultiMesh
 		if mm.visible_instance_count >= 0:
-			now -= (mm.instance_count - mm.visible_instance_count) * int(c[3])
+			now += mm.visible_instance_count * (mm.mesh.surface_get_array_index_len(0) / 3) - mm.instance_count * int(c[3])
 			dots -= mm.instance_count - mm.visible_instance_count
 	return {"triangles": _drawn, "splats": _splats, "triangles_from_here": now, "splats_from_here": dots}
 
@@ -358,6 +407,9 @@ func _thin(eye: Vector3) -> void:
 		var d := eye.distance_to(eye.clamp(box.position, box.end))
 		var share := clampf(pow(full_until / maxf(d, full_until), 1.1), float(c[4]), 1.0) * fullness
 		var mm := c[0] as MultiMesh
+		var shape: Mesh = c[5][0 if d < fine_until else (1 if d < fine_until * 2.2 else 2)]      # fewer corners to a tuft or a leaf farther off
+		if mm.mesh != shape:
+			mm.mesh = shape
 		(c[1] as ShaderMaterial).set_shader_parameter("share", share)
 		mm.visible_instance_count = mini(int(ceilf(share * 1.12 * mm.instance_count)), mm.instance_count)
 
@@ -384,9 +436,10 @@ func look(cam: Camera3D) -> void:
 		_mirror = SubViewport.new()
 		_mirror.render_target_update_mode = SubViewport.UPDATE_ALWAYS
 		_mirror.msaa_3d = Viewport.MSAA_2X
+		_mirror.mesh_lod_threshold = 3.0
 		_mirror.world_3d = cam.get_world_3d()
 		_mirror_cam = Camera3D.new()
-		_mirror_cam.cull_mask = 1
+		_mirror_cam.cull_mask = 1 | MIRROR_LAYER
 		_mirror.add_child(_mirror_cam)
 		add_child(_mirror)
 		_part = _pass(_mirror.get_texture(), false)
@@ -405,6 +458,7 @@ func look(cam: Camera3D) -> void:
 	_mirror_cam.fov = cam.fov
 	_mirror_cam.near = cam.near
 	_mirror_cam.far = cam.far
+	cam.cull_mask &= ~MIRROR_LAYER
 	var p := cam.global_position
 	var r := cam.global_rotation
 	_thin(p)

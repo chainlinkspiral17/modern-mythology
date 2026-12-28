@@ -11,6 +11,7 @@
 ##   bash godot/tools/play.sh ultrawide      # 3440x1440 (fullscreen on a 3440x1440 screen)
 ##   bash godot/tools/play.sh 1080p          # 720p | 900p | 1080p | 1440p: a window
 ##   bash godot/tools/play.sh saved          # whatever Settings last saved
+##   bash godot/tools/play.sh speed          # not the game: how fast the prologue's street runs here (2026-12-28), about two minutes, then the numbers
 ##
 ## Finds Godot: GODOT_BIN, the Godot editor that is running now, godot4 /
 ## godot on PATH, the Steam install, a Godot_v4* download in the usual
@@ -63,7 +64,8 @@ case "$MODE" in
 	fullscreen|wide)                    GAME_ARGS=(--screen fullscreen) ;;
 	ultrawide|720p|900p|1080p|1440p)    GAME_ARGS=(--screen "$MODE") ;;
 	saved)                              ;;
-	*) echo "usage: play.sh [fullscreen | ultrawide | 1440p | 1080p | 900p | 720p | saved]" >&2; exit 1 ;;
+	speed)                              ;;
+	*) echo "usage: play.sh [fullscreen | ultrawide | 1440p | 1080p | 900p | 720p | saved | speed]" >&2; exit 1 ;;
 esac
 
 echo "· Godot: ${GODOT[*]}"
@@ -100,6 +102,8 @@ fi
 if command -v python3 >/dev/null 2>&1; then
 	python3 "$ROOT/godot/tools/splat/chapter_files.py" || echo "  !! some of a chapter's files did not come (the lines above say why) — send Claude those lines"
 fi
+# (2026-12-28) the speed test needs the street's own files and nothing else
+if [ "$MODE" = speed ]; then exec "${GODOT[@]}" --path "$ROOT/godot" --fullscreen res://tools/StreetSpeed.tscn; fi
 # (2026-12-22) every model wears its OWN pictures: Godot extracts a model's
 # maps once and never replaces them, so a re-cut, re-made or pulled model kept
 # the first maps it was given (white or scrambled on a new model). This

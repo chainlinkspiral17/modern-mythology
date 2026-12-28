@@ -185,6 +185,8 @@ godot/assets/3d/characters/heroes/*_live_*.jpg
 # paintings (godot/tools/splat/build_packs.py, run by play.sh). Files git
 # already tracked stay tracked.
 godot/assets/3d/splats/*.bin
+godot/assets/3d/splats/real_*.png
+godot/assets/3d/splats/*.sky.png
 godot/assets/3d/splats/*.out.png
 godot/assets/3d/splats/*.built.json
 godot/assets/3d/splats/*.webp
