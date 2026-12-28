@@ -36,6 +36,7 @@ const StageLife := preload("res://scripts/vn/StageLife.gd")
 const StageImp := preload("res://scripts/vn/StageImp.gd")
 const StageRosary := preload("res://scripts/vn/StageRosary.gd")
 const StagePage := preload("res://scripts/vn/StagePage.gd")
+const StagePrint := preload("res://scripts/vn/StagePrint.gd")
 const StagePasser := preload("res://scripts/vn/StagePasser.gd")
 const PaintedSet := preload("res://scripts/vn/PaintedSet.gd")
 const PaintedRoom := preload("res://scripts/vn/PaintedRoom.gd")
@@ -1039,7 +1040,10 @@ func _do(c: Dictionary, late: bool) -> void:
 	if c.has("prop"):
 		_prop(String(c["prop"]), c)
 	var dish := String(c.get("in", _wing))          # a cue at the very start of a shot comes before its wing does: "in" says which
-	if c.has("develop") and _wings.has(dish) and _wings[dish]["place"] is ReliefSet:      # [from, to, seconds]: a print comes up in its tray
+	if c.has("develop") and c.has("prop") and _props.has(String(c["prop"])):      # the same on a real sheet in the set's tray
+		_come = [_props[String(c["prop"])], float(c["develop"][0]), float(c["develop"][1]), maxf(float(c["develop"][2]), 0.01), 1.0 if late else 0.0]
+		_come[0].set("come", _come[2] if late else _come[1])
+	elif c.has("develop") and _wings.has(dish) and _wings[dish]["place"] is ReliefSet:      # [from, to, seconds]: a print comes up in its tray
 		_come = [_wings[dish]["place"], float(c["develop"][0]), float(c["develop"][1]), maxf(float(c["develop"][2]), 0.01), 0.0]
 		_wings[dish]["place"].set("come", float(c["develop"][1]) if late else float(c["develop"][0]))
 	if c.has("beam") and not late and _wing != "" and _wings[_wing]["life"] != null:      # headlights go by outside, in so many seconds
@@ -1098,7 +1102,9 @@ func _prop(id: String, c: Dictionary) -> void:
 		_props[id] = by
 		by.call("open", c)
 		return
-	var p: Node3D = StagePage.new() if id == "page" else (StageProps.slab(c) if id.begins_with("slab") else StageProps.make(id.get_slice("#", 0)))
+	var p: Node3D = StagePage.new() if id == "page" else StagePrint.new() if id == "print_coming" else (StageProps.slab(c) if id.begins_with("slab") else StageProps.make(id.get_slice("#", 0)))
+	if id == "print_coming" and c.has("bath"):  # [wide, deep, x, y, z]: the liquid it lies in (StagePrint.gd)
+		p.call("bath", Vector2(c["bath"][0], c["bath"][1]), Vector3(c["bath"][2], c["bath"][3], c["bath"][4]))
 	if id == "page":                           # somebody's notebook, the writing on it coming as they write
 		p.call("open", c)
 	if c.has("grip"):                          # goes where that hand goes, but keeps facing the way it is told, in the figure's own space

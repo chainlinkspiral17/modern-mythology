@@ -468,6 +468,8 @@ planes look at all." / "I asked not to." / "Keep the vibe and direction but stop
   had lost its handles.
 - **What no painting shows still needs to be something.** The back of a pillow, the inside of a window frame, a bed's rail under the
   blanket: they wear the room's own cloth or wood, taken from where it is painted well (`"onto"`). Left alone they go black.
+- **A close-up on a thing is the thing.** The photograph coming up in its tray was still one painting in layers, its sides mirrored for
+  ultrawide. Now it is a sheet in the set's own tray that develops by itself (`StagePrint.gd`), and the camera comes down to it.
 - **A window is a real frame with the street behind it.** Leave the glass out of the bake (six paintings show six streets on it),
   and let `StageOutlook` put one street outside, wide enough for the whole screen.
 - **Look at ultrawide, full size, off the painters' spots.** "The prologue doesn't work on the steam machine in ultrawide. All

@@ -611,7 +611,7 @@ static func make(id: String) -> Node3D:
 		"paper":                          # a sheet of photographic paper, nothing on it yet
 			_sheet(n, Vector2(0.254, 0.203), null, Color(0.47, 0.19, 0.155))
 		"first_print":                    # what came up on it: Andy's picture of the print in the tray, taken out of the picture and laid flat
-			_sheet(n, Vector2(0.254, 0.203), "res://assets/cg/panel_vol6_first_print.jpg", Color(1.35, 1.30, 1.25), [Vector2(268, 83), Vector2(800, 212), Vector2(718, 625), Vector2(97, 437)], Vector2(922, 691.5))
+			_sheet(n, Vector2(0.254, 0.203), "res://assets/art/hero/darkroom_print.png", Color(1.35, 1.30, 1.25))
 		"clothespin":
 			for side: float in [-1.0, 1.0]:
 				_box(n, Vector3(0.0085, 0.058, 0.0052), Vector3(0, 0, 0.0036 * side), Color(0.62, 0.42, 0.24), Vector3(0.05 * side, 0, 0))

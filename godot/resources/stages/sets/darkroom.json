@@ -176,26 +176,5 @@
    }
   ]
  },
- "wings": {
-  "panel": {
-   "relief": [
-    "v6_darkroom",
-    "panel"
-   ],
-   "at": [
-    0,
-    0,
-    0
-   ],
-   "life": {},
-   "light": {
-    "ambient": [
-     0.62,
-     0.08,
-     0.04
-    ],
-    "ambient_energy": 0.15
-   }
-  }
- }
+ "wings": {}
 }
