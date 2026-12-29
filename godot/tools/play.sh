@@ -11,7 +11,7 @@
 ##   bash godot/tools/play.sh ultrawide      # 3440x1440 (fullscreen on a 3440x1440 screen)
 ##   bash godot/tools/play.sh 1080p          # 720p | 900p | 1080p | 1440p: a window
 ##   bash godot/tools/play.sh saved          # whatever Settings last saved
-##   bash godot/tools/play.sh speed          # not the game: how fast the prologue's street runs here (2026-12-28), about two minutes, then the numbers
+##   bash godot/tools/play.sh speed          # not the game: how fast the prologue's street runs here (2026-12-28), about two minutes, then the numbers for each choice of Settings, 3D DETAIL
 ##
 ## Finds Godot: GODOT_BIN, the Godot editor that is running now, godot4 /
 ## godot on PATH, the Steam install, a Godot_v4* download in the usual

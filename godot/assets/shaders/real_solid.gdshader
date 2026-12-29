@@ -15,6 +15,7 @@ uniform float wet = 1.0;
 uniform bool is_ground = false;
 uniform float road = -0.02;
 uniform vec4 tower = vec4(46.0, 38.0, 15.86, 19.36);   // where its water tower stands (x, z) and between what heights the tank's side is painted
+uniform vec4 etched = vec4(0.0);                        // from x, z to x, z: where a cracked sprinkler has worn a pale stripe into the walk, two summers long
 varying vec3 at;
 varying vec3 facing;
 varying vec3 own;
@@ -182,6 +183,13 @@ void fragment() {
 		base *= mix(0.42, 1.0, smoothstep(0.0, 0.10, abs(abs(way.y) - 5.02) + 0.06 * soft2(at.xz * 7.0) - 0.02 + step(5.05, abs(way.y))));   // soil against the lawn
 		base *= mix(1.0, 0.10, seam);
 		h -= seam * 0.6;
+		if (etched != vec4(0.0)) {
+			vec2 way_ = etched.zw - etched.xy;
+			float along_ = dot(at.xz - etched.xy, way_) / dot(way_, way_);
+			float off_ = distance(at.xz, etched.xy + way_ * clamp(along_, 0.0, 1.0));
+			float worn = (1.0 - smoothstep(0.012, 0.050, off_ + 0.022 * (soft2(at.xz * 19.0) - 0.5))) * smoothstep(-0.05, 0.10, along_) * (1.0 - smoothstep(0.55, 1.05, along_));
+			base = mix(base, vec3(0.62, 0.62, 0.63), 0.62 * worn * (0.7 + 0.5 * soft2(at.xz * 31.0)));
+		}
 	}
 	if (k == 18) {                                     // the tank: his lettering and creek round its side, twice; plates, seams and rust elsewhere
 		vec2 o = at.xz - tower.xy;

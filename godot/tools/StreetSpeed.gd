@@ -2,12 +2,12 @@ extends Node
 ## StreetSpeed: how fast the dressed street of the prologue runs on this machine (draft 1, 2026-12-28).
 ##   godot --path godot res://tools/StreetSpeed.tscn --fullscreen           (Esc stops it)
 ##   add  -- --from DIR/  to take street.real.bin and its pictures from another folder than assets/3d/splats/
-## Flies the shot's own way three times: as filmed, a little lighter, light. Then shows pictures a second for each, and the slowest hundredth.
+## Flies the shot's own way three times, once for each choice of the game's 3D DETAIL setting: NATIVE, BALANCED, FAST. Then shows pictures a second for each, and the slowest hundredth.
 ## The numbers also go to user://street-speed.txt. Nothing else is written, nothing is sent anywhere.
 ## Draft 2 targets: any place, any way; the rooms too.
 
 const P := preload("res://scripts/vn/RealPlace.gd")
-const WAYS := [["As filmed", 1.0, 0.5, 13.0, 5.5], ["Lighter", 0.75, 0.4, 9.0, 4.5], ["Light", 0.5, 0.33, 6.0, 3.0]]     # name, fullness, mirror, full until, fine until
+const WAYS := [["NATIVE", 0, 1.0], ["BALANCED", 1, 0.75], ["FAST", 2, 0.6]]     # as the game does it under SETTINGS, 3D DETAIL: its name, RealPlace.lighter, how fine it is drawn
 var place: Node3D
 var cam: Camera3D
 var words: Label
@@ -72,13 +72,12 @@ func _next() -> void:
 	times.clear()
 	if round_ < WAYS.size():
 		var w: Array = WAYS[round_]
-		place.fullness = w[1]
-		place.mirror_share = w[2]
-		place.full_until = w[3]
-		place.fine_until = w[4]
+		place.lighter(int(w[1]))
+		get_viewport().scaling_3d_scale = float(w[2])
+		get_viewport().msaa_3d = Viewport.MSAA_4X if round_ == 0 else Viewport.MSAA_2X
 		return
 	var size := Vector2(get_viewport().get_texture().get_size())
-	var all := "The street on this machine, %d by %d\n%s\n\n%s\n\nEsc closes this." % [size.x, size.y, RenderingServer.get_video_adapter_name(), "\n".join(told)]
+	var all := "The street on this machine, %d by %d\n%s\n\n%s\n\nThe three names are the game's own: Settings, 3D DETAIL.\nEsc closes this." % [size.x, size.y, RenderingServer.get_video_adapter_name(), "\n".join(told)]
 	words.text = all
 	print(all)
 	var f := FileAccess.open("user://street-speed.txt", FileAccess.WRITE)

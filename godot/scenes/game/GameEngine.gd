@@ -3852,6 +3852,8 @@ func _can_enter_stillness() -> bool:
 
 ## who holds the camera of a look: the stage while it is up, else the 3D view's director
 func _looker() -> Object:
+	if _opening != null and is_instance_valid(_opening) and bool(_opening.call("stillness_available")):      # (2026-12-29) a street that is really there: the look is a walk in it
+		return _opening
 	return _stage_view if _stage_on() else _director
 
 
@@ -3905,6 +3907,10 @@ func _show_still_piece(piece: Dictionary) -> void:
 	var pad: bool = not Input.get_connected_joypads().is_empty()
 	_still_hint.text = ("◂  %d / %d  ▸     %s  return" % [int(_looker().call("stillness_index")) + 1, count, "Y" if pad else "J"]) \
 		if count > 1 else ("%s  return" % ("Y" if pad else "J"))
+	_still_hint.modulate = Color.WHITE
+	if _looker().has_method("stillness_hint"):
+		_still_hint.modulate = Color(1.15, 1.2, 1.35, 1.8)      # there is a way to walk to be read here
+		_still_hint.text = String(_looker().call("stillness_hint"))
 	_still_tex = HeroArtScript._texture(String(piece.get("slug", ""))) if String(piece.get("slug", "")) != "" else null
 	if _still_tex != null:
 		_still_hint.text += "     %s  whole picture" % ("X" if pad else "E")

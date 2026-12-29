@@ -55,6 +55,7 @@ func _ready() -> void:
 			o.call("_step", 0.0)
 			for f in 3:
 				await get_tree().process_frame
+				o.call("_step", 0.0)           # (two views of one real place take turns)
 			await RenderingServer.frame_post_draw
 			get_viewport().get_texture().get_image().save_jpg("%s/t%05.1f.jpg" % [args["stills"], float(t)], 0.93)
 		get_tree().quit(0)

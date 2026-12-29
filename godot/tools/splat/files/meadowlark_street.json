@@ -24,13 +24,13 @@
    "md5": "1bd7a73b07cf27d4d6569484f4ab0f75"
   },
   "assets/3d/splats/street.real.bin": {
-   "size": 41382995,
-   "md5": "36dcdf46459a525984c64efcdba85342",
-   "parts": 6
+   "size": 60970716,
+   "md5": "00c103d37b33301bc8df0eed4abd680d",
+   "parts": 9
   },
   "assets/3d/splats/street.sky.png": {
-   "size": 5031086,
-   "md5": "afa6f2ec21c2ff62c26ea388d69c87c8"
+   "size": 4966446,
+   "md5": "0127eb4acdd8e4c8d020a8c38143ec02"
   }
  }
 }

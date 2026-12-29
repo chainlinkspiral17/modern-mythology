@@ -39,6 +39,7 @@ const StagePage := preload("res://scripts/vn/StagePage.gd")
 const StagePrint := preload("res://scripts/vn/StagePrint.gd")
 const StagePasser := preload("res://scripts/vn/StagePasser.gd")
 const PaintedSet := preload("res://scripts/vn/PaintedSet.gd")
+const RealPlace := preload("res://scripts/vn/RealPlace.gd")
 const PaintedRoom := preload("res://scripts/vn/PaintedRoom.gd")
 const ReliefSet := preload("res://scripts/vn/ReliefSet.gd")
 const PlaceLife := preload("res://scripts/vn/PlaceLife.gd")
@@ -251,6 +252,9 @@ func _open_wing(id: String, d: Dictionary) -> void:
 				p.set_meta("stir", stir)
 			else:
 				stir.free()
+	elif d.has("real") and RealPlace.there(String(d["real"])):      # a place outside that is really there (RealPlace.gd), read while the lines before it play and let go after
+		p = RealPlace.new()
+		add_child(p)
 	elif d.has("laid") and FileAccess.file_exists("res://assets/3d/splats/%s.%s.laid.bin" % d["laid"]):      # a place built from Andy's painted angles (PaintedSet.gd): [its name, the shot it was laid for]
 		p = PaintedSet.new()
 		add_child(p)
@@ -284,6 +288,8 @@ func _open_wing(id: String, d: Dictionary) -> void:
 		add_child(o)
 		lamps.append(o)
 	_wings[id] = {"place": p, "at": _v(d["at"]), "lamps": lamps, "ambient": _color(light.get("ambient", [0.1, 0.12, 0.18])), "energy": float(light.get("ambient_energy", 0.5)), "sky": _color(light.get("sky", [0, 0, 0])), "life": null, "spec": d.get("life", {}), "ground": d.get("ground", []), "keep": bool(d.get("keep", false))}
+	if p is RealPlace:
+		_wings[id]["real"] = d
 	if p is PaintedSet and bool(d.get("wait", false)):      # a big place seen for a few seconds: read while the lines before it play, and one of these at a time
 		_wings[id]["wait"] = [String(d["laid"][0]), String(d["laid"][1])]
 		if d.has("moves"):
@@ -293,6 +299,20 @@ func _open_wing(id: String, d: Dictionary) -> void:
 ## a place that waited is needed now
 func _fetch(id: String) -> void:
 	var w: Dictionary = _wings[id]
+	if w.has("real") and (w["place"] as RealPlace).head.is_empty():
+		var got := {}
+		if _rooms_coming.has(id):
+			WorkerThreadPool.wait_for_task_completion(_rooms_coming[id]["job"])
+			got = _rooms_coming[id]["box"]["h"]
+			_rooms_coming.erase(id)
+		var there_ := w["place"] as RealPlace
+		there_.load_place(String(w["real"]["real"]), RealPlace.WHERE, got)
+		for k: String in w["real"].get("look", {}):
+			var v: Variant = w["real"]["look"][k]
+			there_.set_all(k, Vector4(v[0], v[1], v[2], v[3]) if v is Array else float(v))
+		there_.sprinklers(w["real"].get("sprinklers", {}), w["real"].get("cracked", {}))
+		var settings := get_node_or_null("/root/Settings")
+		there_.lighter({"balanced": 1, "fast": 2}.get(String(settings.get("detail_3d")), 0) if settings != null else 0)
 	if not w.has("wait") or bool(w.get("in", false)):
 		return
 	for o: String in _wings:
@@ -390,6 +410,12 @@ func _room_of(id: String) -> PaintedRoom:
 func ahead(shots: Array) -> void:
 	for s: Dictionary in shots:
 		var id := String(s.get("wing", ""))
+		if _wings.has(id) and _wings[id].has("real"):
+			if (_wings[id]["place"] as RealPlace).head.is_empty() and not _rooms_coming.has(id):
+				var chest := {"h": {}}
+				var name_ := String(_wings[id]["real"]["real"])
+				_rooms_coming[id] = {"box": chest, "job": WorkerThreadPool.add_task(func() -> void: chest["h"] = RealPlace.unpack(name_))}
+			continue
 		if _wings.has(id) and _wings[id].has("wait") and not bool(_wings[id].get("in", false)) and not _rooms_coming.has(id) and _rooms_coming.size() < 2:
 			var crate := {"h": {}}
 			var laid: Array = _wings[id]["wait"]
@@ -444,6 +470,12 @@ func _to_wing(id: String) -> void:
 		_fetch(id)
 	if id == _wing or (id != "" and not _wings.has(id)):
 		return
+	if _wing != "" and _wings.has(_wing) and _wings[_wing].has("real"):      # that street is big: it goes with its last shot
+		var gone: Node3D = _wings[_wing]["place"]
+		_wings[_wing]["place"] = RealPlace.new()
+		add_child(_wings[_wing]["place"])
+		gone.queue_free()
+		camera.cull_mask |= RealPlace.MIRROR_LAYER
 	_wing = id
 	var keep := id != "" and bool(_wings[id].get("keep", false))      # the same room from one painting: what moves in it goes on in front ("keep": the fan)
 	_place.visible = id == "" or keep
@@ -1404,6 +1436,9 @@ func _process(real: float) -> void:
 	_hang(delta)
 	_breathe(delta)
 	_deal_lamps()
+	if _wing != "" and _wings[_wing]["place"] is RealPlace:
+		(_wings[_wing]["place"] as RealPlace).clock = _clock
+		(_wings[_wing]["place"] as RealPlace).look(camera)
 	if city != null:
 		city.set("talking", _said < float(_track.get("len", 0.0)) and _speaker not in ["", "narrator"])
 	if not _thing.is_empty():

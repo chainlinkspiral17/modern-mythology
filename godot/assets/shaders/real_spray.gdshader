@@ -87,6 +87,7 @@ void vertex() {
 	}
 	p += v * age - vec3(0.0, 0.5 * g * age * age, 0.0);
 	v.y -= g * age;
+	on *= step(-0.5, kind);               // -1: a drop that isn't needed
 	on *= step(l.y, p.y) * (kind > 1.5 && kind < 2.5 ? 1.0 - age / lives : 1.0);
 	vec3 eye = INV_VIEW_MATRIX[3].xyz;
 	float d = distance(p, eye);

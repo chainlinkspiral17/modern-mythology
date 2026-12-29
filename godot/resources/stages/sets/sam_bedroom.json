@@ -611,20 +611,40 @@
  },
  "wings": {
   "street": {
-   "laid": [
-    "v6_meadowlark_circle",
-    "head"
-   ],
-   "wait": true,
+   "real": "street",
    "at": [
     0,
     0,
     0
    ],
-   "moves": [
-    "vol6_life_meadowlark",
-    "head"
-   ],
+   "look": {
+    "dawn": 3.6,
+    "lamps": 12.0,
+    "exposure": 1.12,
+    "wet": 1.0,
+    "etched": [
+     24.93,
+     -4.35,
+     24.38,
+     -3.69
+    ]
+   },
+   "sprinklers": {
+    "Miller_Cracked_Head": -6.0,
+    "Sprinkler_Head_3_4": -6.0,
+    "Sprinkler_Head_3_1": -6.0,
+    "Sprinkler_Head_3_0": -6.0,
+    "Sprinkler_Head_2_4": -6.0,
+    "Sprinkler_Head_2_1": -6.0
+   },
+   "cracked": {
+    "Miller_Cracked_Head": [
+     24.83,
+     0.02,
+     -4.23,
+     40
+    ]
+   },
    "light": {
     "ambient": [
      0.6,

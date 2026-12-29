@@ -3,7 +3,18 @@ import json,gzip,struct,numpy as np,math,sys
 from build import off,PATH,G,N as BN
 from scipy.spatial import cKDTree
 OUT=sys.argv[1] if len(sys.argv)>1 else 'street.real.bin'; R=np.random.default_rng(3)
-S=dict(np.load('solid.npz')); L=dict(np.load('leaf.npz')); WD=np.load('wood.npz')['T']; sk=np.load('light_sky.npz'); lp=np.load('light_lamp.npz')
+S=dict(np.load('solid.npz')); L=dict(np.load('leaf.npz')); WD=np.load('wood.npz')['T']; sk=dict(np.load('light_sky.npz')); lp=dict(np.load('light_lamp.npz')); cover=np.load('covered.npy')
+# the woods beyond the east end stand beyond the west end too, turned about: whoever walks the street and looks back sees trees there, not where the land stops. The east lights their near side.
+WEST=-8.; LIT=1.5
+def west():
+    global cover
+    P,F,K=S['P'],S['F'],S['K']; c=P[F].mean(1); f_=F[(K[F[:,0]]==8)&(c[:,0]>108)&(c[:,0]<131)&(np.abs(c[:,2])<86)]; u,ix=np.unique(f_,return_inverse=True); n0=len(P)
+    new={k:S[k][u].copy() for k in ('P','N','UV','K','C','I')}; new['P'][:,0]=WEST-new['P'][:,0]; new['N'][:,0]*=-1
+    for k in new: S[k]=np.concatenate([S[k],new[k]])
+    g=ix.reshape(-1,3)[:,::-1]+n0; own_=np.where((K[F[:,0]]==8)&(c[:,0]>108)&(c[:,0]<131)&(np.abs(c[:,2])<86))[0]; S['F']=np.concatenate([S['F'],g.astype(S['F'].dtype)]); S['FN']=np.concatenate([S['FN'],S['FN'][own_]])
+    for d in (sk,lp): d['solid']=np.concatenate([d['solid'],d['solid'][u]*LIT])
+    cover=np.concatenate([cover,cover[u]]); print('woods in the west:',len(g),'triangles')
+west()
 import plan as PL_
 def push_out(P,gap,m=None):                             # what grows or stands at a house's side ends at its wall: nothing pokes through into the rooms one looks into
     P=P.copy(); n_=0
@@ -16,7 +27,6 @@ S['P']=push_out(S['P'],.004,S['K']==5); L['P']=push_out(L['P'],.10)
 P,Nn,K,F=S['P'],S['N'],S['K'],S['F']; F=F[K[F[:,0]]!=6]      # the set's own plain trunks stood inside the new ones and came through
 K[(K==1)&(Nn[:,1]<-.4)]=2; K[(K==2)&(Nn[:,1]>.97)&(np.abs(S['C']-np.array([.0953,.1779,.0545])).max(1)<.012)]=12      # the lawns of the side blocks
 K[(K==5)&np.isin(S['I'],[i for i,q in enumerate(BN) if q.startswith('Yard_Prop_')])]=8      # benches and wicker have their own wood, not the fence's
-cover=np.load('covered.npy')
 q10=cKDTree(P[(K==10)|(K==11)]); q15=np.where((K==15)&(P[:,1]<4))[0]; rim=q15[q10.query(P[q15])[0]<.12]; K[rim]=11; print(len(rim),'corners of window rims')   # slivers of lit pane round the curtains are cloth, not lamps
 def smooth(v,P,N,K):
     good=np.where(~cover)[0]; bad=np.where(cover)[0]; tg=cKDTree(P[good]); db,ib=tg.query(P[bad],k=14,workers=4); q=good[ib]; w=np.exp(-db/.25)*(np.einsum('ijk,ik->ij',N[q],N[bad])>.7)*(K[q]==K[bad][:,None])+1e-9*np.exp(-db); v=v.copy(); v[bad]=(v[q]*w[...,None]).sum(1)/w.sum(1)[:,None]                                    # the reckoning's grain, evened among neighbours that face alike
@@ -112,6 +122,7 @@ def splats(name,P,N,S_,A,C,l,seed,cell,klass,tag=None):
     head[name]={'n':n,'rows':int(hgt),'low':lo.tolist(),'span':(hi-lo).tolist(),'blocks':[[int(a),int(b-a),P[o[a:b]].min(0).tolist(),P[o[a:b]].max(0).tolist(),int(klass[o[a]])] for a,b in zip(cut,cut[1:])]}; print(name,n,len(cut)-1,'blocks')
 head={}
 tk_=(L['K']!=0)|(L['S']>=.075)|(R.random(len(L['S']))<.64); L['S']=np.where((L['K']==0)&(L['S']<.075),L['S']*1.20,L['S']); L={k_:v_[tk_] for k_,v_ in L.items()}; C=C[tk_]; lt=lt[tk_]            # the near oak: three leaves for five, each a quarter larger
+we_=(L['P'][:,0]>108)&(L['P'][:,0]<131)&(np.abs(L['P'][:,2])<86); M3=np.array([-1,1,1.]); L={k_:np.concatenate([v_,(v_[we_]*M3+np.array([WEST,0,0]) if k_=='P' else v_[we_]*M3 if k_=='N' else v_[we_])]) for k_,v_ in L.items()}; C=np.concatenate([C,C[we_]*LIT]); lt=np.concatenate([lt,lt[we_]])      # the woods in the west
 fine=np.where(L['K']==4,3,np.where(L['K']==3,2,np.where(L['S']<.092,0,1))); splats('leaf',L['P'],L['N'],L['S'],L['A'],C,lt,R.integers(0,256,len(C)).astype(np.uint8),12.,fine,np.where(L['K']==2,8+fine,fine))
 # grass: on every lawn, close where the camera goes, wider and fewer farther off
 fl=F[(K[F]==12).all(1)&(Nn[F][:,:,1].min(1)>.7)]; tri=P[fl]; a=np.linalg.norm(np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0]),axis=1)/2; m=tri.mean(1); THICK=lambda q: np.where(q<4.5,330,np.where(q<9,185,np.where(q<18,90,np.where(q<40,44,20)))); dd=np.minimum.reduce([off(q[:,[0,2]]) for q in (m,tri[:,0],tri[:,1],tri[:,2])]); vis=(tri[:,:,0].max(1)>-121)&(tri[:,:,0].min(1)<75); 

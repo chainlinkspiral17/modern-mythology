@@ -19,7 +19,7 @@ signal line(node: int, voice: String)
 
 const PaintedSet := preload("res://scripts/vn/PaintedSet.gd")
 const ReliefSet := preload("res://scripts/vn/ReliefSet.gd")      # a shot that stands in one painting: "relief": "r18"
-const RealPlace := preload("res://scripts/vn/RealPlace.gd")      # a shot in a place that is really there: "real": true (one move, no dissolve inside the same place)
+const RealPlace := preload("res://scripts/vn/RealPlace.gd")      # a shot in a place that is really there: "real": true; all its shots share one "set", and "sprinklers" in the plan says when each head comes on
 const PlaceLife := preload("res://scripts/vn/PlaceLife.gd")
 const PlacePeople := preload("res://scripts/vn/PlacePeople.gd")
 
@@ -91,7 +91,12 @@ func raise(path: String) -> bool:
 		box.stretch = true
 		box.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		var view := SubViewport.new()
-		view.own_world_3d = true
+		var world: World3D = null
+		if (plan["shots"] as Array).any(func(s: Dictionary) -> bool: return s.has("real")):      # two views can look into one real place, so the worlds are handed out here
+			world = World3D.new()
+			view.world_3d = world
+		else:
+			view.own_world_3d = true
 		view.msaa_3d = smooth
 		view.scaling_3d_scale = fine
 		view.render_target_update_mode = SubViewport.UPDATE_DISABLED
@@ -101,7 +106,7 @@ func raise(path: String) -> bool:
 		cam.far = 900.0
 		view.add_child(cam)
 		add_child(box)
-		_eyes.append({"box": box, "view": view, "cam": cam, "holds": ""})
+		_eyes.append({"box": box, "view": view, "cam": cam, "holds": "", "world": world})
 	_black = ColorRect.new()
 	_black.color = Color.BLACK
 	_black.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
@@ -141,9 +146,18 @@ func _set_of(what: String) -> Node3D:
 		var there_ := RealPlace.new()
 		there_.load_place(c["place"], RealPlace.WHERE, c["box"].get("h", {}))
 		(c["box"] as Dictionary).clear()
-		there_.sprinklers(c["real"].get("sprinklers", {}))
-		for k: String in c["real"].get("look", {}):
-			there_.set_all(k, float(c["real"]["look"][k]))
+		var looks: Dictionary = plan.get("look", {}).duplicate()
+		looks.merge(c["real"].get("look", {}), true)
+		for k: String in looks:
+			there_.set_all(k, Vector4(looks[k][0], looks[k][1], looks[k][2], looks[k][3]) if looks[k] is Array else float(looks[k]))
+		if plan.has("sprinklers"):             # they start by the plan's own clock, and the water runs on by the other
+			var never := {}
+			for h: String in plan["sprinklers"]:
+				never[h] = 1.0e6
+			there_.sprinklers(never, plan.get("cracked", {}))
+		else:
+			there_.sprinklers(c["real"].get("sprinklers", {}))
+		_lighter(there_)
 		_sets[what] = there_
 		return there_
 	var one: Node3D = PaintedSet.new() if c["relief"] == "" else ReliefSet.new()
@@ -271,6 +285,8 @@ func over() -> void:
 ## the last of it: to black, and out of the black whatever stands behind it by then
 func leave() -> void:
 	running = false
+	if _walk:
+		exit_stillness()
 	var t := create_tween()
 	t.tween_property(_black, "color:a", 1.0, 0.3)
 	t.tween_callback(func() -> void:
@@ -325,6 +341,8 @@ func on_node(node: int) -> void:
 func _pace(d: float) -> float:
 	if _read < 0:
 		return d
+	if _walk:                                  # the story waits for the walker
+		return 0.0
 	for l: Dictionary in plan.get("lines", []):       # past its last line it runs out by itself
 		if int(l["node"]) == _read and l.has("out"):
 			return d
@@ -340,11 +358,14 @@ func _pace(d: float) -> float:
 
 func _process(d: float) -> void:
 	if running:
+		if _walk:
+			_stroll(minf(d, 0.1))
 		_step(d)
 
 
 func _step(d: float) -> void:
 	_life = clock + d if _read < 0 else _life + d
+	_turn += 1
 	if _folk != null:
 		_folk.tick(_life)
 	_push_u = minf(1.0, _push_u + d / 3.0)
@@ -376,6 +397,8 @@ func _step(d: float) -> void:
 			_left_at += d * (1.0 - _left_u)
 			then = _left_at
 	var top := _eye_of(k, under)
+	_twice = under >= 0 and plan["shots"][under].has("real") and plan["shots"][under]["set"] == plan["shots"][k]["set"]
+	_whose = top if int(_eyes[top].get("drew", -1)) != k else (1 - top if under >= 0 and int(_eyes[1 - top].get("drew", -1)) != under else _turn % 2)      # one that has nothing to show yet comes first
 	if under >= 0:
 		_show(1 - top, under, 1.0, then)
 	else:
@@ -445,6 +468,12 @@ func _show(i: int, k: int, much: float, then: float) -> void:
 	e["shot"] = k
 	var view: SubViewport = e["view"]
 	var it := _set_of(s["set"])
+	if it is RealPlace:
+		_real(i, k, it, much, then)
+		return
+	if e["world"] != null and view.world_3d != e["world"]:      # it was the second look at a real place: a world of its own again
+		view.world_3d = e["world"]
+	(e["cam"] as Camera3D).far = 900.0
 	if it.get_parent() != view:
 		if _sets.has(e["holds"]) and (_sets[e["holds"]] as Node).get_parent() == view:
 			view.remove_child(_sets[e["holds"]])
@@ -456,25 +485,190 @@ func _show(i: int, k: int, much: float, then: float) -> void:
 	view.render_target_update_mode = SubViewport.UPDATE_ALWAYS
 	(e["box"] as Control).visible = true
 	(e["box"] as Control).modulate.a = much
+	_stand(e["cam"], s, k, then)
+	if s.has("near_soft") or it.air.has("near_soft"):
+		it.mat.set_shader_parameter("near_soft", float(s.get("near_soft", it.air.get("near_soft", 0.0))))
+	if _lives.has(s["set"]):
+		_lives[s["set"]].said = clock
+		_lives[s["set"]].tick(_life, e["cam"])
+
+
+## the camera of a shot at a moment of it
+func _stand(cam: Camera3D, s: Dictionary, k: int, then: float) -> void:
 	var v := _view_of(k, then)
 	if _push_u < 1.0 and then == clock:
 		for j in 6:
 			v[j] = lerpf(float(_push[j]), float(v[j]), smoothstep(0.0, 1.0, _push_u))
-	var cam: Camera3D = e["cam"]
 	cam.position = Vector3(v[0], v[1], v[2]) + Vector3(sin(_life * 0.31), sin(_life * 0.23 + 1.0), sin(_life * 0.27 + 2.0)) * Vector3(0.012, 0.008, 0.012)
 	var w: Dictionary = s.get("wide", {})       # "wide": {"turn": radians, "lens": a share of its lens}: on an ultrawide a shot sees past the edge of its paintings; full from 21:9 on, nothing at 16:9
 	var how := clampf((size.x / maxf(size.y, 1.0) - 16.0 / 9.0) / 0.55, 0.0, 1.0) if not w.is_empty() else 0.0
 	cam.rotation = Vector3(float(v[3]) + sin(_life * 0.29) * 0.0012, float(v[4]) + float(w.get("turn", 0.0)) * how + sin(_life * 0.21 + 2.0) * 0.0014, 0.0)
 	cam.fov = float(v[5]) * lerpf(1.0, float(w.get("lens", 1.0)), how)
 	cam.current = true
-	if it is RealPlace:
-		(it as RealPlace).look(cam)
+
+
+## A shot in a place that is really there. One place, looked at by both views while one shot melts into the next: they share its world, and take turns
+## (one picture each, every other time), so a dissolve costs no more than a shot and the road's one mirror is always the mirror of the view being drawn.
+var _turn := 0
+var _whose := 0
+var _twice := false                        # both views are in the same real place just now
+func _real(i: int, k: int, it: RealPlace, much: float, then: float) -> void:
+	var e: Dictionary = _eyes[i]
+	var view: SubViewport = e["view"]
+	var home := it.get_parent() as SubViewport
+	if home == null or (home != view and not _twice):
+		if _sets.has(e["holds"]) and (_sets[e["holds"]] as Node).get_parent() == view and _sets[e["holds"]] != it:
+			view.remove_child(_sets[e["holds"]])
+			_let_go(e["holds"], k)
+		if home == null:
+			view.world_3d = e["world"]
+			view.add_child(it)
+			home = view
+	if view.world_3d != home.world_3d:
+		view.world_3d = home.world_3d
+	e["holds"] = plan["shots"][k]["set"]
+	(e["box"] as Control).visible = true
+	(e["box"] as Control).modulate.a = much
+	view.scaling_3d_scale = fine * _coarse
+	view.msaa_3d = smooth if _coarse > 0.9 else Viewport.MSAA_2X
+	if _twice and _whose != i:                 # the other one's turn: its last picture stays
+		view.render_target_update_mode = SubViewport.UPDATE_DISABLED
 		return
-	if s.has("near_soft") or it.air.has("near_soft"):
-		it.mat.set_shader_parameter("near_soft", float(s.get("near_soft", it.air.get("near_soft", 0.0))))
-	if _lives.has(s["set"]):
-		_lives[s["set"]].said = clock
-		_lives[s["set"]].tick(_life, cam)
+	e["drew"] = k
+	view.render_target_update_mode = SubViewport.UPDATE_ALWAYS
+	var cam: Camera3D = e["cam"]
+	_stand(cam, plan["shots"][k], k, then)
+	if _walk:
+		cam.position = _at_eye
+		cam.rotation = _way
+		cam.fov = 58.0
+	for h: String in plan.get("sprinklers", {}):
+		var t: Array = _as_list(plan["sprinklers"][h])
+		if clock >= float(t[0]) and not _running.has(h):      # by now it runs; from the start, where the scene is entered later on
+			_running[h] = _life - (clock - float(t[0]) if _read < 0 or clock - float(t[0]) > 2.0 else 0.0)
+			it.water(h, float(_running[h]), 1.0e6)
+		if t.size() > 1 and clock >= float(t[1]) and not _shut.has(h):
+			_shut[h] = true
+			it.water(h, float(_running[h]), _life - float(_running[h]) + 1.5)
+	it.look(cam)
+
+
+static func _as_list(v: Variant) -> Array:
+	return v if v is Array else [v]
+
+
+var _running := {}                         # sprinkler -> since when it runs, by the water's clock
+var _shut := {}
+
+
+## SETTINGS, 3D DETAIL: native is the street as it is filmed; balanced and fast draw it coarser, with fewer leaves and blades far off and a smaller mirror
+var _coarse := 1.0
+func _lighter(it: RealPlace) -> void:
+	var settings := get_node_or_null("/root/Settings") if is_inside_tree() else null
+	var how: String = String(settings.get("detail_3d")) if settings != null else "native"
+	_coarse = {"balanced": 0.75, "fast": 0.6}.get(how, 1.0)
+	it.lighter({"balanced": 1, "fast": 2}.get(how, 0))
+	if settings != null and not settings.is_connected("settings_changed", _on_setting):
+		settings.connect("settings_changed", _on_setting)
+
+
+func _on_setting(key: String, _v: Variant) -> void:
+	if key == "detail_3d":
+		for s: Node in _sets.values():
+			if s is RealPlace:
+				_lighter(s)
+
+
+# ── A WALK (J, pad Y) ───────────────────────────────────────────
+# Andy, 2026-12-29: "I want to do my own looking in the game". While a line waits in a real place, the look that shows a room's pictures is a walk
+# here: W A S D and the mouse, or the two sticks; Q and E (the triggers) go down and up; Shift is faster. The scene waits, the water runs on.
+# GameEngine.gd calls these by the names it knows from StageView.gd.
+var _walk := false
+var _at_eye := Vector3.ZERO
+var _way := Vector3.ZERO
+
+
+func _here() -> RealPlace:
+	if not running or _now < 0 or not plan["shots"][_now].has("real"):
+		return null
+	return _sets.get(plan["shots"][_now]["set"]) as RealPlace
+
+
+func stillness_available() -> bool:
+	return _here() != null and plan.has("walk")
+
+
+func enter_stillness() -> Dictionary:
+	if not stillness_available():
+		return {}
+	var cam: Camera3D = _eyes[_eye_of(_now, -1)]["cam"]
+	_at_eye = cam.position
+	_way = Vector3(cam.rotation.x, cam.rotation.y, 0.0)
+	_walk = true
+	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+	return {"name": ""}
+
+
+func step_stillness(_dir: int) -> Dictionary:
+	return {}
+
+
+func exit_stillness() -> void:
+	_walk = false
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+
+
+func stillness_count() -> int:
+	return 1
+
+
+func stillness_index() -> int:
+	return 0
+
+
+func stillness_hint() -> String:
+	if not Input.get_connected_joypads().is_empty():
+		return "left stick walks, right stick looks, triggers down and up     Y  back to the story"
+	return "W A S D walks, the mouse looks, Q down, E up, Shift faster     J  back to the story"
+
+
+func _input(event: InputEvent) -> void:
+	if _walk and event is InputEventMouseMotion:
+		var by := (event as InputEventMouseMotion).relative * 0.0022
+		_way = Vector3(clampf(_way.x - by.y, -1.4, 1.4), _way.y - by.x, 0.0)
+
+
+func _stroll(d: float) -> void:
+	var key := func(k: Key) -> float: return 1.0 if Input.is_physical_key_pressed(k) else 0.0
+	var pad := func(a: JoyAxis) -> float:
+		var v := Input.get_joy_axis(0, a) if not Input.get_connected_joypads().is_empty() else 0.0
+		return signf(v) * maxf(absf(v) - 0.15, 0.0) / 0.85
+	_way.y -= pad.call(JOY_AXIS_RIGHT_X) * 1.9 * d
+	_way.x = clampf(_way.x - pad.call(JOY_AXIS_RIGHT_Y) * 1.4 * d, -1.4, 1.4)
+	var go := Vector3(key.call(KEY_D) - key.call(KEY_A) + pad.call(JOY_AXIS_LEFT_X), 0.0, key.call(KEY_S) - key.call(KEY_W) + pad.call(JOY_AXIS_LEFT_Y)).limit_length(1.0)
+	go = go.rotated(Vector3.UP, _way.y)
+	go.y = (key.call(KEY_E) - key.call(KEY_Q)) * 0.6 + (pad.call(JOY_AXIS_TRIGGER_RIGHT) - pad.call(JOY_AXIS_TRIGGER_LEFT)) * 0.6
+	_at_eye = _clear(_at_eye, _at_eye + go * d * (6.5 if Input.is_physical_key_pressed(KEY_SHIFT) else 2.4))
+
+
+## not through a house, and not off the land: "walk": {"in": [x0, y0, z0, x1, y1, z1], "out": [[x, z, turned, from e, to e, from f, to f, how high], …]}
+func _clear(from: Vector3, to: Vector3) -> Vector3:
+	var w: Dictionary = plan["walk"]
+	var a: Array = w["in"]
+	to = to.clamp(Vector3(a[0], a[1], a[2]), Vector3(a[3], a[4], a[5]))
+	for i in 3:                                # along the wall rather than stop at it
+		for b: Array in w.get("out", []):
+			var turn := Basis(Vector3.UP, deg_to_rad(float(b[2])))
+			var q := (to - Vector3(b[0], 0.0, b[1])) * turn
+			if to.y > float(b[7]) or q.x < float(b[3]) or q.x > float(b[4]) or q.z < float(b[5]) or q.z > float(b[6]):
+				continue
+			var ways := [float(b[3]) - q.x, float(b[4]) - q.x, float(b[5]) - q.z, float(b[6]) - q.z]
+			var best := 0
+			for j in 4:
+				if absf(ways[j]) < absf(ways[best]):
+					best = j
+			to += turn * (Vector3(ways[best], 0, 0) if best < 2 else Vector3(0, 0, ways[best])) * 1.001
+	return to
 
 
 func _rest(i: int) -> void:

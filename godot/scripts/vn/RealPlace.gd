@@ -52,9 +52,13 @@ var mirror_share := 0.5                    # the mirror's size against the scree
 
 
 static func _picture(path: String, mip := true) -> Image:
-	var im := Image.load_from_file(ProjectSettings.globalize_path(path)) if not ResourceLoader.exists(path) else (load(path) as Texture2D).get_image()
+	var im: Image = null                       # the file as it was made: an imported copy has its see-through dots filled in with other colors
+	if FileAccess.file_exists(path):
+		im = Image.new()
+		if im.load_png_from_buffer(FileAccess.get_file_as_bytes(path)) != OK:
+			im = null
 	if im == null:
-		im = Image.load_from_file(path)
+		im = (load(path) as Texture2D).get_image()
 	if im.is_compressed():
 		im.decompress()
 	if mip:
@@ -62,7 +66,7 @@ static func _picture(path: String, mip := true) -> Image:
 	return im
 
 
-static func _layers(path: String) -> Texture2DArray:
+static func _layers(path: String) -> Array[Image]:
 	var im := _picture(path, false)
 	im.convert(Image.FORMAT_RGBA8)
 	var all: Array[Image] = []
@@ -71,6 +75,10 @@ static func _layers(path: String) -> Texture2DArray:
 		var one := im.get_region(Rect2i(0, i * w, w, w))
 		one.generate_mipmaps()
 		all.append(one)
+	return all
+
+
+static func _array(all: Array[Image]) -> Texture2DArray:
 	var t := Texture2DArray.new()
 	t.create_from_images(all)
 	return t
@@ -83,7 +91,7 @@ static func there(place: String, where := WHERE) -> bool:
 	return true
 
 
-## the slow part, which may run behind the picture: {"head":, "body":} for load_place, or {}
+## the slow part, which may run behind the picture: {"head":, "body":, and its pictures} for load_place, or {}
 static func unpack(place: String, where := WHERE) -> Dictionary:
 	var f := FileAccess.open(where + place + ".real.bin", FileAccess.READ)
 	if f == null or f.get_buffer(4).get_string_from_ascii() != "MMR1":
@@ -97,7 +105,7 @@ static func unpack(place: String, where := WHERE) -> Dictionary:
 	if body.size() != full:
 		push_warning("RealPlace: %s is cut short" % place)
 		return {}
-	return {"head": h, "body": body}
+	return {"head": h, "body": body, "sky": _picture(where + place + ".sky.png"), "surf": _layers(where + "real_surf.png"), "slope": _layers(where + "real_slope.png"), "panes": _layers(where + "real_panes.png"), "tones": _picture(where + "real_tones.png", false), "band": _picture(where + "real_band.png")}
 
 
 func load_place(place: String, where := WHERE, h := {}) -> bool:
@@ -107,12 +115,12 @@ func load_place(place: String, where := WHERE, h := {}) -> bool:
 		return false
 	head = h["head"]
 	var body: PackedByteArray = h["body"]
-	var sky := ImageTexture.create_from_image(_picture(where + place + ".sky.png"))
-	var surf := _layers(where + "real_surf.png")
-	var slope := _layers(where + "real_slope.png")
-	var panes := _layers(where + "real_panes.png")
-	var tones := ImageTexture.create_from_image(_picture(where + "real_tones.png", false))
-	var band := ImageTexture.create_from_image(_picture(where + "real_band.png"))
+	var sky := ImageTexture.create_from_image(h["sky"])
+	var surf := _array(h["surf"])
+	var slope := _array(h["slope"])
+	var panes := _array(h["panes"])
+	var tones := ImageTexture.create_from_image(h["tones"])
+	var band := ImageTexture.create_from_image(h["band"])
 	for part: String in ["ground", "solid", "wood"]:
 		var m := _mat("real_solid")
 		m.set_shader_parameter("surf", surf)
@@ -344,7 +352,9 @@ func _glows() -> void:
 
 
 ## lawn sprinklers: {the head's name in the set: when it comes on, by the clock}. The water starts at that head's own nozzle, as the set has it: no head, no water.
-func sprinklers(on: Dictionary) -> void:
+## cracked: {a head's name: [x, y, z]}: that one is jammed and throws one thin arc, which comes down there.
+var _heads: Array[String] = []
+func sprinklers(on: Dictionary, cracked := {}) -> void:
 	var at := PackedVector4Array()
 	var arcs := PackedVector4Array()
 	var lands := PackedVector4Array()
@@ -356,10 +366,20 @@ func sprinklers(on: Dictionary) -> void:
 			continue
 		var h: Dictionary = head["heads"][name_]
 		at.append(Vector4(h["nozzle"][0], h["nozzle"][1], h["nozzle"][2], float(on[name_])))
-		arcs.append(Vector4(deg_to_rad(float(h["arc"][0]) + 8.0), deg_to_rad(float(h["arc"][1]) - 8.0), 7.4, deg_to_rad(25.0)))
-		lands.append(Vector4(0.0, 0.03, 0.0, 0.0))
+		_heads.append(name_)
 		stops.append(1.0e6)
 		all += 1
+		if cracked.has(name_):
+			var to := Vector3(cracked[name_][0], cracked[name_][1], cracked[name_][2])
+			var from := Vector3(h["nozzle"][0], h["nozzle"][1], h["nozzle"][2])
+			var far := Vector2(to.x - from.x, to.z - from.z).length()
+			var up := deg_to_rad(float(cracked[name_][3]))
+			var fast := far * sqrt(9.8 / (2.0 * cos(up) * cos(up) * (far * tan(up) + from.y - to.y)))      # as hard as it takes to come down there
+			arcs.append(Vector4(atan2(from.z - to.z, to.x - from.x), 0.0, fast, up))
+			lands.append(Vector4(to.x, to.y, to.z, 1.0))
+			continue
+		arcs.append(Vector4(deg_to_rad(float(h["arc"][0]) + 8.0), deg_to_rad(float(h["arc"][1]) - 8.0), 7.4, deg_to_rad(25.0)))
+		lands.append(Vector4(0.0, 0.03, 0.0, 0.0))
 	if all == 0:
 		return
 	var m := _mat("real_spray")
@@ -378,7 +398,10 @@ func sprinklers(on: Dictionary) -> void:
 	mm.instance_count = all * EACH
 	for i in all * EACH:
 		var u := float(i % EACH) / EACH
-		mm.set_instance_custom_data(i, Color(i / EACH, 0.0 if u < 0.52 else (1.0 if u < 0.95 else 2.0), 0, 0))
+		var kind := 0.0 if u < 0.52 else (1.0 if u < 0.95 else 2.0)
+		if cracked.has(_heads[i / EACH]):      # a thin clean arc, and what splashes up where it lands
+			kind = 0.0 if u < 0.42 else (3.0 if u > 0.94 else -1.0)
+		mm.set_instance_custom_data(i, Color(i / EACH, kind, 0, 0))
 	var mi := MultiMeshInstance3D.new()
 	mi.multimesh = mm
 	mi.material_override = m
@@ -387,6 +410,28 @@ func sprinklers(on: Dictionary) -> void:
 	add_child(mi)
 	_splats += all * EACH
 	_drawn += all * EACH * 2
+
+
+## one head's water: since when it runs, by the clock, and how long after that it is shut off
+func water(name_: String, since: float, stop: float) -> void:
+	var i := _heads.find(name_)
+	if i < 0 or _spray == null:
+		return
+	var at: PackedVector4Array = _spray.get_shader_parameter("at")
+	var stops: PackedFloat32Array = _spray.get_shader_parameter("stop")
+	at[i].w = since
+	stops[i] = stop
+	_spray.set_shader_parameter("at", at)
+	_spray.set_shader_parameter("stop", stops)
+
+
+## 0 as it is filmed, 1 lighter, 2 light (tools/StreetSpeed.gd measures the three)
+const LIGHTER := [[1.0, 0.5, 13.0, 5.5], [0.75, 0.4, 9.0, 4.5], [0.5, 0.33, 6.0, 3.0]]      # fullness, mirror_share, full_until, fine_until
+func lighter(k: int) -> void:
+	fullness = LIGHTER[k][0]
+	mirror_share = LIGHTER[k][1]
+	full_until = LIGHTER[k][2]
+	fine_until = LIGHTER[k][3]
 
 
 func count() -> Dictionary:
@@ -425,13 +470,14 @@ func _pass(from: Texture2D, tail: bool) -> SubViewport:
 	m.set_shader_parameter("tail", tail)
 	r.material = m
 	v.add_child(r)
-	add_child(v)
 	return v
 
 
 ## the road's mirror: the same place from as far under the water as the camera is above it
 func look(cam: Camera3D) -> void:
 	var size := cam.get_viewport().get_visible_rect().size if cam.is_inside_tree() else Vector2(1280, 720)
+	if _mirror != null and _mirror.world_3d != cam.get_world_3d():
+		_mirror.world_3d = cam.get_world_3d()
 	if _mirror == null:
 		_mirror = SubViewport.new()
 		_mirror.render_target_update_mode = SubViewport.UPDATE_ALWAYS
@@ -441,9 +487,11 @@ func look(cam: Camera3D) -> void:
 		_mirror_cam = Camera3D.new()
 		_mirror_cam.cull_mask = 1 | MIRROR_LAYER
 		_mirror.add_child(_mirror_cam)
-		add_child(_mirror)
 		_part = _pass(_mirror.get_texture(), false)
 		_soft = _pass(_part.get_texture(), true)
+		add_child(_soft)                       # one inside the other: what lies deeper is drawn first, so the road has this picture's mirror and not the last one's
+		_soft.add_child(_part)
+		_part.add_child(_mirror)
 		set_all("mirror", _mirror.get_texture())
 		set_all("mirror_soft", _soft.get_texture())
 	var want := Vector2i(size * mirror_share)
@@ -457,7 +505,8 @@ func look(cam: Camera3D) -> void:
 	_mirror_cam.current = true
 	_mirror_cam.fov = cam.fov
 	_mirror_cam.near = cam.near
-	_mirror_cam.far = cam.far
+	_mirror_cam.far = maxf(cam.far, 4000.0)
+	cam.far = maxf(cam.far, 4000.0)            # its sky is that far off
 	cam.cull_mask &= ~MIRROR_LAYER
 	var p := cam.global_position
 	var r := cam.global_rotation
