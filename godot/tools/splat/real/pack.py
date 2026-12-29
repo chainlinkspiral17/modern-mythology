@@ -4,6 +4,15 @@ from build import off,PATH,G,N as BN
 from scipy.spatial import cKDTree
 OUT=sys.argv[1] if len(sys.argv)>1 else 'street.real.bin'; R=np.random.default_rng(3)
 S=dict(np.load('solid.npz')); L=dict(np.load('leaf.npz')); WD=np.load('wood.npz')['T']; sk=np.load('light_sky.npz'); lp=np.load('light_lamp.npz')
+import plan as PL_
+def push_out(P,gap,m=None):                             # what grows or stands at a house's side ends at its wall: nothing pokes through into the rooms one looks into
+    P=P.copy(); n_=0
+    for h_,H_ in PL_.HOMES.items():
+        ix_=np.where((np.abs(P[:,[0,2]]-np.array(H_['c'])).max(1)<12)&(P[:,1]<2.7)&(True if m is None else m))[0]
+        if len(ix_)==0: continue
+        q=PL_.inn(h_,P[ix_].astype(float)).reshape(-1,3); w_=H_['W']; d_=np.stack([w_-np.abs(q[:,0]),-q[:,2],q[:,2]+8.03],1); in_=(d_>-gap*.5).all(1); w1=d_.argmin(1); j=in_&(w1==0); q[j,0]=np.sign(q[j,0])*(w_+gap); j2=in_&(w1==1); q[j2,2]=gap; j3=in_&(w1==2); q[j3,2]=-8.03-gap; n_+=in_.sum(); P[ix_[in_]]=PL_.out(h_,q[in_]).astype(P.dtype)
+    print('pushed out of the houses:',n_); return P
+S['P']=push_out(S['P'],.004,S['K']==5); L['P']=push_out(L['P'],.10)
 P,Nn,K,F=S['P'],S['N'],S['K'],S['F']; F=F[K[F[:,0]]!=6]      # the set's own plain trunks stood inside the new ones and came through
 K[(K==1)&(Nn[:,1]<-.4)]=2; K[(K==2)&(Nn[:,1]>.97)&(np.abs(S['C']-np.array([.0953,.1779,.0545])).max(1)<.012)]=12      # the lawns of the side blocks
 K[(K==5)&np.isin(S['I'],[i for i,q in enumerate(BN) if q.startswith('Yard_Prop_')])]=8      # benches and wicker have their own wood, not the fence's
