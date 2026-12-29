@@ -1742,8 +1742,10 @@
    "why": "the volume's own — no uncanny words"
   },
   "vol6_ch0_prelude": {
-   "level": 1.0,
-   "why": "the volume's own — spirit ×1, dream ×1, spiral ×1"
+   "level": 0.12,
+   "most": 0.12,
+   "why": "Andy, 2026-12-29: the heavy filter was on. Hints, not sledgehammers: no line pushes it past this",
+   "locked": true
   },
   "vol6_ch10_home": {
    "level": 1.0,

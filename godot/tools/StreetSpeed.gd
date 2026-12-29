@@ -21,6 +21,7 @@ var _was := 0
 
 
 func _ready() -> void:
+	add_to_group("trip_local")              # the game's psychedelic layer stays off: this measures the street, and shows it as it is
 	DisplayServer.window_set_vsync_mode(DisplayServer.VSYNC_DISABLED)
 	Engine.max_fps = 0
 	get_viewport().msaa_3d = Viewport.MSAA_4X

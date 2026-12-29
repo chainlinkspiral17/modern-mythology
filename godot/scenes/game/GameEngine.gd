@@ -454,6 +454,7 @@ func _build_layers() -> void:
 
 func start(vol: int, scene_id: String = "", slot: int = -1, start_node: int = 0) -> void:
 	_vol         = vol
+	_trip_most = 1.5
 	_apply_trip_cue("reset")
 	_apply_register_cue("reset")
 	_active_slot = slot
@@ -506,6 +507,8 @@ func _apply_trip_cue(arg: String) -> void:
 	var trip: Node = get_node_or_null("/root/TripSync")
 	if trip != null and trip.has_method("apply_trip_cue"):
 		trip.call("apply_trip_cue", arg)
+		if float(trip.get("scene_scale")) > _trip_most:      # a scene that is to stay clear says so ("most" in trip_direction.json)
+			trip.call("apply_trip_cue", str(_trip_most))
 
 
 # ── TRIP DIRECTION (2026-11-08) ──────────────────────────────────
@@ -521,6 +524,7 @@ const TRIP_DIRECTION_PATH := "res://resources/vn/trip_direction.json"
 static var _trip_dir: Dictionary = {}
 static var _trip_dir_loaded: bool = false
 var _trip_level: float = 1.0
+var _trip_most: float = 1.5            # no cue goes past this in the scene that names it
 var _trip_beats: Dictionary = {}       # node index -> [trip, hold]
 var _trip_return_at: int = -1
 
@@ -545,6 +549,8 @@ func _trip_scene_start(scene_id: String, start_at: int) -> void:
 	_trip_return_at = -1
 	_trip_level = 1.0
 	var e: Dictionary = _trip_direction_for(scene_id)
+	if e.has("most"):
+		_trip_most = clampf(float(e["most"]), 0.0, 1.5)
 	if e.is_empty():
 		return
 	_trip_level = clampf(float(e.get("level", 1.0)), 0.0, 1.5)
@@ -694,6 +700,7 @@ func _load_scene(scene_id: String, start_at: int = 0) -> void:
 	_held_shows.clear()
 	_phone_close()
 	# every scene opens at its mood's own trip level; `[trip:]` cues re-dial it
+	_trip_most = 1.5
 	_apply_trip_cue("reset")
 	_apply_register_cue("reset")
 	# … then at the level its TRIP DIRECTION gives it (2026-11-08)
@@ -4366,6 +4373,9 @@ func _record_vn_reading(scene_id: String) -> void:
 ## Leaving the novel (to the menu, to a slowstick): the weather and the
 ## room tone are the scene's and go with it.
 func _exit_tree() -> void:
+	if _trip_most < 1.5:                   # what comes after a clear scene opens at its own level again
+		_trip_most = 1.5
+		_apply_trip_cue("reset")
 	AudioMgr.set_weather("")
 	AudioMgr.exit_locale_ambient()
 	if Engine.has_meta("vn_fx_state"):
