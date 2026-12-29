@@ -418,6 +418,24 @@ Andy, on the ultrawide street: "that's not 3D, that's still faking it 2D. … I 
 - **No pattern finer than a dot of the screen.** Grain, dew and joints pick their size by how much ground one dot covers, or they crawl as the camera moves. Check it in moving pictures, never in a still.
 - **Far off, fewer triangles; numbers and plates stay whole.** Three lists of triangles a block, picked by distance, took a picture from about ten million triangles to three.
 
+### 2026-12-29 · a real place in the game (Volume 6's opening)
+
+Andy: "I would rather they be in the game." and "I want to do my own looking in the game".
+
+- **One place, loaded once, shared by every shot.** A dissolve needs two views, and two copies of a street are too much for any
+  machine. The two views take turns drawing one world, each with its own light and water (`PlaceOpening.gd`, shots with `"real": true`).
+- **A room can open onto the real place.** A shot's wing says `{"real": "street"}`; it loads while the lines before it are read and is let
+  go when the shot is over. A flat view out of a window with the camera close to it is a cut-out, however good the painting.
+- **Close both ends of the land.** A shot looks one way; a reader who walks looks every way. Meadowlark ended in a black edge to the
+  west until woods stood there. Turn once all round at each end of where one may walk.
+- **Let him look around.** J on a line of the opening walks the street (keys and mouse or a gamepad); the story waits, and houses and
+  the edges of the walk hold him back. Every later place built this way gets the same.
+- **Heavy places come with a lighter setting**, the one already in Settings (3D DETAIL), and a small test that says how fast it runs
+  (`play.sh speed`). Only his machine can say; a machine without a graphics card can't.
+- **At ultrawide a close shot sees cords, chins and sleeves** that normal widescreen leaves out. Play every close-up at 3440 x 1440.
+- **Test from a clean copy**: a fresh clone, with only what the lists fetch from the Drive. A file missing from a list never shows on the
+  machine that made it.
+
 ### 2026-12-29 · one house plan for a street, and a check that feels every house (Meadowlark Circle)
 
 Andy, on the dressed street: "The biggest issue is that the garages aren't lining up with driveway, sidewalks with front doors and the entry roof isn't covering the front door all the time. They're all irregular."
@@ -515,6 +533,8 @@ planes look at all." / "I asked not to." / "Keep the vibe and direction but stop
   the same picture, let the kerbs meet, and keep one lamp, one car and one sun.
 - **A tree's crown lets the sky through.** The set's crown is rounder than the painted one, so sky was painted on it and drew a pale
   ring round every tree. The game now leaves out the sky on a crown (`"as_painted"` in the street's fixes).
+- **(Overruled two days later for every outdoor place: see 2026-12-28 above. No painting is laid on a street from a camera, for one shot
+  or for all; the next lines on streets, far rows and skies are kept as the record.)**
 - **Outside is the same, laid once for every shot** (`lay_paint.py --shots`, then `pack_place.py`). A shot lists the places its camera
   passes, wide enough for ultrawide, which painting leads and which may fill in. In a scene with people the shot names it as its
   wing: `{"laid": [place, shot]}`. A room, by contrast, is painted once for all its cameras (`paint_set.py`).
