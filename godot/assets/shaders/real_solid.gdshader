@@ -197,6 +197,10 @@ void fragment() {
 	if (clay > 0.5 && clay < 1.5) {
 		c = vec3(0.62) * (sl * dawn * 1.6 + vec3(dot(ll, vec3(0.33))) * lamps * 0.7);
 		c = vec3(dot(c, vec3(0.33)));
+	} else if ((k == 0 || k == 2) && dot(normalize(facing), to) < -0.02 && at.y > 0.15 && at.y < 3.0) {
+		// the inside of a house wall, through its window: plaster under a lamp that stands lower than the ceiling, darker into the corners
+		float lamp_ = exp(-pow((at.y - 1.25) / 1.15, 2.0)) * (0.62 + 0.55 * soft2(at.xz * 0.55 + 3.0));
+		c = mix(vec3(0.95, 0.62, 0.36), vec3(1.0, 0.52, 0.20), lamp_) * (0.030 + 0.105 * lamp_) * min(lamps, 1.0);
 	} else if (k == 10 || k == 11 || k == 15) {        // lit from within
 		vec3 glow = vec3(1.0, 0.50, 0.15) * 2.4;
 		if (k == 10) {
@@ -242,6 +246,7 @@ void fragment() {
 		vec3 mm = normalize(vec3(bent.x * 1.3, 1.0, bent.y * 1.3));
 		float f = (k == 4 ? 0.12 : 0.05) + 0.85 * pow(1.0 - clamp(dot(mm, to), 0.0, 1.0), 4.0) * (1.0 - 0.8 * seam) + 0.12 * pool + (k == 3 ? 0.17 : 0.0);
 		seen = mix(seen, vec3(dot(seen, vec3(0.3, 0.55, 0.15))) * vec3(1.06, 0.93, 1.03), 0.42 * (1.0 - smoothstep(0.10, 0.5, seen.r - seen.b)));   // the sky in it goes to violet grey, the lamps stay gold
+		if (k == 3) { seen *= mix(0.10, 1.0, smoothstep(0.02, 0.30, open_)); }       // under a parked car the wet is dark too
 		if (k == 3) { seen = mix(seen, vec3(dot(seen, vec3(0.3, 0.55, 0.15))) * vec3(1.05, 0.97, 0.98), 0.22); }      // concrete takes less of it, and paler
 		if (k == 4) {                                  // stones the size of a fingernail, each with its own wet top
 			vec3 g = grains(at.xz, 62.0, foot_, 1.0, fwd * 0.10);

@@ -130,8 +130,9 @@ def houses_by_plan():
             for u,v in zip(ch,ch[1:]):
                 m=((a+b_)/2,(u+v)/2)
                 if b_-a>1e-4 and v-u>1e-4 and not any(o[0]<m[0]<o[1] and o[2]<m[1]<o[3] for o in full): MORE.append((sheet(n,np.array([[a,a],[b_,b_]]),np.array([[u,v],[u,v]]),0.,(0,0,1)),col,n,0))
-        for a,b_,u,v in holes:                          # the brick turns in to the frame
-            for P_,fc in (((np.array([[a,a],[a,a]]),np.array([[u,v],[u,v]]),np.array([[0,0],[-.11,-.11]])),(1,0,0)),((np.array([[b_,b_],[b_,b_]]),np.array([[u,v],[u,v]]),np.array([[0,0],[-.11,-.11]])),(-1,0,0)),((np.array([[a,b_],[a,b_]]),np.array([[u,u],[u,u]]),np.array([[0,0],[-.11,-.11]])),(0,1,0)),((np.array([[a,b_],[a,b_]]),np.array([[v,v],[v,v]]),np.array([[0,0],[-.11,-.11]])),(0,-1,0))): MORE.append((sheet(n,*P_,fc),col,n,0))
+        for a,b_,u,v in holes:                          # painted boards turn in from the casing to the sash, a hair inside the opening
+            a,b_,u,v=a+.003,b_-.003,u+.003,v-.003; f_=np.array([.0245,-.058]); hs,es=np.linspace(u,v,9)[:,None],np.linspace(a,b_,7)[:,None]
+            for P_,fc in (((a,hs,f_),(1,0,0)),((b_,hs,f_),(-1,0,0)),((es,u,f_),(0,1,0)),((es,v,f_),(0,-1,0))): MORE.append((sheet(n,*P_,fc),np.array((.672,.604,.462)),n,2))
         # lamps: one between door and garage, one beyond the garage; at the end house one on either side of the door
         lamps.sort(key=lambda a:a[0]); want=[d+PL.LAMP[0],d+PL.LAMP[1]] if g else [d-.72+.0,d+.72]
         assert len(lamps)>=2,(n,'lamps',len(lamps))
@@ -200,7 +201,10 @@ def solids():
     ix=np.where(keepT&(ar>1e-9))[0]; fine={0:.2,2:.3,3:.3,12:.35,4:.5,1:.5}
     fk=np.full(20,.5); 
     for k,x in fine.items(): fk[k]=x
-    def limit(m,I): d=off(m[:,[0,2]]); k=K[I]; return np.minimum(np.where(front_[I],.45,99.),np.where((d<8)&np.isin(k,(2,3)),.15,np.where(d<11,fk[k],np.where(d<26,fk[k]*3,np.where(d<60,4.,14.))))*np.where(np.isin(k,(8,13,14,18,5,10,11,15)),3,1))
+    under_=np.array([[*T[nm==c_].reshape(-1,3)[:,[0,2]].min(0)-.45,*T[nm==c_].reshape(-1,3)[:,[0,2]].max(0)+.45] for c_ in sorted(set(nm)) if str(c_).endswith('_Body') and np.ptp(T[nm==c_].reshape(-1,3)[:,0])+np.ptp(T[nm==c_].reshape(-1,3)[:,2])>5])      # under a parked car the ground is dark: fine enough there to say so, or the car hovers
+    def shade(m,I): return np.isin(K[I],(3,4))&(off(m[:,[0,2]])<45)&((m[:,None,0]>under_[None,:,0])&(m[:,None,0]<under_[None,:,2])&(m[:,None,2]>under_[None,:,1])&(m[:,None,2]<under_[None,:,3])).any(1)
+    print('parked:',len(under_))
+    def limit(m,I): d=off(m[:,[0,2]]); k=K[I]; return np.minimum(np.where(shade(m,I),np.where(d<20,.17,.3),99.),np.minimum(np.where(front_[I],.45,99.),np.where((d<8)&np.isin(k,(2,3)),.15,np.where(d<11,fk[k],np.where(d<26,fk[k]*3,np.where(d<60,4.,14.))))*np.where(np.isin(k,(8,13,14,18,5,10,11,15)),3,1)))
     front_=np.zeros(len(T),bool)                        # the fronts of the houses farther off: fine enough for a lamp's light to fall off along them
     for n_ in PL.HOMES: m_=np.where((nm==n_)&np.isin(K,(0,2)))[0]; q_=PL.inn(n_,T[m_])[...,2]; front_[m_[(q_>-.05).all(1)]]=True
     P,I=refine(T[ix].astype(np.float64),ix,limit); k=K[I]; n=np.cross(P[:,1]-P[:,0],P[:,2]-P[:,0]); a=np.linalg.norm(n,axis=1); n/=np.maximum(a,1e-12)[:,None]
