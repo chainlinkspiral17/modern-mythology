@@ -405,7 +405,7 @@ func _thin(eye: Vector3) -> void:
 	for c: Array in _crowds:
 		var box: AABB = c[2]
 		var d := eye.distance_to(eye.clamp(box.position, box.end))
-		var share := clampf(pow(full_until / maxf(d, full_until), 1.1), float(c[4]), 1.0) * fullness
+		var share := clampf(pow(full_until / maxf(d, full_until), 1.2), float(c[4]), 1.0) * fullness
 		var mm := c[0] as MultiMesh
 		var shape: Mesh = c[5][0 if d < fine_until else (1 if d < fine_until * 2.2 else 2)]      # fewer corners to a tuft or a leaf farther off
 		if mm.mesh != shape:

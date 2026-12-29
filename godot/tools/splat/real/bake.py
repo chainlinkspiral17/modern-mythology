@@ -1,7 +1,7 @@
 """bake.py WHAT SAMPLES: the light on every corner of the street, reckoned once in the real shape: 'sky' the dawn alone, 'lamp' the lamps and lit windows alone"""
 import sys,bpy,numpy as np,cv2,time
 what,spp=sys.argv[1],int(sys.argv[2]); t0=time.time(); Z=lambda P: np.column_stack([P[:,0],-P[:,2],P[:,1]])
-S=np.load('solid.npz'); L=np.load('leaf.npz'); WD=np.load('wood.npz')['T']; F=S['F']; K=S['K']; fk=K[F[:,0]]; em=np.isin(fk,(10,11,15))
+S=np.load('solid.npz'); L=np.load('leaf.npz'); WD=np.load('wood.npz')['T']; K=S['K']; F=S['F']; F=F[K[F[:,0]]!=6]; fk=K[F[:,0]]; em=np.isin(fk,(10,11,15))
 def mesh(name,P,F,C):
     m=bpy.data.meshes.new(name); m.vertices.add(len(P)); m.vertices.foreach_set('co',Z(P).astype(np.float32).ravel()); n=F.shape[1]; m.loops.add(F.size); m.loops.foreach_set('vertex_index',F.astype(np.int32).ravel()); m.polygons.add(len(F)); m.polygons.foreach_set('loop_start',np.arange(0,F.size,n,dtype=np.int32)); m.update()
     a=m.color_attributes.new('col','FLOAT_COLOR','POINT'); a.data.foreach_set('color',np.column_stack([C,np.ones(len(C))]).astype(np.float32).ravel()); m.polygons.foreach_set('use_smooth',np.ones(len(F),bool)); o=bpy.data.objects.new(name,m); bpy.context.scene.collection.objects.link(o); return o
@@ -46,7 +46,7 @@ for ob,k in ((o,'solid'),(lo,'leaf'),(wo,'wood')):
 old=dict(np.load('light_%s.npz'%what)) if len(only)<3 or fresh else {}
 if 'solid' in only: full=np.zeros((len(P),3),np.float32); full[u]=out['solid']; 
 if 'solid' in only and fresh:
-    from scipy.spatial import cKDTree; O=np.load('solid_old.npz'); k=lambda q: np.column_stack([q['P'],q['N']*.05,q['K'][:,None]*1.]); d,i=cKDTree(k(O)).query(k(S)); hit=d<1e-3; nw=np.zeros(len(P),bool); nw[u]=True; print('kept',int((hit&~nw).sum()),'new',int(nw.sum()),'lost',int((~hit&~nw).sum())); full=np.where(nw[:,None],full,old['solid'][i])
+    from scipy.spatial import cKDTree; O=np.load('look/solid_old.npz'); k=lambda q: np.column_stack([q['P'],q['N']*.05,q['K'][:,None]*1.]); d,i=cKDTree(k(O)).query(k(S)); hit=d<1e-3; nw=np.zeros(len(P),bool); nw[u]=True; print('kept',int((hit&~nw).sum()),'new',int(nw.sum()),'lost',int((~hit&~nw).sum())); full=np.where(nw[:,None],full,old['solid'][i])
 if 'solid' in only: old['solid']=full
 if 'leaf' in only: old['leaf']=out['leaf'].reshape(-1,4,3).mean(1); old['at']=p
 if 'wood' in only: old['wood']=out['wood']

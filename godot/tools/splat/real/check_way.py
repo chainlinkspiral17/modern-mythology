@@ -23,4 +23,4 @@ for name,t0 in M['heads'].items():
         v=top-p[1:4]; r=np.linalg.norm(v); a=np.arctan2(-v[0],-v[2])-p[4]; a=(a+np.pi)%(2*np.pi)-np.pi
         if abs(a)<.8 and r<60: h=T.ray_cast(Vector(p[1:4]),Vector(v/r),r-.12); seen+=h[0] is None
     print(name,'nozzle',top.round(3).tolist(),'%.0f mm from the head itself'%(off*1000),'seen %.1f s'%(seen/4)); bad+=off>.03
-print('bad' if bad else 'good',bad); sys.exit(bad>0)
+print('bad' if bad else 'good',bad); sys.exit(int(bad>0))

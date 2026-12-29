@@ -4,12 +4,15 @@ from build import off,PATH,G,N as BN
 from scipy.spatial import cKDTree
 OUT=sys.argv[1] if len(sys.argv)>1 else 'street.real.bin'; R=np.random.default_rng(3)
 S=dict(np.load('solid.npz')); L=dict(np.load('leaf.npz')); WD=np.load('wood.npz')['T']; sk=np.load('light_sky.npz'); lp=np.load('light_lamp.npz')
-P,Nn,K,F=S['P'],S['N'],S['K'],S['F']
+P,Nn,K,F=S['P'],S['N'],S['K'],S['F']; F=F[K[F[:,0]]!=6]      # the set's own plain trunks stood inside the new ones and came through
 K[(K==1)&(Nn[:,1]<-.4)]=2; K[(K==2)&(Nn[:,1]>.97)&(np.abs(S['C']-np.array([.0953,.1779,.0545])).max(1)<.012)]=12      # the lawns of the side blocks
+K[(K==5)&np.isin(S['I'],[i for i,q in enumerate(BN) if q.startswith('Yard_Prop_')])]=8      # benches and wicker have their own wood, not the fence's
 cover=np.load('covered.npy')
 q10=cKDTree(P[(K==10)|(K==11)]); q15=np.where((K==15)&(P[:,1]<4))[0]; rim=q15[q10.query(P[q15])[0]<.12]; K[rim]=11; print(len(rim),'corners of window rims')   # slivers of lit pane round the curtains are cloth, not lamps
 def smooth(v,P,N,K):
     good=np.where(~cover)[0]; bad=np.where(cover)[0]; tg=cKDTree(P[good]); db,ib=tg.query(P[bad],k=14,workers=4); q=good[ib]; w=np.exp(-db/.25)*(np.einsum('ijk,ik->ij',N[q],N[bad])>.7)*(K[q]==K[bad][:,None])+1e-9*np.exp(-db); v=v.copy(); v[bad]=(v[q]*w[...,None]).sum(1)/w.sum(1)[:,None]                                    # the reckoning's grain, evened among neighbours that face alike
+    q=np.where(np.isin(K,(0,2,14)))[0]; tq=cKDTree(P[q]); d,i=tq.query(P[q],k=28,workers=4); i=q[i]; ok=(np.einsum('ijk,ik->ij',N[i],N[q])>.8)&(K[i]==K[q][:,None])&(d<.30); m=v@np.array([.3,.5,.2]); mm=np.where(ok,m[i],np.nan); import warnings; warnings.simplefilter('ignore'); med=np.nanmedian(mm,1); low=(m[q]<.42*med)&(ok.sum(1)>8)      # a corner that lies in a joint sees nothing: it takes the light of what is round it
+    lit=ok[low]&(m[i[low]]>.7*med[low][:,None]); w=lit/np.maximum(lit.sum(1),1)[:,None]; v[q[low]]=(v[i[low]]*w[...,None]).sum(1)
     t=cKDTree(P); d,i=t.query(P,k=9,workers=4); same=(np.einsum('ijk,ik->ij',N[i],N)>.8)&(K[i]==K[:,None]); near=np.minimum(d,1e9); h=np.maximum(np.median(d[:,1:5],1),.02)[:,None]; w=np.exp(-(d/(1.6*h))**2)*same; m=v@np.array([.3,.5,.2]); w*=np.where(m[i]>m[:,None]*6+.4,.15,1); return (v[i]*w[...,None]).sum(1)/w.sum(1)[:,None]
 # panes: each lit pane gets its own corners for the painted room behind it, and which of the painted rooms
 from scipy.sparse import coo_matrix; from scipy.sparse.csgraph import connected_components
@@ -26,6 +29,10 @@ for sg in (-1,1):
     for v in (sky,lam): v[q]=(v[src][iq]*w[...,None]).sum(1)/w.sum(1)[:,None]*fall
 rimd=cKDTree(P[(K==10)|(K==11)]).query(P,workers=4)[0]; rq=np.isin(K,(2,14,8))&(rimd<.14); top_=lam[rq].max(1); lam[rq]*=np.minimum(1,.05/np.maximum(top_,1e-6))[:,None]                    # the frame right against a lit pane: warm, not burning
 DOORS=True
+# the bars of a window: where two cross, the corner lies buried in the other bar and is dark; along a bar the light is one light
+wb=np.where((K==2)&(rimd<.95)&(np.abs(Nn[:,1])<.5))[0]; db,ib=cKDTree(P[wb]).query(P[wb],k=90,workers=4); ib=wb[ib]; okb=(np.einsum('ijk,ik->ij',Nn[ib],Nn[wb])>.7)&(db<.85)
+for v in (sky,lam): q_=np.where(okb[...,None],v[ib],np.nan); hi_=np.nanmax(q_.sum(-1),1); q_[q_.sum(-1)<.12*hi_[:,None]]=np.nan; w_=np.nanmedian(q_,axis=1); dk_=v[wb].sum(1)<.30*np.nan_to_num(w_).sum(1); v[wb[dk_]]=np.nan_to_num(w_)[dk_]*.80
+mu_=(K==7)&np.isin(S['I'],[i for i,q in enumerate(BN) if q.endswith('_Yard')]); br_=mu_&(S['C'][:,0]>S['C'][:,2]*2.2); S['C'][br_]=(.052,.036,.026)       # bark mulch, wet: brown, not red
 # which lamp gives a corner most of its light
 lm=(K==15)|(K==10); c=P[lm]; key=np.unique(np.round(c/.9).astype(int),axis=0,return_inverse=True)[1].ravel(); LP=np.stack([np.bincount(key,c[:,j])/np.bincount(key) for j in range(3)],1); pw=np.bincount(key,np.where(K[lm]==15,np.where(c[:,1]>5,6.,1.2),.8))/np.bincount(key); print(len(LP),'lights')
 def toward(P,N):
@@ -34,7 +41,9 @@ def toward(P,N):
     return acc/np.maximum(np.linalg.norm(acc,axis=1,keepdims=True),1e-9)
 import fine_house as FH_                               # a garage door: the light that falls on it is even; its panels turn toward the lamps or away
 for hn in FH_.HOMES:
-    q=FH_.inn(hn,P); dv=np.where((S['I']==BN.index(hn))&(K==2)&(q[:,0]>2.055)&(q[:,0]<4.505)&(q[:,1]>.095)&(q[:,1]<2.135)&(q[:,2]>-.02)&(q[:,2]<.0215))[0]
+    gm=FH_.HOMES[hn]['drive']
+    if gm is None: continue
+    q=FH_.inn(hn,P); dv=np.where((S['I']==BN.index(hn))&(K==2)&(np.abs(q[:,0]-gm)<FH_.PL.GAR+.005)&(q[:,1]>.095)&(q[:,1]<2.135)&(q[:,2]>-.02)&(q[:,2]<.0215))[0]
     if len(dv)<50: continue
     flat=dv[(np.abs(q[dv,2]-.012)<.0015)|(q[dv,2]>.0185)]; tt=cKDTree(P[flat]); dq,iq=tt.query(P[dv],k=90,workers=4); wq=np.exp(-(dq/.16)**2)+1e-6; u=toward(P[dv],np.broadcast_to(Nn[flat].mean(0),(len(dv),3))); n0=Nn[flat].mean(0); n0/=np.linalg.norm(n0); up_=np.array([0,1.,0])
     for v in (sky,lam):
@@ -44,10 +53,22 @@ b8=lambda x: np.clip(np.round(x*255),0,255).astype(np.uint8); enc=lambda x,top: 
 parts={}; blob=[]
 def add(k,a): a=np.ascontiguousarray(a); parts[k]=[sum(len(x) for x in blob),a.nbytes,str(a.dtype),list(a.shape)]; blob.append(a.tobytes())
 fy=P[F][:,:,1]; fn=np.cross(P[F[:,1]]-P[F[:,0]],P[F[:,2]]-P[F[:,0]]); under=(Nn[F][:,:,1].max(1)<-.5)&(fy.max(1)<.12); fg=np.isin(K[F],(3,4,7,12,17)).all(1)&(fy.max(1)<.35)&~under; fs=~fg&~under
-import wheels; ty=wheels.tyres(); tv=np.concatenate([a.reshape(-1,3) for a,_ in ty]); tn=np.concatenate([b.reshape(-1,3) for _,b in ty]); ns=len(P); tk=np.where(K==8)[0]; d_,i_=cKDTree(P[tk]).query(tv,k=6,workers=4); i_=tk[i_]
+import wheels; ty=wheels.tyres() or [(np.zeros((1,3,3))-[0,9.,0],np.zeros((1,3,3))+[0,1.,0])]; tv=np.concatenate([a.reshape(-1,3) for a,_ in ty]); tn=np.concatenate([b.reshape(-1,3) for _,b in ty]);      # (tyres for the set's own cars; none are left)
+JOINT=np.zeros(len(P)+len(tv))
+for hn in FH_.HOMES:                                    # the joint between each drive and the pour beside it
+    gm=FH_.HOMES[hn]['drive']
+    if gm is None: continue
+    m_=np.where(np.isin(S['I'],[BN.index(q+hn) for q in ('Front_Walk_','Front_Drive_','Front_Pour_')]))[0]; JOINT[m_]=np.maximum(.5+(FH_.inn(hn,P[m_])[:,0]-gm+FH_.PL.DRIVE)/4,.02)
+ns=len(P); tk=np.where(K==8)[0]; d_,i_=cKDTree(P[tk]).query(tv,k=6,workers=4); i_=tk[i_]
 P=np.concatenate([P,tv]); Nn=np.concatenate([Nn,tn]); sky=np.concatenate([sky,sky[i_].mean(1)]); lam=np.concatenate([lam,lam[i_].mean(1)]); K=np.concatenate([K,np.full(len(tv),8,K.dtype)]); S['C']=np.concatenate([S['C'],np.full((len(tv),3),.010,np.float32)]); S['UV']=np.concatenate([S['UV'],np.zeros((len(tv),2),np.float32)]); FT=np.arange(len(tv)).reshape(-1,3)+ns; print(len(ty),'tyres')
 W=WD.reshape(-1,3); wn=np.repeat(np.cross(WD[:,1]-WD[:,0],WD[:,2]-WD[:,0]),3,0); wn/=np.maximum(np.linalg.norm(wn,axis=1,keepdims=True),1e-9)
 bk=np.zeros((len(W),3)); bk+=np.array([.108,.096,.086]); tw=cKDTree(sk['at']); dw,iw=tw.query(W,k=5,workers=4); wl=np.maximum(sk['wood'],sk['leaf'][iw].mean(1)*1.1); wp=np.maximum(lp['wood'],lp['leaf'][iw].mean(1)*1.1)
+tq_=cKDTree(W); _,iq_=tq_.query(W,k=24,workers=4)       # a single corner of bark that glows is the reckoning's grain, no lamp
+for v_ in (wl,wp): q_=v_.sum(1)[iq_]; m_=np.median(q_,1); t_=v_.sum(1); c_=t_>m_*1.8+1e-5; v_[c_]*=(m_[c_]*1.2/t_[c_])[:,None]
+wn_=np.cross(W.reshape(-1,3,3)[:,1]-W.reshape(-1,3,3)[:,0],W.reshape(-1,3,3)[:,2]-W.reshape(-1,3,3)[:,0]); wn_=np.repeat(wn_/np.maximum(np.linalg.norm(wn_,axis=1,keepdims=True),1e-12),3,0)
+_,iv_=tq_.query(W,k=160,distance_upper_bound=.30,workers=4); ok_=iv_<len(W); iv_=np.where(ok_,iv_,0); ok_&=np.einsum('ijk,ik->ij',wn_[iv_],wn_)>.80      # a corner that lies inside other wood was reckoned black: it takes the light of the bark round it that faces its way
+for v_ in (wl,wp):
+    q_=np.where(ok_,v_.sum(1)[iv_],np.nan); m_=np.nan_to_num(np.nanpercentile(q_,72,axis=1)); t_=v_.sum(1); c_=(t_<m_*.62)&(ok_.sum(1)>5); src=iv_[np.arange(len(W)),np.nanargmin(np.abs(q_-m_[:,None]),1)]; v_[c_]=v_[src[c_]]
 def ways(name,P,N):
     f='way_%s.npz'%name; k=[len(P),float(P.sum()),float(N.sum()),len(LP)]
     if os.path.exists(f) and np.allclose(np.load(f)['k'],k): return np.load(f)['o']
@@ -55,37 +76,44 @@ def ways(name,P,N):
 CELLS={}; import ctypes,meshoptimizer as MO
 import meshoptimizer.simplifier as MS
 _f=MS.lib.meshopt_simplifyWithAttributes; _u,_z,_p=ctypes.c_uint,ctypes.c_size_t,ctypes.c_void_p; _f.argtypes=[_p,_p,_z,_p,_z,_z,_p,_z,_p,_z,_p,_z,ctypes.c_float,_u,_p]; _f.restype=_z
-def lighter(ix,V,A,w,err):                              # fewer corners, where neither the shape nor the light on it changes by more than err (metres; light counts as metres by its weight)
-    ix=np.ascontiguousarray(ix,np.uint32); V=np.ascontiguousarray(V,np.float32); A=np.ascontiguousarray(A,np.float32); w=np.ascontiguousarray(w,np.float32); out=np.zeros(len(ix),np.uint32); n=_f(out.ctypes.data,ix.ctypes.data,len(ix),V.ctypes.data,len(V),12,A.ctypes.data,A.shape[1]*4,w.ctypes.data,len(w),None,3,err,4,None); return out[:n].copy()      # 4: the error is in metres
+def lighter(ix,V,A,w,err,keep=None):                              # fewer corners, where neither the shape nor the light on it changes by more than err (metres; light counts as metres by its weight)
+    ix=np.ascontiguousarray(ix,np.uint32); V=np.ascontiguousarray(V,np.float32); A=np.ascontiguousarray(A,np.float32); w=np.ascontiguousarray(w,np.float32); out=np.zeros(len(ix),np.uint32); n=_f(out.ctypes.data,ix.ctypes.data,len(ix),V.ctypes.data,len(V),12,A.ctypes.data,A.shape[1]*4,w.ctypes.data,len(w),None if keep is None else keep.ctypes.data,3,err,4,None); return out[:n].copy()      # 4: the error is in metres
 def surf(name,P,N,UV,K,C,sky,lam,F,flat):
     g=P[F].mean(1); wide=np.ptp(P[F][:,:,0],1)>20; key=(np.floor(g[:,0]/9).astype(int)+500)*1000+np.floor(g[:,2]/12).astype(int)+500; key[g[:,0]>40]=(np.floor(g[g[:,0]>40,0]/36).astype(int)+500)*1000+np.floor(g[g[:,0]>40,2]/36).astype(int)+500; key[wide]=0; o=np.argsort(key,kind='stable'); F=F[o]; key=key[o]; cut=np.r_[0,np.where(np.diff(key))[0]+1,len(F)]; U_=[];I_=[[],[],[]];CELLS[name]=[]; nv=0; ni=[0,0,0]; before=len(F)
     es=np.sqrt(np.clip(sky/2,0,4)); el=np.sqrt(np.clip(lam/8,0,4)); W=[.35]*3+[.35]*3+[.12]*3
     for a,b in zip(cut,cut[1:]):
-        u,i=np.unique(F[a:b],return_inverse=True); i=i.ravel(); V=P[u]; V=V-V.mean(0); A=np.column_stack([es[u],el[u],N[u]]); L0=lighter(i,V,A,W,.0016)
+        u,i=np.unique(F[a:b],return_inverse=True); i=i.ravel(); V=P[u]; V=V-V.mean(0); A=np.column_stack([es[u],el[u],N[u]]); tq=V[i.reshape(-1,3)]; fine_=np.linalg.norm(tq-np.roll(tq,1,1),axis=2).max(1)<.0014; kp=np.zeros(len(V),np.uint8); kp[i.reshape(-1,3)[fine_]]=1; L0=lighter(i,V,A,W,.0016,kp)      # (numbers and plates are little squares: they stay whole up close)
         if len(L0)<3: L0=i.astype(np.uint32)
         u2,j=np.unique(L0,return_inverse=True); j=j.ravel(); u=u[u2]; V=V[u2]; A=A[u2]; L1=lighter(j,V,A,W,.014); L2=lighter(j,V,A,W,.060); ls=[j,L1,L2]
         CELLS[name].append([nv,len(u)]+[x for q in range(3) for x in (ni[q],len(ls[q]))]); nv+=len(u); U_.append(u)
         for q in range(3): I_[q].append(ls[q]); ni[q]+=len(ls[q])
     u=np.concatenate(U_); print(name,len(cut)-1,'blocks, corners',len(u),'triangles',before,'->',[x//3 for x in ni])
-    add(name+'.v',P[u].astype('<f4')); add(name+'.n',N[u].astype('<f4')); add(name+'.u',UV[u].astype('<f4')); add(name+'.o',ways(name,P[u],N[u]).astype('<f4')); add(name+'.a',np.column_stack([np.sqrt(np.clip(C[u],0,1)),K[u]/255.]).astype('<f4')); add(name+'.s',np.column_stack([es[u],np.zeros(len(u))]).astype('<f4')); add(name+'.l',np.column_stack([el[u],np.zeros(len(u))]).astype('<f4'))
+    add(name+'.v',P[u].astype('<f4')); add(name+'.n',N[u].astype('<f4')); add(name+'.u',UV[u].astype('<f4')); add(name+'.o',ways(name,P[u],N[u]).astype('<f4')); add(name+'.a',np.column_stack([np.sqrt(np.clip(C[u],0,1)),K[u]/255.]).astype('<f4')); add(name+'.s',np.column_stack([es[u],JOINT[u] if name=='ground' else np.zeros(len(u))]).astype('<f4')); add(name+'.l',np.column_stack([el[u],np.zeros(len(u))]).astype('<f4'))
     for q in range(3): add(name+'.f%d'%q,np.concatenate(I_[q]).astype('<i4'))
+lw_=K==12; t_=np.clip((np.concatenate([off(q_) for q_ in np.array_split(P[lw_][:,[0,2]],40)])-16)/16,0,1)[:,None]; S['C'][lw_]=np.array([.012,.016,.006])*(1-t_)+np.array([.024,.032,.011])*t_      # a lawn is dark under thick grass; where few blades stand, far from the camera's way, it has their green
 surf('ground',P,Nn,S['UV'],K,S['C'],sky,lam,F[fg],None); surf('solid',P,Nn,S['UV'],K,S['C'],sky,lam,np.concatenate([F[fs],FT]),None)
 ang=np.arctan2(wn[:,2],wn[:,0]); surf('wood',W,wn,np.column_stack([W[:,0]+W[:,2],W[:,1]]),np.full(len(W),6),bk,wl,wp,np.arange(len(W)).reshape(-1,3),None)
 # splats of leaves, in blocks of the street so that what is behind the camera costs nothing
 t=cKDTree(sk['at']); d,i=t.query(L['P'],k=6,workers=4); w=1/(d+.05); w/=w.sum(1,keepdims=True); ls=(sk['leaf'][i]*w[...,None]).sum(1); ll=(lp['leaf'][i]*w[...,None]).sum(1); up=np.clip(np.abs(L['N'][:,1]),0,1); C=L['C']*ls*(.55+.75*up)[:,None]*R.uniform(.7,1.35,len(ls))[:,None]; lt=(L['C']*ll)@np.array([.6,.35,.05])*1.6
-def splats(name,P,N,S_,A,C,l,seed,cell,klass):
+def splats(name,P,N,S_,A,C,l,seed,cell,klass,tag=None):
     lo,hi=P.min(0),P.max(0); q=np.round((P-lo)/(hi-lo)*65535).astype(np.uint16); g=np.floor(P[:,0]/cell).astype(int)*1000+np.floor(P[:,2]/cell).astype(int)+klass*1000000; o=np.lexsort((R.random(len(g)),g)); g=g[o]; cut=np.r_[0,np.where(np.diff(g))[0]+1,len(g)]
     hi8=lambda x: (x>>8).astype(np.uint8); lo8=lambda x: (x&255).astype(np.uint8); on=b8(octa(N)*.5+.5); size=np.clip(np.round(np.log2(S_/.004)*32),0,255).astype(np.uint8); n=len(P); row=2048; hgt=-(-n//row)
     def pic(*c): a=np.zeros((hgt*row,4),np.uint8); a[:n]=np.column_stack(c)[o]; return a
-    add(name+'.0',pic(hi8(q[:,0]),lo8(q[:,0]),hi8(q[:,1]),lo8(q[:,1]))); add(name+'.1',pic(hi8(q[:,2]),lo8(q[:,2]),on[:,0],on[:,1])); add(name+'.2',pic(*enc(C,.6).T,size)); add(name+'.3',pic(b8(A/(2*np.pi)%1),enc(l,.8),seed,klass.astype(np.uint8)))
+    add(name+'.0',pic(hi8(q[:,0]),lo8(q[:,0]),hi8(q[:,1]),lo8(q[:,1]))); add(name+'.1',pic(hi8(q[:,2]),lo8(q[:,2]),on[:,0],on[:,1])); add(name+'.2',pic(*enc(C,.6).T,size)); add(name+'.3',pic(b8(A/(2*np.pi)%1),enc(l,.8),seed,(klass if tag is None else tag).astype(np.uint8)))
     head[name]={'n':n,'rows':int(hgt),'low':lo.tolist(),'span':(hi-lo).tolist(),'blocks':[[int(a),int(b-a),P[o[a:b]].min(0).tolist(),P[o[a:b]].max(0).tolist(),int(klass[o[a]])] for a,b in zip(cut,cut[1:])]}; print(name,n,len(cut)-1,'blocks')
 head={}
-tk_=(L['K']!=0)|(L['S']>=.075)|(R.random(len(L['S']))<.60); L['S']=np.where((L['K']==0)&(L['S']<.075),L['S']*1.26,L['S']); L={k_:v_[tk_] for k_,v_ in L.items()}; C=C[tk_]; lt=lt[tk_]            # the near oak: three leaves for five, each a quarter larger
-fine=np.where(L['K']==4,3,np.where(L['K']==3,2,np.where(L['S']<.092,0,1))); splats('leaf',L['P'],L['N'],L['S'],L['A'],C,lt,R.integers(0,256,len(C)).astype(np.uint8),12.,fine)
+tk_=(L['K']!=0)|(L['S']>=.075)|(R.random(len(L['S']))<.64); L['S']=np.where((L['K']==0)&(L['S']<.075),L['S']*1.20,L['S']); L={k_:v_[tk_] for k_,v_ in L.items()}; C=C[tk_]; lt=lt[tk_]            # the near oak: three leaves for five, each a quarter larger
+fine=np.where(L['K']==4,3,np.where(L['K']==3,2,np.where(L['S']<.092,0,1))); splats('leaf',L['P'],L['N'],L['S'],L['A'],C,lt,R.integers(0,256,len(C)).astype(np.uint8),12.,fine,np.where(L['K']==2,8+fine,fine))
 # grass: on every lawn, close where the camera goes, wider and fewer farther off
-fl=F[(K[F]==12).all(1)&(Nn[F][:,:,1].min(1)>.7)]; tri=P[fl]; a=np.linalg.norm(np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0]),axis=1)/2; m=tri.mean(1); THICK=lambda q: np.where(q<4.5,380,np.where(q<9,220,np.where(q<18,80,np.where(q<40,22,6)))); dd=np.minimum.reduce([off(q[:,[0,2]]) for q in (m,tri[:,0],tri[:,1],tri[:,2])]); vis=(tri[:,:,0].max(1)>-52)&(tri[:,:,0].min(1)<75); 
-dens=THICK(dd)*vis; num=R.poisson(a*dens); X0,Z0,ST=-60.,-60.,.05; import cv2; M_=np.zeros((2600,3000),np.uint8); up_=(Nn[F][:,:,1].min(1)>.6)&(P[F][:,:,1].max(1)>-.03)&(P[F][:,:,1].max(1)<3.2)&np.isin(K[F[:,0]],(3,4,7,2,8,13))&~np.isin(S['I'][F[:,0]],[BN.index(q) for q in BN if q.endswith('_Mailbox')]); [cv2.fillPoly(M_,[q],1) for q in np.round((P[F[up_]][:,:,[0,2]]-[X0,Z0])/ST).astype(np.int32)]; M_=cv2.erode(cv2.dilate(M_,np.ones((3,3))),np.ones((3,3))); j=np.repeat(np.arange(len(fl)),num); u=np.sort(R.random((len(j),2)),1); bc=np.column_stack([u[:,0],u[:,1]-u[:,0],1-u[:,1]]); gp=(tri[j]*bc[...,None]).sum(1); gs=(sky[fl[j]]*bc[...,None]).sum(1); gl=(lam[fl[j]]*bc[...,None]).sum(1); ok=M_[np.clip(((gp[:,2]-Z0)/ST).astype(int),0,2599),np.clip(((gp[:,0]-X0)/ST).astype(int),0,2999)]==0; gp,gs,gl,j=gp[ok],gs[ok],gl[ok],j[ok]; gd=np.concatenate([off(q[:,[0,2]]) for q in np.array_split(gp,40)]); ok=(R.random(len(gd))<THICK(gd)/THICK(dd[j]))&(gp[:,0]>-54); gp,gs,gl,j,gd=gp[ok],gs[ok],gl[ok],j[ok],gd[ok]; gk=np.where(gd<9,0,np.where(gd<40,1,2)); size=np.where(gd<4.5,.112,np.where(gd<9,.116,np.where(gd<18,.10,np.where(gd<40,.16,.28))))*R.uniform(.6,1.4,len(j))*(.8+.4*np.sin(gp[:,0]*2.1+np.sin(gp[:,2]*1.7)*2)*np.sin(gp[:,2]*2.6))
-import leaf; pal=leaf.palette(18,(60,620,800,1000),len(j)); lum=pal@np.array([.3,.6,.1]); hue=pal/np.maximum(lum[:,None],1e-3); hue/=np.median(hue,0); patch=.5+.5*np.sin(gp[:,0]*.9+np.sin(gp[:,2]*1.3)*1.7)*np.sin(gp[:,2]*1.1+gp[:,0]*.4); ca=np.array([.056,.074,.022])*np.clip(lum,.35,2.6)[:,None]**.4*np.clip(hue,.6,1.6)**.5*(.8+.4*patch)[:,None]
+fl=F[(K[F]==12).all(1)&(Nn[F][:,:,1].min(1)>.7)]; tri=P[fl]; a=np.linalg.norm(np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0]),axis=1)/2; m=tri.mean(1); THICK=lambda q: np.where(q<4.5,330,np.where(q<9,185,np.where(q<18,90,np.where(q<40,44,20)))); dd=np.minimum.reduce([off(q[:,[0,2]]) for q in (m,tri[:,0],tri[:,1],tri[:,2])]); vis=(tri[:,:,0].max(1)>-121)&(tri[:,:,0].min(1)<75); 
+import yards as YD_                                     # before the houses farther off the lawn is as thick as it looks from the street
+FRONT=lambda q: np.max([(np.abs(l_[:,0])<9.2)&(l_[:,2]>-.5)&(l_[:,2]<10.8) for l_ in (YD_.PL.inn(h_,q) for h_ in YD_.YARDS)],0)
+dens=np.maximum(THICK(dd),np.where((dd>18)&(np.maximum.reduce([FRONT(q) for q in (m,tri[:,0],tri[:,1],tri[:,2])])|(np.ptp(tri[...,0],1)>6)),64,0))*vis; num=R.poisson(a*dens); X0,Z0,ST=-125.,-60.,.05; import cv2; M_=np.zeros((2600,4300),np.uint8); up_=(Nn[F][:,:,1].min(1)>.6)&(P[F][:,:,1].max(1)>-.03)&(P[F][:,:,1].max(1)<3.2)&np.isin(K[F[:,0]],(3,4,7,2,8,13))&~np.isin(S['I'][F[:,0]],[BN.index(q) for q in BN if q.endswith('_Mailbox')]); [cv2.fillPoly(M_,[q],1) for q in np.round((P[F[up_]][:,:,[0,2]]-[X0,Z0])/ST).astype(np.int32)]; M_=cv2.erode(cv2.dilate(M_,np.ones((3,3))),np.ones((3,3))); j=np.repeat(np.arange(len(fl)),num); u=np.sort(R.random((len(j),2)),1); bc=np.column_stack([u[:,0],u[:,1]-u[:,0],1-u[:,1]]); gp=(tri[j]*bc[...,None]).sum(1); gs=(sky[fl[j]]*bc[...,None]).sum(1); gl=(lam[fl[j]]*bc[...,None]).sum(1); ok=M_[np.clip(((gp[:,2]-Z0)/ST).astype(int),0,2599),np.clip(((gp[:,0]-X0)/ST).astype(int),0,4299)]==0; gp,gs,gl,j=gp[ok],gs[ok],gl[ok],j[ok]; gd=np.concatenate([off(q[:,[0,2]]) for q in np.array_split(gp,40)]); fr_=FRONT(gp); ok=(R.random(len(gd))<np.maximum(THICK(gd),np.where(fr_&(gd>16),64,0))/dens[j])&(gp[:,0]>-121); gp,gs,gl,j,gd,fr_=gp[ok],gs[ok],gl[ok],j[ok],gd[ok],fr_[ok]; gk=np.where(gd<9,0,np.where(gd<40,1,2)); size=np.where(gd<4.5,.116,np.where(gd<9,.122,np.where(gd<18,.10,np.where(fr_,.132,np.where(gd<40,.135,.20)))))*R.uniform(.6,1.4,len(j))*(.8+.4*np.sin(gp[:,0]*2.1+np.sin(gp[:,2]*1.7)*2)*np.sin(gp[:,2]*2.6))
+WILD=np.zeros(len(gp))
+for h_,Y_ in YD_.YARDS.items():                          # mown short, let go, or anything between: height, how many blades, how much of it has gone to seed
+    q=YD_.PL.inn(h_,gp); m_=(np.abs(q[:,0])<8.9)&(q[:,2]>-1)&(q[:,2]<10.6); a_,b_,c_=Y_['lawn']; r_=R.random(m_.sum()); size[m_]*=a_; WILD[m_]=(r_<c_); size[m_]=np.where(r_<c_,size[m_]*1.9,size[m_])
+import leaf; pal=leaf.palette(18,(60,620,800,1000),len(j)); lum=pal@np.array([.3,.6,.1]); hue=pal/np.maximum(lum[:,None],1e-3); hue/=np.median(hue,0); patch=.5+.5*np.sin(gp[:,0]*.9+np.sin(gp[:,2]*1.3)*1.7)*np.sin(gp[:,2]*1.1+gp[:,0]*.4); ca=np.array([.056,.074,.022])*np.clip(lum,.35,2.6)[:,None]**.4*np.clip(hue,.6,1.6)**.5*(.8+.4*patch)[:,None]; ca=np.where(WILD[:,None]>0,ca*np.array([2.3,1.7,1.5]),ca)
+in_=(~YD_.PL.free(gp)); print('blades on a walk or a drive, taken out:',in_.sum()); keep_=~in_; gp,gs,gl,j,gd,gk,size,ca,WILD=gp[keep_],gs[keep_],gl[keep_],j[keep_],gd[keep_],gk[keep_],size[keep_],ca[keep_],WILD[keep_]
 fence=0; splats('grass',gp,np.column_stack([np.zeros(len(j)),np.ones(len(j)),np.zeros(len(j))]),size,R.random(len(j))*6.28,ca*gs*1.25,(ca*gl)@np.array([.6,.35,.05])*1.6,R.integers(0,256,len(j)).astype(np.uint8),9.,gk)
 import build as BB
 lk=(K==15); q=P[lk]; key=np.unique(np.round(q/.45).astype(int),axis=0,return_inverse=True)[1].ravel(); cc=np.stack([np.bincount(key,q[:,j])/np.bincount(key) for j in range(3)],1); done=[]

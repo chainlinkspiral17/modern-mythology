@@ -10,5 +10,6 @@ python3 "$H/sky_light.py"; python3 "$H/sky.py"; python3 "$H/skyfit.py"          
 python3 "$H/tex.py"; cp surf.png real_surf.png; cp slope.png real_slope.png; python3 "$H/band.py"    # brick, slate, wood, concrete, asphalt, and his tones for each; the water tower's band
 python3 "$H/panes.py"                                                                                # his lit rooms, for behind the glass (needs panes_old.png)
 python3 "$H/leaf.py"; python3 "$H/build.py"                                                          # what everything is made of; leaves on their branches
+python3 "$H/check_plan.py"; python3 "$H/plan_draw.py" plan.png                                       # every house by the one plan (plan.py), or the build stops here; the street from above, to look at
 python3 "$H/bake.py" sky 22 2 & python3 "$H/bake.py" lamp 22 2 & wait                                # the light, once
 python3 "$H/cover.py"; python3 "$H/check_way.py"; python3 "$H/pack.py"                              # what is buried; does the way hold; lighter shapes for farther off, and the file

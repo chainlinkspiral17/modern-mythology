@@ -18,6 +18,7 @@ uniform vec4 tower = vec4(46.0, 38.0, 15.86, 19.36);   // where its water tower 
 varying vec3 at;
 varying vec3 facing;
 varying vec3 own;
+varying float joint;                                 // where a walk's concrete meets a drive's: 0.5 on the line, a quarter for every meter off it
 varying flat float kind;
 varying vec3 from_sky;
 varying vec3 from_lamp;
@@ -34,12 +35,30 @@ void vertex() {
 	own = pow(CUSTOM0.rgb, vec3(2.0));
 	kind = floor(CUSTOM0.a * 255.0 + 0.5);
 	from_sky = CUSTOM1.rgb;
+	joint = CUSTOM1.a;
 	from_lamp = CUSTOM2.rgb;
 	vec3 n = vec3(UV2, 1.0 - abs(UV2.x) - abs(UV2.y));
 	if (n.z < 0.0) { n.xy = (1.0 - abs(n.yx)) * vec2(n.x >= 0.0 ? 1.0 : -1.0, n.y >= 0.0 ? 1.0 : -1.0); }
 	lamp_way = normalize(n);
 }
 
+// stones, drops: one to a cell, `per` cells to a meter up close; farther off fewer and larger, so that none is ever smaller than the eye can hold still
+// (a point smaller than a dot of the screen comes and goes as the camera moves). x: how near the middle of one, y: its wet top, z: which one
+vec3 grains_at(vec2 p, float tall, vec2 lean) {
+	vec2 c = floor(p);
+	vec2 o = fract(p) - 0.5 - (vec2(hash2(c + 3.0), hash2(c + 9.0)) - 0.5) * 0.5;
+	float r = mix(0.16, 0.40, hash2(c + 5.0)) * tall;
+	return vec3(smoothstep(0.55, 0.1, length(o)), smoothstep(r, r * 0.30, length(o + lean)), hash2(c));
+}
+vec3 grains(vec2 spot, float per, float foot, float tall, vec2 lean) {
+	float l = max(log2(max(foot * per * 4.0, 0.001)), 0.0);
+	float s0 = per / exp2(floor(l));
+	vec3 a = grains_at(spot * s0, tall, lean);
+	vec3 b = grains_at(spot * s0 * 0.5 + 0.37, tall, lean);
+	a.y *= step(0.60, a.z);
+	b.y *= step(0.60, b.z);
+	return mix(a, b, smoothstep(0.0, 1.0, fract(l)));
+}
 void fragment() {
 	vec3 eye = CAMERA_POSITION_WORLD;
 	vec3 to = eye - at;
@@ -91,7 +110,7 @@ void fragment() {
 			q *= mix(vec3(1.0), t2.rgb * 2.0, 0.8);
 		}
 		base *= q;
-		vec4 sq = texture(slope, vec3(st, float(layer)));
+		vec4 sq = texture(slope, vec3(st, float(layer)), is_ground ? 1.5 : 0.35);      // a grain finer than the screen's own dots would crawl
 		vec2 s = (sq.rg - 0.5) / 0.4;
 		if (k == 0 || k == 1 || k == 5) {
 			float far_ = smoothstep(18.0, 46.0, d);
@@ -125,30 +144,42 @@ void fragment() {
 	else if (k == 14) { shine = 0.75; dull = 1.5; metal = own * 0.75; }
 	else if (k == 8) { shine = 0.30; dull = 4.0; }
 	else if (k == 18) { shine = 0.35; dull = 5.0; }
-	else if (k == 1) { shine = 0.42 * wet; dull = 3.2; base *= mix(vec3(1.0), vec3(0.70, 0.72, 0.68), wet); }
+	else if (k == 1) { shine = 0.62 * wet; dull = 3.2; base = mix(base, vec3(dot(base, vec3(0.33))) * vec3(0.98, 1.0, 1.05), 0.65) * mix(1.0, 0.68, wet); }      // grey slate
 	else if (k == 2 || k == 5 || k == 0) { shine = 0.16 * wet; dull = 6.0; }
+	float crack = 0.0;
+	float foot_ = max(length(dFdx(at)), length(dFdy(at)));      // how much of the ground one dot of the screen covers
 	if (k == 4) {                                      // joints across the road, and the cracks that wander between them
 		float j = abs(fract(at.x / 6.1 + 0.012 * sin(at.z * 1.3)) - 0.5) * 6.1;
-		float cr = abs(soft2(at.xz * 0.42 + 3.0) + 0.35 * soft2(at.xz * 1.9) - 0.68);
-		float line = max(1.0 - smoothstep(0.006, 0.022, abs(j - 0.02)), (1.0 - smoothstep(0.002, 0.009, cr)) * step(0.5, soft2(at.xz * 0.21 + 11.0)));
+		float cr = abs(soft2(at.xz * 0.42 + 3.0) + 0.35 * soft2(at.xz * 1.9) + 0.10 * soft2(at.xz * 7.0) + 0.05 * soft2(at.xz * 19.0) - 0.755);
+		float fw = foot_ * 1.2;
+		float fc = fwidth(cr) * 1.4;
+		float line = max((1.0 - smoothstep(0.006, 0.022 + fw, abs(j - 0.02))) * 0.022 / (0.022 + fw * 0.6), (1.0 - smoothstep(0.003, 0.012 + fc, cr)) * 0.012 / (0.012 + fc * 0.6) * smoothstep(0.42, 0.52, soft2(at.xz * 0.21 + 11.0)));
+		float cr2 = abs(soft2(at.xz * 0.9 + 31.0) + 0.45 * soft2(at.xz * 3.7 + 5.0) + 0.10 * soft2(at.xz * 13.0) - 0.79);       // finer ones that branch off them
+		float fd = fwidth(cr2) * 1.4;
+		line = max(line, (1.0 - smoothstep(0.002, 0.012 + fd, cr2)) * 0.012 / (0.012 + fd * 0.6) * smoothstep(0.56, 0.64, soft2(at.xz * 0.33 + 41.0)) * 0.6);
+		crack = line;
+		float patch_ = soft2(at.xz * 0.23 + 61.0) * 0.6 + soft2(at.xz * 0.9 + 17.0) * 0.4;           // tar put down at other times: lighter, darker
+		base *= mix(0.72, 1.35, smoothstep(0.34, 0.66, patch_));
 		base *= mix(1.0, 0.15, line);
 		h -= line * 0.4;
 	}
 	float seam = 0.0;
-	if (k == 3 && is_ground && n.y > 0.5 && at.y > 0.05 && at.y < 0.10) {
-		vec2 g = vec2(at.x / 1.5, at.z);                 // the walk: a tooled joint each step and a half; a drive: slabs of three meters
+	if (k == 3 && is_ground && n.y > 0.5 && at.y > 0.015 && at.y < 0.10) {      // (0.015: down through the cut in the curb)
+		vec2 way = UV;                                   // along the street, and out from its middle: round the bulb both turn with it
+		vec2 g = vec2(way.x / 1.5, way.y);                 // the walk: a tooled joint each step and a half; a drive: slabs of three meters
 		float jx = abs(fract(g.x + 0.5) - 0.5) * 1.5;
-		float side_ = abs(abs(at.z) - 5.0);
-		if (abs(at.z) > 5.02) {
-			jx = min(abs(fract((abs(at.z) - 5.0) / 2.6 + 0.5) - 0.5) * 2.6, side_);
+		float side_ = abs(abs(way.y) - 5.0);
+		if (abs(way.y) > 5.02) {
+			jx = min(abs(fract((abs(way.y) - 5.0) / 2.6 + 0.5) - 0.5) * 2.6, side_);
 			jx = min(jx, abs(own.b - 0.5) < 0.0 ? 9.0 : 9.0);
 		} else { jx = min(jx, side_); }
+		if (joint > 0.01) { jx = min(jx, abs(joint - 0.5) * 4.0); }
 		float aa = fwidth(jx) + 0.0015;
 		seam = 1.0 - smoothstep(0.006, 0.010 + aa, jx);
 		float lip = smoothstep(0.012, 0.03, jx) * (1.0 - smoothstep(0.045, 0.075, jx));
 		float stain = soft2(at.xz * 0.8) * 0.5 + soft2(at.xz * 2.9 + 5.0) * 0.3 + soft2(at.xz * 9.0) * 0.2;
-		base *= mix(vec3(0.50, 0.44, 0.38), vec3(1.0, 0.97, 0.92), smoothstep(0.25, 0.68, stain)) * (1.0 + 0.10 * lip) * (0.93 + 0.14 * hash2(floor(vec2(g.x + 0.5, step(5.02, abs(at.z)) * floor((abs(at.z) - 5.0) / 2.6 + 0.5)))));
-		base *= mix(0.42, 1.0, smoothstep(0.0, 0.10, abs(abs(at.z) - 5.02) + 0.06 * soft2(at.xz * 7.0) - 0.02 + step(5.05, abs(at.z))));   // soil against the lawn
+		base *= mix(vec3(0.50, 0.44, 0.38), vec3(1.0, 0.97, 0.92), smoothstep(0.25, 0.68, stain)) * (1.0 + 0.10 * lip) * (0.93 + 0.14 * hash2(floor(vec2(g.x + 0.5, step(5.02, abs(way.y)) * floor((abs(way.y) - 5.0) / 2.6 + 0.5)))));
+		base *= mix(0.42, 1.0, smoothstep(0.0, 0.10, abs(abs(way.y) - 5.02) + 0.06 * soft2(at.xz * 7.0) - 0.02 + step(5.05, abs(way.y))));   // soil against the lawn
 		base *= mix(1.0, 0.10, seam);
 		h -= seam * 0.6;
 	}
@@ -160,7 +191,7 @@ void fragment() {
 		if (abs(length(o) - 5.0) < 0.12 && at.y > tower.z && at.y < tower.w) { base = texture(band, vec2(fract(a / PI + 0.5), 1.0 - (at.y - tower.z) / (tower.w - tower.z))).rgb * 0.82; }
 	}
 	if (k == 17) { base = vec3(0.95, 0.50, 0.07) * (0.55 + 0.75 * soft2(at.xz * 6.0)) * step(0.22, soft2(at.xz * 11.0) + h * 0.3); }
-	if (k == 12) { base = vec3(0.012, 0.016, 0.006); }
+	if (k == 12) { base = own; }
 	vec3 c = base * (sl * dawn + ll * lamps + sunned(m, at, from_sky * from_sky * 2.0));
 	float open_ = clamp(dot(sl, vec3(0.33)) * 5.0, 0.0, 1.0);
 	if (clay > 0.5 && clay < 1.5) {
@@ -183,7 +214,7 @@ void fragment() {
 		float w = wet * (k == 3 ? 0.80 : 1.0);
 		c *= mix(vec3(1.0), k == 3 ? vec3(0.66, 0.58, 0.52) : (k == 17 ? vec3(0.9) : vec3(0.27, 0.215, 0.275)), w);
 		vec2 grain = m.xz - n.xz;
-		vec2 fine = (texture(slope, vec3(at.xz * 1.9, 4.0)).rg - 0.5) * vec2(2.5, -2.5);
+		vec2 fine = (texture(slope, vec3(at.xz * 1.9, 4.0), 1.5).rg - 0.5) * vec2(2.5, -2.5);
 		vec2 bent = (grain * 2.2 + fine * 1.1) * mix(1.0, 0.14, pool) * (k == 3 ? 0.55 : 1.0);
 		vec2 fwd = normalize(-to.xz);
 		float low = clamp(to.y, 0.02, 1.0);
@@ -200,7 +231,11 @@ void fragment() {
 		vec3 clear_ = pow(texture(mirror, clamp(s + o, vec2(0.002), vec2(0.998))).rgb, vec3(2.2));
 		vec3 drawn = pow(texture(mirror_soft, clamp(s + o * vec2(1.0, 0.4), vec2(0.002), vec2(0.998))).rgb, vec3(2.2)) * 14.0;
 		float grit = clamp(0.5 + (along * 1.6 + side * 0.6) * mix(1.6, 0.5, smoothstep(4.0, 30.0, d)), 0.0, 1.0);
-		drawn *= mix(0.14, 6.6, pow(grit, 2.9) * 1.5) * (k == 3 ? 1.15 : 1.0);
+		// the surface breaks the streaks: water stands in some of it, stones stand out of the rest
+		float brk = soft2(at.xz * vec2(1.7, 2.6)) * 0.34 + mix(soft2(at.xz * vec2(5.3, 8.1) + 9.0), 0.5, smoothstep(0.03, 0.09, foot_)) * 0.36 + mix(soft2(at.xz * 23.0), 0.5, smoothstep(0.012, 0.035, foot_)) * 0.30;
+		brk = mix(smoothstep(0.34, 0.64, brk), 0.62, smoothstep(26.0, 60.0, d));
+		drawn *= k == 3 ? mix(0.45, 1.35, brk) : mix(0.26, 1.7, brk);
+		drawn *= mix(0.14, 6.6, pow(grit, 2.6) * 1.45) * (k == 3 ? 1.15 : 1.0);
 		vec3 seen = mix(drawn, clear_, mix(0.18, 0.80, pool));
 		seen *= 1.25 + 1.9 * smoothstep(0.22, 0.8, dot(seen, vec3(0.33)));    // lamps are brighter than the screen can say
 		seen /= 1.0 + 0.85 * max(max(seen.r, seen.g), seen.b);                 // bright, and still gold
@@ -208,32 +243,32 @@ void fragment() {
 		float f = (k == 4 ? 0.12 : 0.05) + 0.85 * pow(1.0 - clamp(dot(mm, to), 0.0, 1.0), 4.0) * (1.0 - 0.8 * seam) + 0.12 * pool + (k == 3 ? 0.17 : 0.0);
 		seen = mix(seen, vec3(dot(seen, vec3(0.3, 0.55, 0.15))) * vec3(1.06, 0.93, 1.03), 0.42 * (1.0 - smoothstep(0.10, 0.5, seen.r - seen.b)));   // the sky in it goes to violet grey, the lamps stay gold
 		if (k == 3) { seen = mix(seen, vec3(dot(seen, vec3(0.3, 0.55, 0.15))) * vec3(1.05, 0.97, 0.98), 0.22); }      // concrete takes less of it, and paler
+		if (k == 4) {                                  // stones the size of a fingernail, each with its own wet top
+			vec3 g = grains(at.xz, 62.0, foot_, 1.0, fwd * 0.10);
+			float near_ = smoothstep(45.0, 6.0, d);
+			c *= mix(1.0, mix(0.62, 1.50, g.x * (0.4 + 0.6 * g.z)), near_ * (1.0 - pool));
+			c += g.y * near_ * (1.0 - 0.7 * pool) * (drawn * 0.22 + clear_ * 0.30 + vec3(0.040, 0.028, 0.040) * dawn * 0.35) * wet;
+		}
 		if (k == 3) {                                  // damp concrete: darker where the wet has soaked in, and a fine glitter of drops on its grain
 			float soak = smoothstep(0.34, 0.66, soft2(at.xz * 1.15 + 21.0) * 0.55 + soft2(at.xz * 3.7) * 0.30 + soft2(at.xz * 11.0) * 0.15);
 			c *= mix(1.12, 0.60, soak);
-			vec2 gp = at.xz * 95.0;
-			vec2 gc = floor(gp);
-			vec2 go = fract(gp) - 0.5 - (vec2(hash2(gc + 3.0), hash2(gc + 9.0)) - 0.5) * 0.6;
-			float gr = mix(0.12, 0.34, hash2(gc + 5.0));
-			float drop = step(0.80, hash2(gc)) * smoothstep(gr, gr * 0.5, length(go)) * smoothstep(9.0, 3.0, d) * (0.4 + 0.6 * soak);
+			vec3 g = grains(at.xz + 5.0, 95.0, foot_, 0.8, vec2(0.0));
+			float drop = g.y * step(0.35, g.z) * smoothstep(16.0, 4.0, d) * (0.4 + 0.6 * soak);
 			c += drop * (drawn * 0.30 + vec3(0.075, 0.050, 0.060) * dawn * 0.5) * wet;
 		}
-		c = c * (1.0 - f * w * 0.8) + seen * f * w * mix(0.80, 1.0, pool);
+		c = c * (1.0 - f * w * 0.8) + seen * f * w * mix(0.80, 1.0, pool) * (1.0 - 0.75 * crack);
+		c *= 1.0 - 0.55 * crack;
 	} else if (shine > 0.0) {
 		float bead = 0.0;
 		if ((k == 13 || k == 9 || k == 2) && d < 16.0) {
-			vec2 bp = (abs(n.y) > 0.6 ? at.xz : vec2(dot(at, u), at.y)) * 85.0;
-			vec2 bc = floor(bp);
-			float bl = hash2(bc);
-			vec2 bo = fract(bp) - 0.5 - (vec2(hash2(bc + 3.0), hash2(bc + 9.0)) - 0.5) * 0.5;
-			float br = mix(0.10, 0.30, hash2(bc + 5.0));
-			bead = step(0.66, bl) * smoothstep(br, br * 0.6, length(bo)) * smoothstep(16.0, 6.0, d);
+			vec3 g = grains(abs(n.y) > 0.6 ? at.xz : vec2(dot(at, u), at.y), 85.0, foot_, 0.8, vec2(0.0));
+			bead = g.y * smoothstep(16.0, 6.0, d) * (0.4 + g.z);
 		}
 		vec3 r = reflect(-to, m);
 		float f = metal.r + (1.0 - metal.r) * pow(1.0 - clamp(dot(m, to), 0.0, 1.0), 5.0);
 		if (k == 13 || k == 9) { f = max(f, 0.075); }
 		if (k == 14) { f = mix(clamp(dot(own, vec3(0.33)) * 1.5, 0.04, 0.6), 1.0, pow(1.0 - clamp(dot(m, to), 0.0, 1.0), 5.0)); }
-		vec3 env = r.y > 0.0 ? (k == 1 ? calm(skyward(r, dull)) * 0.9 : skyward(r, max(dull, (k == 13 || k == 9) ? 1.6 : 0.0))) : mix(skyward(vec3(r.x, 0.03, r.z), 4.0) * 0.35, vec3(0.02, 0.018, 0.022), smoothstep(0.0, -0.5, r.y));
+		vec3 env = r.y > 0.0 ? (k == 1 ? mix(calm(skyward(r, dull)), vec3(dot(skyward(r, dull), vec3(0.33))) * vec3(0.92, 0.98, 1.08), 0.6) * 0.9 : skyward(r, max(dull, (k == 13 || k == 9) ? 1.6 : 0.0))) : mix(skyward(vec3(r.x, 0.03, r.z), 4.0) * 0.35, vec3(0.02, 0.018, 0.022), smoothstep(0.0, -0.5, r.y));
 		if (k == 13 || k == 9 || k == 19 || k == 14) {     // what a car shows is the street: a dark line of roofs and trees, lit windows in it, wet road under it
 			float az = atan(r.x, -r.z);
 			float line = 0.07 + 0.05 * soft2(vec2(az * 3.0, 1.0)) + 0.035 * soft2(vec2(az * 13.0, 4.0));
@@ -246,7 +281,7 @@ void fragment() {
 		float power = mix(420.0, 24.0, clamp(dull / 6.0, 0.0, 1.0));
 		vec3 spot = ll * pow(max(dot(m, half_), 0.0), power) * (power + 8.0) * 0.022;
 		c = c * (1.0 - f * shine) + (env * dawn * mix(open_, 1.0, 0.35) * f * (k == 13 ? 0.78 : 1.0) + spot * mix(0.35, 1.0, f)) * shine;
-		c += bead * 0.42 * (vec3(0.05, 0.035, 0.045) * dawn * open_ + ll * vec3(1.0, 0.8, 0.6) * 0.9) * (0.4 + hash2(floor((abs(n.y) > 0.6 ? at.xz : vec2(dot(at, u), at.y)) * 85.0) + 17.0));
+		c += bead * 0.42 * (vec3(0.05, 0.035, 0.045) * dawn * open_ + ll * vec3(1.0, 0.8, 0.6) * 0.9);
 	}
 	if (clay > 1.5) { ALBEDO = depth_grey(d); }
 	else { ALBEDO = shown(c, k == 18 ? d * 0.45 : d); }

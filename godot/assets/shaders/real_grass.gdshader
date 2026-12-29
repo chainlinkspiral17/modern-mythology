@@ -25,15 +25,16 @@ void vertex() {
 	vec3 w = p + q;
 	if (drop) {
 		up = 1.0;
-		vec2 o = UV2 * max(size * 0.036, d0 * 0.00058) * step(d0, 30.0);
+		float few = min(1.0, pow(8.0 / max(d0, 0.1), 1.3));             // farther off fewer show, each of them large enough to hold still; they shrink away, none goes out at once
+		vec2 o = UV2 * max(size * 0.036, d0 * 0.00085) * smoothstep(0.0, 0.10, few - 0.95 * fract(e.b * 53.7 + UV.x * 1.7)) * smoothstep(32.0, 20.0, d0);
 		w += INV_VIEW_MATRIX[0].xyz * o.x + INV_VIEW_MATRIX[1].xyz * o.y;
 	}
 	float d = distance(w, CAMERA_POSITION_WORLD);
 	float luck = fract(e.b * 7.3 + UV.x * 5.17);
 	vec3 lit = (calm(c.rgb * c.rgb * 0.6) * dawn + e.g * e.g * 0.8 * vec3(0.62, 0.42, 0.13) * lamps) * mix(0.07, 1.35, up * up * 0.5 + up * 0.5) * mix(0.6, 3.4, luck * luck) * vec3(1.34, 1.42, 0.80);
 	if (drop) {
-		float shine_ = step(0.64, fract(e.b * 13.7 + UV.x * 3.1));
-		lit = shine_ * mix(0.6, 2.8, fract(e.b * 31.1)) * (vec3(0.34, 0.28, 0.27) * (0.3 + 2.0 * dot(c.rgb * c.rgb * 0.6 * dawn, vec3(4.0))) + vec3(1.0, 0.60, 0.22) * e.g * e.g * 7.0 * lamps) + lit;
+		float shine_ = step(0.70, fract(e.b * 13.7 + UV.x * 3.1));
+		lit = shine_ * mix(0.5, 2.3, fract(e.b * 31.1)) * (vec3(0.34, 0.28, 0.27) * (0.3 + 2.0 * dot(c.rgb * c.rgb * 0.6 * dawn, vec3(4.0))) + vec3(1.0, 0.60, 0.22) * e.g * e.g * 7.0 * lamps) + lit;
 	}
 	paint = clay > 1.5 ? depth_grey(d) : (clay > 0.5 ? vec3(pow(dot(c.rgb * c.rgb * 0.6, vec3(0.33)) * 9.0 * mix(0.3, 1.2, up) * dawn + e.g * e.g * 1.5, 0.4545)) : shown(lit, d));
 	POSITION = PROJECTION_MATRIX * VIEW_MATRIX * vec4(w, 1.0);

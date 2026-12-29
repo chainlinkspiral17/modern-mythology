@@ -15,6 +15,10 @@ void vertex() {
 	vec3 p = low + span * vec3(two(a.rg), two(a.ba), two(b.rg));
 	vec3 n = unfold(b.ba);
 	float size = 0.004 * exp2(floor(c.a * 255.0 + 0.5) / 32.0) * grown(INSTANCE_ID);
+	int sort = int(e.a * 255.0 + 0.5);                                 // 3: fallen leaves; 8 and more: petals
+	bool fallen = sort == 3;
+	bool petal = sort > 7;
+	if (fallen) { size *= 0.66; }
 	float turn = e.r * TAU;
 	float gust = sin(clock * 0.9 + p.x * 0.35 + p.z * 0.22) * 0.5 + sin(clock * 2.1 + p.x * 1.1 - p.y * 0.8) * 0.3;
 	p += vec3(0.030, 0.008, 0.018) * gust * breeze * smoothstep(1.5, 5.0, p.y);
@@ -36,7 +40,14 @@ void vertex() {
 	lit += sun_light * sun * high * open_ * (0.42 * max(dot(n, sun_way), 0.0) * step(0.30, e.b) + 0.55 * through * step(0.45, e.b) + 0.09 * step(0.86, e.b)) * 0.8;
 	lit += vec3(0.30, 0.24, 0.30) * dawn * open_ * (0.22 * step(0.72, e.b) + 0.05) * edge;
 	lit += vec3(1.0, 0.55, 0.18) * e.g * e.g * lamps * smoothstep(0.55, 0.9, e.b) * 1.5;
-	if (p.y < 0.25) { lit = (sky_ * dawn * 1.5 + lamp_) * vec3(1.25, 0.72, 0.42) * mix(0.35, 1.5, e.b); }      // fallen: brown, wet, no light through them
+	if (petal) {                                                       // a petal keeps its own color, by daylight and by lamplight; it does not shine through or turn green
+		vec3 hue = c.rgb * c.rgb / max(dot(c.rgb * c.rgb, vec3(0.3, 0.6, 0.1)), 1e-4);
+		vec3 own = c.rgb * c.rgb * 0.6;
+		own = mix(vec3(dot(own, vec3(0.3, 0.6, 0.1))), own, 0.80);         // dawn takes some of the color
+		hue = mix(vec3(1.0), hue, 0.80);
+		lit = own * dawn * mix(1.1, 2.1, e.b) + e.g * e.g * 0.8 * vec3(1.0, 0.66, 0.36) * min(hue, vec3(3.0)) * lamps * 1.5;
+	}
+	if (fallen) { lit = (sky_ * dawn * 1.5 + lamp_) * vec3(0.92, 0.62, 0.42) * mix(0.35, 1.3, e.b); }      // fallen: brown, wet, no light through them
 	paint = clay > 1.5 ? depth_grey(d) : (clay > 0.5 ? vec3(pow(dot(c.rgb * c.rgb * 0.6, vec3(0.33)) * 9.0 * dawn + e.g * e.g * 2.0, 0.4545)) : shown(lit, d));
 	POSITION = PROJECTION_MATRIX * VIEW_MATRIX * vec4(w, 1.0);
 }

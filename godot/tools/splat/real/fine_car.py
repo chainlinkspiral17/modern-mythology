@@ -3,12 +3,12 @@ round arches, a roof that runs into its pillars, glass behind its rubber, wheels
 import numpy as np, math
 from scipy.interpolate import PchipInterpolator as Pch
 BODY,GLASS,RUB,METAL,LAMP_,LENS=13,9,8,14,8,19
-KINDS={'sedan':dict(L=4.6,hw=.90,sill=.26,r=.33,axle=(.92,3.62),belt=((0,.66),(.10,.76),(.55,.855),(1.30,.935),(2.4,.965),(3.55,1.005),(4.40,1.010),(4.54,.98),(4.6,.90)),glass=((1.18,.93),(1.95,1.44),(3.05,1.46),(3.95,1.00)),roof=1.46,pillars=(2.62,),rear=.115,front=.075),
+KINDS={'sedan':dict(L=4.85,hw=.91,sill=.235,r=.345,axle=(.90,3.70),belt=((0,.60),(.07,.74),(.30,.875),(.70,.965),(1.22,1.02),(2.4,1.045),(3.6,1.075),(4.35,1.090),(4.74,1.075),(4.82,1.035),(4.85,.96)),glass=((1.14,1.015),(2.06,1.455),(3.26,1.480),(4.34,1.105)),roof=1.495,pillars=(2.52,),rear=.115,front=.075),      # the car he paints: a long low roof that runs down into a short deck
  'pickup':dict(L=5.7,hw=.98,sill=.44,r=.41,axle=(1.02,4.62),belt=((0,.94),(.07,1.06),(.45,1.12),(1.42,1.15),(2.4,1.16),(3.72,1.16),(3.95,1.155),(5.7,1.15)),glass=((1.34,1.14),(2.00,1.80),(3.50,1.84),(3.74,1.18)),roof=1.86,pillars=(2.72,),rear=.13,front=.075),
  'suv':dict(L=4.5,hw=.92,sill=.34,r=.37,axle=(.90,3.58),belt=((0,.80),(.08,.95),(.45,1.03),(1.20,1.07),(2.4,1.08),(4.2,1.10),(4.42,1.08),(4.5,.98)),glass=((1.10,1.06),(1.72,1.66),(4.02,1.70),(4.40,1.10)),roof=1.72,pillars=(2.36,3.36),rear=.10,front=.075)}
 STEPS=((0,0),(.40,.37),(1.10,.98),(1.72,1.50),(1.90,1.62))
 PICK=((0,0),(.60,.60),(1.16,1.30),(1.86,1.72),(2.0,1.84))
-CARS=[('Home_Jim_Truck_Body',(.17,.18,.21),'pickup',5.6,1,PICK),('Home_Ben_Truck_Body',(.34,.38,.32),'pickup',5.6,-1,((0,0),(1.16,1.16),(1.86,1.76),(2.0,1.9))),('Home_1402_Car_Body',(.34,.36,.40),'sedan',4.5,1,None),('Home_1408_Car_Body',(.46,.16,.14),'suv',4.5,1,STEPS),('Salinas_Car_Body',(.72,.73,.72),'suv',4.4,1,STEPS),('Home_1420_Car_Body',(.42,.42,.44),'suv',4.1,1,STEPS),('Home_Caldwell_Suv_Body',(.40,.41,.43),'suv',4.5,-1,STEPS)]
+CARS=[('Home_Jim_Truck_Body',(.17,.18,.21),'pickup',5.6,1,PICK),('Home_Ben_Truck_Body',(.34,.38,.32),'pickup',5.6,-1,((0,0),(1.16,1.16),(1.86,1.76),(2.0,1.9))),('Home_1402_Car_Body',(.34,.36,.40),'sedan',4.65,1,None),('Home_1408_Car_Body',(.46,.16,.14),'suv',4.5,1,STEPS),('Salinas_Car_Body',(.72,.73,.72),'suv',4.4,-1,STEPS),('Home_1420_Car_Body',(.42,.42,.44),'suv',4.1,1,STEPS),('Home_Caldwell_Suv_Body',(.40,.38,.23),'pickup',5.6,-1,((0,0),(1.16,1.16),(1.86,1.76),(2.0,1.9))),('Dawn_Miller_Suv_Body',(.30,.32,.36),'suv',4.5,1,STEPS)]     # (across the street, where he paints it: the olive pickup)
 lin=lambda c: np.where(np.asarray(c)<=.04045,np.asarray(c)/12.92,((np.asarray(c)+.055)/1.055)**2.4)
 class Skin:
     def __init__(s,step=1): s.T=[];s.N=[];s.C=[];s.K=[];s.step=step
@@ -35,8 +35,8 @@ class Skin:
         c,h=np.array(c,float),np.array(h,float); r=min(r,*(h*.98)); a=np.linspace(0,2*np.pi,25)[:-1]; t=np.linspace(-np.pi/2,np.pi/2,9); d=np.stack([np.outer(np.cos(t),np.cos(a)),np.outer(np.cos(t),np.sin(a)),np.outer(np.sin(t),np.ones(24))],-1); 
         e=np.sign(np.where(np.abs(d)<1e-6,1,d)); P=c+e*(h-r)+d*r; s.grid(to(P),col,k,to(c[None,None])[0,0],closed=True,N=None)
 NEAR=('Home_1402_Car_Body','Home_1408_Car_Body','Home_Jim_Truck_Body')
-PLATE={'sedan':'HC 42','suv':'HC 48','pickup':'HC 14'}
-def car(kind,col,S=None):
+PLATE={'Home_Jim_Truck_Body':'HC 14','Home_Ben_Truck_Body':'HC 27','Home_1402_Car_Body':'HC 42','Home_1408_Car_Body':'HC 48','Salinas_Car_Body':'HC 63','Home_1420_Car_Body':'HC 20','Home_Caldwell_Suv_Body':'HC 75','Dawn_Miller_Suv_Body':'HC 86'}      # no two alike
+def car(kind,col,S=None,plate='HC 14'):
     K=KINDS[kind]; pick=kind=='pickup'; S=Skin(S or 1); L,hw,sill,r=K['L'],K['hw'],K['sill'],K['r']; R=r+.07; col=lin(col); dim=lambda k: col*k; rub=np.array([.012]*3); dark=np.array([.010]*3); trim=col*.35; rim=np.array([.50,.52,.54]); red=np.array([.30,.012,.010]); lamp=np.array([.62,.62,.56]); (g0,h0),(g1,h1),(g2,h2),(g3,h3)=K['glass']; rz=K['roof']
     bu,bz=np.array(K['belt']).T; belt=Pch(bu,bz); zm=.66+(sill-.26)
     def half(u):                                        # how wide at this place: the ends draw in, round
@@ -62,8 +62,8 @@ def car(kind,col,S=None):
             x=np.linspace(3.80,L-.055,40); yo=side(x,belt(x)-.02); zr=belt(x)-.02; a_=np.linspace(np.pi/2,0,6); b_2=np.linspace(np.pi/2,np.pi,6); pr=[(.022*(1-np.sin(t))*0+0,0) for t in ()]
             rr=np.concatenate([np.stack([0*a_+.0-.018*(1-np.cos(np.pi/2-a_))*0,0*a_],1)[:1],np.stack([-.018+.018*np.cos(np.linspace(0,np.pi/2,6)),.018*np.sin(np.linspace(0,np.pi/2,6))],1),np.stack([-.075-.018*np.sin(np.linspace(0,np.pi/2,6)),.018*np.cos(np.linspace(0,np.pi/2,6))],1)]); S.grid(np.stack([np.broadcast_to(x[:,None],(40,len(rr))),sg*(yo[:,None]+rr[:,0]),zr[:,None]+rr[:,1]],-1),col*.45,RUB,np.column_stack([x,sg*(yo-.045),zr-.05])); zz_=np.array([1.,0.]); S.grid(np.stack([np.broadcast_to(x[:,None],(40,2)),np.broadcast_to(sg*(yo-.093)[:,None],(40,2)),np.stack([zr,0*zr+.76],1)],-1),col*.55,RUB,N=(0,-sg,0)); S.pad((K['axle'][1],sg*(hw-.21),.88),(.46,.13,.13),dark*1.5,RUB,.05)
             if sg>0:
-                S.grid(np.stack([np.broadcast_to(np.array([3.80,L-.05])[:,None],(2,2)),np.broadcast_to(np.array([-hw+.08,hw-.08]),(2,2)),np.full((2,2),.76)],-1),dark*1.4,RUB,N=(0,0,1)); [S.pad(((3.8+L)/2,-hw+.24+i*.24,.765),((L-3.9)/2,.05,.010),dark*1.8,RUB,.008) for i in range(7)]
-                for xx,nx in ((3.81,1),(L-.058,-1)): S.grid(np.stack([np.full((2,2),xx),np.broadcast_to(np.array([-hw+.09,hw-.09]),(2,2)),np.broadcast_to(np.array([.76,1.14])[:,None],(2,2))],-1),col*.55,RUB,N=(nx,0,0))
+                qx,qy=np.linspace(3.80,L-.05,14),np.linspace(-hw+.08,hw-.08,11); S.grid(np.stack([np.broadcast_to(qx[:,None],(14,11)),np.broadcast_to(qy,(14,11)),np.full((14,11),.76)],-1),dark*1.4,RUB,N=(0,0,1)); [S.pad(((3.8+L)/2,-hw+.24+i*.24,.765),((L-3.9)/2,.05,.010),dark*1.8,RUB,.008) for i in range(7)]
+                for xx,nx in ((3.81,1),(L-.058,-1)): ry=np.linspace(-hw+.09,hw-.09,57); rib=nx*.012*np.clip(np.sin((ry+hw)*np.pi/.17)*2.2,0,1)*(np.abs(ry)<hw-.14); S.grid(np.stack([np.broadcast_to(xx+rib,(8,57)),np.broadcast_to(ry,(8,57)),np.broadcast_to(np.linspace(.765,1.135,8)[:,None],(8,57))],-1),col*.85+.006,RUB,(xx-nx,0,.95))
                 S.pad((L-.03,0,1.137),(.034,hw-.14,.014),col*.45,RUB,.012); S.pad((L+.040,0,1.02),(.010,.095,.028),rub*1.2,RUB,.008); S.pad((L+.044,0,.80),(.004,.42,.10),col*.93,BODY,.004)
                 for sy in (-1,1): S.pad((L+.036,sy*(hw-.185),.90),(.006,.004,.22),dark,RUB,.003)
             z=np.linspace(sill+.03,belt(3.80)-.022,24); S.grid(np.stack([np.stack([np.full(24,3.80+e),sg*(side(np.full(24,3.80+e),z)+.0015),z],-1) for e in (-.007,.007)],1),dark,RUB,(3.8,0,.6))
@@ -95,7 +95,7 @@ def car(kind,col,S=None):
         for e,ue in ((-1,0.),(1,L)):
             a=np.linspace(0,1,22); x=np.where(a<.55,0,(a-.55)/.45)**1.0*.46; yy=np.where(a<.55,a/.55*half(np.array(0. if e<0 else L)),half(x if e<0 else L-x)); b=np.linspace(-np.pi/2,np.pi/2,9); o=.052*np.cos(b)**.6; fade=1-np.clip((a-.72)/.28,0,1)**2*(0 if pick else 1); zz=sill+.155+.105*np.sin(b); nx=np.where(a<.5,1,np.clip(1-(a-.5)/.15,0,1)); ny=np.sqrt(1-nx**2); X=(x[:,None]-nx[:,None]*(o+.02)); o=o[None]*fade[:,None]; X=X if e<0 else L-X; bo=.040*(1-np.clip(a/.55,0,1)**2)[:,None]; S.grid(np.stack([X+(-bo if e<0 else bo),sg*(yy[:,None]+ny[:,None]*o*.45),np.broadcast_to(zz,X.shape)],-1),np.array([.42,.43,.45]) if pick else col*.80,METAL if pick else BODY,(1. if e<0 else L-1,0,sill+.15))
     S.pad((-.055,0,belt(.1)-.11),(.02,hw*.40,.055),dark,RUB,.012); [S.pad((-.078,0,belt(.1)-.145+i*.035),(.008,hw*.38,.006),rim,METAL,.005) for i in range(3)]; S.pad((-.115,0,sill+.14),(.006,.155,.055),lamp,RUB,.004); S.pad((L+.118,0,sill+.155),(.005,.155,.055),np.array([.78,.79,.80]),2,.004) if pick else S.pad((L+.050,0,belt(L-.1)-.17),(.006,.155,.055),np.array([.78,.79,.80]),2,.004)
-    px,pz=(L+.1236,sill+.150) if pick else (L+.0566,belt(L-.1)-.175); D=digits(PLATE.get(kind,'HC 14'),.058)*np.array([-1.,1.]); Q=np.stack([np.full(D.shape[:2],px),D[...,0],pz+D[...,1]],-1); T_=np.concatenate([Q[:,[0,1,2]],Q[:,[0,2,3]]]); S.T.append(T_); S.N.append(np.broadcast_to(np.array([1.,0,0]),T_.shape).copy()); S.C.append(np.broadcast_to(lin((.10,.13,.28)),T_.shape).copy()); S.K.append(np.full(len(T_),8))
+    px,pz=(L+.1236,sill+.150) if pick else (L+.0566,belt(L-.1)-.175); D=digits(plate,.058)*np.array([-1.,1.]); Q=np.stack([np.full(D.shape[:2],px),D[...,0],pz+D[...,1]],-1); T_=np.concatenate([Q[:,[0,1,2]],Q[:,[0,2,3]]]); S.T.append(T_); S.N.append(np.broadcast_to(np.array([1.,0,0]),T_.shape).copy()); S.C.append(np.broadcast_to(lin((.10,.13,.28)),T_.shape).copy()); S.K.append(np.full(len(T_),8))
     if not pick:
         S.pad((L+.052,0,belt(L-.1)-.075),(.006,.036,.022),np.array([.60,.62,.65]),METAL,.006); S.pad((L+.046,0,belt(L-.1)-.108),(.010,.20,.010),np.array([.55,.57,.60]),METAL,.006); [S.pad((L+.055,sy_*hw*.66,sill+.17),(.006,.085,.018),red*1.3,LENS,.005) for sy_ in (-1,1)]
         [S.pad((L+.012,sy_*(hw-.27),sill+.045),(.085,.036,.030),np.array([.45,.46,.48]),METAL,.028) for sy_ in ((-1,1) if kind=='sedan' else (1,))]; [S.pad((L+.0975,sy_*(hw-.27),sill+.045),(.0012,.028,.022),dark,RUB,.001) for sy_ in ((-1,1) if kind=='sedan' else (1,))]
@@ -129,9 +129,9 @@ def cars(only=None):
     import build as B; out={}
     for n,col,kind,length,d,steps in CARS:
         if only and n not in only: continue
-        T,N,C,K,L=car(kind,col,1 if n in NEAR else 3); v=B.T[B.W==B.N.index(n)].reshape(-1,3); cx=(v[:,0].min()+v[:,0].max())/2; k=length/L; z0=.07; wide=(.96 if d<0 else .95) if kind=='pickup' else .94 if steps else 1.; h=T[...,2]
+        T,N,C,K,L=car(kind,col,1 if n in NEAR else 2 if n=='Salinas_Car_Body' else 3,PLATE[n]); v=B.T[B.W==B.N.index(n)].reshape(-1,3); cx=(v[:,0].min()+v[:,0].max())/2; k=length/L; z0=.07; wide=(.96 if d<0 else .95) if kind=='pickup' else .94 if steps else 1.; h=T[...,2]
         if steps: h=Pch(*np.array(steps).T)(np.clip(h,0,1.9))
-        mid={'Home_Jim_Truck_Body':-10.3,'Home_Ben_Truck_Body':10.3,'Home_1402_Car_Body':-10.8,'Home_1408_Car_Body':-10.5,'Salinas_Car_Body':7.4,'Home_1420_Car_Body':-10.7,'Home_Caldwell_Suv_Body':10.6}[n]; along=(length/2-T[...,0]*k)*d
+        mid={'Home_Jim_Truck_Body':-10.3,'Home_Ben_Truck_Body':10.3,'Home_1402_Car_Body':-10.8,'Home_1408_Car_Body':-10.5,'Salinas_Car_Body':9.4,'Home_1420_Car_Body':-10.7,'Home_Caldwell_Suv_Body':10.3,'Dawn_Miller_Suv_Body':-10.6}[n]; along=(length/2-T[...,0]*k)*d
         P=np.stack([cx-d*T[...,1]*wide,z0+h,mid-along],-1); M=np.stack([-d*N[...,1],N[...,2],d*N[...,0]],-1); M/=np.maximum(np.linalg.norm(M,axis=-1,keepdims=True),1e-9); g=np.cross(P[:,1]-P[:,0],P[:,2]-P[:,0]); f=(g*M.sum(1)).sum(1)<0; P[f]=P[f][:,::-1]; M[f]=M[f][:,::-1]; C=C.copy(); C[f]=C[f][:,::-1]; out[n]=(P,M,C,K)
     return out
 # ---- the HOA's mailboxes on the north side, which the camera passes at arm's length: same place, same outline, round where it is round, with the house's number
