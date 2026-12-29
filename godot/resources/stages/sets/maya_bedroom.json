@@ -102,5 +102,34 @@
   "sat": 1,
   "curve": 1.2
  },
- "wings": {}
+ "wings": {
+  "street": {
+   "real": "street",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "look": {
+    "dawn": 3.6,
+    "lamps": 12.0,
+    "exposure": 1.12,
+    "wet": 1.0,
+    "etched": [
+     24.93,
+     -4.35,
+     24.38,
+     -3.69
+    ]
+   },
+   "light": {
+    "ambient": [
+     0.6,
+     0.6,
+     0.62
+    ],
+    "ambient_energy": 1.0
+   }
+  }
+ }
 }
