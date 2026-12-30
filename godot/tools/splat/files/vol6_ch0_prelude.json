@@ -69,9 +69,10 @@
    "md5": "895c6ab3f9c828bc3b549a45faf725db"
   },
   "assets/3d/splats/v6_pit_stop_office.set.bin": {
-   "size": 27779506,
-   "md5": "e310c8875f2796fae4581ac4adef87c0",
-   "parts": 5
+   "size": 27861096,
+   "md5": "6426e1b2cc624c9121f58932f8314110",
+   "parts": 5,
+   "v": 2
   },
   "assets/3d/splats/v6_pit_stop_office.things.bin": {
    "size": 93575,

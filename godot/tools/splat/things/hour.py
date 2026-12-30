@@ -1,0 +1,4 @@
+"""hour.py PACK_IN PACK_OUT x0,y0,z0 x1,y1,z1 r,g,b: what lies outside a room's window, painted at another hour: the paint inside the box made that much brighter, soft at the top (his picture, only later in the morning)"""
+import sys,numpy as np; from mset import Pack
+a,o,lo,hi,g=sys.argv[1:6]; f=lambda s:[float(v) for v in s.split(',')]; K=Pack(a); lo,hi=np.array(f(lo)),np.array(f(hi)); V=K.P[K.t]; T=np.flatnonzero(((V.max(1)>lo)&(V.min(1)<hi)).all(1)); print(len(T),'triangles'); X,Q=K.spots(T); q=((Q>lo)&(Q<hi)).all(1); X=X[q]; k=X[:,1].astype(np.int64)<<20|X[:,0]; _,i=np.unique(k,return_index=True); X=X[i]; C=K.colours(X)
+L=(C/255.)**2*np.array(f(g)); L=np.where(L>.55,.55+(1-np.exp(-(L-.55)/.45))*.45,L); K.put(X,np.sqrt(L)*255); K.save(o); print(len(X),'spots, middle',np.median(C,0).round(),'to',np.median(np.sqrt(L)*255,0).round())
