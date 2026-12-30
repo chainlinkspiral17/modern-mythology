@@ -155,7 +155,7 @@ potted(1.76,.981,-6.62,.062,.10,'heart',CLAY,'clay',28,.065,.13); k.mark('counte
 def dome(x,y,z,rad,h,tint):
     at(x,y,z); inn=lin('e8c88a')/.45; k.lathe([(rad,0),(rad*1.012,.004),(rad*.99,h*.16),(rad*.90,h*.40),(rad*.72,h*.64),(rad*.46,h*.83),(rad*.22,h*.93),(rad*.18,h*.95),(rad*.17,h*1.18),(rad*.10,h*1.22),(.010,h*1.26)],'metal',tint,40); k.lathe([(rad*.985,.002,inn*1.5),(rad*.965,h*.16,inn*2.2),(rad*.87,h*.39,inn*3.6),(rad*.69,h*.62,inn*5.),(rad*.42,h*.80,inn*6.),(0,h*.86,inn*6.)],'metal',(1,1,1),40); k.tube([[0,h*1.2,0],[0,2.735-y,0]],.0075,'metal',tint*.8,8); at(x,2.748,z,rot(np.pi,0,0)); k.lathe([(.055,0),(.055,.012),(.03,.024),(.01,.026)],'metal',tint*.8,20); at(x,y+h*.42,z); k.ball(.030,'plain',lin('fff0cf')/.75*9.,(1,1.15,1),10,14)
 for x in (-1.90,-.50): dome(x,1.70,-4.60,.158,.165,lin('665641')/.45)
-dome(2.70,1.52,-3.40,.265,.25,lin('2b2a2a')/.45); k.mark('lamps')
+dome(2.70,1.52,-3.40,.265,.25,1.35*lin('5c4a38')/.45); k.mark('lamps')
 # ------------------------------------------------------------------------------------------ his pictures along the hall, up the stairs and by the telephone: a moulded frame, a mount, the picture set into it
 DARK=lin('46311f')/.30
 def hung(way,plane,a0,a1,y0,y1,cell,mat=.045,t=.034,wood=DARK):
