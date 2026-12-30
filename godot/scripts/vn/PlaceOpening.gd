@@ -153,7 +153,8 @@ func _set_of(what: String) -> Node3D:
 		if plan.has("sprinklers"):             # they start by the plan's own clock, and the water runs on by the other
 			var never := {}
 			for h: String in plan["sprinklers"]:
-				never[h] = 1.0e6
+				if (there_.head.get("heads", {}) as Dictionary).has(h):      # the plan may go on to another place
+					never[h] = 1.0e6
 			there_.sprinklers(never, plan.get("cracked", {}))
 		else:
 			there_.sprinklers(c["real"].get("sprinklers", {}))
@@ -359,7 +360,7 @@ func _pace(d: float) -> float:
 func _process(d: float) -> void:
 	if running:
 		if _walk:
-			_stroll(minf(d, 0.1))
+			_stroll.step(minf(d, 0.1))
 		_step(d)
 
 
@@ -539,9 +540,9 @@ func _real(i: int, k: int, it: RealPlace, much: float, then: float) -> void:
 	var cam: Camera3D = e["cam"]
 	_stand(cam, plan["shots"][k], k, then)
 	if _walk:
-		cam.position = _at_eye
-		cam.rotation = _way
-		cam.fov = 58.0
+		cam.position = _stroll.at
+		cam.rotation = _stroll.way
+		cam.fov = _stroll.lens
 	for h: String in plan.get("sprinklers", {}):
 		var t: Array = _as_list(plan["sprinklers"][h])
 		if clock >= float(t[0]) and not _running.has(h):      # by now it runs; from the start, where the scene is entered later on
@@ -550,6 +551,16 @@ func _real(i: int, k: int, it: RealPlace, much: float, then: float) -> void:
 		if t.size() > 1 and clock >= float(t[1]) and not _shut.has(h):
 			_shut[h] = true
 			it.water(h, float(_running[h]), _life - float(_running[h]) + 1.5)
+	for o: Dictionary in plan.get("opens", []):       # "opens": [{"set", "whose", "at", "take"}]: a garage door that goes up
+		if String(o["set"]) == String(plan["shots"][k]["set"]):
+			var u := clampf((clock - float(o["at"])) / float(o["take"]), 0.0, 1.0)
+			it.door(String(o["whose"]), 0.92 * (u + sin(u * TAU) * -0.05))      # it starts with a jerk and settles
+	for o: Dictionary in plan.get("winks", []):       # "winks": [{"set", "at": [[x, y, z]…], "size", "times": [[on, off]…]}]: a car that chirps
+		if String(o["set"]) == String(plan["shots"][k]["set"]):
+			var on := 0.0
+			for t: Array in o["times"]:
+				on = maxf(on, smoothstep(float(t[0]), float(t[0]) + 0.03, clock) * (1.0 - smoothstep(float(t[1]), float(t[1]) + 0.12, clock)))
+			it.flash(String(o.get("name", "wink")), o["at"], float(o["size"]), on)
 	it.look(cam)
 
 
@@ -580,12 +591,11 @@ func _on_setting(key: String, _v: Variant) -> void:
 
 
 # ── A WALK (J, pad Y) ───────────────────────────────────────────
-# Andy, 2026-12-29: "I want to do my own looking in the game". While a line waits in a real place, the look that shows a room's pictures is a walk
-# here: W A S D and the mouse, or the two sticks; Q and E (the triggers) go down and up; Shift is faster. The scene waits, the water runs on.
+# While a line waits in a real place, the look that shows a room's pictures is a walk here (Stroll.gd). The scene waits, the water runs on.
 # GameEngine.gd calls these by the names it knows from StageView.gd.
+const Stroll := preload("res://scripts/vn/Stroll.gd")
 var _walk := false
-var _at_eye := Vector3.ZERO
-var _way := Vector3.ZERO
+var _stroll := Stroll.new()
 
 
 func _here() -> RealPlace:
@@ -595,17 +605,13 @@ func _here() -> RealPlace:
 
 
 func stillness_available() -> bool:
-	return _here() != null and plan.has("walk")
+	return _here() != null and not Stroll.of(String(plan["shots"][_now].get("place", plan["place"]))).is_empty()
 
 
 func enter_stillness() -> Dictionary:
 	if not stillness_available():
 		return {}
-	var cam: Camera3D = _eyes[_eye_of(_now, -1)]["cam"]
-	_at_eye = cam.position
-	_way = Vector3(cam.rotation.x, cam.rotation.y, 0.0)
-	_walk = true
-	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+	_walk = _stroll.begin(String(plan["shots"][_now].get("place", plan["place"])), _eyes[_eye_of(_now, -1)]["cam"])
 	return {"name": ""}
 
 
@@ -615,7 +621,7 @@ func step_stillness(_dir: int) -> Dictionary:
 
 func exit_stillness() -> void:
 	_walk = false
-	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	_stroll.end()
 
 
 func stillness_count() -> int:
@@ -627,48 +633,12 @@ func stillness_index() -> int:
 
 
 func stillness_hint() -> String:
-	if not Input.get_connected_joypads().is_empty():
-		return "left stick walks, right stick looks, triggers down and up     Y  back to the story"
-	return "W A S D walks, the mouse looks, Q down, E up, Shift faster     J  back to the story"
+	return Stroll.hint()
 
 
 func _input(event: InputEvent) -> void:
-	if _walk and event is InputEventMouseMotion:
-		var by := (event as InputEventMouseMotion).relative * 0.0022
-		_way = Vector3(clampf(_way.x - by.y, -1.4, 1.4), _way.y - by.x, 0.0)
-
-
-func _stroll(d: float) -> void:
-	var key := func(k: Key) -> float: return 1.0 if Input.is_physical_key_pressed(k) else 0.0
-	var pad := func(a: JoyAxis) -> float:
-		var v := Input.get_joy_axis(0, a) if not Input.get_connected_joypads().is_empty() else 0.0
-		return signf(v) * maxf(absf(v) - 0.15, 0.0) / 0.85
-	_way.y -= pad.call(JOY_AXIS_RIGHT_X) * 1.9 * d
-	_way.x = clampf(_way.x - pad.call(JOY_AXIS_RIGHT_Y) * 1.4 * d, -1.4, 1.4)
-	var go := Vector3(key.call(KEY_D) - key.call(KEY_A) + pad.call(JOY_AXIS_LEFT_X), 0.0, key.call(KEY_S) - key.call(KEY_W) + pad.call(JOY_AXIS_LEFT_Y)).limit_length(1.0)
-	go = go.rotated(Vector3.UP, _way.y)
-	go.y = (key.call(KEY_E) - key.call(KEY_Q)) * 0.6 + (pad.call(JOY_AXIS_TRIGGER_RIGHT) - pad.call(JOY_AXIS_TRIGGER_LEFT)) * 0.6
-	_at_eye = _clear(_at_eye, _at_eye + go * d * (6.5 if Input.is_physical_key_pressed(KEY_SHIFT) else 2.4))
-
-
-## not through a house, and not off the land: "walk": {"in": [x0, y0, z0, x1, y1, z1], "out": [[x, z, turned, from e, to e, from f, to f, how high], …]}
-func _clear(from: Vector3, to: Vector3) -> Vector3:
-	var w: Dictionary = plan["walk"]
-	var a: Array = w["in"]
-	to = to.clamp(Vector3(a[0], a[1], a[2]), Vector3(a[3], a[4], a[5]))
-	for i in 3:                                # along the wall rather than stop at it
-		for b: Array in w.get("out", []):
-			var turn := Basis(Vector3.UP, deg_to_rad(float(b[2])))
-			var q := (to - Vector3(b[0], 0.0, b[1])) * turn
-			if to.y > float(b[7]) or q.x < float(b[3]) or q.x > float(b[4]) or q.z < float(b[5]) or q.z > float(b[6]):
-				continue
-			var ways := [float(b[3]) - q.x, float(b[4]) - q.x, float(b[5]) - q.z, float(b[6]) - q.z]
-			var best := 0
-			for j in 4:
-				if absf(ways[j]) < absf(ways[best]):
-					best = j
-			to += turn * (Vector3(ways[best], 0, 0) if best < 2 else Vector3(0, 0, ways[best])) * 1.001
-	return to
+	if _walk:
+		_stroll.turn(event)
 
 
 func _rest(i: int) -> void:

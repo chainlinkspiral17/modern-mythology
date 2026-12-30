@@ -3915,7 +3915,7 @@ func _show_still_piece(piece: Dictionary) -> void:
 	_still_hint.text = ("◂  %d / %d  ▸     %s  return" % [int(_looker().call("stillness_index")) + 1, count, "Y" if pad else "J"]) \
 		if count > 1 else ("%s  return" % ("Y" if pad else "J"))
 	_still_hint.modulate = Color.WHITE
-	if _looker().has_method("stillness_hint"):
+	if _looker().has_method("stillness_hint") and String(_looker().call("stillness_hint")) != "":
 		_still_hint.modulate = Color(1.15, 1.2, 1.35, 1.8)      # there is a way to walk to be read here
 		_still_hint.text = String(_looker().call("stillness_hint"))
 	_still_tex = HeroArtScript._texture(String(piece.get("slug", ""))) if String(piece.get("slug", "")) != "" else null

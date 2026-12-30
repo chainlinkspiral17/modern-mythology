@@ -15,6 +15,12 @@ uniform float wet = 1.0;
 uniform bool is_ground = false;
 uniform float road = -0.02;
 uniform vec4 tower = vec4(46.0, 38.0, 15.86, 19.36);   // where its water tower stands (x, z) and between what heights the tank's side is painted
+uniform vec3 bright = vec3(0.35, 0.45, 0.0);         // which side of things the sky lights most: east, up, south
+uniform bool along_z = false;                        // the road runs north and south
+uniform float clock = 0.0;
+uniform float lift = 0.0;                            // a door that has gone up so far, and is out of sight above this height
+uniform float cut = 1.0e6;
+uniform float blow = 0.0;                            // the wind in the green screen
 uniform vec4 etched = vec4(0.0);                        // from x, z to x, z: where a cracked sprinkler has worn a pale stripe into the walk, two summers long
 varying vec3 at;
 varying vec3 facing;
@@ -23,6 +29,7 @@ varying float joint;                                 // where a walk's concrete 
 varying flat float kind;
 varying vec3 from_sky;
 varying vec3 from_lamp;
+varying float reach;                                 // how much of the risen sun comes here
 varying vec3 lamp_way;
 
 float hash2(vec2 p) { return fract(sin(dot(p, vec2(41.3, 289.1))) * 43758.5453); }
@@ -31,6 +38,7 @@ vec3 tone(float row, float id) { return pow(textureLod(tones, vec2((floor(fract(
 vec3 skyward(vec3 d, float lod) { vec2 uv = vec2(atan(d.x, -d.z) / TAU + 0.5, acos(clamp(max(d.y, 0.02), -1.0, 1.0)) / PI); return pow(textureLod(sky, uv, lod).rgb, vec3(2.2)); }
 
 void vertex() {
+	VERTEX.y += lift;
 	at = VERTEX;
 	facing = NORMAL;
 	own = pow(CUSTOM0.rgb, vec3(2.0));
@@ -38,6 +46,13 @@ void vertex() {
 	from_sky = CUSTOM1.rgb;
 	joint = CUSTOM1.a;
 	from_lamp = CUSTOM2.rgb;
+	reach = CUSTOM2.a;
+	if (kind == 21.0) {                                // the green screen on a fence: it is tied above and below, and the wind fills it between
+		float slack = blow * sin(CUSTOM1.a * PI);
+		float puff = sin(VERTEX.x * 1.1 + clock * 1.7) * 0.6 + sin(VERTEX.x * 2.7 - clock * 2.9 + VERTEX.z) * 0.3 + sin(clock * 0.61 + VERTEX.x * 0.23) * 0.7;
+		VERTEX += NORMAL * puff * 0.045 * slack;
+		at = VERTEX;
+	}
 	vec3 n = vec3(UV2, 1.0 - abs(UV2.x) - abs(UV2.y));
 	if (n.z < 0.0) { n.xy = (1.0 - abs(n.yx)) * vec2(n.x >= 0.0 ? 1.0 : -1.0, n.y >= 0.0 ? 1.0 : -1.0); }
 	lamp_way = normalize(n);
@@ -61,6 +76,7 @@ vec3 grains(vec2 spot, float per, float foot, float tall, vec2 lean) {
 	return mix(a, b, smoothstep(0.0, 1.0, fract(l)));
 }
 void fragment() {
+	if (at.y > cut) { discard; }
 	vec3 eye = CAMERA_POSITION_WORLD;
 	vec3 to = eye - at;
 	float d = length(to);
@@ -80,8 +96,8 @@ void fragment() {
 		v *= sign(v.y + 1e-6);
 	}
 	vec2 uv = UV / 1.632;
-	int layer = k < 8 ? k : (k == 12 ? 7 : (k == 17 ? 4 : 2));
-	bool grained = k < 8 || k == 12 || k == 17;
+	int layer = k < 8 ? k : (k == 20 ? 5 : k == 12 ? 7 : (k == 17 ? 4 : 2));
+	bool grained = k < 8 || k == 12 || k == 17 || k == 20;
 	float h = 0.5;
 	vec3 m = n;
 	if (grained) {
@@ -109,6 +125,13 @@ void fragment() {
 		if (k == 3 || k == 4 || k == 17) {
 			vec4 t2 = texture(surf, vec3(st * 0.31 + 0.37, float(layer)));
 			q *= mix(vec3(1.0), t2.rgb * 2.0, 0.8);
+			if (k != 3 && wet < 0.5) {                 // dry, the asphalt's own picture would show itself again and again: another look at it, turned and larger, lies over it
+				vec2 tn = mat2(vec2(0.80, 0.60), vec2(-0.60, 0.80)) * st;
+				vec3 t3 = texture(surf, vec3(tn * 0.63 + 0.21, float(layer))).rgb * 2.0;
+				vec3 t4 = texture(surf, vec3(tn * 1.37 + 0.53, float(layer))).rgb * 2.0;
+				q = mix(vec3(1.0), (t.rgb * 2.0 + t3 + t4) / 3.0, 0.62) * (0.80 + 0.40 * soft2(at.xz * 0.7 + 5.0)) * (0.86 + 0.28 * soft2(at.xz * 3.1));
+				h = mix(0.5, h, 0.5);
+			}
 		}
 		base *= q;
 		vec4 sq = texture(slope, vec3(st, float(layer)), is_ground ? 1.5 : 0.35);      // a grain finer than the screen's own dots would crawl
@@ -134,7 +157,7 @@ void fragment() {
 	// the slopes turn toward or away from the lamp and the bright east
 	float turned = clamp(max(dot(m, lamp_way), 0.0) + 0.06, 0.0, 1.0) / clamp(max(dot(n, lamp_way), 0.0) + 0.06, 0.12, 1.0);
 	ll *= mix(1.0, clamp(turned, 0.0, 2.2), 0.85);
-	sl *= clamp((1.0 + 0.45 * m.y + 0.35 * m.x) / (1.0 + 0.45 * n.y + 0.35 * n.x), 0.4, 1.8);
+	sl *= clamp((1.0 + dot(m, bright)) / (1.0 + dot(n, bright)), 0.4, 1.8);
 	float near_ground = is_ground ? 0.0 : smoothstep(0.7, 0.0, at.y);
 	float shine = 0.0;
 	float dull = 0.0;
@@ -145,12 +168,12 @@ void fragment() {
 	else if (k == 14) { shine = 0.75; dull = 1.5; metal = own * 0.75; }
 	else if (k == 8) { shine = 0.30; dull = 4.0; }
 	else if (k == 18) { shine = 0.35; dull = 5.0; }
-	else if (k == 1) { shine = 0.62 * wet; dull = 3.2; base = mix(base, vec3(dot(base, vec3(0.33))) * vec3(0.98, 1.0, 1.05), 0.65) * mix(1.0, 0.68, wet); }      // grey slate
+	else if (k == 1) { shine = 0.62 * wet; dull = 3.2; base = mix(base, vec3(dot(base, vec3(0.33))) * vec3(0.98, 1.0, 1.05), 0.65 * wet) * mix(1.0, 0.68, wet); }      // grey slate
 	else if (k == 2 || k == 5 || k == 0) { shine = 0.16 * wet; dull = 6.0; }
 	float crack = 0.0;
 	float foot_ = max(length(dFdx(at)), length(dFdy(at)));      // how much of the ground one dot of the screen covers
 	if (k == 4) {                                      // joints across the road, and the cracks that wander between them
-		float j = abs(fract(at.x / 6.1 + 0.012 * sin(at.z * 1.3)) - 0.5) * 6.1;
+		float j = abs(fract((along_z ? at.z : at.x) / 6.1 + 0.012 * sin((along_z ? at.x : at.z) * 1.3)) - 0.5) * 6.1;
 		float cr = abs(soft2(at.xz * 0.42 + 3.0) + 0.35 * soft2(at.xz * 1.9) + 0.10 * soft2(at.xz * 7.0) + 0.05 * soft2(at.xz * 19.0) - 0.755);
 		float fw = foot_ * 1.2;
 		float fc = fwidth(cr) * 1.4;
@@ -196,11 +219,19 @@ void fragment() {
 		float a = -(atan(o.y, o.x) + 2.56);
 		float weather = soft2(vec2(a * 9.0, at.y * 0.25)) * 0.6 + soft2(vec2(a * 30.0, at.y * 0.5)) * 0.4;
 		base = vec3(0.70, 0.71, 0.70) * mix(vec3(0.70, 0.60, 0.50), vec3(1.0), smoothstep(0.10, 0.45, weather));
-		if (abs(length(o) - 5.0) < 0.12 && at.y > tower.z && at.y < tower.w) { base = texture(band, vec2(fract(a / PI + 0.5), 1.0 - (at.y - tower.z) / (tower.w - tower.z))).rgb * 0.82; }
+		if (tower.w <= tower.z) { base = own * mix(vec3(0.74, 0.64, 0.54), vec3(1.0), smoothstep(0.10, 0.45, weather)); }      // a tank that has its letters as pieces of its own
+		else if (abs(length(o) - 5.0) < 0.12 && at.y > tower.z && at.y < tower.w) { base = texture(band, vec2(fract(a / PI + 0.5), 1.0 - (at.y - tower.z) / (tower.w - tower.z))).rgb * 0.82; }
 	}
-	if (k == 17) { base = vec3(0.95, 0.50, 0.07) * (0.55 + 0.75 * soft2(at.xz * 6.0)) * step(0.22, soft2(at.xz * 11.0) + h * 0.3); }
+	if (k == 17) { base = vec3(0.95, 0.50, 0.07) * (0.55 + 0.75 * soft2(at.xz * 6.0)) * step(0.22, soft2(at.xz * 11.0) + h * 0.3); base = max(base, vec3(0.045, 0.043, 0.045)); }
 	if (k == 12) { base = own; }
-	vec3 c = base * (sl * dawn + ll * lamps + sunned(m, at, from_sky * from_sky * 2.0));
+	vec3 c = base * (sl * dawn + ll * lamps + sunned(m, at, from_sky * from_sky * 2.0, reach));
+	if (k == 21) {                                     // woven: a fine net that lets a little of the sun through from behind
+		vec2 w_ = abs(fract(vec2(dot(at, u), at.y) * 140.0) - 0.5);
+		float net = mix(0.75 + 0.5 * step(0.25, w_.x) * step(0.25, w_.y), 1.0, smoothstep(0.0015, 0.005, max(length(dFdx(at)), length(dFdy(at)))));
+		float fade_ = 0.8 + 0.5 * soft2(vec2(dot(at, u) * 0.6, at.y * 1.4));
+		vec3 hue = mix(base, vec3(dot(base, vec3(0.33))), 0.10) * fade_;
+		c = hue * (sl * dawn + ll * lamps + sunned(m, at, vec3(0.0), reach) + sun_light * sun * risen * (0.16 * max(dot(-m, normalize(sun_way)), 0.0) + 0.02)) * net;
+	}
 	float open_ = clamp(dot(sl, vec3(0.33)) * 5.0, 0.0, 1.0);
 	if (clay > 0.5 && clay < 1.5) {
 		c = vec3(0.62) * (sl * dawn * 1.6 + vec3(dot(ll, vec3(0.33))) * lamps * 0.7);
@@ -257,9 +288,9 @@ void fragment() {
 		if (k == 3) { seen *= mix(0.10, 1.0, smoothstep(0.02, 0.30, open_)); }       // under a parked car the wet is dark too
 		if (k == 3) { seen = mix(seen, vec3(dot(seen, vec3(0.3, 0.55, 0.15))) * vec3(1.05, 0.97, 0.98), 0.22); }      // concrete takes less of it, and paler
 		if (k == 4) {                                  // stones the size of a fingernail, each with its own wet top
-			vec3 g = grains(at.xz, 62.0, foot_, 1.0, fwd * 0.10);
+			vec3 g = grains(wet < 0.9 ? mat2(vec2(0.80, 0.60), vec2(-0.60, 0.80)) * at.xz + 0.012 * vec2(soft2(at.zx * 21.0), soft2(at.xz * 19.0)) : at.xz, 62.0, foot_, 1.0, fwd * 0.10);      // (dry, their rows would show: they lie askew and stand out less)
 			float near_ = smoothstep(45.0, 6.0, d);
-			c *= mix(1.0, mix(0.62, 1.50, g.x * (0.4 + 0.6 * g.z)), near_ * (1.0 - pool));
+			c *= mix(1.0, mix(0.62, 1.50, g.x * (0.4 + 0.6 * g.z)), near_ * (1.0 - pool) * mix(0.28, 1.0, smoothstep(0.0, 1.0, wet)));
 			c += g.y * near_ * (1.0 - 0.7 * pool) * (drawn * 0.22 + clear_ * 0.30 + vec3(0.040, 0.028, 0.040) * dawn * 0.35) * wet;
 		}
 		if (k == 3) {                                  // damp concrete: darker where the wet has soaked in, and a fine glitter of drops on its grain

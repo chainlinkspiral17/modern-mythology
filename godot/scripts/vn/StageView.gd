@@ -292,14 +292,36 @@ func _find_looks(spec: Dictionary) -> void:
 		_looks.append(l)
 
 
+# in a place that is really there the look is a walk (Stroll.gd)
+const Stroll := preload("res://scripts/vn/Stroll.gd")
+func _walks() -> bool:
+	return stage != null and stage.has_method("real_here") and not Stroll.of(String(stage.call("real_here"))).is_empty()
+
+
+func _input(event: InputEvent) -> void:
+	if stage != null and stage.get("stroll") != null:
+		stage.get("stroll").turn(event)
+
+
+func stillness_hint() -> String:
+	if stage != null and stage.get("stroll") != null:
+		return Stroll.hint()
+	return ""
+
+
 func stillness_available() -> bool:
-	return stage != null and not _looks.is_empty()
+	return stage != null and (_walks() or not _looks.is_empty())
 
 
 ## the nearest to where the camera is looking comes first
 func enter_stillness() -> Dictionary:
 	if not stillness_available():
 		return {}
+	if _walks():
+		var s := Stroll.new()
+		if s.begin(String(stage.call("real_here")), stage.get("camera")):
+			stage.set("stroll", s)
+		return {"name": ""}
 	var city: Node3D = stage.get("city")
 	if city != null:                           # the places on the model city that are up just now, in place of the painted ones
 		_looks = _looks.filter(func(l: Dictionary) -> bool: return not l.has("spot")) + (city.call("looks") as Array)
@@ -314,6 +336,8 @@ func enter_stillness() -> Dictionary:
 
 
 func step_stillness(dir: int) -> Dictionary:
+	if stage.get("stroll") != null:
+		return {}
 	_look_i = posmod(_look_i + dir, _looks.size())
 	var l: Dictionary = _looks[_look_i]
 	for o: Dictionary in _looks:
@@ -324,6 +348,10 @@ func step_stillness(dir: int) -> Dictionary:
 
 
 func exit_stillness() -> void:
+	if stage.get("stroll") != null:
+		stage.get("stroll").end()
+		stage.set("stroll", null)
+		return
 	for o: Dictionary in _looks:
 		if o.has("quad"):
 			(o["quad"] as Node3D).visible = false
@@ -331,6 +359,8 @@ func exit_stillness() -> void:
 
 
 func stillness_count() -> int:
+	if stage != null and stage.get("stroll") != null:
+		return 1
 	return _looks.size()
 
 

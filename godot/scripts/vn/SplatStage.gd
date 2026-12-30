@@ -1441,6 +1441,12 @@ func _process(real: float) -> void:
 		(_wings[_wing]["place"] as RealPlace).look(camera)
 	if city != null:
 		city.set("talking", _said < float(_track.get("len", 0.0)) and _speaker not in ["", "narrator"])
+	if stroll != null:                         # somebody walks about in it (StageView.gd): the shot waits
+		stroll.step(minf(delta, 0.1))
+		camera.global_position = stroll.at
+		camera.global_rotation = stroll.way
+		camera.fov = stroll.lens
+		return
 	if not _thing.is_empty():
 		_thing_t += delta
 		_aim_camera()
@@ -1782,9 +1788,15 @@ func _steady(to: Vector3) -> Vector3:
 
 
 ## the reader lets the text go and looks at one thing ({} : back to the scene, which waited)
+var stroll: RefCounted = null                # a walk in a place that is really there (Stroll.gd), while it lasts
 var _thing := {}
 var _thing_t := 0.0
 var _stood := []
+
+## the real place this shot stands in, by its file's name, or ""
+func real_here() -> String:
+	return String(_wings[_wing]["real"]["real"]) if _wing != "" and _wings.has(_wing) and _wings[_wing].has("real") and not (_wings[_wing]["place"] as RealPlace).head.is_empty() else ""
+
 
 func look_at_thing(l: Dictionary) -> void:
 	if _thing.is_empty() and not l.is_empty():      # nobody stands in the way of a look

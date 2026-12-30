@@ -37,7 +37,7 @@ void vertex() {
 	float high = smoothstep(1.6, 5.5, p.y);
 	vec3 lamp_ = e.g * e.g * 0.8 * vec3(1.0, 0.60, 0.20) * lamps;
 	vec3 lit = sky_ * dawn * mix(1.5, 3.4, e.b * e.b) * mix(vec3(0.74, 1.10, 1.02), vec3(1.10, 1.02, 0.80), step(0.70, e.b)) + lamp_ * 2.1;
-	lit += sun_light * sun * high * open_ * (0.42 * max(dot(n, sun_way), 0.0) * step(0.30, e.b) + 0.55 * through * step(0.45, e.b) + 0.09 * step(0.86, e.b)) * 0.8;
+	lit += sun_light * vec3(0.80, 1.0, 0.62) * sun * (risen > 0.5 ? 0.085 : 1.0) * high * open_ * (0.42 * max(dot(n, sun_way), 0.0) * step(0.30, e.b) + 0.55 * through * step(0.45, e.b) + 0.09 * step(0.86, e.b)) * 0.8;
 	lit += vec3(0.30, 0.24, 0.30) * dawn * open_ * (0.22 * step(0.72, e.b) + 0.05) * edge;
 	lit += vec3(1.0, 0.55, 0.18) * e.g * e.g * lamps * smoothstep(0.55, 0.9, e.b) * 1.5;
 	if (petal) {                                                       // a petal keeps its own color, by daylight and by lamplight; it does not shine through or turn green

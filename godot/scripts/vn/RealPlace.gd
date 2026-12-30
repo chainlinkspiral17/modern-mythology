@@ -105,7 +105,7 @@ static func unpack(place: String, where := WHERE) -> Dictionary:
 	if body.size() != full:
 		push_warning("RealPlace: %s is cut short" % place)
 		return {}
-	return {"head": h, "body": body, "sky": _picture(where + place + ".sky.png"), "surf": _layers(where + "real_surf.png"), "slope": _layers(where + "real_slope.png"), "panes": _layers(where + "real_panes.png"), "tones": _picture(where + "real_tones.png", false), "band": _picture(where + "real_band.png")}
+	return {"head": h, "body": body, "sky": _picture(where + place + ".sky.png"), "surf": _layers(where + "real_surf.png"), "slope": _layers(where + "real_slope.png"), "panes": _layers(where + "real_panes.png"), "tones": _picture(where + (place + ".tones.png" if FileAccess.file_exists(where + place + ".tones.png") else "real_tones.png"), false), "band": _picture(where + "real_band.png")}
 
 
 func load_place(place: String, where := WHERE, h := {}) -> bool:
@@ -121,7 +121,10 @@ func load_place(place: String, where := WHERE, h := {}) -> bool:
 	var panes := _array(h["panes"])
 	var tones := ImageTexture.create_from_image(h["tones"])
 	var band := ImageTexture.create_from_image(h["band"])
-	for part: String in ["ground", "solid", "wood"]:
+	var parts: Array = ["ground", "solid", "wood"]
+	for o: Array in head.get("doors", []):
+		parts.append(o[0])
+	for part: String in parts:
 		var m := _mat("real_solid")
 		m.set_shader_parameter("surf", surf)
 		m.set_shader_parameter("slope", slope)
@@ -131,6 +134,10 @@ func load_place(place: String, where := WHERE, h := {}) -> bool:
 		m.set_shader_parameter("band", band)
 		m.set_shader_parameter("is_ground", part == "ground")
 		_solid(part, body, m, GROUND_LAYER if part == "ground" else 1)
+		for o: Array in head.get("doors", []):
+			if o[0] == part:
+				m.set_shader_parameter("cut", float(o[2]))
+				_doors[o[1]] = [m, float(o[2])]
 	var whole := _leaf(true)
 	var plain := _leaf(false)
 	_leafs("leaf", body, "real_leaf", [[whole, plain, plain], [plain, plain, plain], [plain, plain, plain], [whole, plain, plain]], 1)
@@ -138,6 +145,21 @@ func load_place(place: String, where := WHERE, h := {}) -> bool:
 	var mid_ := _tuft(4, 1)
 	var far_ := _tuft(3, 1)
 	_leafs("grass", body, "real_grass", [[near_, mid_, far_], [near_, mid_, far_], [far_, far_, far_]], GRASS_LAYER)
+	if (head["parts"] as Dictionary).has("glass.v"):      # panes one sees through
+		var gm := _mat("real_glass")
+		gm.set_shader_parameter("sky", sky)
+		gm.render_priority = 5
+		var ga := []
+		ga.resize(Mesh.ARRAY_MAX)
+		ga[Mesh.ARRAY_VERTEX] = _slice(body, "glass.v").to_vector3_array()
+		ga[Mesh.ARRAY_NORMAL] = _slice(body, "glass.n").to_vector3_array()
+		var gq := ArrayMesh.new()
+		gq.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, ga)
+		var gi := MeshInstance3D.new()
+		gi.mesh = gq
+		gi.material_override = gm
+		gi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		add_child(gi)
 	_glows()
 	_sky = MeshInstance3D.new()
 	var ball := SphereMesh.new()
@@ -152,7 +174,26 @@ func load_place(place: String, where := WHERE, h := {}) -> bool:
 	_sky.material_override = sm
 	_sky.custom_aabb = AABB(Vector3(-2000, -2000, -2000), Vector3(4000, 4000, 4000))
 	add_child(_sky)
+	_as_it_is()
 	return true
+
+
+## what the place itself says of its morning: the sun, if it is up, the air, how wet it is (pack.py puts it in the file); whoever films it may say otherwise after
+func _as_it_is() -> void:
+	if head.has("tower"):
+		set_all("tower", Vector4(head["tower"][0], head["tower"][1], head["tower"][2], head["tower"][3]))
+	if head.has("sun"):
+		var s: Dictionary = head["sun"]
+		set_all("sun_way", Vector3(s["way"][0], s["way"][1], s["way"][2]).normalized())
+		set_all("sun_light", Vector3(s["light"][0], s["light"][1], s["light"][2]))
+		set_all("sun", float(s["strength"]))
+		set_all("risen", 1.0)
+	for k: String in head.get("air", {}):
+		var v: Variant = head["air"][k]
+		if v is Array:
+			set_all(k, Vector4(v[0], v[1], v[2], v[3]) if (v as Array).size() == 4 else Vector3(v[0], v[1], v[2]))
+		else:
+			set_all(k, v)
 
 
 func _mat(look: String) -> ShaderMaterial:
@@ -354,6 +395,41 @@ func _glows() -> void:
 ## lawn sprinklers: {the head's name in the set: when it comes on, by the clock}. The water starts at that head's own nozzle, as the set has it: no head, no water.
 ## cracked: {a head's name: [x, y, z]}: that one is jammed and throws one thin arc, which comes down there.
 var _heads: Array[String] = []
+var _doors := {}                          # whose garage: [its look, how high it goes]
+var _flash := {}                          # a name: the lights that go on and off by it
+## lights that blink, a car's when its alarm chirps: at [[x, y, z], …], so large, this bright now (0: out)
+func flash(name_: String, at: Array, size: float, much: float) -> void:
+	if not _flash.has(name_):
+		var mm := MultiMesh.new()
+		mm.transform_format = MultiMesh.TRANSFORM_3D
+		mm.use_custom_data = true
+		var q := QuadMesh.new()
+		q.size = Vector2(2.0, 2.0)
+		mm.mesh = q
+		mm.instance_count = at.size()
+		for i in at.size():
+			mm.set_instance_transform(i, Transform3D(Basis.IDENTITY.scaled(Vector3.ONE * size), Vector3(at[i][0], at[i][1], at[i][2])))
+		var mi := MultiMeshInstance3D.new()
+		mi.multimesh = mm
+		mi.material_override = _mat("real_glow")
+		(mi.material_override as ShaderMaterial).set_shader_parameter("lamps", 1.6)
+		(mi.material_override as ShaderMaterial).render_priority = 11
+		mi.custom_aabb = AABB(Vector3(-400, -50, -400), Vector3(800, 200, 800))
+		mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		add_child(mi)
+		_flash[name_] = mi
+	var it: MultiMeshInstance3D = _flash[name_]
+	it.visible = much > 0.01
+	for i in it.multimesh.instance_count:
+		it.multimesh.set_instance_custom_data(i, Color(1.6 * much, 0.62 * much, 0.10 * much, 1.0))
+
+
+## a garage door that is a piece of its own: 0 shut, 1 all the way up
+func door(whose: String, u: float) -> void:
+	if _doors.has(whose):
+		(_doors[whose][0] as ShaderMaterial).set_shader_parameter("lift", u * float(_doors[whose][1]))
+
+
 func sprinklers(on: Dictionary, cracked := {}) -> void:
 	var at := PackedVector4Array()
 	var arcs := PackedVector4Array()
@@ -475,6 +551,12 @@ func _pass(from: Texture2D, tail: bool) -> SubViewport:
 
 ## the road's mirror: the same place from as far under the water as the camera is above it
 func look(cam: Camera3D) -> void:
+	if head.get("dry", false):                 # nothing here lies wet enough to show the place upside down: that picture is saved
+		cam.far = maxf(cam.far, 4000.0)
+		cam.cull_mask &= ~MIRROR_LAYER
+		_thin(cam.global_position)
+		_sky.global_position = Vector3(cam.global_position.x, 0.0, cam.global_position.z)
+		return
 	var size := cam.get_viewport().get_visible_rect().size if cam.is_inside_tree() else Vector2(1280, 720)
 	if _mirror != null and _mirror.world_3d != cam.get_world_3d():
 		_mirror.world_3d = cam.get_world_3d()

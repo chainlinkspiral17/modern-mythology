@@ -19,4 +19,5 @@ vec3 calm(vec3 s) { float l = dot(s, vec3(0.30, 0.55, 0.15)); return mix(s, vec3
 uniform vec3 sun_way = vec3(0.790, 0.112, 0.603);
 uniform vec3 sun_light = vec3(1.0, 0.40, 0.11);
 uniform float sun = 0.55;
-vec3 sunned(vec3 n, vec3 p, vec3 open_) { return sun_light * sun * max(dot(n, sun_way), 0.0) * smoothstep(1.2, 5.0, p.y) * smoothstep(0.03, 0.22, open_.r); }
+uniform float risen = 0.0;                // 1: the sun is up; how much of it reaches a corner was reckoned (reach) and need not be guessed
+vec3 sunned(vec3 n, vec3 p, vec3 open_, float reach) { return risen > 0.5 ? sun_light * sun * max(dot(n, normalize(sun_way)), 0.0) * reach : sun_light * sun * max(dot(n, sun_way), 0.0) * smoothstep(1.2, 5.0, p.y) * smoothstep(0.03, 0.22, open_.r); }

@@ -20,7 +20,7 @@ if fresh: import build as B_; new=np.isin(S['I'][F[:,0]],[B_.N.index(n) for n in
 o,u=part(S['P']+S['N']*.0015,F[~em&new],gl,'solid',D)
 # lamps and panes: how bright each kind is
 P=S['P']; warm=np.zeros((len(P),3)); warm[K==10]=np.array([1.,.52,.17])*1.0; warm[K==11]=np.array([1.,.60,.24])*.8; street=(K==15)&(P[:,1]>5); warm[K==15]=np.array([1.,.50,.15])*26; warm[street]=np.array([1.,.58,.22])*34
-if what=='lamp':
+if what=='lamp' and (fk==15).any():
     pane=np.isin(fk,(10,11)); part(P,F[pane],warm,'emit',mat('e',emit)); lf=F[fk==15]; c=P[lf].mean(1); ar=np.linalg.norm(np.cross(P[lf[:,1]]-P[lf[:,0]],P[lf[:,2]]-P[lf[:,0]]),axis=1)/2; key=np.unique(np.round(c/.45).astype(int),axis=0,return_inverse=True)[1].ravel(); cc=np.stack([np.bincount(key,c[:,j]*ar)/np.bincount(key,ar) for j in range(3)],1); AA=np.bincount(key,ar); got=[]
     for i in np.argsort(-AA):
         j=[g for g in got if np.linalg.norm(cc[i]-g[0]/g[1])<.5]
@@ -36,13 +36,16 @@ w=bpy.data.worlds.new('w'); sc.world=w; w.use_nodes=True; bg=w.node_tree.nodes['
 if what=='sky':
     im=cv2.imread('sky.png').astype(np.float32)/255; im=im[...,::-1]**2.2; im=np.roll(im,im.shape[1]//4,1); im=cv2.resize(im,(1024,512),interpolation=cv2.INTER_AREA); im[258:]=(.02,.02,.02); I=bpy.data.images.new('sky',1024,512,float_buffer=True); I.colorspace_settings.name='Non-Color'; I.pixels.foreach_set(np.dstack([im[::-1],np.ones((512,1024))]).astype(np.float32).ravel()); e=w.node_tree.nodes.new('ShaderNodeTexEnvironment'); e.image=I; w.node_tree.links.new(e.outputs[0],bg.inputs[0])
 else: bg.inputs[1].default_value=0
+if what in ('sun','bounce'):                            # a risen sun (SUN=x,y,z toward it): 'sun' how much of it reaches a corner, 'bounce' its light thrown back by what it falls on
+    from mathutils import Vector
+    d_=[float(q) for q in os.environ['SUN'].split(',')]; l=bpy.data.lights.new('sun','SUN'); l.energy=1.; l.angle=.018; l.color=(1,1,1) if what=='sun' else tuple(float(q) for q in os.environ.get('SUNLIGHT','1,.62,.30').split(',')); so=bpy.data.objects.new('sun',l); so.rotation_euler=Vector((d_[0],-d_[2],d_[1])).to_track_quat('Z','Y').to_euler(); sc.collection.objects.link(so)
 print('ready %.0f s'%(time.time()-t0),len(u),'corners',flush=True)
 out={}
 only=sys.argv[4].split(',') if len(sys.argv)>4 else ['solid','leaf','wood']
 for ob,k in ((o,'solid'),(lo,'leaf'),(wo,'wood')):
     if k not in only: continue
     at=ob.data.color_attributes.new('light','FLOAT_COLOR','POINT'); ob.data.color_attributes.active_color=at; bpy.ops.object.select_all(action='DESELECT'); ob.select_set(True); bpy.context.view_layer.objects.active=ob
-    bpy.ops.object.bake(type='DIFFUSE',pass_filter={'DIRECT','INDIRECT'},target='VERTEX_COLORS',margin=0); q=np.empty(len(ob.data.vertices)*4,np.float32); ob.data.color_attributes['light'].data.foreach_get('color',q); out[k]=q.reshape(-1,4)[:,:3]; print(k,'%.0f s'%(time.time()-t0),out[k].mean(0),flush=True)
+    bpy.ops.object.bake(type='DIFFUSE',pass_filter={'sun':{'DIRECT'},'bounce':{'INDIRECT'}}.get(what,{'DIRECT','INDIRECT'}),target='VERTEX_COLORS',margin=0); q=np.empty(len(ob.data.vertices)*4,np.float32); ob.data.color_attributes['light'].data.foreach_get('color',q); out[k]=q.reshape(-1,4)[:,:3]; print(k,'%.0f s'%(time.time()-t0),out[k].mean(0),flush=True)
 old=dict(np.load('light_%s.npz'%what)) if len(only)<3 or fresh else {}
 if 'solid' in only: full=np.zeros((len(P),3),np.float32); full[u]=out['solid']; 
 if 'solid' in only and fresh:
