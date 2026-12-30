@@ -2340,6 +2340,34 @@
    }
   },
   {
+   "src": "assets/audio/bgm/vol6_pd_unquiet_lawn.mp3",
+   "catalog_id": "vol6_pd_unquiet_lawn",
+   "catalog_title": "The Unquiet Lawn",
+   "drive_path": "public domain and creative commons tunes/the_unquiet_lawn.mp3",
+   "file_id": "1GjZt0Xpak1fR2bl4hg5aMGwRJDIQF3df",
+   "ext": "mp3",
+   "title": "The Unquiet Lawn",
+   "artist": "",
+   "license": "not written down yet",
+   "source_url": "",
+   "credit": "The Unquiet Lawn, chosen by Andy (2026-12-30); its maker and licence still have to be written down",
+   "flag": "license_check",
+   "why": "Andy, 2026-12-30: \"I think I'd like to use for parts of the prologue.\" Ten seconds of almost nothing, a low warm bed, and at a minute it comes on all at once, as the sprinklers do.",
+   "art": [
+    "cg/panel_vol6_water_tower.jpg",
+    "art/hero/calendar_diego.png"
+   ],
+   "catalog_new": {
+    "vol": 6,
+    "title": "The Unquiet Lawn",
+    "desc": "Meadowlark Circle at 6:12 on a Sunday, before anyone's up, and again when the town wakes: the sprinklers come on 'in sequence, lot by lot', and one cracked head throws its crooked little jet at the sidewalk.",
+    "chapters": [
+     "vol6_ch0_prelude"
+    ],
+    "share": true
+   }
+  },
+  {
    "src": "assets/audio/bgm/vol6_pd_missing_step.mp3",
    "catalog_id": "vol6_pd_missing_step",
    "catalog_title": "A Step Missing in the Dark",

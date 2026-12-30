@@ -11888,13 +11888,13 @@
    "plays_in": [
     {
      "vol": 6,
-     "scene": "vol6_ch0_prelude",
-     "title": "Prelude — Harmony Creek Estates"
+     "scene": "vol6_ch2_gas_oracles",
+     "title": "Ch 2 — Gas Station Oracles & Slushie Futures"
     },
     {
      "vol": 6,
-     "scene": "vol6_ch2_gas_oracles",
-     "title": "Ch 2 — Gas Station Oracles & Slushie Futures"
+     "scene": "vol6_ch0_prelude",
+     "title": "Prelude — Harmony Creek Estates"
     }
    ],
    "plays_in_more": 0,
@@ -24061,6 +24061,44 @@
     "viz": "carnival_mask"
    },
    "hue": 0.845
+  },
+  "vol6_pd_unquiet_lawn": {
+   "title": "The Unquiet Lawn",
+   "artist": "",
+   "original_title": "",
+   "licence": "not written down yet",
+   "status": "placeholder · licence to confirm",
+   "source": "",
+   "theme_of": [],
+   "lore": "Meadowlark Circle at 6:12 on a Sunday, before anyone's up, and again when the town wakes: the sprinklers come on 'in sequence, lot by lot', and one cracked head throws its crooked little jet at the sidewalk.",
+   "plays_in": [
+    {
+     "vol": 6,
+     "scene": "vol6_ch0_prelude",
+     "title": "Prelude — Harmony Creek Estates"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "She heard him leave. She heard the truck start. She heard the sound of the engine getting smaller until it was nothing.",
+    "who": "",
+    "scene": "vol6_ch0_prelude",
+    "scene_title": "Prelude — Harmony Creek Estates"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol6_pd_unquiet_lawn.jpg",
+    "res://assets/cg/panel_vol6_water_tower.jpg",
+    "res://assets/art/hero/calendar_diego.png",
+    "res://assets/cg/panel_vol6_first_print.jpg",
+    "res://assets/art/hero/darkroom_dryprint.png",
+    "res://assets/art/hero/darkroom_dryprint_2.png"
+   ],
+   "mood": {
+    "palette": "fog",
+    "viz": "murmuration"
+   },
+   "hue": 0.436
   }
  }
 }

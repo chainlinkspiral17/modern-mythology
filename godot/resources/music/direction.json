@@ -221,8 +221,8 @@
   },
   "vol6_ch0_prelude": {
    "score": true,
-   "track": "vol6_pd_harmony",
-   "fade": 4,
+   "track": "vol6_pd_unquiet_lawn",
+   "fade": 1.5,
    "beats": [
     {
      "at": 12,
@@ -266,8 +266,8 @@
     },
     {
      "at": 113,
-     "track": "vol6_pd_harmony",
-     "fade": 5
+     "track": "vol6_pd_unquiet_lawn",
+     "fade": 3
     },
     {
      "at": 119,
@@ -7520,6 +7520,13 @@
   "vol6_pd_harmony": {
    "lufs": -16.6,
    "out": 131.5,
+   "xfade": 5
+  },
+  "vol6_pd_unquiet_lawn": {
+   "lufs": -11.9,
+   "start": 1.5,
+   "in": 5,
+   "out": 168,
    "xfade": 5
   },
   "vol6_pd_missing_step": {

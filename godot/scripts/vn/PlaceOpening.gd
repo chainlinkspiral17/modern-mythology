@@ -526,6 +526,10 @@ func _real(i: int, k: int, it: RealPlace, much: float, then: float) -> void:
 			view.add_child(it)
 			home = view
 	if view.world_3d != home.world_3d:
+		for o: String in _sets.keys():         # the place this view showed before stays behind, or it would stand in the middle of the new one
+			if _sets[o] != it and (_sets[o] as Node).get_parent() == view:
+				view.remove_child(_sets[o])
+				_let_go(o, k)
 		view.world_3d = home.world_3d
 	e["holds"] = plan["shots"][k]["set"]
 	(e["box"] as Control).visible = true
