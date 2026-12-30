@@ -277,14 +277,14 @@ static func make(id: String) -> Node3D:
 				_steam(n, Vector3(0, 0.165, 0), Vector2(0.085, 0.13), 0.45)
 		"coffee_stream":                  # what runs from the pot into the mug
 			_round(n, 0.0030, 0.0046, 0.146, Vector3(0, 0.073, 0), Color(0.10, 0.05, 0.028))
-		"coffee_pot":                     # the glass pot out of the machine: black band, black handle, half full
-			_round(n, 0.062, 0.070, 0.070, Vector3(0, 0.036, 0), Color(0.055, 0.028, 0.018))
-			_round(n, 0.066, 0.050, 0.055, Vector3(0, 0.098, 0), Color(0.30, 0.27, 0.24))
-			_round(n, 0.053, 0.053, 0.018, Vector3(0, 0.134, 0), Color(0.04, 0.04, 0.045))
-			_round(n, 0.071, 0.071, 0.008, Vector3(0, 0.016, 0), Color(0.42, 0.40, 0.38))
-			_box(n, Vector3(0.050, 0.016, 0.022), Vector3(0.075, 0.132, 0), Color(0.04, 0.04, 0.045))
-			_box(n, Vector3(0.018, 0.105, 0.024), Vector3(0.102, 0.084, 0), Color(0.04, 0.04, 0.045))
-			_box(n, Vector3(0.034, 0.014, 0.022), Vector3(0.086, 0.034, 0), Color(0.04, 0.04, 0.045))
+		"coffee_pot":                     # the glass pot out of the machine, the same one that stands on its plate (tools/splat/things/kitchen.py)
+			_turned(n, [Vector2(0, 0), Vector2(0.060, 0), Vector2(0.074, 0.026), Vector2(0.078, 0.056), Vector2(0.070, 0.091), Vector2(0.052, 0.116), Vector2(0.050, 0.124)], Color(0.085, 0.050, 0.036))
+			_turned(n, [Vector2(0.0745, 0.022), Vector2(0.0785, 0.030), Vector2(0.0785, 0.038), Vector2(0.077, 0.042)], Color(0.42, 0.40, 0.38))
+			_turned(n, [Vector2(0.056, 0.114), Vector2(0.061, 0.120), Vector2(0.061, 0.136), Vector2(0.052, 0.142), Vector2(0, 0.144)], Color(0.04, 0.04, 0.045))
+			_box(n, Vector3(0.020, 0.008, 0.026), Vector3(-0.064, 0.126, 0), Color(0.04, 0.04, 0.045))      # its lip
+			for i in 9:
+				var a_ := lerpf(-1.2, 1.35, (i + 0.5) / 9.0)
+				_round(n, 0.0085, 0.0085, 0.019, Vector3(0.062 + cos(a_) * 0.046, 0.078 + sin(a_) * 0.052, 0), Color(0.04, 0.04, 0.045), Vector3(0, 0, a_))
 		"work_phone":                     # Ackerly's: black, flat, somebody's messages on it, too small to read
 			_box(n, Vector3(0.066, 0.150, 0.0085), Vector3.ZERO, Color(0.035, 0.036, 0.04))
 			_box(n, Vector3(0.074, 0.142, 0.0085), Vector3.ZERO, Color(0.035, 0.036, 0.04))
@@ -764,6 +764,23 @@ static func _round(to: Node3D, low: float, high: float, tall: float, at: Vector3
 	c.radial_segments = 28
 	c.rings = 1
 	_piece(to, c, at, color, turned)
+
+
+## a thing turned on a wheel: its outline from the foot up, as (how far out, how high)
+static func _turned(to: Node3D, line: Array, color: Color) -> void:
+	var st := SurfaceTool.new()
+	st.begin(Mesh.PRIMITIVE_TRIANGLES)
+	st.set_smooth_group(0)
+	for i in line.size() - 1:
+		for k in 32:
+			var a: Vector2 = line[i]
+			var b: Vector2 = line[i + 1]
+			var c := Vector2.from_angle(TAU * k / 32.0)
+			var d := Vector2.from_angle(TAU * (k + 1) / 32.0)
+			for q: Array in [[a, c], [b, d], [b, c], [a, c], [a, d], [b, d]]:
+				st.add_vertex(Vector3(q[1].x * q[0].x, q[0].y, q[1].y * q[0].x))
+	st.generate_normals()
+	_piece(to, st.commit(), Vector3.ZERO, color, Vector3.ZERO)
 
 
 ## a fold of paper: narrow where it starts, round and turned up where it ends, with the crease it was given down its middle

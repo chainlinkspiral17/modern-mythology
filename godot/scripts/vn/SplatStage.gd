@@ -1270,6 +1270,11 @@ func shot(s: Dictionary) -> void:
 	if (s.get("clear", []) as Array) != _aside:       # what is lifted out of this shot's way: a screen the camera looks through from behind
 		_aside = s.get("clear", [])
 		recut()
+	for t: Node in find_children("things", "MeshInstance3D", true, false):      # and what is in somebody's hand is not on its shelf as well: "taken": [x0, y0, z0, x1, y1, z1]
+		var gone: Array = s.get("taken", [0, 0, 0, 0, 0, 0])
+		var how: ShaderMaterial = (t as MeshInstance3D).material_override
+		how.set_shader_parameter("taken_from", Vector3(gone[0], gone[1], gone[2]))
+		how.set_shader_parameter("taken_to", Vector3(gone[3], gone[4], gone[5]))
 	if _day != null and s.has("day"):
 		_day.call("go", s["day"], float(s.get("day_s", s.get("t", s.get("over", 8.0)))))
 	if life != null:

@@ -186,6 +186,7 @@ func load_set(path: String) -> bool:
 	add_child(_set)
 	var things := preload("res://scripts/vn/RealThings.gd").beside(path)      # what stands about in it, as things
 	if things != null:
+		things.name = "things"
 		_set.add_child(things)
 	loose.clear()
 	for l: Dictionary in h.get("loose", []):      # lamps and hooks that hang from a wire: each its own, turning about where it hangs
