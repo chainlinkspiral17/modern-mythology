@@ -43,5 +43,11 @@ loft(k,q,'canvas',CAN,(4,1.)); k.tube([[-.24,.06,.18],[-.30,.10,.10],[-.315,.13,
 for (w,h,d,sp,tn,x,z,y) in ((.030,.24,.18,4,.5,1.27,-1.62,.262),(.032,.25,.185,2,.12,1.28,-1.60,.293),(.020,.21,.15,3,.9,1.20,-1.60,.326)): lying(x,z,y,w,h,d,sp,{2:'cover2',3:'cover3'}.get(sp),tn)
 k.mark('bag')
 # pillows and the sheet drawn over the mattress
-k.place(P0); k.box([-2.005,.335,-3.517],[-1.40,.578,-2.585],'cloth',lin('b3ab9c')/.5,.04,.6); at(-1.70,.665,-2.88,rot(-np.pi/2,0,0)@rot(0,0,np.pi/2+.06)); k.pillow(.60,.42,.17,'cloth',LIN*1.05); at(-1.86,.70,-3.27,rot(-np.pi/2,0,0)@rot(.0,.25,0)@rot(0,0,np.pi/2-.05)); k.pillow(.56,.40,.16,'cloth',LIN); at(-1.80,.785,-3.18,rot(-np.pi/2,0,0)@rot(.06,.45,0)@rot(0,0,np.pi/2+.22)); k.pillow(.50,.36,.13,'cloth',lin('36425a')/.5); k.mark('pillows')
+a=np.linspace(0,2*np.pi,72,endpoint=False); c,s_=np.cos(a),np.sin(a); se=(np.abs(c)**9+np.abs(s_)**9)**(-1/9); q=[]; k.place(P0)
+for x in np.linspace(-2.005,-1.36,16): f=1+.004*np.sin(a*17+x*9)+.003*np.sin(a*31-x*14); q.append(np.c_[np.full(72,x),.462+s_*se*.121*f,-3.051+c*se*.468*f])
+loft(k,q,'cloth',LIN*.86,(5,1)); q=[]                          # and its hem, thrown back over the covers and hanging down at both sides
+for i,u in enumerate(np.linspace(-1,1,64)):
+    z=-3.055+np.sign(u)*min(abs(u)*.62,.515); y=.652-max(0,abs(u)*.62-.50)**1.*1.9+.007*np.sin(u*9)+.004*np.sin(u*23+1); cx=-1.415+.030*np.sin(u*2.2+.4)+.012*np.sin(u*11); w=.150+.022*np.sin(u*5+1); b=np.linspace(0,2*np.pi,40,endpoint=False); th=.017+.006*np.sin(u*7+2); n_=np.array([0,np.cos(min(1.45,max(0,abs(u)*.62-.44)*13)),np.sign(u)*np.sin(min(1.45,max(0,abs(u)*.62-.44)*13))])
+    q.append(np.array([[cx+np.cos(t)*w,y,z]+n_*(np.sin(t)*th+.008*np.sin(t*0+np.cos(t)*7+u*6)+.005*np.sin(np.cos(t)*15-u*17)) for t in b]))
+loft(k,q,'cloth',LIN*.92,(1,4)); k.place(P0); at(-1.70,.665,-2.88,rot(-np.pi/2,0,0)@rot(0,0,np.pi/2+.06)); k.pillow(.60,.42,.17,'cloth',LIN*1.05); at(-1.86,.70,-3.27,rot(-np.pi/2,0,0)@rot(.0,.25,0)@rot(0,0,np.pi/2-.05)); k.pillow(.56,.40,.16,'cloth',LIN); at(-1.775,.795,-3.13,rot(-np.pi/2,0,0)@rot(.05,.27,0)@rot(0,0,np.pi/2+.16)); k.pillow(.46,.40,.20,'cloth',1.5*lin('3c4a66')/.5,n=30,pw=.5,rough=.010); k.mark('pillows')
 k.save('diego.solid.npz')

@@ -18,6 +18,7 @@ uniform float stop[32];                   // how long after that its water is sh
 uniform vec3 sun = vec3(0.98, 0.05, 0.2); // the way to it
 uniform vec3 warm = vec3(1.0, 0.62, 0.36);
 uniform vec3 cool = vec3(0.50, 0.47, 0.60);
+uniform float risen = 0.0;                   // the sun is up: water shows a pale sky, not the red one
 varying vec2 q;
 varying flat vec4 look;                        // kind, strength, half a pixel over half a width, seed
 varying flat vec3 tint;
@@ -114,7 +115,7 @@ void vertex() {
 	POSITION = on > 0.0 ? PROJECTION_MATRIX * (VIEW_MATRIX * vec4(w, 1.0)) : vec4(2.0, 2.0, 2.0, 1.0);
 	float behind = max(0.0, dot(-to, normalize(sun)));
 	float light = 0.55 + 0.55 * h(s + 11.0) + 0.5 * step(0.93, h(s + 12.0));                 // a few drops catch the lamp or the bright east
-	tint = min(mix(vec3(0.50, 0.42, 0.52), vec3(0.92, 0.70, 0.62), clamp(0.12 + 0.9 * pow(behind, 4.0), 0.0, 1.0)) * light, vec3(0.93, 0.86, 0.86));
+	tint = min(mix(mix(vec3(0.50, 0.42, 0.52), vec3(0.66, 0.69, 0.66), risen), mix(vec3(0.92, 0.70, 0.62), vec3(0.96, 0.92, 0.82), risen), clamp(0.12 + 0.9 * pow(behind, 4.0), 0.0, 1.0)) * light, vec3(0.93, 0.86, 0.86));
 	q = VERTEX.xy;
 	look = vec4(kind, on, 0.0, s);
 }

@@ -203,7 +203,10 @@ func _mat(look: String) -> ShaderMaterial:
 	return m
 
 
+var _risen := 0.0                         # the sun is up: told to the water too, which comes after the looks
 func set_all(what: String, v: Variant) -> void:
+	if what == "risen":
+		_risen = float(v)
 	for m in mats:
 		m.set_shader_parameter(what, v)
 
@@ -459,6 +462,7 @@ func sprinklers(on: Dictionary, cracked := {}) -> void:
 	if all == 0:
 		return
 	var m := _mat("real_spray")
+	m.set_shader_parameter("risen", _risen)
 	m.set_shader_parameter("at", at)
 	m.set_shader_parameter("arc", arcs)
 	m.set_shader_parameter("land", lands)

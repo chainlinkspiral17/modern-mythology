@@ -611,17 +611,14 @@
  },
  "wings": {
   "street": {
-   "real": "street",
+   "real": "meadowlark_morning",
    "at": [
     0,
     0,
     0
    ],
    "look": {
-    "dawn": 3.6,
-    "lamps": 12.0,
-    "exposure": 1.12,
-    "wet": 1.0,
+    "risen": 1.0,
     "etched": [
      24.93,
      -4.35,
