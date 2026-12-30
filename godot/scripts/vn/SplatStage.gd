@@ -1747,6 +1747,8 @@ func _hands(id: String) -> void:
 				at -= b.call("reach_of", h, order["fingers"], order["palm"], Fingers.point(String(o["puts"][0]), h, _v(o["puts"][1]))) as Vector3
 				order["through"] = true
 			if o.has("writes"):                              # the point of the pen is what goes where it was told, and the wrist follows
+				if not o["writes"] is String:                # "writes": true is the everyday pen (chapter 2's John)
+					o["writes"] = "pen"
 				at -= b.call("reach_of", h, order["fingers"], order["palm"], Fingers.point(String(o["writes"]), h, Vector3(0, -0.139 if String(o["writes"]) == "iron" else -0.0675, 0))) as Vector3
 				order["through"] = true
 				if o.has("page"):                            # a wrist doesn't turn as far as it is told: what the point is off by then, the hand makes good
