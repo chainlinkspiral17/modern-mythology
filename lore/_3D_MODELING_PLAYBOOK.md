@@ -399,6 +399,23 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2026-12-30 · what the camera comes close to is a thing, not paint (Volume 6's rooms)
+
+- **Paint on a plain block smears as soon as the camera leaves the painting's own spot.** Shelves, plants, plates, framed pictures, a
+  desk's books, boots, pillows and a keyboard are modelled, lit inside their room and packed as `NAME.things.bin` beside the
+  room's `NAME.set.bin`; the game finds them by itself (`RealThings.gd`). Kit and rooms: `tools/splat/things`. Walls, floors and
+  big furniture can stay painted.
+- **When a thing becomes real, its painted twin goes.** The room's fix list ("drop") takes the old block and its paint out, and the room is
+  baked again. Look at stills only after the bake says it is done, or the old one stands behind the new one.
+- **The game's grade darkens and deepens colour.** A thing that looks right in the bare light comes out nearly black. Lift its darks,
+  keep the lamp colour near neutral and the tints muted, and judge it in the game only.
+- **A small flaw in a painted room is mended in place** (`things/mset.py`), not by a new bake.
+- **A new street of an old place uses that place's own model.** Gallatin Avenue had one already; the paintings give the surfaces.
+- **A risen sun is baked by itself.** The dawn's light can't be turned up into morning.
+- **3.2 million triangles at the heaviest spot run fine on Andy's Steam Machine** at 3440 x 1440 (he ran it, 2026-12-29). That is the budget.
+- **Every test scene joins the group "trip_local"**, or the psychedelic layer lies over it and the test shows colours the set doesn't have.
+- **People are judged as moving pictures**, at 20 pictures a second (`StageFilm.gd` caps its step there; fewer gives a wrong pace).
+
 ### 2026-12-28 · a painting thrown at a set from a camera is a cut-out with extra steps (Meadowlark Circle)
 
 Andy, on the ultrawide street: "that's not 3D, that's still faking it 2D. … I am being explicit. Don't do this ever again. … You have the mostly built set in 3D. Why isn't that being dressed up with splats and the art?"
