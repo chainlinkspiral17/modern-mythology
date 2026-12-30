@@ -4,7 +4,7 @@ extends Node
 ##   … --write-movie OUT.avi --fixed-fps 24 res://tools/StageFilm.tscn -- --film resources/stages/NAME.json [--only 3,5]
 ##   … res://tools/StageFilm.tscn -- --scene vol5_ch0_booth6 --stills DIR [--only 4,5]     (no movie: two stills a shot)
 ## --screen ultrawide --full OUT.mkv --write-movie SOUND.avi: a clip at the full size of the screen.
-## --cap 3: no line longer than that many seconds (a reel).
+## --shots up,out: only those shots of the lines asked for. --cap 3: no line longer than that many seconds (a reel).
 ## --fine 2 draws it finer (--rough 1: quickly, to watch how things move); --room .1 leaves the words their place; --brush 0.
 
 const SplatStage := preload("res://scripts/vn/SplatStage.gd")
@@ -40,6 +40,8 @@ func _ready() -> void:
 			var shots: Array = plan["beats"].get(str(i), [])
 			if shots.is_empty() and not nodes[i].has("text"):
 				continue
+			if args.has("shots") and only.has(str(i)):      # --shots up,out: only these shots of the lines asked for
+				shots = shots.filter(func(q: Dictionary) -> bool: return String(args["shots"]).split(",").has(String(q.get("id", ""))))
 			var say := String(nodes[i].get("voice", "")).trim_prefix("assets/audio/voice/").trim_suffix(".mp3").trim_suffix(".ogg")
 			reels.append([str(i), shots, minf(String(nodes[i].get("text", "")).length() / 15.5 + 0.6, float(args.get("cap", 99.0))), say, nodes[i].get("voice_part", {})])
 	else:

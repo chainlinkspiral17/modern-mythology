@@ -184,6 +184,9 @@ func load_set(path: String) -> bool:
 	_set.mesh = mesh
 	_set.material_override = mat
 	add_child(_set)
+	var things := preload("res://scripts/vn/RealThings.gd").beside(path)      # what stands about in it, as things
+	if things != null:
+		_set.add_child(things)
 	loose.clear()
 	for l: Dictionary in h.get("loose", []):      # lamps and hooks that hang from a wire: each its own, turning about where it hangs
 		var top := Vector3(l["top"][0], l["top"][1], l["top"][2])
