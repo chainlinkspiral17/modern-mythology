@@ -1,6 +1,28 @@
 {
  "title": "Meadowlark Circle, the street in 3D",
  "files": {
+  "assets/3d/splats/gallatin.real.bin": {
+   "size": 82886878,
+   "md5": "a09eb300cf8bf53db486bc534df8d02a",
+   "parts": 13
+  },
+  "assets/3d/splats/gallatin.sky.png": {
+   "size": 4636247,
+   "md5": "ae71e0795bf519986630e9f95bd3f837"
+  },
+  "assets/3d/splats/gallatin.tones.png": {
+   "size": 436,
+   "md5": "e0f98ed039205d7611c2cbef920518da"
+  },
+  "assets/3d/splats/meadowlark_morning.real.bin": {
+   "size": 66033347,
+   "md5": "9e601b30c02010cb3a64a0b52b6b9d69",
+   "parts": 10
+  },
+  "assets/3d/splats/meadowlark_morning.sky.png": {
+   "size": 4636247,
+   "md5": "ae71e0795bf519986630e9f95bd3f837"
+  },
   "assets/3d/splats/real_band.png": {
    "size": 2184019,
    "md5": "1e6a345b8c5ece737cb26f5fc0a98d2c"

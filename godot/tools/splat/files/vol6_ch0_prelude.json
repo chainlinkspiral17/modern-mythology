@@ -17,67 +17,65 @@
    "parts": 2
   },
   "assets/3d/splats/v6_diego_bedroom.set.bin": {
-   "size": 15347360,
-   "md5": "60adf419f579fd85a827e455d486c065",
+   "size": 14645304,
+   "md5": "192b2e5d9f26eb2f54b20e5183517b93",
    "parts": 3,
-   "v": 2
+   "v": 3
+  },
+  "assets/3d/splats/v6_diego_bedroom.things.bin": {
+   "size": 1061723,
+   "md5": "54b2cd6723c23c846583c7e3fac99ffa"
   },
   "assets/3d/splats/v6_graciela_bedroom.out.png": {
    "size": 4740542,
    "md5": "bd440dadb2d299d9676f84da7099c45e"
   },
   "assets/3d/splats/v6_graciela_bedroom.set.bin": {
-   "size": 20445155,
-   "md5": "da55109bf52c0ed83a31fec63c345c9f",
+   "size": 20530540,
+   "md5": "0611bfd471bbcd9be7b4101bddab5fc5",
    "parts": 3,
-   "v": 2
+   "v": 3
+  },
+  "assets/3d/splats/v6_graciela_bedroom.things.bin": {
+   "size": 968828,
+   "md5": "c32f1516eacffd0556b9ad6451620e6b"
   },
   "assets/3d/splats/v6_maya_bedroom.out.png": {
    "size": 5413680,
    "md5": "e2a138992d0677aba0cd60eea504e44f"
   },
   "assets/3d/splats/v6_maya_bedroom.set.bin": {
-   "size": 24301367,
-   "md5": "b3172b0ac2547c27dfeeeec4b29e0de8",
-   "parts": 4
+   "size": 21981522,
+   "md5": "fccffc7dce2fa75ec365638a6b8570c4",
+   "parts": 4,
+   "v": 2
   },
-  "assets/3d/splats/v6_meadowlark_circle.r13.relief.bin": {
-   "size": 2507213,
-   "md5": "9d1d1ee08c7aac7bc41abf04cabb3628"
-  },
-  "assets/3d/splats/v6_meadowlark_circle.r18.relief.bin": {
-   "size": 2875644,
-   "md5": "c4812943004d10df1d6bdcc1ee9593cc"
-  },
-  "assets/3d/splats/v6_meadowlark_circle.r20.relief.bin": {
-   "size": 2842088,
-   "md5": "1f91b87155e633ee9c1a6b668ef659a1"
-  },
-  "assets/3d/splats/v6_meadowlark_circle.r21.relief.bin": {
-   "size": 2526675,
-   "md5": "e4c29137645c5f351873cd867a349dce"
-  },
-  "assets/3d/splats/v6_meadowlark_circle.r22.relief.bin": {
-   "size": 2628935,
-   "md5": "db343b49ff034984775d8bf364787ab6"
-  },
-  "assets/3d/splats/v6_meadowlark_circle.r22dry.relief.bin": {
-   "size": 2497698,
-   "md5": "2d53e5803d448e36c9b3d0d0990cae7a"
+  "assets/3d/splats/v6_maya_bedroom.things.bin": {
+   "size": 2953816,
+   "md5": "94377b9294cd67895034eeb041f00114"
   },
   "assets/3d/splats/v6_miller_kitchen.out.png": {
    "size": 2150470,
    "md5": "e7f85282cf0b87501bb6356387dd9e24"
   },
   "assets/3d/splats/v6_miller_kitchen.set.bin": {
-   "size": 28822177,
-   "md5": "45f09b5f2db155925d6edc33e41a85d6",
-   "parts": 5
+   "size": 27312749,
+   "md5": "88bd018c71027ff4fdcaaaae6a646ca9",
+   "parts": 4,
+   "v": 2
+  },
+  "assets/3d/splats/v6_miller_kitchen.things.bin": {
+   "size": 2310382,
+   "md5": "895c6ab3f9c828bc3b549a45faf725db"
   },
   "assets/3d/splats/v6_pit_stop_office.set.bin": {
    "size": 27779506,
    "md5": "e310c8875f2796fae4581ac4adef87c0",
    "parts": 5
+  },
+  "assets/3d/splats/v6_pit_stop_office.things.bin": {
+   "size": 93575,
+   "md5": "8ec6d4f6ac3552a1c7216673e95c153d"
   },
   "assets/3d/splats/v6_sam_bedroom.cover.png": {
    "size": 2719840,
@@ -91,50 +89,10 @@
    "v": 2
   },
   "assets/3d/splats/v6_sam_bedroom.set.bin": {
-   "size": 21249718,
-   "md5": "b952a85bbdc54901a6d3b9199dadca9c",
+   "size": 21250898,
+   "md5": "24a72cd2840283c4493822c54261a0fb",
    "parts": 4,
-   "v": 2
-  },
-  "assets/3d/splats/v6_water_tower.r0.relief.bin": {
-   "size": 2769823,
-   "md5": "b34e0e270f43216d83d2aa22162f55aa"
-  },
-  "assets/3d/splats/v6_water_tower.r1.relief.bin": {
-   "size": 1875643,
-   "md5": "3aa31ce6e6fb6ae2caf298c6147add3e"
-  },
-  "assets/3d/splats/v6_water_tower.r11.relief.bin": {
-   "size": 2958031,
-   "md5": "5314dd5fa60f227f288f872d467c8b1e"
-  },
-  "assets/3d/splats/v6_water_tower.r1a.relief.bin": {
-   "size": 1233398,
-   "md5": "71d473055337ace7af0ee03c56eb9809"
-  },
-  "assets/3d/splats/v6_water_tower.r1w.relief.bin": {
-   "size": 1878783,
-   "md5": "07326cae69a1902663d95a324996a41f"
-  },
-  "assets/3d/splats/v6_water_tower.r3.relief.bin": {
-   "size": 3118610,
-   "md5": "9860171427f8045280c255624b763b2d"
-  },
-  "assets/3d/splats/v6_water_tower.r4.relief.bin": {
-   "size": 3166467,
-   "md5": "d94c122bab16bed94ecaa82303bdf988"
-  },
-  "assets/3d/splats/v6_water_tower.r6a.relief.bin": {
-   "size": 1580464,
-   "md5": "78790008fb6ab60894f73fed6e133a70"
-  },
-  "assets/3d/splats/v6_water_tower.r7.relief.bin": {
-   "size": 2687468,
-   "md5": "63c36aa74e85d32a5d60f956574b8ada"
-  },
-  "assets/3d/splats/v6_water_tower.r8a.relief.bin": {
-   "size": 1579601,
-   "md5": "8bc8c93502c6b79795484a9c233c8f6c"
+   "v": 3
   },
   "assets/art/hero/ben_pad.png": {
    "size": 206387,
