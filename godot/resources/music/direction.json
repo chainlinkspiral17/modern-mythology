@@ -2824,64 +2824,64 @@
   },
   "vol5_ch2_priestess": {
    "score": true,
-   "track": "vol5_pd_option_c",
+   "track": "vol7_pd_four_in_the_morning",
    "fade": 4,
    "beats": [
     {
      "at": 16,
-     "track": "vol5_whispers_theme",
+     "track": "vol5_pd_void_breathes",
      "fade": 5
     },
     {
      "at": 27,
-     "track": "vol5_pd_mirror_shard",
+     "track": "vol5_pd_luminous_bruise",
      "fade": 4
     },
     {
      "at": 33,
-     "track": "vol5_pd_option_c",
+     "track": "vol7_pd_four_in_the_morning",
      "fade": 5
     }
    ]
   },
   "vol5_ch2_priestess_b": {
    "score": true,
-   "track": "vol5_pd_option_c",
+   "track": "vol7_pd_four_in_the_morning",
    "fade": 4,
    "beats": [
     {
      "at": 5,
-     "track": "vol5_pd_casserole",
+     "track": "vol6_pd_period",
      "fade": 5
     },
     {
      "at": 12,
-     "track": "vol5_pd_b_flat_dirge",
+     "track": "vol6_pd_one_twenty",
      "fade": 6
     },
     {
      "at": 20,
-     "track": "vol5_whispers_theme",
+     "track": "vol5_pd_void_breathes",
      "fade": 5
     },
     {
      "at": 36,
-     "track": "vol5_pd_option_c",
+     "track": "vol7_pd_four_in_the_morning",
      "fade": 5
     },
     {
      "at": 42,
-     "track": "vol5_pd_casserole",
+     "track": "vol6_pd_period",
      "fade": 5
     },
     {
      "at": 47,
-     "track": "vol5_pd_option_c",
+     "track": "vol7_pd_four_in_the_morning",
      "fade": 6
     },
     {
      "at": 60,
-     "track": "vol5_pd_mirror_shard",
+     "track": "vol5_pd_luminous_bruise",
      "fade": 5
     }
    ]

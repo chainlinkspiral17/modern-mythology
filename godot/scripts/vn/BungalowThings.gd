@@ -29,12 +29,13 @@ static func make(id: String) -> Node3D:
 	return n
 
 
-static func wear(name_: String) -> Texture2D:
+static func wear(name_: String, small := true) -> Texture2D:
 	var f := WEAR % name_
 	var im := Image.new()
 	if not FileAccess.file_exists(f) or im.load(f) != OK:
 		return null
-	im.generate_mipmaps()
+	if small:
+		im.generate_mipmaps()
 	return ImageTexture.create_from_image(im)
 
 
@@ -427,7 +428,7 @@ func _phone(how: String) -> void:
 	if how == "sent":
 		_bubble(Vector3(0.0095, 0.0082, -0.0085), Vector2(0.0465, 0.0145), Color(0.16, 0.36, 0.60))
 		_words("Define okay.", Vector3(-0.0110, 0.0087, -0.0126), 0.0072, pale, SANS)
-		_words("Delivered", Vector3(0.0165, 0.0087, 0.0010), 0.0048, dim, SANS)
+		_words("Delivered", Vector3(0.0105, 0.0087, 0.0010), 0.0048, dim, SANS)
 	_bubble(Vector3(-0.003, 0.0082, 0.0145), Vector2(0.056, 0.0125), Color(0.10, 0.108, 0.135))
 	_parts["typed"] = _words("", Vector3(-0.028, 0.0087, 0.0108), 0.0074, pale, SANS)
 	for r in 3:
@@ -510,7 +511,7 @@ func _laptop() -> void:
 	m.set_shader_parameter("page", 1.0 if kind in ["laptop_opens", "laptop_page", "laptop_types"] else 0.0)
 	m.render_priority = 5
 	_parts["screen"] = _add(q, m, Vector3(0, 0.111, 0.0014), Vector3.ZERO, lid)
-	_parts["glow"] = _light(Vector3(0, 0.12, 0.10), Color(0.70, 0.80, 1.0), 0.30, 1.0, lid)
+	_parts["glow"] = _light(Vector3(0, 0.12, 0.10), Color(0.70, 0.80, 1.0), 0.16, 1.0, lid)
 	if kind in ["laptop_opens", "laptop_page", "laptop_types"]:
 		var ink := Color(0.16, 0.15, 0.17)
 		var l := _words("", Vector3(-0.092, 0.176, 0.0022), 0.0092, ink, TYPE, 0.184, lid)
@@ -556,11 +557,11 @@ void fragment() {
 
 ## the big screen over her desk, just before the one that is painted there (Andy's three pictures of it agree to a centimetre)
 func _monitor() -> void:
-	var c := [Vector3(0, 1.762, -2.624), Vector3(0, 1.759, -1.998), Vector3(0, 1.242, -1.972), Vector3(0, 1.243, -2.594)]
+	var c := [Vector3(0, 0.185, -0.332), Vector3(0, 0.185, 0.332), Vector3(0, -0.185, 0.332), Vector3(0, -0.185, -0.332)]      # it stands in the set's own frame (tools/splat/bungalow)
 	var st := SurfaceTool.new()
 	st.begin(Mesh.PRIMITIVE_TRIANGLES)
 	for i: int in [0, 1, 2, 0, 2, 3]:
-		st.set_uv([Vector2(0, 0), Vector2(0.94, 0), Vector2(0.94, 1), Vector2(0, 1)][i])
+		st.set_uv([Vector2(0, 0), Vector2(1, 0), Vector2(1, 1), Vector2(0, 1)][i])
 		st.set_normal(Vector3(-1, 0, 0))
 		st.add_vertex(c[i])
 	var m := ShaderMaterial.new()
@@ -571,40 +572,32 @@ func _monitor() -> void:
 	m.render_priority = 2
 	_parts["screen"] = _add(st.commit(), m)
 	if kind != "monitor_off":
-		_parts["glow"] = _light(Vector3(-0.45, 1.45, -2.3), Color(0.70, 0.78, 1.0), 0.0 if kind == "monitor_wakes" else 0.5, 1.7)
+		_parts["glow"] = _light(Vector3(-0.42, 0.02, 0.0), Color(0.70, 0.78, 1.0), 0.0 if kind == "monitor_wakes" else 0.24, 1.7)
 
 
-## the wallpaper by the bedroom door: it lets go a little further, and stops. Its foot is where it still holds
+## the wallpaper by the bedroom door: it lets go along the seam a little further, and stops. The thing's own spot
+## is the seam (the door's casing) at the foot of the loose piece; the paper still holds along a line right of it,
+## and what is loose rolls off that line into the room. `go` is how far it has let go
+const PEEL_SHAPE := "uniform float go = 0.0; const float TALL = 0.56; float wide(float h) { float low = mix(0.40, 0.03, go); float k = clamp((h - low) / (1.0 - low), 0.0, 1.0); return mix(0.045, 0.105, go) * pow(sin(3.14159 * pow(k, 0.80)), 0.72) * (1.0 + 0.05 * sin(h * 17.0) + 0.025 * sin(h * 39.0 + 1.0)); }"
+
+
 func _peel() -> void:
+	var sheet := PlaneMesh.new()
+	sheet.orientation = PlaneMesh.FACE_Z
+	sheet.size = Vector2(1.0, 1.0)
+	sheet.subdivide_width = 24
+	sheet.subdivide_depth = 90
+	sheet.center_offset = Vector3(0.5, 0.5, 0)
+	sheet.custom_aabb = AABB(Vector3(-0.1, -0.1, -0.1), Vector3(0.4, 0.7, 0.3))
 	var m := ShaderMaterial.new()
 	m.shader = Shader.new()
-	m.shader.code = "shader_type spatial; render_mode unshaded, cull_disabled, depth_draw_always; uniform sampler2D skin : source_color, filter_linear_mipmap; uniform float go = 0.0; varying float turned; void vertex() { float h = UV.y; float over = mix(0.30, 1.0, go); float k = max(0.0, (1.0 - h) - (1.0 - over)) ; float a = k * mix(2.6, 3.4, go); float y0 = (1.0 - over); float len = 0.34; float s = k * len; float r = len / mix(2.6, 3.4, go); vec3 v = VERTEX; v.y = mix(v.y, y0 * len + r * sin(a), step(0.0001, k)); v.z = r * (1.0 - cos(a)) + 0.002; v.x += 0.012 * k * sin(UV.x * 3.0 + 1.0); turned = a; VERTEX = v; } void fragment() { float e = 0.5 + 0.5 * sin(UV.y * 61.0) * 0.4 + 0.5 * sin(UV.y * 23.0 + 1.0) * 0.6; float edge = min(UV.x - 0.03 - 0.035 * e, 1.0 - UV.x - 0.03 - 0.03 * sin(UV.y * 37.0)); vec3 c = texture(skin, vec2(UV.x, UV.y)).rgb; if (!FRONT_FACING) c = vec3(0.33, 0.205, 0.105) * (0.85 + 0.3 * fract(sin(dot(floor(UV * vec2(90.0, 260.0)), vec2(12.9, 78.2))) * 43758.5)); c *= mix(1.0, 0.62 + 0.55 * abs(sin(turned)), smoothstep(0.0, 0.4, turned)); ALBEDO = c; ALPHA = smoothstep(0.0, 0.02, edge); }"
+	m.shader.code = "shader_type spatial; render_mode unshaded, cull_disabled; uniform sampler2D skin : source_color, filter_linear_mipmap, repeat_enable; uniform vec3 lit = vec3(0.58, 0.345, 0.150); " + PEEL_SHAPE + " varying float turned; varying float thin; void vertex() { float h = 1.0 - UV.y; float w = wide(h); float s = (1.0 - UV.x) * w - (1.0 - UV.x) * 0.004 * (sin(h * 130.0) * sin(h * 53.0) + 0.6 * sin(h * 310.0 + 2.0)); float r = mix(0.034, 0.026, go) * (0.90 + 0.35 * h); float a = s / r; vec3 v = vec3(w - r * sin(a), h * TALL + 0.010 * (1.0 - cos(a)) * (h - 0.4), 0.0006 + r * (1.0 - cos(a))); turned = a; thin = w; UV = vec2((w - s) / 0.17, 1.0 - h); VERTEX = v; } void fragment() { if (thin < 0.0015) discard; vec3 c; float way = cos(turned); if (FRONT_FACING) { c = texture(skin, UV).rgb * lit * (0.55 + 0.45 * way + 0.25 * sin(turned)); } else { float g = fract(sin(dot(floor(UV * vec2(230.0, 640.0)), vec2(12.9, 78.2))) * 43758.5); c = vec3(0.62, 0.50, 0.36) * lit * (0.86 + 0.16 * g) * (0.62 - 0.55 * way); } ALBEDO = c; }"
 	m.set_shader_parameter("skin", wear("peel"))
-	m.render_priority = 4
-	var bare := StandardMaterial3D.new()          # what comes to light behind it: old plaster
-	var g := GradientTexture2D.new()
-	g.width = 64
-	g.height = 64
-	g.fill = GradientTexture2D.FILL_RADIAL
-	g.fill_from = Vector2(0.5, 0.5)
-	g.fill_to = Vector2(1.0, 0.5)
-	g.gradient = Gradient.new()
-	g.gradient.offsets = PackedFloat32Array([0.0, 0.7, 1.0])
-	g.gradient.colors = PackedColorArray([Color(0.13, 0.068, 0.030, 0.95), Color(0.13, 0.068, 0.030, 0.85), Color(0.10, 0.05, 0.02, 0.0)])
-	bare.albedo_texture = g
-	bare.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
-	bare.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
-	bare.render_priority = 3
-	var b := QuadMesh.new()
-	b.size = Vector2(0.115, 0.30)
-	_parts["bare"] = _add(b, bare, Vector3(0, 0.23, 0.001))
-	var q := PlaneMesh.new()
-	q.orientation = PlaneMesh.FACE_Z
-	q.size = Vector2(0.10, 0.34)
-	q.subdivide_width = 6
-	q.subdivide_depth = 60
-	q.center_offset = Vector3(0, 0.17, 0)
-	_parts["paper"] = _add(q, m)
+	var bare := ShaderMaterial.new()          # what comes to light behind it: old brown plaster, dark where the paper shades it
+	bare.shader = Shader.new()
+	bare.shader.code = "shader_type spatial; render_mode unshaded; uniform vec3 lit = vec3(0.58, 0.345, 0.150); " + PEEL_SHAPE + " varying vec2 at; varying float thin; void vertex() { float h = 1.0 - UV.y; float w = wide(h); at = vec2(UV.x, h); thin = w; VERTEX = vec3(UV.x * w, h * TALL, 0.0003); } float n(vec2 p) { vec2 i = floor(p); vec2 f = fract(p); f = f * f * (3.0 - 2.0 * f); vec4 q = fract(sin(vec4(dot(i, vec2(12.9, 78.2)), dot(i + vec2(1, 0), vec2(12.9, 78.2)), dot(i + vec2(0, 1), vec2(12.9, 78.2)), dot(i + vec2(1, 1), vec2(12.9, 78.2)))) * 43758.5); return mix(mix(q.x, q.y, f.x), mix(q.z, q.w, f.x), f.y); } void fragment() { if (thin < 0.0015) discard; vec2 p = vec2(at.x * thin, at.y * TALL); float g = 0.5 * n(p * 90.0) + 0.3 * n(p * 240.0) + 0.2 * n(p * 700.0); vec3 c = mix(vec3(0.27, 0.17, 0.10), vec3(0.50, 0.38, 0.26), g); ALBEDO = c * lit * mix(0.95, 0.34, smoothstep(0.35, 1.0, at.x)); }"
+	_parts["bare"] = _add(sheet, bare)
+	_parts["paper"] = _add(sheet, m)
 
 
 func _swing(t: float) -> void:
@@ -620,7 +613,7 @@ func _swing(t: float) -> void:
 	lid.rotation.x = lerpf(PI * 0.5 - 0.004, -0.30, open)
 	var bright := smoothstep(0.12, 0.6, open)
 	((_parts["screen"] as MeshInstance3D).material_override as ShaderMaterial).set_shader_parameter("on", bright)
-	(_parts["glow"] as OmniLight3D).light_energy = 0.30 * bright
+	(_parts["glow"] as OmniLight3D).light_energy = 0.16 * bright
 
 
 # ---- the mirror shard: a dozen of her, every one a little different. It really looks at her: a small camera sits where the glass is.
@@ -654,8 +647,24 @@ func _shard() -> void:
 	m.shader.code = GLASS
 	m.render_priority = 4
 	var seeds := PackedVector2Array()
-	for s: Array in SEEDS:
+	var broke: Variant = JSON.parse_string(FileAccess.get_file_as_string("res://resources/stages/sets/elicia_mirror.json"))      # how it broke (tools/splat/things/cracks.py)
+	for s: Array in (broke["seeds"] if broke is Dictionary else SEEDS):
 		seeds.append(Vector2(s[0], s[1]))
+	if broke is Dictionary:
+		var cracks := wear("cracks", false)
+		m.set_shader_parameter("cracks", cracks)
+		m.set_shader_parameter("ids", cracks)
+		m.set_shader_parameter("whole", cracks == null)
+		m.set_shader_parameter("box", Vector4(broke["box"][0], broke["box"][1], broke["box"][2], broke["box"][3]))
+		m.set_shader_parameter("hit", Vector2(broke["hit"][0], broke["hit"][1]))
+		var laugh := []                            # the three pieces where she laughs: big ones, not beside each other
+		for want: Vector2 in [Vector2(0.012, 0.085), Vector2(-0.028, 0.004), Vector2(0.020, -0.035)]:
+			var near := 0
+			for i in seeds.size():
+				if seeds[i].distance_to(want) < seeds[near].distance_to(want) and float(broke["seeds"][i][2]) > 500.0:
+					near = i
+			laugh.append(near)
+		m.set_shader_parameter("laugh", Vector3i(laugh[0], laugh[1], laugh[2]))
 	var rim := PackedVector2Array()
 	for s: Array in RIM:
 		rim.append(Vector2(s[0], s[1]))
@@ -671,7 +680,7 @@ func _shard() -> void:
 
 func _eyes(slot: String, who: String) -> void:
 	var v := SubViewport.new()
-	v.size = Vector2i(512, 512)
+	v.size = Vector2i(1024, 1024)
 	v.transparent_bg = true
 	v.msaa_3d = Viewport.MSAA_4X
 	v.render_target_update_mode = SubViewport.UPDATE_ALWAYS
@@ -712,15 +721,21 @@ func _look_back() -> void:
 		at = face + (at - face).normalized() * maxf(at.distance_to(face), 0.36)
 		c.global_position = at
 		c.look_at(face + Vector3(0, 0.012, 0))
-		c.fov = clampf(rad_to_deg(2.0 * atan(0.155 / at.distance_to(face))), 3.0, 90.0)
+		c.fov = clampf(rad_to_deg(2.0 * atan(0.31 / at.distance_to(face))), 3.0, 90.0)
 
 
 const GLASS := "
 shader_type spatial;
 render_mode unshaded, cull_disabled, depth_draw_always;
-uniform sampler2D her : source_color, filter_linear;
-uniform sampler2D other : source_color, filter_linear;
-uniform vec2 seeds[12];
+uniform sampler2D her : source_color, filter_linear, repeat_disable;
+uniform sampler2D other : source_color, filter_linear, repeat_disable;
+uniform vec2 seeds[32];
+uniform sampler2D cracks : filter_linear, repeat_disable;
+uniform sampler2D ids : filter_nearest, repeat_disable;
+uniform bool whole = false;
+uniform vec4 box;
+uniform vec2 hit;
+uniform ivec3 laugh = ivec3(-1);
 uniform vec2 rim[13];
 uniform float two = 0.0;
 uniform float clock = 0.0;
@@ -749,31 +764,46 @@ void fragment() {
 		float g = 0.5 + 0.5 * sin(p.x * 210.0 + p.y * 160.0 + clock * 0.4);
 		ALBEDO = mix(vec3(0.16, 0.17, 0.14), vec3(1.0, 0.84, 0.58), pow(g, 3.0) * 0.85);
 	} else {
-		int a = 0, b = 0;
-		float da = 9.0, db = 9.0;
-		for (int i = 0; i < 12; i++) {
-			float d = length((p - seeds[i]) * vec2(1.0, 0.86));
-			if (d < da) { db = da; b = a; da = d; a = i; } else if (d < db) { db = d; b = i; }
-		}
-		float crack = abs(dot(p - 0.5 * (seeds[a] + seeds[b]), normalize(seeds[b] - seeds[a])));
+		vec2 m = vec2((p.x - box.x) / (box.z - box.x), (box.w - p.y) / (box.w - box.y));
+		vec4 k = texture(cracks, m);                  // blue: how strong a crack; green: how far to it
+		vec4 id = texture(ids, m);
+		int a = int(id.r * 255.0 / 8.0 + 0.5);
+		float far = k.g * 0.0016;
+		float strong = k.b;
+		float lies = (id.a * 255.0 - 1.0) / 254.0 * 6.2831853;
+		vec2 off = vec2(cos(lies), sin(lies));        // from the crack toward here
+		if (whole) { a = 0; far = 1.0; strong = 0.0; }
 		float n = float(a);
-		float turn = (h(n) - 0.5) * 0.62;
-		float near = mix(0.052, 0.070, h(n + 20.0));
-		vec2 q = (p - seeds[a] - (vec2(h(n + 40.0), h(n + 60.0)) - 0.5) * 0.008) / near;
+		float turn = (h(n) - 0.5) * 0.50;
+		float near = mix(0.052, 0.072, h(n + 20.0));
+		float bent = strong * exp(-far / 0.00042);    // at its lip the glass is not flat any more: what is in it there comes from somewhere else
+		vec2 q = (p - seeds[a] - (vec2(h(n + 40.0), h(n + 60.0)) - 0.5) * 0.010) / near;
+		q += off * bent * 0.55;
 		q = mat2(vec2(cos(turn), sin(turn)), vec2(-sin(turn), cos(turn))) * q;
-		vec2 t = vec2(0.5 + q.x * 0.5, 0.5 - q.y * 0.5);                          // a mirror: what is on her left stays on the left
+		vec2 t = vec2(0.5 + q.x * 0.25, 0.5 - q.y * 0.25);                          // a mirror: what is on her left stays on the left
 		t.x = 1.0 - t.x;
-		vec4 c = texture(her, t);
-		bool laughs = two > 0.5 && (a == 4 || a == 8 || a == 9);
-		if (laughs) c = texture(other, t);
+		bool laughs = two > 0.5 && (a == laugh.x || a == laugh.y || a == laugh.z);
+		vec4 c = laughs ? texture(other, t) : texture(her, t);
+		c.a *= smoothstep(0.0, 0.03, min(min(t.x, 1.0 - t.x), min(t.y, 1.0 - t.y)));
 		vec3 room = mix(vec3(0.050, 0.024, 0.010), vec3(0.24, 0.115, 0.040), smoothstep(-0.10, 0.12, p.y + 0.5 * p.x)) * (0.75 + 0.5 * h(n + 5.0));
 		vec3 col = mix(room, c.rgb, c.a);
 		col *= mix(0.80, 1.16, h(n + 80.0));
 		col *= mix(vec3(1.0), mix(vec3(0.90, 0.98, 1.06), vec3(1.08, 0.98, 0.88), h(n + 90.0)), 0.6);
 		col += vec3(1.0, 0.80, 0.52) * 0.16 * smoothstep(0.012, 0.0, abs(dot(p - seeds[a], normalize(vec2(0.8, 0.6))) - (h(n + 7.0) - 0.5) * 0.05 - 0.006 * sin(clock * 0.35 + n)));   // light slides over each piece on its own
-		float line = smoothstep(0.00075, 0.00025, crack);
-		col = mix(col, vec3(0.020, 0.014, 0.010), line * 0.85);
-		col += vec3(1.0, 0.86, 0.62) * smoothstep(0.0005, 0.0, abs(crack - 0.0010)) * 0.45 * step(0.35, h(n + float(b) * 3.0));
+		float px = max(length(dFdx(p)), length(dFdy(p)));                         // never thinner than the screen can draw: thinner is fainter
+		float gap = mix(0.00004, 0.00016, strong);                                // the crack itself: a dark hair
+		float wide = max(gap, px * 0.7);
+		col = mix(col, vec3(0.014, 0.010, 0.008), smoothstep(wide * 1.5, wide * 0.4, far) * strong * min(1.0, gap / wide * 1.6 + 0.25));
+		float lit = pow(max(dot(off, normalize(vec2(-0.75, 0.62))), 0.0), 1.5);   // the lip that is turned to the window is bright, the other one is not
+		float lip = max(0.00016, px * 0.7);
+		float ring = smoothstep(lip * 1.6, 0.0, abs(far - wide - lip * 0.8));
+		col += vec3(1.0, 0.84, 0.60) * ring * strong * (0.10 + 0.95 * lit) * (0.72 + 0.28 * sin(p.x * 310.0 + n * 2.0) * sin(p.y * 270.0 + n)) * min(1.0, 0.00022 / lip + 0.2);
+		float from_hit = length(p - hit);
+		float grit = h(floor(p.x * 9000.0) + floor(p.y * 9000.0) * 131.0);         // ground to powder where it was struck
+		float white = smoothstep(0.0075, 0.0018, from_hit + 0.0022 * h(floor(atan(p.y - hit.y, p.x - hit.x) * 9.0) + 3.0)) * step(0.52, grit);
+		col = mix(col, vec3(0.62, 0.50, 0.36) * (0.5 + 0.6 * h(grit * 91.0)), white * 0.75);
+		col *= mix(0.12, 1.0, smoothstep(0.0024, 0.0034, from_hit + 0.0008 * sin(atan(p.y - hit.y, p.x - hit.x) * 5.0)));      // the crumb that fell out
+		col += vec3(1.0, 0.86, 0.64) * 0.05 * smoothstep(0.75, 1.0, sin((from_hit * 5200.0) + 1.3 * sin(from_hit * 900.0))) * strong * exp(-far / 0.0006);      // fine ribs where it ran
 		float edge = 9.0;
 		for (int i = 0; i < 13; i++) {
 			vec2 u = rim[i], v = rim[(i + 1) % 13];
@@ -800,16 +830,13 @@ func _process(delta: float) -> void:
 			var on := 0.86 if kind == "monitor" else 0.86 * clampf(smoothstep(0.7, 1.5, _t) + (0.35 if _t > 0.35 and _t < 0.43 else 0.0), 0.0, 1.0)
 			((_parts["screen"] as MeshInstance3D).material_override as ShaderMaterial).set_shader_parameter("clock", _t)
 			((_parts["screen"] as MeshInstance3D).material_override as ShaderMaterial).set_shader_parameter("on", on)
-			(_parts["glow"] as OmniLight3D).light_energy = 0.55 * on * (1.0 + 0.05 * sin(_t * 9.0 + sin(_t * 3.1) * 3.0))
+			(_parts["glow"] as OmniLight3D).light_energy = 0.26 * on * (1.0 + 0.05 * sin(_t * 9.0 + sin(_t * 3.1) * 3.0))
 		"glints":
 			(_parts["blades"] as ShaderMaterial).set_shader_parameter("clock", _t)
 		"peel":
-			var go := 0.12 + 0.62 * smoothstep(1.6, 5.4, _t) + 0.03 * smoothstep(5.0, 5.6, _t)
-			((_parts["paper"] as MeshInstance3D).material_override as ShaderMaterial).set_shader_parameter("go", go)
-			var b := _parts["bare"] as MeshInstance3D
-			var low := 0.34 * (1.0 - lerpf(0.30, 1.0, go))
-			b.position.y = (0.34 + low) * 0.5 + 0.01
-			b.scale.y = (0.34 - low) / 0.30
+			var go := 0.18 + 0.72 * smoothstep(1.6, 5.4, _t) + 0.03 * smoothstep(5.0, 5.6, _t)
+			for k: String in ["paper", "bare"]:
+				((_parts[k] as MeshInstance3D).material_override as ShaderMaterial).set_shader_parameter("go", go)
 		"hard_drive":
 			(_parts["led"] as Node3D).visible = fposmod(sin(floor(_t * 9.0) * 12.9898) * 43758.5, 1.0) > 0.38
 		"laptop", "laptop_shuts", "laptop_opens", "laptop_page", "laptop_types":

@@ -3184,7 +3184,9 @@ func _tick_reading_comfort(delta: float) -> void:
 			_cg.call("_dismiss")
 		return
 	_auto_wait_t = 0.0
-	if _dlg == null or not _dlg.visible or not _waiting:
+	# (2026-12-31) a text message reads in the phone and hides the box: AUTO-PLAY
+	# stood still on it for ever
+	if _dlg == null or not _waiting or not (_dlg.visible or _line_by_text()):
 		_auto_read_t = 0.0
 		return
 	_auto_line_t += delta           # since the line began to appear
@@ -3233,6 +3235,12 @@ func _tick_reading_comfort(delta: float) -> void:
 	if _auto_read_t >= _auto_hold():
 		_auto_read_t = 0.0
 		_advance()
+
+
+func _line_by_text() -> bool:
+	var nodes: Array = _scene_data.get("nodes", [])
+	var i: int = _node_idx - 1
+	return i >= 0 and i < nodes.size() and nodes[i] is Dictionary and _s(nodes[i], "via") == "text"
 
 
 ## The pause between a line coming to rest and the page turning (AUTO).

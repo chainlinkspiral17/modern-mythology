@@ -44,7 +44,13 @@ uniform vec3 sway_low[4];
 uniform vec3 sway_high[4];
 uniform float sway_far = 0.012;
 uniform float wind = 0.0;                // its own clock
+uniform bool felt = false;               // a set that says which way each corner faces and how it shines (SplatScene "feel")
+uniform int shines = 0;                  // the lamps and windows that show in what is polished
+uniform vec4 shine_at[12];               // where, how much
+uniform vec3 shine_colour[12];
 varying vec3 at;
+varying vec3 faces;
+varying vec2 polish;                     // how much it shines, how dull it is
 
 float h1(float n) { return fract(sin(n * 91.3458) * 47453.5453); }
 float h2(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
@@ -64,6 +70,14 @@ float run(float along, float line, float t) {
 
 void vertex() {
 	at = VERTEX + from;
+	if (felt) {
+		vec2 o = CUSTOM0.xy * 2.0 - 1.0;
+		faces = vec3(o, 1.0 - abs(o.x) - abs(o.y));
+		if (faces.z < 0.0) {
+			faces.xy = (1.0 - abs(faces.yx)) * vec2(faces.x < 0.0 ? -1.0 : 1.0, faces.y < 0.0 ? -1.0 : 1.0);
+		}
+		polish = CUSTOM0.zw;
+	}
 	for (int k = 0; k < sways; k++) {
 		if (all(greaterThan(at, sway_low[k])) && all(lessThan(at, sway_high[k]))) {
 			float hang = (sway_high[k].y - at.y) / (sway_high[k].y - sway_low[k].y);
@@ -106,6 +120,28 @@ void fragment() {
 		vec3 to = at - light_at[k].xyz;
 		float near = exp(-dot(to, to) / (light_at[k].w * light_at[k].w) * 2.0) * light_on[k];
 		r += r * mix(vec3(1.0), light_colour[k], 0.5) * near + light_colour[k] * max(near, 0.0) * 0.018;
+	}
+	if (felt && polish.x > 0.004 && shines > 0) {              // varnish, brass, glass over a picture: the lamps show in it, and go along as one walks by
+		vec3 n = normalize(faces);
+		vec3 v = normalize((INV_VIEW_MATRIX[3].xyz) - (MODEL_MATRIX * vec4(at - from, 1.0)).xyz);
+		n *= dot(n, v) < 0.0 ? -1.0 : 1.0;
+		float dull = mix(0.05, 0.55, polish.y);
+		dull += 0.10 * (texture(paint, uv, 2.0).g - 0.35);         // where the wood is worn it is duller
+		float a2 = pow(clamp(dull, 0.04, 0.8), 4.0);
+		float edge = 0.05 + 0.95 * pow(1.0 - clamp(dot(n, v), 0.0, 1.0), 5.0);
+		vec3 lit = vec3(0.0);
+		for (int k = 0; k < shines; k++) {
+			vec3 to = shine_at[k].xyz - at;
+			float d2 = dot(to, to);
+			vec3 l = to * inversesqrt(d2);
+			vec3 h = normalize(l + v);
+			float nh = clamp(dot(n, h), 0.0, 1.0);
+			float d = nh * nh * (a2 - 1.0) + 1.0;
+			float soft = a2 + 0.0016 / max(d2, 0.02);              // a lamp has a size
+			d = nh * nh * (soft - 1.0) + 1.0;
+			lit += shine_colour[k] * shine_at[k].w * soft / (d * d) * clamp(dot(n, l), 0.0, 1.0) / (0.35 + d2);
+		}
+		r += lit * polish.x * polish.x * 16.0 * edge * 1.6;
 	}
 	if (leaves > 0) {
 		vec3 face_ = abs(normalize(cross(dFdx(at), dFdy(at))));

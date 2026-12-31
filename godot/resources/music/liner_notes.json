@@ -8842,16 +8842,6 @@
    "plays_in": [
     {
      "vol": 5,
-     "scene": "vol5_ch2_priestess",
-     "title": "The High Priestess"
-    },
-    {
-     "vol": 5,
-     "scene": "vol5_ch2_priestess_b",
-     "title": "The High Priestess (cont.)"
-    },
-    {
-     "vol": 5,
      "scene": "vol5_prelude_arcana_channel",
      "title": "UMBRA and Iris"
     },
@@ -8879,18 +8869,16 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "She had directed the town's ambient despair the way a method actor directed her own breakdown — intimately, with notes.",
+    "text": "Somewhere a laptop has been left open. A channel page, dark theme, a row of thumbnails the color of rooms with the lights off.",
     "who": "",
-    "scene": "vol5_ch2_priestess",
-    "scene_title": "The High Priestess"
+    "scene": "vol5_prelude_arcana_channel",
+    "scene_title": "UMBRA and Iris"
    },
    "art": [
     "res://assets/cg/sleeve_vol5_whispers_theme.jpg",
-    "res://assets/cg/panel_vol5_packing_boxes.jpg",
     "res://assets/backgrounds/vol5_prelude_whispers_channel.jpg",
-    "res://assets/vn/plates/chapter_v5_ch02.jpg",
     "res://assets/vn/plates/chapter_v5_ch_interlude_2.jpg",
-    "res://assets/art/hero/bungalow_priestess_anyamonitor.png"
+    "res://assets/vn/plates/chapter_v5_ch_interlude_3.jpg"
    ],
    "mood": {
     "palette": "moonlight",
@@ -11079,11 +11067,6 @@
     },
     {
      "vol": 5,
-     "scene": "vol5_ch2_priestess_b",
-     "title": "The High Priestess (cont.)"
-    },
-    {
-     "vol": 5,
      "scene": "vol5_ch5_hierophant",
      "title": "The Hierophant"
     }
@@ -11386,6 +11369,16 @@
      "vol": 5,
      "scene": "vol5_ch21_world",
      "title": "The World"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch2_priestess",
+     "title": "The High Priestess"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch2_priestess_b",
+     "title": "The High Priestess (cont.)"
     }
    ],
    "plays_in_more": 0,
@@ -11399,6 +11392,7 @@
    "art": [
     "res://assets/cg/sleeve_vol5_pd_luminous_bruise.jpg",
     "res://assets/cg/vol5_prelude_crystal_lattice.jpg",
+    "res://assets/cg/panel_vol5_packing_boxes.jpg",
     "res://assets/art/hero/diner_john_notebook.png",
     "res://assets/vn/plates/chapter_v5_ch00.jpg",
     "res://assets/vn/plates/chapter_v5_ch21.jpg"
@@ -13490,6 +13484,11 @@
    "lore": "Sam sits in a parked Corolla with both hands on the wheel, looking at 'the place the truck was the day before it wasn't. Different thing.' She texts a girl from bio. 'Do you want to come by, with a period. Not a question mark. A period.'",
    "plays_in": [
     {
+     "vol": 5,
+     "scene": "vol5_ch2_priestess_b",
+     "title": "The High Priestess (cont.)"
+    },
+    {
      "vol": 6,
      "scene": "vol6_ch2_gas_go_lot",
      "title": "Ch 2 — The Gas & Go Lot"
@@ -13515,9 +13514,10 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_period.jpg",
+    "res://assets/vn/plates/chapter_v5_ch02.jpg",
     "res://assets/vn/plates/chapter_v6_ch02.jpg",
     "res://assets/vn/plates/chapter_v6_ch03.jpg",
-    "res://assets/vn/plates/chapter_v6_ch15.jpg"
+    "res://assets/art/hero/bungalow_priestess_anyamonitor.png"
    ],
    "mood": {
     "palette": "fog",
@@ -15266,6 +15266,11 @@
    "lore": "Sam takes six twenties out of her own wallet. 'sometimes you give the help you can give to whoever's in front of you, and you don't get to know what they do with it, and you don't get to ask.' 'You don't have to. Drink your water.'",
    "plays_in": [
     {
+     "vol": 5,
+     "scene": "vol5_ch2_priestess_b",
+     "title": "The High Priestess (cont.)"
+    },
+    {
      "vol": 6,
      "scene": "vol6_ch15_home",
      "title": "Ch 15 — Room 7"
@@ -15279,16 +15284,17 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "He sleeps when the street sounds outside blur to a nothing in his mind.",
+    "text": "The Roberts were sweet. Like offering a Band-Aid for an amputation — but sweet. Their earnestness was almost funny, if it wasn't so painfully sane.",
     "who": "",
-    "scene": "vol6_ch15_home",
-    "scene_title": "Ch 15 — Room 7"
+    "scene": "vol5_ch2_priestess_b",
+    "scene_title": "The High Priestess (cont.)"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_one_twenty.jpg",
     "res://assets/art/hero/kwik_stop_window_2.png",
     "res://assets/art/hero/kwik_stop_brochure_channel_islands.png",
     "res://assets/art/hero/kwik_stop_window_1.png",
+    "res://assets/vn/plates/chapter_v5_ch02.jpg",
     "res://assets/vn/plates/chapter_v6_ch15.jpg"
    ],
    "mood": {
@@ -15620,13 +15626,13 @@
    "plays_in": [
     {
      "vol": 5,
-     "scene": "vol5_ch2_priestess_b",
-     "title": "The High Priestess (cont.)"
+     "scene": "vol5_ch6_lovers",
+     "title": "The Lovers"
     },
     {
      "vol": 5,
-     "scene": "vol5_ch6_lovers",
-     "title": "The Lovers"
+     "scene": "vol5_ch2_priestess_b",
+     "title": "The High Priestess (cont.)"
     }
    ],
    "plays_in_more": 0,
@@ -15641,8 +15647,8 @@
     "res://assets/cg/sleeve_vol5_pd_casserole.jpg",
     "res://assets/art/hero/roberts_kitchen_polaroid.png",
     "res://assets/art/hero/roberts_kitchen_window_view.png",
-    "res://assets/vn/plates/chapter_v5_ch02.jpg",
     "res://assets/vn/plates/chapter_v5_ch06.jpg",
+    "res://assets/vn/plates/chapter_v5_ch02.jpg",
     "res://assets/art/hero/bungalow_priestess_anyamonitor.png"
    ],
    "mood": {
@@ -16598,6 +16604,16 @@
     },
     {
      "vol": 5,
+     "scene": "vol5_ch2_priestess",
+     "title": "The High Priestess"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch2_priestess_b",
+     "title": "The High Priestess (cont.)"
+    },
+    {
+     "vol": 5,
      "scene": "vol5_ch9_hermit",
      "title": "The Hermit"
     }
@@ -16614,9 +16630,9 @@
     "res://assets/cg/sleeve_vol5_pd_void_breathes.jpg",
     "res://assets/art/hero/graustark_joanna_letter.png",
     "res://assets/art/hero/montreal_apartment_john_notebook.png",
+    "res://assets/cg/panel_vol5_packing_boxes.jpg",
     "res://assets/art/hero/graustark_post_office_window.png",
-    "res://assets/art/hero/graustark_folded_receipt.png",
-    "res://assets/art/hero/graustark_joanna_notebook.png"
+    "res://assets/art/hero/graustark_folded_receipt.png"
    ],
    "mood": {
     "palette": "fog",
@@ -18300,6 +18316,16 @@
    "lore": "Cale, about Nate Dean at sixteen, and the basement on the Alsea. 'You either kept up or you didn't.' 'He said she's not anywhere yet. She's what's going to come from the work. I thought he was tired.'",
    "plays_in": [
     {
+     "vol": 5,
+     "scene": "vol5_ch2_priestess",
+     "title": "The High Priestess"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch2_priestess_b",
+     "title": "The High Priestess (cont.)"
+    },
+    {
      "vol": 7,
      "scene": "vol7_ch6_cale",
      "title": "Cale"
@@ -18328,18 +18354,18 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "I am not — I am not blaming you for the deciding. I have been quiet about my own things for years and I am not in any position to blame you.",
-    "who": "finn",
-    "scene": "vol7_ch7_six_oclock",
-    "scene_title": "Six O'Clock"
+    "text": "She had directed the town's ambient despair the way a method actor directed her own breakdown — intimately, with notes.",
+    "who": "",
+    "scene": "vol5_ch2_priestess",
+    "scene_title": "The High Priestess"
    },
    "art": [
     "res://assets/cg/sleeve_vol7_pd_four_in_the_morning.jpg",
     "res://assets/art/hero/cedar_tower_ephoto.png",
     "res://assets/art/hero/cedar_tower_ephoto_3.png",
     "res://assets/art/hero/cedar_tower_dean_portrait.png",
-    "res://assets/art/hero/lena_apartment_front_window.png",
-    "res://assets/vn/plates/chapter_v7_ch06.jpg"
+    "res://assets/cg/panel_vol5_packing_boxes.jpg",
+    "res://assets/art/hero/lena_apartment_front_window.png"
    ],
    "mood": {
     "palette": "moonlight",

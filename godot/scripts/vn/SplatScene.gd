@@ -139,6 +139,7 @@ const WALK_SHADER := preload("res://assets/shaders/surfel_splat.gdshader")
 
 
 const SET_SHADER := preload("res://assets/shaders/painted_set.gdshader")
+const GLASS_SHADER := preload("res://assets/shaders/set_glass.gdshader")
 
 ## The same paintings laid on the set's own shape instead of gathered as dots
 ## (tools/splat/paint_set.py, "MMP1"): as fine as they were painted, whole where
@@ -171,18 +172,34 @@ func load_set(path: String) -> bool:
 	a[Mesh.ARRAY_VERTEX] = v
 	a[Mesh.ARRAY_TEX_UV] = uv
 	var idx := raw.slice(n * 10, n * 10 + tris).to_int32_array()
-	a[Mesh.ARRAY_INDEX] = idx.slice(0, int(h.get("still", idx.size() / 3)) * 3)
+	var glass := int(h.get("glass", 0)) * 3      # the last so many triangles are glass: a set built from its own shapes (tools/splat/bungalow) has some
+	a[Mesh.ARRAY_INDEX] = idx.slice(0, int(h.get("still", idx.size() / 3)) * 3 - glass)
 	var mesh := ArrayMesh.new()
-	mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, a)
-	var img := Image.create_from_data(int(h["wide"]), int(h["tall"]), true, Image.FORMAT_DXT1, raw.slice(n * 10 + tris))
+	var fmt := 0
+	if h.has("feel"):                            # and says of each corner which way it faces and how it shines: x and y of the way it faces, how much, how dull
+		a[Mesh.ARRAY_CUSTOM0] = raw.slice(int(h["feel"]), int(h["feel"]) + n * 4)
+		fmt = Mesh.ARRAY_CUSTOM_RGBA8_UNORM << Mesh.ARRAY_FORMAT_CUSTOM0_SHIFT
+	mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, a, [], {}, fmt)
+	var img := Image.create_from_data(int(h["wide"]), int(h["tall"]), true, Image.FORMAT_DXT1, raw.slice(n * 10 + tris, int(h.get("feel", raw.size()))))
 	if img == null or img.is_empty():
 		return false
 	var mat := ShaderMaterial.new()
 	mat.shader = SET_SHADER
 	mat.set_shader_parameter("paint", ImageTexture.create_from_image(img))
+	mat.set_shader_parameter("felt", h.has("feel"))
 	_set = MeshInstance3D.new()
 	_set.mesh = mesh
 	_set.material_override = mat
+	if glass > 0:
+		a[Mesh.ARRAY_INDEX] = idx.slice(idx.size() - glass)
+		var clear := ArrayMesh.new()
+		clear.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, a, [], {}, fmt)
+		_glass = MeshInstance3D.new()
+		_glass.mesh = clear
+		var gm := ShaderMaterial.new()
+		gm.shader = GLASS_SHADER
+		_glass.material_override = gm
+		_set.add_child(_glass)
 	add_child(_set)
 	var things := preload("res://scripts/vn/RealThings.gd").beside(path)      # what stands about in it, as things
 	if things != null:
@@ -217,6 +234,24 @@ func load_set(path: String) -> bool:
 
 
 var _set: MeshInstance3D
+var _glass: MeshInstance3D
+
+
+## what shines in a set that says how it shines: [{"at": [x, y, z], "colour": [r, g, b], "much": 1.0}], twelve at most
+func shine(list: Array) -> void:
+	var at := PackedVector4Array()
+	var tone := PackedVector3Array()
+	for l: Dictionary in list.slice(0, 12):
+		at.append(Vector4(l["at"][0], l["at"][1], l["at"][2], float(l.get("much", 1.0))))
+		var c: Array = l.get("colour", [1.0, 0.6, 0.25])
+		tone.append(Vector3(c[0], c[1], c[2]))
+	for m: MeshInstance3D in [_set, _glass]:
+		if m != null:
+			var sm := m.material_override as ShaderMaterial
+			sm.set_shader_parameter("shines", at.size())
+			sm.set_shader_parameter("shine_at", at)
+			sm.set_shader_parameter("shine_colour", tone)
+
 var loose: Dictionary = {}                 # name -> what hangs from a wire (StageLife.gd swings it)
 
 

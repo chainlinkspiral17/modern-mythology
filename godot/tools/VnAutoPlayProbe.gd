@@ -107,7 +107,7 @@ func _run() -> void:
 			if choices.visible:
 				rested += dt
 				if rested > 1.2:
-					var vb: VBoxContainer = choices.get("_vbox")
+					var vb: Container = choices.get("_vbox")
 					var btn: Control = vb.get_child(0) as Control
 					var want: String = (btn as Button).text
 					await _click(btn.get_global_rect().get_center())
@@ -139,7 +139,7 @@ func _run() -> void:
 				if rested > 1.0:
 					(eng.get("_interlude") as Control).call("try_advance")
 					rested = 0.0
-			elif dlg.visible and bool(eng.get("_waiting")) and not bool(dlg.call("is_typing")):
+			elif (dlg.visible or bool(eng.call("_line_by_text"))) and bool(eng.get("_waiting")) and not bool(dlg.call("is_typing")):
 				rested += dt
 				if rested > 0.3:
 					await _click(Vector2(200, 200))

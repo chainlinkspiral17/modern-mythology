@@ -146,6 +146,8 @@ func open(spec: Dictionary) -> bool:
 	recut()
 	for d: Dictionary in spec.get("dress", []):    # things always lying about: a drafting sheet over a rough bit of bench
 		_prop(String(d["prop"]), d)
+	if spec.has("shine") and _place.has_method("shine"):
+		_place.call("shine", spec["shine"])
 	camera.near = 0.05
 	camera.current = true
 	if bool(spec.get("brush", true)):
@@ -270,6 +272,7 @@ func _open_wing(id: String, d: Dictionary) -> void:
 			p.queue_free()
 			return
 		(p.get("camera") as Camera3D).current = false
+		p.call("shine", d.get("shine", []))
 	if p == null:
 		return
 	camera.current = true
@@ -287,7 +290,7 @@ func _open_wing(id: String, d: Dictionary) -> void:
 		o.omni_attenuation = 1.2
 		add_child(o)
 		lamps.append(o)
-	_wings[id] = {"place": p, "at": _v(d["at"]), "lamps": lamps, "ambient": _color(light.get("ambient", [0.1, 0.12, 0.18])), "energy": float(light.get("ambient_energy", 0.5)), "sky": _color(light.get("sky", [0, 0, 0])), "life": null, "spec": d.get("life", {}), "ground": d.get("ground", []), "keep": bool(d.get("keep", false))}
+	_wings[id] = {"place": p, "at": _v(d["at"]), "lamps": lamps, "ambient": _color(light.get("ambient", [0.1, 0.12, 0.18])), "energy": float(light.get("ambient_energy", 0.5)), "sky": _color(light.get("sky", [0, 0, 0])), "life": null, "spec": d.get("life", {}), "ground": d.get("ground", []), "air": d.get("air", {}), "keep": bool(d.get("keep", false))}
 	if p is RealPlace:
 		_wings[id]["real"] = d
 	if p is PaintedSet and bool(d.get("wait", false)):      # a big place seen for a few seconds: read while the lines before it play, and one of these at a time
@@ -1738,10 +1741,19 @@ func _hands(id: String) -> void:
 				at += Vector3(sin(c) * float(j[0]), absf(sin(c * 0.5)) * float(j[1]), cos(c * 0.63) * float(j[2]))
 			if o.has("lips"):                                # to the mouth, wherever the head has it: {"lips": [aside, up, out]} from between the lips
 				at = _lips(id) * _v(o["lips"])
+			var part: Node3D = null
+			if o.has("on") and _props.has(String(o["on"][0])):      # a hand on something that moves: {"on": ["laptop_opens", "lid", [x, y, z]]}: "fingers" and "palm" in that part's own directions
+				var whole: Node3D = _props[String(o["on"][0])]
+				part = (whole.get("_parts") as Dictionary).get(String(o["on"][1]), whole)
+				at = (w["node"] as Node3D).global_transform.affine_inverse() * (part.global_transform * _v(o["on"][2]))
 			var order := {}
 			for k: String in ["fingers", "palm", "elbow"]:
 				if o.has(k):
 					order[k] = _v(o[k])
+			if part != null:
+				var there := ((w["node"] as Node3D).global_basis.inverse() * part.global_basis).orthonormalized()
+				for k: String in ["fingers", "palm"]:
+					order[k] = there * (order[k] as Vector3)
 			var point := at
 			if o.has("puts"):                                # that spot of what it holds is what goes there: {"puts": ["tumbler", [x, y, z]]}
 				at -= b.call("reach_of", h, order["fingers"], order["palm"], Fingers.point(String(o["puts"][0]), h, _v(o["puts"][1]))) as Vector3
@@ -1761,7 +1773,7 @@ func _hands(id: String) -> void:
 					order[k] = o[k]
 			if o.has("taps"):                                # a thumb that writes on the phone it holds: {"taps": [one way it points, the other], "beat": how many in a second}
 				order["pose"] = Fingers.tapping(o["pose"], o["taps"], _clock * float(o.get("beat", 3.0)))
-			order["with"] = float(o.get("with", 0.0 if o.has("page") or o.has("jig") or o.has("of") or bool(o.get("world", false)) else 0.9))
+			order["with"] = float(o.get("with", 0.0 if o.has("page") or o.has("on") or o.has("jig") or o.has("of") or bool(o.get("world", false)) else 0.9))
 			for k: String in ["curl", "ease", "thumb", "takes"]:
 				if o.has(k):
 					order[k] = float(o[k])

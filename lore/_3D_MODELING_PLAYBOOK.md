@@ -399,6 +399,26 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2026-12-31 · a whole flat and a dining room built out of paintings (Major Arcana, chapter 2)
+
+- **A room is one mesh of flat and round patches, each with its own piece of one picture.** `tools/splat/bungalow` (Elicia's rooms, with the
+  kit in `kit.py`) and `tools/splat/dambrosios`. The paintings give the *materials*: straight pieces are cut out, their light taken off
+  and quilted into plaster, boards, cloth, wood. Nothing is thrown from a camera, so no angle can break. `set.sh bung|din` does it all.
+- **Light is baked on top** (Cycles by bpy, cleaned, packed as paint times light). The same room can be lit again without new paint.
+- **What shines is told apart from what is painted**: the set file's `shine` lamps and the pack's gloss give glass, china and varnish a
+  highlight that moves with the camera. That movement is most of what makes a room read as real.
+- **A held thing is checked by numbers first**: `tools/HoldCheck.tscn` says how far a cup stands off level in a hand. The wrist can't turn
+  everywhere, so turn the *hold* about the handle (`hands.json`), not the arm.
+- **A hand that moves a thing's part goes with it**: `"on": ["laptop_opens", "lid", [x,y,z]]` in a hand's order.
+- **One place for each thing.** Write a table's things down once and give every shot the same spots; most jumps over cuts came from that.
+- **Look at every shot at 21:9, first and last moment.** Three cameras stood inside a curtain, a screen or beside a bare pane, and only
+  the ultrawide picture showed it.
+- **A test film needs 8 pictures a second or more.** Below 7.5 Godot cuts the step short: everybody moves slowly and the end of an action is
+  never seen, while the lines keep their length. A test may be small (1290 x 540) but not slower.
+- **Through somebody's eyes, give the shot a `near`** (0.17), or their own lips and lashes hang before the lens.
+- **AUTO-PLAY used to stop for ever on a line that comes by text** (the box is hidden then). `VnAutoPlayProbe.tscn --click 1` reads a chapter
+  to its end in about a minute without a screen: run it before every push.
+
 ### 2026-12-30 · what the camera comes close to is a thing, not paint (Volume 6's rooms)
 
 - **Paint on a plain block smears as soon as the camera leaves the painting's own spot.** Shelves, plants, plates, framed pictures, a
