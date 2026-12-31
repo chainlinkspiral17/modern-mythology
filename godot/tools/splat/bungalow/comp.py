@@ -5,10 +5,10 @@ exec(open('build.py').read().split("exec(open(HERE+'/tail.py')")[0])
 sys.path.insert(0,G+'tools/splat'); import os; os.environ.setdefault('OPENBLAS_NUM_THREADS','1')
 from paint_set import bc1
 for q in R.L: q['spec']=V(q['spec'],res=q['spec']['res']*RES.get(q['tag'],1.))
-H=int(np.ceil(R.pack(8192,RS)/512)*512); W=8192; Lt=np.load('out/light_d.npy').astype('f'); EXP=globals().get('EXPO',2.1); GR=np.array(globals().get('GRADE',[1.10,.97,.80]),'f')
+H=int(np.ceil(R.pack(8192,RS)/512)*512); W=8192; Lt=np.load('out/light_d.npy').astype('f'); EXP=globals().get('EXPO',2.1); TOE=globals().get('TOE',0.); GR=np.array(globals().get('GRADE',[1.10,.97,.80]),'f')
 def tone(x):
     """darks stay deep, the sun rolls off before it burns"""
-    x=x*EXP*GR; m=x.max(-1,keepdims=True); k=np.where(m>.55,.55+(1-np.exp(-(m-.55)/.45))*.45,m); y=x*k/np.maximum(m,1e-5); g=y@np.array([.3,.6,.1],'f'); y=g[...,None]+(y-g[...,None])*1.06; return np.clip(y+(np.maximum(m-1,0)*.05)*np.array([.5,.4,.2],'f'),0,1)
+    x=x*EXP*GR; m=x.max(-1,keepdims=True); x=x*np.clip(m/.45,.02,1)**TOE; m=x.max(-1,keepdims=True); k=np.where(m>.55,.55+(1-np.exp(-(m-.55)/.45))*.45,m); y=x*k/np.maximum(m,1e-5); g=y@np.array([.3,.6,.1],'f'); y=g[...,None]+(y-g[...,None])*1.06; return np.clip(y+(np.maximum(m-1,0)*.05)*np.array([.5,.4,.2],'f'),0,1)
 def one(i):
     q=R.L[i]; w,h=q['tw'],q['th']; a=R.skin(q,w,h)
     if q['spec']['kind']=='glass': return i,np.zeros((h,w,3),np.uint8)

@@ -3,7 +3,7 @@ extends Node
 ## game around it (draft 2, 2026-12-24: whole scenes by their node numbers).
 ##   … --write-movie OUT.avi --fixed-fps 24 res://tools/StageFilm.tscn -- --film resources/stages/NAME.json [--only 3,5]
 ##   … res://tools/StageFilm.tscn -- --scene vol5_ch0_booth6 --stills DIR [--only 4,5]     (no movie: two stills a shot)
-## --screen ultrawide --full OUT.mkv --write-movie SOUND.avi: a clip at the full size of the screen.
+## --screen ultrawide --full OUT.mkv --write-movie SOUND.avi: a clip at the full size of the screen. --every 3: only one picture in three is drawn, at the same pace (to look through a long chapter at full size).
 ## --shots up,out: only those shots of the lines asked for. --cap 3: no line longer than that many seconds (a reel).
 ## --fine 2 draws it finer (--rough 1: quickly, to watch how things move); --room .1 leaves the words their place; --brush 0.
 
@@ -67,6 +67,7 @@ func _ready() -> void:
 		return
 	st = view.stage
 	st.set("talk_room", float(args.get("room", 0.0)))
+	st.set("most_step", 1.0)                  # the stage slows down under 20 pictures a second so that nobody jumps; a film made with fewer has to keep the true pace
 	for s: Dictionary in spec.get("sound", []):
 		var a := AudioStreamPlayer.new()
 		a.stream = load(String(s["src"]))
@@ -247,6 +248,8 @@ func _join_row(k: int, t: float) -> void:
 
 func _process(_d: float) -> void:
 	_tick += 1
+	if args.has("every"):
+		RenderingServer.render_loop_enabled = _tick % int(args["every"]) == 0
 	if _poses != null and st != null and is_instance_valid(st) and _tick % 8 == 0:
 		_pose_row()
 	if _log == null or st == null or not is_instance_valid(st):

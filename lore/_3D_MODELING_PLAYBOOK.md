@@ -399,6 +399,26 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2026-12-31 · chapter 3 in the same dining room, and Dante's office (Major Arcana)
+
+- **Once the room is real, bring the camera in.** Thirty of Nicola's shots had been taken from across the restaurant, because the old
+  pictures broke up close. They now stand in the hall with her and move past her. Look at every shot's first and last moment again after a
+  set changes: a dozen cameras stood in a chair, a curtain or a post that wasn't there before.
+- **Thin things sink.** A curled bill lies on its lowest line, and that hung half a millimetre under the tablecloth: it read as torn in two.
+  Lift paper by its own sag, and look at a table top at full size.
+- **Ask a script who walks through the furniture.** Table 14 stood half a metre from where the old picture had it, and eight walks went through
+  its corner. Lay every walk of the stage file against the list of tables and chairs; no contact sheet shows that reliably.
+- **Lettering in the air faces the camera of its own shot.** Words placed once for one shot stood mirrored in the next.
+- **A face that looks up at someone standing close needs a target below their eyes**, or the chin goes up and the collar shows all neck.
+- **One room, two chapters, one file on one list.** The dining room stands on chapter 2's list only: every list is fetched each time, and
+  the same file on two lists with two versions would be fetched back and forth. After a change, look at the other chapter's shots in it too.
+- **Dante's office** (`tools/splat/dante_office`, `set.sh off`) borrows the restaurant's chairs and tables by reading them out of that
+  builder. The window onto the dining room below looks at a real two-storey restaurant; only the river outside is a picture.
+- **Film a face from inside the room it stands in.** A long lens from across the next room gives a flat face on a flat wall. Put the camera 1.2 to 1.5 m away, let it move, and look at its first AND last picture: a camera that starts well can end inside a door post.
+- **Count the lamps in a set file.** The renderer gives each figure 8 lamps at most (32 in all). A build script that adds a lamp to a file it also reads back
+  had put the same one in 26 times: guests near it glared, with black jaws, and others went dark when their own lamps fell out. Assert that no lamp stands twice.
+- **Compare each recording's real length with its page.** One recording that covers two pages needs `voice_part` on both; without it the voice runs past its picture and the next page is silent. `ffprobe` against the summed shot times finds them all in seconds, long before a film does.
+
 ### 2026-12-31 · a whole flat and a dining room built out of paintings (Major Arcana, chapter 2)
 
 - **A room is one mesh of flat and round patches, each with its own piece of one picture.** `tools/splat/bungalow` (Elicia's rooms, with the
@@ -413,8 +433,9 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 - **One place for each thing.** Write a table's things down once and give every shot the same spots; most jumps over cuts came from that.
 - **Look at every shot at 21:9, first and last moment.** Three cameras stood inside a curtain, a screen or beside a bare pane, and only
   the ultrawide picture showed it.
-- **A test film needs 8 pictures a second or more.** Below 7.5 Godot cuts the step short: everybody moves slowly and the end of an action is
-  never seen, while the lines keep their length. A test may be small (1290 x 540) but not slower.
+- **A test film needs 8 pictures a second or more, and the stage's own brake taken off.** Below 7.5 Godot cuts the step short; below 20 the
+  stage does it too (`most_step`, so that a hitch never makes anybody jump): shots then hold twice as long as they do in the game and the
+  second shot of a line is hardly seen. `StageFilm.gd` takes that off now. `--every 3` draws one picture in three at the true pace.
 - **Through somebody's eyes, give the shot a `near`** (0.17), or their own lips and lashes hang before the lens.
 - **AUTO-PLAY used to stop for ever on a line that comes by text** (the box is hidden then). `VnAutoPlayProbe.tscn --click 1` reads a chapter
   to its end in about a minute without a screen: run it before every push.

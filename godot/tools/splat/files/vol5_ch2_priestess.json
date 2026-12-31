@@ -7,9 +7,10 @@
    "parts": 6
   },
   "assets/3d/splats/v5_dambrosios.set.bin": {
-   "size": 36593756,
-   "md5": "81cbbf4051b64e8ae3a586a02b8f4fc6",
-   "parts": 6
+   "size": 36779712,
+   "md5": "54639381ab3984cb6c2af3adb3e3e71f",
+   "parts": 6,
+   "v": 2
   },
   "assets/3d/splats/vol5_ch2.anya_cut.webp": {
    "size": 121984,
@@ -40,9 +41,25 @@
    "size": 142524,
    "md5": "8977b4bd64e2cae9394e7ce495b379bb"
   },
+  "assets/audio/sfx/vn/vn_cup_down.wav": {
+   "size": 49910,
+   "md5": "4dba08a97b8612ddffeb307b875e532b"
+  },
+  "assets/audio/sfx/vn/vn_paper.wav": {
+   "size": 102830,
+   "md5": "f11f443ab2bffff20bfff8d5480ad030"
+  },
   "assets/audio/sfx/vn/vn_phone_buzz.wav": {
    "size": 97064,
    "md5": "dbb5dbfe4fe404bc894ddd11a9c69911"
+  },
+  "assets/audio/sfx/vn/vn_text_send.wav": {
+   "size": 30912,
+   "md5": "ad8a99f9f1b7f51daf404374d9967b92"
+  },
+  "assets/audio/sfx/vn/vn_typing.wav": {
+   "size": 75014,
+   "md5": "626a1a2848d648738e23843922204c7d"
   }
  }
 }

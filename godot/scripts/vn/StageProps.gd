@@ -6,6 +6,7 @@ extends RefCounted
 ## Draft 2 targets: covers painted from the concept art, steam off the cup.
 
 const BungalowThings := preload("res://scripts/vn/BungalowThings.gd")
+const EmpressThings := preload("res://scripts/vn/EmpressThings.gd")
 const CITY := preload("res://assets/shaders/model_city.gdshader")
 
 
@@ -168,6 +169,8 @@ static func _carla(answer: int) -> SubViewport:
 static func make(id: String) -> Node3D:
 	if BungalowThings.knows(id):               # chapter 2
 		return BungalowThings.make(id)
+	if EmpressThings.knows(id):                # chapter 3
+		return EmpressThings.make(id)
 	var n := Node3D.new()
 	match id:
 		"phone":                          # chipped, wires out, a screen that lights the face over it
