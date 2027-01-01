@@ -128560,6 +128560,941 @@
    "md5": "28706479fa1a9b9b922617c22b896911",
    "size": 1366583
   },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v000.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "92e82ec4bb22cfd548de00583236b4de",
+   "size": 4452129
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v000.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v000.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "10320c3938d4bc56b7eb7f96dcc34d91",
+   "size": 2023683
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v001.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "53c228d51cb0c8066a884a94e5a7ef60",
+   "size": 4868990
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v001.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v001.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "c1dd117dcf152a995d9dc60c61beeeb1",
+   "size": 2171558
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v001.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "c2ef761dd68bc50bdb512447b04fdb88",
+   "size": 2361951
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v002.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "c3c5229f817fb23ddd68f2d9f7124e6d",
+   "size": 4452723
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v002.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v002.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "71bdb0b68e885a3a5cc503680eeeeff5",
+   "size": 2299029
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v003.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "80891903722dbadd02208eeb75fd483e",
+   "size": 4545760
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v003.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v003.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "deae1b188a37c92d98fc0d197af19e28",
+   "size": 2307203
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v003.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aa29f35f2e6d924e7cec14a07622f173",
+   "size": 1823773
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v004.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "738c5476c2c48e7351eacd7ca25278c4",
+   "size": 4841799
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v004.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v004.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "7ba7ce5056660c390280a37c55328e3c",
+   "size": 2027009
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v004.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "df368d0bb78c96e2c0cb429657099a1c",
+   "size": 1158307
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v005.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "f3b1d052ea55a7a7c3579d9d723ab937",
+   "size": 4615980
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v005.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v005.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "12cbd18c75d0ec95cc046b3abb02f930",
+   "size": 2136566
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v005.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "c4b7ed93047c52c621b7d8e238de0dca",
+   "size": 1548892
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v006.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "c67acea4b345c94925df8fc25fe7c80f",
+   "size": 4767688
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v006.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v006.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "76e22da75e950c3c8ce2c40c9f1868ba",
+   "size": 2094272
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v006.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "537ec7c289ed4c91e3ca7f8df494aba9",
+   "size": 2751791
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v007.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "fdd271a3870f1639f5dc5a5e902a55e4",
+   "size": 4155512
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v007.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v007.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "92191a9248a1edd53c25448a39ef6b31",
+   "size": 1679830
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v007.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "da7c298305865c227cc5a56c070fd79c",
+   "size": 4495681
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v008.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "4d00e0f4393471fd91630940946259cf",
+   "size": 4731093
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v008.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v008.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "6c7e882df7d3388601ed9d3ef95cf0c8",
+   "size": 1755906
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v008.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "7d6e29e345dbd5e4e6a5272e0af0d2da",
+   "size": 4743661
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v009.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "d442de256fe14e18245220aa1ac12a8a",
+   "size": 4671387
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v009.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v009.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "97edf61be703995274886756c75edaee",
+   "size": 1887008
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v009.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "f008ff4be0c587322b0a1dacc7081b11",
+   "size": 1946635
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v010.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "76d07520c84a6fd239af0eab3fedb921",
+   "size": 4772840
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v010.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v010.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "140ef1ee1b49e5ea07e8217b7ee24ca9",
+   "size": 1890561
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v010.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "efbae448ccb241dc685d1758d60ac44c",
+   "size": 769002
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v011.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "eff6c26b644517546eba8cd07692016d",
+   "size": 4975454
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v011.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v011.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "dfb24dbf32069e39cba2b018493d7218",
+   "size": 1787437
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v011.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "1df92f3110ab41a2c208f6c8377154d2",
+   "size": 4518418
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v012.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "9bd445aea1b61303c31be0a911931031",
+   "size": 4753869
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v012.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v012.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "2c1439f4925478b1d3eb5b9dda53272c",
+   "size": 1927397
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v012.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "da7c298305865c227cc5a56c070fd79c",
+   "size": 4495681
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v013.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "d86ec785acd79c1130dff96da5c1d5d0",
+   "size": 4958906
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v013.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v013.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "2cba4649bf20e0daab5887ca78498b1b",
+   "size": 1756035
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v013.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "b9c6f3e39ecfa869ef48aef26fc32568",
+   "size": 3897604
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v014.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "2fd1fe6837b52e57d308f7be920732f6",
+   "size": 4802337
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v014.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v014.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "190a1bce8adba33ff9fa793fa8da8d07",
+   "size": 1828587
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/ask/v014.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "bcbc5dcbb71a87464f519c624cbd3622",
+   "size": 4731590
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/d000.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "10ad66d6f0a9ea57d640a7140f2bf7c2",
+   "size": 592697
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/d001.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "5ac655c6d20528711b52ec7888923bfe",
+   "size": 1192424
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/d002.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "49d2ad14329d0c1eba48f4ae4961d1e3",
+   "size": 209669
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/d003.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "849a5494a642a210f84b880561d97aea",
+   "size": 663644
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/d004.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "7d1db877968da45d4516f15203bb2180",
+   "size": 677633
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/d005.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "263570b0d914eba679fc99bedfc0799a",
+   "size": 738709
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/d006.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "cb14c1ef18a078bce1207c4cccb79815",
+   "size": 726488
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/d007.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "8ed74b635ae97e5d3c51fb2e14a017bf",
+   "size": 842009
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/d008.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "44c2d33bd842314c1249be5e845eb31c",
+   "size": 572426
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/d009.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "678fc83a69162a2c0f2223526e6bfbba",
+   "size": 728314
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/d010.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "15a97abad82d6d8aba8b044730031d72",
+   "size": 559253
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/d011.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "c57cab7aa64b6e4c7412dfb0ca9cfdb6",
+   "size": 688537
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/d012.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "8a56800d4420f2250e75eb6313dd9433",
+   "size": 843633
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/d013.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "947f70ec108fce9435f708c8858c576b",
+   "size": 447090
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/d014.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "47ca85764760b2b50f2bb36f9e89695b",
+   "size": 574789
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/d000.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "10ad66d6f0a9ea57d640a7140f2bf7c2",
+   "size": 592697
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/d001.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "5ac655c6d20528711b52ec7888923bfe",
+   "size": 1192424
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/d002.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "49d2ad14329d0c1eba48f4ae4961d1e3",
+   "size": 209669
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/d003.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "849a5494a642a210f84b880561d97aea",
+   "size": 663644
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/d004.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "7d1db877968da45d4516f15203bb2180",
+   "size": 677633
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/d005.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "263570b0d914eba679fc99bedfc0799a",
+   "size": 738709
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/d006.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "cb14c1ef18a078bce1207c4cccb79815",
+   "size": 726488
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/d007.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "8ed74b635ae97e5d3c51fb2e14a017bf",
+   "size": 842009
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/d008.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "44c2d33bd842314c1249be5e845eb31c",
+   "size": 572426
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/d009.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "678fc83a69162a2c0f2223526e6bfbba",
+   "size": 728314
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/d010.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "15a97abad82d6d8aba8b044730031d72",
+   "size": 559253
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/d011.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "c57cab7aa64b6e4c7412dfb0ca9cfdb6",
+   "size": 688537
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/d012.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "8a56800d4420f2250e75eb6313dd9433",
+   "size": 843633
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/d013.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "947f70ec108fce9435f708c8858c576b",
+   "size": 447090
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/d014.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "47ca85764760b2b50f2bb36f9e89695b",
+   "size": 574789
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/v000.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "a27abc8f9e774c12bdd7f418ba4b5e35",
+   "size": 4404148
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/v001.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "4a8dfe8344833d2465df5364752b8ec0",
+   "size": 4614713
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/v002.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "a0e912ed615dc559dc743d33db4540d4",
+   "size": 4382152
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/v003.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "63a26d6463e4fecefec3c4ead482619e",
+   "size": 4391467
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/v004.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "1f3dbb3cc16c0e5fd240f55ef02b099b",
+   "size": 4603744
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/v005.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "9dfa0ae52fef53d0cba18e736aee0400",
+   "size": 4467301
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/v006.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "a65a1e035bcc854961d95a78980d8393",
+   "size": 4558959
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/v007.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "db28009a4731bf0eed5814b4049c2ea2",
+   "size": 3920728
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/v008.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "e061f9cc930128a50cee90385952b157",
+   "size": 4544698
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/v009.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "da7c298305865c227cc5a56c070fd79c",
+   "size": 4495681
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/v010.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "1df92f3110ab41a2c208f6c8377154d2",
+   "size": 4518418
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/v011.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "bcbc5dcbb71a87464f519c624cbd3622",
+   "size": 4731590
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/v012.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "7fafc39c7d96253c70add9fc7728039b",
+   "size": 4622600
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/v013.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "7d6e29e345dbd5e4e6a5272e0af0d2da",
+   "size": 4743661
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/fuse/v014.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "bc6c509d2a9d455c5fa9659bb965893c",
+   "size": 4640862
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/g000.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "10ad66d6f0a9ea57d640a7140f2bf7c2",
+   "size": 592697
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/g001.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "428e3644344e5a7a0bcfd2c76f846f00",
+   "size": 1191530
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/g002.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "49d2ad14329d0c1eba48f4ae4961d1e3",
+   "size": 209669
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/g003.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "849a5494a642a210f84b880561d97aea",
+   "size": 663644
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/g004.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "7d1db877968da45d4516f15203bb2180",
+   "size": 677633
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/g005.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "263570b0d914eba679fc99bedfc0799a",
+   "size": 738709
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/g006.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "cb14c1ef18a078bce1207c4cccb79815",
+   "size": 726488
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/g007.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "8ed74b635ae97e5d3c51fb2e14a017bf",
+   "size": 842009
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/g008.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "44c2d33bd842314c1249be5e845eb31c",
+   "size": 572426
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/g009.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "678fc83a69162a2c0f2223526e6bfbba",
+   "size": 728314
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/g010.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "15a97abad82d6d8aba8b044730031d72",
+   "size": 559253
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/g011.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "234ee57eb3a4bcf12390da951b2bac7d",
+   "size": 688315
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/g012.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "8a56800d4420f2250e75eb6313dd9433",
+   "size": 843633
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/g013.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "947f70ec108fce9435f708c8858c576b",
+   "size": 447090
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/g014.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "0eaeb27eca4122660156a23dcf4f3ee8",
+   "size": 573801
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look000.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "98405f7f790e10cc9e50bb6c186e3f35",
+   "size": 1485865
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look001.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "2ed20691f4edbeb896f60c2a4f0dd1e6",
+   "size": 1487768
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look002.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "dba0957cb08151ac0f06155a16810d85",
+   "size": 1491384
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look003.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "c730c4b730bb38ab892372b80148fe03",
+   "size": 1495239
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look004.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "1201169c36652c779c586fe16486465d",
+   "size": 1494102
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look005.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "146d343ac41dc884fcb0f52b62474387",
+   "size": 1492979
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look006.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "81066ec2a6ecbc092aef832c7e43cfb0",
+   "size": 1491777
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look007.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "e076b0b99e3a027728f580c8d43f2be2",
+   "size": 1491844
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look008.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "96e9b0dcb3a34d21f20d930f923bd3bc",
+   "size": 1491846
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look009.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "2dff225507b0f8299b327de5179679b6",
+   "size": 1490392
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look010.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "da0d2d42ef0e4b7d16bb9fa612373389",
+   "size": 1486236
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look011.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "eb69c18b890004e916ceaf64788b9390",
+   "size": 1482129
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look012.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "e6405e0ed00f5a9985806a3792001097",
+   "size": 1479200
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look013.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "4eef2bb07f734e8d543a480dcbbdd6f5",
+   "size": 1483331
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look014.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "bc4f85cab03c5379455f09149a6d503b",
+   "size": 1487149
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look015.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "5e7a71512c257e9ac822cb104afed79d",
+   "size": 1479884
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look016.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "d96d866810b8ae45f2d818e3b2e9a72b",
+   "size": 1469062
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look017.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "d293e963c1b0a90280593ec2c0992b6a",
+   "size": 1462964
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look018.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "1b0e4a8165f63136040051863076eb0a",
+   "size": 1460186
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look019.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "162ab23eb4af67e4dd00147d1ab77727",
+   "size": 1461362
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look020.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "3d89ad46e964c1c58af7ca360abdfadc",
+   "size": 1465941
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look021.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "2e6ef2e12b331415d48baf900835cc64",
+   "size": 1470982
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look022.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "5eab484d20e70d3941fce0aee11385df",
+   "size": 1478377
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/look023.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "c94d153c6371f72d957470c046e78d40",
+   "size": 1483718
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v000.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "7417ae73597f22e0126d42e6e261e183",
+   "size": 198249
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v000.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "a27abc8f9e774c12bdd7f418ba4b5e35",
+   "size": 4404148
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v001.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "0d8285df205b6230a43a4579d56fc71b",
+   "size": 107807
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v001.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "4a8dfe8344833d2465df5364752b8ec0",
+   "size": 4614713
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v002.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "d7cafba1c12de3d471dfef5481928802",
+   "size": 30980
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v002.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "a0e912ed615dc559dc743d33db4540d4",
+   "size": 4382152
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v003.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "634b46c31221c48a625136b703d4d555",
+   "size": 132776
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v003.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "63a26d6463e4fecefec3c4ead482619e",
+   "size": 4391467
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v004.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "78c5945c0e18445e3ae5b4c2b20b0791",
+   "size": 143723
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v004.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "1f3dbb3cc16c0e5fd240f55ef02b099b",
+   "size": 4603744
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v005.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "2074301e09651074c20a43bfc5753859",
+   "size": 170813
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v005.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "9dfa0ae52fef53d0cba18e736aee0400",
+   "size": 4467301
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v006.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "392dc0fd93491f0b2b92dbeb7f0daee7",
+   "size": 186188
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v006.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "a65a1e035bcc854961d95a78980d8393",
+   "size": 4558959
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v007.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "97e44c98ebb2013a3bd40c00ee4e786d",
+   "size": 130340
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v007.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "db28009a4731bf0eed5814b4049c2ea2",
+   "size": 3920728
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v008.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "a6d2851d55fddcdc689abbe8bc4bcd25",
+   "size": 148221
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v008.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "e061f9cc930128a50cee90385952b157",
+   "size": 4544698
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v009.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "c8fcb296750bb87d6704c7bf54f07eef",
+   "size": 195774
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v009.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "da7c298305865c227cc5a56c070fd79c",
+   "size": 4495681
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v010.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "c020ee93bc8e137cd8b6e1f8ceb63336",
+   "size": 190894
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v010.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "1df92f3110ab41a2c208f6c8377154d2",
+   "size": 4518418
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v011.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "305d77822b6234e7f9ff0a16ca5a311d",
+   "size": 191905
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v011.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "bcbc5dcbb71a87464f519c624cbd3622",
+   "size": 4731590
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v012.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "18fc201207368f88035ba435fa59795e",
+   "size": 143451
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v012.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "7fafc39c7d96253c70add9fc7728039b",
+   "size": 4622600
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v013.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "135b9038673787d1477ba79999e49128",
+   "size": 172515
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v013.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "7d6e29e345dbd5e4e6a5272e0af0d2da",
+   "size": 4743661
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v014.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "3006ea5e83af294734e5d040a9614366",
+   "size": 229206
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/painted/v014.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "bc6c509d2a9d455c5fa9659bb965893c",
+   "size": 4640862
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/v000.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "707da82b8de408e5b83fb8115286f8ba",
+   "size": 2163053
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/v001.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "4f9a454efac60e1ac6651c9c9a063763",
+   "size": 1920098
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/v002.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "2965796388702b404fe185e0fb3df014",
+   "size": 2762437
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/v003.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "65c5317cf327cbd8a83d859e113ee2d6",
+   "size": 2474177
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/v004.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "1b2a3cc47628280b2407a0b82d6e3ba1",
+   "size": 2225476
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/v005.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "5e90bbce5311436f29a4990c48aabd8e",
+   "size": 2274079
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/v006.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "9c30d7ecac1955fd00e7251c4d44c9e9",
+   "size": 2172974
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/v007.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "d4b78a8955d38237be444f7a5ec2fc0b",
+   "size": 1725819
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/v008.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "005d3c13eb1c6051abb9e843783c4ec8",
+   "size": 1666958
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/v009.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "17c4f871b03947bc177c720ec161619b",
+   "size": 1599197
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/v010.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "78365d446a4d6491893b448523ea584f",
+   "size": 1868226
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/v011.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "fefbde26ed962876c0807b4e4676f9e3",
+   "size": 1725406
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/v012.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "bee591c9f9f3782c39ec8b5d18bd1337",
+   "size": 1790498
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/v013.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "cf5d2849a7d4f88e208658896678d20e",
+   "size": 1616364
+  },
+  "godot/assets/concept/scenes/angles/v5_chalk_wall/v014.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "fb8cfad1245ed2e789cd2da26886115e",
+   "size": 1705500
+  },
   "godot/assets/concept/scenes/angles/v5_dambrosios_formal/ask/v000.back.png": {
    "at": "2026-12-24T23:11:07+00:00",
    "md5": "17824d89a20b75d308f5633f0c5b1427",
@@ -132035,6 +132970,201 @@
    "md5": "1af9f8782385e5a2edbd2759923d89f2",
    "size": 1857822
   },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v004.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "ea482dd0335e4186d213707c62d318ca",
+   "size": 4318473
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v004.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v004.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "09b742cf3154c33f6177c17938fd81fe",
+   "size": 2883817
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v004.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "1bdef4a803833a8c7b41104fcb92d414",
+   "size": 2385226
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v005.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "69e1d737879520e4aed086f7d686057d",
+   "size": 3937748
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v005.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v005.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "47186ada13461ce11203742116250c2b",
+   "size": 2826685
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v005.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "e3d8be840269e957e89110f3c2d3c11c",
+   "size": 1647979
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v006.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "2e8e67389c5a8cb07cc5721a0b3e91b1",
+   "size": 4261705
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v006.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v006.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "4c610cade4d28f54f10987c1d1b871ce",
+   "size": 2741455
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v006.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "e3d8be840269e957e89110f3c2d3c11c",
+   "size": 1647979
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v007.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "6d3bc4fb315768844b06df883b912f03",
+   "size": 4182732
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v007.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v007.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "9a7fdea8f0411758d6361220e013ab7d",
+   "size": 2776688
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v007.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "5dd4032449d11c72ac24270046e8c724",
+   "size": 1938317
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v008.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "2c94d203a0ab555c2106cf9b3442dd50",
+   "size": 4194161
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v008.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v008.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "62f1eda3eafc5aca7a2a9cd5299b4f11",
+   "size": 2882360
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v008.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "ceedbd59ee75d388ebc070bb8959531d",
+   "size": 1567766
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v009.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "d0672316cffd6558158a658c4a8a879e",
+   "size": 4655363
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v009.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v009.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "25293987655d38fc76410889f181d225",
+   "size": 2907664
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v009.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "37d5780f2ec1b91a586a0eb19219b06d",
+   "size": 4742055
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v010.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "48cdc4193a7f62022303d50ca412bbb3",
+   "size": 4868000
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v010.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v010.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "fe60207da30f51c71b862ccbba46531d",
+   "size": 3001986
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v010.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "d2b51ac15aa9f665c2c56e3d335a7c5e",
+   "size": 2218248
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v011.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "bb8351bfb0b0ab4fc5f796800d41d3e2",
+   "size": 4398545
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v011.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v011.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "3e4f4cbb41f25bfe9e3840b99b5fc812",
+   "size": 3084310
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v011.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "78d859e63f0561a0d31ea511f77fee70",
+   "size": 1823168
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v012.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "f3f302600395f4d89fd3587ebb6273dd",
+   "size": 3801715
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v012.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v012.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "33bf3b901665834ee5a7b6874d90472a",
+   "size": 2963842
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v013.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "0a4b0dc050a38c3268bb12c3445e86db",
+   "size": 4471830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v013.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v013.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "fa2dd137a1174b7ea62a8d05f869d992",
+   "size": 2088088
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/ask/v013.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "37d5780f2ec1b91a586a0eb19219b06d",
+   "size": 4742055
+  },
   "godot/assets/concept/scenes/angles/v5_new_orleans_room/d000.png": {
    "at": "2027-01-01T19:46:41+00:00",
    "md5": "6015872af63c1f3fbf230985b83b5e54",
@@ -132104,6 +133234,146 @@
    "at": "2027-01-01T19:46:41+00:00",
    "md5": "66f4036b608d1a76e2974eac7139254d",
    "size": 794228
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/d000.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "6015872af63c1f3fbf230985b83b5e54",
+   "size": 954551
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/d001.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "493f78e2d2243de9f732e54b960e04c6",
+   "size": 629431
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/d002.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "6d589d4904c4869cf9768d3954787098",
+   "size": 895172
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/d003.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "bad178ba73a804a406a3f048e5ae5e51",
+   "size": 996615
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/d004.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "5361080472e4e0712e19456510dfae92",
+   "size": 1255833
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/d005.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "e2ff0a9e91e88172892495433eda8b2a",
+   "size": 656408
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/d006.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "2c1e9b64e478b5c39da756f16aeea05a",
+   "size": 974361
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/d007.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "40a5c8f1b9e6e20be55dcec303f58df3",
+   "size": 883241
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/d008.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "6cfdb919c73fefb658372da92f98cf0c",
+   "size": 1047139
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/d009.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "8329b97ade01e70af365c068cd8eba0b",
+   "size": 1284543
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/d010.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "c3ded2ff8203153439e4179e43d1a37b",
+   "size": 1409227
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/d011.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "6d6ad391749ef21b26fb3b0f870560bd",
+   "size": 802860
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/d012.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "d00200fa58c4fdd640a71bd396103bf2",
+   "size": 475513
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/d013.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "66f4036b608d1a76e2974eac7139254d",
+   "size": 794228
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/v000.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "e6a2d50167797b55f96aa6f412ae6894",
+   "size": 3930176
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/v001.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "076730573835e63150205b8394a7ebdc",
+   "size": 4068908
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/v002.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "3c53e37c43c6416322f7035729e555c5",
+   "size": 3979448
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/v003.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "7df222fda86d1013fe3a810f3b79b021",
+   "size": 4085135
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/v004.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "0560684ba65bab6d772ca60d85244e86",
+   "size": 4301216
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/v005.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "f81bb7f72546b07b7f64fd406a8d1417",
+   "size": 3956317
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/v006.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "cb7a781659683bafdfe60a26b697f519",
+   "size": 4241762
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/v007.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "45d330568dfc5225438ea738200e6560",
+   "size": 4083095
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/v008.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "a778de1647fdeaa890b7ec50d781d06c",
+   "size": 4173322
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/v009.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "9516f79f62376350c4a6bd1e083b339e",
+   "size": 4609471
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/v010.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "37d5780f2ec1b91a586a0eb19219b06d",
+   "size": 4742055
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/v011.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "23e2d979634bb53f70950d28406083d8",
+   "size": 4616492
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/v012.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "17767c367824592e389d6f7efbf0c6b4",
+   "size": 3950137
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/fuse/v013.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "80dd61fc343939ab941047c5b3aeef7d",
+   "size": 4447867
   },
   "godot/assets/concept/scenes/angles/v5_new_orleans_room/g000.png": {
    "at": "2027-01-01T19:46:41+00:00",
@@ -132175,6 +133445,126 @@
    "md5": "66f4036b608d1a76e2974eac7139254d",
    "size": 794228
   },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look000.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "b7f5fe3e438a829771c186851e3eca33",
+   "size": 1148494
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look001.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "888ca453c8388c039a6d2e8ea54b3f64",
+   "size": 1147388
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look002.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "fb3a5e5ed616266d6fa71bfa73265f19",
+   "size": 1143491
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look003.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "8cd183c1e73120b9e9e85c834316a340",
+   "size": 1145755
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look004.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "c87b84ff7af9422cf41af6927e85cee7",
+   "size": 1139377
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look005.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "55a2adcdc45e3a32e98a8dcb43751e6e",
+   "size": 1137607
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look006.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "510e3efc70bf72590b05dea11bfcf137",
+   "size": 1136341
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look007.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "e3bf9c5f6d79036dc5ceea06be62cdaf",
+   "size": 1132441
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look008.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "8a0488cb26fe344b656bcc7580517de1",
+   "size": 1124421
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look009.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "92d6d445679c3077bee60371c9dd720c",
+   "size": 1116390
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look010.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "c19cff407fa836b854396cefbf07e432",
+   "size": 1111064
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look011.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "5e3eb7e92bc293751cf9391b97245a51",
+   "size": 1107501
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look012.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "74976bb8d4655aa988d652273d1af9d3",
+   "size": 1104580
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look013.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "ac79a1bf6054f2eec0a4223b4958778a",
+   "size": 1105324
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look014.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "02c50801d7c8a31863863ac83f053fd8",
+   "size": 1109333
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look015.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "7eeef81d5080f7d9245a28cb09e07985",
+   "size": 1119021
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look016.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "1cc2480d8349956643d3b38287b464e6",
+   "size": 1134011
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look017.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "fcc271b40530afd6f681d334eecb8bf9",
+   "size": 1142723
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look018.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "bf395a1bbe486a9608c463e461f2752d",
+   "size": 1142343
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look019.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "5a2ed2026ca0a9aaa6dc1df51c573234",
+   "size": 1142385
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look020.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "431a234b702eb037d7e795cf18ff2c10",
+   "size": 1143778
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look021.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "9c9bfc45d207a9632de6da270e5bbced",
+   "size": 1145378
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look022.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "59c1a7cba6663f0cc3bae4d14132b9b2",
+   "size": 1146714
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/look023.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "2e5d2859dda76de6274de1835f8ebe01",
+   "size": 1147132
+  },
   "godot/assets/concept/scenes/angles/v5_new_orleans_room/painted/v000.fits.png": {
    "at": "2027-01-01T19:46:41+00:00",
    "md5": "0ef32248258281b4952afa00710f483a",
@@ -132214,6 +133604,106 @@
    "at": "2027-01-01T19:46:41+00:00",
    "md5": "7df222fda86d1013fe3a810f3b79b021",
    "size": 4085135
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/painted/v004.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "3b0ef17a29cd361c3bb851d03de9965d",
+   "size": 107063
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/painted/v004.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "0560684ba65bab6d772ca60d85244e86",
+   "size": 4301216
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/painted/v005.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "02e9898c00e2f9aaa01eb90acc9ccaf6",
+   "size": 12744
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/painted/v005.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "f81bb7f72546b07b7f64fd406a8d1417",
+   "size": 3956317
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/painted/v006.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "40ef0b720bb836d740c4f90c6c067e8a",
+   "size": 128788
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/painted/v006.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "cb7a781659683bafdfe60a26b697f519",
+   "size": 4241762
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/painted/v007.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "a7e6bb68ff03225dc8b2715a5d2915ec",
+   "size": 103112
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/painted/v007.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "45d330568dfc5225438ea738200e6560",
+   "size": 4083095
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/painted/v008.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "0e0a814d3671aab730bf919a8a8e8e0c",
+   "size": 125354
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/painted/v008.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "a778de1647fdeaa890b7ec50d781d06c",
+   "size": 4173322
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/painted/v009.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "e008c2952d8d5f3b2b3d6d168e082527",
+   "size": 348524
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/painted/v009.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "9516f79f62376350c4a6bd1e083b339e",
+   "size": 4609471
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/painted/v010.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "5077ae2fe006b356f83dd499e44ae3db",
+   "size": 331333
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/painted/v010.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "37d5780f2ec1b91a586a0eb19219b06d",
+   "size": 4742055
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/painted/v011.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "d584fe867d7dfd75b1e22d09c07e21bd",
+   "size": 109058
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/painted/v011.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "23e2d979634bb53f70950d28406083d8",
+   "size": 4616492
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/painted/v012.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "baf0a66a35b92bfa2717d88b5c56525b",
+   "size": 86308
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/painted/v012.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "17767c367824592e389d6f7efbf0c6b4",
+   "size": 3950137
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/painted/v013.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "7d121b373faee27f3066be577d95f9cd",
+   "size": 218441
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_room/painted/v013.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "80dd61fc343939ab941047c5b3aeef7d",
+   "size": 4447867
   },
   "godot/assets/concept/scenes/angles/v5_new_orleans_room/v000.png": {
    "at": "2027-01-01T19:46:41+00:00",
@@ -135989,6 +137479,756 @@
    "at": "2026-12-25T01:54:57+00:00",
    "md5": "443fc8ffe552eea8acf62486507e70fa",
    "size": 2147324
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v000.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "ba8e97ac726642f43fa05e0efde8d8f8",
+   "size": 4023647
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v000.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v000.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "b2d672cb98df3d3cf731a7c16bcfc06c",
+   "size": 3359986
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v001.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "5f82f24dee36eceaa332689ac5f13f9b",
+   "size": 4173246
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v001.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v001.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "4d73cde7dc804a9b45ed75a7927a9387",
+   "size": 3287942
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v001.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "e8683c6000cda6195864c82d52064d61",
+   "size": 4060121
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v002.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "78648ab6c0b474652380de098fb06ff7",
+   "size": 4603150
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v002.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v002.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "524537f99da60104575c3907bb320a43",
+   "size": 3297158
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v002.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "e8683c6000cda6195864c82d52064d61",
+   "size": 4060121
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v002.ref2.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "86a94441b5ef8b244d38916b3cf8d467",
+   "size": 4214863
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v003.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "dd2042de9666ebf91e65fe42074c5a89",
+   "size": 4392767
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v003.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v003.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "b3eeb98574c0abd6e400ed54d0ba99b9",
+   "size": 3068692
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v003.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "86a94441b5ef8b244d38916b3cf8d467",
+   "size": 4214863
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v003.ref2.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "e8683c6000cda6195864c82d52064d61",
+   "size": 4060121
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v004.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "beffe5a161fe9d23de59f31d518c9b9f",
+   "size": 4245924
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v004.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v004.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "70869ba5643aa5a70b02f8d4443eaca2",
+   "size": 2266898
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v004.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "e8683c6000cda6195864c82d52064d61",
+   "size": 4060121
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v005.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "ce4265526707a14204f5e57ba1228cb5",
+   "size": 4618314
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v005.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v005.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "b6c2d8f029c1839df436782a26c90368",
+   "size": 3197003
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v005.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "d1c1dc792000391a54c126afd8d53427",
+   "size": 4353318
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v005.ref2.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "e8683c6000cda6195864c82d52064d61",
+   "size": 4060121
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v006.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "878bb9859d8792b8e75acaf37179d0f4",
+   "size": 4436049
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v006.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v006.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "b6c07096beaefe161e36fbe803aa1a47",
+   "size": 2897484
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v006.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "e8683c6000cda6195864c82d52064d61",
+   "size": 4060121
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v006.ref2.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "86a94441b5ef8b244d38916b3cf8d467",
+   "size": 4214863
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v007.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "267701990eee30395f2b17580441b9e6",
+   "size": 4329072
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v007.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v007.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "90186b6e2f551a8bb154344ffa65b94b",
+   "size": 2930885
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v007.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "d1c1dc792000391a54c126afd8d53427",
+   "size": 4353318
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v007.ref2.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "86a94441b5ef8b244d38916b3cf8d467",
+   "size": 4214863
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v008.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "b6fdbf822808250f257f148edf76c75e",
+   "size": 4126985
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v008.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v008.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "8111f581811c34581c95b6fe0ef0ea1f",
+   "size": 2897398
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v008.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "86a94441b5ef8b244d38916b3cf8d467",
+   "size": 4214863
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v009.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "6f5d0752aec836c6e80b561e6bc68483",
+   "size": 4374998
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v009.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v009.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "cebc00acf469cd09bcc0bf6cae8e4a47",
+   "size": 3443779
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v009.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "2f74663d6eeb18f5226107aea957207e",
+   "size": 4390019
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v010.back.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "358f6e7bf3a3e2b8224f2f7bab2549f6",
+   "size": 5049737
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v010.open.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v010.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "099cc88a477078d58ba88f7bd71519a6",
+   "size": 2437802
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v010.ref.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "f1a1200dae183f20bd93ac8d17abff73",
+   "size": 4352154
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v010.ref2.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "8720475066651bda1f027571c958dff2",
+   "size": 4446208
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/d000.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "68fdcc147504077bba75d32bc0509f0a",
+   "size": 679887
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/d001.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "bd0698cdcbe057517df96c0354286b9a",
+   "size": 837010
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/d002.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "a8c78773a491b49e43482c7bf9e07783",
+   "size": 882981
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/d003.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "e72532629db323783487e422aac2c5df",
+   "size": 689153
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/d004.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "394fa33faeec5ae385fc680fc47b0cb2",
+   "size": 172494
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/d005.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "d3b298c844a9ceea34a82446696785c2",
+   "size": 732728
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/d006.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "d3fe9c067b8a0997191b250903d0c39b",
+   "size": 565091
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/d007.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "82943239cb9243be2b8fb030b97c5f24",
+   "size": 218793
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/d008.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "b891ae459c4f9c02a1500ad969eacdf2",
+   "size": 335201
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/d009.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "7766637bbe25dcee9cf7fae0c7bb5d58",
+   "size": 648407
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/d010.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "6676536bce85c4da0b415381765e229b",
+   "size": 926450
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/d000.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "68fdcc147504077bba75d32bc0509f0a",
+   "size": 679887
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/d001.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "bd0698cdcbe057517df96c0354286b9a",
+   "size": 837010
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/d002.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "a8c78773a491b49e43482c7bf9e07783",
+   "size": 882981
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/d003.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "e72532629db323783487e422aac2c5df",
+   "size": 689153
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/d004.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "394fa33faeec5ae385fc680fc47b0cb2",
+   "size": 172494
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/d005.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "d3b298c844a9ceea34a82446696785c2",
+   "size": 732728
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/d006.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "d3fe9c067b8a0997191b250903d0c39b",
+   "size": 565091
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/d007.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "82943239cb9243be2b8fb030b97c5f24",
+   "size": 218793
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/d008.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "b891ae459c4f9c02a1500ad969eacdf2",
+   "size": 335201
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/d009.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "7766637bbe25dcee9cf7fae0c7bb5d58",
+   "size": 648407
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/d010.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "6676536bce85c4da0b415381765e229b",
+   "size": 926450
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/v000.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "335294c872fa31e9ac23f1f9fcb1fd01",
+   "size": 4103783
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/v001.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "86a94441b5ef8b244d38916b3cf8d467",
+   "size": 4214863
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/v002.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "8720475066651bda1f027571c958dff2",
+   "size": 4446208
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/v003.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "2f74663d6eeb18f5226107aea957207e",
+   "size": 4390019
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/v004.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "516376ff694a2c19a3b0f3e9bcfd9a24",
+   "size": 4146575
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/v005.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "dbc9004556941736ce7718bbc29828ac",
+   "size": 4559876
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/v006.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "d1c1dc792000391a54c126afd8d53427",
+   "size": 4353318
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/v007.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "ce7f70d9d6787471466edb1968d2ce1b",
+   "size": 4391659
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/v008.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "f1a1200dae183f20bd93ac8d17abff73",
+   "size": 4352154
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/v009.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "5ba7b5372223d0ca1fc6c7e39f3a5ca2",
+   "size": 4335443
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/fuse/v010.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "b63f0eb3a5b84eaff54189370b80383a",
+   "size": 4868460
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/g000.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "22e8fafd0adcd18740ed88dbdeb78579",
+   "size": 667028
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/g001.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "94274791a9e5f6a8e80f833206892e28",
+   "size": 813659
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/g002.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "84a9e9b34ac0a435474ef9fdb018d645",
+   "size": 851072
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/g003.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "04544f7a484a1e97bb50491fae9616d7",
+   "size": 681212
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/g004.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "eea5dfb546f42b567fe9b90ad96c547e",
+   "size": 153399
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/g005.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "d3b298c844a9ceea34a82446696785c2",
+   "size": 732728
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/g006.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "d205d37e851ea62f7c7507290d8e6b6e",
+   "size": 563417
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/g007.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "73dc5204c1780f737b202d56d2a9734a",
+   "size": 218322
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/g008.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "b891ae459c4f9c02a1500ad969eacdf2",
+   "size": 335201
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/g009.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "075249754517c2f4118f1a4dbc89a901",
+   "size": 595215
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/g010.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "f159762d6b15c1b5242e7d7513088010",
+   "size": 927088
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look000.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "a98fb0f04c6366af31db642551ee3e8b",
+   "size": 1347100
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look001.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "4abe553cb1b0eaf23f104a495b58afc5",
+   "size": 1359588
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look002.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "4b9c6dda68b411f9e0fa7565913a05a2",
+   "size": 1362131
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look003.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "b67bfa92775e85734f69e745da5f40bd",
+   "size": 1352516
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look004.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "1902a06a0ea497796154776d62c443d4",
+   "size": 1342776
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look005.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "afac1719a9349dbc9a8c007794a13ffa",
+   "size": 1339696
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look006.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "77b4ed8e396ea8bbdb431368e60b3cdc",
+   "size": 1336970
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look007.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "aefd61d3da33857924a0cbe3088dc6d8",
+   "size": 1337131
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look008.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "5dc2f39009c8d6abb8aa30a160f74eb9",
+   "size": 1340978
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look009.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "7ff7f6d09af0c72e7b30a509cb2a897d",
+   "size": 1343268
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look010.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "5a094c49aca8db7d9f148ee13337f2c5",
+   "size": 1347230
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look011.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "44fd283ff5defaaca056420e4b9ecfa8",
+   "size": 1351718
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look012.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "2a69b8d698ff5a7b1273ae5d463b5451",
+   "size": 1355170
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look013.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "bffbe26fdb7a5ff3ceca51f8690599b7",
+   "size": 1353907
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look014.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "f82637a7ae35a04483c408f732c2d817",
+   "size": 1350889
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look015.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "212c5c8d09d0f4efe3f27c3ea128909a",
+   "size": 1345498
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look016.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "fe00c2fb2e0addd5dae6f2cdab1880f9",
+   "size": 1336275
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look017.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "e960239ea57df9e308164da7ad896e4a",
+   "size": 979352
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look018.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "1c512c3d30ab95d06a9daef620293bba",
+   "size": 603902
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look019.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "5fcede0a0e6547918a1ff7f58e394deb",
+   "size": 659261
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look020.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "4d2ce2177406322950d9d90d68834860",
+   "size": 954970
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look021.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "a66f55a599f3f6f9e74af6acea217d8b",
+   "size": 1227690
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look022.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "ac71ab6ad6669db133ac0c291b5a774b",
+   "size": 1302101
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/look023.jpg": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "9987a1cae316c4df645b34f13af30551",
+   "size": 1332128
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v000.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "b2b5b18102b8afc42e09274e22a7f84b",
+   "size": 136859
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v000.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "335294c872fa31e9ac23f1f9fcb1fd01",
+   "size": 4103783
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v001.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "b6ce1061c7b6809f4b8b2a1ba7fe2b46",
+   "size": 161258
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v001.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "20384eba686b28c9c12a7d85a1e5816d",
+   "size": 4279208
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v002.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "d4248a5510104947b0f1b1c8c85a08cc",
+   "size": 148874
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v002.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "7946533d3f47103c8dad4d7959839321",
+   "size": 4502329
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v003.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "7597c6f6b16fc2e3ed3f318d8104aa48",
+   "size": 211470
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v003.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "2f74663d6eeb18f5226107aea957207e",
+   "size": 4390019
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v004.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "65695197e980c28b2ea2f6a722f6f628",
+   "size": 157678
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v004.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "db9ac02445fb116031be1c764f1e6ea4",
+   "size": 4184382
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v005.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "48456966638a680c1fb0dcc1b5fe3090",
+   "size": 112316
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v005.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "980a27349e9b5f3b2bf558db67f5df7d",
+   "size": 4596864
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v006.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "4f339b5c4702f62d3dc401fe95bdd4e8",
+   "size": 128773
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v006.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "71c333b55b7fcef9f529e89278dff2ec",
+   "size": 4386707
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v007.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "155d07e6fdde78c36f8ef084699076fa",
+   "size": 37136
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v007.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "ce7f70d9d6787471466edb1968d2ce1b",
+   "size": 4391659
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v008.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "29aa8905387ffd05b673ba4fce2b6cb3",
+   "size": 169121
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v008.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "43ca26904f392dfe0f1e0f9b8d87afca",
+   "size": 4447163
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v009.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "397a68083cb4dd1f7a25f38fec6c6c15",
+   "size": 79488
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v009.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "4ac0fb393b1abc8c0afc87cd8c42c6e3",
+   "size": 4381520
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v010.fits.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "c4aba6735b91ec20195b2b43cc893ffa",
+   "size": 246905
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/painted/v010.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "ce3771d2dc3c17fb3fedef815e68c21c",
+   "size": 4940168
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/v000.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "e49d9c7bbe5952bb252e4554925adaa7",
+   "size": 3012519
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/v001.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "1e59bfec7ca75609db624d08b7d9be18",
+   "size": 3075652
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/v002.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "176e3b726e684f1c2567898e71d2baac",
+   "size": 3256281
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/v003.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "0ac18812cf6d3d20c4a5d808e0789253",
+   "size": 3114364
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/v004.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "7743050d6afda0d9ebec0594c6f5adaf",
+   "size": 2807579
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/v005.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "25ff6bde13f486db1fba921dd9eb36d7",
+   "size": 3237958
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/v006.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "0a07e5e83ce3e11498fb0b7b27d3f732",
+   "size": 2994796
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/v007.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "f403fde7afbc19377b40141ae67eb748",
+   "size": 3132486
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/v008.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "bbe99bf3469206aad3293a5a530766e5",
+   "size": 2561038
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/v009.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "b8cb5d36447c6e4e1ceb56c33575ceef",
+   "size": 3195534
+  },
+  "godot/assets/concept/scenes/angles/v5_shotgun_house/v010.png": {
+   "at": "2027-01-01T20:26:43+00:00",
+   "md5": "a8fd354cbba907b15d6f86877b58e7ed",
+   "size": 2155059
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/ask/v000.back.png": {
    "at": "2027-01-01T14:04:11+00:00",
