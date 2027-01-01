@@ -129495,6 +129495,676 @@
    "md5": "64a573ff7401a70e05c0fd0cb5154fc5",
    "size": 1991735
   },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v000.back.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "f00be0afad39207a454332ac482b2b92",
+   "size": 4139727
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v000.open.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v000.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "1c895d728c4614c8f42f71f1f9993dd4",
+   "size": 3029218
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v001.back.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "9ce557938e1cfccc34aaaacf73b66193",
+   "size": 4545312
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v001.open.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v001.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "2f6ca3e451c5d0a8d8bf9bbfdbd0c8fc",
+   "size": 2943254
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v001.ref.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "ffb0ff2fa8627eb0461422a01712a582",
+   "size": 4270553
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v001.ref2.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "eb1f4a81ed8361b337cdeff85fd4ba3e",
+   "size": 3964921
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v002.back.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "a375b7dc25d92451d35a0560dfd6e254",
+   "size": 4456343
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v002.open.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v002.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "7029652359ef4b12618ed3eb2a640f69",
+   "size": 3071392
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v002.ref.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "8958b7c634a1dc3ef38351d1571ab290",
+   "size": 3969930
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v002.ref2.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "cf0fa648bf484d3f40bea6627b10c5aa",
+   "size": 4531937
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v003.back.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "58899407028f199c8b7acb4fa3d2c951",
+   "size": 4515332
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v003.open.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v003.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "22bf4dd665bdaffdffc54c3c8013363e",
+   "size": 2757591
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v003.ref.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "e2f5ee0e477ab11517652ebbbab225b5",
+   "size": 4138894
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v004.back.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "22cff3a5aca0d77da6bdbb0b5cac14c2",
+   "size": 4468661
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v004.open.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v004.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "a686561382c8986bc9dacc3e2ea169b4",
+   "size": 3063948
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v004.ref.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "cf0fa648bf484d3f40bea6627b10c5aa",
+   "size": 4531937
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v004.ref2.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "2e78a1893437f43e6ed34b7aaf1926e9",
+   "size": 4143445
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v005.back.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "673597aaf66fccba096c575efa8c0030",
+   "size": 4518239
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v005.open.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v005.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "bad3132718fa1037a8e14c8e8e09ffed",
+   "size": 3069518
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v005.ref.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "cc3874722dfbcd29e10a6da68de16ca4",
+   "size": 4640082
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v005.ref2.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "cf0fa648bf484d3f40bea6627b10c5aa",
+   "size": 4531937
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v006.back.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "0607ea9626d903569fd75ef1ec7be16d",
+   "size": 4554838
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v006.open.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v006.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "d0c9ab5571eb953dcbdf70eb14eb1350",
+   "size": 3182053
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v006.ref.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "ffb0ff2fa8627eb0461422a01712a582",
+   "size": 4270553
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v006.ref2.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "1f3e1d52720f763c46c84f60744691b0",
+   "size": 4824523
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v007.back.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "1736541d814495353936088f7704b7c3",
+   "size": 4976028
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v007.open.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v007.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "1c875665c7f768075400b5553990513c",
+   "size": 2952190
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v007.ref.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "2c61be1741f2291528f0d603ab511613",
+   "size": 4502176
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v008.back.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "502f386ec524d5410b621c45c8a766c3",
+   "size": 4484284
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v008.open.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v008.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "f9c8b94b2b0fe27e14303abff74d5237",
+   "size": 2338770
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v008.ref.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "1bfbe7a90b1bc0e207612f66f480ce25",
+   "size": 4512919
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v008.ref2.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "70f3186fcf9b6511f73ac35fba658e45",
+   "size": 3965283
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v009.back.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "34b2694c5966aeb2b9ffa09b531e8754",
+   "size": 4507058
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v009.open.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v009.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "eb6695b617a850ba509ad314fecc81b2",
+   "size": 3210977
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v009.ref.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "1bfbe7a90b1bc0e207612f66f480ce25",
+   "size": 4512919
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v010.back.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "23c6ee5db36366c0bdda07c02f2f708a",
+   "size": 4484984
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v010.open.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v010.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "0d799f1924e1da3da8685ef6c89034d9",
+   "size": 2149383
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v010.ref.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "ffb0ff2fa8627eb0461422a01712a582",
+   "size": 4270553
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v011.back.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "913afdeabe752b888bc9f645bc32791d",
+   "size": 4247717
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v011.open.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v011.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "543d98017568a4537418825ad4790b81",
+   "size": 3210133
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v011.ref.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "2e7e8ef698a841a975fd3458ef77522d",
+   "size": 4510911
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v011.ref2.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "eb87e5a194dfd092bf8f4fd04cf61625",
+   "size": 4530994
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v012.back.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "750f8233db9077186c6eec61884a94ad",
+   "size": 4671701
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v012.open.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v012.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "01ee6f64bb95865b1585b792b4e41d2f",
+   "size": 2839177
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v012.ref.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "2c61be1741f2291528f0d603ab511613",
+   "size": 4502176
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v012.ref2.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "164d2ed6ed78097524238cf74cb6ba05",
+   "size": 4323204
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v013.back.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "9787b61bdcc0fe74228ea7e122db08c8",
+   "size": 4902701
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v013.open.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v013.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "570a715043f857a88558e2cc5a18885f",
+   "size": 3116476
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v013.ref.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "ffb0ff2fa8627eb0461422a01712a582",
+   "size": 4270553
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/ask/v013.ref2.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "eb87e5a194dfd092bf8f4fd04cf61625",
+   "size": 4530994
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/d000.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "8ebf39358b3d52592dbb369027363173",
+   "size": 956407
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/d001.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "d0921c994951d3aa32ea6cd1ae0031b1",
+   "size": 943071
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/d002.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "8c2681963a95d95dcf1bc26e620103ad",
+   "size": 947290
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/d003.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "affcec7d2913ef9e261fd7a9500993c2",
+   "size": 955533
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/d004.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "44aed3f07ea5e86f06897f90c47f44e8",
+   "size": 960175
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/d005.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "e2904a9213fcf42ff11731a7f7c76a93",
+   "size": 967965
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/d006.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "03a5c58502e44b0b44dc465ae40756ec",
+   "size": 1001673
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/d007.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "7e75235e7464e2da442aa8ee8d0117e0",
+   "size": 979825
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/d008.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "e9a8770898c3ef3e1d453ed89dcd0a04",
+   "size": 289223
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/d009.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "831fdd6db4edf8203d0828f941742032",
+   "size": 799296
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/d010.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "de955041c5c23f2ce0cda3802d021d3a",
+   "size": 402770
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/d011.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "a000890de459d0446ebbda73da6371ca",
+   "size": 595900
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/d012.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "e1d154f0b42e51bf3a53891256740667",
+   "size": 957222
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/d013.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "13e7eea7f93c0fe1f7005c4793a4f278",
+   "size": 1132017
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/g000.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "30fb156de3da951f38e4411065d2a227",
+   "size": 879099
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/g001.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "df7dcd55ad16a1546a763e7e774b53e9",
+   "size": 867289
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/g002.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "574f1bdb0a0f34b98548176728c2171f",
+   "size": 913936
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/g003.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "3478dad60468d8be31a2811f65ba12b2",
+   "size": 895887
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/g004.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "a5ac792514b950b447545b11f816761a",
+   "size": 931957
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/g005.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "7b4665839a90ca65a3cb62b9f80b7181",
+   "size": 897840
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/g006.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "f0155b85e0604ef7a9aa95e3fda17c27",
+   "size": 457102
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/g007.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "f3667106ad0a2199643cadce71a9ff9a",
+   "size": 345048
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/g008.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "1fe875bcbc84f6a1a8806e412627d61f",
+   "size": 99589
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/g009.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "7c476cda56d3bc17ae6cd72f36ea0840",
+   "size": 652760
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/g010.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "be7c6d8bef4a09001918c37c93eaa81f",
+   "size": 168897
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/g011.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "a000890de459d0446ebbda73da6371ca",
+   "size": 595900
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/g012.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "c753c372a9585dcc5be528023fc4cb8e",
+   "size": 925524
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/g013.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "33eaa0e3a154d50fe12ef2204b2b7184",
+   "size": 1119121
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v000.fits.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "a31c2338d3c60df2ca8f648d47c97113",
+   "size": 245647
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v000.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "9425b89801d1943ad5fc2a21acd62873",
+   "size": 4308256
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v001.fits.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "6aa2fadb40a5595c656c9ee037d65aea",
+   "size": 278136
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v001.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "e1c84350d92d6e3346cb96c4b7d3ece9",
+   "size": 4650321
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v002.fits.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "f3e4ed64dc8803da0a6368a556714adb",
+   "size": 209045
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v002.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "00c98662fe0823a9a2ce56156ac8f899",
+   "size": 4568207
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v003.fits.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "a7d02641b31d7cb8dcd3139e8c18cf19",
+   "size": 178902
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v003.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "76ae4fcac342a22594b11573699b829b",
+   "size": 4579534
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v004.fits.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "209e7431ceb1c2bb182d7a562e70a5f5",
+   "size": 123976
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v004.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "cc3874722dfbcd29e10a6da68de16ca4",
+   "size": 4640082
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v005.fits.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "c916323aa1b95e2e8f1f06fabd28f0e1",
+   "size": 162686
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v005.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "0074db51d07541d8b242e33288303b2c",
+   "size": 4559771
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v006.fits.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "99546adf4f4988f6de604b876c8c65d4",
+   "size": 173866
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v006.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "7735165df1b061b8ae425d199c372443",
+   "size": 4749147
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v007.fits.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "cbdd9a936f1a329e64ec9932eb89ec9e",
+   "size": 247738
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v007.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "82108f0f89a8b53dd64d38b6832d2462",
+   "size": 4901715
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v008.fits.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "33653314a6d631c0fa3d40c628fe1c30",
+   "size": 84604
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v008.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "ef50c4404be55b2f36ae63e10976077c",
+   "size": 4805768
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v009.fits.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "f3a8c6d528cfdc3041184d70c92ac0f3",
+   "size": 178280
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v009.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "db3ae141522827c00448321c736fe3b2",
+   "size": 4667319
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v010.fits.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "c9502e533e0ac83bece0e7869dd9d269",
+   "size": 121140
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v010.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "4f99d0787f0b53c46e13f88624737578",
+   "size": 4799577
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v011.fits.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "6cb43ec78940251ff39adc9063eb3cec",
+   "size": 118871
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v011.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "a32d328e7537ef7bde7106ce80a1a82d",
+   "size": 4688387
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v012.fits.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "707891776f832d9feada818124e23299",
+   "size": 220261
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v012.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "5b050124896c820ef1bc95979bb37962",
+   "size": 4658668
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v013.fits.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "3ebea802a32462463c19955b615b31c2",
+   "size": 293541
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/painted/v013.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "d196cc6bd892a344b11e4382a6ff1e03",
+   "size": 4993283
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/v000.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "5520ffa298376d63cb15fda4307d1455",
+   "size": 682665
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/v001.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "5aa2509cd4c77bc0aad136ab16f0b3dc",
+   "size": 681358
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/v002.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "ac09b8b6654206891f64679a2e6d6b23",
+   "size": 679389
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/v003.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "fac47ff168cf2f1bea37ee11871ad4cc",
+   "size": 765357
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/v004.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "2b14152257ca0b4219a42e6e767cdf29",
+   "size": 702271
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/v005.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "c7bdf1dbf2f9269c5ccaf37ad930f702",
+   "size": 757948
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/v006.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "88ce97c9719330c53cb7607f1b47a7f7",
+   "size": 605483
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/v007.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "965ac21f8279c99b198a412d3cf2b601",
+   "size": 582047
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/v008.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "b89f2ce95b541b51e183f3799f29c3e8",
+   "size": 226827
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/v009.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "5d921fddc08da414b0a4e26d5cd85d23",
+   "size": 428418
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/v010.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "e8fddb41563dd0910972223b2d7c1e06",
+   "size": 385371
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/v011.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "1cae6b7dc394990a4a71d91cda58a616",
+   "size": 309992
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/v012.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "03f354ca19e02a37605d319975339308",
+   "size": 798368
+  },
+  "godot/assets/concept/scenes/angles/v5_new_orleans_office/v013.png": {
+   "at": "2027-01-01T14:32:29+00:00",
+   "md5": "c026245b46f97f433e5f41de0ad4ac26",
+   "size": 897334
+  },
   "godot/assets/concept/scenes/angles/v5_riverfront/ask/before/v016.back.png": {
    "at": "2026-12-25T05:57:34+00:00",
    "md5": "f124717aa8f500427f654297993747be",
