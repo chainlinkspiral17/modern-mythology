@@ -1,5 +1,5 @@
-"""Vol 5 · the Roberts' house: kitchen, front hall, living room, dining room, the back hall and everything outside. The second deep build
-(2027-01-01), after the one that replaced the box-built set of 2026-08 to 2026-12.
+"""Vol 5 · the Roberts' house: kitchen, front hall, living room, dining room, the back hall and everything outside. The third deep build
+(2027-01-01); the first two replaced the box-built set of 2026-08 to 2026-12.
 
 Used by vol5_ch6_lovers (the preset roberts_kitchen), vol5_ch20_judgement (roberts_kitchen_ch20) and vol5_ch21_world (roberts_kitchen_world).
 What the text says of the place: "Their small house, nestled precariously on the edge of what was left of Graustark"; "Cobbled together from
@@ -11,12 +11,15 @@ stubbornly latched back door"; "walked back down the steps, across the gravel dr
 through the screen door making a soft grid on the worn pine floor"; "the small table by the door - the table where they kept the keys and the
 unopened mail and the bowl of pinecones"; "the gaping void down the road"; "the cedar one he had hung in 2018"; "Philip's shed".
 
-The kitchen, the living room and the dining room stand where Andy's ten paintings of 2027-01-01 put them (they were painted on the box-built set):
-the ten were measured against each other, one room was solved from all of them, and walls, beams, cupboards and furniture were built to that.
-Blender metres, y north, z 0 the floor; the ground is at -.46. x -5.4..5.4, y .1..7.1, ceiling 2.72; sink at (-2, 6.7), the long island on the
-middle line, the front hall between two partitions, living room west, dining room east. What no painting shows is new: the front hall, a back
-hall with its stair and the latched back door (ch 21 has a bedroom upstairs), the porch, the garden, and a street of Graustark round it all,
-down to the barricade where the road stops at the sinkhole. The book says a worn pine floor; the paintings have clay tiles, so clay tiles it is.
+The third layout (2027-01-01, afternoon). The second stood where ten paintings of the box-built set had put things, and Andy saw it: "so much about its
+layout looks wrong. Lots of illogical placements of furniture, and strange furniture at that. A fence in the house?" So this one is drawn from how two
+people live in it. You come in at the front door: keys and mail on your left, a bench and the coats on your right, and straight on is the kitchen, its
+island lying along the sink wall with two stools to you. Left of the hall the living room: the sofa under the street window looks at the television, the
+armchair has the lamps. Behind the television wall is the spare room, its door on the kitchen: her loom in the light of the west window, her yarn. Right
+of the hall the dining room, then her jars, then the way to the back hall: bathroom, stair, a low door to the basement, the latched back door. One girder
+on two posts carries the house across. Radio and driftwood are on the windowsill over the sink. What Andy's paintings gave it stays: ochre-cream plaster,
+chipped cream cupboards, clay tiles, dark old timber. (The book says a worn pine floor; the paintings have clay, so only the spare room and back hall are pine.)
+Blender metres, y north, z 0 the floor; the ground is at -.46. x -5.4..5.4, y .1..7.1, ceiling 2.72.
 Parts tagged __roberts_kitchen / __roberts_kitchen_ch20 show in that preset only. The plan drops from the paint what people pick up or what drives
 away: the Polaroid, its envelope, the wrench, the toolbox, the Weaver mug, the casserole, the driftwood, the station wagon.
 No lettering but the mug's own words, which are the book's. Plan: v5_roberts_kitchen.
@@ -42,6 +45,9 @@ ENAMEL, RUST, BRONZE, IRON = (.86, .84, .77, 1), (.44, .24, .13, 1), (.30, .22, 
 CERAMIC, PAPER = R.CERAMIC, R.PAPER
 HALL = (3.50, 4.40, 0., 2.10)                              # the doorway to the back hall, in the north wall past the refrigerator
 SINKW, EASTW = (-2.65, -1.35, 1.64, 2.46), (2.90, 4.26, 1.00, 2.20)
+WWIN = (4.90, 6.10, 1.00, 2.20)                            # the spare room's window, in the west wall (y)
+LRS, LRE, LRD = (3.46, 3.58), (-3.11, -2.99), (3.86, 4.70, 0., 2.04)     # the spare room's south and east walls; its door (y)
+PWY, GY = 2.05, 3.52                                      # where the hall's partitions end; the girder that carries the house across
 LIVW, DINW, FRONT = (-5.03, -3.5, 1.20, 2.34), (2.70, 4.20, .86, 2.07), (-.49, .49, 0., 2.06)
 
 
@@ -55,27 +61,28 @@ def quad(h): a, b, c, d = h; c = c - .01 if c == 0 else c; return [(a, c), (b, c
 def shell():
     """old plaster over boards: the walls, the two partitions, the beams that hang in the openings, square clay tiles underfoot"""
     LIGHT = (-.49, .49, 2.16, 2.46)                       # the light over the front door
-    H = {'N': [SINKW, HALL], 'S': [neg(LIVW), neg(DINW), FRONT, LIGHT], 'W': [], 'E': [neg(EASTW)]}
+    H = {'N': [SINKW, HALL], 'S': [neg(LIVW), neg(DINW), FRONT, LIGHT], 'W': [WWIN], 'E': [neg(EASTW)]}
     for k, at, a, b in (('N', YN, XW, XE), ('S', YS, -XE, -XW), ('W', XW, YS, YN), ('E', XE, -YN, -YS)):
         s = Shape(f"Wall_{k}", 40)
         with W.on_wall(s, k, at): e = .2 if k in 'NS' else 0.; W.holed(s, a - e, b + e, -.35, CEIL + .1, .2, PLASTER, [quad(h) for h in H[k]])
         s.emit()
-    s = Shape("Partitions", 40)
-    for (a, b), y1 in ((PW, 3.58), (PE, 1.98)): s.box(((a + b) / 2, (YS + y1) / 2, CEIL / 2), (b - a, y1 - YS, CEIL + .1), PLASTER, ch=.004)
+    s = Shape("Partition_Walls", 40)
+    for a, b in (PW, PE): s.box(((a + b) / 2, (YS + PWY) / 2, CEIL / 2), (b - a, PWY - YS, CEIL + .1), PLASTER, ch=.004)
+    s.box(((XW - .1 + LRE[1]) / 2, (LRS[0] + LRS[1]) / 2, CEIL / 2), (LRE[1] - XW + .1, LRS[1] - LRS[0], CEIL + .1), PLASTER, ch=.004)
+    with W.on_wall(s, 'W', LRE[1]): W.holed(s, LRS[1] - .02, YN + .05, -.05, CEIL + .05, LRE[1] - LRE[0], PLASTER, [quad(LRD)])
     s.emit()
-    # rough posts at the ends of the partitions; the two boxed beams that hang from the ceiling in front of them
-    s = Shape("Partition_Posts", 40)
-    for k, x in ((-1, PW[0]), (1, PW[1])): s.box((x + k * .013, 3.445, CEIL / 2), (.027, .270, CEIL), WOOD, ch=.005)
-    s.box(((PE[0] + PE[1]) / 2, 1.92, 1.08), (.29, .17, 2.16), WOOD, ch=.008); s.emit()
-    s = Shape("Foyer_Header", 40); s.box((.04, 2.50, (2.30 + CEIL) / 2), (2.52, .15, CEIL - 2.30), CREAM, ch=.006); s.box((.05, 2.50, 2.235), (2.54, .18, .15), WOOD, ch=.010)
-    s.emit(); s = Shape("Living_Header", 40); x1 = -3.05; R.beam(s, (XW, 3.40, (2.12 + CEIL) / 2), (x1, 3.40, (2.12 + CEIL) / 2), .15, CEIL - 2.12, WOOD, seed=9, knots=0)
-    [s.box((x, 3.40, 2.42), (.05, .162, .61), IRON, ch=.003) for x in (x1 - .30, XW + .5)]; s.emit()
-    b = Shape("Batten_Lamp", 40); EN = (.80, .79, .73, 1)   # a shop light on two chains under the beam
-    b.prism([(-.055, 0), (.055, 0), (.045, .06), (-.045, .06)], 2.26, EN, 'x', (.05, 2.555, 2.03)); b.rod((-1.04, 2.555, 2.018), (1.14, 2.555, 2.018), .018, (.93, .92, .84, 1), 12); [b.box((.05 + k * 1.115, 2.555, 2.022), (.04, .07, .05), EN, ch=.004) for k in (-1, 1)]; [b.rod((.05 + k * .8, 2.555, 2.08), (.05 + k * .8, 2.555, 2.17), .005, IRON, 5) for k in (-1, 1)]; b.emit()
-    f = Shape("Floor", 40); g = random.Random(3); x = XW - .1
+    # old timber: the ends of the partitions are cased in posts; two more stand under the girder; the girder runs from the spare room's corner to the east wall
+    s = Shape("Beam_Uprights", 40)
+    for x in (-1.30, 1.30): s.box((x, PWY + .035, CEIL / 2), (.165, .09, CEIL), WOOD, ch=.008); R.beam(s, (x, GY, 0), (x, GY, 2.46), .155, .155, WOOD, seed=31 if x < 0 else 35, knots=3)
+    s.emit(); s = Shape("Main_Beam", 40); R.beam(s, (LRE[1] - .02, GY, 2.585), (XE + .05, GY, 2.585), .18, .27, WOOD, seed=9, knots=6)
+    for x in (-1.30, 1.30): R.beam(s, (x, PWY + .06, 2.61), (x, GY - .05, 2.61), .14, .22, shade(WOOD, .94), seed=14, knots=2)
+    for x in (-1.30, 1.30): [s.bar((x + k * .07, GY, 2.10), (x + k * .42, GY, 2.46), .075, .085, shade(WOOD, 1.05), up=(0, 1, 0)) for k in (-1, 1)]
+    s.emit()
+    f = Shape("Clay_Slab", 40); g = random.Random(3); x = XW - .1
     for i in range(-11, 11):
         for j in range(-1, 15):
             x0, x1, y0, y1 = max(XW - .05, i * .5), min(XE + .05, i * .5 + .5), max(YS - .05, j * .5), min(YN + .05, j * .5 + .5)
+            if x1 < LRE[0] + .02 and y0 > LRS[1] - .02: continue      # the spare room has boards
             if x1 - x0 > .03 and y1 - y0 > .03: f.box(((x0 + x1) / 2, (y0 + y1) / 2, -.018 + g.uniform(-.0012, .0008)), (x1 - x0 - .012, y1 - y0 - .012, .036), shade(TERRA, g.uniform(.86, 1.14)), ch=.0035)
     f.box((0, (YS + YN) / 2, -.014), (10.9, 7.1, .02), (.62, .54, .42, 1), ch=0); f.box((0, (YS + YN) / 2, -.13), (11.2, 7.4, .18), WOODD, ch=0); f.emit()
     c = Shape("Ceiling", 40); c.box((0, (YS + YN) / 2, CEIL + .08), (11.2, 7.4, .16), (.74, .67, .53, 1), ch=0); c.emit()
@@ -85,21 +92,18 @@ def shell():
         with W.on_wall(s, k, at):
             if crown: s.prism([(0, CEIL), (-.085, CEIL), (-.085, CEIL - .018), (-.030, CEIL - .075), (0, CEIL - .085)], b - a, WH, 'x', ((a + b) / 2, 0, 0)); s.box(((a + b) / 2, -.016, CEIL - .128), (b - a, .032, .052), BR, ch=.006)
             for p, q in R.free(a, b, sk): s.box(((p + q) / 2, -.011, .078), (q - p, .022, .156), WH if cream else BR, ch=.004); s.box(((p + q) / 2, -.014, .162), (q - p, .028, .016), shade(WH if cream else BR, 1.06), ch=.004)
-    run_('N', YN, XW, XE, [(-2.90, 1.62), (HALL[0] - .1, HALL[1] + .1)]); run_('W', XW, YS, YN); run_('E', XE, -YN, -4.60); run_('E', XE, -4.60, -YS, cream=True)
+    run_('N', YN, LRE[1], XE, [(-2.98, 1.62), (HALL[0] - .1, HALL[1] + .1)]); run_('N', YN, XW, LRE[0]); run_('N', LRS[0], XW, LRE[1]); run_('S', LRS[1], -LRE[0], -XW); run_('E', LRE[0], -YN, -LRS[1], [(-LRD[1] - .1, -LRD[0] + .1)]); run_('W', LRE[1], LRS[1], CY, [(LRD[0] - .1, LRD[1] + .1)]); run_('W', XW, YS, LRS[0]); run_('W', XW, LRS[1], YN); run_('E', XE, -YN, -4.60); run_('E', XE, -4.60, -YS, cream=True)
     run_('S', YS, -PE[0], -PW[1], [(-.6, .6)], True); run_('S', YS, -PW[0], -XW); run_('S', YS, -XE, -PE[1], cream=True)
-    run_('W', PW[1], YS, 3.30); run_('E', PW[0], -3.30, -YS); run_('E', PE[0], -1.82, -YS, cream=True); run_('W', PE[1], YS, 1.82, cream=True); s.emit()
-    s = Shape("Dining_Boards", 40)
+    run_('W', PW[1], YS, PWY - .01); run_('E', PW[0], -PWY + .01, -YS); run_('E', PE[0], -PWY + .01, -YS, cream=True); run_('W', PE[1], YS, PWY - .01, cream=True); s.emit()
+    s = Shape("Dining_Dado", 40)
     with W.on_wall(s, 'E', XE):
         R.boards(s, -4.60, -YS, .17, .95, [(-EASTW[1] - .1, -EASTW[0] + .1, .93, 2.)], WH, h=.105, seed=7, upright=True, odd=.02, chips=0, t=.008, gap=.003, butt=99., vary=.02)
         for a, b in R.free(-4.60, -YS, [(-EASTW[1] - .11, -EASTW[0] + .11)]): s.box(((a + b) / 2, -.017, .965), (b - a, .034, .040), WH, ch=.008)
     with W.on_wall(s, 'S', YS):
         R.boards(s, -XE, -PE[1], .17, .95, [(-DINW[1] - .1, -DINW[0] + .1, .74, 2.)], WH, h=.105, seed=9, upright=True, odd=.02, chips=0, t=.008, gap=.003, butt=99., vary=.02)
         for a, b in R.free(-XE, -PE[1], [(-DINW[1] - .11, -DINW[0] + .11)]): s.box(((a + b) / 2, -.017, .965), (b - a, .034, .040), WH, ch=.008)
-    with W.on_wall(s, 'W', PE[1]): R.boards(s, YS, 1.82, .17, .95, [], WH, h=.105, seed=11, upright=True, odd=.02, chips=0, t=.008, gap=.003, butt=99., vary=.02); s.box((.96, -.017, .965), (1.72, .034, .040), WH, ch=.008)
+    with W.on_wall(s, 'W', PE[1]): R.boards(s, YS, PWY - .01, .17, .95, [], WH, h=.105, seed=11, upright=True, odd=.02, chips=0, t=.008, gap=.003, butt=99., vary=.02); s.box(((YS + PWY) / 2, -.017, .965), (PWY - YS, .034, .040), WH, ch=.008)
     s.emit()
-    l = Shape("Ceiling_Dome", 40)                          # an enamelled drum close under the ceiling
-    for x, y in ((-.24, 4.14),): l.lathe([(0, -.195), (.03, -.19), (.03, -.175), (.155, -.165), (.165, -.155), (.165, -.045), (.150, -.035), (.150, 0), (0, 0)], [IRON, IRON, EN, EN, EN, EN, IRON, IRON, IRON], 28, 'z', (x, y, CEIL))
-    l.lathe([(0, -.045), (.05, -.043), (.065, -.030), (.07, 0), (0, 0)], EN, 18, 'z', (.95, 2.70, CEIL)); l.emit()
 
 
 def windows():
@@ -107,6 +111,7 @@ def windows():
     for k, at, h, sill in (('N', YN, SINKW, None), ('S', YS, neg(LIVW), .10), ('S', YS, neg(DINW), .10)):
         with W.on_wall(w, k, at), W.on_wall(g, k, at): R.sash(w, g, *h, 0., .20, c, (3, 1), (3, 1)); R.casing(w, *h, c, y=0., sill=sill, seed=int(at * 7 + h[0]), w=.15, head=.16)
     with W.on_wall(w, 'N', YN): w.box((-2.0, -.05, 1.615), (1.66, .17, .05), c, ch=.008); w.box((-2.0, -.012, 1.57), (1.60, .022, .07), c, ch=.004)
+    with W.on_wall(w, 'W', XW), W.on_wall(g, 'W', XW): R.sash(w, g, *WWIN, 0., .20, c, (2, 2), (2, 2)); R.casing(w, *WWIN, c, y=0., sill=.10, seed=9, w=.13, head=.14)
     with W.on_wall(w, 'E', XE), W.on_wall(g, 'E', XE):      # one wide pane looking at the field
         h = neg(EASTW); R.frame(w, *h, .03, .20, .045, c); R.casing(w, *h, c, y=0., w=.15, head=.16, seed=3); g.box(((h[0] + h[1]) / 2, .12, (h[2] + h[3]) / 2), (h[1] - h[0] - .07, .005, h[3] - h[2] - .07), R.GLASS, ch=0)
     with W.on_wall(w, 'S', YS), W.on_wall(g, 'S', YS): R.frame(w, -.49, .49, 2.16, 2.46, .0, .20, .03, c); R.casing(w, -.49, .49, 2.16, 2.46, c, w=.09, y=0., head=.09, seed=8); g.box((0, .10, 2.31), (.93, .005, .25), R.GLASS, ch=0); [w.box((u, .10, 2.31), (.02, .03, .25), c, ch=.003) for u in (-.155, .155)]
@@ -118,10 +123,14 @@ def doors():
     c = (.80, .77, .67, 1); s, g = Shape("Door_Casings", 40), Shape("Door_Glass", 40)
     with W.on_wall(s, 'S', YS): R.frame(s, *FRONT, -.0, .20, .03, c, foot=False); R.casing(s, *FRONT, c, y=0., head=.06, seed=4); s.box((0, .10, .008), (.96, .24, .028), shade(WOOD, 1.1), ch=.006)
     with W.on_wall(s, 'N', YN): R.frame(s, *HALL, 0., .20, .03, c, foot=False); R.casing(s, *HALL, c, y=0., seed=6)
+    with W.on_wall(s, 'W', LRE[1]): R.frame(s, *LRD, 0., LRE[1] - LRE[0], .025, c, foot=False); R.casing(s, *LRD, c, y=0., seed=14, w=.085)
+    with W.on_wall(s, 'E', LRE[0]): R.casing(s, -LRD[1], -LRD[0], LRD[2], LRD[3], c, y=0., seed=15, w=.085)
     s.emit()
-    d = Shape("Front_Door", 40)                            # open wide, resting against the bench
-    with d.at((.455, .10, .012), 62), g.at((.455, .10, .012), 62): R.panel_door(d, .915, 2.02, (.36, .44, .42, 1), g=g, glazed=(.60, .92), rows=((.10, .28), (.35, .55)), seed=3, chips=16)
-    d.emit(); g.emit()
+    d = Shape("Front_Door", 40)                            # open right back, its edge near the corner
+    with d.at((.455, .115, .012), 38), g.at((.455, .115, .012), 38): R.panel_door(d, .915, 2.02, (.36, .44, .42, 1), g=g, glazed=(.60, .92), rows=((.10, .28), (.35, .55)), seed=3, chips=16)
+    d.emit(); g.emit(); d = Shape("Spare_Door", 40)
+    with d.at((LRE[0] + .01, LRD[0] + .035, .012), 184): R.panel_door(d, .785, 2.0, (.78, .74, .62, 1), t=.038, seed=17)
+    d.emit()
     # the screen door, hung outside on its own frame; the mesh is drawn open enough to throw a grid
     s, m = Shape("ScreenDoor", 40), Shape("ScreenDoor_Mesh", 40); y = -.115; c = (.62, .55, .42, 1)
     for x in (-.50, .50): s.box((x, y + .01, 1.03), (.07, .055, 2.10), c, ch=.005)
@@ -153,18 +162,17 @@ def run():
         for x in (x0 + .012, x1 - .012): b.box((x, yc, .46), (.024, dp, .90), c, ch=.004)
         b.box(((x0 + x1) / 2, YN - .01, .50), (x1 - x0, .02, .80), d, ch=0)
     b.box((-2.655, yc, .50), (.47, dp - .004, .79), d, ch=0); b.box((-1.33, yc, .50), (.53, dp - .004, .79), d, ch=0); b.box((-.735, yc, .50), (.64, dp - .004, .79), d, ch=0); b.box((1.04, yc, .50), (1.16, dp - .004, .79), d, ch=0)
-    R.drawers(b, -2.88, -2.43, .74, .90, CY, c); R.cupboard_door(b, -2.88, -2.27, .13, .72, c, CY, 1, seed=1, chips=0); R.cupboard_door(b, -2.25, -1.74, .13, .72, c, CY, -1, seed=5, chips=0)
+    R.drawers(b, -2.88, -2.43, .74, .90, CY, c); R.cupboard_door(b, -2.88, -2.44, .13, .72, c, CY, 1, seed=1, chips=0); R.cupboard_door(b, -2.42, -2.005, .13, .72, c, CY, 1, seed=5, chips=0); R.cupboard_door(b, -1.995, -1.59, .13, .72, c, CY, -1, seed=6, chips=0)
     b.box((-2.0, CY + .012, .735), (.90, .024, .03), c, ch=.003)
-    with b.at((-1.700, CY - .004, 0), -93): R.cupboard_door(b, 0., .44, .09, .86, c, 0., 1, seed=6, chips=0)
-    b.box((-1.335, CY - .009, .82), (.50, .020, .16), c, ch=.005); R.cupboard_door(b, -1.59, -1.08, .13, .72, c, CY, 1, seed=2, chips=0)
+    R.cupboard_door(b, -1.73, -1.60, .13, .72, c, CY, -1, seed=6, chips=0) if False else None; R.drawers(b, -1.57, -1.08, .74, .90, CY, c); R.cupboard_door(b, -1.57, -1.08, .13, .72, c, CY, 1, seed=2, chips=0)
     R.drawers(b, -1.05, -.42, .74, .90, CY, c); R.cupboard_door(b, -1.05, -.42, .13, .72, c, CY, -1, seed=3, chips=0)
     R.drawers(b, .46, 1.04, .74, .90, CY, c); R.drawers(b, 1.04, 1.62, .74, .90, CY, c); R.cupboard_door(b, .46, 1.04, .13, .72, c, CY, 1, seed=3, chips=0); R.cupboard_door(b, 1.04, 1.62, .13, .72, c, CY, -1, seed=4, chips=0); b.emit()
-    u = Shape("Wall_Cabinets", 40); yf = 6.68; yc = (yf + YN) / 2
+    u = Shape("Upper_Cupboards", 40); yf = 6.68; yc = (yf + YN) / 2
     for x0, x1 in ((-1.22, -.38), (.42, 1.60)):
         u.box(((x0 + x1) / 2, yc, 1.955), (x1 - x0, YN - yf - .004, .75), c, ch=.005); u.box(((x0 + x1) / 2, yc - .012, 2.345), (x1 - x0 + .05, YN - yf + .02, .03), c, ch=.006); m = (x0 + x1) / 2
         R.cupboard_door(u, x0 + .01, m, 1.60, 2.31, c, yf, 1, seed=7, chips=0); R.cupboard_door(u, m, x1 - .01, 1.60, 2.31, c, yf, -1, seed=8, chips=0)
     u.emit()
-    t = Shape("Backsplash", 40); TW = (.85, .83, .75, 1); x = -2.90
+    t = Shape("Sink_Squares", 40); TW = (.85, .83, .75, 1); x = -2.90
     while x < 1.66:
         for i in range(5): t.box((x + .0595, YN - .008, CT + .0605 + .1195 * i), (.1165, .016, .1165), TW, ch=.003)
         x += .1195
@@ -257,16 +265,14 @@ def counter_things():
     s.lathe([(0, 0), (.055, 0), (.058, .01), (.050, .20), (.054, .21), (.050, .225), (.012, .25), (.014, .27), (0, .275)], (.62, .62, .60, 1), 22, 'z', (.62, 6.82, z)); s.tube([(.668, 6.82, z + .19), (.72, 6.82, z + .18), (.72, 6.82, z + .07), (.672, 6.82, z + .05)], .007, WOODD, 7); s.tube([(.57, 6.82, z + .15), (.53, 6.82, z + .20), (.52, 6.82, z + .215)], [.012, .009, .007], (.62, .62, .60, 1), 7)
     s.lathe([(0, 0), (.022, 0), (.026, .01), (.016, .04), (.020, .09), (.014, .12), (.018, .15), (.008, .17), (.012, .185), (0, .195)], WOODD, 14, 'z', (.80, 6.80, z))
     R.crock(s, .30, 6.86, z + .045, r=.085, h=.12, col=(.60, .60, .58, 1), lid=True)          # a pot at the back of the range
-    s.box((.90, 6.985, 1.375), (.62, .13, .022), WOOD, ch=.004); [R.jar(s, .655 + .098 * i, 6.99, 1.386, r=.030, h=.10, fill=((.62, .34, .18, 1), (.70, .54, .24, 1), (.40, .38, .22, 1))[i % 3], lid=(.20, .17, .14, 1)) for i in range(6)]
+    s.box((.90, 7.001, 1.375), (.62, .162, .022), WOOD, ch=.004); [R.jar(s, .655 + .098 * i, 6.99, 1.386, r=.030, h=.10, fill=((.62, .34, .18, 1), (.70, .54, .24, 1), (.40, .38, .22, 1))[i % 3], lid=(.20, .17, .14, 1)) for i in range(6)]
+    R.jar(s, 1.14, 6.70, z, r=.058, h=.17, fill=(.90, .84, .68, 1), lid=(.86, .82, .72, 1)); s.tube([(1.14 + .050 * math.cos(a * math.pi / 8), 6.70 + .050 * math.sin(a * math.pi / 8), z + .150) for a in range(16)], .004, (.60, .30, .22, 1), 5, loop=True)   # the sourdough starter, a cloth tied over it
     D.bottle(s, -1.52 - .03, 6.98, z, h=.20, r=.033, col=(.30, .42, .32, 1)); s.emit()
-    m = Shape("Mug_Weaver", 40); x, y = -1.30, 6.46; c = (.80, .74, .62, 1); R.mug(m, x, y, z, c, r=.047, h=.105, yaw=180, chip=True)
+    m = Shape("Mug_Weaver", 40); x, y = .84, 6.50; c = (.80, .74, .62, 1); R.mug(m, x, y, z, c, r=.047, h=.105, yaw=180, chip=True)
     F = lambda u, v: (x + .0472 * math.sin(u / .0472), y - .0472 * math.cos(u / .0472), z + v)
     for t, v in (("WORLD'S", .071), ("OKAYEST", .050), ("WEAVER", .029)): R.words(m, t, F, 0., v, .0125, (.16, .13, .15, 1), out=(0, -1, 0))
     m.emit()
     v = Shape("Counter_Plants", 60); a = P.pot(v, 1.36, 6.76, z, r=.075, h=.13); P.bushy(v, 1.36, 6.76, a, h=.22, r=.15, n=60, seed=4, size=.06); v.emit()
-    v = Shape("Sink_Window_Plants", 60)                      # five pots along the sill and one that trails down to the counter
-    a = P.pot(v, -2.44, 7.02, 1.64, r=.058, h=.10); P.pothos(v, -2.44, 7.00, a, r=.06, seed=3, vines=5, fall=.62, toward=-1.5708, wide=1.2, size=.075, lean=.05); a = P.pot(v, -2.07, 7.02, 1.64, r=.066, h=.11); P.bushy(v, -2.07, 7.02, a, h=.20, r=.12, n=46, seed=5, size=.06)
-    v.lathe([(0, 0), (.05, 0), (.095, .045), (.098, .05), (.088, .05), (.045, .010), (0, .008)], CERAMIC, 22, 'z', (-1.77, 7.01, 1.64)); a = P.pot(v, -1.52, 7.02, 1.64, r=.058, h=.10); P.bushy(v, -1.52, 7.02, a, h=.18, r=.10, n=40, seed=7, size=.045, col=(.34, .46, .28, 1)); R.crock(v, -1.37, 7.02, 1.64, r=.034, h=.11, col=(.30, .31, .32, 1)); v.emit()
     t = Shape("Cabinet_Top_Things", 50); z = 2.361; CO = (.66, .40, .26, 1)
     a = P.pot(t, -1.04, 6.86, z, r=.075, h=.12, col=(.66, .58, .44, 1)); P.bushy(t, -1.04, 6.86, a, h=.15, r=.11, n=34, seed=8, size=.06); t.lathe([(0, 0), (.085, 0), (.09, .01), (.09, .15), (.095, .155), (.085, .155), (.08, .02), (0, .015)], CO, 24, 'z', (-.80, 6.86, z)); a = P.pot(t, -.52, 6.84, z, r=.07, h=.11, col=(.60, .48, .36, 1)); P.pothos(t, -.52, 6.80, a, r=.07, seed=12, vines=6, fall=.80, toward=-1.3, wide=1.3, size=.085)
     a = P.pot(t, .56, 6.84, z, r=.06, h=.09, col=(.56, .44, .32, 1)); P.bushy(t, .56, 6.84, a, h=.14, r=.10, n=30, seed=9, size=.055)
@@ -282,117 +288,6 @@ def fridge():
     s.box(((x0 + x1) / 2, yf - .03, .10), (.70, .03, .07), IRON, ch=0)
     for za, zb in ((.78, 1.06), (1.14, 1.40)): s.tube([(x0 + .075, yf - .071, za), (x0 + .075, yf - .112, za + .025), (x0 + .075, yf - .112, zb - .025), (x0 + .075, yf - .071, zb)], .013, R.STEEL, 9); [s.box((x0 + .075, yf - .074, z), (.035, .012, .05), R.STEEL, ch=.003) for z in (za, zb)]
     s.emit(); t = Shape("Fridge_Top", 40); z = zt + .002; t.lathe([(0, 0), (.095, 0), (.10, .01), (.155, .17), (.165, .18), (.15, .18), (.095, .03), (0, .02)], CERAMIC, 26, 'z', (2.00, 6.62, z)); t.lathe([(0, 0), (.07, 0), (.085, .05), (.075, .11), (.08, .12), (.068, .12), (.06, .02), (0, .015)], (.62, .38, .24, 1), 22, 'z', (2.27, 6.50, z)); t.emit(); v = Shape("Fridge_Plant", 60); P.pothos(v, 2.00, 6.60, z + .17, r=.11, seed=9, vines=7, fall=.75, toward=-.5, wide=2.2, size=.095); v.emit()
-
-
-def sack(s, x, y, z, w, d, h, c, seed=0):
-    """a cloth sack of flour standing on z: a slumped square body, its neck rolled down"""
-    L = []
-    for t, f in ((0, .90), (.04, 1.), (.30, 1.06), (.62, 1.0), (.82, .86), (.90, .80), (.94, .88), (1.0, .88), (1.0, .76), (.93, .70)):
-        L.append([(x + f * (w / 2) * max(-1, min(1, 1.3 * math.cos(a))) * (1 + .05 * math.sin(3 * a + seed + 4 * t)), y + f * (d / 2) * max(-1, min(1, 1.3 * math.sin(a))) * (1 + .06 * math.sin(2 * a + seed * 2 + 5 * t)), z + h * t + (.012 * math.sin(2 * a + seed) if t > .6 else 0)) for a in [6.2832 * i / 24 for i in range(24)]])
-    s.loft(L, c)
-
-
-def island():
-    """a long box of upright boards under a top of thick planks"""
-    s = Shape("Island", 40); x0, x1, y0, y1, h = -.68, .52, 2.17, 4.96, 1.01; g = random.Random(4); c = CREAM; bx0, bx1, by0, by1 = x0 + .05, x1 - .05, y0 + .05, y1 - .05
-    n = 8
-    for i in range(n): s.box((lerp(x0, x1, (i + .5) / n), (y0 + y1) / 2, h - .045), ((x1 - x0) / n - .002, y1 - y0, .09), shade(BUTCHER, g.uniform(.84, 1.12)), ch=.006)
-    s.box(((bx0 + bx1) / 2, (by0 + by1) / 2, .46), (bx1 - bx0 - .03, by1 - by0 - .03, .92), shade(c, .85), ch=0)
-    def face(a, b, fx):
-        L = abs(b - a); k = round(L / .19)
-        for i in range(k): t = lerp(a, b, (i + .5) / k); fx(t, L / k - .004, .46, .92, .015, .004)
-        fx((a + b) / 2, L + .03, .08, .16, .030, .006)
-    for sg, xx in ((-1, bx0), (1, bx1)): face(by0, by1, lambda t, w, z, hh, d, ch, sg=sg, xx=xx: s.box((xx + sg * (d / 2 - .015), t, z), (d, w, hh), c, ch=ch))
-    for sg, yy in ((-1, by0), (1, by1)): face(bx0, bx1, lambda t, w, z, hh, d, ch, sg=sg, yy=yy: s.box((t, yy + sg * (d / 2 - .015), z), (w, d, hh), c, ch=ch))
-    s.emit()
-    # the small painted rack that stands on it, jars and mugs under it, herbs on top
-    k = Shape("Island_Rack", 40); xa, xb, ya, yb = .13, .43, 2.74, 3.76
-    k.box(((xa + xb) / 2, (ya + yb) / 2, h + .385), (xb - xa, yb - ya, .11), c, ch=.006); [k.box((x, y, h + .165), (.075, .075, .33), c, ch=.006) for x in (xa + .045, xb - .045) for y in (ya + .06, yb - .06)]; k.emit()
-    k = Shape("Island_Rack_Things", 50); k.box((.27, 3.24, h + .045), (.20, .50, .08), (.46, .46, .44, 1), ch=.006); [R.jar(k, .23 + .075 * (i % 2), 3.06 + .092 * (i // 2), h + .088, r=.036, h=.13, fill=((.46, .30, .18, 1), (.62, .50, .30, 1), (.34, .24, .18, 1))[i % 3], lid=(.24, .20, .16, 1)) for i in range(10)]
-    for y in (2.94, 3.58):
-        R.crock(k, .36, y, h, r=.055, h=.16, col=CERAMIC)
-        if y < 3: [k.tube([(.36, y, h + .05), (.36 + .05 * math.cos(i * 1.6), y + .05 * math.sin(i * 1.6), h + .25)], .006, WOOD, 6) for i in range(5)]
-    for i, (y, r) in enumerate(((3.02, .075), (3.28, .09), (3.52, .075))): k.lathe([(0, 0), (r, 0), (r + .006, .05), (r - .004, .05), (r - .01, .012), (0, .01)], (.52, .44, .32, 1), 18, 'z', (.28, y, h + .441)); P.bushy(k, .28, y, h + .47, h=.16, r=.13, n=54, seed=30 + i, size=.045, flowers=6 if i != 1 else 0, bloom=(.86, .84, .76, 1))
-    k.emit()
-    t = Shape("Island_Things", 40)                         # a tray with the wooden spoons, a mill, oil, a sprig; a book with the egg bowl; fruit on a cloth
-    with t.at((-.42, 3.66, h), 0):
-        t.box((0, 0, .012), (.36, .50, .022), WOOD, ch=.006); [t.box((k_ * .172, 0, .03), (.016, .50, .04), WOOD, ch=.004) for k_ in (-1, 1)]; [t.box((0, k_ * .242, .03), (.34, .016, .04), WOOD, ch=.004) for k_ in (-1, 1)]
-        R.crock(t, -.02, .14, .023, r=.075, h=.17, col=CERAMIC); [t.tube([(-.02, .14, .06), (-.02 + .075 * math.cos(i * 1.1), .14 + .06 * math.sin(i * 1.1), .27 + .015 * (i % 3))], .006, WOOD, 6) for i in range(7)]; [t.lump((-.02 + .08 * math.cos(i * 1.1), .14 + .065 * math.sin(i * 1.1), .295 + .015 * (i % 3)), .027, WOOD, k=1.4, noise=0, n=8, m=5) for i in range(7)]
-        t.lathe([(0, 0), (.028, 0), (.032, .01), (.020, .05), (.026, .11), (.017, .15), (.022, .18), (0, .20)], WOODD, 14, 'z', (-.07, -.06, .023)); [D.bottle(t, .02 + .06 * i, -.10 - .03 * i, .023, h=.21, r=.028, col=(.24, .28, .14, 1)) for i in range(2)]; R.mug(t, -.10, .03, .023, CERAMIC, yaw=200)
-        a = P.pot(t, .08, .05, .023, r=.05, h=.09, col=(.5, .5, .48, 1)); P.bushy(t, .08, .05, a, h=.17, r=.10, n=40, seed=3, size=.045)
-    t.box((.02, 4.34, h + .018), (.24, .31, .034), (.52, .48, .40, 1), yaw=4, ch=.004); t.box((.02, 4.34, h + .046), (.22, .28, .022), (.66, .58, .44, 1), yaw=7, ch=.003); t.lathe([(0, 0), (.05, 0), (.105, .045), (.108, .05), (.098, .05), (.045, .010), (0, .008)], CERAMIC, 24, 'z', (.02, 4.33, h + .058)); [t.lump((.02 + .045 * math.cos(2.1 * i), 4.33 + .045 * math.sin(2.1 * i), h + .102), .030, (.78, .56, .38, 1), k=.85, noise=0, seed=i, n=10, m=7) for i in range(3)]
-    t.box((-.28, 2.50, h + .004), (.34, .34, .006), (.78, .70, .58, 1), yaw=12, ch=0); t.lathe([(0, 0), (.07, 0), (.14, .035), (.143, .04), (.132, .04), (.065, .010), (0, .008)], CERAMIC, 26, 'z', (-.28, 2.50, h + .007)); [t.lump((-.28 + .055 * math.cos(2.1 * i), 2.50 + .055 * math.sin(2.1 * i), h + .060), .040, (.80, .46, .16, 1), noise=.02, seed=i, n=10, m=7) for i in range(3)]; t.emit()
-    c = Shape("Casserole_Dish", 40); x, y, z = .27, 4.66, h; BL = (.44, .54, .62, 1)
-    E = lambda a, b, zz, r=.07: [(x + p, y + q, z + zz) for p, q in _rr(-a, a, -b, b, r)]
-    c.loft([E(.165, .115, 0), E(.175, .125, .01), E(.190, .140, .070), E(.196, .146, .074), E(.196, .146, .080), E(.182, .132, .080), E(.170, .120, .02), E(.10, .07, .016)], BL)
-    for k in (-1, 1): c.tube([(x + k * .188, y - .05, z + .062), (x + k * .225, y - .04, z + .066), (x + k * .225, y + .04, z + .066), (x + k * .188, y + .05, z + .062)], .010, BL, 8)
-    c.emit(); f = Shape("Casserole_Foil", 20)              # pressed back over it: the dents of fingers all along one edge
-    def foil(a, b):
-        u, v = (2 * a - 1) * .222, (2 * b - 1) * .172; e = max(abs(u) - .192, abs(v) - .142, 0.) / .03; d = .0035 * (noise(u * 60, v * 60, 2) - .5) + .006 * (noise(u * 22, v * 22, 4) - .5)
-        for k in range(5): d -= .012 * math.exp(-(((u + .10 - .052 * k) / .013) ** 2 + ((v + .118 - .008 * (k % 2)) / .016) ** 2))
-        return (x + u * (1 - .12 * e), y + v * (1 - .14 * e), z + .088 + d - .036 * e)
-    f.cloth(foil, 34, 26, .0016, (.74, .75, .75, 1), lambda a, b: shade((.74, .75, .75, 1), .80 + .4 * noise(a * 26, b * 20, 7))); f.emit()
-    for i, (a, b) in enumerate(((-1.06, 4.02), (-1.04, 3.46), (.86, 2.36))):   # stools, turned legs and a seat worn to a dish
-        s = Shape(f"Stool_{i}", 40); cc = shade(WOODD, (1.1, 1.0, 1.05)[i])
-        with s.at((a, b, 0), 20 * i):
-            s.lathe([(0, .670), (.16, .670), (.182, .680), (.186, .700), (.178, .718), (.10, .714), (0, .708)], cc, 26)
-            for k in range(4): q = math.pi / 4 + k * math.pi / 2; s.tube([(.115 * math.cos(q), .115 * math.sin(q), .675), (.16 * math.cos(q), .16 * math.sin(q), .36), (.205 * math.cos(q), .205 * math.sin(q), 0)], [.018, .024, .020], cc, 9)
-            for zz, f in ((.20, .182), (.38, .157)): [s.rod((f * math.cos(math.pi / 4 + k * 1.5708), f * math.sin(math.pi / 4 + k * 1.5708), zz + .05 * (k % 2)), (f * math.cos(math.pi / 4 + (k + 1) * 1.5708), f * math.sin(math.pi / 4 + (k + 1) * 1.5708), zz + .05 * (k % 2)), .012, cc, 7) for k in range(4)]
-        s.emit()
-
-
-def braided(name, x, y, w, d, col, yaw=0., band=None, r=.016):
-    """a braided rug: one rope laid round and round"""
-    s = Shape(name, 50); k = 0
-    with s.at((x, y, 0), yaw):
-        s.box((0, 0, .005), (w - .02, d - .02, .008), shade(col, .8), ch=0); o = r
-        while o < min(w, d) / 2: c = band if band and k in (3, 4, 9, 10) else shade(col, .92 + .12 * (k % 2)); s.tube([(a, b, .008) for a, b in _rr(-w / 2 + o, w / 2 - o, -d / 2 + o, d / 2 - o, min(.06, min(w, d) / 2 - o), 4)], [r * .9] * 16, c, 6, loop=True); o += r * 1.9; k += 1
-    s.emit()
-
-
-def kitchen_floor():
-    """rugs, the bins, and what is out because of the tap"""
-    JUTE = (.58, .48, .33, 1); braided("Sink_Rug", -2.28, 5.86, .98, .84, JUTE, -2.); braided("Range_Runner", .10, 5.66, 2.60, .80, JUTE)
-    r = Shape("Kitchen_Carpet", 50)
-    with r.at((-2.22, 4.82, 0)): D.carpet(r, 1.55, 1.10, ((.44, .17, .15, 1), (.20, .22, .30, 1), (.66, .52, .34, 1)), seed=21)
-    r.emit(); ZN = (.52, .53, .52, 1)
-    def bin_(s, x, y, r0, h):
-        s.lathe([(0, 0), (r0 * .90, 0), (r0 * .92, .01), (r0, h), (r0 + .012, h + .006), (r0 + .012, h + .022), (r0 - .005, h + .022), (r0 * .9, .02), (0, .015)], ZN, 28, 'z', (x, y, 0)); s.lathe([(0, h + .075), (.03, h + .072), (r0 * .6, h + .055), (r0 + .016, h + .026), (r0 + .018, h + .010), (0, h + .010)][::-1], shade(ZN, 1.08), 28, 'z', (x, y, 0)); s.tube([(x - .05, y, h + .068), (x - .045, y, h + .105), (x + .045, y, h + .105), (x + .05, y, h + .068)], .008, IRON, 7); [s.lathe([(r0 * f + .001, zz - .010), (r0 * f + .010, zz), (r0 * f + .001, zz + .010)], ZN, 28, 'z', (x, y, 0), loop=True) for f, zz in ((.935, h * .3), (.97, h * .7))]
-        [s.tube([(x + k * (r0 * .98), y - .05, h * .8), (x + k * (r0 + .035), y - .045, h * .76), (x + k * (r0 + .035), y + .045, h * .76), (x + k * (r0 * .98), y + .05, h * .8)], .007, IRON, 6) for k in (-1, 1)]
-    b = Shape("Kitchen_Bin", 40); bin_(b, -1.40, 5.94, .155, .40); b.emit(); b = Shape("Big_Bin", 40); bin_(b, 4.72, 6.05, .21, .78); b.emit()
-    t = Shape("Toolbox", 40); c = (.50, .16, .13, 1)
-    with t.at((-3.55, 5.72, 0), 24):
-        for k in (-1, 1): t.box((0, k * .10, .075), (.44, .008, .15), c, ch=.002); t.box((k * .218, 0, .085), (.008, .20, .17), c, ch=.002)
-        t.box((0, 0, .006), (.44, .20, .010), c, ch=0); t.box((0, .165, .165), (.44, .15, .010), c, roll=58, ch=.002); t.box((0, .02, .115), (.42, .13, .006), (.62, .60, .54, 1), ch=0); [t.box((0, .02 + k * .062, .128), (.42, .006, .03), (.62, .60, .54, 1), ch=0) for k in (-1, 1)]
-        for i in range(5): t.rod((-.17 + .03 * i, .0 + .014 * i, .124), (.02 + .03 * i, .012 * i - .02, .124), .0045, R.STEEL, 6); t.rod((.02 + .03 * i, .012 * i - .02, .125), (.11 + .03 * i, .012 * i - .025, .126), .011, ((.80, .60, .14, 1), (.16, .30, .48, 1), (.16, .16, .16, 1))[i % 3], 8)
-        t.lathe([(.020, 0), (.032, 0), (.032, .018), (.020, .018)], (.88, .87, .82, 1), 18, 'z', (-.15, .05, .12), loop=True)
-    with t.at((-3.20, 5.52, .004), -35): wrench(t, .8)
-    with t.at((-3.16, 5.86, .026), 70): t.box((0, 0, 0), (.14, .05, .05), (.22, .22, .22, 1), ch=.012); t.lathe([(0, .07), (.030, .07), (.033, .10), (.029, .10), (.026, .075), (0, .074)], (.86, .86, .82, 1), 18, 'x')
-    t.emit()
-    b = Shape("Corner_Pot", 40); b.lathe([(0, 0), (.14, 0), (.145, .01), (.185, .27), (.195, .28), (.195, .30), (.175, .30), (.13, .03), (0, .02)], (.74, .70, .60, 1), 28, 'z', (-5.04, 6.60, 0)); b.lathe([(0, .26), (.175, .26), (.175, .27), (0, .27)], (.26, .19, .13, 1), 24, 'z', (-5.04, 6.60, 0)); b.emit()
-    p = Shape("Corner_Plant", 60); P.pothos(p, -5.04, 6.60, .27, r=.14, seed=6, vines=9, fall=.24, toward=None, size=.12, crown=34); p.emit()
-    c = Shape("Calendar", 40)
-    with W.on_wall(c, 'W', XW):
-        u = 6.10; c.box((u, -.005, 1.72), (.40, .010, .62), (.84, .80, .70, 1), ch=.002); c.box((u, -.011, 1.87), (.38, .003, .30), (.52, .54, .46, 1), ch=0); c.cloth(lambda a, b: (u + (a - .5) * .385, -.011 - .014 * (1 - b) ** 2, 1.415 + .30 * b), 4, 6, .001, PAPER); c.lathe([(0, -.014), (.006, -.012), (.004, 0)], R.BRASS, 8, 'y', (u, -.01, 2.01))
-    c.emit(); c = Shape("Clock", 40)                         # an eight-sided wooden clock between the two rooms
-    with W.on_wall(c, 'W', XW), c.at((4.00, 0, 2.18)):
-        o = [(math.cos(math.pi / 8 + math.pi / 4 * i), math.sin(math.pi / 8 + math.pi / 4 * i)) for i in range(8)]; c.prism([(.225 * a, .225 * b) for a, b in o], .045, WOODD, 'y', (0, -.023, 0)); c.lathe([(0, -.050), (.172, -.050), (.176, -.046), (0, -.046)], (.84, .78, .62, 1), 32, 'y')
-        c.bar((0, -.053, 0), (-.085, -.053, -.035), .010, .003, IRON); c.bar((0, -.055, 0), (-.135, -.055, -.025), .007, .003, IRON); c.lathe([(0, -.060), (.010, -.058), (.010, -.050), (0, -.050)], IRON, 10, 'y')
-    c.emit(); m = B.Mass("Switches")
-    with m.at(PW[0], 0, 0, yaw=-math.pi / 2): B.screw_plate(m, -3.27, 1.56)
-    with m.at(PW[1], 0, 0, yaw=math.pi / 2): B.screw_plate(m, 2.46, 1.60)
-    m.done()
-
-
-
-def east_sill():
-    z = 1.009; r = Shape("Sill_Radio", 40); c = (.80, .76, .62, 1)
-    with r.at((5.305, 3.14, z), -90):                     # its face to the room
-        r.prism(_rr(-.155, .155, 0, .165, .035), .11, c, 'y'); r.prism(_rr(-.138, .03, .018, .147, .02), .006, (.66, .60, .46, 1), 'y', (0, -.057, 0)); [r.box((-.124 + .0185 * i, -.0625, .083), (.006, .006, .112), shade(c, .8), ch=0) for i in range(8)]
-        r.lathe([(0, -.008), (.038, -.007), (.041, 0), (0, 0)], (.88, .80, .58, 1), 24, 'y', (.088, -.055, .102)); [r.lathe([(0, -.020), (.011, -.018), (.013, 0), (0, 0)], (.20, .15, .11, 1), 14, 'y', (x, -.055, .036)) for x in (.062, .114)]; r.tube([(-.06, .0, .165), (-.055, .0, .19), (.055, .0, .19), (.06, .0, .165)], .008, shade(c, .8), 7)
-    r.emit(); from _props.deep_desert import root
-    d = Shape("Sill_Driftwood", 50); DR = (.62, .56, .48, 1); root(d, [(5.24, 3.64, z + .030), (5.27, 3.72, z + .045), (5.25, 3.80, z + .038), (5.28, 3.88, z + .048)], .028, .012, DR, 3, n=10, fine=5); d.emit()
-    v = Shape("Sill_Plants", 60); a = P.pot(v, 5.30, 4.13, z, r=.068, h=.12); P.pothos(v, 5.27, 4.13, a, r=.06, seed=14, vines=7, fall=.78, toward=3.1416, wide=1.5, size=.08, lean=.06); a = P.pot(v, 5.30, 3.50, z, r=.066, h=.12); P.bushy(v, 5.30, 3.50, a, h=.20, r=.14, n=50, seed=12, size=.055, col=(.34, .46, .24, 1)); v.lathe([(0, 0), (.06, 0), (.13, .030), (.133, .035), (.12, .035), (.055, .010), (0, .008)], CERAMIC, 24, 'z', (5.29, 3.96, z)); v.emit()
 
 
 # ── front hall ─────────────────────────────────────────────────────
@@ -431,7 +326,7 @@ def front_hall():
     for i in range(3): b.box((lerp(x0, x1, (i + .5) / 3), (y0 + y1) / 2, .435), (.110, y1 - y0, .028), shade(c, (1., .9, 1.1)[i]), ch=.005)
     for y in (y0 + .10, y1 - .10): b.prism([(-.15, 0), (-.07, 0), (-.03, .10), (.03, .10), (.07, 0), (.15, 0), (.13, .42), (-.13, .42)], .03, c, 'y', (1.03, y, 0))
     b.box((1.03, (y0 + y1) / 2, .22), (.03, y1 - y0 - .2, .09), c, ch=.004); b.emit()
-    I.make_coat_hooks("Foyer", (PE[0], 1.43, 1.78), '-X', w=.78, hooks=4, col=WOOD, hang=(('shirt', 0, 1), ('shirt', 2, 3)), seed=2)
+    I.make_coat_hooks("Foyer", (PE[0], 1.40, 1.78), '-X', w=1.04, hooks=4, col=WOOD, hang=(('shirt', 0, 1), ('shirt', 2, 3)), seed=2)
     g = Shape("Garden_Gloves", 40)                       # her gloves and trowel by the door
     for i, (x, y, a) in enumerate(((.95, 1.72, 30), (1.04, 1.77, 10))):
         with g.at((x, y, .45), a): g.lump((0, 0, .016), .040, (.62, .52, .34, 1), k=.45, noise=.08, seed=i, n=12, m=6, floor=.001); [g.tube([(.02, -.027 + .018 * j, .016), (.055, -.030 + .020 * j, .018), (.085 - .01 * abs(j - 1.5), -.034 + .022 * j, .012)], [.0105, .010, .008], (.62, .52, .34, 1), 7) for j in range(4)]; g.tube([(-.01, .03, .016), (.03, .055, .014)], [.011, .009], (.62, .52, .34, 1), 7); g.lathe([(.024, -.075), (.030, -.07), (.027, -.03)], (.44, .30, .22, 1), 12, 'x', (0, 0, .024))
@@ -442,7 +337,7 @@ def front_hall():
     S = Solid(); boot(S, -1.02, .36, 0., 1.35, (.40, .27, .17, 1), side=-1, slump=.05); boot(S, -.84, .34, 0., 1.75, (.40, .27, .17, 1), side=1, slump=.2); S.emit("Work_Boots")
     from _props.deep_textile import woven
     r = Shape("Foyer_Runner", 50)
-    with r.at((-.02, 2.02, 0), 90): D.carpet(r, 1.50, .74, ((.42, .17, .14, 1), (.20, .22, .30, 1), (.66, .50, .30, 1)), seed=4, medallion=True)
+    with r.at((-.10, 1.98, 0), 90): D.carpet(r, 1.90, .76, ((.42, .17, .14, 1), (.20, .22, .30, 1), (.66, .50, .30, 1)), seed=4, medallion=True)
     r.emit(); l = Shape("Foyer_Lamp", 40); l.lathe([(0, -.19), (.05, -.185), (.10, -.14), (.115, -.09), (.10, -.045), (.075, -.03), (.075, 0), (0, 0)], [(.92, .86, .70, 1)] * 5 + [R.BRASS] * 3, 22, 'z', (0, 1.0, CEIL)); l.emit()
     m = B.Mass("Foyer_Switch")
     with m.at(PE[0], 0, 0, yaw=-math.pi / 2): B.screw_plate(m, -.94, 1.20)
@@ -457,78 +352,9 @@ def front_hall():
 
 
 # ── living room ────────────────────────────────────────────────────
-def living_room():
-    LINEN = (.72, .65, .52, 1); PL = lambda p, q: D.plaid(p, q, (.72, .64, .50, 1), (.34, .26, .24, 1), (.52, .24, .20, 1))
-    s = Shape("Sofa", 50)
-    with s.at((-4.28, .62, 0), 180): D.sofa(s, w=2.02, d=.92, seats=3, h=.92, seat=.48, col=LINEN, seed=3, wood=LINEN)
-    with s.at((-4.28, .62, 0), 180): s.cloth(lambda a, b: (-1.005 + 2.01 * a, -.462 + .004 * math.sin(40 * a), .02 + .24 * b), 40, 3, .010, LINEN)       # its slipcover reaches the floor
-    s.emit(); q = Shape("Sofa_Quilt", 50)
-    with q.at((-3.36, .62, 0), 90): D.drape(q, -.36, .30, [(-.215, .10), (-.205, .50), (-.18, .68), (-.10, .735), (.0, .745), (.09, .72), (.15, .60), (.17, .50)], LINEN, seed=4, folds=2, paint=PL, fringe=.03)
-    for i, (x, y, yw, c, p) in enumerate(((-3.72, .46, 200, LINEN, PL), (-3.98, .42, 185, LINEN, None), (-4.86, .46, 165, (.66, .56, .42, 1), None))):
-        with q.at((x, y, .50), yw): D.cushion(q, (0, 0, .19), (.44, .15, .40), c, seed=5 + i, r=.07)
-    q.emit(); s = Shape("Floor_Lamp", 40); x, y = -3.08, .40; s.lathe([(0, 0), (.14, 0), (.145, .012), (.05, .03), (.016, .05), (.013, .06), (.020, .12), (.012, .18), (.012, .80), (.020, .84), (.012, .90), (.012, 1.60), (.02, 1.62), (0, 1.66)], (.24, .20, .16, 1), 20, 'z', (x, y, 0)); s.lathe([(.235, 1.64), (.240, 1.64), (.115, 1.95), (.110, 1.95)], (.84, .74, .52, 1), 36, 'z', (x, y, 0), loop=True); s.lathe([(0, 1.66), (.022, 1.68), (.030, 1.72), (.018, 1.78), (0, 1.79)], (.96, .90, .70, 1), 12, 'z', (x, y, 0)); [s.rod((x, y, 1.66), (x + .195 * math.cos(q), y + .195 * math.sin(q), 1.76), .005, IRON, 6) for q in (.3, 2.4, 4.5)]; s.emit()
-    s = Shape("Coffee_Table", 40); c = WOODD; x0, x1, y0, y1 = -4.56, -3.80, 1.08, 1.70
-    for i in range(4): s.box(((x0 + x1) / 2, lerp(y0, y1, (i + .5) / 4), .425), (x1 - x0, (y1 - y0) / 4 - .002, .036), shade(c, (1.05, 1.2, 1., 1.12)[i]), ch=.005)
-    leg = lambda s, x, y, h, c: (s.box((x, y, h - .07), (.075, .075, .14), c, ch=.005), s.lathe([(.022, 0), (.034, .02), (.026, .05), (.036, .09), (.042, (h - .14) * .6), (.030, h - .19), (.040, h - .165), (.030, h - .14)], c, 14, 'z', (x, y, 0)))
-    for x in (x0 + .06, x1 - .06): [leg(s, x, y, .407, c) for y in (y0 + .06, y1 - .06)]
-    [s.box(((x0 + x1) / 2, y, .36), (x1 - x0 - .16, .022, .08), c, ch=.003) for y in (y0 + .05, y1 - .05)]; [s.box((x, (y0 + y1) / 2, .36), (.022, y1 - y0 - .16, .08), c, ch=.003) for x in (x0 + .05, x1 - .05)]; s.emit()
-    t = Shape("Coffee_Table_Things", 40); z = .444; [R.mug(t, -3.94 - .11 * i, 1.28 + .09 * i, z, ((.62, .54, .42, 1), (.52, .54, .52, 1))[i], yaw=30 + 60 * i) for i in range(2)]
-    for i in range(3): t.box((-4.18 + .008 * i, 1.40, z + .016 + .034 * i), (.25 - .01 * i, .19, .032), ((.72, .64, .48, 1), (.42, .52, .46, 1), (.34, .42, .40, 1))[i], yaw=(8, 3, 12)[i], ch=.003)
-    R.crock(t, -4.36, 1.36, z, r=.06, h=.14, col=(.50, .46, .38, 1)); P.bushy(t, -4.36, 1.36, z + .13, h=.20, r=.13, n=44, seed=9, size=.045, flowers=9, bloom=(.84, .74, .36, 1)); t.lathe([(0, 0), (.05, 0), (.095, .05), (.098, .055), (.088, .055), (.045, .010), (0, .008)], (.42, .48, .56, 1), 22, 'z', (-4.46, 1.58, z)); t.emit()
-    braided("Living_Rug", -4.17, 1.68, 2.24, 2.68, (.62, .52, .36, 1)); c = Shape("Living_Carpet", 50)
-    with c.at((-4.24, 1.68, .018)): D.carpet(c, 1.72, 1.94, ((.44, .17, .15, 1), (.20, .23, .32, 1), (.68, .54, .34, 1)), seed=7)
-    c.emit(); I.make_real_bookcase("Living", XW, 1.69, '+X', w=1.42, h=2.22, d=.31, shelves=5, col=WOODD, seed=4, fill=('mixed', 'mixed', 'books', 'books', 'books'), top_things=(('plant', .25, .0),))
-    v = Shape("Bookcase_Plant", 60); a = P.pot(v, -5.22, 2.12, 2.262, r=.08, h=.13); P.pothos(v, -5.20, 2.14, a, r=.07, seed=17, vines=5, fall=1.35, toward=1.2, wide=1.0, size=.085); P.bushy(v, -5.22, 2.12, a, h=.16, r=.14, n=30, seed=3, size=.07); v.emit()
-    # an old enamelled ice chest stood on a dead gas heater: what Philip meant to fix next
-    s = Shape("Ice_Chest", 40); c = (.50, .50, .47, 1); x0, x1, y0, y1 = -1.90, -1.395, 2.30, 2.97; xm, ym = (x0 + x1) / 2, (y0 + y1) / 2
-    for z0, z1, e in ((.03, .515, 0.), (.535, .955, 0.), (.975, 1.06, .012)): s.loft([[(x, y, z) for x, y in _rr(x0 - e + a, x1 + 0 - a, y0 - e + a, y1 + e - a, .035)] for z, a in ((z0, .012), (z0 + .012, 0), (z1 - .014, 0), (z1, .014))], c)
-    s.box((xm, ym, .74), (x1 - x0 - .05, y1 - y0 - .05, .46), shade(c, .6), ch=0); s.box((xm, ym, .02), (x1 - x0 - .06, y1 - y0 - .06, .04), IRON, ch=0)
-    [s.box((x0 - .004, ym, .66 + .026 * i), (.010, .36, .010), shade(c, .6), ch=.002) for i in range(8)]; s.box((x0 - .018, ym, .965), (.014, .12, .05), (.40, .34, .24, 1), ch=.003); s.emit()
-    for i, (y, z, w, h, pc) in enumerate(((2.86, 1.95, .47, .55, 'flower'), (2.35, 2.20, .46, .42, 'landscape'), (2.33, 1.67, .47, .52, 'leaves'), (1.62, 2.08, .50, .48, 'landscape'), (1.58, 1.50, .52, .50, 'boat'))): I.make_framed(f"Gallery_{i}", (PW[0], y, z), '-X', w, h, bar=.030, deep=.024, mat=.06, picture=pc, col=(WOODD, (.50, .38, .22, 1), (.40, .30, .18, 1))[i % 3], seed=i + 20)
-    for i, (y, z, w, h, pc) in enumerate(((2.63, 2.01, .28, .33, 'landscape'), (2.66, 1.60, .24, .34, 'landscape'))): I.make_framed(f"Kitchen_Photo_{i}", (PW[1], y, z), '+X', w, h, bar=.026, deep=.02, mat=.03, picture=pc, col=WOODD, seed=i + 60)
-    I.make_framed("Sofa_Frame", (-5.24, YS, 1.84), '+Y', .22, .36, bar=.022, deep=.02, mat=.025, picture='landscape', col=WOODD, seed=71)
-    a = Shape("Armchair", 50); OL = (.50, .46, .34, 1)
-    with a.at((-4.46, 2.64, 0), 92): D.club(a, col=OL, w=.92, d=.90, seed=3, wood=OL, worn=1.05); D.drape(a, -.30, .26, [(.14, .50), (.20, .64), (.28, .82), (.34, .88), (.41, .86), (.47, .70), (.48, .44)], LINEN, seed=8, folds=2, paint=PL, fringe=.04)
-    a.emit(); s = Shape("Side_Table", 40); c = WOODD; x, y = -3.75, 3.10
-    s.box((x, y, .545), (.50, .48, .034), shade(c, 1.15), ch=.006); [leg(s, x + a_ * .19, y + b_ * .18, .528, c) for a_ in (-1, 1) for b_ in (-1, 1)]; [s.box((x, y + b_ * .18, .47), (.32, .022, .09), c, ch=.003) for b_ in (-1, 1)]; [s.box((x + a_ * .19, y, .47), (.022, .30, .09), c, ch=.003) for a_ in (-1, 1)]; s.box((x, y, .15), (.36, .34, .022), c, ch=.003); s.emit()
-    s = Shape("Side_Lamp", 40); D.lamp(s, x - .10, y - .06, .563, h=.46, body=(.44, .34, .26, 1), r=.19); s.box((x - .02, y + .09, .577), (.20, .14, .026), (.60, .52, .40, 1), yaw=12, ch=.003); s.box((x - .02, y + .09, .602), (.17, .12, .022), (.42, .30, .22, 1), yaw=20, ch=.003); s.lathe([(0, 0), (.04, 0), (.042, .12), (.036, .12), (.034, .01), (0, .008)], (.40, .30, .22, 1), 18, 'z', (x - .15, y + .12, .563)); R.crock(s, x - .19, y - .02 + .17, .563, r=.001, h=.002) if False else None
-    R.crock(s, x + .16, y - .14, .563, r=.040, h=.09, col=CERAMIC); P.bushy(s, x + .16, y - .14, .65, h=.15, r=.09, n=30, seed=13, size=.035, flowers=7, bloom=(.84, .72, .28, 1)); s.emit()
-    d = Shape("Cream_Drum", 40); d.lathe([(0, 0), (.225, 0), (.23, .01), (.23, .36), (.236, .365), (.236, .40), (.22, .415), (0, .42)], (.76, .72, .60, 1), 34, 'z', (-5.07, 4.42, 0)); [d.box((-5.07 + .01 * i, 4.42, .437 + .034 * i), (.20, .29, .032), ((.74, .66, .50, 1), (.56, .42, .30, 1), (.30, .36, .30, 1))[i], yaw=(4, -6, 9)[i], ch=.003) for i in range(3)]; d.emit()
-    d = Shape("Dough_Crock", 40); R.crock(d, -5.24, 3.50, 0, r=.085, h=.20, col=CERAMIC, lid=True); d.emit()     # her starter, in the warm corner
-    loom()
-
-
-def loom():
-    """an upright tapestry loom against the wall of the living room: two posts on feet, a beam above and below, the warp strung tight"""
-    s = Shape("Loom_Frame", 40); c = shade(WOOD, 1.0); x, y0, y1 = -5.14, 2.76, 3.30; ym = (y0 + y1) / 2
-    for y in (y0, y1): s.box((x, y, .74), (.07, .07, 1.48), c, ch=.006); s.box((x + .02, y, .03), (.44, .07, .06), c, ch=.008); s.bar((x + .20, y, .06), (x + .02, y, .36), .04, .03, c)
-    for z, h in ((1.46, .09), (.34, .08)): s.box((x, ym, z), (.085, y1 - y0 + .10, h), c, ch=.006)
-    s.box((x + .045, ym, .98), (.035, y1 - y0 + .04, .045), shade(c, 1.1), ch=.004); s.emit()
-    w = Shape("Loom_Warp", 40); n = 30; YN_ = (.70, .62, .46, 1)
-    for i in range(n): y = lerp(y0 + .05, y1 - .05, i / (n - 1)); w.rod((x + .012, y, .37), (x + .012, y, 1.43), .0032, YN_, 5)
-    w.box((x - .004, ym, .90), (.006, y1 - y0 - .08, 1.04), (.30, .26, .22, 1), ch=0); w.emit()
-    k = Shape("Loom_Cloth_Woven", 50); CW_ = ((.72, .62, .42, 1), (.40, .46, .52, 1), (.62, .30, .20, 1), (.80, .74, .60, 1))
-    def pic(a, b): u, v = a * 5., b * 4.; q = math.sin(u * 1.1 + 1.7 * math.sin(v * .9)) + math.cos(v * 1.3 + 1.4 * math.sin(u * .7)); return CW_[0] if q > .9 else CW_[2] if q > .2 else CW_[1] if q > -.6 else CW_[3]
-    k.cloth(lambda a, b: (x + .018 + .004 * math.sin(a * 9 + b * 5), lerp(y0 + .05, y1 - .05, a), .385 + (.42 + .05 * math.sin(5 * a + 1)) * b), 30, 24, .006, CW_[3], pic); k.emit()
-    h = Shape("Loom_Shuttle", 40)
-    with h.at((x + .055, ym + .04, 1.008), 90): h.loft([[(x_, r * .9 * math.cos(q), r * .55 * math.sin(q)) for q in [6.2832 * i / 10 for i in range(10)]] for x_, r in ((-.15, .003), (-.11, .016), (-.04, .022), (.04, .022), (.11, .016), (.15, .003))], (.44, .28, .16, 1))
-    h.emit()
 
 
 # ── dining room ────────────────────────────────────────────────────
-def dining_room():
-    s = Shape("Dining_Table", 40); x0, x1, y0, y1 = 2.94, 4.46, 1.66, 2.60; x, y, w, d = (x0 + x1) / 2, (y0 + y1) / 2, x1 - x0, y1 - y0; c = WOODD; g = random.Random(5)
-    for i in range(6): s.box((x, y0 + d * (i + .5) / 6, .742), (w - .12, d / 6 - .002, .036), shade(c, g.uniform(1., 1.25)), ch=.005)
-    for k in (-1, 1): s.box((x + k * (w / 2 - .03), y, .742), (.06, d, .038), shade(c, 1.1), ch=.006); [(s.box((x + k * (w / 2 - .09), y + q * (d / 2 - .09), .64), (.095, .095, .17), c, ch=.006), s.lathe([(.030, 0), (.046, .03), (.034, .07), (.046, .14), (.052, .34), (.036, .46), (.050, .50), (.036, .55)], c, 16, 'z', (x + k * (w / 2 - .09), y + q * (d / 2 - .09), 0))) for q in (-1, 1)]; s.box((x + k * (w / 2 - .09), y, .665), (.024, d - .26, .11), c, ch=.003); s.box((x, y + k * (d / 2 - .09), .665), (w - .26, .024, .11), c, ch=.003)
-    s.emit()
-    for i, (cx, cy, yw) in enumerate(((3.32, 2.89, .05), (3.99, 2.88, -.03), (3.48, 1.385, math.pi + .03), (4.02, 1.38, math.pi - .05))): dining_chair(i, cx, cy, math.degrees(yw))
-    t = Shape("Dining_Table_Things", 40); z = .762; t.cloth(lambda a, b: (3.88 + (a - .5) * .90, 2.14 + (b - .5) * .46, z + .003 + .0015 * math.sin(a * 20)), 20, 8, .003, (.80, .74, .60, 1)); R.crock(t, 3.84, 2.14, z + .005, r=.085, h=.20, col=CERAMIC); P.bushy(t, 3.84, 2.14, z + .20, h=.28, r=.18, n=70, seed=19, size=.05, flowers=16, bloom=(.86, .80, .56, 1)); t.box((3.36, 2.10, z + .020), (.28, .20, .028), (.80, .74, .60, 1), yaw=12, ch=.003)
-    [R.mug(t, x_, y_, z + .016, CERAMIC, yaw=40 * i) for i, (x_, y_) in enumerate(((4.10, 2.28), (3.62, 2.24)))]; [R.plate(t, x_, y_, z + .006, r=.075, col=CERAMIC) for x_, y_ in ((4.10, 2.28), (3.62, 2.24))]; t.emit()
-    braided("Dining_Rug", 3.68, 2.26, 2.56, 2.24, (.60, .50, .35, 1), 0., (.50, .26, .22, 1))
-    p = Shape("Dining_Pendant", 40); x, y = 4.05, 1.98; CO = (.50, .36, .26, 1); p.lathe([(0, 0), (.07, 0), (.06, -.025), (.014, -.035), (0, -.035)][::-1], IRON, 18, 'z', (x, y, CEIL)); p.rod((x, y, 2.12), (x, y, CEIL - .03), .010, IRON, 8); p.lathe([(.030, 2.12), (.05, 2.09), (.06, 2.03), (.12, 1.99), (.20, 1.91), (.235, 1.84), (.24, 1.84), (.206, 1.915), (.125, 2.00), (.066, 2.045), (.056, 2.10), (.035, 2.13)][::-1], CO, 30, 'z', (x, y, 0), loop=True); p.lathe([(0, 1.855), (.03, 1.86), (.038, 1.885), (.020, 1.93), (.016, 2.0), (.016, 2.05), (.042, 2.07), (.042, 2.12), (0, 2.13)], [(.96, .90, .70, 1)] * 5 + [IRON] * 4, 14, 'z', (x, y, 0)); p.emit()
-    hutch(); dry_sink()
-    I.make_real_bookcase("Cookbooks", PE[1] + .010, 1.0, '+X', w=1.0, h=1.30, d=.28, shelves=3, col=(.60, .56, .44, 1), seed=8, fill=('books', 'mixed', 'books'), top_things=(('plant', -.3, 0.), ('jar', .1, 0.), ('bowl', .34, 0.)))
-    for i, (yy, z, w, h, pc) in enumerate(((.78, 1.78, .30, .24, 'boat'), (1.16, 1.84, .24, .32, 'flower'), (1.50, 1.74, .22, .28, 'bayou'))): I.make_framed(f"Dining_Photo_{i}", (PE[1], yy, z), '+X', w, h, bar=.024, deep=.02, mat=.025, picture=pc, col=(WOODD, (.60, .48, .28, 1))[i % 2], seed=i + 40)
 
 
 def dining_chair(i, x, y, yaw):
@@ -564,24 +390,301 @@ def hutch():
     t.emit()
 
 
-def dry_sink():
-    """under the south window: a low painted cupboard with a zinc-topped basin and the old pitcher pump"""
-    s = Shape("Dry_Sink", 40); c = CREAM; x0, x1, d, h = 2.68, 4.12, .56, .80
-    with s.at(((x0 + x1) / 2, YS + .012, 0), 180):
-        w = x1 - x0; s.box((0, -d / 2, .44), (w, d, .70), c, ch=.006); s.box((0, -d / 2 - .01, h + .012), (w + .07, d + .05, .036), (.66, .58, .44, 1), ch=.008); [s.box((k * (w / 2 - .05), -d + .05, .05), (.08, .08, .10), c, ch=.006) for k in (-1, 1)]; [s.box((k * (w / 2 - .05), -.05, .05), (.08, .08, .10), c, ch=.006) for k in (-1, 1)]; s.box((0, -d - .004, .12), (w - .10, .016, .05), c, ch=.003)
-        R.cupboard_door(s, -w / 2 + .06, 0, .16, .74, c, -d, 1, seed=5, chips=0); R.cupboard_door(s, 0, w / 2 - .06, .16, .74, c, -d, -1, seed=6, chips=0)
-        s.box((-.10, -d / 2 - .02, h + .034), (.80, .36, .010), (.60, .60, .57, 1), ch=.003)
-        x, y, z = -.02, -.16, h + .030; s.lathe([(.050, 0), (.050, .012), (.030, .02), (.030, .14), (.036, .15), (.036, .22), (.022, .23), (.012, .26), (.016, .28), (0, .29)], IRON, 18, 'z', (x, y, z)); s.tube([(x, y - .02, z + .17), (x, y - .09, z + .185), (x, y - .14, z + .17), (x, y - .15, z + .13)], .013, IRON, 9); s.tube([(x + .01, y, z + .25), (x + .09, y - .01, z + .27), (x + .16, y - .02, z + .20)], .009, IRON, 7)
-        for k in (-1, 1): s.lathe([(0, 0), (.045, 0), (.05, .01), (.05, .07), (.042, .07), (.040, .012), (0, .010)], ((.60, .44, .32, 1), CERAMIC)[k > 0], 20, 'z', (k * .34 - .06, -.30, h + .040))
-        s.lathe([(0, 0), (.07, 0), (.075, .01), (.06, .12), (.05, .17), (.056, .20), (.048, .20), (.040, .165), (0, .02)], (.46, .47, .46, 1), 22, 'z', (-.50, -.26, h + .030)); s.tube([(-.445, -.26, h + .20), (-.39, -.26, h + .19), (-.39, -.26, h + .09), (-.435, -.26, h + .07)], .007, (.46, .47, .46, 1), 7)
-        s.rod((-w / 2 - .055, -.06, h - .06), (-w / 2 - .055, -d + .02, h - .06), .010, IRON, 8); [s.rod((-w / 2, yy, h - .06), (-w / 2 - .055, yy, h - .06), .008, IRON, 7) for yy in (-.08, -d + .04)]
-    s.emit(); t = Shape("Dry_Sink_Towel", 40); PL = lambda p, q: D.plaid(p, q, (.74, .66, .54, 1), (.42, .26, .24, 1), (.54, .24, .20, 1)); xx = x0 - .057
-    t.cloth(lambda a, b: (xx + (-.016 - .006 * math.sin(a * 12) if b < .62 else .0 if b < .70 else .016), lerp(.30, .58, a) + .008 * math.sin(b * 6), (.36 + .37 * b / .62 if b < .62 else .752 if b < .70 else .745 - (b - .70) * .8)), 14, 20, .004, (.74, .66, .54, 1), PL); t.emit()
-    v = Shape("Dining_Sill_Plants", 60)
-    for i, x in enumerate((4.06, 3.00, 2.82)): a = P.pot(v, x, YS + .01, .862, r=.058, h=.10); P.bushy(v, x, YS + .01, a, h=.20, r=.10, n=40, seed=50 + i, size=.05)
-    v.emit(); v = Shape("Living_Sill_Plants", 60)
-    for i, (x, r) in enumerate(((-3.60, .06), (-3.84, .065), (-4.04, .045), (-4.47, .055), (-4.74, .07))): a = P.pot(v, x, YS + .02, 1.182, r=r, h=r * 1.7); (P.pothos(v, x, YS + .05, a, r=.05, seed=61, vines=5, fall=.34, toward=1.5708, wide=1.2, size=.07, lean=.04) if i == 0 else P.bushy(v, x, YS + .03, a, h=.22 if i != 2 else .10, r=.11, n=44, seed=60 + i, size=.055))
+# ── island ─────────────────────────────────────────────────────────
+ISL = (-1.15, .75, 4.42, 5.20, .94)
+def island():
+    """it lies along the sink wall: drawers and doors to the cook, a board back and two stools under the overhang to the hall"""
+    s = Shape("Island", 40); x0, x1, y0, y1, h = ISL; g = random.Random(4); c = CREAM; ya, yb = y0 + .28, y1 - .03; xa, xb = x0 + .05, x1 - .05
+    for i in range(6): s.box(((x0 + x1) / 2, lerp(y0, y1, (i + .5) / 6), h - .026), (x1 - x0, (y1 - y0) / 6 - .002, .052), shade(BUTCHER, g.uniform(.86, 1.12)), ch=.005)
+    s.box(((xa + xb) / 2, (ya + yb) / 2 - .02, .05), (xb - xa - .06, yb - ya - .10, .10), shade(WOODD, .7), ch=0); s.box(((xa + xb) / 2, (ya + yb) / 2 - .004, .49), (xb - xa, yb - ya - .012, .79), c, ch=.004)
+    n = 10
+    for i in range(n): s.box((lerp(xa, xb, (i + .5) / n), ya - .004, .50), ((xb - xa) / n - .004, .012, .76), c, ch=.003)
+    s.box(((xa + xb) / 2, ya - .012, .125), (xb - xa + .01, .018, .09), c, ch=.004)
+    for x in (xa + .10, xb - .10): s.prism([(0, h - .055), (-.24, h - .055), (-.24, h - .09), (-.03, h - .32), (0, h - .32)], .05, c, 'x', (x, ya - .01, 0))
+    with s.at(((x0 + x1) / 2, yb, 0), 180):                 # the cook's side
+        w = (xb - xa) / 2; t = w * 2 / 3
+        for k in range(3): u = -w + t * k; R.drawers(s, u + .01, u + t - .01, .70, .865, 0., c); R.cupboard_door(s, u + .01, u + t - .01, .12, .68, c, 0., (1, -1, -1)[k], seed=20 + k, chips=0)
+    s.emit()
+    t = Shape("Island_Things", 40)
+    with t.at((-.66, 4.90, h), 90):                         # a tray: wooden spoons in a crock, a pepper mill, oil, a pot of thyme
+        t.box((0, 0, .012), (.34, .46, .022), WOOD, ch=.006); [t.box((k_ * .162, 0, .03), (.016, .46, .04), WOOD, ch=.004) for k_ in (-1, 1)]; [t.box((0, k_ * .222, .03), (.32, .016, .04), WOOD, ch=.004) for k_ in (-1, 1)]
+        R.crock(t, -.02, .13, .023, r=.065, h=.15, col=CERAMIC); [t.tube([(-.02, .13, .06), (-.02 + .065 * math.cos(i * 1.1), .13 + .05 * math.sin(i * 1.1), .25 + .015 * (i % 3))], .006, WOOD, 6) for i in range(6)]; [t.lump((-.02 + .07 * math.cos(i * 1.1), .13 + .055 * math.sin(i * 1.1), .275 + .015 * (i % 3)), .026, WOOD, k=1.4, noise=0, n=8, m=5) for i in range(6)]
+        t.lathe([(0, 0), (.028, 0), (.032, .01), (.020, .05), (.026, .11), (.017, .15), (.022, .18), (0, .20)], WOODD, 14, 'z', (-.07, -.04, .023)); D.bottle(t, .03, -.15, .023, h=.21, r=.028, col=(.24, .28, .14, 1))
+        a = P.pot(t, .07, .02, .023, r=.05, h=.085); P.bushy(t, .07, .02, a, h=.15, r=.09, n=36, seed=3, size=.04)
+    z = h; t.lathe([(0, 0), (.07, 0), (.14, .045), (.144, .052), (.132, .052), (.065, .012), (0, .010)], CERAMIC, 26, 'z', (-.14, 4.84, z)); [t.lump((-.14 + .062 * math.cos(1.57 * i), 4.84 + .062 * math.sin(1.57 * i), z + .062), .038, ((.80, .46, .16, 1), (.70, .24, .16, 1))[i % 2], noise=.02, seed=i, n=10, m=7) for i in range(4)]; t.lump((-.14, 4.84, z + .105), .038, (.80, .46, .16, 1), noise=.02, seed=9, n=10, m=7); t.emit()
+    casserole(.40, 4.84, h)
+    for i, (a, b) in enumerate(((-.62, 4.40), (.22, 4.38))):   # stools, turned legs and a seat worn to a dish, pushed half under
+        s = Shape(f"Stool_{i}", 40); cc = shade(WOODD, (1.1, 1.0)[i])
+        with s.at((a, b, 0), 20 * i):
+            s.lathe([(0, .610), (.16, .610), (.182, .620), (.186, .640), (.178, .658), (.10, .654), (0, .648)], cc, 26)
+            for k in range(4): q = math.pi / 4 + k * math.pi / 2; s.tube([(.115 * math.cos(q), .115 * math.sin(q), .615), (.155 * math.cos(q), .155 * math.sin(q), .33), (.195 * math.cos(q), .195 * math.sin(q), 0)], [.018, .023, .019], cc, 9)
+            for zz, f in ((.18, .174), (.34, .153)): [s.rod((f * math.cos(math.pi / 4 + k * 1.5708), f * math.sin(math.pi / 4 + k * 1.5708), zz + .05 * (k % 2)), (f * math.cos(math.pi / 4 + (k + 1) * 1.5708), f * math.sin(math.pi / 4 + (k + 1) * 1.5708), zz + .05 * (k % 2)), .012, cc, 7) for k in range(4)]
+        s.emit()
+    p = Shape("Island_Pendant", 40); x, y = -.20, 4.81; EN = (.80, .78, .70, 1)
+    p.lathe([(0, 0), (.06, 0), (.05, -.022), (.01, -.03), (0, -.03)][::-1], IRON, 18, 'z', (x, y, CEIL)); p.tube([(x, y, CEIL - .02), (x, y, 2.06)], .006, IRON, 7); p.lathe([(.035, 2.06), (.06, 2.03), (.19, 1.93), (.235, 1.86), (.24, 1.86), (.196, 1.938), (.065, 2.045), (.04, 2.07)][::-1], EN, 30, 'z', (x, y, 0), loop=True); p.lathe([(0, 1.85), (.024, 1.86), (.034, 1.89), (.020, 1.94), (.016, 2.0), (.042, 2.05), (.042, 2.07), (0, 2.09)], [(.96, .90, .70, 1)] * 5 + [IRON] * 3, 14, 'z', (x, y, 0)); p.emit()
+
+
+def casserole(x, y, z):
+    c = Shape("Casserole_Dish", 40); BL = (.44, .54, .62, 1)
+    E = lambda a, b, zz, r=.07: [(x + p, y + q, z + zz) for p, q in _rr(-a, a, -b, b, r)]
+    c.loft([E(.165, .115, 0), E(.175, .125, .01), E(.190, .140, .070), E(.196, .146, .074), E(.196, .146, .080), E(.182, .132, .080), E(.170, .120, .02), E(.10, .07, .016)], BL)
+    for k in (-1, 1): c.tube([(x + k * .188, y - .05, z + .062), (x + k * .225, y - .04, z + .066), (x + k * .225, y + .04, z + .066), (x + k * .188, y + .05, z + .062)], .010, BL, 8)
+    c.emit(); f = Shape("Casserole_Foil", 20)              # pressed back over it: the dents of fingers all along one edge
+    def foil(a, b):
+        u, v = (2 * a - 1) * .222, (2 * b - 1) * .172; e = max(abs(u) - .192, abs(v) - .142, 0.) / .03; d = .0035 * (noise(u * 60, v * 60, 2) - .5) + .006 * (noise(u * 22, v * 22, 4) - .5)
+        for k in range(5): d -= .012 * math.exp(-(((u + .10 - .052 * k) / .013) ** 2 + ((v + .118 - .008 * (k % 2)) / .016) ** 2))
+        return (x + u * (1 - .12 * e), y + v * (1 - .14 * e), z + .088 + d - .036 * e)
+    f.cloth(foil, 34, 26, .0016, (.74, .75, .75, 1), lambda a, b: shade((.74, .75, .75, 1), .80 + .4 * noise(a * 26, b * 20, 7))); f.emit()
+
+
+# ── the floor of the kitchen ───────────────────────────────────────
+def braided(name, x, y, w, d, col, yaw=0., band=None, r=.016):
+    """a braided rug: one rope laid round and round"""
+    s = Shape(name, 50); k = 0
+    with s.at((x, y, 0), yaw):
+        s.box((0, 0, .005), (w - .02, d - .02, .008), shade(col, .8), ch=0); o = r
+        while o < min(w, d) / 2: c = band if band and k in (3, 4, 9, 10) else shade(col, .92 + .12 * (k % 2)); s.tube([(a, b, .008) for a, b in _rr(-w / 2 + o, w / 2 - o, -d / 2 + o, d / 2 - o, min(.06, min(w, d) / 2 - o), 4)], [r * .9] * 16, c, 6, loop=True); o += r * 1.9; k += 1
+    s.emit()
+
+
+def kitchen_floor():
+    """one runner along the sink and the range, one bin by the refrigerator, the toolbox that is out because of the tap"""
+    braided("Kitchen_Runner", -.95, 5.80, 3.10, .68, (.58, .48, .33, 1), 0., (.50, .26, .22, 1)); b = Shape("Kitchen_Bin", 40); x, y = 2.90, 6.83; C = (.90, .86, .74, 1); G = (.30, .30, .30, 1)   # a small cream step-on bin: a galvanized can reads as a street bin
+    b.lathe([(0, 0), (.148, 0), (.150, .030), (.150, .034)], G, 30, 'z', (x, y, 0)); b.lathe([(.146, .032), (.146, .500), (.150, .506), (.150, .520), (.0, .520)], C, 30, 'z', (x, y, 0)); b.lathe([(.154, .522), (.156, .540), (.140, .575), (.085, .600), (0, .608)], shade(C, 1.04), 30, 'z', (x, y, 0)); b.lathe([(0, .521), (.154, .522)], C, 30, 'z', (x, y, 0))
+    b.box((x, y - .172, .022), (.075, .060, .012), G, ch=.003); b.box((x, y + .150, .535), (.090, .022, .045), G, ch=.003); b.emit()
+    t = Shape("Toolbox", 40); c = (.50, .16, .13, 1)
+    with t.at((-2.62, 5.66, 0), 82):
+        for k in (-1, 1): t.box((0, k * .10, .075), (.44, .008, .15), c, ch=.002); t.box((k * .218, 0, .085), (.008, .20, .17), c, ch=.002)
+        t.box((0, 0, .006), (.44, .20, .010), c, ch=0); t.box((0, .165, .165), (.44, .15, .010), c, roll=58, ch=.002); t.box((0, .02, .115), (.42, .13, .006), (.62, .60, .54, 1), ch=0); [t.box((0, .02 + k * .062, .128), (.42, .006, .03), (.62, .60, .54, 1), ch=0) for k in (-1, 1)]
+        for i in range(5): t.rod((-.17 + .03 * i, .0 + .014 * i, .124), (.02 + .03 * i, .012 * i - .02, .124), .0045, R.STEEL, 6); t.rod((.02 + .03 * i, .012 * i - .02, .125), (.11 + .03 * i, .012 * i - .025, .126), .011, ((.80, .60, .14, 1), (.16, .30, .48, 1), (.16, .16, .16, 1))[i % 3], 8)
+        t.lathe([(.020, 0), (.032, 0), (.032, .018), (.020, .018)], (.88, .87, .82, 1), 18, 'z', (-.15, .05, .12), loop=True)
+    t.emit()
+    c = Shape("Wall_Clock", 40); x, y, z = -2.99, 5.52, 2.06; c.lathe([(0, 0), (.15, 0), (.165, .006), (.165, .026), (.150, .034), (.143, .026), (0, .026)], [(.86, .83, .72, 1)] + [(.30, .36, .34, 1)] * 4 + [(.88, .85, .74, 1)] * 2, 36, 'x', (x, y, z))
+    for i in range(12): a = math.pi * i / 6; c.box((x + .0285, y + .118 * math.sin(a), z + .118 * math.cos(a)), (.002, .007 if i % 3 else .012, .020 if i % 3 else .026), IRON, roll=-math.degrees(a), ch=0)
+    c.bar((x + .031, y, z), (x + .031, y + .066 * math.sin(4.55), z + .066 * math.cos(4.55)), .010, .003, IRON, up=(1, 0, 0)); c.bar((x + .033, y, z), (x + .033, y + .105 * math.sin(4.2), z + .105 * math.cos(4.2)), .007, .003, IRON, up=(1, 0, 0)); c.lathe([(0, 0), (.009, 0), (.009, .008), (0, .008)], IRON, 12, 'x', (x + .030, y, z)); c.emit()
+    k = Shape("Calendar", 40); y, z = 5.52, 1.50; k.box((x + .004, y, z), (.006, .30, .46), (.86, .82, .70, 1), ch=0); k.box((x + .0085, y, z + .115), (.002, .27, .20), (.56, .58, .42, 1), ch=0); k.prism([(-.135, .018), (.135, .018), (.135, .075), (.05, .125), (-.03, .07), (-.135, .11)], .0015, (.40, .44, .34, 1), 'x', (x + .0100, y, z)); k.lump((x + .010, y + .07, z + .175), .020, (.86, .74, .44, 1), k=1., noise=0, n=9, m=5)
+    [k.box((x + .0082, y, z - .025 - .040 * i), (.0016, .27, .0022), (.50, .48, .42, 1), ch=0) for i in range(6)]; [k.box((x + .0082, y - .135 + .045 * i, z - .125), (.0016, .0022, .20), (.50, .48, .42, 1), ch=0) for i in range(7)]; k.emit()
+
+
+def pantry():
+    """open shelves on the east wall between the window and the corner: what she put up in summer. Made along y 7.10, then turned on to the wall"""
+    s = Shape("Pantry_Shelves", 40); g = random.Random(17); x0, x1 = 2.62, 4.44; zs = (.12, .56, .96, 1.34, 1.72)
+    with s.at((-1.70, 9.31, 0), -90):
+        for x in (x0, (x0 + x1) / 2, x1): s.box((x, 6.945, .95), (.040, .27, 1.90), shade(CREAM, .96), ch=.005)
+        for z in zs + (1.90,): s.box(((x0 + x1) / 2, 6.945, z), (x1 - x0 + .06, .28, .030), shade(CREAM, g.uniform(.95, 1.05)), ch=.005)
+        C = ((.68, .24, .16, 1), (.80, .58, .22, 1), (.40, .42, .20, 1), (.56, .16, .22, 1), (.84, .74, .46, 1), (.52, .30, .16, 1)); xm = (x0 + x1) / 2
+        for z in (.976, 1.356, 1.736):
+            for a, b in ((x0 + .09, xm - .07), (xm + .09, x1 - .07)):
+                x = a; cc = g.choice(C)
+                while x < b and z < 1.7 or x < b - .02:
+                    if g.random() < .30: cc = g.choice(C)
+                    big = g.random() < .35 and z < 1.7; [R.jar(s, x + g.uniform(-.004, .004), 6.89 + .11 * r, z, r=.045 if big else .038, h=.20 if big else .135, fill=cc, full=g.uniform(.84, .98)) for r in range(2)]; x += .104 if big else .090
+        for i, (x, h) in enumerate(((2.78, .26), (3.02, .21), (3.28, .28))): R.crock(s, x, 6.94, .576, r=.10 + .01 * (i % 2), h=h, lid=True)
+        for i in range(3): sack(s, 3.72 + .25 * i, 6.93, .576, .21, .17, .29 - .03 * (i % 2), (.78, .72, .58, 1), i)
+        for i, (x, w) in enumerate(((2.90, .50), (3.96, .54))): [s.tube([(x + (w / 2) * ca, 6.94 + .115 * sa, .15 + .030 * j) for ca, sa in [(max(-1, min(1, 1.25 * math.cos(q))), max(-1, min(1, 1.25 * math.sin(q)))) for q in [6.2832 * k / 20 for k in range(20)]]], .016, shade((.62, .47, .29, 1), .9 + .12 * (j % 2)), 6, loop=True) for j in range(7)]; s.box((x, 6.94, .145), (w - .03, .21, .02), (.4, .3, .2, 1), ch=0); [s.lump((x - w / 2 + .08 + .085 * k, 6.92 + .04 * (k % 2), .31), .055, ((.64, .46, .28, 1), (.72, .56, .34, 1))[i], noise=.08, seed=k + i * 9, n=8, m=6) for k in range(int(w / .09))]
+    s.emit()
+
+
+def sack(s, x, y, z, w, d, h, c, seed=0):
+    """a cloth sack of flour standing on z: a slumped square body, its neck rolled down"""
+    L = []
+    for t, f in ((0, .90), (.04, 1.), (.30, 1.06), (.62, 1.0), (.82, .86), (.90, .80), (.94, .88), (1.0, .88), (1.0, .76), (.93, .70)):
+        L.append([(x + f * (w / 2) * max(-1, min(1, 1.3 * math.cos(a))) * (1 + .05 * math.sin(3 * a + seed + 4 * t)), y + f * (d / 2) * max(-1, min(1, 1.3 * math.sin(a))) * (1 + .06 * math.sin(2 * a + seed * 2 + 5 * t)), z + h * t + (.012 * math.sin(2 * a + seed) if t > .6 else 0)) for a in [6.2832 * i / 24 for i in range(24)]])
+    s.loft(L, c)
+
+
+# ── the window sills ───────────────────────────────────────────────
+def sink_sill():
+    """the sill over the sink: the radio, Philip's driftwood, three pots"""
+    z = 1.642; r = Shape("Sill_Radio", 40); c = (.62, .30, .22, 1)
+    with r.at((-1.62, 7.005, z), 0):                       # its face to the room
+        r.prism(_rr(-.155, .155, 0, .175, .030), .10, c, 'y'); r.prism(_rr(-.138, .03, .020, .155, .016), .006, (.80, .74, .58, 1), 'y', (0, -.052, 0)); [r.box((-.124 + .0185 * i, -.0575, .0875), (.006, .006, .118), (.34, .28, .20, 1), ch=0) for i in range(8)]
+        r.lathe([(0, -.008), (.040, -.007), (.043, 0), (0, 0)], (.90, .84, .64, 1), 24, 'y', (.090, -.050, .108)); r.box((.096, -.060, .116), (.003, .002, .034), (.20, .15, .11, 1), pitch=35, ch=0); [r.lathe([(0, -.020), (.012, -.018), (.014, 0), (0, 0)], (.90, .84, .70, 1), 14, 'y', (x, -.050, .038)) for x in (.066, .116)]; r.tube([(-.06, .0, .175), (-.055, .0, .20), (.055, .0, .20), (.06, .0, .175)], .008, (.84, .80, .68, 1), 7); r.tube([(.12, .03, .17), (.17, .035, .46)], .0028, R.STEEL, 5)
+    r.emit(); from _props.deep_desert import root
+    d = Shape("Sill_Driftwood", 50); DR = (.62, .57, .50, 1); root(d, [(-2.20, 6.975, z + .030), (-2.11, 7.0, z + .048), (-2.02, 6.98, z + .040), (-1.90, 7.0, z + .052)], .030, .012, DR, 3, n=10, fine=5); root(d, [(-2.08, 6.995, z + .05), (-2.05, 7.01, z + .09), (-2.00, 7.0, z + .125)], .015, .006, shade(DR, 1.1), 5, n=8); d.emit()
+    v = Shape("Sink_Window_Plants", 60); a = P.pot(v, -2.50, 7.02, z, r=.055, h=.095); P.pothos(v, -2.50, 7.00, a, r=.055, seed=3, vines=5, fall=.50, toward=-1.5708, wide=1.1, size=.07, lean=.05); a = P.pot(v, -2.32, 7.02, z, r=.060, h=.10); P.bushy(v, -2.32, 7.02, a, h=.18, r=.10, n=42, seed=5, size=.055); v.emit()
+    v = Shape("Sill_Plants", 60); z = 1.009
+    for i, (y, h) in enumerate(((4.12, .20), (3.66, .17), (3.08, .22))): a = P.pot(v, 5.30, y, z, r=.066, h=.115); P.bushy(v, 5.30, y, a, h=h, r=.13, n=48, seed=12 + i, size=.055, col=((.34, .46, .24, 1), (.30, .48, .20, 1), (.38, .46, .28, 1))[i])
     v.emit()
+
+
+def curtains(name, k, at, spans, zt, zb, col, seed=0, folds=5, deep=.030, t=.004, tie=None, stripe=None):
+    """cloth on a rod at `at` (on a wall frame, hanging from it): spans (u0, u1, which side it is drawn to)"""
+    s = Shape(name, 60)
+    with W.on_wall(s, k, at):
+        for i, (a, b, sd) in enumerate(spans):
+            ph = seed * 1.7 + i * 2.1
+            def fn(p, q, a=a, b=b, sd=sd):
+                z = lerp(zb, zt, q); g_ = 1.
+                if tie: g_ = 1 - .55 * math.exp(-((z - tie) / .22) ** 2)
+                e = a if sd > 0 else b; u = lerp(a, b, p); u = e + (u - e) * g_ * (1 + .06 * (1 - q))
+                return (u, deep * (.5 + .5 * g_) * (.55 + .45 * (1 - q)) * math.sin(6.2832 * folds * p + ph + .6 * math.sin(3 * q + ph)) + .006 * math.sin(4 * q + 9 * p), z)
+            s.cloth(fn, folds * 8, 14, t, col, (lambda p, q: stripe if q < .06 or .09 < q < .11 else None) if stripe else None)
+            for j in range(folds + 1): u = lerp(a, b, j / folds); s.tube([(u + .0, .013 * math.cos(q), zt + .012 + .013 * math.sin(q)) for q in [6.2832 * m / 10 for m in range(10)]], .0025, IRON, 5, loop=True)
+    s.emit()
+
+
+# ── living room ────────────────────────────────────────────────────
+def leg(s, x, y, h, c): s.box((x, y, h - .07), (.065, .065, .14), c, ch=.005); s.lathe([(.020, 0), (.030, .02), (.023, .05), (.032, .09), (.036, (h - .14) * .6), (.027, h - .19), (.035, h - .165), (.027, h - .14)], c, 14, 'z', (x, y, 0))
+
+
+def living_room():
+    """the sofa under the street window looks at the television on the spare room's wall; the armchair has the lamps; the books are on the west wall"""
+    LINEN = (.72, .65, .52, 1); PL = lambda p, q: D.plaid(p, q, (.72, .64, .50, 1), (.34, .26, .24, 1), (.52, .24, .20, 1)); SX = -4.24
+    s = Shape("Sofa", 50)
+    with s.at((SX, .64, 0), 180): D.sofa(s, w=2.02, d=.92, seats=3, h=.90, seat=.46, col=LINEN, seed=3, wood=LINEN)
+    s.emit(); q = Shape("Sofa_Quilt", 50)
+    with q.at((SX + .92, .64, 0), 90): D.drape(q, -.36, .30, [(-.215, .20), (-.205, .50), (-.18, .66), (-.10, .715), (.0, .725), (.09, .70), (.15, .58), (.17, .48)], LINEN, seed=4, folds=2, paint=PL, fringe=.03)
+    for i, (x, y, yw, c, p) in enumerate(((SX + .56, .48, 200, LINEN, PL), (SX - .62, .48, 165, (.52, .50, .34, 1), None))):
+        with q.at((x, y, .48), yw): D.cushion(q, (0, 0, .19), (.44, .15, .40), c, seed=5 + i, r=.07)
+    q.emit()
+    c = Shape("Living_Carpet", 50)
+    with c.at((-3.84, 1.86, 0)): D.carpet(c, 2.50, 1.90, ((.44, .17, .15, 1), (.20, .23, .32, 1), (.68, .54, .34, 1)), seed=7)
+    c.emit(); s = Shape("Coffee_Table", 40); c = WOODD; x0, x1, y0, y1 = -4.62, -3.68, 1.64, 2.18
+    for i in range(4): s.box(((x0 + x1) / 2, lerp(y0, y1, (i + .5) / 4), .425), (x1 - x0, (y1 - y0) / 4 - .002, .034), shade(c, (1.05, 1.2, 1., 1.12)[i]), ch=.005)
+    for x in (x0 + .06, x1 - .06): [leg(s, x, y, .408, c) for y in (y0 + .06, y1 - .06)]
+    [s.box(((x0 + x1) / 2, y, .36), (x1 - x0 - .16, .022, .08), c, ch=.003) for y in (y0 + .05, y1 - .05)]; [s.box((x, (y0 + y1) / 2, .36), (.022, y1 - y0 - .16, .08), c, ch=.003) for x in (x0 + .05, x1 - .05)]; s.emit()
+    t = Shape("Coffee_Table_Things", 40); z = .443; [R.mug(t, *p, z, q, yaw=y) for p, q, y in (((-3.96, 1.80), (.62, .54, .42, 1), 30), ((-4.42, 1.78), (.52, .54, .52, 1), 200))]
+    for i in range(3): t.box((-4.18 + .008 * i, 1.98, z + .016 + .032 * i), (.25 - .01 * i, .19, .030), ((.72, .64, .48, 1), (.42, .52, .46, 1), (.34, .42, .40, 1))[i], yaw=(8, 3, 12)[i], ch=.003)
+    R.crock(t, -3.86, 2.04, z, r=.052, h=.12, col=(.50, .46, .38, 1)); P.bushy(t, -3.86, 2.04, z + .11, h=.17, r=.11, n=40, seed=9, size=.04, flowers=8, bloom=(.84, .74, .36, 1)); t.emit()
+    I.make_real_bookcase("Living", XW, 1.96, '+X', w=1.34, h=2.06, d=.31, shelves=5, col=WOODD, seed=4, fill=('books', 'books', 'mixed', 'books', 'boxes'), top_things=(('vase', -.40, .0), ('basket', .30, 0.)))
+    # the set: a low wooden cabinet, an old tube television with the recorder on it
+    tx, ty = -4.06, 3.17; s = Shape("TV_Cabinet", 40); CW = (.38, .26, .17, 1); w = 1.10
+    with s.at((tx, ty, 0), 0):
+        [s.box((k * (w / 2 - .014), 0, .26), (.028, .46, .50), CW, ch=.004) for k in (-1, 1)]; [s.box((0, 0, zz), (w, .46, .026), CW, ch=.004) for zz in (.05, .275, .508)]; s.box((0, .21, .26), (w, .014, .48), shade(CW, .7), ch=0); s.box((0, -.04, .16), (.022, .38, .21), CW, ch=0)
+        [s.box((-.48 + .034 * i, -.07, .155), (.028, .19, .185), ((.14, .14, .15, 1), (.20, .22, .26, 1), (.30, .16, .14, 1))[i % 3], ch=.002) for i in range(13)]; [s.box((-.48 + .034 * i, -.166, .17), (.022, .002, .10), (.82, .80, .72, 1), ch=0) for i in range(13)]; [s.box((.10 + .036 * i, -.06, .165), (.030, .20, .205 - .02 * (i % 3)), ((.56, .42, .30, 1), (.30, .38, .40, 1), (.62, .28, .20, 1), (.76, .68, .50, 1))[i % 4], ch=.002) for i in range(11)]
+        for k in (-1, 1): R.cupboard_door(s, *((-w / 2 + .03, -.01) if k < 0 else (.01, w / 2 - .03)), .295, .495, CW, -.232, -k, IRON, 30 + k, chips=0)
+    s.emit(); s = Shape("TV_Case", 40); c = (.30, .24, .19, 1); zz0 = .522
+    with s.at((tx, ty, zz0), 0):
+        s.box((0, -.02, .26), (.74, .38, .52), c, ch=.016); s.loft([[(a * .32, .16, .26 + b * .22) for a, b in ((-1, -1), (1, -1), (1, 1), (-1, 1))], [(a * .17, .235, .26 + b * .13) for a, b in ((-1, -1), (1, -1), (1, 1), (-1, 1))]], shade(c, .7)); R.frame(s, -.335, .205, .050, .470, -.218, -.198, .03, shade(c, .6))
+        s.panel([(a, b) for a, b in _rr(-.305, .175, .080, .440, .05)], lambda u, v: (u, -.204 - .018 * (1 - ((u + .065) / .27) ** 2) * (1 - ((v - .26) / .21) ** 2), v), .004, (.17, .20, .20, 1), step=.05, out=(0, -1, 0)); [s.lathe([(0, -.026), (.024, -.024), (.028, 0), (0, 0)], (.70, .68, .60, 1), 18, 'y', (.285, -.208, zz)) for zz in (.40, .32)]; [s.box((.285, -.209, .23 - .018 * i), (.09, .006, .007), shade(c, .5), ch=0) for i in range(8)]
+        s.tube([(.02, .02, .55), (-.02, .03, .58), (-.22, .05, .90)], .003, R.STEEL, 5); s.tube([(.02, .02, .55), (.06, .03, .58), (.26, .06, .88)], .003, R.STEEL, 5); s.lathe([(0, 0), (.045, 0), (.040, .02), (.014, .035), (0, .036)], IRON, 14, 'z', (.02, .02, .52))
+    s.emit()
+    a = P.pot(v := Shape("Living_Big_Plant", 60), -5.02, 3.08, 0., r=.15, h=.27); P.bushy(v, -5.02, 3.08, a, h=.62, r=.30, n=90, seed=6, size=.13); v.emit()
+    # the armchair in the corner by the hall, turned to the table and the set; the end table and two lamps are in reach of it and of the sofa
+    a = Shape("Armchair", 50); OL = (.50, .46, .34, 1)
+    with a.at((-2.06, 1.42, 0), 232): D.club(a, col=OL, w=.88, d=.86, seed=3, wood=OL, worn=1.05); D.drape(a, -.30, .22, [(.16, .48), (.22, .62), (.29, .79), (.36, .84), (.42, .80), (.455, .66), (.46, .46)], LINEN, seed=8, folds=2, paint=PL, fringe=.04)
+    a.emit(); s = Shape("Side_Table", 40); c = WOODD; x, y = -2.84, .52
+    s.box((x, y, .525), (.48, .48, .032), shade(c, 1.15), ch=.006); [leg(s, x + a_ * .18, y + b_ * .18, .509, c) for a_ in (-1, 1) for b_ in (-1, 1)]; [s.box((x, y + b_ * .18, .45), (.30, .022, .09), c, ch=.003) for b_ in (-1, 1)]; [s.box((x + a_ * .18, y, .45), (.022, .30, .09), c, ch=.003) for a_ in (-1, 1)]; s.box((x, y, .15), (.34, .34, .022), c, ch=.003); s.emit()
+    s = Shape("Side_Lamp", 40); D.lamp(s, x - .06, y - .04, .542, h=.46, body=(.44, .34, .26, 1), r=.18); D.open_book(s, x + .08, y + .14, .543, w=.11, h=.16, yaw=.4); R.mug(s, x + .17, y - .06, .542, (.40, .30, .22, 1), yaw=120); s.emit()
+    s = Shape("Floor_Lamp", 40); x, y = -1.66, .46; s.lathe([(0, 0), (.14, 0), (.145, .012), (.05, .03), (.016, .05), (.013, .06), (.020, .12), (.012, .18), (.012, .80), (.020, .84), (.012, .90), (.012, 1.50), (.02, 1.52), (0, 1.56)], (.24, .20, .16, 1), 20, 'z', (x, y, 0)); s.lathe([(.215, 1.54), (.220, 1.54), (.115, 1.82), (.110, 1.82)], (.84, .74, .52, 1), 36, 'z', (x, y, 0), loop=True); s.lathe([(0, 1.56), (.022, 1.58), (.030, 1.62), (.018, 1.67), (0, 1.68)], (.96, .90, .70, 1), 12, 'z', (x, y, 0)); [s.rod((x, y, 1.56), (x + .178 * math.cos(q), y + .178 * math.sin(q), 1.65), .005, IRON, 6) for q in (.3, 2.4, 4.5)]; s.emit()
+    for i, (y, z, w, h, pc) in enumerate(((.98, 1.74, .40, .48, 'landscape'), (1.44, 1.90, .30, .34, 'flower'), (1.46, 1.50, .34, .28, 'boat'), (1.84, 1.72, .26, .34, 'leaves'))): I.make_framed(f"Gallery_{i}", (PW[0], y, z), '-X', w, h, bar=.028, deep=.022, mat=.045, picture=pc, col=(WOODD, (.50, .38, .22, 1), (.40, .30, .18, 1))[i % 3], seed=i + 20)
+    I.make_framed("TV_Frame_0", (-4.72, LRS[0], 1.72), '-Y', .30, .38, bar=.026, deep=.02, mat=.03, picture='bayou', col=WOODD, seed=71); I.make_framed("TV_Frame_1", (-3.42, LRS[0], 1.66), '-Y', .40, .32, bar=.026, deep=.02, mat=.03, picture='landscape', col=(.50, .38, .22, 1), seed=72)
+    CU = (.76, .68, .52, 1)
+    for nm, h in (("Living", LIVW), ("Dining", DINW)): curtains(f"{nm}_Curtains", 'S', YS + .09, [(-(h[1] + .17), -(h[1] - .16), 1), (-(h[0] + .16), -(h[0] - .17), -1)], h[3] + .135, h[2] - .10, CU, seed=5)
+    r = Shape("S_Window_Rods", 40)
+    for a, b, z in ((LIVW[0] - .21, LIVW[1] + .21, LIVW[3] + .15), (DINW[0] - .21, DINW[1] + .21, DINW[3] + .15)): r.rod((a, YS + .09, z), (b, YS + .09, z), .011, IRON, 9); [r.lump((x, YS + .09, z), .021, IRON, noise=0, n=9, m=6) for x in (a, b)]; [r.tube([(x, YS + .018, z - .01), (x, YS + .09, z - .004)], .007, IRON, 7) for x in (a + .05, b - .05)]
+    r.emit()
+
+
+# ── the spare room ─────────────────────────────────────────────────
+def spare_room():
+    """"sitting at the loom in the spare room": it lies behind the television wall, its door on the kitchen. The loom stands in the light of the
+    west window, she sits with her back to the door"""
+    x0, x1, y0, y1 = XW, LRE[0], LRS[1], YN; f = Shape("Spare_Floor", 40); g = random.Random(7); n = 15
+    for i in range(n): x = lerp(x0, x1, (i + .5) / n); ys = [y0, lerp(y0, y1, g.uniform(.3, .7)), y1]; [f.box((x, (p + q) / 2, .004), ((x1 - x0) / n - .004, q - p - .004, .012), shade(PINE, g.uniform(.80, 1.08)), ch=.002) for p, q in zip(ys, ys[1:])]
+    f.box(((LRE[0] + LRE[1]) / 2, (LRD[0] + LRD[1]) / 2, .006), (.13, LRD[1] - LRD[0], .016), shade(WOOD, 1.1), ch=.005); f.emit()
+    old = set(bpy.data.objects); loom()
+    for o in bpy.data.objects:                             # made for the living room of the first build: turned round and brought here
+        if o.type == 'MESH' and o not in old and o.name.startswith(("Loom", "Yarn")):
+            dx, dy = (-8.94, 8.56) if o.name.startswith("Loom") else (-8.70, 9.02)
+            for v in o.data.vertices: v.co.x, v.co.y = -v.co.x + dx, -v.co.y + dy
+            if o.name.startswith("Yarn"):
+                for v in o.data.vertices: v.co.z += .010
+    s = Shape("Yarn_Shelves", 40); c = shade(WOOD, 1.05); xa, xb = -5.08, -3.42; g = random.Random(12); CC = ((.72, .62, .42, 1), (.40, .46, .52, 1), (.62, .30, .20, 1), (.80, .74, .60, 1), (.44, .50, .34, 1), (.56, .36, .44, 1), (.76, .54, .24, 1), (.30, .36, .46, 1))
+    for x in (xa, (xa + xb) / 2, xb): s.box((x, y1 - .145, .90), (.034, .28, 1.80), c, ch=.005)
+    for j, z in enumerate((.10, .52, .94, 1.36, 1.79)):
+        s.box(((xa + xb) / 2, y1 - .145, z), (xb - xa + .05, .29, .028), shade(c, g.uniform(.95, 1.1)), ch=.005)
+        if j == 4: continue
+        for a, b in ((xa + .10, (xa + xb) / 2 - .06), ((xa + xb) / 2 + .10, xb - .06)):
+            x = a
+            while x < b:
+                q = CC[(j * 3 + int(x * 7)) % 8]
+                if j % 2: s.lathe([(0, 0), (.062, 0), (.066, .02), (.060, .12), (.030, .20), (.012, .205), (.012, .225), (0, .225)], [(.80, .74, .60, 1)] + [q] * 4 + [(.80, .74, .60, 1)] * 3, 18, 'z', (x, y1 - .15, z + .014)); x += .145
+                else:
+                    for k in range(2 if j else 1): s.lump((x + .05 * k, y1 - .15 + .01 * k, z + .014 + .070 + .118 * k), .070, CC[(j * 3 + int(x * 7) + k) % 8], noise=.04, seed=int(x * 99) + k, n=14, m=9)
+                    x += .155
+    for i in range(3): s.box((xa + .28 + .30 * i, y1 - .145, 1.804 + .045 * 1), (.26, .22, .09), ((.72, .64, .48, 1), (.44, .50, .34, 1), (.62, .30, .20, 1))[i], yaw=(-3, 4, 2)[i], ch=.025)   # folded cloth
+    s.emit()
+    w = Shape("Spare_Tapestry", 50)                       # one of hers, on the wall behind the door
+    with W.on_wall(w, 'S', y0 - .002), w.at((4.62, 0, 2.02)): T.hanging(w, .70, 1.10, (.70, .60, .42, 1), pieces=((T.rect(-.31, .31, -.18, -.05), (.40, .46, .52, 1)), (T.disc(.06, -.48, .19), (.62, .30, .20, 1)), (T.disc(.09, -.46, .12), (.80, .70, .48, 1)), (T.rect(-.32, .06, -.80, -.69), (.44, .50, .34, 1)), (T.rect(-.06, .32, -.96, -.86), (.62, .30, .20, 1))), seed=3)
+    w.emit(); l = Shape("Spare_Lamp", 40); l.lathe([(0, -.17), (.05, -.165), (.095, -.12), (.105, -.07), (.085, -.035), (.065, -.025), (.065, 0), (0, 0)], [(.92, .86, .70, 1)] * 5 + [R.BRASS] * 3, 22, 'z', (-4.25, 4.9, CEIL)); l.emit()
+    v = Shape("Spare_Sill_Plant", 60); a = P.pot(v, XW + .02, 5.66, WWIN[2] + .012, r=.055, h=.095); P.bushy(v, XW + .04, 5.66, a, h=.18, r=.10, n=40, seed=71, size=.05); v.emit()
+
+
+def loom():
+    """a four-post floor loom, its breast to the kitchen, a cloth growing on it; the bench she sits on"""
+    s = Shape("Loom_Frame", 40); c = (.58, .42, .26, 1); x0, x1, yb, yf = -5.28, -4.14, 2.36, 3.30; xm = (x0 + x1) / 2; ym = 2.80
+    for x in (x0, x1):
+        for y, h in ((yb, .92), (yf, .92)): s.box((x, y, h / 2), (.055, .065, h), c, ch=.006)
+        s.box((x, ym, .68), (.055, .08, 1.36), c, ch=.006)
+        for z in (.16, .84): s.box((x, (yb + yf) / 2, z), (.045, yf - yb, .07), shade(c, .94), ch=.005)
+        s.bar((x, yb + .03, .20), (x, ym - .03, .80), .035, .03, shade(c, .9))
+    for y, z, h in ((yb, .18, .07), (yf, .18, .07), (ym, 1.33, .09), (ym, 1.20, .05)): s.box((xm, y, z), (x1 - x0, .045, h), c, ch=.005)
+    L = x1 - x0 - .06
+    for y, z, r in ((yf + .03, .90, .030), (yb - .03, .90, .030), (yf - .05, .46, .045), (yb + .06, .46, .065)): s.rod((x0 - .03, y, z), (x1 + .03, y, z), r, shade(c, 1.1), 14)
+    for x in (x1 + .05,):                                # ratchet and handles
+        for y in (yf - .05, yb + .06): s.lathe([(0, -.012), (.085, -.012), (.085, .012), (0, .012)], shade(c, .8), 16, 'x', (x, y, .46)); [s.rod((x + .0, y, .46), (x, y + .15 * math.cos(a), .46 + .15 * math.sin(a)), .010, c, 7) for a in (.4, 1.97, 3.54, 5.11)]
+    # four shafts of heddles hung from the castle; the beater with its reed
+    for i in range(4):
+        y, dz = ym - .075 + .05 * i, (.03, -.03, .03, -.03)[i]
+        for z in (1.12, .64): s.box((xm, y, z + dz), (L - .06, .012, .032), shade(c, 1.15), ch=.002)
+        [s.box((lerp(x0 + .10, x1 - .10, j / 40), y, .88 + dz), (.003, .003, .47), (.80, .78, .72, 1), ch=0) for j in range(41)]; [s.rod((x, y, 1.13 + dz), (x, y, 1.31), .003, (.70, .62, .46, 1), 5) for x in (x0 + .25, x1 - .25)]
+    yb_ = yf - .24
+    for x in (x0 + .035, x1 - .035): s.bar((x, yb_ + .06, .20), (x, yb_, 1.10), .035, .045, c)
+    for z in (.82, 1.04): s.box((xm, yb_ + .005, z), (L - .05, .045, .055), shade(c, 1.06), ch=.005)
+    [s.box((lerp(x0 + .08, x1 - .08, j / 70), yb_ + .005, .93), (.003, .014, .17), R.STEEL, ch=0) for j in range(71)]
+    for i in range(4): s.bar((xm - .24 + .16 * i, yb + .10, .10), (xm - .24 + .16 * i, yf - .08, .07), .055, .022, shade(c, .85)); s.rod((xm - .24 + .16 * i, ym - .05, .085), (xm - .24 + .16 * i, ym - .05, .30), .003, (.70, .62, .46, 1), 5)
+    s.rod((x0, yb + .10, .105), (x1, yb + .10, .105), .014, c, 8); s.box((xm, ym - .05, .31), (L - .2, .02, .03), c, ch=.002); [s.rod((x, ym - .05, .31), (x, ym - .05, .60), .004, (.70, .62, .46, 1), 5) for x in (x0 + .2, x1 - .2)]; s.emit()
+    w = Shape("Loom_Warp", 40); xa, xb = x0 + .16, x1 - .16; CW_ = ((.72, .62, .42, 1), (.40, .46, .52, 1), (.62, .30, .20, 1), (.80, .74, .60, 1))
+    for j in range(64): x = lerp(xa, xb, j / 63); w.tube([(x, yb + .06, .525), (x, yb - .03, .931), (x, ym + .06, .90 + (.03 if j % 2 else -.02)), (x, yf - .26, .935)], .0022, CW_[(j // 8) % 4], 4)
+    w.emit(); k = Shape("Loom_Cloth_Woven", 50)           # curling bands nobody has a name for
+    def pic(a, b):
+        u, v = a * 7.2, b * 7.; q = math.sin(u * 1.1 + 1.7 * math.sin(v * .9)) + math.cos(v * 1.3 + 1.4 * math.sin(u * .7)); return CW_[0] if q > .9 else CW_[2] if q > .2 else CW_[1] if q > -.6 else CW_[3]
+    Pth = [(yf - .25, .937), (yf - .10, .936), (yf + .03, .933), (yf + .062, .90), (yf + .045, .80), (yf + .01, .66), (yf - .03, .51), (yf - .05, .508)]
+    def fn(a, b): t = b * (len(Pth) - 1); i = min(len(Pth) - 2, int(t)); return (lerp(xa, xb, a), lerp(Pth[i][0], Pth[i + 1][0], t - i), lerp(Pth[i][1], Pth[i + 1][1], t - i))
+    k.cloth(fn, 40, 30, .005, CW_[3], pic); k.emit()
+    h = Shape("Loom_Shuttle", 40)
+    with h.at((xm + .20, yf - .12, .955), 12): h.loft([[(x, r * .9 * math.cos(q), r * .55 * math.sin(q)) for q in [6.2832 * i / 10 for i in range(10)]] for x, r in ((-.17, .003), (-.13, .018), (-.05, .026), (.05, .026), (.13, .018), (.17, .003))], (.44, .28, .16, 1)); h.lathe([(0, -.05), (.014, -.05), (.016, 0), (.014, .05), (0, .05)], (.62, .30, .20, 1), 10, 'x', (0, 0, .012))
+    h.emit(); b = Shape("Loom_Bench", 40); b.box((xm, 3.80, .525), (.92, .28, .035), c, ch=.008)
+    for x in (xm - .40, xm + .40): b.box((x, 3.80, .255), (.035, .25, .51), c, ch=.005); b.box((x, 3.80, .03), (.05, .32, .05), c, ch=.006)
+    b.box((xm, 3.80, .20), (.80, .03, .08), c, ch=.004); g = random.Random(4)
+    for i in range(5): x = xm - .30 + .15 * i; q = CW_[i % 4]; b.lathe([(.006, 0), (.020, .004), (.012, .016), (.024, .05), (.022, .10), (.009, .135), (.005, .15)], [WOOD, WOOD, q, q, q, WOOD, WOOD], 14, 'z', (x, 3.84, .543)) if i % 2 else b.lump((x, 3.80, .543 + .045), .05, q, noise=.03, seed=i, n=12, m=8)
+    b.emit(); y = Shape("Yarn_Basket", 50); cx, cy = -3.80, 4.10 
+    for j in range(8): y.tube([(cx + (.17 + .006 * j) * math.cos(q), cy + (.17 + .006 * j) * math.sin(q), .016 + .030 * j) for q in [6.2832 * k_ / 24 for k_ in range(24)]], .016, shade((.60, .46, .28, 1), .9 + .14 * (j % 2)), 6, loop=True)
+    y.lathe([(0, .0), (.17, .0), (.17, .02), (0, .02)], (.4, .3, .2, 1), 20, 'z', (cx, cy, .0)); [y.lump((cx + .09 * math.cos(1.2 * i) * (i < 5), cy + .09 * math.sin(1.2 * i) * (i < 5), .20 + .06 * (i >= 5)), .084, ((.72, .62, .42, 1), (.40, .46, .52, 1), (.62, .30, .20, 1), (.80, .74, .60, 1), (.44, .50, .34, 1), (.56, .36, .44, 1))[i], noise=.03, seed=i, n=12, m=8) for i in range(6)]; y.emit()
+
+
+# ── dining room ────────────────────────────────────────────────────
+TX, TY = 3.28, 2.16                                        # the middle of the table
+def dining_room():
+    s = Shape("Dining_Table", 40); x, y, w, d = TX, TY, 1.56, .92; c = WOODD; g = random.Random(5)
+    for i in range(6): s.box((x, y - d / 2 + d * (i + .5) / 6, .742), (w - .12, d / 6 - .002, .036), shade(c, g.uniform(1., 1.25)), ch=.005)
+    for k in (-1, 1): s.box((x + k * (w / 2 - .03), y, .742), (.06, d, .038), shade(c, 1.1), ch=.006); [(s.box((x + k * (w / 2 - .09), y + q * (d / 2 - .09), .64), (.095, .095, .17), c, ch=.006), s.lathe([(.030, 0), (.046, .03), (.034, .07), (.046, .14), (.052, .34), (.036, .46), (.050, .50), (.036, .55)], c, 16, 'z', (x + k * (w / 2 - .09), y + q * (d / 2 - .09), 0))) for q in (-1, 1)]; s.box((x + k * (w / 2 - .09), y, .665), (.024, d - .26, .11), c, ch=.003); s.box((x, y + k * (d / 2 - .09), .665), (w - .26, .024, .11), c, ch=.003)
+    s.emit()
+    for i, (cx, cy, yw) in enumerate(((TX - .36, TY + .62, .03), (TX + .36, TY + .64, -.03), (TX - .36, TY - .62, math.pi + .03), (TX + .36, TY - .63, math.pi - .04))): dining_chair(i, cx, cy, math.degrees(yw))
+    t = Shape("Dining_Table_Things", 40); z = .762; t.cloth(lambda a, b: (TX + (a - .5) * 1.10, TY + (b - .5) * .36, z + .003 + .0015 * math.sin(a * 20)), 20, 8, .003, (.80, .74, .60, 1)); R.crock(t, TX, TY, z + .005, r=.075, h=.18, col=CERAMIC); P.bushy(t, TX, TY, z + .18, h=.26, r=.17, n=70, seed=19, size=.05, flowers=16, bloom=(.86, .80, .56, 1))
+    [(R.plate(t, TX + a, TY + b, z + .002, r=.115, col=CERAMIC), R.mug(t, TX + a + .20, TY + b + .02, z, CERAMIC, yaw=40)) for a, b in ((-.36, .30), (-.36, -.30))]; t.emit()
+    braided("Dining_Rug", TX, TY, 2.46, 2.20, (.60, .50, .35, 1), 0., (.50, .26, .22, 1))
+    p = Shape("Dining_Pendant", 40); x, y = TX, TY; CO = (.50, .36, .26, 1); p.lathe([(0, 0), (.07, 0), (.06, -.025), (.014, -.035), (0, -.035)][::-1], IRON, 18, 'z', (x, y, CEIL)); p.rod((x, y, 1.92), (x, y, CEIL - .03), .007, IRON, 8); p.lathe([(.030, 1.92), (.05, 1.89), (.06, 1.83), (.12, 1.79), (.20, 1.71), (.235, 1.64), (.24, 1.64), (.206, 1.715), (.125, 1.80), (.066, 1.845), (.056, 1.90), (.035, 1.93)][::-1], CO, 30, 'z', (x, y, 0), loop=True); p.lathe([(0, 1.655), (.03, 1.66), (.038, 1.685), (.020, 1.73), (.016, 1.80), (.016, 1.85), (.042, 1.87), (.042, 1.92), (0, 1.93)], [(.96, .90, .70, 1)] * 5 + [IRON] * 4, 14, 'z', (x, y, 0)); p.emit()
+    hutch(); sideboard()
+    I.make_real_bookcase("Cookbooks", PE[1] + .010, 1.06, '+X', w=1.0, h=1.30, d=.28, shelves=3, col=(.60, .56, .44, 1), seed=8, fill=('books', 'mixed', 'books'), top_things=(('plant', -.3, 0.), ('jar', .1, 0.), ('bowl', .34, 0.)))
+    for i, (yy, z, w, h, pc) in enumerate(((.78, 1.78, .30, .24, 'boat'), (1.16, 1.84, .24, .32, 'flower'), (1.50, 1.74, .22, .28, 'bayou'))): I.make_framed(f"Dining_Photo_{i}", (PE[1], yy, z), '+X', w, h, bar=.024, deep=.02, mat=.025, picture=pc, col=(WOODD, (.60, .48, .28, 1))[i % 2], seed=i + 40)
+
+
+def sideboard():
+    """under the street window: a low cream sideboard; on it a bowl, two candlesticks, one of Philip's pieces"""
+    s = Shape("Sideboard", 40); c = CREAM; x, w = (DINW[0] + DINW[1]) / 2, 1.46; h = .74
+    with s.at((x, YS + .03, 0), 180):
+        s.box((0, -.22, .40), (w, .42, .62), c, ch=.006); s.box((0, -.225, h - .016), (w + .06, .47, .032), shade(WOODD, 1.3), ch=.008); [s.box((a * (w / 2 - .035), -.22 + b * .175, .05), (.07, .07, .10), c, ch=.005) for a in (-1, 1) for b in (-1, 1)]; t = w / 3 - .012
+        for k in (-1, 0, 1):
+            u0, u1 = k * (w / 3) - t / 2, k * (w / 3) + t / 2; R.drawers(s, u0, u1, .54, .69, -.43, c)
+            R.cupboard_door(s, u0, u1, .12, .52, c, -.43, 1 if k < 0 else -1, seed=8 + k, chips=0)
+    s.emit(); t = Shape("Sideboard_Things", 40); z = h; y = .36
+    t.lathe([(0, 0), (.08, 0), (.14, .05), (.145, .06), (.135, .06), (.075, .012), (0, .01)], (.62, .44, .28, 1), 26, 'z', (x - .48, y, z)); [t.lump((x - .48 + .06 * math.cos(1.6 * i), y + .06 * math.sin(1.6 * i), z + .055), .034, ((.80, .60, .18, 1), (.60, .68, .28, 1))[i % 2], noise=.03, seed=i, n=10, m=7) for i in range(4)]
+    for i, (x_, h_) in enumerate(((x + .44, .17), (x + .57, .13))): R.candle(t, x_, y + .02 * i, z + .022, r=.014, h=h_, lit=False); t.lathe([(0, 0), (.045, 0), (.05, .01), (.022, .016), (.020, .03), (0, .03)], R.BRASS, 18, 'z', (x_, y + .02 * i, z))
+    t.emit(); d = Shape("Driftwood_Sculpture", 50); DR = (.62, .57, .50, 1); from _props.deep_desert import root
+    d.box((x, y, z + .018), (.24, .12, .034), shade(WOODD, 1.1), ch=.006); root(d, [(x - .02, y, z + .03), (x + .02, y + .01, z + .13), (x - .03, y, z + .24), (x + .05, y, z + .36)], .034, .012, DR, 4, n=10, fine=5); root(d, [(x - .01, y, z + .17), (x + .08, y - .01, z + .21), (x + .15, y, z + .30)], .020, .007, shade(DR, 1.08), 6, n=8); d.emit()
 
 
 # ── the back hall ──────────────────────────────────────────────────
@@ -612,9 +715,11 @@ def back_hall():
         u, v = a * 6.2, b * 8.6; q = math.sin(u + 1.9 * math.sin(v * .55 + .6)) + math.sin(v * .9 + 1.7 * math.cos(u * .8)) + .6 * math.sin(1.3 * (u - v)); return CC[4] if q > 1.5 else CC[1] if q > .7 else CC[2] if q > 0. else CC[3] if q > -.9 else CC[0]
     with W.on_wall(t, 'W', x0):
         u = 9.05; t.cloth(lambda a, b: (u + (a - .5) * w * (1 + .012 * math.sin(b * 6)), -.030 - .010 * math.sin(a * 9 + b * 2) * (1 - b) - .004 * (pic(a, b) in (CC[1], CC[2])), .72 + h * b), 46, 60, .010, CC[0], pic); t.rod((u - w / 2 - .07, -.030, .72 + h + .012), (u + w / 2 + .07, -.030, .72 + h + .012), .016, (.60, .54, .46, 1), 10); t.tube([(u - .45, -.03, 2.10), (u, -.012, 2.26), (u + .45, -.03, 2.10)], .004, (.60, .50, .34, 1), 5); [t.tube([(u - w / 2 + w * (i + .5) / 44, -.030, .725), (u - w / 2 + w * (i + .5) / 44 + .008 * math.sin(i * 2.), -.032, .725 - .07 - .02 * (i % 3))], [.004, .002], CC[i // 3 % 4], 5) for i in range(44)]
-    t.emit(); d, g = Shape("Back_Hall_Door", 40), Shape("Back_Hall_Door_Glass", 40)   # the spare room, shut, in the east wall before the stair
+    t.emit(); d, g = Shape("Back_Hall_Door", 40), Shape("Back_Hall_Door_Glass", 40)   # the bathroom, shut, in the east wall before the stair
     with W.on_wall(d, 'E', x1): R.casing(d, -8.46, -7.66, 0, 2.02, c_, y=0.)
     with d.at((x1 - .02, 8.46, .01), -90): R.panel_door(d, .80, 2.0, (.76, .72, .60, 1), t=.04, seed=12)
+    with W.on_wall(d, 'E', sx - .012): R.casing(d, -11.80, -11.14, 0, 1.70, c_, y=0., w=.075, head=.085)
+    with d.at((sx - .022, 11.80, .01), -90): R.panel_door(d, .66, 1.69, (.76, .72, .60, 1), t=.03, seed=18)
     d.emit(); d = Shape("Back_Door", 40)
     with W.on_wall(d, 'N', y1): R.frame(d, *BACK, 0., .15, .03, c_, foot=False); R.casing(d, *BACK, c_, y=0., seed=5); d.box((3.84, .08, .008), (.80, .20, .028), shade(WOOD, .9), ch=.006)
     with d.at((3.472, y1 + .055, .012), 0), g.at((3.472, y1 + .055, .012), 0):
@@ -629,9 +734,9 @@ def back_hall():
     from _props.deep_ramos import boot
     from _props.deep_in import Solid
     S = Solid(); [boot(S, x, y, 0., yw, (.24, .30, .24, 1), side=k, slump=.1) for x, y, yw, k in ((3.44, 7.60, .2, -1), (3.60, 7.58, .05, 1))]; S.emit("Garden_Boots")
-    I.make_coat_hooks("Back", (3.30, 7.92, 1.74), '+X', w=.70, hooks=4, col=WOOD, hang=(('shirt', 0, 0), ('shirt', 2, 2)), seed=4)
+    I.make_coat_hooks("Back", (3.30, 7.86, 1.74), '+X', w=1.04, hooks=4, col=WOOD, hang=(('shirt', 0, 0), ('shirt', 2, 2)), seed=4)
     h = Shape("Straw_Hat", 40)
-    with h.at((4.82, 7.395, 1.66), 180):
+    with h.at((4.82, 7.333, 1.66), 180):
         with h.at((0, 0, 0), 0, roll=90): h.lathe([(.0, .10), (.05, .10), (.088, .085), (.10, .03), (.105, .012), (.20, .0), (.21, -.004), (.20, -.008), (.10, .004), (.09, .07), (0, .09)], (.76, .64, .40, 1), 28); h.lathe([(.1005, .016), (.106, .016), (.102, .040), (.097, .040)], (.44, .26, .20, 1), 28, loop=True)
     h.emit()
 
@@ -645,7 +750,7 @@ def house_outside():
         for a, b, z0, z1 in L: F.box(a - .09, a, 0, .03, hz(z0) - .02, hz(z1) + .10, tr, skip=('-v',)); F.box(b, b + .09, 0, .03, hz(z0) - .02, hz(z1) + .10, tr, skip=('-v',)); F.box(a - .11, b + .11, 0, .045, hz(z1), hz(z1) + .11, tr, skip=('-v',)); (F.box(a - .12, b + .12, -.0, .09, hz(z0) - .05, hz(z0), tr, skip=('-v',)) if z0 > .1 else None)
     S_ = [LIVW, DINW, (FRONT[0], FRONT[1], 0., 2.46)]; F = s('-Y', 0., YS - .2); O._wall(F, XW - .2, XE + .2, .34, H, holes(S_), 'siding', col, 2, g); trimmed(F, S_); F.box(XW - .2, XE + .2, -.05, .01, -.2, .36, (.46, .42, .38, 1), skip=('-v',)); F.emit("Out_Wall_S")
     N_ = [(-SINKW[1], -SINKW[0], SINKW[2], SINKW[3])]; F = s('+Y', 0., YN + .2); O._wall(F, -3.15, -XW + .2, .34, H, holes(N_), 'siding', col, 2, g); trimmed(F, N_); F.box(-3.15, -XW + .2, -.05, .01, -.2, .36, (.46, .42, .38, 1), skip=('-v',)); F.emit("Out_Wall_N")
-    F = s('-X', XW - .2, 0.); O._wall(F, -YN - .2, -YS + .2, .34, H, [], 'siding', col, 1, g); O._gable_wall(F.sub(lambda q: (q[0] - 3.6, q[1], q[2])), 3.7, H, .62, 'siding', col, 1); F.box(-YN - .2, -YS + .2, -.05, .01, -.2, .36, (.46, .42, .38, 1), skip=('-v',)); F.emit("Out_Wall_W")
+    W_ = [neg(WWIN)]; F = s('-X', XW - .2, 0.); O._wall(F, -YN - .2, -YS + .2, .34, H, holes(W_), 'siding', col, 2, g); trimmed(F, W_); O._gable_wall(F.sub(lambda q: (q[0] - 3.6, q[1], q[2])), 3.7, H, .62, 'siding', col, 1); F.box(-YN - .2, -YS + .2, -.05, .01, -.2, .36, (.46, .42, .38, 1), skip=('-v',)); F.emit("Out_Wall_W")
     E_ = [EASTW]; F = s('+X', XE + .2, 0.); O._wall(F, YS - .2, YN + .2, .34, H, holes(E_), 'siding', col, 2, g); trimmed(F, E_); O._gable_wall(F.sub(lambda q: (q[0] + 3.6, q[1], q[2])), 3.7, H, .62, 'siding', col, 1); F.box(YS - .2, YN + .2, -.05, .01, -.2, .36, (.46, .42, .38, 1), skip=('-v',)); F.emit("Out_Wall_E")
     F = O.Shape(lambda q: (q[1], 3.6 + q[0], GR + q[2])); O._roof_gable(F, 3.7, H, .62, XW - .2, XE + .2, (.36, .35, .34, 1), 2, e=.45, gut=True); F.emit("Out_Roof")
     # the wing with the hall and the stair
@@ -800,7 +905,7 @@ def sinkhole():
 
 
 def main():
-    clear_scene(); street(); shell(); windows(); doors(); run(); sink(); stove(); counter_things(); fridge(); island(); kitchen_floor(); east_sill(); front_hall(); living_room(); dining_room(); back_hall(); house_outside(); back_step(); garden()
+    clear_scene(); street(); shell(); windows(); doors(); run(); sink(); stove(); counter_things(); fridge(); island(); kitchen_floor(); pantry(); sink_sill(); front_hall(); living_room(); spare_room(); dining_room(); back_hall(); house_outside(); back_step(); garden()
     out("roberts_kitchen", gamma=.66)
 
 

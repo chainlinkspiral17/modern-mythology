@@ -4527,3 +4527,18 @@ F.T.'s messages in the game's own phone across Maya's face while she read them o
 in the stage file now leaves the words in the box), a camera that ducked under a shop sign, a hand left on a door, a
 mouth behind the box. Keep what must be read in the upper two thirds. The stage never steps more than .05 s at a time,
 so the film needs `--fixed-fps 20` or the people move slower than the voices.
+
+**Lay a home out from how its people live, never from old paintings of it** (the Roberts house, 2027-01-01). Andy, on a
+house that had been built round ten paintings so that all ten could be kept: "Lots of illogical placements of furniture,
+and strange furniture at that. A fence in the house?" The paintings had carried the first set's mistakes along, and the
+"fence" was a loom standing in the sitting room with nobody able to sit at it. What holds now:
+1. Draw the plan first. Every piece answers three things: who uses it, from where, and what does it face? A sofa faces
+   something, a chair has room to be pulled out, a loom has its bench, its light and its yarn, a cupboard can be opened.
+2. Walk it. A body .46 m wide starts at the front door and has to reach every door, seat, window and cupboard; a spot
+   that can't be reached is a fault in the plan, not in the test. 90 cm is a way through, 60 cm the least beside a table.
+3. Look at each thing from across the room, in clay. If it could be something else (a loom a fence, a lidded can a
+   street bin, a dark box on a wall a television), change the thing or its place before writing a word about it.
+4. Name things in the painter's notes by what they are for ("the big wooden floor loom, a weaving loom with tight threads
+   and a half-woven cloth"), and give each its box, so that it is painted once and as itself.
+5. Two coats on a rail need a coat's width each. Names choose surfaces: a clay floor called Floor gets boards.
+6. Paintings that no longer fit are put away, not built around. Say so, with what they cost.

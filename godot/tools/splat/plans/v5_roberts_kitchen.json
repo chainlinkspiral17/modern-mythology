@@ -6,33 +6,38 @@
  "far": 22,
  "art": "assets/vn/plates/chapter_v5_ch06.jpg",
  "test": 4,
- "more": "Philip and Mackenzie Roberts's small old house at the edge of Graustark, Louisiana, on a clear morning: a kitchen, a living room and a dining room open to one another. Aged ochre-cream plaster walls, hairline cracks and rubbed patches, a mottled plaster ceiling with cream crown moulding and a dark wooden rail under it, rough dark brown timber posts and boxed beams, large square terracotta floor tiles with pale grout. Chipped cream-painted cupboards gone to bare wood at their edges, black iron knobs and cup pulls, thick scarred butcher-block tops, white square tiles behind them, a deep white fireclay sink with a plaid towel over its edge, a white enamel range, a cream hood boxed up to the ceiling, a tall rounded cream refrigerator, a long island of cream boards, galvanized bins, jute and faded red carpets, pots of herbs and trailing ivy everywhere. The living room: a linen sofa, an olive armchair, a dark bookcase, an upright wooden loom. The dining room: cream panelling to the height of the sill, a dark hutch of plates, a rough table. The front hall and the back hall are of the same plaster, with a worn pine floor in the back hall. Warm low morning sun comes in at the windows and lies in patches on floor and walls; the corners stay brown and soft. Outside the front door and the windows: a porch of mixed old timber, a pale green board house front, a gravel drive, a quiet street of small wooden houses with porches, great live oaks hung with Spanish moss, pale sky; behind the house raised cedar beds of tomato seedlings, a board fence with a cedar gate, washing on a line. Papers, notes and photographs carry only grey lines and soft shapes. The farther off, the paler, softer and simpler. No lettering anywhere but the words on the white mug.",
+ "more": "Philip and Mackenzie Roberts's small, much-loved old house at the edge of Graustark, Louisiana, on a clear morning: kitchen, living room, dining room and front hall open to one another, a small weaving room beside the kitchen, a back hall behind it. An ordinary lived-in family house: every piece of furniture is a plain, familiar household piece, whole and in use, and stands just where the first image has it. Aged ochre-cream plaster walls with hairline cracks and rubbed patches, a mottled plaster ceiling with cream crown moulding and a dark wooden rail under it, rough dark brown timber uprights and one dark beam, large square terracotta floor tiles with pale grout, worn dark pine boards in the weaving room and the back hall. THE KITCHEN: chipped cream-painted cupboards gone to bare wood at their edges, black iron knobs and cup pulls, thick scarred butcher-block tops, white square tiles behind them, a deep white fireclay sink with a plaid towel over its edge, a white enamel range, a cream hood boxed up to the ceiling, a tall rounded cream refrigerator, a cream island with a butcher-block top and two round wooden stools tucked under it, open cream shelves of home-canned jars, a braided runner on the tiles. THE LIVING ROOM: a linen sofa with a plaid throw under the window, an olive armchair, a low dark coffee table on a faded red patterned carpet, a brown wooden television set from the nineteen-seventies with its dull grey glass switched off and empty, a tall dark bookcase full of books, two lamps with cream shades. THE DINING ROOM: cream panelling to the height of the sill, a dark hutch of plates, a dark table with four plain wooden chairs on a round-cornered braided carpet, a cream sideboard. THE WEAVING ROOM: a big wooden floor loom, a working machine of pale oak posts and bars with cotton threads stretched tight across it and a half-woven cloth in cream, rust and blue rolled at its front; behind it shelves of yarn on cones and balls of wool. Warm low morning sun comes in at the windows and lies in patches on floor and walls; the corners stay brown and soft. Outside the front door and the windows: a porch of mixed old timber, a gravel drive, a quiet street of small wooden houses with porches, great live oaks hung with Spanish moss, pale sky; behind the house raised cedar beds of tomato seedlings, a board fence with a cedar gate, washing on a line. Papers, notes and photographs carry only grey lines and soft shapes. The farther off, the paler, softer and simpler. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare. No lettering anywhere.",
  "reach": 260,
  "stand": [
   [
-   -1.9,
+   -1.4,
    1.6,
-   -5.6
+   -5.7
   ],
   [
-   0.2,
    1.6,
-   -2.45
+   1.6,
+   -4.9
   ],
   [
-   -3.3,
+   -2.9,
    1.6,
-   -2.15
+   -2.6
   ],
   [
-   2.7,
+   2.0,
    1.6,
-   -3.1
+   -3.0
   ],
   [
    0,
    1.6,
-   -1.0
+   -1.2
+  ],
+  [
+   -3.4,
+   1.6,
+   -4.3
   ],
   [
    0,
@@ -66,9 +71,6 @@
   "Sill_Driftwood*",
   "ScreenDoor_Mesh*"
  ],
- "painted_on": [
-  "a0b0adf5f484"
- ],
  "once": [
   {
    "what": "the deep white sink",
@@ -83,7 +85,7 @@
    "wall": "N"
   },
   {
-   "what": "the dark bronze tap",
+   "what": "the dark bronze tap of the sink",
    "box": [
     -2.15,
     0.946,
@@ -107,7 +109,19 @@
    "wall": "N"
   },
   {
-   "what": "the white range",
+   "what": "the small red table radio on the windowsill",
+   "box": [
+    -1.795,
+    1.622,
+    -7.075,
+    -1.427,
+    2.122,
+    -6.915
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "the white enamel cooking range with its oven door",
    "box": [
     -0.4,
     -0.035,
@@ -119,7 +133,7 @@
    "wall": "N"
   },
   {
-   "what": "the boxed cream hood",
+   "what": "the cream cooker hood",
    "box": [
     -0.435,
     1.575,
@@ -131,7 +145,7 @@
    "wall": "N"
   },
   {
-   "what": "the tall rounded cream refrigerator",
+   "what": "the tall rounded cream refrigerator, door shut",
    "box": [
     1.69,
     -0.02,
@@ -143,7 +157,7 @@
    "wall": "N"
   },
   {
-   "what": "the ivy on the refrigerator",
+   "what": "the trailing ivy in a pot on the refrigerator",
    "box": [
     1.778,
     1.405,
@@ -155,7 +169,7 @@
    "wall": "N"
   },
   {
-   "what": "the doorway to the back hall",
+   "what": "the open doorway to the back hall",
    "box": [
     3.38,
     -0.02,
@@ -167,453 +181,317 @@
    "wall": "N"
   },
   {
-   "what": "the tall galvanized bin",
+   "what": "the small cream step-on kitchen bin with a domed lid",
    "box": [
-    4.449,
+    2.724,
     -0.02,
-    -6.298,
-    4.991,
-    0.912,
-    -5.802
+    -7.011,
+    3.076,
+    0.628,
+    -6.608
    ]
   },
   {
-   "what": "the small galvanized bin",
+   "what": "the cream kitchen island with a butcher-block top",
    "box": [
-    -1.616,
+    -1.17,
     -0.02,
-    -6.133,
-    -1.184,
-    0.532,
-    -5.747
+    -5.242,
+    0.77,
+    0.96,
+    -4.401
    ]
   },
   {
-   "what": "the long cream island",
+   "what": "the two round wooden stools at the island",
    "box": [
-    -0.699,
-    -0.02,
-    -4.98,
-    0.539,
-    1.03,
-    -2.15
-   ]
-  },
-  {
-   "what": "the small painted rack with pots of herbs on the island",
-   "box": [
-    0.082,
-    0.99,
-    -3.78,
-    0.462,
-    1.7,
-    -2.72
-   ]
-  },
-  {
-   "what": "the foil-covered casserole",
-   "box": [
-    0.016,
-    0.99,
-    -4.828,
-    0.524,
-    1.122,
-    -4.492
-   ]
-  },
-  {
-   "what": "the hanging shop light under the beam",
-   "box": [
-    -1.105,
-    1.977,
-    -2.63,
-    1.205,
-    2.19,
-    -2.48
-   ]
-  },
-  {
-   "what": "the round drum lamp on the ceiling",
-   "box": [
-    -0.45,
-    2.48,
-    -4.35,
-    -0.03,
-    2.74,
-    -3.93
-   ]
-  },
-  {
-   "what": "the braided mat at the sink",
-   "box": [
-    -2.8,
-    -0.024,
-    -6.313,
-    -1.76,
-    0.04,
-    -5.407
-   ]
-  },
-  {
-   "what": "the long braided runner at the range",
-   "box": [
-    -1.218,
-    -0.024,
-    -6.078,
-    1.418,
-    0.04,
-    -5.242
-   ]
-  },
-  {
-   "what": "the red carpet",
-   "box": [
-    -3.092,
-    -0.02,
-    -5.39,
-    -1.349,
-    0.047,
-    -4.248
-   ]
-  },
-  {
-   "what": "the ivy in a white pot in the corner",
-   "box": [
-    -5.402,
-    -0.068,
-    -6.954,
-    -4.678,
-    0.472,
-    -6.246
-   ]
-  },
-  {
-   "what": "the paper calendar",
-   "box": [
-    -5.42,
-    1.39,
-    -6.32,
-    -5.355,
-    2.05,
-    -5.88
-   ],
-   "wall": "W"
-  },
-  {
-   "what": "the eight-sided wall clock",
-   "box": [
-    -5.419,
-    1.952,
-    -4.228,
-    -5.32,
-    2.408,
-    -3.772
-   ],
-   "wall": "W"
-  },
-  {
-   "what": "the two small pictures",
-   "box": [
-    -1.259,
-    1.41,
-    -2.8,
-    -1.199,
-    2.195,
-    -2.47
-   ],
-   "wall": "W"
-  },
-  {
-   "what": "the five pictures over the grey chest",
-   "box": [
-    -1.405,
-    1.23,
-    -3.115,
-    -1.341,
-    2.43,
-    -1.3
-   ],
-   "wall": "E"
-  },
-  {
-   "what": "the grey enamel chest on its heater",
-   "box": [
-    -1.945,
-    -0.02,
-    -3.002,
-    -1.375,
-    1.08,
-    -2.268
-   ],
-   "wall": "E"
-  },
-  {
-   "what": "the linen sofa with a plaid throw",
-   "box": [
-    -5.342,
-    -0.02,
-    -1.106,
-    -3.065,
-    0.952,
-    -0.16
-   ],
-   "wall": "S"
-  },
-  {
-   "what": "the tall floor lamp",
-   "box": [
-    -3.34,
-    -0.02,
-    -0.66,
-    -2.82,
-    1.97,
-    -0.14
-   ]
-  },
-  {
-   "what": "the low dark table",
-   "box": [
-    -4.58,
-    -0.02,
-    -1.719,
-    -3.78,
-    0.842,
-    -1.061
-   ]
-  },
-  {
-   "what": "the olive armchair",
-   "box": [
-    -5.028,
-    -0.02,
-    -3.125,
-    -4.009,
-    0.94,
-    -2.166
-   ]
-  },
-  {
-   "what": "the small table with the lamp",
-   "box": [
-    -4.066,
-    -0.02,
-    -3.36,
-    -3.449,
-    1.064,
-    -2.824
-   ]
-  },
-  {
-   "what": "the tall bookcase",
-   "box": [
-    -5.43,
-    -0.02,
-    -2.44,
-    -5.04,
-    2.266,
-    -0.94
-   ],
-   "wall": "W"
-  },
-  {
-   "what": "the upright loom",
-   "box": [
-    -5.36,
-    -0.02,
-    -3.37,
-    -4.88,
-    1.525,
-    -2.69
-   ],
-   "wall": "W"
-  },
-  {
-   "what": "the cream drum with three books on it",
-   "box": [
-    -5.326,
-    -0.02,
-    -4.675,
-    -4.814,
-    0.541,
+    -0.826,
+    -0.022,
+    -4.605,
+    0.435,
+    0.678,
     -4.165
    ]
   },
   {
-   "what": "the red carpet on a braided rug",
+   "what": "the hanging lamp over the island",
    "box": [
-    -5.308,
-    -0.024,
-    -3.038,
-    -3.032,
-    0.065,
-    -0.322
-   ]
-  },
-  {
-   "what": "the living room window",
-   "box": [
-    -5.2,
-    1.1,
-    -0.25,
-    -3.33,
-    2.52,
-    0.2
-   ],
-   "wall": "S"
-  },
-  {
-   "what": "the dining table and its flowers",
-   "box": [
-    2.92,
-    -0.02,
-    -2.62,
-    4.48,
-    1.336,
-    -1.64
-   ]
-  },
-  {
-   "what": "the four wooden chairs",
-   "box": [
-    3.059,
-    -0.02,
-    -3.151,
-    4.28,
-    0.975,
-    -1.119
-   ]
-  },
-  {
-   "what": "the braided rug under the table",
-   "box": [
-    2.382,
-    -0.024,
-    -3.398,
-    4.978,
-    0.04,
-    -1.122
-   ]
-  },
-  {
-   "what": "the copper lamp over the table",
-   "box": [
-    3.79,
-    1.82,
-    -2.239,
-    4.31,
+    -0.46,
+    1.83,
+    -5.069,
+    0.06,
     2.74,
-    -1.721
+    -4.551
    ]
   },
   {
-   "what": "the dark hutch of plates",
+   "what": "the braided runner along the sink and range",
    "box": [
-    4.856,
-    -0.015,
-    -2.42,
-    5.436,
-    2.446,
-    -0.94
-   ],
-   "wall": "E"
+    -2.518,
+    -0.024,
+    -6.158,
+    0.618,
+    0.04,
+    -5.442
+   ]
   },
   {
-   "what": "the low cream cupboard with the hand pump",
+   "what": "the open cream pantry shelves of canned jars, sacks and baskets",
    "box": [
-    2.577,
+    5.085,
     -0.02,
-    -0.744,
-    4.205,
-    1.14,
-    -0.077
-   ],
-   "wall": "S"
-  },
-  {
-   "what": "the dining room window",
-   "box": [
-    2.55,
-    0.78,
-    -0.25,
-    4.35,
-    2.25,
-    0.2
-   ],
-   "wall": "S"
-  },
-  {
-   "what": "the wide east window",
-   "box": [
-    5.2,
-    0.92,
-    -4.45,
-    5.62,
-    2.38,
-    -2.72
+    -6.74,
+    5.405,
+    1.935,
+    -4.82
    ],
    "wall": "E"
   },
   {
-   "what": "the cream radio",
+   "what": "the paper calendar",
    "box": [
-    5.21,
-    0.989,
-    -3.315,
-    5.38,
-    1.227,
-    -2.965
-   ],
-   "wall": "E"
-  },
-  {
-   "what": "the low bookcase",
-   "box": [
-    1.263,
-    -0.02,
-    -1.54,
-    1.784,
-    1.595,
-    -0.46
+    -3.018,
+    1.25,
+    -5.69,
+    -2.941,
+    1.75,
+    -5.35
    ],
    "wall": "W"
   },
   {
-   "what": "the three pictures over the low bookcase",
+   "what": "the round wall clock",
    "box": [
-    1.341,
-    1.58,
-    -1.63,
-    1.401,
-    2.02,
-    -0.61
+    -3.01,
+    1.875,
+    -5.705,
+    -2.932,
+    2.245,
+    -5.335
    ],
    "wall": "W"
   },
   {
-   "what": "the open blue front door",
+   "what": "the door of the weaving room, standing open into that room",
    "box": [
-    0.418,
+    -3.904,
     -0.008,
-    -0.937,
-    0.96,
-    2.052,
-    -0.057
+    -3.946,
+    -3.07,
+    2.032,
+    -3.743
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "the big wooden floor loom, a weaving loom with tight threads and a half-woven cloth",
+   "box": [
+    -4.882,
+    -0.02,
+    -6.302,
+    -3.61,
+    1.395,
+    -5.148
    ]
   },
   {
-   "what": "the screen door",
+   "what": "the weaver's low bench in front of the loom, spools of yarn on it",
    "box": [
-    -0.555,
-    -0.04,
-    0.039,
-    0.555,
-    2.16,
-    0.193
+    -4.71,
+    -0.02,
+    -4.94,
+    -3.75,
+    0.713,
+    -4.58
+   ]
+  },
+  {
+   "what": "the round basket of balls of wool",
+   "box": [
+    -5.148,
+    -0.01,
+    -5.168,
+    -4.652,
+    0.375,
+    -4.672
+   ]
+  },
+  {
+   "what": "the low shelves of yarn cones and balls of wool",
+   "box": [
+    -5.125,
+    -0.02,
+    -7.12,
+    -3.375,
+    1.914,
+    -6.79
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "the small fringed tapestry",
+   "box": [
+    -5.04,
+    0.842,
+    -3.653,
+    -4.2,
+    2.206,
+    -3.558
    ],
    "wall": "S"
   },
   {
-   "what": "the small table by the door with keys and mail",
+   "what": "the window of the weaving room",
+   "box": [
+    -5.75,
+    1.0,
+    -6.15,
+    -5.35,
+    2.3,
+    -4.85
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "the linen sofa with a plaid throw",
+   "box": [
+    -5.302,
+    -0.02,
+    -1.118,
+    -3.025,
+    0.932,
+    -0.18
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "the olive armchair",
+   "box": [
+    -2.632,
+    -0.02,
+    -2.002,
+    -1.465,
+    0.925,
+    -0.883
+   ]
+  },
+  {
+   "what": "the low dark coffee table",
+   "box": [
+    -4.64,
+    -0.02,
+    -2.199,
+    -3.66,
+    0.462,
+    -1.621
+   ]
+  },
+  {
+   "what": "the red patterned carpet",
+   "box": [
+    -5.187,
+    -0.02,
+    -2.833,
+    -2.493,
+    0.047,
+    -0.888
+   ]
+  },
+  {
+   "what": "the old brown wooden television set with a dull grey switched-off screen, on its low cabinet",
+   "box": [
+    -4.63,
+    -0.01,
+    -3.425,
+    -3.49,
+    1.444,
+    -2.866
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "the two small framed pictures over the television",
+   "box": [
+    -4.89,
+    1.48,
+    -3.479,
+    -3.2,
+    1.93,
+    -3.419
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "the tall dark bookcase full of books",
+   "box": [
+    -5.43,
+    -0.02,
+    -2.67,
+    -5.04,
+    2.106,
+    -1.25
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "the big leafy plant in a pot in the corner",
+   "box": [
+    -5.45,
+    -0.02,
+    -3.492,
+    -4.572,
+    0.926,
+    -2.635
+   ]
+  },
+  {
+   "what": "the small table with a lamp at the end of the sofa",
+   "box": [
+    -3.106,
+    -0.02,
+    -0.78,
+    -2.58,
+    1.043,
+    -0.26
+   ]
+  },
+  {
+   "what": "the tall floor lamp with a cream shade",
+   "box": [
+    -1.9,
+    -0.02,
+    -0.7,
+    -1.42,
+    1.84,
+    -0.22
+   ]
+  },
+  {
+   "what": "the four framed pictures on the wall behind the armchair",
+   "box": [
+    -1.403,
+    1.34,
+    -1.99,
+    -1.341,
+    2.09,
+    -0.76
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "the living room window and its curtains",
+   "box": [
+    -5.224,
+    1.08,
+    -0.244,
+    -3.308,
+    2.522,
+    -0.131
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "the narrow hall table with letters on it",
    "box": [
     -1.234,
     -0.02,
@@ -625,7 +503,7 @@
    "wall": "W"
   },
   {
-   "what": "the mirror",
+   "what": "the wood-framed mirror over the hall table",
    "box": [
     -1.259,
     1.25,
@@ -637,19 +515,19 @@
    "wall": "W"
   },
   {
-   "what": "the coats on their hooks",
+   "what": "the two small framed photographs in the hall",
    "box": [
-    1.134,
-    1.715,
-    -1.84,
-    1.26,
-    1.845,
-    -1.02
+    -1.259,
+    1.21,
+    -1.68,
+    -1.2,
+    1.81,
+    -1.44
    ],
-   "wall": "E"
+   "wall": "W"
   },
   {
-   "what": "the bench",
+   "what": "the low shoe bench",
    "box": [
     0.842,
     -0.02,
@@ -661,19 +539,168 @@
    "wall": "E"
   },
   {
-   "what": "the woven hanging",
+   "what": "the row of coat hooks with a coat and a hat",
    "box": [
-    3.289,
-    0.595,
-    -9.63,
-    3.366,
-    2.284,
-    -8.47
+    1.066,
+    1.015,
+    -1.94,
+    1.26,
+    1.845,
+    -0.686
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "the green front door, standing open",
+   "box": [
+    0.425,
+    -0.008,
+    -0.741,
+    1.219,
+    2.052,
+    -0.065
+   ]
+  },
+  {
+   "what": "the narrow red runner in the hall",
+   "box": [
+    -0.5,
+    -0.02,
+    -3.027,
+    0.303,
+    0.047,
+    -0.933
+   ]
+  },
+  {
+   "what": "the lamp on the hall ceiling",
+   "box": [
+    -0.135,
+    2.51,
+    -1.134,
+    0.135,
+    2.74,
+    -0.866
+   ]
+  },
+  {
+   "what": "the dark dining table with a cream runner and a jug of flowers",
+   "box": [
+    2.48,
+    -0.02,
+    -2.64,
+    4.08,
+    1.291,
+    -1.68
+   ]
+  },
+  {
+   "what": "the four plain wooden dining chairs",
+   "box": [
+    2.663,
+    -0.02,
+    -3.057,
+    3.898,
+    0.975,
+    -1.271
+   ]
+  },
+  {
+   "what": "the hanging lamp over the dining table",
+   "box": [
+    3.02,
+    1.62,
+    -2.419,
+    3.54,
+    2.74,
+    -1.901
+   ]
+  },
+  {
+   "what": "the braided carpet under the dining table",
+   "box": [
+    2.032,
+    -0.024,
+    -3.278,
+    4.528,
+    0.04,
+    -1.042
+   ]
+  },
+  {
+   "what": "the tall dark hutch of plates and cups",
+   "box": [
+    4.856,
+    -0.015,
+    -2.42,
+    5.436,
+    2.185,
+    -0.94
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "the cream sideboard with a fruit bowl",
+   "box": [
+    2.67,
+    -0.02,
+    -0.632,
+    4.23,
+    0.962,
+    -0.1
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "the low narrow shelf of cookbooks with a plant on it",
+   "box": [
+    1.263,
+    -0.02,
+    -1.6,
+    1.784,
+    1.595,
+    -0.52
    ],
    "wall": "W"
   },
   {
-   "what": "the narrow stair",
+   "what": "the three framed photographs in the dining room",
+   "box": [
+    1.341,
+    1.58,
+    -1.63,
+    1.401,
+    2.02,
+    -0.61
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "the wide east window over its plant shelf",
+   "box": [
+    5.1,
+    0.9,
+    -4.45,
+    5.75,
+    2.3,
+    -2.55
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "the dining room's street window and its curtains",
+   "box": [
+    2.506,
+    0.74,
+    -0.244,
+    4.392,
+    2.252,
+    -0.131
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "the wooden stair going up, a low door under it",
    "box": [
     4.248,
     -0.03,
@@ -685,7 +712,19 @@
    "wall": "E"
   },
   {
-   "what": "the green back door with its bolts",
+   "what": "the long dull woven tapestry in the back hall",
+   "box": [
+    3.289,
+    0.595,
+    -9.63,
+    3.366,
+    2.284,
+    -8.47
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "the back door to the garden",
    "box": [
     3.28,
     -0.026,
@@ -697,262 +736,226 @@
    "wall": "N"
   },
   {
-   "what": "the white shut door",
+   "what": "the long braided runner in the back hall",
    "box": [
-    3.552,
-    -0.02,
-    -12.097,
-    5.282,
-    2.189,
-    -7.5
+    3.452,
+    -0.024,
+    -10.868,
+    4.148,
+    0.04,
+    -7.832
+   ]
+  },
+  {
+   "what": "the lamp on the back hall ceiling",
+   "box": [
+    3.69,
+    2.55,
+    -8.81,
+    3.91,
+    2.74,
+    -8.59
+   ]
+  },
+  {
+   "what": "the coats on hooks",
+   "box": [
+    3.28,
+    0.945,
+    -8.566,
+    3.46,
+    1.805,
+    -7.32
    ],
-   "wall": "E"
+   "wall": "W"
+  },
+  {
+   "what": "the work boots by the front door",
+   "box": [
+    -1.208,
+    -0.02,
+    -0.469,
+    -0.547,
+    0.297,
+    -0.252
+   ]
   }
  ],
  "angles": [
   {
-   "name": "along the sink to the fridge",
+   "name": "along the sink to the refrigerator",
    "at": [
-    -3.314,
-    1.718,
-    -5.186,
-    -0.181,
-    -1.448,
-    57.49
-   ],
-   "was": [
-    -3.1,
-    1.6,
-    -5.3,
-    -0.121,
-    -1.449,
-    62
-   ]
-  },
-  {
-   "name": "from the sink to the front door",
-   "at": [
-    -1.709,
-    1.56,
-    -5.416,
-    -0.123,
-    -2.579,
-    69.66
-   ],
-   "was": [
-    -1.9,
-    1.65,
-    -5.6,
-    -0.13,
-    -2.542,
-    64
-   ]
-  },
-  {
-   "name": "high, over the island",
-   "at": [
-    -5.25,
-    2.118,
-    -5.82,
-    -0.257,
-    -1.907,
-    46.68
-   ],
-   "was": [
-    -4.8,
-    2.3,
-    -5.6,
-    -0.287,
-    -1.926,
-    62
-   ]
-  },
-  {
-   "name": "from the living room to the island",
-   "at": [
-    -4.109,
-    1.721,
-    -2.25,
-    -0.144,
-    -0.923,
-    49.02
-   ],
-   "was": [
-    -3.0,
-    1.6,
-    -2.6,
-    -0.145,
-    -0.833,
-    64
-   ]
-  },
-  {
-   "name": "across the island to the sink",
-   "at": [
-    2.521,
-    1.506,
-    -2.094,
-    -0.102,
-    0.789,
-    60.76
-   ],
-   "was": [
-    2.8,
+    -2.8,
     1.62,
-    -2.1,
-    -0.093,
-    0.785,
-    62
-   ]
-  },
-  {
-   "name": "the sink and its window",
-   "at": [
-    -1.257,
-    1.571,
-    -4.7,
-    -0.186,
-    0.386,
-    64.26
-   ],
-   "was": [
-    -1.2,
-    1.55,
-    -4.7,
-    -0.197,
-    0.41,
-    62
-   ]
-  },
-  {
-   "name": "low, along the floor of the kitchen",
-   "at": [
-    1.804,
-    0.923,
-    -5.463,
-    -0.048,
-    1.65,
-    62.5
-   ],
-   "was": [
-    1.9,
-    0.85,
-    -5.5,
-    -0.012,
-    1.64,
-    62
-   ]
-  },
-  {
-   "name": "the living room and the loom",
-   "at": [
-    -1.953,
-    1.672,
-    -4.294,
-    -0.227,
-    2.348,
-    64.12
-   ],
-   "was": [
-    -1.9,
-    1.6,
-    -4.3,
-    -0.211,
-    2.356,
+    -5.62,
+    -0.13,
+    -1.36,
     66
    ]
   },
   {
-   "name": "the dining room",
+   "name": "from the hall into the kitchen",
    "at": [
-    1.247,
-    1.657,
-    -3.98,
-    -0.182,
-    -2.241,
-    59.53
-   ],
-   "was": [
-    1.5,
-    1.6,
-    -3.7,
-    -0.183,
-    -2.234,
-    64
+    0.95,
+    1.62,
+    -2.75,
+    -0.12,
+    0.36,
+    74
    ]
   },
   {
-   "name": "from the dining room to the stove",
+   "name": "the sink, its window and the radio",
    "at": [
-    3.921,
-    1.596,
-    -2.825,
-    -0.103,
-    1.047,
-    47.91
-   ],
-   "was": [
-    4.7,
-    1.6,
-    -4.3,
-    -0.122,
-    1.281,
-    60
+    -0.95,
+    1.62,
+    -5.35,
+    -0.1,
+    0.62,
+    70
    ]
   },
   {
-   "name": "the pictures between the two rooms, from the table",
+   "name": "from the pantry shelves across the kitchen",
    "at": [
-    3.7,
-    1.717,
+    4.75,
+    1.7,
+    -5.3,
+    -0.16,
+    1.66,
+    76
+   ]
+  },
+  {
+   "name": "low, along the kitchen floor",
+   "at": [
+    3.05,
+    0.72,
+    -4.95,
+    0.0,
+    1.52,
+    72
+   ]
+  },
+  {
+   "name": "the living room from the hall",
+   "at": [
+    -1.5,
+    1.66,
+    -3.2,
+    -0.22,
+    2.25,
+    78
+   ]
+  },
+  {
+   "name": "from the sofa to the television",
+   "at": [
+    -3.3,
+    1.55,
+    -0.75,
+    -0.12,
+    0.35,
+    80
+   ]
+  },
+  {
+   "name": "from the bookcase to the armchair and the hall",
+   "at": [
+    -4.95,
+    1.68,
+    -2.95,
+    -0.2,
+    -2.2,
+    78
+   ]
+  },
+  {
+   "name": "the spare room from its door",
+   "at": [
+    -3.42,
+    1.7,
+    -4.02,
+    -0.24,
+    0.66,
+    82
+   ]
+  },
+  {
+   "name": "the spare room, from the shelves to the door",
+   "at": [
+    -5.05,
+    1.75,
+    -6.5,
+    -0.22,
+    -2.45,
+    84
+   ]
+  },
+  {
+   "name": "the dining room from the hall",
+   "at": [
+    1.55,
+    1.66,
+    -3.15,
+    -0.17,
+    -2.3,
+    76
+   ]
+  },
+  {
+   "name": "from the street window to the kitchen",
+   "at": [
+    4.75,
+    1.7,
+    -0.75,
+    -0.14,
+    0.72,
+    78
+   ]
+  },
+  {
+   "name": "from the east window to the hall",
+   "at": [
+    4.95,
+    1.7,
     -3.45,
-    -0.249,
-    2.071,
-    76.0
+    -0.18,
+    2.05,
+    76
    ]
   },
   {
-   "name": "from the sofa to the chest and the kitchen",
+   "name": "the pantry shelves and the door to the back hall",
    "at": [
-    -4.767,
-    1.982,
-    -0.4,
-    -0.147,
-    -0.699,
-    76.0
-   ]
-  },
-  {
-   "name": "the door to the back hall, by the refrigerator",
-   "at": [
-    3.229,
-    1.711,
-    -3.081,
-    0.016,
-    -0.678,
-    76.0
+    1.75,
+    1.64,
+    -4.05,
+    -0.07,
+    -0.9,
+    76
    ]
   },
   {
    "name": "the front hall and the street",
    "at": [
-    0.422,
-    1.592,
-    -2.843,
-    -0.062,
-    3.042,
-    76.0
+    0.1,
+    1.6,
+    -3.25,
+    -0.09,
+    3.1,
+    76
    ]
   },
   {
    "name": "from the front door into the house",
    "at": [
-    -0.274,
-    1.83,
-    0.078,
-    -0.076,
-    -0.216,
-    76.0
+    -0.28,
+    1.72,
+    -0.22,
+    -0.08,
+    -0.06,
+    78
    ]
   },
   {
@@ -969,12 +972,23 @@
   {
    "name": "from the back door down the hall",
    "at": [
-    3.75,
-    1.6,
-    -11.9,
-    -0.12,
-    3.02,
-    76
+    3.62,
+    1.66,
+    -11.75,
+    -0.098,
+    -3.05,
+    80
+   ]
+  },
+  {
+   "name": "from the stairs to the kitchen door",
+   "at": [
+    4.75,
+    2.55,
+    -9.75,
+    -0.575,
+    2.687,
+    84
    ]
   },
   {
@@ -1031,40 +1045,51 @@
     1.0,
     76
    ]
+  },
+  {
+   "name": "the back of the house from the garden",
+   "at": [
+    -1.4,
+    1.9,
+    -14.3,
+    -0.058,
+    -2.554,
+    84
+   ]
   }
  ],
  "look": [
   [
-   -3.1,
+   -1.0,
    1.6,
-   -5.3,
-   -0.121,
-   -1.449,
-   54
+   -5.6,
+   -0.1,
+   -1.0,
+   60
   ],
   [
-   -2.76,
+   -0.4,
    1.6,
-   -4.73,
-   -0.127,
-   -1.311,
-   54
+   -5.75,
+   -0.1,
+   -1.25,
+   60
   ],
   [
-   -2.43,
-   1.52,
-   -5.29,
-   -0.121,
-   -1.426,
-   54
+   0.3,
+   1.6,
+   -5.7,
+   -0.1,
+   -1.5,
+   60
   ],
   [
-   -2.93,
-   1.61,
-   -5.93,
-   -0.129,
-   -1.586,
-   54
+   0.9,
+   1.6,
+   -5.6,
+   -0.1,
+   -1.8,
+   60
   ]
  ],
  "inside": true
