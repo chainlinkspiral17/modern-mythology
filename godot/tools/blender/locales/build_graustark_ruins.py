@@ -40,6 +40,11 @@ def void(x, y):
 
 
 def deep(x, y): return 9.5 + 12.5 * smooth(48., 32., math.hypot(x - CX, y - CY))
+def bowl(x, y):
+    """the sinkhole's floor dips in the middle and rises round it, so the water ends at a shore and not at the rim of a disc in the air. Nothing out in the arm toward the patched house: that is painted"""
+    d = math.hypot(x - CX - 2, y - CY - 2); return -.5 * smooth(16., 8., d) + (1. * smooth(8., 19., d * (.75 + .5 * noise(x * .09, y * .09, 8)))) * smooth(36., 27., d)
+
+
 def bayou(x): return -427. + 3.5 * math.sin(x * .045) + 1.5 * math.sin(x * .11 + 1)
 
 
@@ -58,9 +63,9 @@ def ground():
     s = Shape("Ground_Far", 50); x0, x1, y0, y1 = NEAR; N.land(s, x0 - 14 * 18, x1 + 14 * 18, y0 - 14 * 18, y1 + 14 * 18, 14., gz, lambda x, y: shade(earth(x, y), .98), skip=lambda x, y: x0 < x < x1 and y0 < y < y1); s.emit()
     s = Shape("Sink_Brink", 50)
     for L, ring in N.chains(cut, 1.05): N.brink(s, L, ring, void, gz, deep, seed=3)
-    s.emit(); s = Shape("Sink_Bottom", 50); fl = lambda x, y: -deep(x, y) + 1.6 * fbm(x * .16, y * .16, 21, 3) + 4.2 * smooth(-7.5, .5, void(x, y)) * (.5 + noise(x * .3, y * .3, 5))
+    s.emit(); s = Shape("Sink_Bottom", 50); fl = lambda x, y: -deep(x, y) + 1.6 * fbm(x * .16, y * .16, 21, 3) + 4.2 * smooth(-7.5, .5, void(x, y)) * (.5 + noise(x * .3, y * .3, 5)) + bowl(x, y)
     N.land(s, -32., 72., -380., -256., 2., fl, lambda x, y: shade((.34, .29, .25, 1), .55 + .5 * noise(x * .4, y * .4, 2)), lambda x, y: -void(x, y), at=-2.2); N.scree(s, lambda x, y: -9 < void(x, y) < -1.2, (-30, 62, -378, -262), 420, 5, z=fl, size=(.25, 1.5)); s.emit()
-    w = Shape("Sink_Water", 40); w.lathe([(0, -20.9), (17., -20.9)], (.06, .08, .09, 1), 40, 'z', (CX + 2, CY + 2, 0)); w.emit()
+    w = Shape("Sink_Water", 40); w.lathe([(0, -20.9), (26., -20.9)], (.06, .08, .09, 1), 40, 'z', (CX + 2, CY + 2, 0)); w.emit()
     g = random.Random(8); s = Shape("Sink_Wreckage", 40)      # what has gone in: slabs of street, a roof, dead trees
     for i, a in enumerate((-2.5, -2.05, -1.66, -1.1, -.7, -.2, .5, 1.3, 2.2, 2.9)):
         r = R0 - g.uniform(1.6, 5.); x, y = CX + r * math.cos(a), CY + r * math.sin(a); N.tipped(s, (x, y, -g.uniform(2.5, 9.)), g.uniform(4.5, 9), g.uniform(3.2, 5), .24, math.degrees(a) + g.uniform(-25, 25), g.uniform(28, 62), (.40, .39, .37, 1) if i % 2 else (.30, .30, .30, 1), seed=i)

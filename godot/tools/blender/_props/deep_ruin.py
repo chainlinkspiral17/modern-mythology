@@ -26,7 +26,7 @@ def blend(a, b, k): h = max(k - abs(a - b), 0.) / k; return min(a, b) - h * h * 
 def land(s, x0, x1, y0, y1, cell, z, col, f=None, at=0., skip=None):
     """a sheet of ground from x0..x1, y0..y1, cut along f == at (kept where f > at). Returns the cut as pairs of points"""
     nx, ny = max(1, round((x1 - x0) / cell)), max(1, round((y1 - y0) / cell)); X = [lerp(x0, x1, i / nx) for i in range(nx + 1)]; Y = [lerp(y0, y1, j / ny) for j in range(ny + 1)]
-    Z, FV = {}, {}; V, F, C, cut = [], [], [], []; ix = {}
+    Z, FV = {}, {}; V, F, C, cut, own = [], [], [], [], []; ix = {}
     def val(i, j):
         if (i, j) not in FV: FV[i, j] = f(X[i], Y[j]) - at if f else 1.
         return FV[i, j]
@@ -47,9 +47,27 @@ def land(s, x0, x1, y0, y1, cell, z, col, f=None, at=0., skip=None):
                 if (v[a] > 0) != (v[b] > 0): t = v[a] / (v[a] - v[b]); c = (lerp(pa[0], pb[0], t), lerp(pa[1], pb[1], t)); P.append(put(*c)); rim.append((c, v[a] > 0))
             P = [p for k, p in enumerate(P) if p != P[k - 1]]
             if len(P) < 3: continue
-            F.append(P); C.append(col(cx, cy))
+            F.append(P); C.append(col(cx, cy)); own.append(len(s.f) + len(F) - 1)
             if len(rim) == 2: cut.append((rim[0][0], rim[1][0]) if rim[0][1] else (rim[1][0], rim[0][0]))
-    s.add(V, F, C, closed=False); return cut
+    s.add(V, F, C, closed=False); _melt(s, set(own), col); return cut
+
+
+def _melt(s, own, col):
+    """the sheet's colour runs on from square to square (one colour a square reads as a tiled floor from above). It is laid on the mesh when the shape is
+    written, so a builder asks for nothing and its points stay where they are: paint laid on the set before still fits"""
+    write = s.emit
+    def emit(parent=None):
+        o = write(parent)
+        if o is None: return o
+        me = o.data; a = (me.vertex_colors if hasattr(me, "vertex_colors") else me.color_attributes)["Col"]; seen = {}      # the same door Shape.emit writes through: the other one reads a colour as linear, and pales it
+        for p in me.polygons:
+            if p.index not in own: continue
+            for i in p.loop_indices:
+                v = me.loops[i].vertex_index
+                if v not in seen: seen[v] = col(me.vertices[v].co.x, me.vertices[v].co.y)
+                a.data[i].color = seen[v]
+        return o
+    s.emit = emit
 
 
 def chains(cut, step=1.):
