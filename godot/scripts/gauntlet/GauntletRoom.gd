@@ -460,6 +460,11 @@ func _process(delta: float) -> void:
 			near_best = pull
 			best = m["on"]
 	hud.spots = list
+	hud.faces.clear()
+	for who: String in _sitting:
+		var f: Vector3 = stage.call("face_of", who)
+		if not cam.is_position_behind(f) and f.distance_to(cam.global_position) < 4.0:
+			hud.faces.append(cam.unproject_position(f) * k)
 	if not free:
 		best = ""
 	if best != hud.focus:
@@ -1264,7 +1269,7 @@ func _leap(e: Dictionary) -> void:
 	dog.set("wag", 1.0)
 	_tell([e["line"], "end_faith"])
 	var long := c.get_baked_length()
-	var secs := minf(long / 0.95, 4.2)                       # not all the way: the lights dip, and one is outside
+	var secs := minf(long / 0.95, 2.6 if by == "door" else 4.2)                       # not all the way: the lights dip, and one is outside
 	var t := 0.0
 	await _wait(0.5)
 	while t < secs and run == _run and is_inside_tree():

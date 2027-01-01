@@ -30,6 +30,7 @@ var menu_card := ""
 var menu_on := 0.0
 var talk: Array = []                      ## replies: [{say, text, hides}]
 var hand_open := false
+var faces: Array[Vector2] = []            ## where somebody's face is in the picture
 var hand_pick := 0
 var show_wants := 0.0
 var omen_line := ["", "", ""]             ## name, where, what it will do
@@ -151,9 +152,10 @@ func _draw() -> void:
 	var a := 1.0 - menu_on
 	if talk.is_empty() and not hand_open:
 		_draw_spots(a)
-	_draw_corner(a)
-	_draw_hand(a)
-	_draw_omen(a)
+	if String(night.get("over")) == "":              # on the way out nothing is counted any more
+		_draw_corner(a)
+		_draw_hand(a)
+		_draw_omen(a)
 	_draw_words()
 	if not talk.is_empty():
 		_draw_talk()
@@ -197,8 +199,12 @@ func _draw_spots(a: float) -> void:
 		if tag != "":
 			tall += 24.0
 			wide = maxf(wide, plain.get_string_size(tag, HORIZONTAL_ALIGNMENT_LEFT, -1, 19).x + 10)
-		var box := Rect2(at + Vector2(30, -26), Vector2(wide + 44, tall))
-		if box.end.x > size.x - 40:
+		var box := Rect2(at + Vector2(96 if s["kind"] == "person" else 30, -26), Vector2(wide + 44, tall))
+		var over := box.end.x > size.x - 40
+		if s["kind"] != "person":                              # never across somebody's face
+			for f: Vector2 in faces:
+				over = over or box.grow_individual(50, 60, 30, 60).has_point(f)
+		if over and at.x - 30 - box.size.x > 40:
 			box.position.x = at.x - 30 - box.size.x
 		box.position.y = clampf(box.position.y, 90.0, size.y - 250.0 - tall + 60.0)
 		_shade(box.grow_individual(50, 8, 50, 8), 0.72 * a)
