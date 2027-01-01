@@ -2205,6 +2205,7 @@
       "over": 3.59,
       "near": 0.1,
       "wing": "in",
+      "fine": 0.45,
       "cues": [
        {
         "prop": "jesse_typing_1",

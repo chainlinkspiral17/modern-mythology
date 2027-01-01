@@ -9658,6 +9658,7 @@
      -9
     ],
     "wing": "in",
+    "fine": 0.45,
     "cues": [
      {
       "prop": "elbow_mat",
@@ -10264,6 +10265,7 @@
      -9
     ],
     "wing": "in",
+    "fine": 0.45,
     "cues": [
      {
       "prop": "elbow_mat",

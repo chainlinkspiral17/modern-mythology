@@ -1340,6 +1340,7 @@
        -9
       ],
       "wing": "lot",
+      "fine": 0.45,
       "cues": [
        {
         "prop": "corolla",
@@ -1951,6 +1952,7 @@
        -9
       ],
       "wing": "lot",
+      "fine": 0.45,
       "cues": [
        {
         "prop": "corolla",
@@ -2408,6 +2410,7 @@
        -9
       ],
       "wing": "lot",
+      "fine": 0.45,
       "cues": [
        {
         "prop": "corolla",
@@ -2718,6 +2721,7 @@
        -9
       ],
       "wing": "lot",
+      "fine": 0.45,
       "cues": [
        {
         "prop": "corolla",
@@ -3476,6 +3480,7 @@
        -9
       ],
       "wing": "lot",
+      "fine": 0.45,
       "cues": [
        {
         "prop": "corolla",
@@ -3637,6 +3642,7 @@
        -9
       ],
       "wing": "lot",
+      "fine": 0.45,
       "cues": [
        {
         "prop": "corolla",
@@ -3946,6 +3952,7 @@
        -9
       ],
       "wing": "lot",
+      "fine": 0.45,
       "cues": [
        {
         "prop": "corolla",
