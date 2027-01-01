@@ -7933,6 +7933,57 @@
       "prompt_mode": "append"
     },
     {
+      "slug": "boy_on_porch",
+      "kind": "hero",
+      "name": "The boy on the porch",
+      "file": "boy_on_porch.glb",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "boy"
+      ],
+      "tag": "vol5 ch6 The Lovers · the boy on the Roberts' porch · Mrs. Theriot's grandson",
+      "aspect": "3:4",
+      "pose": "a-pose",
+      "prompt": "A boy of eight or nine on a Saturday morning errand for his grandmother in a small Louisiana town: slight, straight-backed, short dark brown hair with a cowlick, a solemn careful face, mouth closed. A faded mustard-yellow short-sleeve t-shirt with no picture on it, worn blue jeans with one grass-stained knee, white socks, scuffed grey canvas sneakers. Both hands empty, fingers relaxed and apart; nothing on his back, head or neck.",
+      "texture_prompt": "faded mustard-yellow cotton t-shirt, worn blue denim jeans, grey canvas sneakers with white rubber toes, short dark brown hair",
+      "notes": "SPARSE — the text gives only his age and the envelope; hair and clothes are a proposal, edit before spending credits. Hands EMPTY: the envelope is a prop of the scene, he hands it over.",
+      "canon": [
+        {
+          "src": "vol5/vol5_ch6_lovers.json",
+          "text": "A boy stood on the porch. Maybe eight. Maybe nine."
+        }
+      ],
+      "prompt_mode": "append"
+    },
+    {
+      "slug": "mrs_theriot",
+      "kind": "hero",
+      "name": "Mrs. Theriot",
+      "file": "mrs_theriot.glb",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "mrs_theriot",
+        "theriot"
+      ],
+      "tag": "vol5 ch6 The Lovers · at the wheel of the station wagon · the tight little wave",
+      "aspect": "3:4",
+      "pose": "a-pose",
+      "prompt": "Mrs. Theriot, about seventy, a widow in a small Louisiana town who volunteers to clear storm drains: lean, upright, weathered, short iron-grey hair combed back, lips pressed together, sorry about something. A washed-out blue denim shirt buttoned to the neck with the sleeves rolled once, a brown cardigan over it, plain tan trousers, flat brown shoes, a thin wedding band. No glasses, no bag, no jewellery that hangs. Both hands empty, fingers relaxed and apart.",
+      "texture_prompt": "washed-out blue denim shirt, brown wool cardigan, tan cotton trousers, brown leather flats, short iron-grey hair",
+      "notes": "SPARSE — the text gives only 'an older woman' from the storm-drain crew; the look is a proposal, edit before spending credits. Hands EMPTY: she sits at the wheel and waves.",
+      "canon": [
+        {
+          "src": "vol5/vol5_ch6_lovers.json",
+          "text": "an older woman Philip half-recognized"
+        }
+      ],
+      "prompt_mode": "append"
+    },
+    {
       "slug": "miriam_2025",
       "kind": "hero",
       "name": "Miriam (vol6, the courthouse)",

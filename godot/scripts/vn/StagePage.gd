@@ -47,11 +47,29 @@ func open(c: Dictionary) -> void:
 	_u = 1.0
 	_m.set_shader_parameter("done", float(_row))
 	var pad := bool(j.get("pad", false))
+	var bound := bool(j.get("bound", false))
+	if bound:
+		scale = Vector3.ONE * 0.74
 	if pad:                                  # yellow leaves, glued along the top under a dark band
 		_m.set_shader_parameter("paper", Color(0.86, 0.76, 0.42))
 		_slab(Vector3(WIDE, THICK, TALL), Vector3(0, 0.0016 + THICK * 0.5, 0), Color(0.72, 0.62, 0.33))
 		_slab(Vector3(WIDE + 0.001, THICK + 0.0034, 0.018), Vector3(0, 0.0022 + THICK * 0.5, -TALL * 0.5 + 0.0085), Color(0.23, 0.10, 0.075))
 		_slab(Vector3(WIDE, 0.0016, TALL), Vector3(0, 0.0008, 0), Color(0.36, 0.31, 0.25))
+	elif bound:                              # a small book in dark leather, open: the leaf on its left is full already
+		_m.set_shader_parameter("paper", Color(0.80, 0.71, 0.55))
+		for side: float in [0.0, -1.0]:
+			_slab(Vector3(WIDE + 0.008, 0.0040, TALL + 0.010), Vector3(side * (WIDE + 0.004), 0.0008, 0), Color(0.16, 0.10, 0.07))
+			_slab(Vector3(WIDE, THICK, TALL), Vector3(side * (WIDE + 0.002), 0.0016 + THICK * 0.5, 0), Color(0.78, 0.69, 0.53))
+		var old := MeshInstance3D.new()           # his small quick hand, all the way down
+		var leaf := PlaneMesh.new()
+		leaf.size = Vector2(WIDE, TALL)
+		old.mesh = leaf
+		var wrote := StandardMaterial3D.new()
+		wrote.albedo_texture = load("res://assets/art/hero/john_left.png")
+		wrote.roughness = 1.0
+		old.material_override = wrote
+		old.position = Vector3(-WIDE - 0.002, 0.0016 + THICK + 0.0005, 0)
+		add_child(old)
 	else:
 		var dark := Color(0.075, 0.07, 0.085)
 		_slab(Vector3(WIDE + 0.006, 0.0016, TALL + 0.006), Vector3(0.0, 0.0008, 0.0), dark)      # the back cover
@@ -71,7 +89,7 @@ func open(c: Dictionary) -> void:
 	q.mesh = st.commit()
 	q.material_override = _m
 	add_child(q)
-	for i in (0 if pad else 24):             # the wire
+	for i in (0 if pad or bound else 24):             # the wire
 		var ring := TorusMesh.new()
 		ring.inner_radius = 0.0052
 		ring.outer_radius = 0.0064

@@ -7,6 +7,16 @@ novel needs the most work.** Update this doc when an item ships or a
 blocking decision lands; future sessions should read it alongside
 CLAUDE.md's playbook list.
 
+## THE TAROT GAUNTLET FROM INSIDE THE DINER, draft 1 (2027-01-01)
+
+Andy: "a rebuilt tarot gauntlet starting with the diner and using the newest assets … a FPS view".
+
+The Leap, played standing in the painted diner: five places to stand, three breaths a turn, a guided first night. In the gallery's
+TAROT GAUNTLET list, first entry; the older scenarios stay under it. Its lines have a section of their own in the Voice Studio
+(1d). Rules, files and what was learned: `_GAUNTLET_DESIGN_PLAYBOOK.md`, 2027-01-01.
+
+Draft 2 targets: Andy's notes from playing; John's hands; the patron's face and voice; the other diner nights; then the next room.
+
 ## SOUND MAP: a granular instrument for the soundtrack (2026-12-26, night, draft 1)
 
 Andy: "I'd like to build something like crte's granular synthesis with music generation for modern mythology."

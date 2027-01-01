@@ -100,8 +100,9 @@ void fragment() {
 		v *= sign(v.y + 1e-6);
 	}
 	vec2 uv = UV / 1.632;
-	int layer = k < 8 ? k : (k == 20 ? 5 : k == 12 ? 7 : (k == 17 ? 4 : 2));
-	bool grained = k < 8 || k == 12 || k == 17 || k == 20;
+	int layer = k < 8 ? k : (k == 20 ? 5 : k == 12 ? 7 : (k == 17 ? 4 : (k == 22 ? 8 : (k == 23 ? 9 : 2))));      // 22, 23: a place's own stone, in courses and without joints (NAME.more.png)
+	bool grained = k < 8 || k == 12 || k == 17 || k == 20 || k == 22 || k == 23;
+	if (k > 21) { uv *= 0.5; }
 	float h = 0.5;
 	vec3 m = n;
 	if (grained) {
@@ -237,6 +238,7 @@ void fragment() {
 		vec3 hue = mix(base, vec3(dot(base, vec3(0.33))), 0.10) * fade_;
 		c = hue * (sl * dawn + ll * lamps + sunned(m, at, vec3(0.0), reach) + sun_light * sun * risen * (0.16 * max(dot(-m, normalize(sun_way)), 0.0) + 0.02)) * net;
 	}
+	if (k == 24) { c = own * 0.25 + own * (0.55 + 0.9 * soft2(UV * 7.0)) * mix(0.55, 1.6, step(0.0, dot(normalize(facing), to))) * min(lamps, 1.0); }      // church glass: the light behind it is stronger than the light on it
 	float open_ = clamp(dot(sl, vec3(0.33)) * 5.0, 0.0, 1.0);
 	if (clay > 0.5 && clay < 1.5) {
 		c = vec3(0.62) * (sl * dawn * 1.6 + vec3(dot(ll, vec3(0.33))) * lamps * 0.7);

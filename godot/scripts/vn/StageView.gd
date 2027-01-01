@@ -73,6 +73,8 @@ static func _with_set(d: Dictionary) -> Dictionary:
 		var laid: Array = (s["wings"][n] as Dictionary).get("laid", [])
 		if laid.size() == 2 and (s as Dictionary).has("rooms") and not SplatStage.PaintedSet.there(String(laid[0]), String(laid[1])):
 			return {}
+		if (s["wings"][n] as Dictionary).has("real") and bool(s.get("wings_only", false)) and not SplatStage.RealPlace.there(String(s["wings"][n]["real"])):
+			return {}
 		if (s["wings"][n] as Dictionary).has("relief") and not SplatStage.ReliefSet.there(String(s["wings"][n]["relief"][0]), String(s["wings"][n]["relief"][1])):
 			return {}
 	for who: String in s.get("cast", {}):         # and everybody in it: Andy's figures come from the Drive (tools/splat/chapter_files.py), so one can be missing

@@ -4551,3 +4551,42 @@ F.T.'s messages in the game's own phone across Maya's face while she read them o
 in the stage file now leaves the words in the box), a camera that ducked under a shop sign, a hand left on a door, a
 mouth behind the box. Keep what must be read in the upper two thirds. The stage never steps more than .05 s at a time,
 so the film needs `--fixed-fps 20` or the people move slower than the voices.
+
+**Lay a home out from how its people live, never from old paintings of it** (the Roberts house, 2027-01-01). Andy, on a
+house that had been built round ten paintings so that all ten could be kept: "Lots of illogical placements of furniture,
+and strange furniture at that. A fence in the house?" The paintings had carried the first set's mistakes along, and the
+"fence" was a loom standing in the sitting room with nobody able to sit at it. What holds now:
+1. Draw the plan first. Every piece answers three things: who uses it, from where, and what does it face? A sofa faces
+   something, a chair has room to be pulled out, a loom has its bench, its light and its yarn, a cupboard can be opened.
+2. Walk it. A body .46 m wide starts at the front door and has to reach every door, seat, window and cupboard; a spot
+   that can't be reached is a fault in the plan, not in the test. 90 cm is a way through, 60 cm the least beside a table.
+3. Look at each thing from across the room, in clay. If it could be something else (a loom a fence, a lidded can a
+   street bin, a dark box on a wall a television), change the thing or its place before writing a word about it.
+4. Name things in the painter's notes by what they are for ("the big wooden floor loom, a weaving loom with tight threads
+   and a half-woven cloth"), and give each its box, so that it is painted once and as itself.
+5. Two coats on a rail need a coat's width each. Names choose surfaces: a clay floor called Floor gets boards.
+6. Paintings that no longer fit are put away, not built around. Say so, with what they cost.
+
+**Major Arcana chapter 5: what the next chapter should know** (2027-01-01)
+- **Measure an elbow, don't guess it.** A suit's elbow read from the picture sat 4.5 cm low on two men, and then no
+  order brought a phone to the ear: the forearm was too long for its own upper arm. Shoulder to elbow and elbow to
+  wrist are within a few per cent of each other. Put the joint where the sleeve creases and try `lips` with a phone first.
+- **A hand on the face is told from the lips** (`"lips": [aside, up, out]`), never from the chest; it then holds when
+  the head turns. For a phone start from aside .12, up -.07, out -.07, and use the ear the camera can see.
+- **Loose sleeves have an inner sleeve** in models from a picture. Where the arm bends it comes through the outer one.
+  Fold it away above the cuff; keep a hand's breadth of it at the wrist.
+- **A neck or a hand in patches** (half skin, half pink) is paint, not shape: take the median of that skin and keep only
+  the small light and dark over it. Hands want the neck's tone or they read as somebody else's.
+- **Somebody in a moving car, filmed from outside**: `"along": "limo"` in the shot. The camera's own places are then
+  counted from the car, and the street goes by behind. A camera told to travel at the same speed never stays level.
+  Use the seat on the camera's side and the phone in the hand on the camera's side.
+- **A tablecloth or a cup with a black star in its middle** is light baked on the one point all its triangles share.
+  `dambrosios/table_tops.py` spreads the rim's light over it.
+- **A night room by day** needs no new paintings when the walls are painted evenly: take the lamps' pools down, give the
+  windows the painted river turned to day, and bake the light again from the windows (`dambrosios/day.py`).
+- **Baked glasses stand between the lens and a close-up** and show as a glowing box at the bottom of the picture. Go
+  round the table, don't lower the camera.
+- **A thing carried in one picture stays in the hand in the next** unless the next shot says so. `hiero.py`'s `tidy` names
+  everything a shot doesn't show as gone; do it for every act.
+- Coffee, tea and ink are flat discs with little shine: a turned surface took the window's light and went white.
+- A full page of writing is drawn with a pen (`things/john_page.py`), never as a row of dashes.

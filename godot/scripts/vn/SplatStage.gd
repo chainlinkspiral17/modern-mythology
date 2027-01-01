@@ -131,6 +131,7 @@ func open(spec: Dictionary) -> bool:
 			return false
 		_read_tops(String(spec["splat"]))
 		camera = _place.get("camera")
+		_place.visible = not bool(spec.get("wings_only", false))      # everything of this scene is played out of doors: it opens in the dark, not on the room that lends it its camera
 	marks = marks_of(String(spec["splat"])) if not spec.has("rooms") else []
 	_spec = spec
 	if spec.has("outlook") and FileAccess.file_exists(String(spec["outlook"]["picture"])):      # the street from the painting that looks out at it, where this machine has it
@@ -372,8 +373,12 @@ func _fetch(id: String) -> void:
 			there_.set_all(k, (Vector3(v[0], v[1], v[2]) if v.size() == 3 else Vector4(v[0], v[1], v[2], v[3])) if v is Array else float(v))
 		if w["real"].has("night"):
 			there_.night(w["real"]["night"])
+		if w["real"].has("sky_of"):              # another place's sky over this one: the same street at another hour
+			there_.set_all("sky", ImageTexture.create_from_image(RealPlace._picture(RealPlace.WHERE + String(w["real"]["sky_of"]) + ".sky.png")))
 		there_.sprinklers(w["real"].get("sprinklers", {}), w["real"].get("cracked", {}))
 		var settings := get_node_or_null("/root/Settings")
+		there_.lawn = float(w["real"].get("lawn", 1.0))
+		there_.near = float(w["real"].get("near", 1.0))       # a leafy place: its leaves and grass thin out sooner
 		there_.lighter({"balanced": 1, "fast": 2}.get(String(settings.get("detail_3d")), 0) if settings != null else 0)
 	if not w.has("wait") or bool(w.get("in", false)):
 		return
@@ -813,6 +818,9 @@ func _bring(id: String, c: Dictionary) -> void:
 		p.call("load_character", path, String(c.get("mood", "neutral")))
 		var fig: Node3D = p.get("_current_character")
 		fig.reparent(holder, false)
+		if c.has("times"):                      # everybody is brought to one height for their portrait: a child is so much of it
+			fig.scale *= float(c["times"])
+			fig.position *= float(c["times"])
 		for mi: MeshInstance3D in fig.find_children("*", "MeshInstance3D", true, false):
 			for i in mi.mesh.get_surface_count():
 				var m := mi.get_surface_override_material(i) as ShaderMaterial
@@ -1393,6 +1401,20 @@ func face_of(id: String) -> Vector3:
 ## their own and for a phone held near.
 const LAMPS := 7
 
+## a body far off is drawn with fewer corners; near by never, for the simplified face closes its lips with a stretched skin
+func _far_bodies() -> void:
+	if not bool(_spec.get("light_bodies", false)):      # a set asks for it; the others keep every corner
+		return
+	for id: String in _who:
+		var w: Dictionary = _who[id]
+		var far := camera.position.distance_to((w["node"] as Node3D).position) * tan(deg_to_rad(camera.fov * 0.5)) > 2.2      # smaller than a third of the picture's height
+		if w.has("far") and bool(w["far"]) == far:
+			continue
+		w["far"] = far
+		for each: Node in (w["node"] as Node3D).find_children("*", "GeometryInstance3D", true, false):
+			(each as GeometryInstance3D).lod_bias = 2.0 if far else (1.5 if String(each.name).begins_with("Body") else 100.0)      # clothes and hair: what changes is smaller than a dot
+
+
 func _deal_lamps() -> void:
 	var masks: Array[int] = []
 	masks.resize(_lamps.size())
@@ -1546,8 +1568,10 @@ func _process(real: float) -> void:
 	_hang(delta)
 	_breathe(delta)
 	_deal_lamps()
+	_far_bodies()
 	if _wing != "" and _wings[_wing]["place"] is RealPlace:
 		(_wings[_wing]["place"] as RealPlace).clock = _clock
+		(_wings[_wing]["place"] as RealPlace).roadless = bool(_shot.get("roadless", false))      # no road in this picture: its mirror rests
 		(_wings[_wing]["place"] as RealPlace).look(camera)
 	if city != null:
 		city.set("talking", _said < float(_track.get("len", 0.0)) and _speaker not in ["", "narrator"])
@@ -1684,7 +1708,12 @@ func _people(delta: float) -> void:
 					gaze.y = 0.5 * signf(to_eye.x)
 				w["eyes"] = (w.get("eyes", Vector2.ZERO) as Vector2).lerp(gaze, 1.0 if snap else 1.0 - exp(-14.0 * delta))
 				p.set("eye_aim", w["eyes"])
-			p.call("set_mouth", LipSync.sample(_track, _said) if talks and _track.has("curves") else {})
+			var says := LipSync.sample(_track, _said) if talks and _track.has("curves") else {}
+			if not talks and (w["act"] as Dictionary).has("goes_on"):      # somebody the story only tells us is talking: their lips go on, by a line of theirs ("goes_on": "scene/077.mp3")
+				var theirs := LipSync.track(VOICE + String(w["act"]["goes_on"]))
+				says = LipSync.sample(theirs, fmod(_clock, float(theirs.get("len", 1.0)) + 0.7))
+			p.call("set_mouth", says)
+			p.set("tic", maxf(0.0, sin(_clock * 17.0)) * (1.0 if fmod(_clock + 0.9, 2.3) < 0.36 else 0.0) * float((w["act"] as Dictionary).get("tic", 0.0)))      # a muscle by the eye that won't keep still
 			p.call("set_talk", FacePlay.SPEAK if talks else (FacePlay.LISTEN if on else FacePlay.IDLE), _track if on and _track.has("curves") else {}, _said, 0.0)
 		else:
 			b.set("talking", 0.35 + 0.2 * sin(_clock * 9.0) if talks else 0.0)
@@ -2002,6 +2031,9 @@ func _aim_camera() -> void:
 	if _shot.has("look_to"):
 		look = look.lerp(_point(_shot["look_to"]), u)
 	look = _steady(look)
+	if _props.has(String(_shot.get("along", ""))):       # {"along": "limo"}: the camera goes along with it, and "from", "to", "look" and "look_to" are counted from where it is
+		look += (_props[String(_shot["along"])] as Node3D).position
+		at += (_props[String(_shot["along"])] as Node3D).position
 	var hand := float(_shot.get("hand", 0.35))       # held by somebody who breathes
 	at += Vector3(sin(_clock * 0.9) + sin(_clock * 0.53 + 1.0), sin(_clock * 1.1 + 2.0) * 0.7, 0) * 0.004 * hand
 	camera.position = at

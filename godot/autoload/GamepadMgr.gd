@@ -122,6 +122,8 @@ func _unhandled_input(event: InputEvent) -> void:
 
 
 func _input(event: InputEvent) -> void:
+	if event is InputEventJoypadButton or event is InputEventJoypadMotion:
+		_touched[event.device] = true
 	# A real mouse taking over hides the virtual cursor instantly.
 	if event is InputEventMouseMotion and event.device != SYNTH_DEVICE:
 		if (event as InputEventMouseMotion).relative.length_squared() > 4.0:
@@ -133,20 +135,47 @@ func _input(event: InputEvent) -> void:
 # ── Per-frame · stick/d-pad polling ──────────────────────────────
 
 func _process(delta: float) -> void:
-	if Input.get_connected_joypads().is_empty():
+	if pads().is_empty():
 		return
 	_tick_dirs(delta)
 	_tick_cursor(delta)
 
 
+# (2027-01-01) Steam Input can hand the game a second, virtual pad and leave number 0 silent: whichever pad is touched counts
+var _touched: Dictionary = {}
+
+func pads() -> Array:
+	var out: Array = Input.get_connected_joypads()
+	for d: int in _touched:
+		if not out.has(d):
+			out.append(d)
+	return out
+
+
+func axis(which: JoyAxis) -> float:
+	var v := 0.0
+	for d: int in pads():
+		var x := Input.get_joy_axis(d, which)
+		if absf(x) > absf(v):
+			v = x
+	return v
+
+
+func held(button: JoyButton) -> bool:
+	for d: int in pads():
+		if Input.is_joy_button_pressed(d, button):
+			return true
+	return false
+
+
 func _dir_intent() -> Dictionary:
-	var lx := Input.get_joy_axis(0, JOY_AXIS_LEFT_X)
-	var ly := Input.get_joy_axis(0, JOY_AXIS_LEFT_Y)
+	var lx := axis(JOY_AXIS_LEFT_X)
+	var ly := axis(JOY_AXIS_LEFT_Y)
 	return {
-		"up": ly < -STICK_DEADZONE or Input.is_joy_button_pressed(0, JOY_BUTTON_DPAD_UP),
-		"down": ly > STICK_DEADZONE or Input.is_joy_button_pressed(0, JOY_BUTTON_DPAD_DOWN),
-		"left": lx < -STICK_DEADZONE or Input.is_joy_button_pressed(0, JOY_BUTTON_DPAD_LEFT),
-		"right": lx > STICK_DEADZONE or Input.is_joy_button_pressed(0, JOY_BUTTON_DPAD_RIGHT),
+		"up": ly < -STICK_DEADZONE or held(JOY_BUTTON_DPAD_UP),
+		"down": ly > STICK_DEADZONE or held(JOY_BUTTON_DPAD_DOWN),
+		"left": lx < -STICK_DEADZONE or held(JOY_BUTTON_DPAD_LEFT),
+		"right": lx > STICK_DEADZONE or held(JOY_BUTTON_DPAD_RIGHT),
 	}
 
 
@@ -193,8 +222,15 @@ func _tick_dirs(delta: float) -> void:
 
 
 func _tick_cursor(delta: float) -> void:
-	var rx := Input.get_joy_axis(0, JOY_AXIS_RIGHT_X)
-	var ry := Input.get_joy_axis(0, JOY_AXIS_RIGHT_Y)
+	# (2027-01-01) a surface one looks about in with the right stick (GauntletRoom.gd) keeps it for that
+	for n: Node in get_tree().get_nodes_in_group("looks_itself"):
+		if n is CanvasItem and (n as CanvasItem).is_visible_in_tree():
+			_cursor_active = false
+			if _cursor_dot != null:
+				_cursor_dot.visible = false
+			return
+	var rx := axis(JOY_AXIS_RIGHT_X)
+	var ry := axis(JOY_AXIS_RIGHT_Y)
 	var v := Vector2(rx, ry)
 	if v.length() < STICK_DEADZONE:
 		_cursor_idle += delta

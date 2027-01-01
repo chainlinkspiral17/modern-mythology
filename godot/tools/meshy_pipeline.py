@@ -3911,6 +3911,11 @@ def make_handler(runner, roster_path):
                 return self._json(voice_recast.needs(vol=g("vol") or None, what=g("what") or "both",
                                                      key=g("voice") or None,
                                                      summary_only=g("summary") == "1"))
+            if p == "/api/voice/gauntlet":
+                # (2027-01-01) the Voice Studio's TAROT GAUNTLET section: its scripts, and every line of one
+                import voice_recast
+                q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
+                return self._json(voice_recast.gauntlet((q.get("id") or [""])[0] or None))
             if p == "/api/voice/performance":
                 import voice_recast
                 q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)

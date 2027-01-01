@@ -3,8 +3,8 @@
 Used by voice_manifest.py, wire_voicelines.py and elevenlabs_render.py so
 all three agree on:
 
-  * which files are scenes  - every resources/scenes/vol*/*.json that is a
-    dict with "id" and "nodes" (this picks up meld_* scenes; index.json and
+  * which files are scenes  - every resources/scenes/vol*/*.json (and the tarot
+    gauntlet's scripts, resources/scenes/gauntlet/*.json) that is a dict with "id" and "nodes" (this picks up meld_* scenes; index.json and
     any non-scene JSON are skipped)
   * scene ordering          - alphabetical, or index.json play order
   * character keys          - char_key(), mirrored by charKey() in
@@ -256,8 +256,12 @@ def load_index():
     return data if isinstance(data, dict) else {}
 
 
+GAUNTLET = "gauntlet"      # the folder of the tarot gauntlet's scripts, and their group in the Voice Studio (1d)
+
+
 def find_scenes(patterns=None, vol_filter=None, index_order=False):
-    """Return [Path] of scene JSONs under resources/scenes/vol*/.
+    """Return [Path] of scene JSONs under resources/scenes/vol*/, then the
+    tarot gauntlet's (resources/scenes/gauntlet/, when no one volume is asked for).
 
     patterns     - fnmatch globs against the scene id (file stem); empty = all
     vol_filter   - int volume number, or None for every volume
@@ -268,10 +272,12 @@ def find_scenes(patterns=None, vol_filter=None, index_order=False):
     out = []
     vol_dirs = sorted(SCENES_ROOT.glob("vol*"),
                       key=lambda p: (int(re.sub(r"\D", "", p.name) or 0), p.name))
+    if vol_filter is None or vol_filter == GAUNTLET:
+        vol_dirs.append(SCENES_ROOT / GAUNTLET)
     for vol_dir in vol_dirs:
         if not vol_dir.is_dir():
             continue
-        if vol_filter is not None and vol_dir.name != f"vol{vol_filter}":
+        if vol_filter is not None and vol_dir.name not in (f"vol{vol_filter}", vol_filter):
             continue
         paths = []
         for path in sorted(vol_dir.glob("*.json")):

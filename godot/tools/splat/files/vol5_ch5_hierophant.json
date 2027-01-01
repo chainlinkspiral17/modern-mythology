@@ -1,0 +1,97 @@
+{
+ "title": "Chapter 5, The Hierophant",
+ "files": {
+  "assets/3d/splats/crow.bird.bin": {
+   "size": 899337,
+   "md5": "8d39662251718997643b73b99102c54f"
+  },
+  "assets/3d/splats/limo.car.bin": {
+   "size": 1222441,
+   "md5": "f1de63a77d40d740bbd145a2652d1bf5"
+  },
+  "assets/3d/splats/pigeon.bird.bin": {
+   "size": 973466,
+   "md5": "6b549f8c8714bc6d497454798a47ebef"
+  },
+  "assets/3d/splats/v5_armory_park.more.png": {
+   "size": 4518945,
+   "md5": "760aaf59102670ac3bc20131bd9ce0f9"
+  },
+  "assets/3d/splats/v5_armory_park.more_slope.png": {
+   "size": 2096232,
+   "md5": "0075661b23a4bfcf85b8cf28960ede38"
+  },
+  "assets/3d/splats/v5_armory_park.real.bin": {
+   "size": 74830353,
+   "md5": "a1edd650b630168089021f38e53c2197",
+   "parts": 11
+  },
+  "assets/3d/splats/v5_armory_park.sky.png": {
+   "size": 2219613,
+   "md5": "c2eebdde218bbdec8d10f5180a6bba40"
+  },
+  "assets/3d/splats/v5_armory_park.tones.png": {
+   "size": 439,
+   "md5": "1086bce19ad38440e3247aaf0c58829f"
+  },
+  "assets/3d/splats/v5_dambrosios_day.set.bin": {
+   "size": 39917537,
+   "md5": "a6b02c572044e543161a83075a3c2292",
+   "parts": 6
+  },
+  "assets/3d/splats/v5_new_orleans_office.set.bin": {
+   "size": 30205349,
+   "md5": "f75f72e66e4539f537e172236bd204a7",
+   "parts": 5
+  },
+  "assets/3d/splats/v5_st_jude.more.png": {
+   "size": 4518945,
+   "md5": "760aaf59102670ac3bc20131bd9ce0f9"
+  },
+  "assets/3d/splats/v5_st_jude.more_slope.png": {
+   "size": 2096232,
+   "md5": "0075661b23a4bfcf85b8cf28960ede38"
+  },
+  "assets/3d/splats/v5_st_jude.real.bin": {
+   "size": 84963121,
+   "md5": "81ae3ea1d1271a2dcbeccd192dc45c0b",
+   "parts": 13
+  },
+  "assets/3d/splats/v5_st_jude.sky.png": {
+   "size": 2153583,
+   "md5": "3922c3242b61ca4d84ea98de5c77a69c"
+  },
+  "assets/art/hero/john_left.png": {
+   "size": 1852173,
+   "md5": "548a3b398842e072846b75ba594c1f06"
+  },
+  "assets/art/hero/john_page.png": {
+   "size": 103447,
+   "md5": "e96916811bd838c9868b2a1687e67e8a"
+  },
+  "assets/audio/sfx/vn/vn_car_door.wav": {
+   "size": 52964,
+   "md5": "76c15b99334334d735795643acb24834"
+  },
+  "assets/audio/sfx/vn/vn_clap.wav": {
+   "size": 44144,
+   "md5": "59d4797a4abbb44190a6e943a793185b"
+  },
+  "assets/audio/sfx/vn/vn_cup_down.wav": {
+   "size": 49910,
+   "md5": "4dba08a97b8612ddffeb307b875e532b"
+  },
+  "assets/audio/sfx/vn/vn_paper.wav": {
+   "size": 102830,
+   "md5": "f11f443ab2bffff20bfff8d5480ad030"
+  },
+  "assets/audio/sfx/vn/vn_pour.wav": {
+   "size": 202902,
+   "md5": "a8d580bc6a378cfec6ee114b83f689a2"
+  },
+  "assets/audio/sfx/vn/vn_pull_away.wav": {
+   "size": 335204,
+   "md5": "7ef6164e86a6780ff7abfc076af0c6a0"
+  }
+ }
+}

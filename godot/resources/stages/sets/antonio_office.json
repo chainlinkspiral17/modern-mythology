@@ -1,0 +1,170 @@
+{
+ "_note": "Antonio's office over Ember & Ash in New Orleans, for chapters 5, 7 and 20 of Major Arcana: Andy's fourteen paintings on the room that is really there. Metres are the set's: the desk x -.65 to .75, z -2.46 to -1.70, his chair north of it, the leaded window south (z -0.10), the file cabinet east.",
+ "light_bodies": true, "splat": "res://assets/3d/splats/v5_new_orleans_office.walk.bin",
+ "light": {
+  "ambient": [
+   0.8,
+   0.64,
+   0.46
+  ],
+  "ambient_energy": 0.55,
+  "lamps": []
+ },
+ "cast": {
+  "antonio": {
+   "model": "antonio_live",
+   "at": [
+    0,
+    0,
+    30
+   ],
+   "yaw": 0,
+   "here": false,
+   "give": 0.12,
+   "mood": "tired",
+   "lift": 0.1
+  }
+ },
+ "day": {
+  "glass": [
+   -0.95,
+   0.9,
+   0.9,
+   2.1,
+   -2.97
+  ],
+  "sun": [
+   0,
+   -0.2,
+   1
+  ],
+  "lamps": [
+   {
+    "at": [
+     0.85,
+     1.7,
+     -0.35
+    ],
+    "range": 3.6
+   },
+   {
+    "at": [
+     -0.9,
+     1.9,
+     -0.4
+    ],
+    "range": 3.0
+   },
+   {
+    "at": [
+     0.1,
+     2.3,
+     -2.2
+    ],
+    "range": 3.2
+   }
+  ],
+  "hours": [
+   {
+    "in": [
+     1,
+     1,
+     1
+    ],
+    "in_sat": 1,
+    "out": [
+     1,
+     1,
+     1
+    ],
+    "out_sat": 1,
+    "lift": [
+     0,
+     0,
+     0
+    ],
+    "sun": [
+     0,
+     0,
+     0
+    ],
+    "ambient": [
+     0.8,
+     0.64,
+     0.46,
+     0.55
+    ],
+    "lamps": [
+     [
+      1.5,
+      1,
+      0.74,
+      0.42
+     ],
+     [
+      0.9,
+      1,
+      0.78,
+      0.5
+     ],
+     [
+      0.6,
+      1,
+      0.8,
+      0.58
+     ]
+    ]
+   },
+   {
+    "in": [
+     0.56,
+     0.49,
+     0.5
+    ],
+    "in_sat": 1,
+    "out": [
+     0.52,
+     0.4,
+     0.52
+    ],
+    "out_sat": 1,
+    "lift": [
+     0,
+     0,
+     0
+    ],
+    "sun": [
+     0,
+     0,
+     0
+    ],
+    "ambient": [
+     0.6,
+     0.5,
+     0.5,
+     0.42
+    ],
+    "lamps": [
+     [
+      0.95,
+      1,
+      0.62,
+      0.38
+     ],
+     [
+      0.45,
+      1,
+      0.6,
+      0.38
+     ],
+     [
+      0.35,
+      0.8,
+      0.62,
+      0.62
+     ]
+    ]
+   }
+  ]
+ }
+}

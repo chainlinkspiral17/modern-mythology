@@ -13,7 +13,9 @@
   "tools/splat/plans/diner_counter.json",
   "tools/splat/fixes/diner_counter.json",
   "tools/splat/paint_set.py",
-  "tools/splat/set_fix.py"
+  "tools/splat/set_fix.py",
+  "tools/splat/set_tidy.py",
+  "tools/splat/fixes/diner_counter.tidy.json"
  ],
  "steps": [
   {
@@ -44,6 +46,18 @@
    "diner_counter.fine.set.bin",
    "--godot",
    "{godot}"
+  ],
+  [
+   "{python}",
+   "tools/splat/set_tidy.py",
+   "--set",
+   "assets/3d/splats/diner_counter.fine.set.bin",
+   "--views",
+   "{angles}",
+   "--painted",
+   "{angles}/painted",
+   "--plan",
+   "tools/splat/fixes/diner_counter.tidy.json"
   ]
  ]
 }

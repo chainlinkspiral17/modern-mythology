@@ -1,0 +1,169 @@
+{
+ "_note": "The park by the old armory at dusk, for chapter 5 of Major Arcana. Metres: John's bench is about x -0.5, z 9; the bandstand x 8, z -9.6; the armory west; north is -z. The set's own x 230, y 2.92, z 336 is 0 here.",
+ "light_bodies": true, "splat": "res://assets/3d/splats/v5_new_orleans_office.walk.bin",
+ "wings_only": true,
+ "light": {
+  "ambient": [
+   0.8,
+   0.68,
+   0.64
+  ],
+  "ambient_energy": 0.9,
+  "lamps": [
+   {
+    "at": [
+     22,
+     10,
+     18
+    ],
+    "color": [
+     1,
+     0.74,
+     0.46
+    ],
+    "energy": 5.0,
+    "range": 70
+   }
+  ]
+ },
+ "cast": {
+  "john": {
+   "model": "john_frank_live",
+   "at": [
+    0,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "here": false,
+   "give": 0.12,
+   "mood": "tired",
+   "lift": 0.1
+  },
+  "paul": {
+   "model": "quentin_paul_live",
+   "at": [
+    0,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "here": false,
+   "give": 0.12,
+   "mood": "firm",
+   "lift": 0.1
+  }
+ },
+ "wings": {
+  "out": {
+   "real": "v5_armory_park",
+   "near": 0.5,
+   "lawn": 0.5,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "both": false,
+   "look": {},
+   "light": {
+    "ambient": [
+     0.8,
+     0.68,
+     0.64
+    ],
+    "ambient_energy": 0.9,
+    "lamps": [
+     {
+      "at": [
+       22,
+       10,
+       18
+      ],
+      "color": [
+       1,
+       0.74,
+       0.46
+      ],
+      "energy": 5.0,
+      "range": 70
+     }
+    ]
+   },
+   "ground": [
+    [
+     -45,
+     -40,
+     45,
+     40,
+     0.15,
+     0.15
+    ]
+   ]
+  },
+  "church": {
+   "real": "v5_st_jude",
+   "near": 0.5,
+   "lawn": 0.6,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "both": false,
+   "sky_of": "v5_armory_park",
+   "look": {
+    "wet": 0.22,
+    "exposure": 0.6,
+    "sun_light": [
+     1.0,
+     0.58,
+     0.34
+    ],
+    "lamps": 1.5
+   },
+   "light": {
+    "ambient": [
+     0.74,
+     0.58,
+     0.54
+    ],
+    "ambient_energy": 0.8,
+    "lamps": [
+     {
+      "at": [
+       22,
+       10,
+       18
+      ],
+      "color": [
+       1,
+       0.7,
+       0.44
+      ],
+      "energy": 3.4,
+      "range": 80
+     }
+    ]
+   },
+   "ground": [
+    [
+     -40,
+     -2.85,
+     40,
+     0.9,
+     0.125,
+     0.125
+    ],
+    [
+     -40,
+     0.9,
+     40,
+     8.6,
+     -0.02,
+     -0.02
+    ]
+   ]
+  }
+ }
+}

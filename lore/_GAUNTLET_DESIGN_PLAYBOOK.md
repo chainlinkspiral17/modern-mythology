@@ -174,6 +174,42 @@ BBS thread IDs: schema before content.
 
 ## Recent lessons
 
+### 2027-01-01 · THE ROOM: the gauntlet rebuilt from inside the diner, draft 1
+
+Andy: "a rebuilt tarot gauntlet starting with the diner and using the newest assets … a streamlined and playable version of the
+game with a FPS view, able to look around the fixed perspectives depending on the locale, with clear and and minimal UI to allow
+for choices. Easy first scenario should be a guided tutorial showing how the systems work for a few turns, then letting the
+players finish it. Any subsequent restarts will start fresh without the tutorial unless selected."
+
+The older board (TarotGauntletGame) stays as it is beside it. Where the new one lives:
+
+- `scripts/gauntlet/RoomNight.gd`: the rules, with no picture. `tools/gauntlet/night_bot.gd` plays 1,200 nights of it in a minute;
+  run it after changing a number. Aim for the easy night: careful always gets out, plain about two in three, random never.
+- `resources/games/gauntlet_room/the_leap.json` (a scenario: numbers, people, things, what the room does, cards, the guide) and
+  `room_diner.json` (a room: where one stands, how far one can look, the ways walked, where people come from and sit).
+- `scripts/gauntlet/GauntletRoom.gd` (the eye, hands on the controls, what each event looks like), `RoomHud.gd` (all that is drawn
+  flat), `RoomSigns.gd` (what the room does, in the room), `FaithDog.gd`.
+- `resources/scenes/gauntlet/gauntlet_the_leap.json`: every line, in a scene's shape, so the Voice Studio reads it (1d).
+
+What holds:
+
+- **One sentence a turn.** Three breaths; walking anywhere is one, doing anything is one; the room shows its next move and where;
+  going there and putting it right is one; then inertia goes up by one. Whatever could not be said in that sentence went: dice,
+  buying cards, sanity, the map, the log, the order queue, the turn limit. Threats became "what the room shows", the turn limit
+  became inertia, greet / listen / deliver / sit with became coffee and a true word.
+- **The room is the interface.** The grill smokes, the pane fogs, headlights come up, the tube ticks. The corner holds only a
+  clock, the breaths and six small marks. A label shows for the one thing looked at.
+- **The guide locks nothing away**: it only waits for the step it asked for, two turns long, and hands over in mid-night. A start
+  after the first is plain; both are on the title, the rest page and the end page.
+- **A person still on the way over is acted on by a dip of the lights**, never at the far end of the room.
+- **An ending needs somewhere to end.** The vestibule past the front door was never painted. The way out dips and comes up on the
+  dock, looking back at the lit boat with Faith at one's side. Only the view back at the boat is painted: keep the eye on it.
+- **Nothing is faked**: every mark sits on a thing of the real set; the props and the dog are models.
+
+Next (draft 2): Andy's notes from playing; John's own hands; a face that speaks for the patron; the Rush and the other diner
+nights on the same rules; then another room.
+
+
 ### 2026-12-23 (later) · the rooms and faces come from the visual novel
 
 - **Andy's call:** "Use the most up to date versions of scenes and

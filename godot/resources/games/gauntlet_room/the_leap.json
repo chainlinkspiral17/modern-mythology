@@ -1,0 +1,56 @@
+{
+ "_note": "THE LEAP, the easy night in the diner, for RoomNight.gd (the rules) and GauntletRoom.gd (the room). Lines are keys into resources/scenes/gauntlet/gauntlet_the_leap.json. Numbers are tuned with tools/gauntlet/night_bot.gd: run it after changing one.",
+ "id": "the_leap", "script": "gauntlet_the_leap", "set": "diner",
+ "breaths": 3, "inertia_full": 7, "need_seen": 2, "far_from": 5, "start": "counter",
+ "levels": {"3": "in_4", "4": "in_7", "5": "in_8", "6": "in_9"},
+ "things": {
+  "stick": {"one_of": "stick", "name": "The stick", "at": "kitchen", "line": "take_stick"},
+  "cloth": {"one_of": "cloth", "name": "The napkin", "at": "booth", "line": "take_cloth", "after": "stranger"},
+  "till": {"one_of": "small", "name": "What the till owes you", "at": "counter", "line": "take_till", "end": "end_till"},
+  "cassette": {"one_of": "small", "name": "A cassette with your name on it", "at": "booth", "line": "take_cassette", "end": "end_cassette"},
+  "penny": {"one_of": "small", "name": "The penny in your apron", "at": "door", "line": "take_penny", "end": "end_penny"}
+ },
+ "people": {
+  "stranger": {"name": "The stranger", "at": "booth", "comes": 1, "goes": 6, "give": "st_give", "go": "st_gone", "says": "st_go",
+   "hello": "st_hello", "replies": [
+    {"say": "st_r1", "back": "st_a1", "card": "hermit"}, {"say": "st_r2", "back": "st_a2", "card": "moon"}, {"say": "st_hide", "back": "st_hidden", "hides": true}]},
+  "frasier": {"name": "Frasier", "at": "counter", "comes": 2, "goes": 8, "come": "fr_in", "give": "fr_give", "says": "fr_go",
+   "hello": "fr_hello", "replies": [
+    {"say": "fr_r1", "back": "fr_a1", "card": "magician"}, {"say": "fr_r2", "back": "fr_a2", "card": "star"}, {"say": "fr_hide", "back": "fr_hidden", "hides": true}]},
+  "patron": {"name": "The patron", "at": "window", "comes": 4, "goes": 9, "come": "pa_in", "give": "pa_give", "go": "pa_gone",
+   "hello": "pa_hello", "replies": [
+    {"say": "pa_r1", "back": "pa_a1", "card": "justice"}, {"say": "pa_r2", "back": "pa_a2", "card": "star"}, {"say": "pa_hide", "back": "pa_hidden", "hides": true}]}
+ },
+ "omens": [
+  {"id": "tube", "where": "over booth six", "at": "booth", "name": "The tube is ticking", "fix": "Put a hand to it", "hit": {"breath": -1}},
+  {"id": "grill", "where": "behind the counter", "at": "counter", "name": "The grill is smoking", "fix": "Turn the gas down", "hit": {"inertia": 2}},
+  {"id": "river", "where": "on the end window", "at": "window", "name": "The wrong river", "fix": "Write in the fog", "hit": {"inertia": 2}},
+  {"id": "song", "where": "by booth six", "at": "booth", "name": "The song you've been humming", "fix": "Lean on the jukebox", "hit": {"inertia": 1, "cold": true}},
+  {"id": "bell", "where": "over the kitchen door", "at": "kitchen", "name": "The back bell", "fix": "Hold it still", "hit": {"inertia": 1, "sooner": 1}},
+  {"id": "lights", "where": "at the front door", "at": "door", "name": "Headlights in the lot", "fix": "Stand in the doorway", "hit": {"dog": true}},
+  {"id": "wipe", "where": "on the counter", "at": "counter", "name": "A ring on the counter", "fix": "Leave it there", "hit": {"inertia": 1, "back": "counter"}}
+ ],
+ "cards": {
+  "magician": {"name": "The Magician", "num": "I", "does": "Two more breaths"},
+  "hermit": {"name": "The Hermit", "num": "IX", "does": "Settle what the room is doing, from here"},
+  "moon": {"name": "The Moon", "num": "XVIII", "does": "This turn, inertia doesn't rise"},
+  "star": {"name": "The Star", "num": "XVII", "does": "Inertia down by two"},
+  "justice": {"name": "Justice", "num": "XI", "does": "A breath back, and inertia down by one"},
+  "strength": {"name": "Strength", "num": "VIII", "does": "Your next walk takes no breath"}
+ },
+ "doors": {"door": {"name": "The front door", "line": "leap_front"}, "booth": {"name": "The river side", "line": "leap_river"}},
+ "guide": [
+  {"say": "g_clock", "want": "look:clock", "on": "clock", "do": "Find the clock", "how": "{look} until you face it. The arrow shows which way."},
+  {"say": "g_breath", "want": "pour", "on": "coffee", "do": "Pour a coffee", "how": "Look at the pot on the counter, then {do}. It takes one breath."},
+  {"say": "g_walk", "want": "walk:booth", "on": "spot:booth", "do": "Walk to booth six", "how": "Look at its mark, then {do}. Walking anywhere takes one breath."},
+  {"say": "g_give", "want": "give:stranger", "on": "stranger", "do": "Give the stranger the coffee", "how": "Look at the stranger, then {do}."},
+  {"say": "g_wait", "want": "wait", "do": "Let the room move", "how": "Your breaths are gone. Press {wait} and the room takes its turn."},
+  {"say": "g_omen", "want": "settle", "on": "omen", "omen": "tube", "do": "Stop the tube ticking", "how": "Look up at the light over the booth, then {do} to put a hand to it."},
+  {"say": "g_talk", "want": "talk:stranger", "on": "stranger", "do": "Talk to the stranger", "how": "Look at the stranger, then {do}."},
+  {"say": "", "want": "seen:stranger", "on": "stranger", "do": "Say something true", "how": "{pick}, then {do}. Either of the first two will do. The last one is hiding.", "again": "The stranger still hasn't seen you. Look there and {do} to talk again."},
+  {"say": "g_seen", "want": "take:cloth", "on": "cloth", "do": "Take the napkin", "how": "Look down at it on the table, then {do}. A door wants three things you can carry, and this is one."},
+  {"say": "", "want": "wait", "do": "Let the room move", "how": "Press {wait}. Your breaths come back every turn."},
+  {"say": "", "want": "card", "do": "Play your card", "how": "{more} opens your cards, then {do} on one to play it. A card takes no breath."},
+  {"say": "g_free", "want": "", "do": "The rest of the night is yours", "how": "{wants} {more} shows this again."}
+ ]
+}
