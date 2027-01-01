@@ -213,7 +213,7 @@ def antonio_desk():
     def sheet(cx, cy, w, h, yaw, z, seed, lines=True, curl=.05):
         g = random.Random(seed)
         with s.at((cx, cy, z), yaw):
-            f = lambda a, b: ((a - .5) * w, (b - .5) * h, .002 + curl * (smooth(.80, 1., a) ** 2 * (.5 + .5 * b) + smooth(.14, 0., a) ** 2 * (1 - b) * .7)); s.cloth(f, 14, 8, .0012, PAPER)
+            f = lambda a, b: ((a - .5) * w, (b - .5) * h, .002 + curl * smooth(.16, 0., a) ** 2 * (1 - b)); s.cloth(f, 14, 8, .0012, PAPER)
             if not lines: return
             L = lambda a0, b0, a1, b1, k=.0022: s.add([(f(a, b)[0] + (k if b0 != b1 else 0) * q, f(a, b)[1] + (k if a0 != a1 else 0) * q, f(a, b)[2] + .0016) for a, b, q in ((a0, b0, -1), (a1, b1, -1), (a1, b1, 1), (a0, b0, 1))], [[0, 1, 2, 3] if a0 != a1 else [3, 2, 1, 0]], INK, closed=False)
             for e in (.06, .09): L(.16, e, .78, e); L(.16, 1 - e, .78, 1 - e)
@@ -228,7 +228,7 @@ def antonio_desk():
         s.emit()
     # the phone, face up
     s = Shape("Cell_Phone")
-    with s.at((x + .31, y - .10, DT + .008), -14): p = WK.fillet([(-.037, -.076), (.037, -.076), (.037, .076), (-.037, .076)], .010, 4, True); s.prism(p, .0085, (.10, .10, .11, 1), 'z', (0, 0, .0045)); s.prism([(a * .93, b * .965) for a, b in p], .0006, (.16, .22, .30, 1), 'z', (0, 0, .0091)); s.prism([(a * .40, .046 + b * .18) for a, b in p], .0005, (.34, .52, .60, 1), 'z', (0, 0, .0096)); [s.lathe([(0, 0), (.008, 0), (.008, .0006), (0, .0006)], c, 12, 'z', (a, -.046, .0094)) for a, c in ((-.018, (.70, .22, .18, 1)), (.018, (.26, .60, .34, 1)))]
+    with s.at((x + .30, y - .09, DT + .0085), -14): p = WK.fillet([(-.037, -.076), (.037, -.076), (.037, .076), (-.037, .076)], .010, 4, True); s.prism(p, .0085, (.10, .10, .11, 1), 'z', (0, 0, .0045)); s.prism([(a * .93, b * .965) for a, b in p], .0006, (.16, .22, .30, 1), 'z', (0, 0, .0091)); s.prism([(a * .40, .046 + b * .18) for a, b in p], .0005, (.34, .52, .60, 1), 'z', (0, 0, .0096)); [s.lathe([(0, 0), (.008, 0), (.008, .0006), (0, .0006)], c, 12, 'z', (a, -.046, .0094)) for a, c in ((-.018, (.70, .22, .18, 1)), (.018, (.26, .60, .34, 1)))]
     s.emit()
     bx, by = x - .24, y + .16; s = Shape("Bourbon_Bottle"); D.bottle(s, bx, by, DT, h=.29, r=.047, col=(.44, .23, .08, 1), label=(.84, .78, .62, 1), fill=.5); s.emit()
     s = Shape("Chipped_Glass")

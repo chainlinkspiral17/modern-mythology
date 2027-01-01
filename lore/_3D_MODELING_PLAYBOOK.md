@@ -399,6 +399,23 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2027-01-01 · Major Arcana 5: St. Jude's, the Armory Park, Antonio's office rebuilt solid
+
+- **A borrowed kit carries its own town's words.** `deep_gallatin.water_tower` paints HARMONY CREEK on the tank; two Louisiana sets had it until the
+  list of mesh names was read. `deep_graustark.unletter("Water_Tower")` takes it off. Read the names in the .glb for `*_Letters` before a set goes out.
+- **Build from a clean copy BEFORE the pictures.** `human_sculpt` sits in `tools/blender/locales`, so a builder that imports it works only when that
+  folder happens to be on the path. Put both `_BT` and the builder's own folder on `sys.path`.
+- **A building stands in a hole, not on the lawn.** `deep_graustark.Town` lays lawn and asphalt under everything; a floor at street level then shows
+  grass or flickers. Snap the nearest grid lines to the walls and delete the faces inside (see `street()` in build_new_orleans_office.py).
+- **Outer walls need the same windows as the inner ones.** A plain slab for the outside of the warehouse shut all six windows without a word.
+- **Take the old shots too.** The chapter's `shot_*` markers were photographed in the new room: the phone its close-up looks for lay under a curled plan.
+- **Coverage: let the angles move.** Starting from angles chosen by hand (92.8 %), nudging each in turn and keeping only what sees more reached 97 % in
+  70 seconds with no angle added. Keep angle 1 and the beautiful ones fixed.
+- **Plaster fallen off brick** is a skin with ragged holes (marching squares on a noise field) 16 mm before real bricks, not a colour: `skin()`.
+- **A painting of an earlier, simpler set rarely fits a richer one**, even when it looks right laid over it: St. Jude's angle 1 has 22 % of its outlines
+  in place (40 % is the line), nearly all of the loss in trees. `painted_on` keeps it; say so, and offer the repaint.
+
+
 ### 2026-12-31 · chapter 4 in the same office, relit to match the paintings (Major Arcana)
 
 - **Ask the shader what it was given.** Nothing polished had ever shone in the built rooms, however high the lamps in `shine` were set: this
