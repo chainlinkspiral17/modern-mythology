@@ -1,16 +1,256 @@
-{"title": "The park by the Old Armory, dusk", "order": 26, "preset": "graustark_armory_park", "far": 400, "art": "assets/vn/plates/chapter_v5_ch05.jpg", "test": 1, "more": "A small empty park beside the Old Armory in Graustark, humid Sunday dusk: a chipped park bench, an abandoned bandstand with peeling white posts and a green roof, cracked paths through dull grass, two old lamps, a big oak, and the long brick armory with its dark windows. Paint the whole town round it as far as the first image shows it: to the east and north quiet streets of small wooden houses with porches, a few windows lit, picket fences and live oaks, then sheds, a water tower and tall pines; to the south the highway with its poles, a few low brick shops, freight cars on the railway and a dark wood; to the west, past the armory, the levee and its trees. The farther off, the paler, softer and simpler. No lettering on the shops. The painting shows another place on the same Sunday: take its gold light going out, its colours and its hand.", "reach": 420, "add": "land_armory_park", "stand": [[235.2, 4.5, 350.2], [225.6, 4.6, 340.5], [237.6, 4.6, 331.6], [243.2, 4.5, 343.4], [238.0, 5.2, 326.4], [222, 4.5, 320.5]], "named": 6,
+{
+ "title": "The park by the Old Armory, dusk",
+ "order": 26,
+ "glb": "armory_park",
+ "far": 400,
+ "art": "assets/vn/plates/chapter_v5_ch05.jpg",
+ "test": 1,
+ "more": "A small empty park beside the Old Armory in a Louisiana river town, humid Sunday dusk: a chipped green bench, an abandoned bandstand with peeling white posts, a broken rail and a green roof, a vine up one corner, cracked paths through dull grass and fallen leaves, two old iron lamps, a big oak, and the long brick armory with its stepped front, its dark tall windows and its shut doors. Round it the whole town as far as the first image shows it: to the east and north quiet streets of small wooden houses with porches, a few windows lit, picket fences and live oaks; to the south the highway with its poles, a few low brick shops, freight cars on the railway and a dark wood; to the west, past the armory, the levee and the river. The farther off, the paler, softer and simpler. The painting shows another place on the same Sunday: take its gold light going out, its colours and its hand. No lettering anywhere.",
+ "reach": 420,
+ "stand": [
+  [
+   235.2,
+   4.5,
+   350.2
+  ],
+  [
+   225.6,
+   4.6,
+   340.5
+  ],
+  [
+   237.6,
+   4.6,
+   331.6
+  ],
+  [
+   243.2,
+   4.5,
+   343.4
+  ],
+  [
+   238.0,
+   5.2,
+   326.4
+  ],
+  [
+   222,
+   4.5,
+   320.5
+  ]
+ ],
+ "once": [
+  {
+   "what": "the bandstand",
+   "box": [
+    234.309,
+    2.78,
+    322.309,
+    241.691,
+    9.32,
+    330.141
+   ]
+  },
+  {
+   "what": "the long brick armory",
+   "box": [
+    186.6,
+    2.9,
+    320.8,
+    213.4,
+    15.4,
+    355.6
+   ]
+  },
+  {
+   "what": "John's chipped green bench",
+   "box": [
+    228.4,
+    2.9,
+    344.4,
+    230.6,
+    4.1,
+    345.7
+   ]
+  },
+  {
+   "what": "the young tree in the park's corner",
+   "box": [
+    214.291,
+    2.7,
+    317.731,
+    219.681,
+    9.264,
+    322.956
+   ]
+  },
+  {
+   "what": "the water tower",
+   "box": [
+    286.7,
+    2.9,
+    182.0,
+    297.5,
+    24.7,
+    194.0
+   ]
+  }
+ ],
  "angles": [
-  {"name": "the park and the town round it", "at": [256, 9.8, 359.5, -0.13, 0.76, 62]},
-  {"name": "John's bench and the bandstand", "at": [235.2, 4.5, 350.2, -0.033, 0.126, 62]},
-  {"name": "from behind the bench", "at": [227.2, 4.75, 348.4, -0.078, -0.469, 62]},
-  {"name": "out from inside the bandstand", "at": [238.4, 5.2, 328.7, -0.135, 2.693, 66]},
-  {"name": "the bandstand", "at": [232.6, 4.5, 333.4, -0.053, -0.635, 64]},
-  {"name": "the bandstand from the oak", "at": [247.5, 4.5, 331.5, 0.0, 1.144, 62]},
-  {"name": "the houses to the north and the bandstand", "at": [225.6, 7.0, 340.5, -0.3, -0.393, 70]},
-  {"name": "across the paths to the highway", "at": [237.6, 7.0, 331.6, -0.3, 2.749, 70]},
-  {"name": "the armory's corner and the yard behind", "at": [222, 6.9, 320.5, -0.3, 1.963, 70]},
-  {"name": "the houses to the east", "at": [237.6, 7.0, 331.6, -0.3, -1.963, 70]},
-  {"name": "the north walk and the bandstand", "at": [222, 6.9, 320.5, -0.3, -1.178, 70]},
-  {"name": "the lawn, toward the highway", "at": [222, 6.9, 320.5, -0.3, -2.749, 70]},
-  {"name": "the armory and the road west", "at": [235.2, 4.5, 350.2, -0.05, 1.571, 68]}],
- "look": [[235.2, 4.5, 350.2, -0.033, 0.126, 54], [236.7, 4.57, 349.29, -0.039, 0.246, 54], [235.22, 4.44, 348.42, -0.033, 0.146, 54], [233.53, 4.6, 349.77, -0.042, 0.007, 54]]}
+  {
+   "name": "the park, the bandstand and the old armory",
+   "at": [
+    251,
+    8.3,
+    352.6,
+    -0.14,
+    0.66,
+    68
+   ]
+  },
+  {
+   "name": "John's bench and the bandstand",
+   "at": [
+    227.0,
+    4.75,
+    349.2,
+    -0.03,
+    -0.42,
+    66
+   ]
+  },
+  {
+   "name": "the bandstand",
+   "at": [
+    232.6,
+    4.5,
+    333.4,
+    -0.02,
+    -0.635,
+    64
+   ]
+  },
+  {
+   "name": "up under the bandstand's roof",
+   "at": [
+    238.0,
+    4.7,
+    328.4,
+    0.62,
+    0.0,
+    84
+   ]
+  },
+  {
+   "name": "over the lawn to the highway",
+   "at": [
+    224.65,
+    9.9,
+    320.9,
+    -0.36,
+    -2.883,
+    76
+   ]
+  },
+  {
+   "name": "out from the bandstand",
+   "at": [
+    238.62,
+    5.1,
+    325.05,
+    0.2,
+    2.88,
+    76
+   ]
+  },
+  {
+   "name": "the bandstand and the armory, from the north walk",
+   "at": [
+    238.65,
+    8.4,
+    316.13,
+    -0.36,
+    2.55,
+    76
+   ]
+  },
+  {
+   "name": "the armory and the old oak",
+   "at": [
+    244.6,
+    4.65,
+    353.4,
+    0.24,
+    0.79,
+    76
+   ]
+  },
+  {
+   "name": "over the crossing walks to the east street",
+   "at": [
+    217.85,
+    9.9,
+    322.75,
+    -0.34,
+    -1.833,
+    76
+   ]
+  },
+  {
+   "name": "under the oak by the bench",
+   "at": [
+    226.34,
+    4.65,
+    341.16,
+    0.45,
+    2.62,
+    76
+   ]
+  },
+  {
+   "name": "the armory's side door and windows",
+   "at": [
+    223.5,
+    4.6,
+    331.5,
+    0.12,
+    1.75,
+    74
+   ]
+  }
+ ],
+ "look": [
+  [
+   235.2,
+   4.5,
+   350.2,
+   -0.033,
+   0.126,
+   54
+  ],
+  [
+   236.7,
+   4.57,
+   349.29,
+   -0.039,
+   0.246,
+   54
+  ],
+  [
+   235.22,
+   4.44,
+   348.42,
+   -0.033,
+   0.146,
+   54
+  ],
+  [
+   233.53,
+   4.6,
+   349.77,
+   -0.042,
+   0.007,
+   54
+  ]
+ ]
+}

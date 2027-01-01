@@ -1,11 +1,556 @@
-{"title": "Antonio's office, New Orleans", "order": 28, "preset": "new_orleans_office", "far": 30, "art": "assets/vn/plates/chapter_v5_ch07.jpg", "test": 4, "more": "Antonio's small, hot office over the warehouse he is rebuilding in New Orleans, late on an August afternoon: a heavy desk with rolled architectural plans, a bourbon bottle, a telephone and a brass lamp, plaster worn down to brick, pinned permits, a hard hat on the file cabinet, a tired window air conditioner, and a leaded window to a sunlit street with old trees and iron fences.",
+{
+ "title": "Antonio's office, New Orleans",
+ "order": 28,
+ "glb": "new_orleans_office",
+ "far": 60,
+ "reach": 300,
+ "art": "assets/vn/plates/chapter_v5_ch07.jpg",
+ "test": 4,
+ "more": "Antonio's small, hot office over the warehouse he is rebuilding in New Orleans, late on an August afternoon. Ochre plaster gone from the walls in ragged patches down to old soft red brick, dark stained wood round the doors and windows, a board ceiling painted cream and gone yellow, worn plank floor, a faded red runner with a path worn through it. Low gold sun comes in at the leaded window and round the window air conditioner; the corners stay brown and deep; a little dust in the light. Out of the leaded window, a storey down: a Marigny street in the same light, stucco and clapboard houses with tall shutters, iron galleries rusting into lacework, live oaks hung with moss, wet-dark asphalt, a dark saloon, a green dumpster. Through the front door's wired glass: a rusted iron stair down into a brick yard and the neighbour's wall. Through the back door: a bare brick stair hall with its own window. Through the wide inner window to the north, a storey down: the warehouse, brick scarred with old spray paint (crosses, eyes, crowns, loops, never letters), timber trusses lost in shadow, tall dusty steel windows, a great reclaimed cypress beam hanging crooked on two chain hoists between two ladders, and salvage all over the floor. The papers, plans and the calendar carry fine lines and grey rules, nothing that can be read. No lettering anywhere.",
+ "drop": [
+  "Out_Charcoal_Suit_Man*"
+ ],
+ "stand": [
+  [
+   1.25,
+   1.6,
+   -2.65
+  ],
+  [
+   -1.2,
+   1.6,
+   -0.75
+  ],
+  [
+   0.75,
+   1.5,
+   -0.95
+  ],
+  [
+   -0.35,
+   1.5,
+   -2.72
+  ]
+ ],
+ "once": [
+  {
+   "what": "the heavy desk",
+   "box": [
+    -0.67,
+    -0.02,
+    -2.475,
+    0.77,
+    0.805,
+    -1.68
+   ]
+  },
+  {
+   "what": "his old leather swivel chair",
+   "box": [
+    -0.241,
+    -0.019,
+    -2.983,
+    0.453,
+    1.036,
+    -2.265
+   ]
+  },
+  {
+   "what": "the plain wooden visitor's chair",
+   "box": [
+    -0.689,
+    -0.023,
+    -1.569,
+    -0.134,
+    0.947,
+    -0.981
+   ]
+  },
+  {
+   "what": "the brass desk lamp",
+   "box": [
+    -0.559,
+    0.765,
+    -2.329,
+    -0.213,
+    1.234,
+    -2.008
+   ]
+  },
+  {
+   "what": "the half-empty bottle of bourbon",
+   "box": [
+    -0.259,
+    0.765,
+    -2.278,
+    -0.121,
+    1.095,
+    -2.142
+   ]
+  },
+  {
+   "what": "the phone lying face up",
+   "box": [
+    0.288,
+    0.773,
+    -2.051,
+    0.432,
+    0.823,
+    -1.849
+   ]
+  },
+  {
+   "what": "the green steel file cabinet, one drawer open",
+   "box": [
+    0.833,
+    -0.02,
+    -0.87,
+    1.73,
+    1.34,
+    -0.37
+   ]
+  },
+  {
+   "what": "the yellow hard hat on the file cabinet",
+   "box": [
+    1.211,
+    1.315,
+    -0.842,
+    1.544,
+    1.494,
+    -0.492
+   ]
+  },
+  {
+   "what": "the window air conditioner",
+   "box": [
+    -1.424,
+    0.298,
+    -0.373,
+    -0.519,
+    1.264,
+    0.471
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "the leaded window, diamonds over plain panes",
+   "box": [
+    0.35,
+    0.8,
+    -0.206,
+    1.35,
+    2.166,
+    0.25
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "the wide inner window over the warehouse",
+   "box": [
+    -1.22,
+    0.86,
+    -3.295,
+    0.52,
+    2.066,
+    -2.86
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "the dark green front door with its wired glass",
+   "box": [
+    -1.938,
+    0.01,
+    -1.163,
+    -1.722,
+    2.05,
+    -0.325
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "the corkboard of permits and photographs",
+   "box": [
+    -1.734,
+    1.24,
+    -2.77,
+    -1.639,
+    2.06,
+    -1.73
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "the wall calendar with a green hill",
+   "box": [
+    1.668,
+    1.28,
+    -1.64,
+    1.734,
+    1.82,
+    -1.26
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "the round wall clock",
+   "box": [
+    -0.17,
+    2.05,
+    -0.19,
+    0.17,
+    2.39,
+    -0.09
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "the two small framed pictures over the file cabinet",
+   "box": [
+    1.675,
+    1.73,
+    -0.93,
+    1.733,
+    2.11,
+    -0.33
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "the box fan on the floor",
+   "box": [
+    0.555,
+    -0.02,
+    -0.48,
+    1.105,
+    0.591,
+    -0.15
+   ]
+  },
+  {
+   "what": "the worn red runner",
+   "box": [
+    -1.541,
+    -0.018,
+    -1.108,
+    1.1,
+    0.064,
+    -0.492
+   ]
+  },
+  {
+   "what": "the ceiling fan",
+   "box": [
+    -0.613,
+    2.013,
+    -2.063,
+    0.613,
+    2.77,
+    -0.837
+   ]
+  },
+  {
+   "what": "the open carton with a wall light in crumpled paper, on a shut one",
+   "box": [
+    -1.68,
+    0.0,
+    -2.9,
+    -1.14,
+    0.95,
+    -2.42
+   ]
+  },
+  {
+   "what": "the sample boards of tile, brick and wood",
+   "box": [
+    -1.72,
+    0.0,
+    -2.25,
+    -1.3,
+    0.84,
+    -1.6
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "the paper basket",
+   "box": [
+    0.625,
+    -0.023,
+    -2.422,
+    1.092,
+    0.392,
+    -1.985
+   ]
+  },
+  {
+   "what": "the tin pan under the air conditioner",
+   "box": [
+    -1.08,
+    -0.006,
+    -0.56,
+    -0.68,
+    0.096,
+    -0.16
+   ]
+  },
+  {
+   "what": "the crooked cypress beam",
+   "box": [
+    -2.669,
+    -0.654,
+    -8.789,
+    3.433,
+    0.139,
+    -8.122
+   ]
+  },
+  {
+   "what": "the white claw-foot tub",
+   "box": [
+    3.757,
+    -3.63,
+    -13.033,
+    5.325,
+    -2.84,
+    -11.992
+   ]
+  },
+  {
+   "what": "the old bar front with a cloth over it",
+   "box": [
+    -0.054,
+    -3.62,
+    -12.517,
+    3.849,
+    -2.449,
+    -11.175
+   ]
+  },
+  {
+   "what": "the street lamp across the road",
+   "box": [
+    2.035,
+    -3.51,
+    9.69,
+    2.865,
+    1.42,
+    10.25
+   ]
+  },
+  {
+   "what": "the dark saloon car at the far kerb",
+   "box": [
+    -6.788,
+    -3.612,
+    7.305,
+    -1.828,
+    -2.074,
+    9.675
+   ]
+  },
+  {
+   "what": "the green dumpster",
+   "box": [
+    -11.87,
+    -3.6,
+    7.0,
+    -7.35,
+    -1.567,
+    9.545
+   ]
+  }
+ ],
  "angles": [
-  {"name": "across the desk to the window", "at": [1.45, 1.62, -2.75, -0.213, 2.464, 70]},
-  {"name": "the leaded window and the files", "at": [-1.4, 1.65, -1.35, -0.186, -1.958, 68]},
-  {"name": "to the back door", "at": [-1.45, 1.65, -2.0, -0.158, -1.796, 68]},
-  {"name": "from the front door", "at": [-1.45, 1.6, -0.65, -0.21, -0.832, 70]},
-  {"name": "high in the corner", "at": [-1.45, 2.45, -0.35, -0.591, -0.785, 70]},
-  {"name": "the wall of permits", "at": [1.15, 1.6, -1.2, -0.16, 1.172, 68]},
-  {"name": "low at the desk", "at": [1.35, 0.95, -1.35, -0.059, 1.187, 66]},
-  {"name": "down on the plans", "at": [0.75, 2.0, -0.95, -0.709, 0.54, 64]}],
- "look": [[1.45, 1.62, -2.75, -0.213, 2.464, 62], [1.34, 1.62, -2.78, -0.215, 2.498, 62], [1.13, 1.52, -2.45, -0.213, 2.487, 62], [1.61, 1.62, -2.46, -0.222, 2.361, 62]]}
+  {
+   "name": "across the desk to the windows",
+   "at": [
+    1.45,
+    1.62,
+    -2.75,
+    -0.213,
+    2.464,
+    70
+   ]
+  },
+  {
+   "name": "from the front door",
+   "at": [
+    -1.33,
+    1.6,
+    -0.53,
+    -0.2,
+    -0.9,
+    78
+   ]
+  },
+  {
+   "name": "behind the desk, toward the files and the back door",
+   "at": [
+    -1.3,
+    1.55,
+    -2.72,
+    -0.2,
+    3.75,
+    76
+   ]
+  },
+  {
+   "name": "the wall of permits",
+   "at": [
+    1.012,
+    2.33,
+    -0.576,
+    -0.333,
+    0.838,
+    84
+   ]
+  },
+  {
+   "name": "low, the ceiling and the front door",
+   "at": [
+    1.477,
+    0.76,
+    -2.351,
+    0.9,
+    1.879,
+    83.507
+   ]
+  },
+  {
+   "name": "low, the ceiling toward the back door",
+   "at": [
+    -1.272,
+    0.577,
+    -1.441,
+    0.9,
+    5.003,
+    84
+   ]
+  },
+  {
+   "name": "through the lookout, the warehouse left",
+   "at": [
+    -0.303,
+    1.499,
+    -2.662,
+    -0.184,
+    0.531,
+    77.298
+   ]
+  },
+  {
+   "name": "through the lookout, the warehouse right",
+   "at": [
+    -0.418,
+    1.573,
+    -2.636,
+    -0.299,
+    -0.272,
+    83.612
+   ]
+  },
+  {
+   "name": "the street from the leaded window",
+   "at": [
+    0.85,
+    1.52,
+    -0.52,
+    -0.12,
+    3.1416,
+    64
+   ]
+  },
+  {
+   "name": "the air conditioner and the street past it",
+   "at": [
+    -1.176,
+    1.604,
+    -0.657,
+    -0.498,
+    3.456,
+    83.09
+   ]
+  },
+  {
+   "name": "the iron stair through the door's glass",
+   "at": [
+    -1.22,
+    1.6,
+    -0.75,
+    -0.25,
+    1.571,
+    80
+   ]
+  },
+  {
+   "name": "the back stair from the door",
+   "at": [
+    1.2,
+    1.66,
+    -2.42,
+    -0.14,
+    -1.78,
+    80
+   ]
+  },
+  {
+   "name": "down on the plans",
+   "at": [
+    1.254,
+    2.315,
+    -1.789,
+    -0.95,
+    0.48,
+    84
+   ]
+  },
+  {
+   "name": "down on his side of the desk",
+   "at": [
+    -1.147,
+    2.309,
+    -2.507,
+    -0.923,
+    -2.036,
+    83.029
+   ]
+  }
+ ],
+ "look": [
+  [
+   1.45,
+   1.62,
+   -2.75,
+   -0.213,
+   2.464,
+   62
+  ],
+  [
+   1.34,
+   1.62,
+   -2.78,
+   -0.215,
+   2.498,
+   62
+  ],
+  [
+   1.13,
+   1.52,
+   -2.45,
+   -0.213,
+   2.487,
+   62
+  ],
+  [
+   1.61,
+   1.62,
+   -2.46,
+   -0.222,
+   2.361,
+   62
+  ]
+ ],
+ "inside": true
+}
