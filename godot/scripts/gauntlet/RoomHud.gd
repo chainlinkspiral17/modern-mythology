@@ -483,89 +483,21 @@ func _draw_hand(a: float) -> void:
 	_txt(plain, "A door is ready for you." if w.is_empty() else "A door still wants " + room.call("_and", w) + ".", Vector2(size.x * 0.5, y + 36), 18, Color(PALE, 0.75), 1)
 
 
-## a card: a dark ground, a gold line, its number, its sign. The same card has the same face everywhere.
+## a card, as the one deck has it (Deck.gd): the same face in every game
 func _card(id: String, r: Rect2, a: float, lit := false) -> void:
 	var k := r.size.x / 158.0
+	r = Rect2(r.position + Vector2(0, (r.size.y - r.size.x * 1.545) * 0.5), Vector2(r.size.x, r.size.x * 1.545))
 	var sb := StyleBoxFlat.new()
-	sb.bg_color = Color(0.075, 0.050, 0.040, 0.96 * a)
-	sb.border_color = Color(GOLD, (1.0 if lit else 0.75) * a)
-	sb.set_border_width_all(maxi(1, int(2.0 * k + (1.0 if lit else 0.0))))
-	sb.set_corner_radius_all(int(7 * k) + 2)
+	sb.bg_color = Color(0.085, 0.078, 0.11, a)
+	sb.set_corner_radius_all(int(6 * k) + 2)
 	sb.shadow_color = Color(0, 0, 0, 0.5 * a)
 	sb.shadow_size = int(10 * k) + 2
+	if lit:
+		sb.border_color = Color(GOLD, a)
+		sb.set_border_width_all(2)
+		sb.set_expand_margin_all(3)
 	draw_style_box(sb, r)
-	draw_rect(r.grow(-7.0 * k), Color(GOLD, 0.38 * a), false, 1.0)
-	var d: Dictionary = night.get("d")["cards"] if night != null else {}
-	var c: Dictionary = d.get(id, {"name": "The Fool", "num": "0"})
-	var mid := r.get_center() + Vector2(0, -6 * k)
-	_sign(id, mid, k, Color(GOLD, a))
-	_txt(caps, String(c["num"]), Vector2(r.get_center().x, r.position.y + 29 * k), maxi(9, int(17 * k)), Color(PALE, a), 1, -1, 0.0)
-	if k > 0.6:
-		_txt(caps, String(c["name"]).to_upper(), Vector2(r.get_center().x, r.end.y - 20 * k), int(14 * k), Color(PALE, a), 1, r.size.x - 22 * k, 0.0)
-
-
-func _sign(id: String, p: Vector2, k: float, c: Color) -> void:
-	var w := maxf(1.2, 2.2 * k)
-	match id:
-		"magician":                              # as above, so below
-			var q := PackedVector2Array()
-			for i in 49:
-				var u := TAU * i / 48.0
-				q.append(p + Vector2(sin(u) * 34, sin(u * 2.0) * 13 - 34) * k)
-			draw_polyline(q, c, w, true)
-			draw_line(p + Vector2(0, -12) * k, p + Vector2(0, 46) * k, c, w, true)
-			draw_line(p + Vector2(-26, 46) * k, p + Vector2(26, 46) * k, c, w, true)
-			for s in [-1.0, 1.0]:
-				draw_line(p + Vector2(0, -12) * k, p + Vector2(s * 7, -3) * k, c, w, true)
-		"hermit":                                # a lamp in the dark
-			draw_polyline(PackedVector2Array([p + Vector2(-17, -18) * k, p + Vector2(0, -36) * k, p + Vector2(17, -18) * k, p + Vector2(17, 24) * k, p + Vector2(-17, 24) * k, p + Vector2(-17, -18) * k, p + Vector2(17, -18) * k]), c, w, true)
-			draw_arc(p + Vector2(0, -42) * k, 6 * k, 0, TAU, 20, c, w, true)
-			_star(p + Vector2(0, 4) * k, 12 * k, 6, c, w)
-			for i in 5:
-				var u := lerpf(0.25, PI - 0.25, i / 4.0)
-				draw_line(p + Vector2(cos(u) * 30, 20 + sin(u) * 18) * k, p + Vector2(cos(u) * 42, 20 + sin(u) * 30) * k, Color(c, c.a * 0.6), w * 0.7, true)
-		"moon":
-			draw_arc(p, 34 * k, 0.55, TAU - 0.55, 40, c, w, true)
-			var q := p + Vector2(20, 0) * k
-			draw_arc(q, 20.5 * k, 1.05, TAU - 1.05, 30, c, w, true)
-			for i in 3:
-				draw_line(p + Vector2(-16 + i * 16, 48) * k, p + Vector2(-16 + i * 16, 58) * k, Color(c, c.a * 0.6), w, true)
-		"star":
-			_star(p, 38 * k, 8, c, w)
-			_star(p, 16 * k, 8, Color(c, c.a * 0.6), w * 0.7)
-		"justice":
-			draw_line(p + Vector2(0, -40) * k, p + Vector2(0, 44) * k, c, w, true)
-			draw_line(p + Vector2(-34, -26) * k, p + Vector2(34, -26) * k, c, w, true)
-			for s in [-1.0, 1.0]:
-				draw_line(p + Vector2(s * 34, -26) * k, p + Vector2(s * 46, 8) * k, Color(c, c.a * 0.7), w * 0.7, true)
-				draw_line(p + Vector2(s * 34, -26) * k, p + Vector2(s * 22, 8) * k, Color(c, c.a * 0.7), w * 0.7, true)
-				draw_arc(p + Vector2(s * 34, 8) * k, 13 * k, 0, PI, 16, c, w, true)
-			draw_line(p + Vector2(-16, 44) * k, p + Vector2(16, 44) * k, c, w, true)
-		"strength":                              # the one who comes when her name is said
-			draw_circle(p + Vector2(0, 14) * k, 17 * k, c)
-			for q: Vector2 in [Vector2(-26, -4), Vector2(-10, -20), Vector2(10, -20), Vector2(26, -4)]:
-				draw_circle(p + q * k, 8 * k, c)
-		_:                                       # the Fool: a step off the edge, a bundle, a small dog
-			draw_polyline(PackedVector2Array([p + Vector2(-58, 44) * k, p + Vector2(6, 44) * k, p + Vector2(14, 58) * k, p + Vector2(10, 74) * k]), c, w, true)
-			draw_line(p + Vector2(-20, 6) * k, p + Vector2(34, -44) * k, c, w * 1.2, true)
-			_diamond(p + Vector2(38, -36) * k, 12 * k, c, false)
-			draw_circle(p + Vector2(-4, -30) * k, 9 * k, c)
-			draw_line(p + Vector2(-5, -20) * k, p + Vector2(-9, 14) * k, c, w * 2.0, true)
-			draw_line(p + Vector2(-9, 14) * k, p + Vector2(-20, 43) * k, c, w * 1.6, true)
-			draw_line(p + Vector2(-9, 14) * k, p + Vector2(14, 32) * k, c, w * 1.6, true)
-			draw_line(p + Vector2(-50, 34) * k, p + Vector2(-34, 32) * k, c, w * 2.2, true)
-			draw_line(p + Vector2(-34, 32) * k, p + Vector2(-29, 26) * k, c, w * 2.0, true)
-			for x: float in [-48.0, -37.0]:
-				draw_line(p + Vector2(x, 34) * k, p + Vector2(x, 43) * k, c, w, true)
-			draw_line(p + Vector2(-50, 34) * k, p + Vector2(-56, 25) * k, c, w, true)
-			draw_arc(p + Vector2(30, -70) * k, 11 * k, 0, TAU, 24, Color(c, c.a * 0.7), w, true)
-
-
-func _star(p: Vector2, r: float, n: int, c: Color, w: float) -> void:
-	var q := PackedVector2Array()
-	for i in n * 2 + 1:
-		q.append(p + Vector2.from_angle(-PI / 2 + PI * i / n) * (r if i % 2 == 0 else r * 0.36))
-	draw_polyline(q, c, w, true)
+	draw_texture_rect((load("res://scripts/gauntlet/Deck.gd") as GDScript).call("face", id) as Texture2D, r, false, Color(1, 1, 1, a))
 
 
 ## the card that was just dealt, for a moment in the middle of it all

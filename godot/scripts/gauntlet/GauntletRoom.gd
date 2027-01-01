@@ -17,6 +17,7 @@ extends Control
 ##   keys     as extras: A D, Space, C, R, Tab, Esc
 
 signal game_ended(outcome: String, summary: Dictionary)
+signal older_wanted(scenario: Dictionary)          ## one of the older gauntlet's scenarios was picked on the front page
 
 const StageView := preload("res://scripts/vn/StageView.gd")
 const LipSync := preload("res://scripts/vn/LipSync.gd")
@@ -24,10 +25,12 @@ const Night := preload("res://scripts/gauntlet/RoomNight.gd")
 const Hud := preload("res://scripts/gauntlet/RoomHud.gd")
 const Signs := preload("res://scripts/gauntlet/RoomSigns.gd")
 const Dog := preload("res://scripts/gauntlet/FaithDog.gd")
+const Front := preload("res://scripts/gauntlet/RoomFront.gd")
+const Table := preload("res://scripts/gauntlet/FrontTable.gd")
+const Deck := preload("res://scripts/gauntlet/Deck.gd")
 const KEPT := "user://gauntlet_room.json"
 const HERE := "res://resources/games/gauntlet_room/"
 const SONG := "res://assets/audio/bgm/vol5_cicadas_dusk.ogg"
-const OPENING := Vector3(-2.55, 1.42, 1.15)      # the title looks at John from the room
 const NAMES := {"till": "The register", "coffee": "Coffee", "rag": "The counter", "faith": "Faith", "penny": "A scratched penny"}
 
 var scenario_id := "the_leap"
@@ -41,9 +44,12 @@ var stage: Node3D
 var hud: Control
 var signs: Node3D
 var dog: Node3D
-var mode := "title"                      ## title, play, rest (paused), end
+var front: Control                       ## the front page: all the cards, and what each has
+var table: Node3D
+var card := "fool"                       ## whose night this is: the card a win collects, and the one the front page opens on
+var mode := "front"                      ## front, play, rest (paused), end
 var busy := false                        ## something is happening that the player waits for
-var at := OPENING
+var at := Vector3(0, 1.5, 0)
 var way := Vector3.ZERO                  ## tip, turn
 var lens := 50.0
 var _aim: Variant = null                 ## where the eye is being turned to, in the room
@@ -65,6 +71,7 @@ var _run := 0                            ## this night: whatever was still going
 var _tune := ""                         ## what played before the room, to go back to
 var _forced := {}                        ## tests: {"guide": bool, "seed": int}
 var kept := {}
+var _new_card := ""                      ## collected tonight, and not seen on the front page yet
 var _pads := {}                          ## every gamepad that was touched: Steam can hand over a second, virtual one
 var _wanted: Variant = null              ## where the thing that is wanted next stands: the guide's, or what puts the room right
 var _wanted_on := ""
@@ -106,12 +113,9 @@ func _ready() -> void:
 	var screen := get_node_or_null("/root/ScreenMgr")
 	if screen != null:
 		screen.call("request_wide", self)
-	d = JSON.parse_string(FileAccess.get_file_as_string(HERE + scenario_id + ".json"))
+	_scenario(scenario_id)
 	room_id = String(d["set"])
 	room = JSON.parse_string(FileAccess.get_file_as_string(HERE + "room_%s.json" % room_id))
-	var script: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://resources/scenes/gauntlet/%s.json" % d["script"]))
-	for n: Dictionary in script["nodes"]:
-		lines[String(n["key"])] = n
 	if FileAccess.file_exists(KEPT):
 		var k: Variant = JSON.parse_string(FileAccess.get_file_as_string(KEPT))
 		kept = k if k is Dictionary else {}
@@ -130,6 +134,15 @@ func _ready() -> void:
 	hud = Hud.new()
 	hud.room = self
 	layer.add_child(hud)
+	front = Front.new()
+	front.set("room", self)
+	front.visible = false
+	layer.add_child(front)
+	front.connect("play", _play)
+	front.connect("older", func(s: Dictionary) -> void:
+		_run += 1
+		older_wanted.emit(s))
+	front.connect("left", _leave)
 	visibility_changed.connect(func() -> void: layer.visible = visible)
 	_tune = String(AudioMgr.get("_current_src"))
 	AudioMgr.call("stop_bgm")
@@ -142,6 +155,15 @@ func _exit_tree() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 
 
+func _scenario(id: String) -> void:
+	scenario_id = id
+	d = JSON.parse_string(FileAccess.get_file_as_string(HERE + id + ".json"))
+	lines = {}
+	var script: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://resources/scenes/gauntlet/%s.json" % d["script"]))
+	for n: Dictionary in script["nodes"]:
+		lines[String(n["key"])] = n
+
+
 static func _v(a: Array) -> Vector3:
 	return Vector3(a[0], a[1], a[2])
 
@@ -149,6 +171,10 @@ static func _v(a: Array) -> Vector3:
 # ── the room ──
 
 func _raise() -> void:
+	if not there(room_id):                       # the front page still opens, with the cards on black: the older scenarios play anywhere
+		front.set("here", false)
+		_front()
+		return
 	var spec: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://resources/stages/sets/%s.json" % room_id))
 	(spec["cast"] as Dictionary).merge((room.get("cast", {}) as Dictionary).duplicate(), true)
 	(spec["cast"] as Dictionary).erase("_note")
@@ -161,7 +187,10 @@ func _raise() -> void:
 	move_child(view, 1)
 	if not bool(view.call("raise", spec, true)):
 		push_warning("[GauntletRoom] no such room on this machine: %s" % room_id)
-		game_ended.emit("none", {})
+		view.queue_free()
+		view = null
+		front.set("here", false)
+		_front()
 		return
 	stage = view.stage
 	stage.set("talk_room", 0.0)
@@ -175,9 +204,13 @@ func _raise() -> void:
 	dog = Dog.new()
 	stage.add_child(dog)
 	dog.call("wake")
+	table = Table.new()
+	stage.add_child(table)
+	table.call("lay", room["table"], Deck.ORDER)
+	front.set("table", table)
 	_fit()
 	get_viewport().size_changed.connect(_fit)
-	_title()
+	_front()
 
 
 ## the room is drawn at the screen's own pixels: a view inside a scaled canvas would be 720 lines blown up
@@ -220,28 +253,43 @@ func _set_out() -> void:
 	_dog_at = "counter"
 
 
-func _title() -> void:
-	mode = "title"
+## the front page, seen from a seat at the counter. `won` is a card that was just collected: it turns over there
+func _front(won := "") -> void:
+	mode = "front"
 	_run += 1
+	busy = false
 	_hush()
 	night = null
 	hud.night = null
-	_inside()
-	_set_out()
-	cue([{"who": "john", "here": true, "at": [-0.85, 0.15, 4.13], "yaw": 3.1416, "do": "wipe", "look": [-1.2, 1.1, 3.2], "now": true}, {"prop": "rag", "grip": ["john", "r", 0.75], "off": [0, -0.03, 0.0], "yaw": 18}])
-	at = OPENING
-	_range = []
-	way = _toward(Vector3(-0.35, 1.30, 4.0))
-	_aim = null
-	var been := bool((kept.get("guided", {}) as Dictionary).get(scenario_id, false))
-	hud.menu_head = ["TAROT GAUNTLET  ·  0", "The Leap", "D'Ambrosio's, three forty-seven in the morning. You have been wiping this spot for eleven years. Get out."]
-	hud.menu_card = "fool"
-	if been:
-		hud.menu = [{"id": "begin", "label": "Begin"}, {"id": "guide", "label": "Begin with the guide", "note": "the first turns, shown"}, {"id": "leave", "label": "Leave"}]
-	else:
-		hud.menu = [{"id": "guide", "label": "Begin", "note": "the first turns are shown to you"}, {"id": "begin", "label": "Begin without the guide"}, {"id": "leave", "label": "Leave"}]
-	hud.pick = 0
+	hud.menu = []
+	hud.menu_card = ""
+	hud.guide = {}
+	hud.talk = []
+	if view != null:
+		_inside()
+		_set_out()
+		cue([{"prop": "rag", "gone": true}, {"prop": "coffee_pot", "gone": true}])
+		table.visible = true
+		stage.call("here", "john", false)
+		dog.visible = false
+		_range = []
+		_aim = null
+	front.call("open", card, won)
 	_mouse(false)
+
+
+func _play(n: Dictionary, guided: bool) -> void:
+	if String(n["id"]) != scenario_id:
+		_scenario(String(n["id"]))
+	card = String(front.get("card"))
+	begin(guided)
+
+
+func _leave() -> void:
+	_run += 1
+	_hush()
+	_mouse(false)
+	game_ended.emit("none", {"scenario": scenario_id})
 
 
 func begin(guided: bool) -> void:
@@ -249,6 +297,7 @@ func begin(guided: bool) -> void:
 	var run := _run
 	mode = "play"
 	busy = true
+	front.visible = false
 	hud.menu = []
 	hud.menu_card = ""
 	hud.talk = []
@@ -268,6 +317,8 @@ func begin(guided: bool) -> void:
 	var ev: Array = night.call("begin", d, int(_forced.get("seed", randi())), guided)
 	signs.call("dip", func() -> void:
 		_inside()
+		table.visible = false
+		dog.visible = true
 		stage.call("here", "john", false)
 		_set_out()
 		hud.night = night
@@ -352,10 +403,14 @@ func _eye(delta: float) -> void:
 	# somebody breathing, not a tripod
 	eye.at = at + Vector3(sin(_clock * 0.43) * 0.004, sin(_clock * 1.25) * 0.0045, 0)
 	eye.way = way + Vector3(sin(_clock * 0.61) * 0.0016, sin(_clock * 0.37) * 0.0020, 0)
-	if mode == "title":
-		eye.at = at + Vector3(sin(_clock * 0.11) * 0.22, sin(_clock * 0.17) * 0.03, 0)
-		eye.way = _toward_from(eye.at, Vector3(-0.35, 1.30, 4.0))
-	eye.lens = lens if mode != "title" else 40.0
+	eye.lens = lens
+	if mode == "front" and table.visible:
+		var f: Array = table.call("frame", float(room["table"].get("tip", -60)), float(room["table"].get("lens", 30)), view.size.aspect(), front.call("box"))
+		at = f[0]
+		way = f[1]
+		eye.at = at + Vector3(sin(_clock * 0.23) * 0.006, sin(_clock * 0.41) * 0.004, 0)
+		eye.way = way
+		eye.lens = f[2]
 
 
 func _toward_from(from: Vector3, p: Vector3) -> Vector3:
@@ -561,10 +616,16 @@ func _mouse(look: bool) -> void:
 
 
 func _input(event: InputEvent) -> void:
-	if not is_visible_in_tree() or view == null:
+	if not is_visible_in_tree():
 		return
 	if event is InputEventJoypadButton or event is InputEventJoypadMotion:
 		_pads[event.device] = true
+	if mode == "front":
+		front.call("take", event)
+		hud.using = front.get("using")
+		return
+	if view == null:
+		return
 	if not hud.visible and event.is_pressed() and not event is InputEventMouseMotion and not (event is InputEventKey and (event as InputEventKey).keycode == KEY_F4) \
 			and not (event is InputEventJoypadButton and (event as InputEventJoypadButton).button_index == JOY_BUTTON_BACK):
 		hud.visible = true                          # hidden for a picture: the next thing touched brings it back
@@ -840,10 +901,9 @@ func _choose(id: String) -> void:
 			mode = "play"
 			_mouse(true)
 		"leave":
-			_run += 1
-			_hush()
-			_mouse(false)
-			game_ended.emit(String(night.get("over")) if night != null else "none", {"scenario": scenario_id})
+			var new := _new_card
+			_new_card = ""
+			_front(new)
 
 
 # ── doing it, and showing what came of it ──
@@ -1399,7 +1459,12 @@ func _leap(e: Dictionary) -> void:
 	var ends: Dictionary = kept.get("ends", {})
 	ends[by + ":" + String(e["end"])] = true
 	kept["ends"] = ends
+	var out: Dictionary = kept.get("won", {})
+	out[scenario_id] = true
+	kept["won"] = out
 	_keep()
+	if GauntletState.collect_card(card):
+		_new_card = card
 	_end("THE FOOL, UPRIGHT", "You leapt", ends, String(e["end"]))
 	_tell([e["end"], "end_last"])
 
@@ -1480,8 +1545,10 @@ func _end(small: String, large: String, ends: Dictionary, how: String) -> void:
 			said = "There was nobody left who could have seen you. Two of them have to, before they go."
 		_:
 			said = "Out on turn %d, by %s. %s" % [int(night.get("turn")), "the front door" if String(night.get("left_by")) == "door" else "the river side", "There are %d other ways to leave." % (6 - ends.size()) if ends.size() < 6 else "That is every way there is to leave."]
+			if _new_card != "":
+				said += " %s is yours to keep." % Deck.title(_new_card)
 	hud.menu_head = [small, large, said]
 	hud.menu_card = "fool"
-	hud.menu = [{"id": "begin", "label": "Another night"}, {"id": "guide", "label": "Another night, with the guide"}, {"id": "leave", "label": "Leave"}]
+	hud.menu = [{"id": "begin", "label": "Another night"}, {"id": "guide", "label": "Another night, with the guide"}, {"id": "leave", "label": "To the cards"}]
 	hud.pick = 0
 	_mouse(false)

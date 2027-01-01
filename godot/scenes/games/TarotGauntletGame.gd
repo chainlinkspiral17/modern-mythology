@@ -1223,7 +1223,7 @@ func _load_data() -> void:
 	var arc_root := DATA_ROOT + _arcana_id + "/"
 	print("[Gauntlet] loading data from %s (scenario %s)" % [arc_root, _scenario_id])
 	# Per-scenario setup file: setup_<scenario_id>.json
-	_setup           = _load_json(arc_root + "setup_" + _scenario_id + ".json")
+	_setup           = _load_json(arc_root + ("" if _scenario_id.begins_with("cameo_") else "setup_") + _scenario_id + ".json")
 	# Per-scenario gravity deck if present, else the default deck.
 	# Scenario-specific decks carry their own atmospheric cards
 	# (lunch chaos, evening fullness) on top of the shared base.
@@ -11577,7 +11577,7 @@ func _loss_cg_path(finale_id: String) -> String:
 # (gen_gauntlet_arcana_cards.py). Used twice: the scenario title-card
 # overlay at run start, and the end-screen art fallback when the
 # finale CG hasn't been generated.
-var _arcana_card_cache: ImageTexture = null
+var _arcana_card_cache: Texture2D = null
 var _title_overlay: Control = null
 # THE COACH · the first-night tutorial (GauntletCoach.gd), built from
 # the setup's "tutorial" block. Shown automatically the first time a
@@ -11611,14 +11611,10 @@ func _coach_start_if_due(force: bool = false) -> void:
 	add_child(_coach)
 
 
-func _arcana_card_tex() -> ImageTexture:
-	if _arcana_card_cache != null:
-		return _arcana_card_cache
-	var hero := HeroImage.new()
-	var path := "res://resources/games/gauntlet_cards/%s.json" % _arcana_id
-	if not hero.load_from(path):
-		return null
-	_arcana_card_cache = hero.texture(Vector2i(440, 680))
+func _arcana_card_tex() -> Texture2D:
+	# One deck for every tarot game: scripts/gauntlet/Deck.gd says what a card looks like.
+	if _arcana_card_cache == null:
+		_arcana_card_cache = (load("res://scripts/gauntlet/Deck.gd") as GDScript).call("face", _arcana_id) as Texture2D
 	return _arcana_card_cache
 
 
@@ -11626,7 +11622,7 @@ func _arcana_card_tex() -> ImageTexture:
 # dim, dismissed on any click. Shown once per run start; skipped
 # silently when the card JSON is missing (fallback discipline).
 func _show_arcana_title_card() -> void:
-	var tex: ImageTexture = _arcana_card_tex()
+	var tex: Texture2D = _arcana_card_tex()
 	if tex == null:
 		# No card art — go straight to the board. The opening
 		# narration is in the log panel either way.

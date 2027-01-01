@@ -18,6 +18,7 @@ var state: Dictionary = {
 	"lore_tokens_revealed": [],        # ["frasier_seen", ...]
 	"codex_hotspots_surfaced": {},     # "fool" → ["fool_steamboat_echo", ...]
 	"cp_scenario_unlocks": [],         # ["death:the_quiet_committal", ...] · Community-Planned → Gauntlet crossover
+	"cards": {},                       # THE DECK · arcana → when its card was collected, one in each game (scripts/gauntlet/Deck.gd)
 	"current_run": null,               # optional in-progress run snapshot
 	"campaign": {                      # THE MAJOR ARCANA · the Fool's Journey
 		"cleared": [],                 # arcana ids cleared in the campaign, in order
@@ -65,7 +66,26 @@ func record_win(arcana: String, location: String, contents: String,
 			state["lore_tokens_revealed"].append(tok)
 	if finale != "":
 		state["finale_history"].append(finale)
+	collect_card(arcana)
 	_save()
+
+
+# ── THE DECK · one tarot card in each game (Andy, 2027-01-01) ────────
+# Each is to open a card game of its own later. Kept as its own record,
+# so that whatever comes asks has_card() and nothing else.
+
+func collect_card(arcana: String) -> bool:
+	if has_card(arcana):
+		return false
+	if not (state.get("cards") is Dictionary):
+		state["cards"] = {}
+	state["cards"][arcana] = Time.get_datetime_string_from_system()
+	_save()
+	return true
+
+
+func has_card(arcana: String) -> bool:
+	return (state.get("cards", {}) as Dictionary).has(arcana) or is_arcana_completed(arcana)   # won before there was a deck
 
 
 func record_loss(arcana: String, location: String, finale: String,
@@ -234,6 +254,7 @@ func reset_all() -> void:
 		"contents_seen": [],
 		"lore_tokens_revealed": [],
 		"codex_hotspots_surfaced": {},
+		"cards": {},
 		"current_run": null,
 		"campaign": {"cleared": [], "thread": 0, "acts_closed": []},
 	}
