@@ -47,6 +47,8 @@ func _init() -> void:
 				id = "reply:%d" % ([2, 0][1] if k % 2 == 0 else s % 2)
 			elif w.begins_with("seen:"):
 				id = "talk:" + w.trim_prefix("seen:")
+			elif w == "card":
+				id = "card:" + String(n.cards[0])
 			if n.act(id).is_empty():
 				print("the guide is stuck at ", w, " turn ", n.turn, " can ", n.can()); bad += 1; break
 			bad += _check(n)

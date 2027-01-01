@@ -13,7 +13,7 @@ const INK := Color(0.035, 0.022, 0.016)
 
 var night: RefCounted
 var room: Node                            ## GauntletRoom: what it is pointing at, what is being said
-var pad := false                          ## the last thing touched was a gamepad
+var using := "mouse"                      ## mouse, pad or keys: the last thing touched, and so the buttons that are shown
 var t := 0.0
 var words := ""                           ## what is being said
 var who := ""
@@ -23,7 +23,13 @@ var focus := ""
 var offers: Array = []
 var pick := 0
 var boxes: Array = []                     ## where each choice was drawn, for the mouse
-var tip := ""
+var guide := {}                           ## the guide's step: {step, of, do, how, last}. It stays until it is done
+var guide_done := false
+var point := {}                           ## what is wanted isn't in the picture: {way: Vector2 to the right and down, hot}
+var top := 0.0                            ## how far down the guide and the sign of what is coming reach
+var can_click := false                    ## a click does something to what one looks at
+var hand_on := ""                         ## what the mouse is on, under the cards
+var words_old := false                    ## what was said last, still there to be read
 var menu: Array = []                      ## [{id, label, note}]
 var menu_head := ["", "", ""]
 var menu_card := ""
@@ -33,8 +39,7 @@ var hand_open := false
 var faces: Array[Vector2] = []            ## where somebody's face is in the picture
 var hand_pick := 0
 var show_wants := 0.0
-var omen_line := ["", "", ""]             ## name, where, what it will do
-var omen_side := 0.0                      ## -1 left, 1 right, 0 in the picture
+var omen_line := ["", ""]                 ## name; where it is, how to put it right, and what it does if nobody does
 var omen_on := 0.0
 var flash := {}                           ## mark -> how lit it is
 var big := ["", 0.0]                      ## a card that was just dealt or played: id, seconds left
@@ -115,21 +120,80 @@ func _diamond(at: Vector2, r: float, c: Color, full: bool) -> void:
 	draw_polyline(p, c, 1.8, true)
 
 
-## a button's name: a ring with a letter for the gamepad, a key for the keyboard
-func _key(at: Vector2, pad_name: String, key_name: String, a := 1.0) -> float:
-	var s := pad_name if pad else key_name
-	var w := maxf(26.0, plain.get_string_size(s, HORIZONTAL_ALIGNMENT_LEFT, -1, 16).x + 14.0)
+const KEYS := {
+	"do": {"mouse": "Click", "pad": "A", "keys": "Space"},
+	"more": {"mouse": "Right click", "pad": "X", "keys": "C"},
+	"wait": {"mouse": "Click", "pad": "Y", "keys": "R"},
+	"pick": {"mouse": "Wheel", "pad": "Up / Down", "keys": "Up / Down"},
+	"back": {"mouse": "Right click", "pad": "B", "keys": "Esc"},
+	"rest": {"mouse": "Click", "pad": "Start", "keys": "Esc"},
+}
+const WAYS := {
+	"look": {"mouse": "Move the mouse", "pad": "Move the right stick", "keys": "Press A or D"},
+	"pick": {"mouse": "Point at one", "pad": "Up or down to choose", "keys": "Up or down to choose"},
+}
+
+
+## what the button for this is called on what is being played with
+func key_of(what: String) -> String:
+	if what == "wait" and using == "mouse" and can_click:
+		return "Right click"                       # a click would do the thing one is looking at
+	return String(KEYS[what][using])
+
+
+## a button: a ring with a letter for the gamepad, a key for the rest
+func _key(at: Vector2, what: String, a := 1.0) -> float:
+	var s := key_of(what)
+	var w := _key_wide(what)
 	var r := Rect2(at + Vector2(0, -13), Vector2(w, 26))
 	var c := Color(PALE, 0.92 * a)
 	var sb := StyleBoxFlat.new()
 	sb.bg_color = Color(INK, 0.72 * a)
 	sb.border_color = c
 	sb.set_border_width_all(1)
-	sb.set_corner_radius_all(13 if pad else 4)
+	sb.set_corner_radius_all(13 if using == "pad" else 4)
 	sb.anti_aliasing = true
 	draw_style_box(sb, r)
 	draw_string(plain, Vector2(at.x + w * 0.5 - plain.get_string_size(s, HORIZONTAL_ALIGNMENT_LEFT, -1, 16).x * 0.5, at.y + 6), s, HORIZONTAL_ALIGNMENT_LEFT, -1, 16, c)
 	return w
+
+
+func _key_wide(what: String) -> float:
+	return maxf(26.0, plain.get_string_size(key_of(what), HORIZONTAL_ALIGNMENT_LEFT, -1, 16).x + 14.0)
+
+
+## a sentence with buttons in it ("Look at the pot, then {do}."), in the middle, over as many lines as it needs; gives its height
+func _rich(s: String, mid: Vector2, px: int, c: Color, wide: float, draw := true) -> Vector2:
+	s = s.replace("{look}", String(WAYS["look"][using])).replace("{pick}", String(WAYS["pick"][using])).strip_edges()
+	var gap := plain.get_string_size(" ", HORIZONTAL_ALIGNMENT_LEFT, -1, px).x
+	var rows: Array = [[]]
+	var long: Array[float] = [0.0]
+	for w: String in s.split(" ", false):
+		var b := ""
+		var rest := w
+		if w.begins_with("{"):
+			b = w.substr(1, w.find("}") - 1)
+			rest = w.substr(w.find("}") + 1)
+		var l := (_key_wide(b) + 2.0 if b != "" else 0.0) + plain.get_string_size(rest, HORIZONTAL_ALIGNMENT_LEFT, -1, px).x
+		if long[-1] > 0.0 and long[-1] + gap + l > wide:
+			rows.append([])
+			long.append(0.0)
+		rows[-1].append([b, rest, l])
+		long[-1] += l + (gap if long[-1] > 0.0 else 0.0)
+	var most := 0.0
+	for i in rows.size():
+		most = maxf(most, long[i])
+		if not draw:
+			continue
+		var x := mid.x - long[i] * 0.5
+		var y := mid.y + i * (px + 10)
+		for w: Array in rows[i]:
+			var at := x
+			if w[0] != "":
+				at += _key(Vector2(x, y - px * 0.34), w[0], c.a) + 2.0
+			_txt(plain, w[1], Vector2(at, y), px, c)
+			x += float(w[2]) + gap
+	return Vector2(most, rows.size() * (px + 10))
 
 
 func _breath_dots(at: Vector2, many: int, c: Color) -> float:
@@ -155,7 +219,10 @@ func _draw() -> void:
 	if String(night.get("over")) == "":              # on the way out nothing is counted any more
 		_draw_corner(a)
 		_draw_hand(a)
+		top = 0.0
+		_draw_guide(a)
 		_draw_omen(a)
+		_draw_point(a)
 	_draw_words()
 	if not talk.is_empty():
 		_draw_talk()
@@ -165,10 +232,10 @@ func _draw() -> void:
 		var s := "Let the room move"
 		var w := fell.get_string_size(s, HORIZONTAL_ALIGNMENT_LEFT, -1, 26).x
 		var beat := 0.88 + 0.12 * sin(t * 3.0)
-		_shade(Rect2(size.x * 0.5 - w * 0.5 - 130, y - 24, w + 260, 48), 0.55)
-		var k := _key(Vector2(size.x * 0.5 - w * 0.5 - 22, y), "Y", "R", beat)
-		_txt(fell, s, Vector2(size.x * 0.5 - w * 0.5 - 22 + k + 12, y + 8), 26, Color(GOLD, beat))
-		boxes.append({"r": Rect2(size.x * 0.5 - w * 0.5 - 60, y - 24, w + 120, 48), "id": "wait"})
+		var k := _key_wide("wait") + 12.0
+		_shade(Rect2(size.x * 0.5 - (w + k) * 0.5 - 110, y - 24, w + k + 220, 48), 0.55)
+		_key(Vector2(size.x * 0.5 - (w + k) * 0.5, y), "wait", beat)
+		_txt(fell, s, Vector2(size.x * 0.5 - (w + k) * 0.5 + k, y + 8), 26, Color(GOLD, beat))
 
 
 func _draw_spots(a: float) -> void:
@@ -176,6 +243,14 @@ func _draw_spots(a: float) -> void:
 		if not bool(s["seen"]) or String(s["on"]) == focus:
 			continue
 		var near: float = s["near"]
+		if bool(s.get("wanted", false)):                 # what is wanted: a ring that breathes, and its name
+			var hot: bool = s["kind"] == "omen" or bool(s.get("hot", false))
+			var w := Color(EMBER if hot else GOLD, a)
+			var beat := 0.5 + 0.5 * sin(t * 3.6)
+			_diamond(s["pos"], 8.0, w, true)
+			_diamond(s["pos"], 16.0 + 5.0 * beat, Color(w, a * (0.95 - 0.45 * beat)), false)
+			_txt(fell, String(s["name"]) if s["kind"] != "spot" or not hot else "%s, at %s" % [s["tag"], String(s["name"]).left(1).to_lower() + String(s["name"]).substr(1)], s["pos"] + Vector2(0, 46), 24, Color(PALE, a * 0.95), 1)
+			continue
 		var c := Color(EMBER if s["kind"] == "omen" else (PALE if s["kind"] == "spot" else GOLD), a * lerpf(0.30, 0.95, near))
 		var r := lerpf(3.5, 6.0, near) + (1.2 * sin(t * 4.0) if s["kind"] == "omen" else 0.0)
 		_diamond(s["pos"], r, c, s["kind"] != "spot")
@@ -193,7 +268,7 @@ func _draw_spots(a: float) -> void:
 		_diamond(at, 14.0, Color(PALE, a * 0.8), false)
 		var wide := fell.get_string_size(String(s["name"]), HORIZONTAL_ALIGNMENT_LEFT, -1, 30).x
 		for o: Dictionary in offers:
-			wide = maxf(wide, 80.0 + plain.get_string_size(_offer_text(o), HORIZONTAL_ALIGNMENT_LEFT, -1, 22).x + int(o["cost"]) * 16.0)
+			wide = maxf(wide, maxf(_key_wide("do"), _key_wide("pick") if offers.size() > 1 else 0.0) + 20.0 + plain.get_string_size(_offer_text(o), HORIZONTAL_ALIGNMENT_LEFT, -1, 22).x + int(o["cost"]) * 16.0)
 		var tall := 46.0 + 35.0 * offers.size()
 		var tag: String = s.get("tag", "")
 		if tag != "":
@@ -231,9 +306,11 @@ func _offer_row(o: Dictionary, at: Vector2, on: bool, a: float) -> void:
 	var c := Color(DIM, DIM.a * a) if off or not on else Color(GOLD, a)
 	var x := at.x
 	if on and not off:
-		x += _key(Vector2(x, at.y - 6), "A", "Click", a) + 10
+		x += _key(Vector2(x, at.y - 6), "do", a) + 10
 	elif offers.size() > 1 or off:
-		x += 34 if pad else 62
+		if not on and offers.find(o) == (pick + 1) % offers.size():       # how to get to the other one
+			_key(Vector2(x, at.y - 6), "pick", a * 0.55)
+		x += maxf(_key_wide("do"), _key_wide("pick") if offers.size() > 1 else 0.0) + 10
 	x += _txt(plain, _offer_text(o), Vector2(x, at.y), 22, c) + 10
 	if not off and int(o["cost"]) > 0:
 		_breath_dots(Vector2(x, at.y - 6), int(o["cost"]), c)
@@ -359,26 +436,51 @@ func _card_rect(i: int, n: int) -> Rect2:
 
 func _draw_hand(a: float) -> void:
 	var cards: Array = night.get("cards")
-	if cards.is_empty():
-		return
 	var info: Dictionary = night.get("d")["cards"]
-	if hand_open:
-		draw_rect(Rect2(Vector2.ZERO, size), Color(INK, 0.55))
+	if not hand_open:
+		for i in cards.size():
+			_card(String(cards[i]), _card_rect(i, cards.size()), a)
+		if talk.is_empty() and room.get("mode") == "play":
+			var s := "Cards and more" if not cards.is_empty() else "More"
+			var w := plain.get_string_size(s, HORIZONTAL_ALIGNMENT_LEFT, -1, 17).x
+			var x := size.x - 48 - w - _key_wide("more") - 8
+			_key(Vector2(x, size.y - 20), "more", a * 0.8)
+			_txt(plain, s, Vector2(size.x - 48, size.y - 14), 17, Color(PALE, 0.75 * a), 2)
+		return
+	draw_rect(Rect2(Vector2.ZERO, size), Color(INK, 0.55))
 	for i in cards.size():
 		var r := _card_rect(i, cards.size())
-		_card(String(cards[i]), r, a, hand_open and i == hand_pick)
+		_card(String(cards[i]), r, a, i == hand_pick)
 		boxes.append({"r": r, "card": i})
-	if hand_open:
-		var c: Dictionary = info[cards[clampi(hand_pick, 0, cards.size() - 1)]]
-		var y := size.y * 0.5 + 146
-		_txt(fell, String(c["does"]), Vector2(size.x * 0.5, y), 29, PALE, 1)
-		var x := size.x * 0.5 - 92
-		x += _key(Vector2(x, y + 32), "A", "Click") + 8
-		x += _txt(plain, "Play it", Vector2(x, y + 38), 18, GOLD) + 26
-		x += _key(Vector2(x, y + 32), "B", "Esc") + 8
-		_txt(plain, "Keep it", Vector2(x, y + 38), 18, DIM)
+	var y := size.y * 0.5 + 146
+	if cards.is_empty():
+		y = size.y * 0.5 - 20
+		_txt(fell, "No cards yet. Somebody who has seen you leaves you one.", Vector2(size.x * 0.5, y), 27, Color(PALE, 0.85), 1)
 	else:
-		_key(Vector2(size.x - 48 - cards.size() * 66.0 - 34, size.y - 50), "X", "C", a * 0.9)
+		var id := String(cards[clampi(hand_pick, 0, cards.size() - 1)])
+		_txt(fell, String(info[id]["does"]), Vector2(size.x * 0.5, y), 29, PALE, 1)
+		if bool(night.call("card_helps", id)) and bool(night.call("allowed", "card:" + id)):
+			_rich("{do} plays it", Vector2(size.x * 0.5, y + 36), 19, GOLD, 600)
+		else:
+			_txt(plain, "Nothing for it to do just now", Vector2(size.x * 0.5, y + 36), 19, DIM, 1)
+	# everything there is a button for, to be clicked as well
+	var all: Array = [["wait", "Let the room move", bool(night.call("allowed", "wait"))], ["rest", "Pause", true], ["back", "Back", true]]
+	var wide := 0.0
+	for b: Array in all:
+		wide += plain.get_string_size(b[1], HORIZONTAL_ALIGNMENT_LEFT, -1, 21).x + (0.0 if using == "mouse" else _key_wide(b[0]) + 8.0) + 56.0
+	var x := size.x * 0.5 - wide * 0.5 + 28.0
+	y += 92
+	_shade(Rect2(x - 110, y - 28, wide + 164, 84), 0.55)
+	for b: Array in all:
+		var on: bool = hand_on == b[0] and using == "mouse" and b[2]
+		var from := x
+		if using != "mouse":
+			x += _key(Vector2(x, y - 7), b[0], 1.0 if b[2] else 0.4) + 8.0
+		x += _txt(plain, b[1], Vector2(x, y), 21, GOLD if on else Color(PALE, 0.88 if b[2] else 0.35))
+		boxes.append({"r": Rect2(from - 22, y - 28, x - from + 44, 44), "button": b[0]})
+		x += 56.0
+	var w: PackedStringArray = night.call("wants")
+	_txt(plain, "A door is ready for you." if w.is_empty() else "A door still wants " + room.call("_and", w) + ".", Vector2(size.x * 0.5, y + 36), 18, Color(PALE, 0.75), 1)
 
 
 ## a card: a dark ground, a gold line, its number, its sign. The same card has the same face everywhere.
@@ -482,50 +584,97 @@ func _draw_big() -> void:
 
 # ── what the room is about to do ──
 
+## the guide: what to do now, and with what. It doesn't go until it is done
+func _draw_guide(a: float) -> void:
+	if guide.is_empty() or hand_open and not String(guide.get("do", "")).begins_with("Play"):
+		return
+	var k := a * (0.45 if guide_done else 1.0)
+	var wide := minf(size.x - 160.0, 900.0)
+	var how := _rich(String(guide["how"]), Vector2.ZERO, 21, PALE, wide, false)
+	var w := maxf(fell.get_string_size(String(guide["do"]), HORIZONTAL_ALIGNMENT_LEFT, -1, 34).x + 60.0, how.x)
+	top = 80.0 + how.y
+	_shade(Rect2(size.x * 0.5 - w * 0.5 - 120, 0, w + 240, top), 0.66 * k)
+	if not bool(guide.get("last", false)):
+		_txt(plain, "GUIDE  %d OF %d" % [int(guide["step"]) + 1, int(guide["of"])], Vector2(size.x * 0.5, 28), 15, Color(GOLD, 0.9 * k), 1)
+	var tw := _txt(fell, String(guide["do"]), Vector2(size.x * 0.5, 61), 34, Color(GOLD, k), 1)
+	if guide_done:
+		var p := Vector2(size.x * 0.5 + tw * 0.5 + 24, 50)
+		draw_polyline(PackedVector2Array([p + Vector2(-8, 0), p + Vector2(-2, 7), p + Vector2(10, -9)]), Color(GOLD, a), 3.0, true)
+	_rich(String(guide["how"]), Vector2(size.x * 0.5, 91), 21, Color(PALE, k), wide)
+
+
 func _draw_omen(a: float) -> void:
-	if omen_on <= 0.0 or not talk.is_empty() or hand_open:
+	if omen_on <= 0.0 or not talk.is_empty() or hand_open or omen_line[0] == "":
+		return
+	if not guide.is_empty() and not guide_done and not bool(guide.get("last", false)):      # one thing at a time
 		return
 	a *= omen_on
-	var y := 46.0
-	var s := String(omen_line[0])
-	var r := String(omen_line[2])
-	var w := fell.get_string_size(s, HORIZONTAL_ALIGNMENT_LEFT, -1, 27).x
-	var w2 := plain.get_string_size(r, HORIZONTAL_ALIGNMENT_LEFT, -1, 20).x
-	var wide := maxf(w, w2) + 200
-	_shade(Rect2(size.x * 0.5 - wide * 0.5 - 40, y - 30, wide + 80, 66), 0.55 * a)
-	_txt(fell, s, Vector2(size.x * 0.5, y), 27, Color(EMBER.lerp(PALE, 0.25), a), 1)
-	_txt(plain, r, Vector2(size.x * 0.5, y + 26), 20, Color(PALE, 0.78 * a), 1)
-	if omen_side != 0.0:                         # it is behind you: which way to turn
-		var p := Vector2(44 if omen_side < 0 else size.x - 44, size.y * 0.46)
-		var d := signf(omen_side)
-		var beat := 5.0 * (0.5 + 0.5 * sin(t * 4.0))
-		for i in 2:
-			var q := p + Vector2(d * (beat - 12 * i), 0)
-			draw_polyline(PackedVector2Array([q + Vector2(-d * 9, -14), q, q + Vector2(-d * 9, 14)]), Color(EMBER, a * (0.95 - 0.45 * i)), 3.0, true)
+	var y := top + 40.0
+	var wide := minf(size.x - 160.0, 1100.0)
+	var ls := _lines(plain, String(omen_line[1]), 20, wide)
+	var w := fell.get_string_size(String(omen_line[0]), HORIZONTAL_ALIGNMENT_LEFT, -1, 28).x
+	for l: String in ls:
+		w = maxf(w, plain.get_string_size(l, HORIZONTAL_ALIGNMENT_LEFT, -1, 20).x)
+	_shade(Rect2(size.x * 0.5 - w * 0.5 - 120, y - 32, w + 240, 46 + ls.size() * 26), 0.58 * a)
+	_txt(fell, String(omen_line[0]), Vector2(size.x * 0.5, y), 28, Color(EMBER.lerp(PALE, 0.25), a), 1)
+	for i in ls.size():
+		_txt(plain, ls[i], Vector2(size.x * 0.5, y + 27 + i * 26), 20, Color(PALE, 0.88 * a), 1)
+	top = y + 14 + ls.size() * 26
+
+
+## an arrow at the edge of the picture: turn this way, or look up, or down
+func _draw_point(a: float) -> void:
+	if point.is_empty() or not talk.is_empty() or hand_open:
+		return
+	var d: Vector2 = point["way"]
+	var turn := rad_to_deg(d.x)
+	var tip := rad_to_deg(d.y)                                          # below 0: it is higher up
+	var go := Vector2(turn, tip).normalized()
+	if absf(turn) > 55.0:                                               # far round: turn first
+		go = Vector2(signf(turn), clampf(tip / 60.0, -0.35, 0.35)).normalized()
+	var mid := Vector2(size.x * 0.5, size.y * 0.5 + 10)
+	var room_ := Vector2(size.x * 0.5 - 110, 0)
+	room_.y = (mid.y - top - 56.0) if go.y < 0 else (size.y - 240.0 - mid.y)
+	var far := minf(room_.x / maxf(absf(go.x), 0.001), room_.y / maxf(absf(go.y), 0.001))
+	var p := mid + go * minf(far, size.y * 0.42 if absf(go.x) < 0.75 else far)
+	var c := EMBER if bool(point["hot"]) else GOLD
+	var beat := 7.0 * (0.5 + 0.5 * sin(t * 4.0))
+	var side := go.orthogonal()
+	draw_circle(p, 44, Color(INK, 0.42 * a))
+	for i in 2:
+		var q := p + go * (beat + 4.0 - 15.0 * i)
+		draw_polyline(PackedVector2Array([q - go * 13 + side * 19, q, q - go * 13 - side * 19]), Color(c, a * (1.0 - 0.45 * i)), 4.0, true)
+	var words_ := PackedStringArray()
+	if absf(turn) > 14.0:
+		words_.append("turn right" if turn > 0 else "turn left")
+	if absf(tip) > 11.0 and absf(turn) < 75.0:
+		words_.append("look down" if tip > 0 else "look up")
+	if words_.is_empty():
+		words_.append("this way")
+	var s := " and ".join(words_)
+	_txt(plain, s.left(1).to_upper() + s.substr(1), p + (Vector2(0, 66) if go.y <= 0.5 else Vector2(0, -52)), 20, Color(PALE, a), 1)
 
 
 # ── words ──
 
 func _draw_words() -> void:
-	if words_on <= 0.0 or words == "":
-		if tip != "" and menu.is_empty() and words == "":
-			_shade(Rect2(size.x * 0.5 - 330, size.y - 86, 660, 40), 0.5)
-			_txt(plain, tip, Vector2(size.x * 0.5, size.y - 60), 21, GOLD, 1)
+	if words_on <= 0.0 or words == "" or hand_open:
 		return
+	var a := words_on * (0.62 if words_old and talk.is_empty() else 1.0)
 	var px := 27
 	var f: Font = fell if who != "" else fell_i
 	var wide := minf(size.x - 760.0, 860.0) if menu.is_empty() else 860.0
 	wide = maxf(wide, 560.0)
 	var ls := _lines(f, words, px, wide)
 	var tall := ls.size() * 34.0
-	var y := size.y - 52.0 - tall - (22.0 if tip != "" else 0.0)
-	_shade(Rect2(size.x * 0.5 - wide * 0.5 - 90, y - 16 - (24 if who != "" else 0), wide + 180, tall + 32 + (24 if who != "" else 0)), 0.60 * words_on)
+	var y := size.y - 52.0 - tall
+	if not talk.is_empty():                       # what one is answering stays over the answers
+		y = size.y - 74.0 - talk.size() * 46.0 - 50.0 - tall
+	_shade(Rect2(size.x * 0.5 - wide * 0.5 - 90, y - 16 - (24 if who != "" else 0), wide + 180, tall + 32 + (24 if who != "" else 0)), 0.60 * a)
 	if who != "":
-		_txt(caps, who.to_upper(), Vector2(size.x * 0.5, y), 16, Color(GOLD, words_on), 1)
+		_txt(caps, who.to_upper(), Vector2(size.x * 0.5, y), 16, Color(GOLD, a), 1)
 	for i in ls.size():
-		_txt(f, ls[i], Vector2(size.x * 0.5, y + 26 + i * 34), px, Color(PALE, words_on), 1)
-	if tip != "" and menu.is_empty():
-		_txt(plain, tip, Vector2(size.x * 0.5, size.y - 24), 20, GOLD, 1)
+		_txt(f, ls[i], Vector2(size.x * 0.5, y + 26 + i * 34), px, Color(PALE, a), 1)
 
 
 ## three things to say: two that are true, and the job
@@ -542,7 +691,7 @@ func _draw_talk() -> void:
 		var on := i == pick
 		var at := Vector2(x + 44, y + 22 + i * 46)
 		if on:
-			_key(Vector2(x - 14, at.y - 9), "A", "Click")
+			_key(Vector2(x + 34 - _key_wide("do"), at.y - 9), "do")
 		var w := _txt(fell if not bool(r["hides"]) else fell_i, String(r["text"]), at, 27, (GOLD if on else Color(PALE, 0.78)))
 		if bool(r["hides"]):
 			_txt(plain, "back to work: no breath, one inertia", at + Vector2(w + 16, -1), 19, Color(PALE, 0.8 if on else 0.55))

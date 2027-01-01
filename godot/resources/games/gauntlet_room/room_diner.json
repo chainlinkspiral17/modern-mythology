@@ -20,6 +20,7 @@
   "window-door": [[-2.0, -0.85], [1.4, -1.25]],
   "booth-door": [[-5.1, -1.35], [-2.0, -0.9], [1.4, -1.25]]
  },
+ "panes": [[0.11, 1.38, 1.13, 2.22], [-1.465, -0.17, 1.13, 2.22], [-2.955, -1.726, 1.13, 2.22], [-4.02, -3.22, 1.13, 2.22], [-4.93, -4.36, 1.10, 2.13, -9.0]],
  "at": {
   "clock": [4.87, 2.68, 3.25],
   "coffee": [0.10, 1.19, 3.74], "rag": [-0.72, 1.12, 3.72], "faith": [-1.62, 0.42, 4.30], "till": [-3.6, 1.38, 3.5],
@@ -48,7 +49,13 @@
    "go": [{"who": "patron", "here": true, "at": [-6.6, 0, -0.5], "yaw": 1.5, "do": "walk", "to": [1.4, 0, -1.25], "speed": 1.15, "round": 0.6, "now": true, "then": {"do": "walk", "to": [4.2, 0, -2.95], "speed": 1.15, "round": 0.6, "then": {"do": "walk", "to": [6.4, 0, -2.6], "speed": 1.15, "round": 0.6, "then": {"do": "walk", "to": [8.5, 0, -0.1], "speed": 1.1}}}}], "go_for": 16.0
   }
  },
- "cast": {"patron": {"model": "guest_suit_live", "face": false, "tint": [0.95, 0.86, 0.8], "lift": 0.34, "at": [7.2, 0, -2.6], "yaw": 0, "here": false, "give": 0.12}},
+ "cast": {
+  "_note": "the same people and the same lamps as chapter 0, with less light from nowhere: there the camera throws the room out of focus behind them, here it is sharp, and what was soft beside a blur looked pale",
+  "patron": {"model": "guest_suit_live", "face": false, "tint": [0.90, 0.80, 0.72], "lift": 0.10, "at": [7.2, 0, -2.6], "yaw": 0, "here": false, "give": 0.12, "key": [1.15, 1, 0.70, 0.42], "rim": false},
+  "frasier": {"model": "frasier_temple_live", "lift": 0.16, "at": [-1.97, 0, 2.62], "yaw": 0.55, "mood": "happy", "here": false, "key": [1.25, 1, 0.74, 0.48], "rim": false},
+  "stranger": {"model": "the_stranger_live", "lift": 0.16, "at": [7.2, 0, 0.6], "yaw": 1.5708, "here": false}
+ },
+ "people_look": {"look_contrast": 1.10, "look_crush": 0.55, "look_wash": 0.48},
  "outside": {
   "wing": "boat",
   "door": {"from": [-13.2, 0.60, 399.9], "to": [-14.7, 0.50, 399.7], "look": [-6.2, 0.35, 401.7], "dog": [[-11.3, -1.1, 400.7]], "dog_to": [[-12.6, -1.1, 400.6]], "dog_yaw": -1.9},

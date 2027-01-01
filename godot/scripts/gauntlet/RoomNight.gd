@@ -197,12 +197,12 @@ func allowed(id: String) -> bool:
 		return true
 	if w.begins_with("seen:"):
 		return id == "talk:" + w.trim_prefix("seen:")
-	return false
+	return w == "card" and id.begins_with("card:")
 
 
 func _guide_event() -> Dictionary:
 	var g: Dictionary = d["guide"][step]
-	return {"ev": "guide", "line": "" if bool(g.get("quiet", false)) else String(g["say"]), "want": String(g["want"]), "tip": String(g.get("tip", ""))}
+	return {"ev": "guide", "line": String(g["say"]), "want": String(g["want"]), "step": step}
 
 
 func _guide_on(id: String, ev: Array) -> void:
@@ -211,8 +211,10 @@ func _guide_on(id: String, ev: Array) -> void:
 	var w := want()
 	if w == "":
 		return
-	if id == w or (w.begins_with("seen:") and people[w.trim_prefix("seen:")]["seen"]):
+	if id == w or (w == "card" and id.begins_with("card:")) or (w.begins_with("seen:") and people[w.trim_prefix("seen:")]["seen"]):
 		step += 1
+		while want() == "card" and cards.is_empty():
+			step += 1
 		if step < (d["guide"] as Array).size():
 			ev.append(_guide_event())
 			if want() == "":

@@ -5,7 +5,7 @@
  "levels": {"3": "in_4", "4": "in_7", "5": "in_8", "6": "in_9"},
  "things": {
   "stick": {"one_of": "stick", "name": "The stick", "at": "kitchen", "line": "take_stick"},
-  "cloth": {"one_of": "cloth", "name": "The cloth", "at": "booth", "line": "take_cloth", "after": "stranger"},
+  "cloth": {"one_of": "cloth", "name": "The napkin", "at": "booth", "line": "take_cloth", "after": "stranger"},
   "till": {"one_of": "small", "name": "What the till owes you", "at": "counter", "line": "take_till", "end": "end_till"},
   "cassette": {"one_of": "small", "name": "A cassette with your name on it", "at": "booth", "line": "take_cassette", "end": "end_cassette"},
   "penny": {"one_of": "small", "name": "The penny in your apron", "at": "door", "line": "take_penny", "end": "end_penny"}
@@ -22,13 +22,13 @@
     {"say": "pa_r1", "back": "pa_a1", "card": "justice"}, {"say": "pa_r2", "back": "pa_a2", "card": "star"}, {"say": "pa_hide", "back": "pa_hidden", "hides": true}]}
  },
  "omens": [
-  {"id": "tube", "at": "booth", "name": "The tube is ticking", "fix": "Put a hand to it", "hit": {"breath": -1}},
-  {"id": "grill", "at": "counter", "name": "The grill is smoking", "fix": "Turn the gas down", "hit": {"inertia": 2}},
-  {"id": "river", "at": "window", "name": "The wrong river", "fix": "Write in the fog", "hit": {"inertia": 2}},
-  {"id": "song", "at": "booth", "name": "The song you've been humming", "fix": "Lean on the jukebox", "hit": {"inertia": 1, "cold": true}},
-  {"id": "bell", "at": "kitchen", "name": "The back bell", "fix": "Hold it still", "hit": {"inertia": 1, "sooner": 1}},
-  {"id": "lights", "at": "door", "name": "Headlights in the lot", "fix": "Stand in the doorway", "hit": {"dog": true}},
-  {"id": "wipe", "at": "counter", "name": "A ring on the counter", "fix": "Leave it there", "hit": {"inertia": 1, "back": "counter"}}
+  {"id": "tube", "where": "over booth six", "at": "booth", "name": "The tube is ticking", "fix": "Put a hand to it", "hit": {"breath": -1}},
+  {"id": "grill", "where": "behind the counter", "at": "counter", "name": "The grill is smoking", "fix": "Turn the gas down", "hit": {"inertia": 2}},
+  {"id": "river", "where": "on the end window", "at": "window", "name": "The wrong river", "fix": "Write in the fog", "hit": {"inertia": 2}},
+  {"id": "song", "where": "by booth six", "at": "booth", "name": "The song you've been humming", "fix": "Lean on the jukebox", "hit": {"inertia": 1, "cold": true}},
+  {"id": "bell", "where": "over the kitchen door", "at": "kitchen", "name": "The back bell", "fix": "Hold it still", "hit": {"inertia": 1, "sooner": 1}},
+  {"id": "lights", "where": "at the front door", "at": "door", "name": "Headlights in the lot", "fix": "Stand in the doorway", "hit": {"dog": true}},
+  {"id": "wipe", "where": "on the counter", "at": "counter", "name": "A ring on the counter", "fix": "Leave it there", "hit": {"inertia": 1, "back": "counter"}}
  ],
  "cards": {
   "magician": {"name": "The Magician", "num": "I", "does": "Two more breaths"},
@@ -40,16 +40,17 @@
  },
  "doors": {"door": {"name": "The front door", "line": "leap_front"}, "booth": {"name": "The river side", "line": "leap_river"}},
  "guide": [
-  {"say": "g_clock", "want": "look:clock", "tip": "Look around: %LOOK%"},
-  {"say": "g_breath", "want": "pour"},
-  {"say": "g_walk", "want": "walk:booth"},
-  {"say": "g_give", "want": "give:stranger"},
-  {"say": "g_wait", "want": "wait"},
-  {"say": "g_omen", "want": "settle", "omen": "tube"},
-  {"say": "g_talk", "want": "talk:stranger"},
-  {"say": "", "want": "seen:stranger"},
-  {"say": "g_seen", "want": "take:cloth"},
-  {"say": "g_wait", "want": "wait", "quiet": true},
-  {"say": "g_free", "want": ""}
+  {"say": "g_clock", "want": "look:clock", "on": "clock", "do": "Find the clock", "how": "{look} until you face it. The arrow shows which way."},
+  {"say": "g_breath", "want": "pour", "on": "coffee", "do": "Pour a coffee", "how": "Look at the pot on the counter, then {do}. It takes one breath."},
+  {"say": "g_walk", "want": "walk:booth", "on": "spot:booth", "do": "Walk to booth six", "how": "Look at its mark, then {do}. Walking anywhere takes one breath."},
+  {"say": "g_give", "want": "give:stranger", "on": "stranger", "do": "Give the stranger the coffee", "how": "Look at the stranger, then {do}."},
+  {"say": "g_wait", "want": "wait", "do": "Let the room move", "how": "Your breaths are gone. Press {wait} and the room takes its turn."},
+  {"say": "g_omen", "want": "settle", "on": "omen", "omen": "tube", "do": "Stop the tube ticking", "how": "Look up at the light over the booth, then {do} to put a hand to it."},
+  {"say": "g_talk", "want": "talk:stranger", "on": "stranger", "do": "Talk to the stranger", "how": "Look at the stranger, then {do}."},
+  {"say": "", "want": "seen:stranger", "on": "stranger", "do": "Say something true", "how": "{pick}, then {do}. Either of the first two will do. The last one is hiding.", "again": "The stranger still hasn't seen you. Look there and {do} to talk again."},
+  {"say": "g_seen", "want": "take:cloth", "on": "cloth", "do": "Take the napkin", "how": "Look down at it on the table, then {do}. A door wants three things you can carry, and this is one."},
+  {"say": "", "want": "wait", "do": "Let the room move", "how": "Press {wait}. Your breaths come back every turn."},
+  {"say": "", "want": "card", "do": "Play your card", "how": "{more} opens your cards, then {do} on one to play it. A card takes no breath."},
+  {"say": "g_free", "want": "", "do": "The rest of the night is yours", "how": "{wants} {more} shows this again."}
  ]
 }

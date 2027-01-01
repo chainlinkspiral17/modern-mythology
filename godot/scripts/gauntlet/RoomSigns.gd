@@ -39,17 +39,25 @@ render_mode unshaded, blend_mix, depth_draw_never, cull_disabled, shadows_disabl
 uniform float much = 0.0;
 uniform float clock = 0.0;
 uniform float clear_ = 0.0;
+uniform float rest = 1.0;        // what every pane has on a wet night: thickest low down and at its edges, and the river still shows
+uniform float seed = 0.0;
+uniform vec2 size = vec2(1.2, 1.0);
 float n2(vec2 p) { vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f); vec4 s = fract(sin(vec4(dot(i, vec2(12.7, 311.7)), dot(i + vec2(1, 0), vec2(12.7, 311.7)), dot(i + vec2(0, 1), vec2(12.7, 311.7)), dot(i + vec2(1, 1), vec2(12.7, 311.7)))) * 43758.5); return mix(mix(s.x, s.y, f.x), mix(s.z, s.w, f.x), f.y); }
 void fragment() {
-	vec2 e = min(UV, 1.0 - UV);
-	float edge = min(e.x * 1.25, e.y);
-	float n = 0.6 * n2(UV * vec2(7.0, 5.0)) + 0.3 * n2(UV * vec2(23.0, 17.0)) + 0.1 * n2(UV * 90.0);
-	float front = much * 0.72 - 0.10 + (n - 0.5) * 0.30;               // it grows in from the edges
-	float a = smoothstep(edge - 0.08, edge + 0.07, front);
-	a *= 1.0 - smoothstep(0.0, 0.6, clear_ * 1.5 - distance(UV, vec2(0.5, 0.45)));
-	float run = step(0.985, n2(vec2(UV.x * 60.0, 1.0))) * step(n2(vec2(floor(UV.x * 60.0), 9.0)), UV.y * 1.3) ;
-	ALBEDO = vec3(0.50, 0.53, 0.55) * (0.75 + 0.35 * n);
-	ALPHA = a * (0.66 - 0.35 * run) * step(0.002, much);
+	vec2 m = UV * size;                                                // metres, so that every pane has the same grain
+	vec2 e = min(UV, 1.0 - UV) * size;
+	float edge = min(e.x, e.y);
+	float n = 0.6 * n2(m * 5.0 + seed) + 0.3 * n2(m * 17.0 + seed) + 0.1 * n2(m * 80.0);
+	float low = smoothstep(0.35, 1.05, UV.y + (n - 0.5) * 0.35);
+	float still = rest * clamp(0.05 + 0.50 * low * low + 0.40 * exp(-edge * 15.0) * (0.6 + 0.8 * n), 0.0, 0.62) * (0.72 + 0.56 * n);
+	float front = much * 0.72 - 0.10 + (n - 0.5) * 0.30;               // and when the river runs the wrong way it grows in from the edges
+	float a = smoothstep(edge - 0.10, edge + 0.10, front) * step(0.002, much) * 0.66;
+	float run = smoothstep(0.90, 0.99, n2(vec2(m.x * 42.0 + seed, 1.0))) * smoothstep(0.0, 0.08, UV.y * 1.3 - n2(vec2(floor(m.x * 42.0), 9.0 + seed)));
+	a = max(a, still) + min(a, still) * 0.35;
+	a *= 1.0 - 0.45 * run;
+	a *= 1.0 - 0.92 * smoothstep(0.0, 0.6, clear_ * 1.5 - distance(UV, vec2(0.5, 0.45)));
+	ALBEDO = mix(vec3(0.27, 0.285, 0.30), vec3(0.40, 0.33, 0.25), 0.35 + 0.3 * (1.0 - UV.y)) * (0.80 + 0.35 * n);      // the lamps of the room in it
+	ALPHA = clamp(a, 0.0, 0.80);
 }
 """
 const GLOW := """
@@ -76,7 +84,8 @@ var room: Dictionary
 var _on := {}                       # omen -> how much of it is there, and how much there is to be
 var _t := 0.0
 var _smoke: Array[ShaderMaterial] = []
-var _fog: ShaderMaterial
+var _fog: ShaderMaterial              # the pane one writes on
+var _panes: Array[ShaderMaterial] = []   # the others
 var _wiped := 0.0
 var _lamps: Array[ShaderMaterial] = []
 var _bell: Node3D
@@ -109,7 +118,13 @@ func open(s: Node3D, r: Dictionary) -> void:
 	for i in 4:
 		_smoke.append(_sheet(SMOKE, Vector2.ONE, Vector3(-2.35 + 0.42 * i, 1.16, 5.02 + 0.10 * (i % 2)), {"seed": 3.7 * i, "size": Vector2(0.85, 1.35 + 0.2 * (i % 3))}, 2))
 	var w: Array = room["at"]["omen:river"]
-	_fog = _sheet(FOG, Vector2(1.20, 1.02), Vector3(-8.965, 1.62, 0.725), {}, 2, Vector3(0, PI / 2, 0))
+	for b: Array in room.get("panes", []):              # [from, to along the wall, low, high, and where the wall is]: every window alike (Andy, 2027-01-01: "fog only on one window.")
+		var size := Vector2(float(b[1]) - float(b[0]), float(b[3]) - float(b[2]))
+		var m := _sheet(FOG, size, Vector3(float(b[4]) if b.size() > 4 else -8.968, (float(b[2]) + float(b[3])) * 0.5, (float(b[0]) + float(b[1])) * 0.5), {"size": size, "seed": 3.1 * _panes.size()}, 2, Vector3(0, PI / 2, 0))
+		if _fog == null:
+			_fog = m
+		else:
+			_panes.append(m)
 	for z: float in [-3.42, -2.72]:                     # on the glass of the front, where two lamps would glare
 		_lamps.append(_sheet(GLOW, Vector2(2.6, 2.6), Vector3(8.80, 1.18, z), {}, 2))
 	_bell = Node3D.new()
@@ -249,14 +264,15 @@ func _process(delta: float) -> void:
 	for m: ShaderMaterial in _smoke:
 		m.set_shader_parameter("clock", _t)
 		m.set_shader_parameter("much", k)
-	_fog.set_shader_parameter("clock", _t)
 	if _wiped > 0.0:                                 # written on: it clears from the middle
 		_wiped = minf(_wiped + delta * 0.45, 1.0)
 		_fog.set_shader_parameter("clear_", _wiped)
-		_fog.set_shader_parameter("much", 1.0 if _wiped < 1.0 else 0.0)
+		_fog.set_shader_parameter("much", 1.0)
 	else:
 		_fog.set_shader_parameter("clear_", 0.0)
 		_fog.set_shader_parameter("much", _on["river"][0])
+	for m: ShaderMaterial in _panes:                 # they go along with it, a little
+		m.set_shader_parameter("much", 0.42 * float(_on["river"][0]))
 	var tk: float = _on["tube"][0]
 	if not _tube.is_empty():                          # every two seconds: out, half on, on
 		var u := fposmod(_t, 2.0)
