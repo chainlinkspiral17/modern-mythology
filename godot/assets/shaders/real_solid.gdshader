@@ -22,6 +22,9 @@ uniform float lift = 0.0;                            // a door that has gone up 
 uniform float cut = 1.0e6;
 uniform float blow = 0.0;                            // the wind in the green screen
 uniform vec4 etched = vec4(0.0);                        // from x, z to x, z: where a cracked sprinkler has worn a pale stripe into the walk, two summers long
+uniform vec3 cut_low[6];                          // boxes of the place that are not there this time: cut along their sides, not along the triangles
+uniform vec3 cut_high[6];
+uniform int cuts = 0;
 varying vec3 at;
 varying vec3 facing;
 varying vec3 own;
@@ -77,6 +80,7 @@ vec3 grains(vec2 spot, float per, float foot, float tall, vec2 lean) {
 }
 void fragment() {
 	if (at.y > cut) { discard; }
+	for (int k = 0; k < cuts; k++) { if (all(greaterThan(at, cut_low[k])) && all(lessThan(at, cut_high[k]))) { discard; } }
 	vec3 eye = CAMERA_POSITION_WORLD;
 	vec3 to = eye - at;
 	float d = length(to);

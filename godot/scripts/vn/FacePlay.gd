@@ -37,10 +37,11 @@ const FACES := {
 	"wry":       {"smirk": 0.55, "smile": 0.12, "squint": 0.10, "brow_l": 0.12},
 	"served":    {"smile": 0.60, "brow_l": 0.10, "brow_r": 0.10, "wide": 0.06},      # the smile that comes with the menu: the eyes stay out of it
 	"firm":      {"angry": 0.30, "brow_down": 0.22, "squint": 0.12},
+	"asleep":    {"blink": 0.97, "sad": 0.06},
 }
 const LIPS_IN := ["smile", "smirk", "sad", "angry", "surprised"]     # these also shape the mouth
 ## mood → how big the moves are, how often the eyes leave, how low the head sits (degrees)
-const ENERGY := {"happy": 1.15, "sad": 0.6, "tired": 0.5, "angry": 1.25, "surprised": 1.2, "nervous": 1.1}
+const ENERGY := {"happy": 1.15, "sad": 0.6, "tired": 0.5, "angry": 1.25, "surprised": 1.2, "nervous": 1.1, "asleep": 0.15}
 const HEAD_REST := {"sad": 3.0, "tired": 3.5, "angry": 2.0, "happy": -1.0}
 
 var role: int = IDLE

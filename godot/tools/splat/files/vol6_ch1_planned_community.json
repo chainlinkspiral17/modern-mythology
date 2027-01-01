@@ -1,0 +1,105 @@
+{
+ "title": "Planned Community, chapter 1",
+ "files": {
+  "assets/3d/splats/corolla.car.bin": {
+   "size": 1092292,
+   "md5": "cb076c6a5a5544a41f78917ddfff77e2"
+  },
+  "assets/3d/splats/cosmic_comics_lot.real.bin": {
+   "size": 48553275,
+   "md5": "80d2705e6693393ef0551e1dbd6cca7b",
+   "parts": 8
+  },
+  "assets/3d/splats/cosmic_comics_lot.sky.png": {
+   "size": 604769,
+   "md5": "c8fd7090e6823889afb50a2a6b8cb35d"
+  },
+  "assets/3d/splats/gas_go_lot.real.bin": {
+   "size": 32691849,
+   "md5": "5a47b89e17dfacfaba8e36c2d88a81a2",
+   "parts": 5
+  },
+  "assets/3d/splats/gas_go_lot.sky.png": {
+   "size": 604769,
+   "md5": "c8fd7090e6823889afb50a2a6b8cb35d"
+  },
+  "assets/3d/splats/kwik_stop_day.set.bin": {
+   "size": 329,
+   "md5": "31567b866b01b3f7b5aa44e17e218980"
+  },
+  "assets/3d/splats/kwik_stop_day.things.bin": {
+   "size": 4886327,
+   "md5": "63416bc19af6354add4ec25f7175a8f5"
+  },
+  "assets/3d/splats/kwik_stop_lot.real.bin": {
+   "size": 43174245,
+   "md5": "48f8d344204143f5f39a662a906896be",
+   "parts": 7
+  },
+  "assets/3d/splats/kwik_stop_lot.sky.png": {
+   "size": 604769,
+   "md5": "c8fd7090e6823889afb50a2a6b8cb35d"
+  },
+  "assets/3d/splats/meadowlark_afternoon.real.bin": {
+   "size": 71673300,
+   "md5": "53d51fc8a3ef08538f81b422f3d42dac",
+   "parts": 11
+  },
+  "assets/3d/splats/meadowlark_afternoon.sky.png": {
+   "size": 604769,
+   "md5": "c8fd7090e6823889afb50a2a6b8cb35d"
+  },
+  "assets/3d/splats/pickup.car.bin": {
+   "size": 1045442,
+   "md5": "907689ca1d441a199c18c74e91d8202b"
+  },
+  "assets/3d/splats/pickup_pane.car.bin": {
+   "size": 15928,
+   "md5": "ccb31f94c73bc4e8b3b6bbd5be6e77ad"
+  },
+  "assets/3d/splats/sedan.car.bin": {
+   "size": 1083296,
+   "md5": "5978f3b58859f85ae02967280467ff0d"
+  },
+  "assets/3d/splats/v6_cosmic_comics.set.bin": {
+   "size": 15275965,
+   "md5": "dde79422480ddf90067bf5e396d335b5",
+   "parts": 3
+  },
+  "assets/3d/splats/v6_cosmic_comics.things.bin": {
+   "size": 2553917,
+   "md5": "eb830abdf82a8a8ec3252986982855cc"
+  },
+  "assets/3d/splats/v6_cosmic_mural.png": {
+   "size": 1921703,
+   "md5": "5bd97869668d534fe4cb874ad7f69670"
+  },
+  "assets/3d/splats/v6_gas_go.set.bin": {
+   "size": 23268656,
+   "md5": "e2a374a44c5882b0cb419d21e6696fcf",
+   "parts": 4
+  },
+  "assets/3d/splats/v6_miller_garage.set.bin": {
+   "size": 10793578,
+   "md5": "3daabedd22a6299688c9a24e4783b501",
+   "parts": 2
+  },
+  "assets/3d/splats/v6_ramos_kitchen.set.bin": {
+   "size": 11307943,
+   "md5": "ed7ed7d555360e3006d889d965ee9daa",
+   "parts": 2
+  },
+  "assets/3d/splats/v6_ramos_kitchen.things.bin": {
+   "size": 1786494,
+   "md5": "ebdb16352fc0299018da4149af840b2c"
+  },
+  "assets/3d/splats/v6_sam_door.png": {
+   "size": 661755,
+   "md5": "41afe0c90b45da0a6b5fabb5c03d183e"
+  },
+  "assets/3d/splats/van.car.bin": {
+   "size": 1188599,
+   "md5": "217af9cf4a9b0eaa39cf47f78ccd96f8"
+  }
+ }
+}

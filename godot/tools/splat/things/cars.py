@@ -1,0 +1,65 @@
+"""cars.py OUTDIR [NAME…]: cars that come and go (draft 1, 2027-01-01): the black pickup, NexCorp's van, the white sedan without a front plate, Sam's Corolla. The bodies are drawn by
+../real/fine_car.py; here they get cabs one can look into, letters, a ladder on the roof. Out: NAME.car.bin, as Ch1Things.gd reads it: front to +z, the middle of it at 0, its wheels on 0."""
+import sys,os,json,struct,gzip,numpy as np
+H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,os.path.join(H,'..','real')); import fine_car as FC
+from fine_car import Skin,lin; out=sys.argv[1]; only=sys.argv[2:]
+digits_=FC.digits; FC.digits=lambda t,h:(digits_(t,h)*np.array([-1.,1.]))[:,[1,0,3,2]]      # these cars are turned over from left to right below, so their plates are written backwards here
+BODY,GLASS,RUB,METAL,LENS,DULL=13,9,8,14,19,2; blk=np.array([.012]*3); seatc=lin((.16,.155,.15)); dashc=lin((.13,.13,.135)); pale=lin((.42,.40,.37))
+FC.KINDS['van']=dict(L=5.75,hw=1.01,sill=.40,r=.37,axle=(.98,4.55),belt=((0,.72),(.06,.90),(.35,1.05),(.95,1.22),(1.3,1.27),(2.6,1.29),(5.5,1.29),(5.70,1.27),(5.75,1.2)),glass=((1.02,1.235),(1.88,2.22),(5.52,2.46),(5.70,1.30)),roof=2.50,pillars=(2.02,),rear=.10,front=.075)
+def wheel(S,c,r=.185,tilt=.42):                         # a steering wheel, its column going down and forward
+    a=np.linspace(0,2*np.pi,33)[:-1]; b=np.linspace(0,2*np.pi,9)[:-1]; P=np.stack([np.stack([0*b+0,(r+.014*np.cos(b))*np.cos(t),(r+.014*np.cos(b))*np.sin(t)],-1)+np.stack([.014*np.sin(b),0*b,0*b],-1) for t in a]); P=np.concatenate([P,P[:1]]); R=np.array([[np.cos(tilt),0,np.sin(tilt)],[0,1,0],[-np.sin(tilt),0,np.cos(tilt)]]); mid=np.stack([np.zeros(33),r*np.cos(np.r_[a,a[:1]]),r*np.sin(np.r_[a,a[:1]])],-1)@R.T+c; S.grid(P@R.T+c,blk*1.4,RUB,mid,closed=True); S.pad(np.array(c)+np.array([-.02,0,0]),(.03,.055,.05),blk*1.6,RUB,.02)
+    for q in (0.,np.pi,-np.pi/2): d=np.array([0,np.cos(q),np.sin(q)])@R.T; s=np.linspace(.04,r,4); u=np.array([0,-np.sin(q),np.cos(q)])@R.T; S.grid(np.stack([c+d*t+u*w_+np.array([-.008,0,0]) for t in s for w_ in (-.014,.014)]).reshape(4,2,3),blk*1.5,RUB,np.array(c)-[.3,0,0])
+    S.pad(np.array(c)+np.array([-.17,0,-.09]),(.16,.03,.03),blk*1.5,RUB,.02)
+def cab(S,x0,x1,hw,fl,seat,top,g0,bench,glove=False,sx=None,wx=.62):   # floor, dash, seats, headliner's shade; driver on -y, which is the car's left
+    S.pad(((x0+x1)/2,0,fl-.03),((x1-x0)/2,hw-.06,.03),blk*1.6,RUB,.01); S.pad((x0+.14,0,fl+.24),(.05,hw-.07,.26),blk*1.3,RUB,.02)
+    dz=g0-.10; S.pad((x0+.30,.0,dz),(.20,hw-.10,.085),dashc,RUB,.05); S.pad((x0+.44,-hw*.44,dz+.055),(.10,.17,.05),dashc*.8,RUB,.03); S.pad((x0+.42,0,dz-.13),(.09,.14,.10),dashc*1.15,RUB,.02); S.pad((x0+.515,0,dz-.10),(.004,.085,.035),lin((.20,.24,.24)),RUB,.003)
+    for y in (-hw*.80,-.06,.06,hw*.80): S.pad((x0+.505,y,dz-.005),(.006,.045,.022),blk,RUB,.003)
+    gy=hw*.46
+    if glove: S.pad((x0+.495,gy,dz-.115),(.006,.165,.065),blk*.5,RUB,.003); S.pad((x0+.535,gy,dz-.195),(.075,.160,.006),dashc*1.1,RUB,.004); S.pad((x0+.40,gy,dz-.175),(.10,.155,.006),blk*1.4,RUB,.003)
+    else: S.pad((x0+.50,gy,dz-.115),(.006,.165,.065),dashc*1.1,RUB,.004)
+    for y,w in (((hw*.44,.25),(-hw*.44,.25)) if not bench else ((hw*.47,.28),(-hw*.47,.28),(0,.10))):
+        q_=x1-.50 if sx is None else sx; S.pad((q_,y,seat-.07),(.25,w,.075),seatc,RUB,.06); S.pad((q_+.30,y,seat+.28),(.075,w*.96,.33),seatc*1.05,RUB,.07); S.pad((q_+.33,y,seat+.69),(.05,.13,.085),seatc*.95,RUB,.05)
+    for sg in (-1,1): S.pad(((x0+x1)/2+.1,sg*(hw-.075),(fl+g0)/2+.06),((x1-x0)/2-.15,.022,(g0-fl)/2-.06),dashc*1.1,RUB,.02); S.pad((x0+.75,sg*(hw-.12),g0-.22),(.22,.03,.025),dashc*.8,RUB,.02)
+    wheel(S,np.array([x0+wx,-hw*.44,dz+.055]))
+def stroke_letters(S,key,o,right,up,h,col,out_): 
+    L=LT[key]*h; P=np.array(o,float)+L[...,:1]*np.array(right,float)+L[...,1:]*np.array(up,float); S.T.append(P); S.N.append(np.broadcast_to(np.array(out_,float),P.shape).copy()); S.C.append(np.broadcast_to(lin(col),P.shape).copy()); S.K.append(np.full(len(P),RUB))
+LT=dict(np.load('/home/claude/w/out/kwik_stop/letters.npz')) if os.path.exists('/home/claude/w/out/kwik_stop/letters.npz') else dict(np.load(os.path.join(H,'..','real','lots','letters.npz')))
+def build(n):
+    S=Skin(1)
+    if n in('pickup','pickup_pane'): kind,col,plate='pickup',(.085,.085,.09),'LA 27K'
+    elif n=='van': kind,col,plate='van',(.90,.90,.88),'NXC 4'
+    elif n=='sedan': kind,col,plate='sedan',(.88,.88,.86),'BX 719'
+    else: kind,col,plate='sedan',(.50,.56,.60),'SAM 08'
+    T,N,C,K,L=FC.car(kind,col,1,plate); hw=FC.KINDS[kind]['hw']
+    m=T.mean(1); body=lin(col)
+    a_,b_,g_={'pickup':(1.45,3.72,1.17),'van':(1.10,5.6,1.24),'sedan':(1.25,3.9,1.02)}[kind]; lid=(np.abs(N[:,0,2])>.55)&(m[:,2]>g_-.22)&(m[:,2]<g_+.14)&(m[:,0]>a_)&(m[:,0]<b_)&(np.abs(m[:,1])<hw-.13)&(K!=GLASS); print(n,'the lid over the cab, taken off:',int(lid.sum())); k_=~lid; T,N,C,K,m=T[k_],N[k_],C[k_],K[k_],m[k_]
+    if kind=='van':                                     # behind the front doors its sides are steel; glass only there and at the front
+        side=(m[:,0]>2.06)&np.isin(K,(GLASS,RUB,METAL))&(m[:,2]>1.25); K[side]=BODY; C[side]=body; open_=(K==GLASS)&(m[:,0]<2.06)&(m[:,1]<-.5)&(np.abs(N[:,0,1])>.5); K[open_]=-1
+        st_=lin((.11,.17,.40))
+        for sg in (-1,1):
+            X=np.linspace(2.35,5.30,40); Z=np.linspace(1.42,1.80,6); g=np.stack(np.meshgrid(X,Z,indexing='ij'),-1); b_,t_=hw-.105,hw-.265; wb=t_+(b_-t_)*(1-np.clip((g[...,1]-1.235)/(2.50-1.235),0,1.1)**1.5); S.grid(np.stack([g[...,0],sg*(wb+.006),g[...,1]],-1),st_,RUB,(3.5,0,1.5))
+            slope=-(b_-t_)*1.5*((1.6-1.235)/1.265)**.5/1.265; up_=np.array([0,sg*slope,1.]); up_/=np.linalg.norm(up_); y_=sg*(t_+(b_-t_)*(1-((1.56-1.235)/1.265)**1.5)+.012); right=np.array([-1.,0,0])*sg*-1. if False else np.array([sg*-1.*-1.,0,0]); right=np.array([1.,0,0]) if sg<0 else np.array([-1.,0,0]); o=(2.55 if sg<0 else 5.10,y_,1.57); stroke_letters(S,'name',o,right,up_,.17,(.95,.95,.92),(0,sg,0)); stroke_letters(S,'under',(o[0],y_+sg*.006,1.475),right,up_,.052,(.95,.95,.92),(0,sg,0))
+            S.pad((3.6,sg*.62,2.62),(1.6,.014,.014),np.array([.45,.47,.50]),METAL,.012)
+        for x in (2.15,3.3,4.5,5.1): S.pad((x,0,2.62),(.014,.64,.014),np.array([.45,.47,.50]),METAL,.012); [S.pad((x,sg*.62,2.53),(.014,.014,.10),np.array([.45,.47,.50]),METAL,.01) for sg in (-1,1)]
+        for y in (.10,.46): S.pad((3.7,y,2.665),(1.75,.022,.030),lin((.86,.50,.10)),RUB,.012)
+        for x in np.arange(2.1,5.4,.30): S.pad((x,.28,2.665),(.014,.17,.014),np.array([.62,.63,.64]),METAL,.010)
+        S.pad((5.765,0,1.35),(.006,.008,.75),blk,RUB,.003); [S.pad((5.755,sg*.47,1.72),(.008,.30,.26),np.array([.012,.014,.017]),GLASS,.006) for sg in (-1,1)]; [S.pad((5.74,sg*.90,1.30),(.03,.055,.24),np.array([.35,.012,.010]),LENS,.02) for sg in (-1,1)]
+        cab(S,1.06,2.30,.95,.55,.98,2.1,1.24,False,False,1.93,.48); S.pad((2.42,0,1.45),(.02,.92,.90),pale*.5,RUB,.02)
+    if kind=='pickup': cab(S,1.42,3.70,.92,.56,.93,1.8,1.17,True,True,2.74); S.pad((3.66,0,1.25),(.03,.86,.55),pale*.35,RUB,.02)
+    if kind=='sedan': cab(S,1.15,3.10,.84,.33,.64,1.4,1.02,False,False,2.42)
+    if S.T: T=np.concatenate([T]+S.T); N=np.concatenate([N]+S.N); C=np.concatenate([C]+[np.broadcast_to(c,t.shape) for c,t in zip(S.C,S.T)]); K=np.concatenate([K]+S.K)
+    if n=='sedan': q=~((T.mean(1)[:,0]<.1)&(np.abs(T.mean(1)[:,1])<.19)&(T.mean(1)[:,2]>.3)&(T.mean(1)[:,2]<.62)&(C.mean((1,2))>.3)&(K!=BODY)); print('no front plate:',int((~q).sum())); T,N,C,K=T[q],N[q],C[q],K[q]
+    if kind=='pickup':                                  # the driver's window goes up and down: it is a thing of its own
+        m_=T.mean(1); w_=(K==GLASS)&(m_[:,1]<-.5)&(np.abs(N[:,0,1])>.5)&(m_[:,0]<FC.KINDS[kind]['L']*.58); print('driver\'s pane:',int(w_.sum()),m_[w_].min(0).round(2) if w_.any() else '',m_[w_].max(0).round(2) if w_.any() else ''); w_=w_ if n=='pickup_pane' else ~w_; T,N,C,K=T[w_],N[w_],C[w_],K[w_]
+    k=K>=0; T,N,C,K=T[k],N[k],C[k],K[k]; C=np.broadcast_to(C,T.shape)
+    P=np.stack([-T[...,1],T[...,2],L/2-T[...,0]],-1); M=np.stack([-N[...,1],N[...,2],-N[...,0]],-1); M=M/np.maximum(np.linalg.norm(M,axis=-1,keepdims=True),1e-9); P[...,1]-=0. if n=='pickup_pane' else P[...,1].min()
+    g=np.cross(P[:,1]-P[:,0],P[:,2]-P[:,0]); ar=np.linalg.norm(g,axis=1); f=(g*M.sum(1)).sum(1)<0; P[f]=P[f][:,::-1]; M[f]=M[f][:,::-1]; C=C.copy(); C[f]=C[f][:,::-1]; q=ar>1e-10; P,M,C,K=P[q],M[q],C[q],K[q]
+    full=np.column_stack([np.round(P.reshape(-1,3)/.0005),np.round(M.reshape(-1,3)*50),np.repeat(K,3),np.round(C.reshape(-1,3)*400)]).astype(np.int32); _,i,j=np.unique(full,axis=0,return_index=True,return_inverse=True); p,nn,c,kk,F=P.reshape(-1,3)[i],M.reshape(-1,3)[i],C.reshape(-1,3)[i],np.repeat(K,3)[i],j.reshape(-1,3)
+    ao=shade(p,nn,F,kk); gl=kk[F[:,0]]==GLASS; F=np.r_[F[~gl],F[gl]]; raw=p.astype('<f4').tobytes()+nn.astype('<f4').tobytes()+np.column_stack([np.sqrt(np.clip(c,0,1)),kk/32.]).astype('<f4').tobytes()+ao.astype('<f4').tobytes()+F.astype('<i4').tobytes(); z=gzip.compress(raw,6); h=json.dumps(dict(points=len(p),tris=len(F),solid=int((~gl).sum()),raw=len(raw),long=L,wide=hw)).encode(); open('%s/%s.car.bin'%(out,n),'wb').write(b'MMC1'+struct.pack('<I',len(h))+h+z); print(n,len(p),'corners',len(F),'triangles','%.1f MB'%(len(z)/1e6))
+def shade(P,N,F,K):                                     # how much of the sky each corner sees, over pale ground
+    import bpy
+    bpy.ops.wm.read_factory_settings(use_empty=True); sc=bpy.context.scene; sc.render.engine='CYCLES'; sc.cycles.samples=32; sc.cycles.max_bounces=2; sc.render.threads_mode='FIXED'; sc.render.threads=3; Z=lambda q: np.column_stack([q[:,0],-q[:,2],q[:,1]])
+    def mesh(n,P,F,a): m=bpy.data.meshes.new(n); m.from_pydata(Z(P).tolist(),[],F.tolist()); o=bpy.data.objects.new(n,m); sc.collection.objects.link(o); M=bpy.data.materials.new(n); M.use_nodes=True; M.node_tree.nodes['Principled BSDF'].inputs[0].default_value=(a,a,a,1); m.materials.append(M); m.polygons.foreach_set('use_smooth',np.ones(len(F),bool)); return o
+    s=K[F[:,0]]!=GLASS; s=s if s.any() else ~s; o=mesh('car',P+N*.002,F[s],.25); mesh('ground',np.array([[-9,-.001,-9],[9,-.001,-9],[9,-.001,9],[-9,-.001,9.]]),np.array([[0,3,2,1]]),.35); w=bpy.data.worlds.new('w'); sc.world=w; w.use_nodes=True; w.node_tree.nodes['Background'].inputs[0].default_value=(1,1,1,1)
+    at=o.data.color_attributes.new('light','FLOAT_COLOR','POINT'); o.data.color_attributes.active_color=at; o.select_set(True); bpy.context.view_layer.objects.active=o; bpy.ops.object.bake(type='DIFFUSE',pass_filter={'DIRECT','INDIRECT'},target='VERTEX_COLORS',margin=0); q=np.empty(len(P)*4,np.float32); at.data.foreach_get('color',q); return np.clip(q.reshape(-1,4)[:,0],0,1)
+for n in (only or ['pickup','pickup_pane','van','sedan','corolla']): build(n)

@@ -49,11 +49,21 @@
    "md5": "55e0fa09622ea505d0aa641af4cb6e6d",
    "parts": 3
   },
+  "assets/3d/characters/heroes/jen_kwik_live.glb": {
+   "size": 11196092,
+   "md5": "f665ececce905e0875b1088f3c3bdc17",
+   "parts": 2
+  },
   "assets/3d/characters/heroes/jim_henderson_live.glb": {
    "size": 14035096,
    "md5": "7f9e5a5853a6ed7fc76ecbc7e5fd539c",
    "parts": 3,
    "v": 2
+  },
+  "assets/3d/characters/heroes/kwik_customer_live.glb": {
+   "size": 8560228,
+   "md5": "3357e59b8bf2d469eb5a7216d4ea6fee",
+   "parts": 2
   },
   "assets/3d/characters/heroes/maya_daigle_live.glb": {
    "size": 26922764,
@@ -66,15 +76,30 @@
    "md5": "146bd9152de211c189233084e36693ed",
    "parts": 2
   },
+  "assets/3d/characters/heroes/rick_comics_live.glb": {
+   "size": 16012500,
+   "md5": "4a5d4936458bc603eec7d847202e1234",
+   "parts": 3
+  },
   "assets/3d/characters/heroes/sam_miller_night_live.glb": {
    "size": 13795768,
    "md5": "6cab08b13190771e4d63c7e6ea98527c",
    "parts": 2,
    "v": 2
   },
+  "assets/3d/characters/heroes/sam_miller_work_live.glb": {
+   "size": 13081028,
+   "md5": "a044c103d219110944ad84031e625c77",
+   "parts": 2
+  },
   "assets/3d/characters/heroes/sammy_live.glb": {
    "size": 12178556,
    "md5": "510bd86ef50ad8237813559915c89f9b",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/skip_donnelly_live.glb": {
+   "size": 11837220,
+   "md5": "4297c13cff44fdfc152b64b98fa3fc0f",
    "parts": 2
   },
   "assets/3d/characters/heroes/solid/frasier_temple_live.glb": {
@@ -96,6 +121,16 @@
   "assets/3d/characters/heroes/thomas_ackerly_live.glb": {
    "size": 16060892,
    "md5": "95e40edefe0e5da63c713873c352b5f4",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/van_man_a_live.glb": {
+   "size": 14403868,
+   "md5": "d7dfbc78c471f388c63957c28be23085",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/van_man_b_live.glb": {
+   "size": 15531552,
+   "md5": "ffcdb724b7db8979384f3c4271093316",
    "parts": 3
   }
  }

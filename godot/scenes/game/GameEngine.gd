@@ -1812,7 +1812,9 @@ func _do_say(n: Dictionary) -> void:
 		var phone_side: String = "left" if (occ.has("right") or occ.has("center")) and not occ.has("left") else "right"
 		# (2026-12-26) a stage that shows the message on the phone in somebody's
 		# own hand ("phone_in_hand" in its file) needs no second phone beside it
-		if not (_stage_on() and bool(_stage_plan.get("phone_in_hand", false))):
+		# (2027-01-01) "box": it is on a screen in the room (Maya's ThinkPad), and the words stand in the box as any line does
+		var in_hand: Variant = _stage_plan.get("phone_in_hand", false) if _stage_on() else false
+		if in_hand is bool and not in_hand:
 			_phone.call("set_side", phone_side)
 			_phone.call("push", char_name, _directive_rx.sub(text, "", true).strip_edges(), outgoing, via)
 			_dlg.call("set_extra_occupied", phone_side)
@@ -1841,7 +1843,7 @@ func _do_say(n: Dictionary) -> void:
 	_chars.call("set_featured", String(_director.call("featured_key")) if _director != null else "")
 	_dlg.visible = true
 	_dlg.call("show_say", char_name, text)
-	if via == "text":
+	if via == "text" and not (_stage_on() and _stage_plan.get("phone_in_hand", false) is String):
 		# (2026-10-27) a text message reads in the phone — the box repeating it
 		# under the thread was a duplicate. The line still goes to the backlog
 		# (show_say logs it), is complete at once, and one press moves on.

@@ -7,6 +7,7 @@ extends RefCounted
 
 const BungalowThings := preload("res://scripts/vn/BungalowThings.gd")
 const EmpressThings := preload("res://scripts/vn/EmpressThings.gd")
+const Ch1Things := preload("res://scripts/vn/Ch1Things.gd")
 const CITY := preload("res://assets/shaders/model_city.gdshader")
 
 
@@ -171,6 +172,8 @@ static func make(id: String) -> Node3D:
 		return BungalowThings.make(id)
 	if EmpressThings.knows(id):                # chapter 3
 		return EmpressThings.make(id)
+	if Ch1Things.knows(id):                    # Planned Community, chapter 1
+		return Ch1Things.make(id)
 	var n := Node3D.new()
 	match id:
 		"phone":                          # chipped, wires out, a screen that lights the face over it

@@ -1,0 +1,214 @@
+{
+ "_note": "Cosmic Comics in the afternoon, from Andy's fourteen paintings. Metres are the 3D set's: the doors on the south (z 0), the counter east, the DO NOT SORT YET pile by the back wall.",
+ "splat": "res://assets/3d/splats/v6_cosmic_comics.walk.bin",
+ "light": {
+  "ambient": [
+   0.88,
+   0.84,
+   0.8
+  ],
+  "ambient_energy": 0.8,
+  "lamps": [
+   {
+    "at": [
+     3,
+     2.6,
+     -3.5
+    ],
+    "color": [
+     1,
+     0.95,
+     0.9
+    ],
+    "energy": 0.8,
+    "range": 4.5
+   },
+   {
+    "at": [
+     -2,
+     2.6,
+     -6
+    ],
+    "color": [
+     1,
+     0.95,
+     0.9
+    ],
+    "energy": 0.7,
+    "range": 5
+   },
+   {
+    "at": [
+     0,
+     1.6,
+     0.6
+    ],
+    "color": [
+     1,
+     0.86,
+     0.72
+    ],
+    "energy": 0.9,
+    "range": 4
+   },
+   {
+    "at": [
+     0,
+     2.6,
+     -13
+    ],
+    "color": [
+     1,
+     0.95,
+     0.9
+    ],
+    "energy": 0.7,
+    "range": 5
+   }
+  ]
+ },
+ "cast": {
+  "rick": {
+   "model": "rick_comics_live",
+   "mood": "neutral",
+   "at": [
+    4.12,
+    0,
+    -3.72
+   ],
+   "yaw": -1.5707963267948966
+  },
+  "maya": {
+   "model": "maya_daigle_live",
+   "mood": "neutral",
+   "at": [
+    0.66,
+    0,
+    -14.8
+   ],
+   "yaw": 3.141592653589793
+  }
+ },
+ "wings": {
+  "lot": {
+   "real": "cosmic_comics_lot",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "both": true,
+   "look": {
+    "dawn": 2.3,
+    "calmer": 0.38,
+    "exposure": 1.15,
+    "sun": 3.2
+   },
+   "light": {
+    "ambient": [
+     0.8,
+     0.9,
+     1.0
+    ],
+    "ambient_energy": 0.85,
+    "lamps": [
+     {
+      "at": [
+       -2,
+       3.2,
+       6
+      ],
+      "color": [
+       1,
+       0.94,
+       0.82
+      ],
+      "energy": 1.6,
+      "range": 16
+     }
+    ]
+   }
+  },
+  "in": {
+   "real": "cosmic_comics_lot",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "both": true,
+   "look": {
+    "dawn": 2.3,
+    "calmer": 0.38,
+    "exposure": 1.15,
+    "sun": 3.2
+   },
+   "light": {
+    "ambient": [
+     0.88,
+     0.84,
+     0.8
+    ],
+    "ambient_energy": 0.8,
+    "lamps": [
+     {
+      "at": [
+       3,
+       2.6,
+       -3.5
+      ],
+      "color": [
+       1,
+       0.95,
+       0.9
+      ],
+      "energy": 0.8,
+      "range": 4.5
+     },
+     {
+      "at": [
+       -2,
+       2.6,
+       -6
+      ],
+      "color": [
+       1,
+       0.95,
+       0.9
+      ],
+      "energy": 0.7,
+      "range": 5
+     },
+     {
+      "at": [
+       0,
+       1.6,
+       0.6
+      ],
+      "color": [
+       1,
+       0.86,
+       0.72
+      ],
+      "energy": 0.9,
+      "range": 4
+     },
+     {
+      "at": [
+       0,
+       2.6,
+       -13
+      ],
+      "color": [
+       1,
+       0.95,
+       0.9
+      ],
+      "energy": 0.7,
+      "range": 5
+     }
+    ]
+   }
+  }
+ }
+}

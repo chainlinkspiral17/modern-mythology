@@ -36,7 +36,9 @@ hard_poses.py is the proof: 23 poses, in check_character.py.
 
   python3 godot/tools/figure/solid_body.py FIGURE_live.glb [--out FILE] [--spec FILE.json] [--look PICTURE.jpg]
 Run it after rig_body.py and soft_joints.py; again is fine. --spec may hold
-"chin" (height, metres) or "cloth" (0..1, how much a collar gives) for a figure
+"as_painted" (true: a sleeve or a shirt of more than one colour, whose borders are no
+paint that ran over: none of it is painted anew), "tied" (true: a tail of hair high on
+the head, no skin among it), "chin" (height, metres) or "cloth" (0..1, how much a collar gives) for a figure
 the measuring gets wrong; check_character.py says so when that is needed.
 """
 import argparse, itertools, json, os, re, struct, sys
@@ -56,6 +58,7 @@ KNOTS = [0, .2, .42, .64, .84, 1]            # chest, nk1 … nk4, head: who hol
 
 
 class Glb:
+    as_painted = tied = False                                                  # see --spec
     def __init__(s, path):
         s.J, s.B = read(path); J = s.J; sk = J['skins'][0]; s.names = [J['nodes'][j].get('name') for j in sk['joints']]; s.id = {n: i for i, n in enumerate(s.names)}
         s.at = -s.get(sk['inverseBindMatrices']).reshape(-1, 4, 4)[:, 3, :3].astype(float)
@@ -422,6 +425,7 @@ def bare_skin(sh, m, kind, s):
     odd |= (K_[F] == HAIR).all(1) & (like[:, 1] > 13) & (like[:, 2] > 12) & (X[:, :, 1].max(1) < m['ao'][1] - .01 * k) & (X[:, :, 1].min(1) > m['c7'][1]) & (np.hypot(X[:, :, 0] - m['E'][0], X[:, :, 2] - m['ao'][2] + .02 * k).max(1) < .085 * k) & (m.get('long', 0) < 200)      # the inside of a collar, stuck under short hair
     odd |= m['fleck'][W_[F]].any(1) & (K_[F] == SKIN).all(1)
     hit = np.where((odd | (strain > 26 / k) & (np.ptp(S, axis=1) > .06) & (mixed | (K_[F] != SKIN).any(1))) & (X[:, :, 1].max(1) < m['E'][1]))[0]
+    if g.tied: hit = hit[~((K_[F[hit]] == HAIR).any(1) | (X[hit][:, :, 1].max(1) > m['chin'] - .03 * k) & (X[hit][:, :, 2].mean(1) < m['ao'][2] - .02 * k))]                          # a tail of hair goes with the head as it is
     if m.get('hang') and len(hit):                                             # skin that only stretches keeps its own paint
         im = cv2.cvtColor(paint(g, q.get('material', 0)), cv2.COLOR_BGR2LAB).astype('f'); u = V['TEXCOORD_0'][F[hit]].mean(1); c_ = im[(u[:, 1] * im.shape[0]).astype(int) % im.shape[0], (u[:, 0] * im.shape[1]).astype(int) % im.shape[1]]
         hit = hit[m['fleck'][W_[F[hit]]].any(1) | ~((K_[F[hit]] == SKIN).all(1) & (sh.like[W_[F[hit]], 0] < 12).all(1) & (np.linalg.norm((c_ - C[hit].mean(1)) * [.45, 1.3, 1.3], axis=1) < 14))]
@@ -480,11 +484,13 @@ def armness(sh, side, trim=True):
         L = np.linalg.norm(p1 - p0); v = (P - p0) @ (p1 - p0) / L; w = np.clip(v, -.01 if i == 0 else 0, L + (9 if i == 2 else 0)); o = P - p0 - (w / L)[:, None] * (p1 - p0); q = np.linalg.norm(o, axis=1); z = q < r; t[z], r[z], off[z] = (far + (v if i == 0 else w))[z], q[z], o[z]; far += L
     out = (off * N).sum(1) / np.maximum(r, 1e-6); trunk = P - np.c_[np.full(n, mid[0]), P[:, 1], np.full(n, mid[2])]; face = (trunk * N).sum(1) / np.maximum(np.linalg.norm(trunk, axis=1), 1e-6); inn = (P[:, 0] - S[0]) * x; was = sh.arm[side]
     # below the armpit it is one or the other: whichever is nearer along the surface, a groove or a change of cloth being far to cross
-    d = P[e[:, 0]] - P[e[:, 1]]; bend = ((N[e[:, 0]] - N[e[:, 1]]) * d).sum(1) / np.maximum(sh.L, 1e-6); jump = np.linalg.norm((sh.lab[e[:, 0]] - sh.lab[e[:, 1]]) * [.6, 1.2, 1.2], axis=1); cost = sh.L * (1 + 25 * np.clip(-bend, 0, 1) + (jump / 14) ** 2) + 1e-6; G = sparse.coo_matrix((np.r_[cost, cost], (np.r_[e[:, 0], e[:, 1]], np.r_[e[:, 1], e[:, 0]])), shape=(n, n)).tocsr()
+    d = P[e[:, 0]] - P[e[:, 1]]; bend = ((N[e[:, 0]] - N[e[:, 1]]) * d).sum(1) / np.maximum(sh.L, 1e-6); jump = np.linalg.norm((sh.lab[e[:, 0]] - sh.lab[e[:, 1]]) * [.6, 1.2, 1.2], axis=1); cost = sh.L * (1 + 25 * np.clip(-bend, 0, 1) + (0 if g.as_painted else (jump / 14) ** 2)) + 1e-6; G = sparse.coo_matrix((np.r_[cost, cost], (np.r_[e[:, 0], e[:, 1]], np.r_[e[:, 1], e[:, 0]])), shape=(n, n)).tocsr()
     sh.reach = ln + .95 * np.linalg.norm(ln_[2] - ln_[1])
     sure = (t > .09 * k) & (was > .6) & (out > .35) & (r < .085 * k) & ((inn > .01 * k) | (t > ln)); body = (was < .02) & (inn < -.03 * k) & (t < 1.3 * ln) | (out < -.5) & (face > .5) & (t > .05 * k) | (was < .002) & (r > .12 * k)
+    if g.as_painted: body &= was < .6                                          # the inside of a rolled sleeve looks at the arm as well
     own = (t > ln) & (was > .6) & (r < .07 * k); body &= ~own; sure |= own & (was > .95) & (out > -.2)
     own = (was > .9) & (((t > 1.05 * ln) & (r < .06 * k)) | ((t > .6 * ln) & (r < .045 * k))); body &= ~own; sure |= own                    # skin this close around the bones of an arm is the arm's, whichever way it looks
+    if g.as_painted: dark = (t > ln + .06 * k) & (was > .3) & (sh.lab[:, 0] < np.median(sh.lab[(t > ln + .1) & (was > .95) & (r < .03 * k), 0]) - 70); body |= dark; sure &= ~dark      # trousers a hand lay on
     # cloth of the chest or the back that only runs up to a sleeve stands further off the arm than the sleeve's own outside does: it stays on the trunk. On the arm it went up with a raised hand and stood at the shoulder as a flap (Mr. Henderson)
     wide = np.zeros(n); q = np.degrees(np.arctan2(off[:, 2], off[:, 0] * x)); own = (was > .6) & (np.abs(q) < 40) & (t > .05 * k) & (t < .20 * k)
     if trim and side != g.holds and own.sum() > 8 and getattr(g, 'sleeves', '') == 'trim':
@@ -500,7 +506,7 @@ def armness(sh, side, trim=True):
             if len(z) < 2: continue
             m, c = connected_components(B[z][:, z], directed=False); size = np.bincount(c); seeds = np.bincount(c, (sure if v else body & ~sure)[z].astype(float)); w = z[(size[c] < .25 * size.max()) & (seeds[c] < .3 * size[c])]; u[w] = np.where(v, -.02, .02)
         sh.border = u; a[low] = (u > 0)[low]
-    a[t > sh.reach] = (was > .5)[t > sh.reach]; up = ~(t > sh.cut * k); a[up & (inn < -.075 * k)] = 0; a[up & (out < -.25) & (face > .2) & (t > .05 * k)] = 0; a[up & (inn > .035 * k) & (r < .12 * k)] = 1; a[up & (was < 1e-3) & (inn < -.05 * k)] = 0; z = up & (wide > 0); a[z] = np.where(wide[z] > .95, 0, a[z])
+    a[t > sh.reach] = (was > .5)[t > sh.reach]; a[dark if g.as_painted else []] = 0; up = ~(t > sh.cut * k); a[up & (inn < -.075 * k)] = 0; a[up & (out < -.25) & (face > .2) & (t > .05 * k)] = 0; a[up & (inn > .035 * k) & (r < .12 * k)] = 1; a[up & (was < 1e-3) & (inn < -.05 * k)] = 0; z = up & (wide > 0); a[z] = np.where(wide[z] > .95, 0, a[z])
     sh.stray = 0
     if side != g.holds and not getattr(g, 'forced', {}).get(side):             # what hung beside the arm and is not the arm's: a strap, the coat's hem at the wrist
         z = np.where((np.nan_to_num(a) > .5) & (t > .5 * sh.cut * k))[0]; c = connected_components(sparse.coo_matrix((np.ones(len(e)), e.T), shape=(n, n)).tocsr()[z][:, z], directed=False)[1]; near = np.full(c.max() + 1, 9.) if len(z) else np.zeros(1); np.minimum.at(near, c, r[z]); size = np.bincount(c); w = z[(near[c] > .075 * k) & (size[c] < .3 * size.max())]; a[w] = 0; sh.stray = len(w)
@@ -605,7 +611,9 @@ def holes(g):
             f_ = first[np.array(L)]
             if leg and all((W_[f_][:, x].sum(1) > .5).any() for x in leg) and R[:, 1].max() < g.at[g.id['shin_l']][1] + .15: continue      # not across from one leg to the other
             P, T, N = dome(R, 0., R.mean(0) - sh_n(sh, L) * .1, fine=0 if len(L) < 12 else 1); near = first[np.array(L)[cKDTree(R).query(P)[1]]]; size = np.ptp(R, 0).max()
-            if size > .02: ring = first[np.array(L)]; uvs = lay(P[:, [2, 1, 0]] if np.ptp(R[:, 0]) < np.ptp(R[:, 2]) else P, *plain(g, q, V['TEXCOORD_0'], ring))
+            if g.as_painted:                                                   # every piece in the colour next to it: a hole may lie between a shirt and a belt
+                P, N = P[T].reshape(-1, 3), N[T].reshape(-1, 3); T = np.arange(len(P)).reshape(-1, 3); uc = V['TEXCOORD_0'][F0].mean(1); uvs = np.repeat(uc[cKDTree(V['POSITION'][F0].mean(1)).query(P.reshape(-1, 3, 3).mean(1))[1]], 3, 0); near = first[np.array(L)[cKDTree(R).query(P)[1]]]
+            elif size > .02: ring = first[np.array(L)]; uvs = lay(P[:, [2, 1, 0]] if np.ptp(R[:, 0]) < np.ptp(R[:, 2]) else P, *plain(g, q, V['TEXCOORD_0'], ring))
             else: uvs = np.repeat(V['TEXCOORD_0'][near[:1]], len(P), 0)
             for n in A: new[n].append({'POSITION': P, 'NORMAL': N, 'TEXCOORD_0': uvs}.get(n, V[n][near]))
             tri.append(T + count); count += len(P); done += 1
@@ -744,7 +752,7 @@ def armpits(g):
             if np.ptp(sh.P[I[z].ravel()], 0).max() < .022 * k or len(z) < 4: crumbs.extend(z.tolist())
         mix[crumbs] = False
         V = {n: g.get(A[n]) for n in A}; z = sh.inv[o:o + c]; w = (t[z] > low) & ((t[z] < sh.reach) | (s != g.holds)); V['_T'][w, col_] = lab[z][w]; new = {n: [] for n in A}; tri = []; count = [len(V['POSITION'])]
-        spot = {v: plain(g, q, V['TEXCOORD_0'], np.where((lab[sh.inv[o:o + c]] == v) & (np.abs(t[sh.inv[o:o + c]] - .16 * k) < .06 * k) & (np.linalg.norm(sh.P[sh.inv[o:o + c]] - g.at[g.id['arm' + s]], axis=1) < .25 * k))[0]) for v in (False, True)}; mid = np.array([(g.at[g.id['arm_l']][0] + g.at[g.id['arm_r']][0]) / 2, 0, g.at[g.id['chest']][2]])
+        spot = {v: plain(g, q, V['TEXCOORD_0'], np.where((lab[sh.inv[o:o + c]] == v) & (np.abs(t[sh.inv[o:o + c]] - (.10 if g.as_painted else .16) * k) < (.04 if g.as_painted else .06) * k) & (np.linalg.norm(sh.P[sh.inv[o:o + c]] - g.at[g.id['arm' + s]], axis=1) < .25 * k))[0]) for v in (False, True)}; mid = np.array([(g.at[g.id['arm_l']][0] + g.at[g.id['arm_r']][0]) / 2, 0, g.at[g.id['chest']][2]])
         pit = []
         def say(P, v):                                                         # the arm's, the trunk's, and along the fold of the armpit a little of both
             if not pit: return np.full(len(P), float(v))
@@ -841,13 +849,13 @@ def armpits(g):
         near = np.where((cutp.query(sh.P[I2].mean(1))[0] < .05 * k) & (t[I2].min(1) > low) & (t[I2].max(1) < .28 * k))[0]; col = im[(V['TEXCOORD_0'][F2[near]][..., 1] * hh).astype(int) % hh, (V['TEXCOORD_0'][F2[near]][..., 0] * ww).astype(int) % ww]
         for v in (False, True):                                                # where the one's paint had run over onto the other
             z = near[(lab[I2[near]] == v).all(1) & (np.linalg.norm(col - tone[not v], axis=2).min(1) + 4 < np.linalg.norm(col - tone[v], axis=2).max(1)) & (np.linalg.norm(col - tone[v], axis=2).max(1) > 26)]
-            if not len(z) or np.linalg.norm(tone[v] - tone[not v]) < 25: continue
+            if not len(z) or g.as_painted or np.linalg.norm(tone[v] - tone[not v]) < 25: continue
             fl = F2[z].ravel(); uvs = lay(V['POSITION'][fl][:, [2, 1, 0]].astype(float), *spot[v])
             for n in A: new[n].extend(uvs if n == 'TEXCOORD_0' else V[n][fl])
             F2[z] = (count[0] + np.arange(len(fl))).reshape(-1, 3); count[0] += len(fl)
         for v in (False, True):
             z = np.array([i for i, h in enumerate(halves) if h[0] == v], int)
-            if not len(z) or np.linalg.norm(tone[v] - tone[not v]) < 25: continue
+            if not len(z) or g.as_painted or np.linalg.norm(tone[v] - tone[not v]) < 25: continue
             full = {n: np.r_[V[n], np.array(new[n]).reshape(-1, V[n].shape[1])] for n in A}; T = np.array(cut)[z]; uv_ = full['TEXCOORD_0'][T]; col = im[(uv_[..., 1] * hh).astype(int) % hh, (uv_[..., 0] * ww).astype(int) % ww]; near_ = fold(full['POSITION'][T].astype(float).mean(1)) < .012 * k
             for x in (False, True):
                 w = z[(np.linalg.norm(full['POSITION'][T].mean(1) - g.at[g.id['arm' + s]], axis=1) < .3 * k) & (near_ | v if x else ~near_ & (not v)) & (np.linalg.norm(col - tone[x], axis=2).max(1) > 26)]
@@ -1048,9 +1056,9 @@ def holding(path):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('glb'); ap.add_argument('--out'); ap.add_argument('--spec'); ap.add_argument('--look'); a = ap.parse_args(); g = Glb(a.glb); g.holds = holding(a.glb); g.sleeves = sleeves(a.glb)
+    ap = argparse.ArgumentParser(); ap.add_argument('glb'); ap.add_argument('--out'); ap.add_argument('--spec'); ap.add_argument('--look'); a = ap.parse_args(); g = Glb(a.glb); g.holds = holding(a.glb); g.sleeves = sleeves(a.glb); spec = json.load(open(a.spec)) if a.spec else {}; g.as_painted, g.tied = bool(spec.get('as_painted')), bool(spec.get('tied'))
     if 'chest' not in g.id: raise SystemExit('no body bones yet: rig_body.py first')
-    m, kind, s, far = solid(g, json.load(open(a.spec)) if a.spec else {}, a.look); g.write(a.out or a.glb)
+    m, kind, s, far = solid(g, spec, a.look); g.write(a.out or a.glb)
     print('chin %.3f m%s, head %.2f of the usual, root of the neck %.3f, between the ears %.3f; %d points stretch, %d strays put back, %d pieces bared, %d cut under the arms, %d holes closed, %d stitches at a shoulder, %d cut between the legs, %d points of long hair, %d points eased in the crook of an arm, %d pieces of handprint painted over, at most %.0f%% of a pull left out' % (m['chin'], '' if m['sure'] else ' (GUESSED: give "chin" in --spec)', m['k'], m['c7'][1], m['ao'][1], ((s > .001) & (s < .999)).sum(), m['strays'], m['bared'], m['cut'], m['shut'], m['sewn'], m['apart'], m['long'], m['eased'], m['prints'], 100 * far))
 
 

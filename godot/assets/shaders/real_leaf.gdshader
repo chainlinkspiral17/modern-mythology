@@ -14,7 +14,7 @@ void vertex() {
 	vec4 e = texelFetch(s3, t, 0);
 	vec3 p = low + span * vec3(two(a.rg), two(a.ba), two(b.rg));
 	vec3 n = unfold(b.ba);
-	float size = 0.004 * exp2(floor(c.a * 255.0 + 0.5) / 32.0) * grown(INSTANCE_ID);
+	float size = 0.004 * exp2(floor(c.a * 255.0 + 0.5) / 32.0) * grown(INSTANCE_ID) * stays(p);
 	int sort = int(e.a * 255.0 + 0.5);                                 // 3: fallen leaves; 8 and more: petals
 	bool fallen = sort == 3;
 	bool petal = sort > 7;

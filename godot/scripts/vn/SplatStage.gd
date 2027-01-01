@@ -290,7 +290,7 @@ func _open_wing(id: String, d: Dictionary) -> void:
 		o.omni_attenuation = 1.2
 		add_child(o)
 		lamps.append(o)
-	_wings[id] = {"place": p, "at": _v(d["at"]), "lamps": lamps, "ambient": _color(light.get("ambient", [0.1, 0.12, 0.18])), "energy": float(light.get("ambient_energy", 0.5)), "sky": _color(light.get("sky", [0, 0, 0])), "life": null, "spec": d.get("life", {}), "ground": d.get("ground", []), "air": d.get("air", {}), "keep": bool(d.get("keep", false))}
+	_wings[id] = {"place": p, "at": _v(d["at"]), "lamps": lamps, "ambient": _color(light.get("ambient", [0.1, 0.12, 0.18])), "energy": float(light.get("ambient_energy", 0.5)), "sky": _color(light.get("sky", [0, 0, 0])), "life": null, "spec": d.get("life", {}), "ground": d.get("ground", []), "air": d.get("air", {}), "keep": bool(d.get("keep", false)), "both": bool(d.get("both", false))}
 	if p is RealPlace:
 		_wings[id]["real"] = d
 	if p is PaintedSet and bool(d.get("wait", false)):      # a big place seen for a few seconds: read while the lines before it play, and one of these at a time
@@ -309,10 +309,11 @@ func _fetch(id: String) -> void:
 			got = _rooms_coming[id]["box"]["h"]
 			_rooms_coming.erase(id)
 		var there_ := w["place"] as RealPlace
+		there_.cut = w["real"].get("cut", [])
 		there_.load_place(String(w["real"]["real"]), RealPlace.WHERE, got)
 		for k: String in w["real"].get("look", {}):
 			var v: Variant = w["real"]["look"][k]
-			there_.set_all(k, Vector4(v[0], v[1], v[2], v[3]) if v is Array else float(v))
+			there_.set_all(k, (Vector3(v[0], v[1], v[2]) if v.size() == 3 else Vector4(v[0], v[1], v[2], v[3])) if v is Array else float(v))
 		there_.sprinklers(w["real"].get("sprinklers", {}), w["real"].get("cracked", {}))
 		var settings := get_node_or_null("/root/Settings")
 		there_.lighter({"balanced": 1, "fast": 2}.get(String(settings.get("detail_3d")), 0) if settings != null else 0)
@@ -414,7 +415,10 @@ func ahead(shots: Array) -> void:
 	for s: Dictionary in shots:
 		var id := String(s.get("wing", ""))
 		if _wings.has(id) and _wings[id].has("real"):
-			if (_wings[id]["place"] as RealPlace).head.is_empty() and not _rooms_coming.has(id):
+			var held := false                      # another wing of this set stands at the same place and has it read already
+			for o: String in _wings:
+				held = held or (o != id and _wings[o].has("real") and String(_wings[o]["real"]["real"]) == String(_wings[id]["real"]["real"]) and (_rooms_coming.has(o) or not (_wings[o]["place"] as RealPlace).head.is_empty()))
+			if (_wings[id]["place"] as RealPlace).head.is_empty() and not _rooms_coming.has(id) and not held:
 				var chest := {"h": {}}
 				var name_ := String(_wings[id]["real"]["real"])
 				_rooms_coming[id] = {"box": chest, "job": WorkerThreadPool.add_task(func() -> void: chest["h"] = RealPlace.unpack(name_))}
@@ -471,11 +475,18 @@ func _lay_out() -> void:
 func _to_wing(id: String) -> void:
 	if id != "" and _wings.has(id) and _wings[id].has("room"):
 		_room_of(id)
+	if id != "" and _wings.has(id) and _wing != "" and id != _wing and _wings.has(_wing) and _wings[id].has("real") and _wings[_wing].has("real") and String(_wings[id]["real"]["real"]) == String(_wings[_wing]["real"]["real"]):
+		var here: Node3D = _wings[_wing]["place"]      # the same place in another light (from inside, from outside): it is handed on, not read again
+		_wings[_wing]["place"] = _wings[id]["place"]
+		_wings[id]["place"] = here
+		_wings[_wing]["handed"] = true
 	if id != "" and _wings.has(id):
 		_fetch(id)
 	if id == _wing or (id != "" and not _wings.has(id)):
 		return
-	if _wing != "" and _wings.has(_wing) and _wings[_wing].has("real"):      # that street is big: it goes with its last shot
+	if _wing != "" and _wings.has(_wing) and bool(_wings[_wing].get("handed", false)):
+		_wings[_wing].erase("handed")
+	elif _wing != "" and _wings.has(_wing) and _wings[_wing].has("real"):      # that street is big: it goes with its last shot
 		var gone: Node3D = _wings[_wing]["place"]
 		_wings[_wing]["place"] = RealPlace.new()
 		add_child(_wings[_wing]["place"])
@@ -483,12 +494,14 @@ func _to_wing(id: String) -> void:
 		camera.cull_mask |= RealPlace.MIRROR_LAYER
 	_wing = id
 	var keep := id != "" and bool(_wings[id].get("keep", false))      # the same room from one painting: what moves in it goes on in front ("keep": the fan)
-	_place.visible = id == "" or keep
+	_place.visible = id == "" or keep or bool(_wings[id].get("both", false))      # "both": the room stands at that real place: one sees out of its windows, and in through them
 	if _place.get("_set") is MeshInstance3D:
-		(_place.get("_set") as MeshInstance3D).visible = id == ""
+		(_place.get("_set") as MeshInstance3D).visible = id == "" or bool(_wings[id].get("both", false))
+	_place.position = _wings[id]["at"] if id != "" and bool(_wings[id].get("both", false)) else Vector3.ZERO      # a house on that street: the street stays where it is (its leaves and grass know no other place), the room goes there
+	camera.top_level = true                                    # the room's own camera does not go with it: a shot says where that one is
 	if _beyond != null:
 		_beyond.visible = id == ""
-	camera.visible = not keep                    # and the pane before the lens stays with the room
+	camera.visible = not keep and not (id != "" and bool(_wings[id].get("both", false)))      # and the pane before the lens stays with the room
 	if _covers != null:
 		var thrown := id != "" and _wings[id]["place"] is ReliefSet
 		(_covers.get("mat") as ShaderMaterial).set_shader_parameter("worn", 1.0 if thrown else 0.0)
@@ -837,7 +850,7 @@ func _bring(id: String, c: Dictionary) -> void:
 		l.position = Vector3(0, float(k[4]), float(k[5]))
 		holder.add_child(l)
 	w["own"] = 0
-	w["layer"] = 1 << (_who.size() + 1)          # its own layer, so the lamps can be dealt out person by person
+	w["layer"] = 1 << (_who.size() + (1 if _who.size() < 2 else 2))      # its own layer, so the lamps can be dealt out person by person; the fourth is RealPlace.MIRROR_LAYER's, which the camera doesn't see
 	for each: Node in holder.find_children("*", "GeometryInstance3D", true, false):
 		(each as GeometryInstance3D).layers = int(w["layer"])
 		(each as GeometryInstance3D).lod_bias = 100.0      # never the simplified face: it closes the lips with a stretched skin
@@ -902,6 +915,10 @@ func act(id: String, a: Dictionary) -> void:
 	var b: RefCounted = w["body"]
 	if a.has("do"):
 		w.erase("back")
+	if a.has("do") or a.has("at") or a.has("here"):
+		w.erase("rides")
+	if a.has("rides"):                      # {"rides": "van"}: they sit in something that drives; "at" says where, as it stands at the start of its way
+		w["rides"] = {"in": String(a["rides"])}
 	if a.has("back"):                       # {"back": [x, y, z]}: into a chair that stands behind them, or out of it: the hips go there while `rise` lasts and the feet stay
 		w["back"] = {"from": (w["node"] as Node3D).position, "to": _v(a["back"]), "t": 0.0, "over": maxf(float(a.get("rise", 1.5)), 0.2)}
 	if a.has("at") and float(a.get("at_s", 0.0)) > 0.05 and not bool(a.get("now", false)) and _v(a["at"]).distance_to(w["at"]) < 0.1:
@@ -1428,6 +1445,9 @@ func _process(real: float) -> void:
 			p.call("tick", delta)
 	for p: Node3D in _going:
 		_drive(p, delta)
+	for w: Dictionary in _who.values():
+		if w.has("rides") and _props.has(w["rides"]["in"]):
+			_go_along(w, _props[w["rides"]["in"]])
 	if not _come.is_empty() and is_instance_valid(_come[0]):
 		_come[4] = minf(float(_come[4]) + delta / float(_come[3]), 1.0)
 		_come[0].set("come", lerpf(_come[1], _come[2], _come[4]))
@@ -1624,6 +1644,25 @@ func _leaves(id: String, c: Dictionary) -> void:
 		_drive(t, 0.0)
 
 var _going: Array[Node3D] = []
+
+
+## somebody in a car goes where it goes, and looks where they looked in it
+func _go_along(w: Dictionary, car: Node3D) -> void:
+	var r: Dictionary = w["rides"]
+	var n: Node3D = w["node"]
+	if not r.has("seat"):
+		var was := car.transform
+		if car.has_meta("drive"):
+			var f: Array = car.get_meta("drive")[0]
+			was = Transform3D(Basis(Vector3.UP, deg_to_rad(float(f[4]))), Vector3(f[1], f[2], f[3]))
+		r["seat"] = was.affine_inverse() * Transform3D(Basis(Vector3.UP, float(w["yaw"])), w["at"])
+		r["look"] = was.affine_inverse() * _v(w["aim"]) if w.get("aim") is Array else null
+	n.transform = Transform3D(car.transform.basis.orthonormalized(), car.position) * (r["seat"] as Transform3D)
+	w["at"] = n.position
+	w["yaw"] = n.rotation.y
+	if r["look"] != null:
+		var to: Vector3 = Transform3D(car.transform.basis.orthonormalized(), car.position) * (r["look"] as Vector3)
+		w["aim"] = [to.x, to.y, to.z]
 
 
 ## a car (or anything) along its way, never faster than its own seconds say, turning as it goes

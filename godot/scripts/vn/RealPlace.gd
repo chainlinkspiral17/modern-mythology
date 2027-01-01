@@ -133,6 +133,7 @@ func load_place(place: String, where := WHERE, h := {}) -> bool:
 		m.set_shader_parameter("tones", tones)
 		m.set_shader_parameter("band", band)
 		m.set_shader_parameter("is_ground", part == "ground")
+		_boxes(m)
 		_solid(part, body, m, GROUND_LAYER if part == "ground" else 1)
 		for o: Array in head.get("doors", []):
 			if o[0] == part:
@@ -237,7 +238,59 @@ func _solid(part: String, body: PackedByteArray, m: ShaderMaterial, layer: int) 
 		_block(v.slice(v0, v1), n.slice(v0, v1), u.slice(v0, v1), o.slice(v0, v1), c0.slice(v0 * 4, v1 * 4), c1.slice(v0 * 4, v1 * 4), c2.slice(v0 * 4, v1 * 4), f[0].slice(int(b[2]), int(b[2]) + int(b[3])), {0.014: f[1].slice(int(b[4]), int(b[4]) + int(b[5])), 0.06: f[2].slice(int(b[6]), int(b[6]) + int(b[7]))}, m, layer)
 
 
+## boxes of the street that are not there this time, because a room of its own stands in them: [[x0, y0, z0, x1, y1, z1], …], told before load_place
+var cut: Array = []
+const CUTS := 6                            # real_splat.gdshaderinc
+
+
+func _boxes(m: ShaderMaterial) -> void:
+	if cut.is_empty():
+		return
+	var lo_ := PackedVector3Array()
+	var hi_ := PackedVector3Array()
+	for c: Array in cut:
+		lo_.append(Vector3(c[0], c[1], c[2]))
+		hi_.append(Vector3(c[3], c[4], c[5]))
+	lo_.resize(CUTS)
+	hi_.resize(CUTS)
+	m.set_shader_parameter("cut_low", lo_)
+	m.set_shader_parameter("cut_high", hi_)
+	m.set_shader_parameter("cuts", mini(cut.size(), CUTS))
+
+
+func _cut_out(v: PackedVector3Array, f: PackedInt32Array, boxes: Array[AABB]) -> PackedInt32Array:
+	var gone := PackedByteArray()
+	gone.resize(v.size())
+	for i in v.size():
+		for b in boxes:
+			if b.has_point(v[i]):
+				gone[i] = 1
+				break
+	var out := PackedInt32Array()
+	for i in range(0, f.size(), 3):
+		if gone[f[i]] + gone[f[i + 1]] + gone[f[i + 2]] < 3:
+			out.append(f[i])
+			out.append(f[i + 1])
+			out.append(f[i + 2])
+	return out
+
+
 func _block(v: PackedVector3Array, n: PackedVector3Array, u: PackedVector2Array, o: PackedVector2Array, c0: PackedFloat32Array, c1: PackedFloat32Array, c2: PackedFloat32Array, f: PackedInt32Array, far_: Dictionary, m: ShaderMaterial, layer: int) -> void:
+	if not cut.is_empty() and v.size() > 0:
+		var mine := AABB(v[0], Vector3.ZERO)
+		for q in v:
+			mine = mine.expand(q)
+		var near_: Array[AABB] = []
+		for c: Array in cut:
+			var b := AABB(Vector3(c[0], c[1], c[2]), Vector3(c[3] - c[0], c[4] - c[1], c[5] - c[2]))
+			if b.intersects(mine):
+				near_.append(b)
+		if not near_.is_empty():
+			f = _cut_out(v, f, near_)
+			for k in far_.keys():
+				far_[k] = _cut_out(v, far_[k], near_)
+			if f.is_empty():
+				return
 	for k in far_.keys():      # a lighter version only counts when it is lighter
 		if far_[k].size() < 3 or far_[k].size() >= f.size():
 			far_.erase(k)
@@ -334,6 +387,7 @@ func _leafs(what: String, body: PackedByteArray, look: String, shapes: Array, la
 		for i in 4:
 			m.set_shader_parameter("s%d" % i, pics[i])
 		m.set_shader_parameter("first", int(b[0]))
+		_boxes(m)
 		m.set_shader_parameter("low", Vector3(h["low"][0], h["low"][1], h["low"][2]))
 		m.set_shader_parameter("span", Vector3(h["span"][0], h["span"][1], h["span"][2]))
 		var mm := MultiMesh.new()

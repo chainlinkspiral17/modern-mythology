@@ -4473,3 +4473,57 @@ Lessons / gotchas (Deck-verify — SubViewport 3D can't render in CI):
   gives the vertex-color-era read without any texture asset.
 - Verify path: SlowstickDioramaDemo.tscn opens standalone (F6) to prove
   the diorama in isolation before any risky wire into a live stick.
+
+### 2027-01-01 · Planned Community chapter 1: eight scenes on real sets, two of them on a real street
+
+- **A room can stand on a real street.** In the set's wing: `"real"` the street, `"both": true`, `"at"` where the room
+  stands on it, `"stand"` the same with the signs turned (the street stays at 0: its grass and leaves know no other
+  place), `"cut"` boxes of the street that are not there this time (the house the room replaces, its lawn, a car on the
+  drive). Shots and cues stay in the room's own metres. One street then serves the garage, the kitchen and a bedroom
+  window; the bedroom looks at it from across, and every house is still there.
+- **A lost model is often minutes away.** `meadowlark_circle.glb` and `miller_kitchen.glb` were gone; their Blender
+  scripts under `tools/blender/locales` build them again in seconds with the `bpy` module, corner for corner. Check
+  that the corners are the same and every baked light file of the old build still fits.
+- **A new hour for a street costs a sun bake and a bounce bake** (half a minute each): `tools/splat/real/afternoon`.
+- **A new hour for a painted room costs nothing:** a set file's `"day"` with one or two hours (`in`, `in_sat`,
+  `ambient`, `lamps`). Low morning sun turns into plain afternoon light with `in_sat` near .6 and no `sun`.
+- **A telephone at the ear**: the hand goes by the lips (`"lips": [±.108, -.055, -.022]`), fingers up and back, palm to
+  the cheek, elbow down and a little forward (`[±.35, -1, .35]`), hold `phone_ear`. The hand follows the head: when
+  somebody listens, let the eyes wander, not the head, or the elbow climbs over the shoulder.
+- **A steering wheel** has a height from the floor, and somebody seated has another: take the wheel's place from
+  `cars.py` and subtract where the body stands. Hands that hang over the rim are the sign of it.
+- **`_lathe` winds the other way for a profile that runs up the outside**: pass `inside = true`, or one looks through
+  the front at the back and the thing seems glossy and its topping is gone.
+- **Lettering a picture-to-3D service makes up** ("ONITARD" on a clerk's back) is taken off the model's own sheet: the
+  corners of the back tell which part of the sheet it is.
+- **Something flat in life may be a flat picture** (a mural painted on a window, a page, a sign), taken from Andy's own
+  painting and laid exactly where it is. Nothing else.
+- Stills: what moves by itself in `_process` (a laptop's lid, a bell) is stepped by `StageFilm.gd` now, too. A free
+  trial shot needs its `"t"`.
+- **Somebody in a car rides in it**: `{"who": …, "do": "sit", "at": their place as the car stands at the start of its
+  way, "rides": "van"}`. Without it a car drives off empty, and everybody sees it.
+- **A shirt of two colours** (piping, side panels, a dark sleeve under a polo) goes through `solid_body.py --spec` with
+  `"as_painted": true`; otherwise its cuffs are taken for paint that ran over and come out torn. `"tied": true` for a
+  pony tail, or its root gets patches of skin.
+- **A body that was changed is old in Godot until the import ran again**: `--headless --import`, then
+  `check_character.py`, or the check looks at the one before.
+- Cars of `cars.py` are mirrored on the way out: lettering on them is written backwards first. Look at every plate and
+  every sign once, close up.
+- Name tags: a picture-to-3D service writes scribbles. The tag's own place on the sheet is found from its corners in the
+  round (flat, pale, this high on the chest) and the name is written there.
+
+**A door someone leaves by has to open.** Sam's bedroom door was part of the painted wall, so she walked up to it and
+was gone. What works, in an hour: (1) a picture of the door taken straight on in its own room with `StageFilm` (camera
+square to it, whatever stands in front lifted out with the shot's `clear`), saved as the leaf's texture; (2) a real
+leaf 36 mm thick with that picture on it and a knob on both sides (`sam_door` in `Ch1Things.gd`), its origin at the
+hinge so that `drive` only turns it; (3) a dark landing behind (`sam_hall`), or the hole shows the sky; (4) the painted
+door lifted out of that one shot with `clear`, a box for the leaf and a second for the knob. The hand goes to the knob
+first, the leaf starts to turn a second later, and she is switched off only once the wall hides her.
+
+**Read the chapter in the real game window before calling it done** (`tools/PlayThrough.tscn`, 2027-01-01). Stills of
+the stage alone don't show what the game lays over it. Played hands-free at 3440 x 1440 from a clean clone, with only
+what the file lists bring, this chapter showed six things no still had: a phone half behind the words, a head cut off,
+F.T.'s messages in the game's own phone across Maya's face while she read them on her laptop (`"phone_in_hand": "box"`
+in the stage file now leaves the words in the box), a camera that ducked under a shop sign, a hand left on a door, a
+mouth behind the box. Keep what must be read in the upper two thirds. The stage never steps more than .05 s at a time,
+so the film needs `--fixed-fps 20` or the people move slower than the voices.

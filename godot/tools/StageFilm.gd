@@ -157,6 +157,10 @@ func _stills(r: Array) -> void:
 						(who["portrait"] as Node).call("_process", 1.0 / 15.0)
 				st.set("_ear", Callable())               # the voice goes by the pictures' clock, not the wall's
 				st.call("_process", 1.0 / 15.0)
+				for q: Node in (st.get("_props") as Dictionary).values():      # what moves by itself (a lid, a bell) goes by the same clock
+					if q.has_method("_process"):
+						q.set_process(false)
+						q.call("_process", 1.0 / 15.0)
 				t += 1.0 / 15.0
 				if _poses != null and int(t * 15.0) % 3 == 0:
 					_pose_row()

@@ -189,6 +189,8 @@ godot/assets/3d/splats/real_*.png
 godot/assets/3d/splats/*.sky.png
 godot/assets/3d/splats/*.tones.png
 godot/assets/3d/splats/*.out.png
+godot/assets/3d/splats/v6_cosmic_mural.png
+godot/assets/3d/splats/v6_sam_door.png
 godot/assets/3d/splats/*.built.json
 godot/assets/3d/splats/*.webp
 
