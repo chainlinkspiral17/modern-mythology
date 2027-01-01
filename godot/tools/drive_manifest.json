@@ -134830,6 +134830,591 @@
    "md5": "88002ab0bf19dcd2680273066f995328",
    "size": 2601356
   },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/swatches.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "ec83d061d86611c5c753b111ac09e63d",
+   "size": 1457264
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v000.back.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "0410dc30b02b51bd0187e65e9e34e63a",
+   "size": 3757474
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v000.open.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v000.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "4446416af8c1cf172b4716a39740cbc5",
+   "size": 3282408
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v001.back.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "17884ce8a89c7a89d06025df2207ccbf",
+   "size": 3732163
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v001.open.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v001.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "92fbb2de5c60cd42cf2aca242b32bf9b",
+   "size": 2994391
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v001.ref.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "78b567917f39975b632f25d38798761f",
+   "size": 1288807
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v002.back.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "719b269a8ff5085f0595ee50058ca913",
+   "size": 4900597
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v002.open.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v002.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "5ec1f03d43d3b27ef2d5d57e7a6285de",
+   "size": 1899575
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v002.ref.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "17f8021c8ecb31ffb7f3c73a9ccda384",
+   "size": 1542887
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v003.back.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "71cc3af3057c080ddafc449f2df81cce",
+   "size": 4528389
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v003.open.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v003.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "1ecad582c0257ef8deadadf197cc2b65",
+   "size": 1899852
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v003.ref.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "7aa5a7c3b1a331331b1a6432b9d85a55",
+   "size": 856727
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v004.back.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "4e0671a6d1e35d2aa5aaad06c33235c1",
+   "size": 4017030
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v004.open.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v004.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "38640a5b6f95cb021c1030feb292fdba",
+   "size": 3029174
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v004.ref.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "d383f62eb3ec31a5c255aedd9406cfbd",
+   "size": 1853565
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v005.back.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "be75328d512bb5c64ff58f51b6089140",
+   "size": 4406268
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v005.open.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v005.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "cec4e59069f06618276a8b13b09b106d",
+   "size": 3472700
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v005.ref.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "ca27eec69bb440d14016bca7b3a27c4c",
+   "size": 1366327
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v006.back.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "893fcae3e1032c62ef276bc7dd137032",
+   "size": 4399772
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v006.open.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v006.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "224f85583264b859619f173b705758ea",
+   "size": 3492972
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v006.ref.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "c7058333fe81505bba4ae02d0c677775",
+   "size": 4015662
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v007.back.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "6befb9f94f5e0870e130a4defd25e01e",
+   "size": 3972745
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v007.open.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v007.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "fc013e35ad32f11a22434658f88b03c9",
+   "size": 3127613
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v007.ref.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "a685eb896cf3e2d039681eebe1ba91cc",
+   "size": 2069529
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v008.back.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "98b2e3722041c2b9f226a3b4d1d632de",
+   "size": 4066832
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v008.open.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v008.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "6f94a55760bc4513c91b5a09a0f5f085",
+   "size": 3456704
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v008.ref.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "4c6a23d5a00e21205d5d1190e53206d4",
+   "size": 1982221
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v009.back.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "e1384d477ff69b0300bdd072bf91a11e",
+   "size": 4533065
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v009.open.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v009.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "c4f90f2a7b2671364d460afd51b3f3f3",
+   "size": 3406597
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v009.ref.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "20c328ec31f0594437f73afc59e20401",
+   "size": 771533
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v010.back.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "22d8be49326744e3f1f01ec37f16536f",
+   "size": 4274789
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v010.open.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v010.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "619a3cd84bd586361658343367d8f1b9",
+   "size": 2127764
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v010.ref.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "8736b169447223e3aeec8e9f2fc1e252",
+   "size": 3871928
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v011.back.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "9396ceeefba378fd0a40b4021bf2eb6a",
+   "size": 4902035
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v011.open.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v011.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "d273f6c66f25461fdad88eecd3b27423",
+   "size": 1470137
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v011.ref.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "3e4ba4342635917d6186513659b8512c",
+   "size": 2195457
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v012.back.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "76a8cbdf3b4aea33e89d2d44f79a521e",
+   "size": 4723168
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v012.open.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v012.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "2a5f8d84fec26528f562147c9a777970",
+   "size": 1634814
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/ask/v012.ref.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "413858a385ed40f8fcefd1908b8e706b",
+   "size": 1087189
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/d000.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "4cce5aa3b04c969db44c26a5dec0b716",
+   "size": 690313
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/d001.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "3d8774fdc0eed750ae2015e2c4ec6a03",
+   "size": 709060
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/d002.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "ad2905c788db8e5976cc51bbb8a5808d",
+   "size": 591350
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/d003.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "026a6d0f2dc71286281288c28e4dc404",
+   "size": 802073
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/d004.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "0aa01735ca4c9d8a09ba725eb75d6c37",
+   "size": 590521
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/d005.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "4e137b66d7a182198919c662948150d2",
+   "size": 766288
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/d006.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "57f71002b4c293a628cb90cd2e8e58d9",
+   "size": 715805
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/d007.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "6093f1073470082a091afcb8e95fb87c",
+   "size": 732725
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/d008.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "2d3be614601f32ccdb981dc5c01f64d1",
+   "size": 715965
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/d009.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "abaa2c6f8df5197069441f63e5faa70b",
+   "size": 658892
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/d010.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "c3f658a0d3acc662be6e3367f8113526",
+   "size": 826826
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/d011.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "cbf1d3a7257bb7cbed1b656b13d1b422",
+   "size": 608157
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/d012.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "56ff7e8d7c2ae5b54b8373a219f10884",
+   "size": 642700
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/g000.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "37e55fb87037bf19e7d10b4fda516c81",
+   "size": 543782
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/g001.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "96c520216c6d6f97bed0ced60016d8e7",
+   "size": 463291
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/g002.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "9d26528d671641161a5e3e813596db33",
+   "size": 590192
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/g003.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "b7899ae6100fb0203adcbd6769bf22b5",
+   "size": 784759
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/g004.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "28d85d287a9509d957b3c0d6b415eb4d",
+   "size": 534478
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/g005.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "20d89c5f3b02e000818f1c5cddc6ba22",
+   "size": 627690
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/g006.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "b83f73ea758b865c8e01c71cc3b461e5",
+   "size": 619478
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/g007.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "32b961e1267d93d8b219b48ce7b07333",
+   "size": 627929
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/g008.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "5958f9326ca0c602a91fe477637a410d",
+   "size": 540203
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/g009.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "7e1d231ca118a27c54c2ecb340ffeb76",
+   "size": 471795
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/g010.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "fd675afbe3cf60e13d4ad1db8d7a4423",
+   "size": 781018
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/g011.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "cbf1d3a7257bb7cbed1b656b13d1b422",
+   "size": 608157
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/g012.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "1c8f075460fdf49c4a0a7eb18bf5c9c4",
+   "size": 639720
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v000.fits.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "55821bb30e46b9392c00ee49ab488ee7",
+   "size": 233503
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v000.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "68981543e8b925752bc8fbdb2fb1ee1f",
+   "size": 3719361
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v001.fits.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "850dd6a7a451a451d9f72886aab376b4",
+   "size": 249840
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v001.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "1d11718cf19a90b9ed7f8f21ac4fc8bb",
+   "size": 3712056
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v002.fits.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "ef737d00d8845c80a6f42b4213444938",
+   "size": 251263
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v002.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "c0df64ca1da49d0f60b3bc6e62921a0e",
+   "size": 4688101
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v003.fits.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "1c9a5dcee6490d4735e783aac925fe5e",
+   "size": 223540
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v003.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "ce038deff1b1ba81c26476557645f9f3",
+   "size": 4371639
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v004.fits.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "39d0f407beea7f6e9cfed0bba8194790",
+   "size": 278446
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v004.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "e2990435a0a3c1f2c482bff47a424aa8",
+   "size": 4055611
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v005.fits.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "72059e828d877c3718707adfde26866c",
+   "size": 209791
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v005.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "33549c8f36b5773d3a957c1c9e40ef8f",
+   "size": 4371528
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v006.fits.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "ee99dd58706fad6082322e3420c5537b",
+   "size": 215566
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v006.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "f723b32387e94cb3f063e6f90a425493",
+   "size": 4304595
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v007.fits.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "621078d3d94ed4dcb2c5ba2c41249b3f",
+   "size": 63617
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v007.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "39d5f8a730fb44f9ac82b350c6791509",
+   "size": 3922325
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v008.fits.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "2ccae353892dd541a11b69c8510e7246",
+   "size": 135305
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v008.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "c7058333fe81505bba4ae02d0c677775",
+   "size": 4015662
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v009.fits.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "17d372d5987d25f81e7fd5cb243e88a3",
+   "size": 156578
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v009.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "9317b378dce2e68a870f561ae40ddc7d",
+   "size": 4384629
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v010.fits.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "e62f2f8b58931ad4f95bc03827086328",
+   "size": 241328
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v010.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "ee8f11bb28c672064c665b3ec2b098b6",
+   "size": 4118068
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v011.fits.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "26e52fcd6b79f0570eb7320da780ed5b",
+   "size": 191590
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v011.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "0151fb371826a456f6bce627eaa5983c",
+   "size": 4629443
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v012.fits.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "0b754aac341811d7b0853a5e7bf369b1",
+   "size": 164600
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/painted/v012.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "c58d35b9e5fd8cf25b581e6ff7f5e3f2",
+   "size": 4466272
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/v000.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "03544b43b1de39b173aa61de6812eb1e",
+   "size": 2135282
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/v001.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "d619e7d24ab30e42f714e72365742379",
+   "size": 2173202
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/v002.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "ed83b3c4c7d8c9c96661282d16544d3c",
+   "size": 2025398
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/v003.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "0a77c16a690a615046aff8b5d37eebe3",
+   "size": 2170297
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/v004.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "5d13a3fe2842e98ead668348f0d0d81f",
+   "size": 2436284
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/v005.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "2305d7aecba6d54bde6543bc9d29b23b",
+   "size": 2237265
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/v006.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "4ffdcb75ce8241f9ae7d96e0b3d6d542",
+   "size": 2272807
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/v007.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "5aede73682c168dcff2b7eff055b601c",
+   "size": 2288440
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/v008.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "21b7d82be85e550f617a17cd216ac157",
+   "size": 2034052
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/v009.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "f3e9d675ed5999a954936745af093d9c",
+   "size": 2092166
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/v010.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "d401510873fbe194580845dbfd296264",
+   "size": 1737457
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/v011.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "2c4393ac1277f9c96a3ae0a3e5916038",
+   "size": 1599423
+  },
+  "godot/assets/concept/scenes/angles/v6_corolla/v012.png": {
+   "at": "2027-01-01T13:23:02+00:00",
+   "md5": "fca586991315fcbc20383553a0f26fd4",
+   "size": 1827841
+  },
   "godot/assets/concept/scenes/angles/v6_cosmic_comics/ask/v000.back.png": {
    "at": "2026-12-25T06:49:45+00:00",
    "md5": "7b8c9f8b514ab461033bf3c07bd57001",
