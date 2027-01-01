@@ -48,6 +48,9 @@ var fullness := 1.0
 ## up to here (meters) a block of leaves or grass is drawn in full; farther off it thins out
 var full_until := 13.0
 var fine_until := 5.5                      # and up to here every blade and leaf has all its corners
+var near := 1.0                            # a place's own share of those two distances
+var roadless := false                       # nothing of the road is in the picture: its mirror isn't drawn
+var lawn := 1.0                            # and how much of its grass is drawn: the blades that are left stand broader
 var mirror_share := 0.5                    # the mirror's size against the screen's
 
 
@@ -105,7 +108,12 @@ static func unpack(place: String, where := WHERE) -> Dictionary:
 	if body.size() != full:
 		push_warning("RealPlace: %s is cut short" % place)
 		return {}
-	return {"head": h, "body": body, "sky": _picture(where + place + ".sky.png"), "surf": _layers(where + "real_surf.png"), "slope": _layers(where + "real_slope.png"), "panes": _layers(where + "real_panes.png"), "tones": _picture(where + (place + ".tones.png" if FileAccess.file_exists(where + place + ".tones.png") else "real_tones.png"), false), "band": _picture(where + "real_band.png")}
+	var surf := _layers(where + "real_surf.png")
+	var slope := _layers(where + "real_slope.png")
+	if FileAccess.file_exists(where + place + ".more.png"):      # surfaces that only this place has, such as its own stone (tools/splat/real/old_town/stone.py)
+		surf.append_array(_layers(where + place + ".more.png"))
+		slope.append_array(_layers(where + place + ".more_slope.png"))
+	return {"head": h, "body": body, "sky": _picture(where + place + ".sky.png"), "surf": surf, "slope": slope, "panes": _layers(where + "real_panes.png"), "tones": _picture(where + (place + ".tones.png" if FileAccess.file_exists(where + place + ".tones.png") else "real_tones.png"), false), "band": _picture(where + "real_band.png")}
 
 
 func load_place(place: String, where := WHERE, h := {}) -> bool:
@@ -403,7 +411,7 @@ func _leafs(what: String, body: PackedByteArray, look: String, shapes: Array, la
 		mi.custom_aabb = AABB(lo, Vector3(b[3][0], b[3][1], b[3][2]) + Vector3(0.4, 0.4, 0.4) - lo)
 		add_child(mi)
 		m.set_shader_parameter("many", float(b[1]))
-		_crowds.append([mm, m, mi.custom_aabb, mm.mesh.surface_get_array_index_len(0) / 3, [0.14, 0.5, 0.85, 0.14][int(b[4])] if what == "leaf" else 0.14, shapes[int(b[4])]])
+		_crowds.append([mm, m, mi.custom_aabb, mm.mesh.surface_get_array_index_len(0) / 3, [0.14, 0.5, 0.85, 0.14][int(b[4])] if what == "leaf" else 0.14, shapes[int(b[4])], what])
 		_splats += int(b[1])
 		_drawn += int(b[1]) * (mm.mesh.surface_get_array_index_len(0) / 3)
 
@@ -564,8 +572,8 @@ const LIGHTER := [[1.0, 0.5, 13.0, 5.5], [0.75, 0.4, 9.0, 4.5], [0.5, 0.33, 6.0,
 func lighter(k: int) -> void:
 	fullness = LIGHTER[k][0]
 	mirror_share = LIGHTER[k][1]
-	full_until = LIGHTER[k][2]
-	fine_until = LIGHTER[k][3]
+	full_until = LIGHTER[k][2] * near
+	fine_until = LIGHTER[k][3] * near
 
 
 func count() -> Dictionary:
@@ -584,7 +592,7 @@ func _thin(eye: Vector3) -> void:
 	for c: Array in _crowds:
 		var box: AABB = c[2]
 		var d := eye.distance_to(eye.clamp(box.position, box.end))
-		var share := clampf(pow(full_until / maxf(d, full_until), 1.2), float(c[4]), 1.0) * fullness
+		var share := clampf(pow(full_until / maxf(d, full_until), 1.2), float(c[4]), 1.0) * fullness * (lawn if c[6] == "grass" else 1.0)
 		var mm := c[0] as MultiMesh
 		var shape: Mesh = c[5][0 if d < fine_until else (1 if d < fine_until * 2.2 else 2)]      # fewer corners to a tuft or a leaf farther off
 		if mm.mesh != shape:
@@ -634,6 +642,8 @@ func look(cam: Camera3D) -> void:
 		_part.add_child(_mirror)
 		set_all("mirror", _mirror.get_texture())
 		set_all("mirror_soft", _soft.get_texture())
+	for v: SubViewport in [_mirror, _part, _soft]:
+		v.render_target_update_mode = SubViewport.UPDATE_DISABLED if roadless else SubViewport.UPDATE_ALWAYS
 	var want := Vector2i(size * mirror_share)
 	if _mirror.size != want:
 		_mirror.size = want

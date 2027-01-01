@@ -1,6 +1,16 @@
 {
  "title": "The people",
  "files": {
+  "assets/3d/characters/heroes/antonio_live.glb": {
+   "size": 11757344,
+   "md5": "15dafb1f38bf40145e920130c3cb82fc",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/aunt_terry_live.glb": {
+   "size": 19444324,
+   "md5": "ad533e20e5f9714b448a7788d38e4bfa",
+   "parts": 3
+  },
   "assets/3d/characters/heroes/ben_kowalski_live.glb": {
    "size": 14256476,
    "md5": "dd9fa17776ce6fd08ac361b05a45920d",
@@ -28,6 +38,11 @@
    "parts": 2,
    "v": 2
   },
+  "assets/3d/characters/heroes/gloria_reyes_live.glb": {
+   "size": 24771460,
+   "md5": "a10dd4cfe49a2536266442af949d1210",
+   "parts": 4
+  },
   "assets/3d/characters/heroes/graciela_ramos_live.glb": {
    "size": 11032412,
    "md5": "1d4d7735e9faba3a8168e91436345e76",
@@ -49,6 +64,11 @@
    "md5": "55e0fa09622ea505d0aa641af4cb6e6d",
    "parts": 3
   },
+  "assets/3d/characters/heroes/hector_live.glb": {
+   "size": 11599960,
+   "md5": "d459e5e1be25b51aa9e9b462cd90c8c4",
+   "parts": 2
+  },
   "assets/3d/characters/heroes/jen_kwik_live.glb": {
    "size": 11196092,
    "md5": "f665ececce905e0875b1088f3c3bdc17",
@@ -60,10 +80,20 @@
    "parts": 3,
    "v": 2
   },
+  "assets/3d/characters/heroes/jimmy_daigle_live.glb": {
+   "size": 14309208,
+   "md5": "0287fd97f284b70264388f3fbeae36ea",
+   "parts": 3
+  },
   "assets/3d/characters/heroes/kwik_customer_live.glb": {
    "size": 8560228,
    "md5": "3357e59b8bf2d469eb5a7216d4ea6fee",
    "parts": 2
+  },
+  "assets/3d/characters/heroes/maya_daigle_age7_live.glb": {
+   "size": 29630376,
+   "md5": "593d55d0d4c9e1f574d2640886bb7120",
+   "parts": 5
   },
   "assets/3d/characters/heroes/maya_daigle_live.glb": {
    "size": 26922764,
@@ -74,6 +104,11 @@
   "assets/3d/characters/heroes/nicola_live.glb": {
    "size": 11432024,
    "md5": "146bd9152de211c189233084e36693ed",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/quentin_paul_live.glb": {
+   "size": 13152284,
+   "md5": "953fd0d230ba1f5f2c7a23afd7449e5b",
    "parts": 2
   },
   "assets/3d/characters/heroes/rick_comics_live.glb": {

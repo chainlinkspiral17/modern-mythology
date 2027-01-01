@@ -899,6 +899,7 @@ const BodyPlay := preload("res://scripts/vn/BodyPlay.gd")
 const FACE_EASE := 9.0             # 1/s: a mood crosses a face in about a quarter of a second
 const NECK_SHARE := 0.38           # of a turn of the head, the neck does this much
 var _mouth: Dictionary = {}
+var tic: float = 0.0                    # 0..1: a twitch beside the eye, on top of the face
 var _face: MeshInstance3D = null
 var _face_ids: Dictionary = {}     # morph name -> index
 var _face_now: Dictionary = {}     # morph name -> weight on screen
@@ -982,8 +983,10 @@ func _move_face(delta: float) -> void:
 			v = float(want.get(m, 0.0))
 			if m == "blink" and eye_aim != null:   # the lid follows the eye down
 				v = maxf(v, clampf((eye_aim as Vector2).x, 0.0, 0.26) * 1.5)
+			if m == "blink":
+				v = maxf(v, tic * 0.22)
 		else:
-			v = lerpf(float(_face_now[m]), float(want.get(m, 0.0)), k)
+			v = lerpf(float(_face_now[m]), float(want.get(m, 0.0)) + (tic * 1.6 if m == "squint" else 0.0), k)
 		if absf(v - float(_face_now[m])) > 0.0005 or v == 0.0:
 			_face_now[m] = v
 			_face.set_blend_shape_value(int(_face_ids[m]), v)

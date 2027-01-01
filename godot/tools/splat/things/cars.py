@@ -1,4 +1,4 @@
-"""cars.py OUTDIR [NAME…]: cars that come and go (draft 1, 2027-01-01): the black pickup, NexCorp's van, the white sedan without a front plate, Sam's Corolla. The bodies are drawn by
+"""cars.py OUTDIR [NAME…]: cars that come and go (draft 1, 2027-01-01): the black pickup, NexCorp's van, the white sedan without a front plate, Sam's Corolla, and the long black car of Major Arcana 5 with a cabin behind for who is driven. The bodies are drawn by
 ../real/fine_car.py; here they get cabs one can look into, letters, a ladder on the roof. Out: NAME.car.bin, as Ch1Things.gd reads it: front to +z, the middle of it at 0, its wheels on 0."""
 import sys,os,json,struct,gzip,numpy as np
 H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,os.path.join(H,'..','real')); import fine_car as FC
@@ -21,18 +21,28 @@ def cab(S,x0,x1,hw,fl,seat,top,g0,bench,glove=False,sx=None,wx=.62):   # floor, 
         q_=x1-.50 if sx is None else sx; S.pad((q_,y,seat-.07),(.25,w,.075),seatc,RUB,.06); S.pad((q_+.30,y,seat+.28),(.075,w*.96,.33),seatc*1.05,RUB,.07); S.pad((q_+.33,y,seat+.69),(.05,.13,.085),seatc*.95,RUB,.05)
     for sg in (-1,1): S.pad(((x0+x1)/2+.1,sg*(hw-.075),(fl+g0)/2+.06),((x1-x0)/2-.15,.022,(g0-fl)/2-.06),dashc*1.1,RUB,.02); S.pad((x0+.75,sg*(hw-.12),g0-.22),(.22,.03,.025),dashc*.8,RUB,.02)
     wheel(S,np.array([x0+wx,-hw*.44,dz+.055]))
+def saloon(S):                                          # behind the driver: a wall with a pane in it, a deep seat across the back, doors with their rests, a small lamp each side, carpet
+    lea,lea2,wal,car_=lin((.17,.13,.11)),lin((.22,.17,.14)),lin((.30,.17,.09)),lin((.10,.085,.08)); hw=.95; fl=.33
+    S.pad((4.02,0,fl-.02),(1.14,hw-.07,.03),car_,RUB,.02); S.pad((2.95,0,.72),(.030,hw-.08,.40),wal,RUB,.02); S.pad((2.99,0,.62),(.012,.62,.20),lea,RUB,.03); S.pad((2.95,0,1.14),(.022,hw-.10,.020),np.array([.40,.40,.41]),METAL,.008); S.pad((2.95,0,1.40),(.022,hw-.24,.035),wal,RUB,.01)
+    for sg in (-1,1): S.pad((2.95,sg*(hw-.18),1.25),(.022,.055,.14),wal,RUB,.01)
+    for y in (-.56,0,.56): S.pad((4.62,y,.60),(.33,.272,.105),lea2 if y else lea,RUB,.07); S.pad((4.98,y,.93),(.095,.272,.32),lea2 if y else lea,RUB,.07); S.pad((4.90,y,.82),(.02,.20,.004),lea*.5,RUB,.003)
+    S.pad((4.62,0,.42),(.33,hw-.10,.10),lea*.7,RUB,.03); S.pad((5.17,0,1.07),(.18,hw-.16,.03),lea*.8,RUB,.02); S.pad((4.66,0,.735),(.26,.085,.045),lea*1.1,RUB,.04)
+    for y in (-.56,.56): S.pad((5.03,y,1.30),(.045,.15,.075),lea2,RUB,.045)
+    for sg in (-1,1):
+        S.pad((3.98,sg*(hw-.085),.72),(.98,.028,.33),lea,RUB,.02); S.pad((3.98,sg*(hw-.118),.97),(.95,.010,.035),wal,RUB,.008); S.pad((4.25,sg*(hw-.15),.80),(.36,.050,.035),lea2,RUB,.03); S.pad((3.70,sg*(hw-.125),.86),(.075,.012,.012),np.array([.50,.50,.51]),METAL,.01); S.pad((5.02,sg*(hw-.20),1.22),(.16,.030,.20),lea*.9,RUB,.03); S.pad((4.86,sg*(hw-.215),1.24),(.022,.012,.035),np.array([1.3,.85,.42]),LENS,.01)
 def stroke_letters(S,key,o,right,up,h,col,out_): 
     L=LT[key]*h; P=np.array(o,float)+L[...,:1]*np.array(right,float)+L[...,1:]*np.array(up,float); S.T.append(P); S.N.append(np.broadcast_to(np.array(out_,float),P.shape).copy()); S.C.append(np.broadcast_to(lin(col),P.shape).copy()); S.K.append(np.full(len(P),RUB))
-LT=dict(np.load('/home/claude/w/out/kwik_stop/letters.npz')) if os.path.exists('/home/claude/w/out/kwik_stop/letters.npz') else dict(np.load(os.path.join(H,'..','real','lots','letters.npz')))
+LT=dict(np.load('letters.npz'))      # (../real/lots/letters.py, run in this folder first)
 def build(n):
     S=Skin(1)
     if n in('pickup','pickup_pane'): kind,col,plate='pickup',(.085,.085,.09),'LA 27K'
     elif n=='van': kind,col,plate='van',(.90,.90,.88),'NXC 4'
     elif n=='sedan': kind,col,plate='sedan',(.88,.88,.86),'BX 719'
+    elif n=='limo': kind,col,plate='limo',(.055,.055,.06),'LA 1'
     else: kind,col,plate='sedan',(.50,.56,.60),'SAM 08'
     T,N,C,K,L=FC.car(kind,col,1,plate); hw=FC.KINDS[kind]['hw']
     m=T.mean(1); body=lin(col)
-    a_,b_,g_={'pickup':(1.45,3.72,1.17),'van':(1.10,5.6,1.24),'sedan':(1.25,3.9,1.02)}[kind]; lid=(np.abs(N[:,0,2])>.55)&(m[:,2]>g_-.22)&(m[:,2]<g_+.14)&(m[:,0]>a_)&(m[:,0]<b_)&(np.abs(m[:,1])<hw-.13)&(K!=GLASS); print(n,'the lid over the cab, taken off:',int(lid.sum())); k_=~lid; T,N,C,K,m=T[k_],N[k_],C[k_],K[k_],m[k_]
+    a_,b_,g_={'pickup':(1.45,3.72,1.17),'van':(1.10,5.6,1.24),'sedan':(1.25,3.9,1.02),'limo':(1.46,5.16,1.05)}[kind]; lid=(np.abs(N[:,0,2])>.55)&(m[:,2]>g_-.22)&(m[:,2]<g_+.14)&(m[:,0]>a_)&(m[:,0]<b_)&(np.abs(m[:,1])<hw-.13)&(K!=GLASS); print(n,'the lid over the cab, taken off:',int(lid.sum())); k_=~lid; T,N,C,K,m=T[k_],N[k_],C[k_],K[k_],m[k_]
     if kind=='van':                                     # behind the front doors its sides are steel; glass only there and at the front
         side=(m[:,0]>2.06)&np.isin(K,(GLASS,RUB,METAL))&(m[:,2]>1.25); K[side]=BODY; C[side]=body; open_=(K==GLASS)&(m[:,0]<2.06)&(m[:,1]<-.5)&(np.abs(N[:,0,1])>.5); K[open_]=-1
         st_=lin((.11,.17,.40))
@@ -46,6 +56,7 @@ def build(n):
         S.pad((5.765,0,1.35),(.006,.008,.75),blk,RUB,.003); [S.pad((5.755,sg*.47,1.72),(.008,.30,.26),np.array([.012,.014,.017]),GLASS,.006) for sg in (-1,1)]; [S.pad((5.74,sg*.90,1.30),(.03,.055,.24),np.array([.35,.012,.010]),LENS,.02) for sg in (-1,1)]
         cab(S,1.06,2.30,.95,.55,.98,2.1,1.24,False,False,1.93,.48); S.pad((2.42,0,1.45),(.02,.92,.90),pale*.5,RUB,.02)
     if kind=='pickup': cab(S,1.42,3.70,.92,.56,.93,1.8,1.17,True,True,2.74); S.pad((3.66,0,1.25),(.03,.86,.55),pale*.35,RUB,.02)
+    if kind=='limo': cab(S,1.36,2.95,.88,.33,.64,1.4,1.05,False,False,2.50); saloon(S)
     if kind=='sedan': cab(S,1.15,3.10,.84,.33,.64,1.4,1.02,False,False,2.42)
     if S.T: T=np.concatenate([T]+S.T); N=np.concatenate([N]+S.N); C=np.concatenate([C]+[np.broadcast_to(c,t.shape) for c,t in zip(S.C,S.T)]); K=np.concatenate([K]+S.K)
     if n=='sedan': q=~((T.mean(1)[:,0]<.1)&(np.abs(T.mean(1)[:,1])<.19)&(T.mean(1)[:,2]>.3)&(T.mean(1)[:,2]<.62)&(C.mean((1,2))>.3)&(K!=BODY)); print('no front plate:',int((~q).sum())); T,N,C,K=T[q],N[q],C[q],K[q]

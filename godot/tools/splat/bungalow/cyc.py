@@ -36,7 +36,7 @@ w=bpy.data.worlds.new('w'); sc.world=w; w.use_nodes=True; bg=w.node_tree.nodes['
 if sys.argv[1]=='look':
     import os
     if 'off' in os.getcwd(): CF={}
-    elif 'din' in os.getcwd(): sys.path.insert(0,os.getcwd()); from g2 import C as CF,basis
+    elif 'din' in os.getcwd() or 'day' in os.getcwd(): sys.path.insert(0,os.getcwd()); from g2 import C as CF,basis
     else: from grid import F as CF,basis
     c.samples=int(next((a[2:] for a in sys.argv if a[:2]=='s='),24)); c.use_denoising=True; sc.render.resolution_x,sc.render.resolution_y=1120,630; ca=bpy.data.cameras.new('c'); co=bpy.data.objects.new('c',ca); sc.collection.objects.link(co); sc.camera=co; ca.sensor_fit='VERTICAL'; ca.clip_start=.02; sc.view_settings.exposure=.6
     for a in sys.argv[3:]:

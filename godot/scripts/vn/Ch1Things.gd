@@ -7,7 +7,8 @@ const RealPlace := preload("res://scripts/vn/RealPlace.gd")
 
 const LIST := ["tallboy", "five", "change", "envelope", "envelope_folded", "index_cards", "index_card", "index_fan", "rubber_band", "glove_shut", "cash_drawer", "ones", "twenties", "coins", "count_slip", "handset", "handset_cord", "open_sign", "comic", "service_door",
 	"cordless", "conchas", "concha", "plate_small", "sam_text_typed", "sam_text_none", "sam_text_bored", "sam_text_sent", "sam_text_asleep", "sam_home", "sam_home_typed", "sam_heart", "sam_heart_back", "maya_buzz", "mural", "sam_door", "sam_hall", "boot_a", "boot_b", "thinkpad", "thinkpad_shuts", "thinkpad_shut", "chat_1", "chat_2", "chat_3", "chat_4", "mailbox_mark", "vape", "skip_phone", "vape_cloud", "elbow_mat", "cooler_door", "shop_bell", "apron_hook", "black_cat"]
-const CARS := ["pickup", "pickup_pane", "van", "sedan", "corolla"]
+const CARS := ["pickup", "pickup_pane", "van", "sedan", "corolla", "limo", "limo_dusk"]
+const OTHER_LIGHT := {"limo": ["v5_st_jude", Vector3(0.62, 0.40, 0.68), 0.80], "limo_dusk": ["v5_armory_park", Vector3(0.74, 0.36, 0.58), 0.60]}      # cars of another place: whose sky they show, where its sun stands, how bright its light is
 const MONO := "res://resources/fonts/SpaceMono-Regular.ttf"
 const SERIF := "res://resources/fonts/Literata-Variable.ttf"
 const CAPS := "res://resources/fonts/BebasNeue-Regular.ttf"
@@ -16,7 +17,7 @@ const SUN_IS := {"sun_way": Vector3(-0.42, 0.74, 0.52), "sun_light": Vector3(1.0
 
 
 static func knows(id: String) -> bool:
-	return id in LIST or (id in CARS and FileAccess.file_exists("res://assets/3d/splats/%s.car.bin" % id))
+	return id in LIST or (id in CARS and FileAccess.file_exists("res://assets/3d/splats/%s.car.bin" % id.trim_suffix("_dusk")))
 
 
 static func make(id: String) -> Node3D:
@@ -74,9 +75,16 @@ func _car(path: String) -> void:
 			mat.render_priority = 6
 		for k: String in SUN_IS:
 			mat.set_shader_parameter(k, SUN_IS[k])
+		var sky_ := "kwik_stop_lot"
+		if OTHER_LIGHT.has(kind):
+			sky_ = OTHER_LIGHT[kind][0]
+			mat.set_shader_parameter("sun_way", (OTHER_LIGHT[kind][1] as Vector3).normalized())
+			mat.set_shader_parameter("sun_light", Vector3(1.0, 0.70, 0.40))
+			mat.set_shader_parameter("exposure", OTHER_LIGHT[kind][2])
+			mat.set_shader_parameter("haze", Vector4(0.86, 0.58, 0.34, 0.0014))
 		mat.set_shader_parameter("pane", part[1])
-		if FileAccess.file_exists("res://assets/3d/splats/kwik_stop_lot.sky.png"):
-			mat.set_shader_parameter("sky", ImageTexture.create_from_image(RealPlace._picture("res://assets/3d/splats/kwik_stop_lot.sky.png")))
+		if FileAccess.file_exists("res://assets/3d/splats/%s.sky.png" % sky_):
+			mat.set_shader_parameter("sky", ImageTexture.create_from_image(RealPlace._picture("res://assets/3d/splats/%s.sky.png" % sky_)))
 		var mi := MeshInstance3D.new()
 		mi.mesh = m
 		mi.material_override = mat
@@ -116,7 +124,7 @@ const LID_S := 6.0                                  # how long it takes
 func _process(delta: float) -> void:
 	super(delta)
 	if _parts.has("thrown"):                        # whichever way it turns, the sun stays where it is
-		var s: Vector3 = SUN_IS["sun_way"]
+		var s: Vector3 = SUN_IS["sun_way"] if not OTHER_LIGHT.has(kind) else OTHER_LIGHT[kind][1]
 		(_parts["thrown"] as Node3D).global_position = global_position + Vector3(-s.x, 0, -s.z) / s.y * 0.62 + Vector3(0, 0.018, 0)
 	if kind == "thinkpad_shuts":                    # the lid comes down by itself, as slowly as the hands that bring it
 		_t += delta
@@ -222,7 +230,7 @@ func _bun(at: Vector3, color: Color, to: Node3D = null, turn := 0.0) -> void:
 
 func _build() -> void:
 	if kind in CARS:
-		_car("res://assets/3d/splats/%s.car.bin" % kind)
+		_car("res://assets/3d/splats/%s.car.bin" % kind.trim_suffix("_dusk"))
 		return
 	var feet := {"tallboy": [0.066, 0.066], "cash_drawer": [0.40, 0.36], "cordless": [0.10, 0.12], "conchas": [0.24, 0.24], "concha": [0.09, 0.09], "plate_small": [0.16, 0.16]}
 	if feet.has(kind):
