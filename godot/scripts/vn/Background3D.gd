@@ -762,9 +762,11 @@ const CAMERA_PRESETS := {
 		# a post and the island's end filled the near frame. From the SE of
 		# the kitchen it looks NW across the island (a stool at its side) to
 		# the sink under the window, the hood, the uppers and the fridge.
-		"camera_origin": Vector3(2.80, 1.62, -2.10),
-		"camera_rotation": Vector3(-0.09, 0.798, 0.0),
-		"fov": 64.0,
+		# (2027-01-01) the house laid out again for two people to live in: from
+		# between the dining room and the kitchen, across the island to the sink.
+		"camera_origin": Vector3(2.20, 1.62, -3.10),
+		"camera_rotation": Vector3(-0.10, 0.800, 0.0),
+		"fov": 66.0,
 		"suppress_input": true,
 	},
 	"roberts_kitchen_world": {
@@ -793,9 +795,11 @@ const CAMERA_PRESETS := {
 		# a post and the island's end filled the near frame. From the SE of
 		# the kitchen it looks NW across the island (a stool at its side) to
 		# the sink under the window, the hood, the uppers and the fridge.
-		"camera_origin": Vector3(2.80, 1.62, -2.10),
-		"camera_rotation": Vector3(-0.09, 0.798, 0.0),
-		"fov": 64.0,
+		# (2027-01-01) the house laid out again for two people to live in: from
+		# between the dining room and the kitchen, across the island to the sink.
+		"camera_origin": Vector3(2.20, 1.62, -3.10),
+		"camera_rotation": Vector3(-0.10, 0.800, 0.0),
+		"fov": 66.0,
 		"suppress_input": true,
 	},
 	"roberts_kitchen_ch20": {
@@ -824,9 +828,11 @@ const CAMERA_PRESETS := {
 		# a post and the island's end filled the near frame. From the SE of
 		# the kitchen it looks NW across the island (a stool at its side) to
 		# the sink under the window, the hood, the uppers and the fridge.
-		"camera_origin": Vector3(2.80, 1.62, -2.10),
-		"camera_rotation": Vector3(-0.09, 0.798, 0.0),
-		"fov": 64.0,
+		# (2027-01-01) the house laid out again for two people to live in: from
+		# between the dining room and the kitchen, across the island to the sink.
+		"camera_origin": Vector3(2.20, 1.62, -3.10),
+		"camera_rotation": Vector3(-0.10, 0.800, 0.0),
+		"fov": 66.0,
 		"suppress_input": true,
 	},
 	# ── VOL 5 — Empress — Natalie's San Francisco apartment ──────

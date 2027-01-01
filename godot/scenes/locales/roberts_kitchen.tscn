@@ -188,7 +188,7 @@ light_energy = 0.3
 shadow_enabled = false
 
 [node name="Practical_Overhead" type="OmniLight3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.45, -4.1)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 2.3, -4.81)
 light_color = Color(0.98, 0.94, 0.82, 1)
 light_energy = 1.0
 shadow_enabled = false
@@ -204,33 +204,33 @@ omni_range = 3.5
 
 ; THE HOUSE (2026-10-03: foyer · living room · dining room — build_house_rooms_2026_10).
 ; Every practical is tied to a fixture in the GLB (lighting playbook).
-; CRT glow — the set is in the LIVING ROOM now, on its east wall, facing west
-[node name="Practical_CRT" type="OmniLight3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5, 0.85, -2.65)
-light_color = Color(0.66, 0.80, 0.92, 1)
-light_energy = 0.45
+; the spare room's ceiling lamp, over the loom (2027-01-01; the television is switched off)
+[node name="Practical_SpareRoom" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.25, 2.35, -4.9)
+light_color = Color(1.0, 0.90, 0.70, 1)
+light_energy = 0.9
 shadow_enabled = false
-omni_range = 2.0
+omni_range = 3.4
 
-; the floor lamp by the sofa (blender -1.62, 0.50, shade 1.68)
+; the floor lamp by the armchair (blender -1.66, 0.46, shade 1.68)
 [node name="Practical_FloorLamp" type="OmniLight3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.12, 1.55, -0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.66, 1.66, -0.46)
 light_color = Color(1.0, 0.86, 0.62, 1)
 light_energy = 0.7
 shadow_enabled = false
 omni_range = 3.2
 
-; the side lamp by the armchair (blender -2.05, 3.17, 0.90)
+; the lamp on the table at the sofa's end (blender -2.86, 0.52, 0.95)
 [node name="Practical_SideLamp" type="OmniLight3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.55, 0.92, -3.17)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.86, 0.95, -0.52)
 light_color = Color(1.0, 0.84, 0.58, 1)
 light_energy = 0.6
 shadow_enabled = false
 omni_range = 2.4
 
-; the pendant over the dining table (blender 2.55, 1.95, bulb 1.80)
+; the pendant over the dining table (blender 3.28, 2.16, bulb 1.72)
 [node name="Practical_DiningPendant" type="OmniLight3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.05, 1.72, -1.95)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.28, 1.58, -2.16)
 light_color = Color(1.0, 0.82, 0.56, 1)
 light_energy = 1.2
 shadow_enabled = false
@@ -365,8 +365,8 @@ offset_bottom = 980.0
 script = ExtResource("14_dbgm")
 
 ; ── VN direction markers (Lovers) · surveyed build_roberts_kitchen ──
-; Sink/faucet blender (-2.0,5.4,1.1); island x -1..+0.5, y 1.8..5.3;
-; front door south centre (0,0); east window (4.16,3.5,1.55).
+; Sink/faucet blender (-2.0,6.8,1.15); island x -1.15..0.75, y 4.42..5.20;
+; front door south centre (0,0); east window (5.5,3.5,1.55).
 
 [node name="cast_sink" type="Marker3D" parent="." groups=["vn_cast"]]
 position = Vector3(-2.0, 0, -6.1)
@@ -385,15 +385,17 @@ position = Vector3(-2.000, 1.768, -4.468)
 rotation = Vector3(-0.2618, 0.0000, 0.0)
 metadata/fov = 34.0
 
+; (2027-01-01, the house laid out again) she stands by the refrigerator end of the kitchen, the jars behind her
 [node name="shot_closeup_mackenzie" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(1.2, 1.4, -3.2)
-rotation = Vector3(-0.175, -2.273, 0)
-metadata/fov = 34.0
+position = Vector3(0.550, 1.520, -5.750)
+rotation = Vector3(-0.0363, -1.6227, 0.0)
+metadata/fov = 36.0
 
+; (2027-01-01, the house laid out again) the radio on the windowsill over the sink
 [node name="shot_insert_radio" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(4.7, 1.5, -3.5)
-rotation = Vector3(-0.5901, -2.2083, 0.0)
-metadata/fov = 32.0
+position = Vector3(-1.250, 1.780, -5.950)
+rotation = Vector3(0.0537, 0.3472, 0.0)
+metadata/fov = 30.0
 
 ; the door from the island's south side, not from above the island
 ; (2026-10-02): the boots and the mud at the threshold are in it now
@@ -417,17 +419,17 @@ position = Vector3(-0.400, 1.120, -0.520)
 rotation = Vector3(-0.4945, 0.9917, 0.0)
 metadata/fov = 40.0
 
-; rotation B (2026-10-03): the LIVING ROOM from its cased opening — the sofa under the window, the rug, the bookcase, the lamp
+; (2027-01-01, the house laid out again) from the corner of the living room, past the table and the armchair, to the island and the kitchen: the pages are set in the kitchen, so every wide one holds it
 [node name="shot_establish_b" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.720, 1.550, -3.720)
-rotation = Vector3(-0.2000, 2.5600, 0.0)
-metadata/fov = 58.0
+position = Vector3(-4.550, 1.620, -0.950)
+rotation = Vector3(-0.1205, -0.8622, 0.0)
+metadata/fov = 64.0
 
-; the DINING ROOM from the kitchen aisle (2026-10-03): the table under its pendant, the hutch, the sideboard under the front window
+; (2027-01-01, the house laid out again) from the corner of the dining room, over the table, to the island and the kitchen
 [node name="shot_establish_dining" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(1.050, 1.580, -3.600)
-rotation = Vector3(-0.2474, -2.4912, 0.0)
-metadata/fov = 56.0
+position = Vector3(4.850, 1.660, -0.950)
+rotation = Vector3(-0.1413, 0.8909, 0.0)
+metadata/fov = 64.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_wheels__roberts_kitchen" type="Marker3D" parent="." groups=["vn_shot"]]
@@ -435,22 +437,22 @@ position = Vector3(0.100, 0.517, 7.920)
 rotation = Vector3(-0.5236, 3.0904, 0.0)
 metadata/fov = 35.0
 
-; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
+; (2027-01-01, the house laid out again) the returned casserole on the island, from the stools
 [node name="shot_insert_casserole__roberts_kitchen" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-0.550, 1.600, -3.500)
-rotation = Vector3(-0.4127, -0.6327, 0.0)
-metadata/fov = 34.0
+position = Vector3(0.050, 1.520, -3.850)
+rotation = Vector3(-0.4750, -0.3398, 0.0)
+metadata/fov = 38.0
 
-; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
+; (2027-01-01, the house laid out again) the loom, from the doorway of the spare room, where Philip stood
 [node name="shot_insert_loom__roberts_kitchen" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-3.700, 1.350, -4.350)
-rotation = Vector3(-0.2600, 2.3120, 0.0)
-metadata/fov = 40.0
+position = Vector3(-3.020, 1.580, -4.300)
+rotation = Vector3(-0.4041, 0.8190, 0.0)
+metadata/fov = 54.0
 
-; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
+; (2027-01-01, the house laid out again) the towel on the oven door
 [node name="shot_insert_dishtowel__roberts_kitchen" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(0.500, 1.350, -5.000)
-rotation = Vector3(-0.4600, 0.4020, 0.0)
+position = Vector3(0.380, 1.300, -5.350)
+rotation = Vector3(-0.5022, 0.4145, 0.0)
 metadata/fov = 45.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
@@ -483,10 +485,10 @@ position = Vector3(0.200, 1.450, -1.750)
 rotation = Vector3(-0.6500, -2.3060, 0.0)
 metadata/fov = 40.0
 
-; (pass 498) the chipped mug on the counter by the sink: "She poured herself coffee into a chipped mug that declared World's Okayest Weaver" (vol5 ch6)
+; (2027-01-01, the house laid out again) the chipped mug by the coffee pot: "She poured herself coffee into a chipped mug that declared World's Okayest Weaver" (vol5 ch6)
 [node name="shot_insert_mug" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.050, 1.400, -5.500)
-rotation = Vector3(-0.3600, 0.2550, 0.0)
+position = Vector3(0.500, 1.380, -5.750)
+rotation = Vector3(-0.4260, -0.4033, 0.0)
 metadata/fov = 28.0
 
 ; (pass 551) the crumpled envelope beside the Polaroid on the hall table — "He turned the envelope over. His name, in handwriting he did not recognize" (vol5 ch6 n82)
