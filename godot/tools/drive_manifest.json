@@ -131596,9 +131596,9 @@
    "size": 2147324
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/ask/v000.back.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "652da644c6218d8618340689a55d0cfe",
-   "size": 4839396
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "aa4959d111ecd7cf582c464788c60082",
+   "size": 4889676
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/ask/v000.open.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -131606,14 +131606,114 @@
    "size": 4830
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/ask/v000.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "40bde3d28d29eb9c5e0aedbd94bbed4b",
-   "size": 1014353
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "5dc23152b6d5ed6ae1ebef153f663fef",
+   "size": 2041465
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v001.back.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "39f2df671da63a6efa3835ad601b12e6",
+   "size": 4843636
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v001.open.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v001.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "6d6ae20b9904142bfe9b7e686eddf828",
+   "size": 1943626
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v001.ref.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "613c6b84734ae11162c62d1b526b38fd",
+   "size": 2752166
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v002.back.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "276ab768c56715ef7f2bf3a99243ef07",
+   "size": 5488475
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v002.open.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v002.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "8afa778cfe58250bd71f5c5f81427f8a",
+   "size": 2325696
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v002.ref.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "d0e49f68a4198b0ef7c057c56a3ff90f",
+   "size": 4021020
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v003.back.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "5687ed9d7d8672983dd43da287a45798",
+   "size": 5333420
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v003.open.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v003.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "f162a358bfc1dc3baa013b345c5d4148",
+   "size": 2036394
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v003.ref.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "bbd2270d931c8266b45513823393f8a0",
+   "size": 941814
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v004.back.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "5f7a4f471881fa56e08f54d12b79b418",
+   "size": 5123726
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v004.open.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v004.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "a3ef2e582d2dc57485dba97fbbcaac41",
+   "size": 1787338
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v004.ref.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "950709dae19f2219e59b390519caa8b9",
+   "size": 2378854
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v005.back.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "070a05377918c07a25da6aba77c13851",
+   "size": 5233621
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v005.open.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v005.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "db15789648341efa338b4564be496d3c",
+   "size": 1888738
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v005.ref.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "ddbaae671bd4056de9e7f2b4a5b9d4d6",
+   "size": 5095546
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/ask/v006.back.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "c05111c0e4b6d29becc3a1f227879ee2",
-   "size": 5063540
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "73c2a76deae3092fd37c639c464472f9",
+   "size": 5364551
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/ask/v006.open.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -131621,74 +131721,164 @@
    "size": 4830
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/ask/v006.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "5058c58dab5d05f289a3fea6af31e6ce",
-   "size": 1482858
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "15a9454b5a8aa8b7ddb82b82d4ead13b",
+   "size": 1848426
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/ask/v006.ref.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "f9c31b579367b337217385dfe04214b1",
-   "size": 4807733
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "f8c81d1876544d33fd71872fb94d3c82",
+   "size": 4898401
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v007.back.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "5f77f97068c5026a1b013e1a469bff0e",
+   "size": 5139992
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v007.open.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v007.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "a294ea9a97ec9e26988ca84e7b97d98a",
+   "size": 2359923
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v007.ref.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "ef6f227b0f897a4af42218a918271b8a",
+   "size": 5287981
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v008.back.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "4a193c6df1ed5b64656c240d2ab702de",
+   "size": 5250225
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v008.open.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v008.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "75606a1a079eccb92c5a08ab8a8adbc6",
+   "size": 1891009
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v008.ref.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "466ca4a7ccacdf9a3d74f4df80df5716",
+   "size": 2010138
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v009.back.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "f8925054defa277b267bee594f5e58c8",
+   "size": 5284306
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v009.open.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v009.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "5e69053cdbc762999fc646a9251e4b49",
+   "size": 1944210
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v009.ref.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "0efe8d4d8bd12ae591b47f49407f25b1",
+   "size": 3775521
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v010.back.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "d63ad9bd64ce1d14db5981bffeab0f71",
+   "size": 4958120
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v010.open.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v010.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "1df17de743b83c4e979678d3155c510b",
+   "size": 1917930
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v011.back.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "0bdf6e2c08949b2b85b458d86917d3ad",
+   "size": 3903090
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v011.open.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/ask/v011.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "14e660b1a95a2804a099527fb181cb8e",
+   "size": 1058581
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/d000.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "59d76bdc6fbadd4ec8716d101b724a96",
-   "size": 541834
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "05f900d76d5aee837f490e226c8dec23",
+   "size": 1308715
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/d001.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "87891a111668f0869528b0f7a0ac5dee",
-   "size": 534191
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "3a9fb6ebbeb0f35bf5d4d0b5efafe75b",
+   "size": 1103638
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/d002.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "a9cc98166c7a53ea3eca78ae9700c95a",
-   "size": 301590
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "88e630ff5af35668b19e65e546720464",
+   "size": 901420
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/d003.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "a89ec717fc0394fd5cebdacd0459aa8c",
-   "size": 550577
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "c33ff0ab52f360a3e4da5e21040b2dfe",
+   "size": 1003675
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/d004.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "5674fb32ab7d9298a6478047263d3aa1",
-   "size": 458117
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "df1b541c137b8404ef61cc49159ec07c",
+   "size": 870946
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/d005.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "72365955249b7ee347f08ee6e67dd2fe",
-   "size": 487743
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "dc88daac8dbacf47d5da00ab28bd4891",
+   "size": 1060039
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/d006.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "a3c5b0be4670188161f9f67e1d0d3571",
-   "size": 407183
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "31a934a5e881281b0770a9cf5f468741",
+   "size": 1085507
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/d007.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "490ff61da23ca82545cc9e71bbecfc85",
-   "size": 562197
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "e186df275b099bd4b416873ae81780cf",
+   "size": 1227958
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/d008.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "a1669ae7cf6542511b18957b0b4d716e",
-   "size": 698163
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "1d3813f2e7ebf474e49947fb8ceb18f3",
+   "size": 1123239
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/d009.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "71cf1f657dba8a45acc6cd5eea0e1859",
-   "size": 562011
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "3843c185423bbc8a347a3b1669b7f407",
+   "size": 1211139
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/d010.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "498194ae1822a5fa9bf1636f0b0cc550",
-   "size": 418429
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "350d5316173a345a682871937cf3fbc7",
+   "size": 908600
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/d011.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "1c6807b0cf7fe9b24f5369c83409a1a8",
-   "size": 631664
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "6984d7bcb4a656180b66d649bf202252",
+   "size": 305216
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/d012.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -131701,64 +131891,64 @@
    "size": 736754
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/g000.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "b3c4b4e9632749cfd5b1becd38911d1a",
-   "size": 544187
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "1f9b2c2122757f157d0193b6cb522b06",
+   "size": 1308046
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/g001.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "71c78efdc367c83b3e2bf0546e18feaa",
-   "size": 534044
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "b32fc20c70a7ca90652ffecc28bf53d3",
+   "size": 1101640
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/g002.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "7c807ce05c22b41e3081301621239a2f",
-   "size": 302421
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "88e630ff5af35668b19e65e546720464",
+   "size": 901420
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/g003.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "7c46685a8eae0c78982d81a9cd21e40d",
-   "size": 553318
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "2260da68cb76ff8d88d876a79763d255",
+   "size": 1002574
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/g004.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "506e615e48745ef5d68da14a50dfac14",
-   "size": 456194
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "f59d721be32692c0abc56c8f3be5e891",
+   "size": 870390
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/g005.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "5e8df6f04220382e9b9c7025f2edc7d7",
-   "size": 492198
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "2278d48560f6dd28abd0ba41cefe2bb0",
+   "size": 1056653
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/g006.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "3617806358c92bd7df68971b09f672f1",
-   "size": 405744
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "867117c87a76201ae2fd7f8fd17ca387",
+   "size": 1083917
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/g007.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "cffeb8c168a51d60a7fd33eafdea8819",
-   "size": 567147
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "e186df275b099bd4b416873ae81780cf",
+   "size": 1227958
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/g008.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "4a1f279b10daef78e4191c48be41ce81",
-   "size": 705929
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "1d3813f2e7ebf474e49947fb8ceb18f3",
+   "size": 1123239
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/g009.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "64c6088cc1544d9e6d628cda9e407678",
-   "size": 575030
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "4b496b3dd7629ab6bc164a7d84326c8a",
+   "size": 1205247
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/g010.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "498194ae1822a5fa9bf1636f0b0cc550",
-   "size": 418429
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "499572553d5d6c8ef6bbc57de3526d56",
+   "size": 906167
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/g011.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "00b452d838e7df5ff34f073855a1c9b1",
-   "size": 647642
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "6984d7bcb4a656180b66d649bf202252",
+   "size": 305216
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/g012.png": {
    "at": "2026-12-25T01:33:29+00:00",
@@ -131781,79 +131971,464 @@
    "size": 5067609
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/painted/v000.fits.png": {
-   "at": "2026-12-25T01:33:29+00:00",
-   "md5": "681b3361768f0211f5841ca861604e8d",
-   "size": 139791
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "dded9e6ee5f704c7ab5aef51f650aaca",
+   "size": 234776
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/painted/v000.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "a42e9a187b7604091a3ef211d49f3b60",
+   "size": 4819513
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v001.fits.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "a9333e9655fe82273be8a36ae74952ca",
+   "size": 215460
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v001.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "4c3e210b8f6e7e1df0c7dd7e7ab16581",
+   "size": 4771896
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v002.fits.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "e3618735f684a2c09156470e1b8a9912",
+   "size": 242774
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v002.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "ef6f227b0f897a4af42218a918271b8a",
+   "size": 5287981
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v003.fits.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "bc85a2f18eca4b47ddda77cced4d4775",
+   "size": 306857
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v003.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "d10edd5a93990626a6e4bec76e7c9433",
+   "size": 5121317
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v004.fits.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "0375bca2cf46d0b9b92dec1d202414cb",
+   "size": 185630
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v004.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "4fa3bc8d06bfe9fde4ce350115bb8743",
+   "size": 4937518
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v005.fits.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "0f9cc8a226a5d92560f2dd01a8ef633b",
+   "size": 238820
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v005.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "26f26e82aac5c00016a5893a27922df9",
+   "size": 5086821
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v006.fits.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "16888c382b873a3cb1e6ba3c5011e28a",
+   "size": 220212
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v006.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "ddbaae671bd4056de9e7f2b4a5b9d4d6",
+   "size": 5095546
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v007.fits.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "ed5e476e018b79a1dd6b3994152db38e",
+   "size": 227075
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v007.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "6c9125aca9ec2eb46a472f8b01aa0215",
+   "size": 5044808
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v008.fits.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "ddb2bc52a8648acef109ea818eb02d87",
+   "size": 198568
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v008.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "da5854738e46928151dce921e4f4e19a",
+   "size": 5053439
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v009.fits.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "d7c678c231e524199641a70733969067",
+   "size": 309427
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v009.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "866042943fca92566b029a7daf3963d2",
+   "size": 5074375
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v010.fits.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "b6e075ae96bf086ca54d3cc794d90dc4",
+   "size": 211996
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v010.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "f8c81d1876544d33fd71872fb94d3c82",
+   "size": 4898401
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v011.fits.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "e17bec7a3640698810077a12e0b660d0",
+   "size": 163906
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v011.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "d0e49f68a4198b0ef7c057c56a3ff90f",
+   "size": 4021020
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/ask/v000.back.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "652da644c6218d8618340689a55d0cfe",
+   "size": 4839396
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/ask/v000.open.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/ask/v000.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "40bde3d28d29eb9c5e0aedbd94bbed4b",
+   "size": 1014353
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/ask/v006.back.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "c05111c0e4b6d29becc3a1f227879ee2",
+   "size": 5063540
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/ask/v006.open.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/ask/v006.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "5058c58dab5d05f289a3fea6af31e6ce",
+   "size": 1482858
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/ask/v006.ref.png": {
+   "at": "2027-01-01T14:04:11+00:00",
    "md5": "f9c31b579367b337217385dfe04214b1",
    "size": 4807733
   },
-  "godot/assets/concept/scenes/angles/v5_st_jude/painted/v006.fits.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/d000.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "59d76bdc6fbadd4ec8716d101b724a96",
+   "size": 541834
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/d001.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "87891a111668f0869528b0f7a0ac5dee",
+   "size": 534191
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/d002.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "a9cc98166c7a53ea3eca78ae9700c95a",
+   "size": 301590
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/d003.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "a89ec717fc0394fd5cebdacd0459aa8c",
+   "size": 550577
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/d004.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "5674fb32ab7d9298a6478047263d3aa1",
+   "size": 458117
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/d005.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "72365955249b7ee347f08ee6e67dd2fe",
+   "size": 487743
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/d006.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "a3c5b0be4670188161f9f67e1d0d3571",
+   "size": 407183
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/d007.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "490ff61da23ca82545cc9e71bbecfc85",
+   "size": 562197
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/d008.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "a1669ae7cf6542511b18957b0b4d716e",
+   "size": 698163
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/d009.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "71cf1f657dba8a45acc6cd5eea0e1859",
+   "size": 562011
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/d010.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "498194ae1822a5fa9bf1636f0b0cc550",
+   "size": 418429
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/d011.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "1c6807b0cf7fe9b24f5369c83409a1a8",
+   "size": 631664
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/d012.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "bfa2cdbc7574c4cc87ef1ab60b055078",
+   "size": 646935
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/d013.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "edf8dd943e435f2148c2a63e6b4683f9",
+   "size": 736754
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/g000.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "b3c4b4e9632749cfd5b1becd38911d1a",
+   "size": 544187
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/g001.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "71c78efdc367c83b3e2bf0546e18feaa",
+   "size": 534044
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/g002.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "7c807ce05c22b41e3081301621239a2f",
+   "size": 302421
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/g003.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "7c46685a8eae0c78982d81a9cd21e40d",
+   "size": 553318
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/g004.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "506e615e48745ef5d68da14a50dfac14",
+   "size": 456194
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/g005.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "5e8df6f04220382e9b9c7025f2edc7d7",
+   "size": 492198
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/g006.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "3617806358c92bd7df68971b09f672f1",
+   "size": 405744
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/g007.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "cffeb8c168a51d60a7fd33eafdea8819",
+   "size": 567147
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/g008.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "4a1f279b10daef78e4191c48be41ce81",
+   "size": 705929
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/g009.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "64c6088cc1544d9e6d628cda9e407678",
+   "size": 575030
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/g010.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "498194ae1822a5fa9bf1636f0b0cc550",
+   "size": 418429
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/g011.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "00b452d838e7df5ff34f073855a1c9b1",
+   "size": 647642
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/g012.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "bfa2cdbc7574c4cc87ef1ab60b055078",
+   "size": 646935
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/g013.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "51229ee8136ab8a4e9359e93431cbe0d",
+   "size": 732791
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/painted/before/v000.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "aedf2914211e70c11a237e2dde372999",
+   "size": 4962386
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/painted/before/v006.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "1977848d4f33900ac093bb36d40380ca",
+   "size": 5067609
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/painted/before_patch/v006.fits.png": {
+   "at": "2027-01-01T14:04:11+00:00",
    "md5": "c048147ab9062a4eef18aed5ec422759",
    "size": 148541
   },
-  "godot/assets/concept/scenes/angles/v5_st_jude/v000.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/painted/v000.fits.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "681b3361768f0211f5841ca861604e8d",
+   "size": 139791
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/painted/v000.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "f9c31b579367b337217385dfe04214b1",
+   "size": 4807733
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/painted/v006.fits.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "4ad66ef7a0319fa30a6a7e2005fec2d7",
+   "size": 146923
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/painted/v006.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "1977848d4f33900ac093bb36d40380ca",
+   "size": 5067609
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/v000.png": {
+   "at": "2027-01-01T14:04:11+00:00",
    "md5": "66a7aeadc4470c2a5415dc7d37440ef2",
    "size": 1635862
   },
-  "godot/assets/concept/scenes/angles/v5_st_jude/v001.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/v001.png": {
+   "at": "2027-01-01T14:04:11+00:00",
    "md5": "f7c792b4bb9677305e81b4dccad7c714",
    "size": 1563354
   },
-  "godot/assets/concept/scenes/angles/v5_st_jude/v002.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/v002.png": {
+   "at": "2027-01-01T14:04:11+00:00",
    "md5": "2868a18ed0dddad9ea4f82f647724da4",
    "size": 2242858
   },
-  "godot/assets/concept/scenes/angles/v5_st_jude/v003.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/v003.png": {
+   "at": "2027-01-01T14:04:11+00:00",
    "md5": "ef8f09583b53ce3f3da5b0ef917634f7",
    "size": 1685994
   },
-  "godot/assets/concept/scenes/angles/v5_st_jude/v004.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/v004.png": {
+   "at": "2027-01-01T14:04:11+00:00",
    "md5": "8b7c8bd4de91f2d0cf7e8aeb86911a13",
    "size": 2260248
   },
-  "godot/assets/concept/scenes/angles/v5_st_jude/v005.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/v005.png": {
+   "at": "2027-01-01T14:04:11+00:00",
    "md5": "631fc3a7a528af6c75e02acd39f4b396",
    "size": 1552011
   },
-  "godot/assets/concept/scenes/angles/v5_st_jude/v006.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/v006.png": {
+   "at": "2027-01-01T14:04:11+00:00",
    "md5": "533e04d394c53195fc22778f2c3e1094",
    "size": 1964357
   },
-  "godot/assets/concept/scenes/angles/v5_st_jude/v007.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/v007.png": {
+   "at": "2027-01-01T14:04:11+00:00",
    "md5": "978376a58844f27f682aab449f34b5d0",
    "size": 1427547
   },
-  "godot/assets/concept/scenes/angles/v5_st_jude/v008.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/v008.png": {
+   "at": "2027-01-01T14:04:11+00:00",
    "md5": "0c2012cfb6a3c98c1ad0420ae4e91e71",
    "size": 1502012
   },
-  "godot/assets/concept/scenes/angles/v5_st_jude/v009.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/v009.png": {
+   "at": "2027-01-01T14:04:11+00:00",
    "md5": "b235d4c03739a95eca43243df574ffcc",
    "size": 1593036
   },
-  "godot/assets/concept/scenes/angles/v5_st_jude/v010.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/v010.png": {
+   "at": "2027-01-01T14:04:11+00:00",
    "md5": "85aac7e11395576e56c3dd7a06622351",
    "size": 1643171
   },
-  "godot/assets/concept/scenes/angles/v5_st_jude/v011.png": {
-   "at": "2026-12-25T01:33:29+00:00",
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/v011.png": {
+   "at": "2027-01-01T14:04:11+00:00",
    "md5": "ab8a5c0e06c26e3a7057ef195c2f283a",
    "size": 1365422
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/v012.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "793d506e266308a4e8136a2c01b1c4c8",
+   "size": 1646379
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/sets/3f42412552a8/v013.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "36551c5a2b4afe48c90088f2df9c4d9b",
+   "size": 1772810
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/v000.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "b4aef37929c4fc094ee05e88f2bb960b",
+   "size": 935524
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/v001.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "6aca8a875509711fdbae6883ec5666bc",
+   "size": 755018
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/v002.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "dfb7ae3c0c4f94796f5522aa4257ecc9",
+   "size": 610596
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/v003.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "b11321b46eef6081a6cc79ff34104297",
+   "size": 625749
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/v004.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "58d06e17ff29620e789b1936a83ccd25",
+   "size": 558351
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/v005.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "31c5fdc52d3ca371f37c6d06452f4f8f",
+   "size": 741827
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/v006.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "8571a94a4e00d92e943283bc67110d3b",
+   "size": 809191
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/v007.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "81333d75d078b495f1cb65ec043a2fdd",
+   "size": 803895
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/v008.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "c131d799239fce94f955651e683a252b",
+   "size": 714407
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/v009.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "f4244392781fa1ad402b36d37b719ccd",
+   "size": 873228
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/v010.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "a0096929d693f394cb48d45c77cc613b",
+   "size": 589381
+  },
+  "godot/assets/concept/scenes/angles/v5_st_jude/v011.png": {
+   "at": "2027-01-01T14:04:11+00:00",
+   "md5": "3e147e363bc9ffba6fdd2bf061ac0a52",
+   "size": 144612
   },
   "godot/assets/concept/scenes/angles/v5_st_jude/v012.png": {
    "at": "2026-12-25T01:33:29+00:00",
