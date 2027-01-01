@@ -443,14 +443,14 @@ metadata/fov = 34.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_loom__roberts_kitchen" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-3.600, 1.300, -4.400)
-rotation = Vector3(-0.2725, 2.4065, 0.0)
+position = Vector3(-3.700, 1.350, -4.350)
+rotation = Vector3(-0.2600, 2.3120, 0.0)
 metadata/fov = 40.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_dishtowel__roberts_kitchen" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.500, 1.350, -5.000)
-rotation = Vector3(-0.4140, 0.3343, 0.0)
+rotation = Vector3(-0.4600, 0.4020, 0.0)
 metadata/fov = 45.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
@@ -485,8 +485,8 @@ metadata/fov = 40.0
 
 ; (pass 498) the chipped mug on the counter by the sink: "She poured herself coffee into a chipped mug that declared World's Okayest Weaver" (vol5 ch6)
 [node name="shot_insert_mug" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.050, 1.350, -5.550)
-rotation = Vector3(-0.3000, 0.2450, 0.0)
+position = Vector3(-1.050, 1.400, -5.500)
+rotation = Vector3(-0.3600, 0.2550, 0.0)
 metadata/fov = 28.0
 
 ; (pass 551) the crumpled envelope beside the Polaroid on the hall table — "He turned the envelope over. His name, in handwriting he did not recognize" (vol5 ch6 n82)
