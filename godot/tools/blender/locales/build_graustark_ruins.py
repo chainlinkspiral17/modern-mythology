@@ -501,7 +501,7 @@ def beasts():
         if o.name not in old: o.name = o.name + "__graustark_ruins_hermit"
     # "The moon tonight was a shard of broken mirror stuck in the bruised velvet throat of the Graustark sky": on the line of its own light
     k = 8.6; mx, my, mz = 36. - 22.79 * k, -371. - 8.23 * k, 1.6 + 14. * k; s = Shape("Moon_Shard__graustark_chalk_wall_star", 20)
-    with s.at((mx, my, mz), math.degrees(math.atan2(8.23, 22.79)) - 90, 0, 0): s.prism([(-3.9, -5.6), (-1.0, -6.6), (1.6, -3.6), (4.2, -1.0), (3.0, 2.0), (4.4, 6.0), (.6, 4.6), (-1.0, 7.4), (-2.6, 3.0), (-4.8, .6), (-3.2, -2.2)], .5, (.97, .97, .92, 1), 'y'); s.prism([(3.3, -5.4), (4.9, -5.0), (5.4, -2.6), (4.2, -3.2)], .4, (.94, .95, .92, 1), 'y')
+    with s.at((mx, my, mz), math.degrees(math.atan2(8.23, 22.79)) - 90, 0, 0, (1.7, 1.7, 1.7)): s.prism([(-3.9, -5.6), (-1.0, -6.6), (1.6, -3.6), (4.2, -1.0), (3.0, 2.0), (4.4, 6.0), (.6, 4.6), (-1.0, 7.4), (-2.6, 3.0), (-4.8, .6), (-3.2, -2.2)], .5, (.97, .97, .92, 1), 'y'); s.prism([(3.3, -5.4), (4.9, -5.0), (5.4, -2.6), (4.2, -3.2)], .4, (.94, .95, .92, 1), 'y')
     s.emit()
 
 
