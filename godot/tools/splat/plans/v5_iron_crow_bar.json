@@ -1,13 +1,690 @@
-{"title": "The Iron Crow, New Orleans", "order": 29, "preset": "new_orleans_bar", "far": 22, "art": "assets/vn/plates/chapter_v5_ch08.jpg", "test": 4, "more": "The Iron Crow, a dim New Orleans bar at night: a corner booth of cracked dark red leather with a sticky polished table, candles and beer bottles, red and gold neon on the walls, a football game on the television over the long back bar full of bottles, a pool table, old machines, and rain and street light at the windows.",
+{
+ "title": "The Iron Crow, New Orleans",
+ "order": 29,
+ "preset": "new_orleans_bar",
+ "set": "new_orleans_bar",
+ "far": 22,
+ "art": "assets/vn/plates/chapter_v5_ch08.jpg",
+ "test": 4,
+ "more": "The Iron Crow, an old corner bar in the Marigny, New Orleans, on a humid Saturday night, dry outside. Dim and warm: oxblood plaster gone to bare brick in places over dark panelling, a stamped tin ceiling brown with years of smoke, worn wide floorboards. Cracked dark red leather on the corner booth, a sticky dark table; a long mahogany bar with a brass foot rail and red-topped stools, tall arched shelves crowded with lit bottles of amber, green and clear glass; low orange lamps hung over the bar, green glass shades over a pool table of worn green felt; old lit game machines and a round-shouldered jukebox on the walls; neon pictures in red, gold, green and blue, each throwing its own colour on the wall round it; a muted football game on the television, only green field and small bright figures. Everything a little wet with the heat. Out of the windows and the door: a street of old brick and painted wooden houses with iron galleries, live oaks, parked cars, pools of warm lamplight, deep blue dark between them. Posters and labels carry only plain shapes. No lettering anywhere but the two red neon words IRON CROW over the bar. The farther off, the softer and darker.",
+ "reach": 300,
+ "stand": [
+  [
+   -3.9,
+   1.55,
+   -2.3
+  ],
+  [
+   -1.4,
+   1.6,
+   -4.8
+  ],
+  [
+   2.4,
+   1.6,
+   -1.3
+  ],
+  [
+   3.3,
+   1.6,
+   -3.7
+  ],
+  [
+   -1.5,
+   1.65,
+   -7.75
+  ],
+  [
+   1.2,
+   1.6,
+   0.9
+  ]
+ ],
+ "drop": [
+  "Folded_Twenty*",
+  "Empty_Bottle_*",
+  "Saltshaker*",
+  "Emily_Purse*"
+ ],
+ "once": [
+  {
+   "what": "the red neon sign of a crow with the words IRON CROW",
+   "box": [
+    -0.78,
+    2.88,
+    -8.92,
+    1.62,
+    3.52,
+    -8.782
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "the television showing a football game",
+   "box": [
+    -3.84,
+    2.754,
+    -8.915,
+    -2.56,
+    3.658,
+    -8.63
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "the tall arched back bar crowded with bottles",
+   "box": [
+    -4.9,
+    0.95,
+    -8.92,
+    2.9,
+    2.88,
+    -8.45
+   ]
+  },
+  {
+   "what": "the white cash register",
+   "box": [
+    1.64,
+    0.95,
+    -8.84,
+    2.218,
+    1.62,
+    -8.31
+   ]
+  },
+  {
+   "what": "the glass-doored beer cooler",
+   "box": [
+    3.04,
+    -0.02,
+    -8.91,
+    4.46,
+    1.94,
+    -8.206
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "the tall brass beer taps",
+   "box": [
+    -1.102,
+    1.1,
+    -6.9,
+    2.222,
+    1.61,
+    -6.576
+   ]
+  },
+  {
+   "what": "the hanging rack of wine glasses",
+   "box": [
+    -1.57,
+    2.552,
+    -6.8,
+    1.57,
+    3.92,
+    -6.3
+   ]
+  },
+  {
+   "what": "the pool table",
+   "box": [
+    -2.07,
+    -0.02,
+    -3.72,
+    0.47,
+    0.89,
+    -2.28
+   ]
+  },
+  {
+   "what": "the lamp of three green shades over the pool table",
+   "box": [
+    -1.649,
+    1.68,
+    -3.216,
+    0.049,
+    3.91,
+    -2.784
+   ]
+  },
+  {
+   "what": "the rack of pool cues",
+   "box": [
+    -1.58,
+    0.395,
+    -0.265,
+    -0.82,
+    2.26,
+    -0.08
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "the corner booth in cracked dark red leather",
+   "box": [
+    -6.405,
+    -0.02,
+    -2.8,
+    -4.06,
+    1.09,
+    -0.095
+   ]
+  },
+  {
+   "what": "the sticky wooden booth table",
+   "box": [
+    -5.64,
+    -0.02,
+    -1.82,
+    -4.5,
+    0.771,
+    -0.86
+   ]
+  },
+  {
+   "what": "the pinball machine",
+   "box": [
+    -6.37,
+    -0.02,
+    -3.755,
+    -4.72,
+    1.81,
+    -2.962
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "the tall arcade cabinet",
+   "box": [
+    -6.385,
+    -0.02,
+    -5.089,
+    -5.479,
+    1.78,
+    -4.351
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "the old cigarette machine",
+   "box": [
+    -6.365,
+    -0.02,
+    -7.58,
+    -5.689,
+    1.68,
+    -6.7
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "the cash machine",
+   "box": [
+    -6.365,
+    -0.02,
+    -8.44,
+    -5.795,
+    1.79,
+    -7.92
+   ]
+  },
+  {
+   "what": "the green neon picture of a bottle",
+   "box": [
+    -5.888,
+    1.28,
+    -0.219,
+    -5.112,
+    2.819,
+    -0.104
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "the gold neon fleur-de-lis",
+   "box": [
+    -6.396,
+    1.28,
+    -2.362,
+    -6.279,
+    2.851,
+    -1.678
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "the red neon pennant",
+   "box": [
+    -6.396,
+    1.28,
+    -4.477,
+    -6.28,
+    2.85,
+    -3.563
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "the blue and pink neon picture of a glass",
+   "box": [
+    4.611,
+    1.883,
+    -0.252,
+    5.089,
+    2.78,
+    -0.087
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "the small gold wall lamp",
+   "box": [
+    -6.404,
+    1.695,
+    -1.448,
+    -6.122,
+    2.05,
+    -1.212
+   ],
+   "wall": "W"
+  },
+  {
+   "what": "the dark table covered in chalk drawings",
+   "box": [
+    4.53,
+    -0.02,
+    -3.1,
+    5.65,
+    0.773,
+    -0.86
+   ]
+  },
+  {
+   "what": "the corner benches in dark green leather",
+   "box": [
+    4.49,
+    -0.02,
+    -3.24,
+    6.405,
+    1.09,
+    -0.095
+   ]
+  },
+  {
+   "what": "the red lamp over the chalk table",
+   "box": [
+    4.842,
+    1.8,
+    -2.226,
+    5.338,
+    3.92,
+    -1.734
+   ]
+  },
+  {
+   "what": "the jukebox with an orange glowing arch",
+   "box": [
+    5.655,
+    -0.025,
+    -4.41,
+    6.375,
+    1.54,
+    -3.49
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "the tall round table",
+   "box": [
+    2.418,
+    -0.02,
+    -2.98,
+    3.182,
+    1.226,
+    -2.22
+   ]
+  },
+  {
+   "what": "the dartboard",
+   "box": [
+    6.179,
+    1.18,
+    -6.01,
+    6.413,
+    2.28,
+    -4.99
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "the little alligator head",
+   "box": [
+    3.33,
+    2.91,
+    -8.92,
+    4.37,
+    3.358,
+    -8.56
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "the round bar clock",
+   "box": [
+    1.95,
+    2.97,
+    -8.92,
+    2.41,
+    3.43,
+    -8.836
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "the chalkboard",
+   "box": [
+    6.295,
+    1.53,
+    -7.04,
+    6.402,
+    2.56,
+    -6.2
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "the silver air duct under the ceiling",
+   "box": [
+    4.5,
+    3.42,
+    -8.915,
+    5.0,
+    3.92,
+    -1.715
+   ]
+  },
+  {
+   "what": "the front door, half glass",
+   "box": [
+    0.692,
+    0.01,
+    -0.141,
+    1.72,
+    2.36,
+    0.077
+   ],
+   "wall": "S"
+  },
+  {
+   "what": "the metal back door",
+   "box": [
+    8.447,
+    -0.005,
+    -8.32,
+    8.612,
+    2.125,
+    -7.38
+   ],
+   "wall": "E"
+  },
+  {
+   "what": "the green restroom door",
+   "box": [
+    7.178,
+    -0.01,
+    -8.972,
+    8.03,
+    2.11,
+    -8.768
+   ],
+   "wall": "N"
+  },
+  {
+   "what": "the beer kegs",
+   "box": [
+    6.689,
+    -0.02,
+    -7.391,
+    8.051,
+    1.235,
+    -6.909
+   ]
+  },
+  {
+   "what": "the street lamp by the door",
+   "box": [
+    -2.015,
+    -0.08,
+    1.94,
+    -1.185,
+    4.85,
+    2.5
+   ]
+  }
+ ],
  "angles": [
-  {"name": "over Douglas's table to the bar", "at": [-5.35, 1.5, -0.55, -0.042, -0.574, 64]},
-  {"name": "back along the bar", "at": [-5.3, 1.65, -5.6, -0.063, -1.285, 62]},
-  {"name": "low by the pool table", "at": [1.0, 0.95, -1.4, -0.011, 0.846, 62]},
-  {"name": "from the street door", "at": [3.6, 1.65, -0.9, -0.071, 0.943, 64]},
-  {"name": "the corner booth", "at": [-3.2, 1.55, -3.0, -0.191, 2.297, 62]},
-  {"name": "along the bar", "at": [4.2, 1.65, -5.2, -0.053, 1.3, 62]},
-  {"name": "over the pool table to the street", "at": [-4.3, 1.65, -5.0, -0.086, -2.029, 64]},
-  {"name": "the chalk table", "at": [3.4, 1.6, -3.7, -0.238, -2.498, 64]},
-  {"name": "the machines on the far wall", "at": [1.4, 1.6, -4.6, -0.073, 1.758, 62]},
-  {"name": "high over the room", "at": [5.7, 3.3, -4.9, -0.36, 1.819, 64]}],
- "look": [[-5.35, 1.5, -0.55, -0.042, -0.574, 56], [-4.81, 1.51, -0.47, -0.044, -0.5, 56], [-4.7, 1.46, -1.31, -0.042, -0.551, 56], [-5.77, 1.52, -1.14, -0.046, -0.675, 56]]}
+  {
+   "name": "over Douglas's table to the bar",
+   "at": [
+    -5.45,
+    1.62,
+    -0.62,
+    -0.075,
+    -0.72,
+    70.0
+   ]
+  },
+  {
+   "name": "from the street door",
+   "at": [
+    3.5,
+    1.65,
+    -0.95,
+    -0.06,
+    0.95,
+    70.0
+   ]
+  },
+  {
+   "name": "the corner booth",
+   "at": [
+    -3.3,
+    1.6,
+    -3.1,
+    -0.19,
+    2.33,
+    66.0
+   ]
+  },
+  {
+   "name": "along the bar",
+   "at": [
+    4.636,
+    1.648,
+    -5.109,
+    -0.099,
+    1.497,
+    77.0
+   ]
+  },
+  {
+   "name": "behind the bar",
+   "at": [
+    4.067,
+    1.9,
+    -8.05,
+    -0.069,
+    2.242,
+    77.0
+   ]
+  },
+  {
+   "name": "the back bar",
+   "at": [
+    -1.497,
+    1.9,
+    -5.239,
+    0.104,
+    -0.174,
+    75.928
+   ]
+  },
+  {
+   "name": "back along the bar to the cooler",
+   "at": [
+    -5.148,
+    1.673,
+    -4.788,
+    -0.101,
+    -1.45,
+    71.888
+   ]
+  },
+  {
+   "name": "low by the pool table",
+   "at": [
+    1.55,
+    1.0,
+    -1.2,
+    0.06,
+    0.95,
+    72
+   ]
+  },
+  {
+   "name": "over the pool table to the street",
+   "at": [
+    -4.067,
+    1.765,
+    -5.7,
+    0.085,
+    -2.814,
+    76.758
+   ]
+  },
+  {
+   "name": "the chalk table",
+   "at": [
+    2.6,
+    1.4,
+    -3.894,
+    0.107,
+    -2.611,
+    76.554
+   ]
+  },
+  {
+   "name": "from the chalk table to the hall",
+   "at": [
+    4.4,
+    1.66,
+    -0.497,
+    0.204,
+    0.056,
+    76.869
+   ]
+  },
+  {
+   "name": "the machines on the west wall",
+   "at": [
+    -2.694,
+    1.683,
+    -4.554,
+    -0.189,
+    1.516,
+    77.0
+   ]
+  },
+  {
+   "name": "high over the room",
+   "at": [
+    6.2,
+    3.413,
+    -5.7,
+    -0.318,
+    2.125,
+    76.857
+   ]
+  },
+  {
+   "name": "the back hall",
+   "at": [
+    6.156,
+    1.568,
+    -7.575,
+    -0.286,
+    -0.757,
+    77.0
+   ]
+  },
+  {
+   "name": "the street from the door, west",
+   "at": [
+    1.8,
+    1.567,
+    0.604,
+    0.05,
+    1.986,
+    77.0
+   ]
+  },
+  {
+   "name": "the street from the door, east",
+   "at": [
+    0.4,
+    1.773,
+    0.638,
+    -0.019,
+    -2.341,
+    77.0
+   ]
+  },
+  {
+   "name": "the front of the Iron Crow",
+   "at": [
+    0.73,
+    1.4,
+    6.081,
+    -0.016,
+    -0.048,
+    62.541
+   ]
+  }
+ ],
+ "look": [
+  [
+   -5.35,
+   1.5,
+   -0.55,
+   -0.042,
+   -0.574,
+   56
+  ],
+  [
+   -4.81,
+   1.51,
+   -0.47,
+   -0.044,
+   -0.5,
+   56
+  ],
+  [
+   -4.7,
+   1.46,
+   -1.31,
+   -0.042,
+   -0.551,
+   56
+  ],
+  [
+   -5.77,
+   1.52,
+   -1.14,
+   -0.046,
+   -0.675,
+   56
+  ]
+ ]
+}
