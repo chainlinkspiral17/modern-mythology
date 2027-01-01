@@ -158,6 +158,7 @@ void fragment() {
 		}
 		m = normalize(n - u * s.x - v * s.y);
 	}
+	if (bulbs > 0) { ll = bulbs_on(at, n); }
 	// the slopes turn toward or away from the lamp and the bright east
 	float turned = clamp(max(dot(m, lamp_way), 0.0) + 0.06, 0.0, 1.0) / clamp(max(dot(n, lamp_way), 0.0) + 0.06, 0.12, 1.0);
 	ll *= mix(1.0, clamp(turned, 0.0, 2.2), 0.85);

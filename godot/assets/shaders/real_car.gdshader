@@ -33,6 +33,7 @@ void fragment() {
 	float lit = smoothstep(0.16, 0.50, open_) * (1.0 - shade);
 	vec3 up = mix(vec3(0.34, 0.33, 0.31), vec3(0.40, 0.50, 0.66), smoothstep(-0.7, 0.9, n.y));
 	vec3 c = own * (up * open_ * dawn * 1.25 * cabin + sun_light * sun * max(dot(n, s), 0.0) * lit);
+	if (bulbs > 0) { c += own * bulbs_on(at, n) * (0.25 + 0.75 * open_); }
 	vec3 r = reflect(-to, n);
 	float f = 0.04 + 0.96 * pow(1.0 - clamp(dot(n, to), 0.0, 1.0), 5.0);
 	float line = 0.07 + 0.03 * sin(atan(r.x, -r.z) * 9.0) + 0.02 * sin(atan(r.x, -r.z) * 23.0);

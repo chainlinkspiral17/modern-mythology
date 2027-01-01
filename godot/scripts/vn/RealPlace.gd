@@ -146,7 +146,7 @@ func load_place(place: String, where := WHERE, h := {}) -> bool:
 	var mid_ := _tuft(4, 1)
 	var far_ := _tuft(3, 1)
 	_leafs("grass", body, "real_grass", [[near_, mid_, far_], [near_, mid_, far_], [far_, far_, far_]], GRASS_LAYER)
-	if (head["parts"] as Dictionary).has("glass.v"):      # panes one sees through
+	if (head["parts"] as Dictionary).has("glass.v") and not _slice(body, "glass.v").is_empty():      # panes one sees through
 		var gm := _mat("real_glass")
 		gm.set_shader_parameter("sky", sky)
 		gm.render_priority = 5
@@ -210,6 +210,31 @@ func set_all(what: String, v: Variant) -> void:
 		_risen = float(v)
 	for m in mats:
 		m.set_shader_parameter(what, v)
+
+
+## a place built by day, late: {"sky": whose sky, "bulbs": [[x, y, z, how far it reaches, r, g, b], …], "glow": [[x, y, z, how wide, how bright], …]}. Its "look" says the rest.
+func night(d: Dictionary) -> void:
+	if d.has("sky") and FileAccess.file_exists(WHERE + String(d["sky"]) + ".sky.png"):
+		set_all("sky", ImageTexture.create_from_image(_picture(WHERE + String(d["sky"]) + ".sky.png")))
+	if d.has("bulbs"):
+		var b := bulbs_of(d)
+		for k: String in b:
+			set_all(k, b[k])
+	for i in (d.get("glow", []) as Array).size():
+		var g: Array = d["glow"][i]
+		flash("bulb%d" % i, [[g[0], g[1], g[2]]], float(g[3]), float(g[4]))
+
+
+static func bulbs_of(d: Dictionary) -> Dictionary:
+	var at := PackedVector4Array()
+	var of := PackedVector4Array()
+	for b: Array in d.get("bulbs", []):
+		at.append(Vector4(b[0], b[1], b[2], b[3]))
+		of.append(Vector4(b[4], b[5], b[6], 1.0))
+	var n := mini(at.size(), 12)
+	at.resize(12)
+	of.resize(12)
+	return {"bulb_at": at, "bulb_light": of, "bulbs": n}
 
 
 func show_as(k: int) -> void:

@@ -1,0 +1,270 @@
+{
+ "_note": "The Pit Stop's kitchen and, behind it, the lot with the dumpsters, from Andy's fourteen and fourteen paintings. Metres are the 3D set's: the pass south (z -6), the grill under the hood on the north wall, the back door at x 4.7.",
+ "splat": "res://assets/3d/splats/v6_pit_stop_kitchen.walk.bin",
+ "light": {
+  "ambient": [
+   0.86,
+   0.8,
+   0.72
+  ],
+  "ambient_energy": 0.8,
+  "lamps": [
+   {
+    "at": [
+     0.5,
+     2.7,
+     -8.5
+    ],
+    "color": [
+     1,
+     0.95,
+     0.86
+    ],
+    "energy": 0.9,
+    "range": 4.5
+   },
+   {
+    "at": [
+     3.5,
+     2.7,
+     -7.5
+    ],
+    "color": [
+     1,
+     0.95,
+     0.86
+    ],
+    "energy": 0.8,
+    "range": 4.5
+   },
+   {
+    "at": [
+     0.3,
+     2.0,
+     -9.9
+    ],
+    "color": [
+     1,
+     0.82,
+     0.6
+    ],
+    "energy": 0.9,
+    "range": 2.6
+   },
+   {
+    "at": [
+     0.7,
+     1.8,
+     -6.3
+    ],
+    "color": [
+     1,
+     0.55,
+     0.42
+    ],
+    "energy": 0.5,
+    "range": 1.8
+   },
+   {
+    "at": [
+     4.7,
+     1.6,
+     -11.3
+    ],
+    "color": [
+     1,
+     0.94,
+     0.84
+    ],
+    "energy": 0.9,
+    "range": 3.0
+   },
+   {
+    "at": [
+     -3,
+     2.6,
+     -9.5
+    ],
+    "color": [
+     1,
+     0.95,
+     0.86
+    ],
+    "energy": 0.6,
+    "range": 4.0
+   }
+  ]
+ },
+ "cast": {
+  "ben": {
+   "model": "ben_kowalski_live",
+   "mood": "neutral",
+   "at": [
+    -0.42,
+    0,
+    -9.66
+   ],
+   "yaw": 3.141592653589793
+  },
+  "jesse": {
+   "model": "jesse_henderson_live",
+   "mood": "neutral",
+   "at": [
+    1.55,
+    0,
+    -9.05
+   ],
+   "yaw": -1.85
+  }
+ },
+ "wings": {
+  "lot": {
+   "real": "pit_stop_lot",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "both": true,
+   "look": {
+    "dawn": 2.3,
+    "calmer": 0.38,
+    "exposure": 1.15,
+    "sun": 3.2
+   },
+   "light": {
+    "ambient": [
+     0.86,
+     0.9,
+     0.96
+    ],
+    "ambient_energy": 0.85,
+    "lamps": [
+     {
+      "at": [
+       2,
+       4,
+       -16
+      ],
+      "color": [
+       1,
+       0.95,
+       0.86
+      ],
+      "energy": 1.4,
+      "range": 14
+     }
+    ]
+   }
+  },
+  "in": {
+   "real": "pit_stop_lot",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "both": true,
+   "look": {
+    "dawn": 2.3,
+    "calmer": 0.38,
+    "exposure": 1.15,
+    "sun": 3.2
+   },
+   "light": {
+    "ambient": [
+     0.86,
+     0.8,
+     0.72
+    ],
+    "ambient_energy": 0.8,
+    "lamps": [
+     {
+      "at": [
+       0.5,
+       2.7,
+       -8.5
+      ],
+      "color": [
+       1,
+       0.95,
+       0.86
+      ],
+      "energy": 0.9,
+      "range": 4.5
+     },
+     {
+      "at": [
+       3.5,
+       2.7,
+       -7.5
+      ],
+      "color": [
+       1,
+       0.95,
+       0.86
+      ],
+      "energy": 0.8,
+      "range": 4.5
+     },
+     {
+      "at": [
+       0.3,
+       2.0,
+       -9.9
+      ],
+      "color": [
+       1,
+       0.82,
+       0.6
+      ],
+      "energy": 0.9,
+      "range": 2.6
+     },
+     {
+      "at": [
+       0.7,
+       1.8,
+       -6.3
+      ],
+      "color": [
+       1,
+       0.55,
+       0.42
+      ],
+      "energy": 0.5,
+      "range": 1.8
+     },
+     {
+      "at": [
+       4.7,
+       1.6,
+       -11.3
+      ],
+      "color": [
+       1,
+       0.94,
+       0.84
+      ],
+      "energy": 0.9,
+      "range": 3.0
+     },
+     {
+      "at": [
+       -3,
+       2.6,
+       -9.5
+      ],
+      "color": [
+       1,
+       0.95,
+       0.86
+      ],
+      "energy": 0.6,
+      "range": 4.0
+     }
+    ]
+   }
+  }
+ }
+}

@@ -19,7 +19,7 @@ def once(J, P, obj):
     o = np.lexsort((chunk, key[:, 2], key[:, 1], key[:, 0])); same = np.r_[False, (np.diff(key[o], axis=0) == 0).all(1)]; keep = np.ones(len(P), bool); keep[o[same]] = False; return keep
 
 
-def named(J, obj, parts): return np.array([any(w in name_of(j) for w in parts) for j in J])[obj]
+def named(J, obj, parts): return np.array([any(w[1:] == name_of(j) if w[0] == '=' else w in name_of(j) for w in parts) for j in J])[obj]
 
 
 def boxes(L):

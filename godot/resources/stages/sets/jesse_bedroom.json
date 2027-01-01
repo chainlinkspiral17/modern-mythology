@@ -1,0 +1,144 @@
+{
+ "_note": "Jesse Henderson's bedroom at night: Andy's set of it in real pieces, no painting of it yet.",
+ "splat": "res://assets/3d/splats/v6_jesse_bedroom.walk.bin",
+ "light": {
+  "ambient": [
+   0.66,
+   0.66,
+   0.95
+  ],
+  "ambient_energy": 0.5,
+  "lamps": [
+   {
+    "at": [
+     -0.27,
+     1.0,
+     -4.7
+    ],
+    "color": [
+     1,
+     0.76,
+     0.46
+    ],
+    "energy": 1.3,
+    "range": 4.0
+   },
+   {
+    "at": [
+     0,
+     2.3,
+     -2.25
+    ],
+    "color": [
+     1,
+     0.84,
+     0.6
+    ],
+    "energy": 0.5,
+    "range": 4.0
+   }
+  ]
+ },
+ "cast": {
+  "jesse": {
+   "model": "jesse_henderson_live",
+   "mood": "neutral",
+   "at": [
+    -1.2,
+    0,
+    -4.0
+   ],
+   "yaw": 0
+  }
+ },
+ "wings": {
+  "in": {
+   "real": "meadowlark_afternoon",
+   "at": [
+    27.0,
+    3.36,
+    19.2
+   ],
+   "stand": [
+    -27.0,
+    -3.36,
+    -19.2
+   ],
+   "both": true,
+   "look": {
+    "sun": 0,
+    "dawn": 0.3,
+    "calmer": 0.42,
+    "exposure": 1.0,
+    "lamps": 1.0,
+    "haze": [
+     0.018,
+     0.022,
+     0.05,
+     0.003
+    ]
+   },
+   "light": {
+    "ambient": [
+     0.66,
+     0.66,
+     0.95
+    ],
+    "ambient_energy": 0.5,
+    "lamps": [
+     {
+      "at": [
+       -0.27,
+       1.0,
+       -4.7
+      ],
+      "color": [
+       1,
+       0.76,
+       0.46
+      ],
+      "energy": 1.3,
+      "range": 4.0
+     },
+     {
+      "at": [
+       0,
+       2.3,
+       -2.25
+      ],
+      "color": [
+       1,
+       0.84,
+       0.6
+      ],
+      "energy": 0.5,
+      "range": 4.0
+     }
+    ]
+   },
+   "night": {
+    "sky": "v6_night",
+    "bulbs": [
+     [
+      29.6,
+      5.1,
+      3.0,
+      15,
+      2.3,
+      1.75,
+      1.05
+     ]
+    ],
+    "glow": [
+     [
+      29.6,
+      5.1,
+      3.0,
+      0.8,
+      0.9
+     ]
+    ]
+   }
+  }
+ }
+}

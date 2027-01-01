@@ -399,6 +399,30 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2027-01-01 · Planned Community chapter 2: nine scenes, five new people, three rooms that have no painting yet
+
+- **A room without a painting can still be a real room.** Andy's Blender set of it (`tools/blender/locales/build_NAME.py`, or the .glb) gives
+  every piece; the stuffs come off the paintings of his other rooms, one rule per kind of piece (wall, oak, leather, cloth, paper), baked light
+  on top. It is a `.things.bin` and no `.set.bin`: real from every side, and a painting can still go over it later.
+- **Look at the bare model of every room, all four walls.** `PlaceProof` showed Jesse's room without its north wall: the pieces were picked by
+  the middle of each, and a wall's middle lies outside the room's box. In the finished picture that wall was black and passed for night.
+- **Night in a painted room**: a set's `"evening"` (`home` box, `dusk`, `gloom`, `lamps`, `all_over` for the walls as well) turns day paint into
+  lamplight in the shader. A lamp is switched with the cue `{"lamp": 0, "level": 0, "over": .4}`. Divide a wall's colour by a neutral cell of the
+  sheet, never by a dark one, or it goes blue.
+- **Night on a real street**: a wing's `"night"`: `sky`, `bulbs` (place, reach, colour) and the windows that are lit. Only a lamp somebody could see
+  gets a bulb.
+- **Two rooms on one sky**: an upstairs window gets the street that is really there (`"real"`, `"at"`, `"stand"`), by day and by night. A black
+  pane is the first thing one sees.
+- **A flat thing on the ground asks how high the ground is.** Three photographs lay 7 cm under the concrete strip and showed a white sliver.
+  A print lies flat by itself; `tip` stands it up.
+- **Somebody seated measures from the seat.** Hands at a car's wheel: [±.205, .745, .655] with the body at the car's floor and `seat` .37; a cup to
+  the mouth is 30 cm lower than for somebody who stands.
+- **A close look at a telephone**: aim at the telephone (`["sam_you_up", 0, .02, 0]`), not at where the hand was sent; the wrist turns it. Stand the
+  camera half a hand in front of her chin, or her hair and collar are cut open by the near plane. A prop that is taken away mid-shot can't be aimed at.
+- **Writing on something upright** goes through `_upright()` in Ch2Things.gd: `_words` lies down by itself.
+- **A camera beside a pillar, a pole or a raised hand is in it half the time.** Stills at .12, .35, .6 and .9 of every shot find it; stills at .5 do not.
+- A figure's extras that only walk past go through `solid_body.py` too: her collar went 7 cm along with a turned head.
+
 ### 2027-01-01 · Major Arcana 6 to 9: the Roberts kitchen round Andy's paintings, the Iron Crow, Douglas's room, one ruined quarter
 
 - **Paintings came first: solve every camera against one room.** Andy painted the old kitchen while the new one was being built. Mark the same ten or
