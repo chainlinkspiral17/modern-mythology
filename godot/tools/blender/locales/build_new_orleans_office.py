@@ -22,7 +22,8 @@ of the paintings. No lettering anywhere. Plan: v5_new_orleans_office.
 """
 import math, os, random, sys
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-if _BT not in sys.path: sys.path.insert(0, _BT)
+for _p in (_BT, os.path.dirname(os.path.abspath(__file__))):
+    if _p not in sys.path: sys.path.insert(0, _p)
 import bpy
 from _props.geometry import clear_scene
 from _props.stage_kit import out
