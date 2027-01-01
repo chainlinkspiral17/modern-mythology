@@ -427,6 +427,33 @@ def pull(new, stage, z):
     return f
 
 
+def lift(new, z, R=190):
+    """a painter who is shown a wide hollow from above draws the horizon up to 155 pixels too high, and everything under it less so. This looks for each strip of the set across the whole width of the
+    painting, and returns one smooth way to move the rows back, or None (2027-01-01, Andy's ruins: five angles round the sinkhole)"""
+    h, w = z.shape; E = soft(edges(z).astype(np.float32), 3); B = cv2.copyMakeBorder(soft(np.clip(lines(new), 0, 3), 3), R, R, 0, 0, cv2.BORDER_CONSTANT, value=0); P = []
+    for y in range(0, h - 70 + 1, 24):
+        e = E[y:y + 70, 60:w - 60]
+        if e.std() < .02: continue
+        _, top, _, at = cv2.minMaxLoc(cv2.matchTemplate(B[y:y + 70 + 2 * R], e, cv2.TM_CCOEFF_NORMED))
+        if top > .2: P.append((y + 35, at[1] - R, at[0] - 60, (top - .2) ** 2))
+    if len(P) < 4: return None
+    P = np.array(P); W = P[:, 3].copy()
+    for _ in range(8): c = np.polyfit(P[:, 0] / h, P[:, 1], 2, w=np.sqrt(W)); W = P[:, 3] / (1 + ((np.polyval(c, P[:, 0] / h) - P[:, 1]) / 10) ** 2)
+    f = np.zeros((h, w, 2), np.float32); f[..., 1] = np.polyval(c, np.arange(h) / h)[:, None]; f[..., 0] = np.average(P[:, 2], weights=W); return f
+
+
+def outdoors(raw, stage, z):
+    """how a painting of an outdoor place lies on the set. true_up undoes up to 14 pixels; where that leaves it astray, the picture is first brought back from farther off. One that lies right is not touched"""
+    over, off, f = true_up(raw, stage, z); same = verdict(over.astype(np.float32), stage, z)[0]
+    if same > FITS: return over, off, f
+    a, b = pull(raw, stage, z), lift(raw, z); c = None if b is None else pull(nudged(raw, b), stage, z)
+    for g in (a, None if c is None else nudged(b, c) + c):
+        if g is None: continue
+        p, o, e = true_up(nudged(raw, g), stage, z); s = verdict(p.astype(np.float32), stage, z)[0]
+        if s > FITS and s > same + .04: f = nudged(g, e) + e; over, off, same = nudged(raw, f), o, s
+    return over, off, f
+
+
 def in_one(new, stage, z):
     """the same, but the whole picture moves in one piece, the way a camera would have moved it: a straight line stays straight. Returns how far to move each point, or None"""
     h, w = z.shape; k = 3; S, step, R = 96, 48, 22; q = lambda a: np.clip(cv2.resize(soft(np.clip(a, 0, 3).astype(np.float32), 3), (w // k, h // k), interpolation=cv2.INTER_AREA) * 80, 0, 255).astype(np.float32); set_ = q(soft(edges(z).astype(np.float32), 2) * 2 + lines(stage)); cv2.setRNGSeed(7)
@@ -621,7 +648,7 @@ def fit(picture, w, h):
     H = int(round(new.shape[1] * h / w)); return cv2.resize(new, (w, h), interpolation=cv2.INTER_AREA) if abs(H - new.shape[0]) < 12 else cv2.resize(new[max(0, (new.shape[0] - H) // 2):][:H], (w, h), interpolation=cv2.INTER_AREA)
 
 
-TAKE = 6      # which way of taking a picture in made painted/: 1 laid old paint over it, 2 keeps every stroke the painter sent, 3 no longer takes a street lamp for a second sign and sees what hangs in the sky, 4 pulls a loosely drawn room into place and judges a dark one by which angle it suits, 5 no longer takes a lit cloud for a second sun (fixes/PLACE.json "finish_again" names what 4 spoilt), 6 keeps a painting of a room as it was drawn: 4 and 5 bent its straight lines to lay it over the set
+TAKE = 7      # which way of taking a picture in made painted/: 1 laid old paint over it, 2 keeps every stroke the painter sent, 3 no longer takes a street lamp for a second sign and sees what hangs in the sky, 4 pulls a loosely drawn room into place and judges a dark one by which angle it suits, 5 no longer takes a lit cloud for a second sun (fixes/PLACE.json "finish_again" names what 4 spoilt), 6 keeps a painting of a room as it was drawn: 4 and 5 bent its straight lines to lay it over the set, 7 puts an outdoor one back that was drawn up to 155 pixels too high
 
 
 def sent(out, k):
@@ -634,13 +661,13 @@ def take(out, to, picture, views, plan={}, keep=True, write=True):
     """a finished picture comes in. Every stroke in it stays: it is only brought to the general light of the angles beside it, and outdoors put back over the set where it drifted.
     DRAFT 6 (2026-12-26): in a room the parts were put back over the set too, each by its own way, and the finished pictures of Dante's office came out with bent beams and doubled edges. A room is
     kept as it was drawn now. The copy that lies over the set is worked out as before, to check the painting and to lend its paint to other angles, and nobody sees it (put_over)"""
-    stage = cv2.imread('%s/v%03d.png' % (out, to)); h, w = stage.shape[:2]; raw = fit(picture, w, h); z = metres('%s/d%03d.png' % (out, to)); room = is_room(plan); new, off, f = onto(raw, stage, z) if room else true_up(raw, stage, z); loose = suit = None
+    stage = cv2.imread('%s/v%03d.png' % (out, to)); h, w = stage.shape[:2]; raw = fit(picture, w, h); z = metres('%s/d%03d.png' % (out, to)); room = is_room(plan); new, off, f = onto(raw, stage, z) if room else outdoors(raw, stage, z); loose = suit = None
     if room: suit = suits(new, out, to, views)
     came = new; new = new.astype(np.float32); _, col, some = carry(out, to, views, write); apart = 0.
     if keep and some.mean() > .02:
         mm = soft(some.astype(np.float32), 160)[..., None] + 1e-3; light = soft((col - new) * some[..., None], 160) / mm * np.clip(mm * 1.5, 0, 1); grey = light.mean(-1, keepdims=True); light = np.clip(grey, -22, 22) + np.clip(light - grey, -7, 7); new = np.clip(new + light, 0, 255); raw = np.clip(raw + light, 0, 255); apart = float(np.abs(soft(new, 12) - soft(col, 12))[some].mean())
     same, lost, fits = verdict(new, stage, z); fits = np.maximum(fits, .02)
-    if room: X, Y = np.meshgrid(np.arange(w), np.arange(h)); fits[(X + f[..., 0] < -1) | (Y + f[..., 1] < -1) | (X + f[..., 0] > w) | (Y + f[..., 1] > h)] = 0      # the painting ends there
+    if room or np.abs(f).max() > 20: X, Y = np.meshgrid(np.arange(w), np.arange(h)); fits[(X + f[..., 0] < -1) | (Y + f[..., 1] < -1) | (X + f[..., 0] > w) | (Y + f[..., 1] > h)] = 0      # the painting ends there
     V = View(out, next(v for v in views if v['k'] == to)); odd = strangers(new, V, plan)
     for what, x, y, r in odd:                               # a moon too many is painted out; paint round a second sign is carried nowhere
         if r == 170:
