@@ -1485,6 +1485,71 @@
    "md5": "a88974d4f0a6f56b9df31a4086f69d1d",
    "size": 17032
   },
+  "godot/assets/3d/characters/heroes/antonio_live.glb": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "15dafb1f38bf40145e920130c3cb82fc",
+   "size": 11757344
+  },
+  "godot/assets/3d/characters/heroes/antonio_live_eyes.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "d28953cfcdaf8432f0f3d44f2dfc02e1",
+   "size": 44003
+  },
+  "godot/assets/3d/characters/heroes/antonio_live_hero.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "5e6c550797c14eaaf12044546980b2af",
+   "size": 934405
+  },
+  "godot/assets/3d/characters/heroes/antonio_live_hero_mr.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "301986d3f4097839d9698f3b1dbe5d1a",
+   "size": 84064
+  },
+  "godot/assets/3d/characters/heroes/antonio_live_hero_normal.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "9398558a4849944c184115dd2b0b38e8",
+   "size": 178402
+  },
+  "godot/assets/3d/characters/heroes/antonio_live_lashes.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "19057cb6a1ef4bb6183eeb9c90087667",
+   "size": 631
+  },
+  "godot/assets/3d/characters/heroes/antonio_live_lid0.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "38ff2eee562e73130e2b68d4c75cba4e",
+   "size": 1394
+  },
+  "godot/assets/3d/characters/heroes/antonio_live_lid1.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "2aca5e26e79bf1d910477b74b64684e0",
+   "size": 1439
+  },
+  "godot/assets/3d/characters/heroes/antonio_live_mouth.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "b32aa080eeb50e26f0c9f288e2c3f8ea",
+   "size": 1133
+  },
+  "godot/assets/3d/characters/heroes/antonio_live_rim.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "98854afd8d069972029aa1ffb9d4ef7d",
+   "size": 685
+  },
+  "godot/assets/3d/characters/heroes/antonio_live_teeth0.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "c1dcb6b7db366675ca343930081234fc",
+   "size": 7759
+  },
+  "godot/assets/3d/characters/heroes/antonio_live_teeth1.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "044e61a8bff4594f4bf18dc988af5d68",
+   "size": 9170
+  },
+  "godot/assets/3d/characters/heroes/antonio_live_tongue.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "367875353d929730bf06091d46c14183",
+   "size": 929
+  },
   "godot/assets/3d/characters/heroes/april.glb": {
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "323cc7f2e4996df2a22019219609f82b",
@@ -1734,6 +1799,71 @@
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "387858254f8d5b720465b1dd58dbfb53",
    "size": 215236
+  },
+  "godot/assets/3d/characters/heroes/aunt_terry_live.glb": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "ad533e20e5f9714b448a7788d38e4bfa",
+   "size": 19444324
+  },
+  "godot/assets/3d/characters/heroes/aunt_terry_live_eyes.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "12c7c40bc87872df9cf1c753469e4c5f",
+   "size": 42245
+  },
+  "godot/assets/3d/characters/heroes/aunt_terry_live_hero.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "023dd597d019010916c442da92147b31",
+   "size": 1429048
+  },
+  "godot/assets/3d/characters/heroes/aunt_terry_live_hero_mr.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "8407f429e536660b13358faac597f62f",
+   "size": 168810
+  },
+  "godot/assets/3d/characters/heroes/aunt_terry_live_hero_normal.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "8f37329ed98c0656daecbd3bd1c84ff6",
+   "size": 449404
+  },
+  "godot/assets/3d/characters/heroes/aunt_terry_live_lashes.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "19057cb6a1ef4bb6183eeb9c90087667",
+   "size": 631
+  },
+  "godot/assets/3d/characters/heroes/aunt_terry_live_lid0.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "4a56350c228ce4288437c32ce7f632c5",
+   "size": 1517
+  },
+  "godot/assets/3d/characters/heroes/aunt_terry_live_lid1.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "092885c1b5d8e906d0ec6a42ebdf5b6b",
+   "size": 1593
+  },
+  "godot/assets/3d/characters/heroes/aunt_terry_live_mouth.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "a12c68e53a435a0ee650493c054de727",
+   "size": 1166
+  },
+  "godot/assets/3d/characters/heroes/aunt_terry_live_rim.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "98854afd8d069972029aa1ffb9d4ef7d",
+   "size": 685
+  },
+  "godot/assets/3d/characters/heroes/aunt_terry_live_teeth0.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "c1dcb6b7db366675ca343930081234fc",
+   "size": 7759
+  },
+  "godot/assets/3d/characters/heroes/aunt_terry_live_teeth1.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "044e61a8bff4594f4bf18dc988af5d68",
+   "size": 9170
+  },
+  "godot/assets/3d/characters/heroes/aunt_terry_live_tongue.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "367875353d929730bf06091d46c14183",
+   "size": 929
   },
   "godot/assets/3d/characters/heroes/becca.glb": {
    "at": "2026-12-22T17:50:48+00:00",
@@ -4065,6 +4195,71 @@
    "md5": "d3dcb5391dbfbb0fdb9d02cd004ccf9a",
    "size": 25386
   },
+  "godot/assets/3d/characters/heroes/gloria_reyes_live.glb": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "a10dd4cfe49a2536266442af949d1210",
+   "size": 24771460
+  },
+  "godot/assets/3d/characters/heroes/gloria_reyes_live_eyes.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "5354001321e290d9bb529e95fecc20de",
+   "size": 41595
+  },
+  "godot/assets/3d/characters/heroes/gloria_reyes_live_hero.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "0aa34970e46ccc4588575cbc91fc5f0e",
+   "size": 1247921
+  },
+  "godot/assets/3d/characters/heroes/gloria_reyes_live_hero_mr.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "db9bc2cedd4a56b87c44bf8049854521",
+   "size": 220299
+  },
+  "godot/assets/3d/characters/heroes/gloria_reyes_live_hero_normal.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "3772e476ed12ac07f6bf604d402d0efe",
+   "size": 372146
+  },
+  "godot/assets/3d/characters/heroes/gloria_reyes_live_lashes.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "19057cb6a1ef4bb6183eeb9c90087667",
+   "size": 631
+  },
+  "godot/assets/3d/characters/heroes/gloria_reyes_live_lid0.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "af11512614adf0fcfdeeeb179547e609",
+   "size": 1553
+  },
+  "godot/assets/3d/characters/heroes/gloria_reyes_live_lid1.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "981ee173406ef9fda0e13002b771592c",
+   "size": 1559
+  },
+  "godot/assets/3d/characters/heroes/gloria_reyes_live_mouth.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "2c1c731330d43e04fe42422a0d9db435",
+   "size": 1159
+  },
+  "godot/assets/3d/characters/heroes/gloria_reyes_live_rim.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "98854afd8d069972029aa1ffb9d4ef7d",
+   "size": 685
+  },
+  "godot/assets/3d/characters/heroes/gloria_reyes_live_teeth0.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "c1dcb6b7db366675ca343930081234fc",
+   "size": 7759
+  },
+  "godot/assets/3d/characters/heroes/gloria_reyes_live_teeth1.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "044e61a8bff4594f4bf18dc988af5d68",
+   "size": 9170
+  },
+  "godot/assets/3d/characters/heroes/gloria_reyes_live_tongue.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "367875353d929730bf06091d46c14183",
+   "size": 929
+  },
   "godot/assets/3d/characters/heroes/gracie_kowalski.glb": {
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "b336f255180a7356a62c5b0360a83812",
@@ -4469,6 +4664,71 @@
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "8cd7c6a572a28078394b1abcd90dbe2d",
    "size": 17054
+  },
+  "godot/assets/3d/characters/heroes/hector_live.glb": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "d459e5e1be25b51aa9e9b462cd90c8c4",
+   "size": 11599960
+  },
+  "godot/assets/3d/characters/heroes/hector_live_eyes.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "054a6a50fb2c72fe7afaa7bb6dce796a",
+   "size": 41064
+  },
+  "godot/assets/3d/characters/heroes/hector_live_hero.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "39ca4a4df228c5038d7a0824fd79ccba",
+   "size": 1593379
+  },
+  "godot/assets/3d/characters/heroes/hector_live_hero_mr.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "92c6713b0cf7e89a535bbf32f2e70029",
+   "size": 202511
+  },
+  "godot/assets/3d/characters/heroes/hector_live_hero_normal.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "9a53e2ca774d50388cb276296dc01a1b",
+   "size": 547346
+  },
+  "godot/assets/3d/characters/heroes/hector_live_lashes.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "19057cb6a1ef4bb6183eeb9c90087667",
+   "size": 631
+  },
+  "godot/assets/3d/characters/heroes/hector_live_lid0.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "e54292dc4505ac126872016b7e0f16f7",
+   "size": 1365
+  },
+  "godot/assets/3d/characters/heroes/hector_live_lid1.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "cb02bf115f99aead4091034c501c0f23",
+   "size": 1371
+  },
+  "godot/assets/3d/characters/heroes/hector_live_mouth.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "be8ea31a13602d9c50d6884111cd0ee9",
+   "size": 1107
+  },
+  "godot/assets/3d/characters/heroes/hector_live_rim.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "98854afd8d069972029aa1ffb9d4ef7d",
+   "size": 685
+  },
+  "godot/assets/3d/characters/heroes/hector_live_teeth0.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "c1dcb6b7db366675ca343930081234fc",
+   "size": 7759
+  },
+  "godot/assets/3d/characters/heroes/hector_live_teeth1.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "044e61a8bff4594f4bf18dc988af5d68",
+   "size": 9170
+  },
+  "godot/assets/3d/characters/heroes/hector_live_tongue.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "367875353d929730bf06091d46c14183",
+   "size": 929
   },
   "godot/assets/3d/characters/heroes/helen.glb": {
    "at": "2026-12-22T17:50:48+00:00",
@@ -5094,6 +5354,71 @@
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "afdacec1a156817a4d40b8995e3a3a0e",
    "size": 17300
+  },
+  "godot/assets/3d/characters/heroes/jimmy_daigle_live.glb": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "0287fd97f284b70264388f3fbeae36ea",
+   "size": 14309208
+  },
+  "godot/assets/3d/characters/heroes/jimmy_daigle_live_eyes.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "a1f64844f370f144e2c098c9d9fb5b43",
+   "size": 44656
+  },
+  "godot/assets/3d/characters/heroes/jimmy_daigle_live_hero.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "5f2bf03bf0c1b7580f779ce085e4b040",
+   "size": 1148055
+  },
+  "godot/assets/3d/characters/heroes/jimmy_daigle_live_hero_mr.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "2468df6a451f7bf4a52d373479949357",
+   "size": 206945
+  },
+  "godot/assets/3d/characters/heroes/jimmy_daigle_live_hero_normal.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "31b0d70369b279588f2c93af43a2b5c2",
+   "size": 303653
+  },
+  "godot/assets/3d/characters/heroes/jimmy_daigle_live_lashes.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "19057cb6a1ef4bb6183eeb9c90087667",
+   "size": 631
+  },
+  "godot/assets/3d/characters/heroes/jimmy_daigle_live_lid0.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "413edcc81b13af504951eeffdc6c28e1",
+   "size": 1470
+  },
+  "godot/assets/3d/characters/heroes/jimmy_daigle_live_lid1.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "2d6bb87ecdc2f2ff5cd26820466aab9a",
+   "size": 1477
+  },
+  "godot/assets/3d/characters/heroes/jimmy_daigle_live_mouth.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "b32aa080eeb50e26f0c9f288e2c3f8ea",
+   "size": 1133
+  },
+  "godot/assets/3d/characters/heroes/jimmy_daigle_live_rim.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "98854afd8d069972029aa1ffb9d4ef7d",
+   "size": 685
+  },
+  "godot/assets/3d/characters/heroes/jimmy_daigle_live_teeth0.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "c1dcb6b7db366675ca343930081234fc",
+   "size": 7759
+  },
+  "godot/assets/3d/characters/heroes/jimmy_daigle_live_teeth1.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "044e61a8bff4594f4bf18dc988af5d68",
+   "size": 9170
+  },
+  "godot/assets/3d/characters/heroes/jimmy_daigle_live_tongue.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "367875353d929730bf06091d46c14183",
+   "size": 929
   },
   "godot/assets/3d/characters/heroes/jo.glb": {
    "at": "2026-12-22T17:50:48+00:00",
@@ -6060,6 +6385,71 @@
    "md5": "6062531a8922fe9e1288435869ad0e72",
    "size": 17036
   },
+  "godot/assets/3d/characters/heroes/maya_daigle_age7_live.glb": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "593d55d0d4c9e1f574d2640886bb7120",
+   "size": 29630376
+  },
+  "godot/assets/3d/characters/heroes/maya_daigle_age7_live_eyes.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "0e01fc64f4f00d4b3ef84271eeea3d67",
+   "size": 40377
+  },
+  "godot/assets/3d/characters/heroes/maya_daigle_age7_live_hero.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "133e85da50e2f8ce4e4e53373c5ce16c",
+   "size": 833424
+  },
+  "godot/assets/3d/characters/heroes/maya_daigle_age7_live_hero_mr.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "cbd4d753cde39a81c5de1fc2723083c7",
+   "size": 118818
+  },
+  "godot/assets/3d/characters/heroes/maya_daigle_age7_live_hero_normal.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "ef7248178cc7cbd175236b0e29dbe6bd",
+   "size": 234000
+  },
+  "godot/assets/3d/characters/heroes/maya_daigle_age7_live_lashes.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "19057cb6a1ef4bb6183eeb9c90087667",
+   "size": 631
+  },
+  "godot/assets/3d/characters/heroes/maya_daigle_age7_live_lid0.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "b110b5581944d52a2ff20e9e5ea63200",
+   "size": 1581
+  },
+  "godot/assets/3d/characters/heroes/maya_daigle_age7_live_lid1.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "746b4c0b9363d1a5b7e6917915697605",
+   "size": 1608
+  },
+  "godot/assets/3d/characters/heroes/maya_daigle_age7_live_mouth.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "88a770e631629d5b59cd6af4a836ab5a",
+   "size": 1157
+  },
+  "godot/assets/3d/characters/heroes/maya_daigle_age7_live_rim.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "98854afd8d069972029aa1ffb9d4ef7d",
+   "size": 685
+  },
+  "godot/assets/3d/characters/heroes/maya_daigle_age7_live_teeth0.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "c1dcb6b7db366675ca343930081234fc",
+   "size": 7759
+  },
+  "godot/assets/3d/characters/heroes/maya_daigle_age7_live_teeth1.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "044e61a8bff4594f4bf18dc988af5d68",
+   "size": 9170
+  },
+  "godot/assets/3d/characters/heroes/maya_daigle_age7_live_tongue.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "367875353d929730bf06091d46c14183",
+   "size": 929
+  },
   "godot/assets/3d/characters/heroes/maya_daigle_live.glb": {
    "at": "2027-01-01T13:01:06+00:00",
    "md5": "a54856072cd034a62e4210bce0318e98",
@@ -6764,6 +7154,71 @@
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "679f251493ca65a9d38242f9645e4e67",
    "size": 17063
+  },
+  "godot/assets/3d/characters/heroes/quentin_paul_live.glb": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "953fd0d230ba1f5f2c7a23afd7449e5b",
+   "size": 13152284
+  },
+  "godot/assets/3d/characters/heroes/quentin_paul_live_eyes.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "d974816b30773cf8944a95b17aeddd7b",
+   "size": 42289
+  },
+  "godot/assets/3d/characters/heroes/quentin_paul_live_hero.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "b21d9bf1018ea33f67ad0a5fb083c789",
+   "size": 1305189
+  },
+  "godot/assets/3d/characters/heroes/quentin_paul_live_hero_mr.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "dbb8391d0f026f6a774c4039942fa774",
+   "size": 159674
+  },
+  "godot/assets/3d/characters/heroes/quentin_paul_live_hero_normal.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "b26a97cb96568e69d22d2e8f98191291",
+   "size": 299240
+  },
+  "godot/assets/3d/characters/heroes/quentin_paul_live_lashes.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "19057cb6a1ef4bb6183eeb9c90087667",
+   "size": 631
+  },
+  "godot/assets/3d/characters/heroes/quentin_paul_live_lid0.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "d2f94535e5ea258f24ca16e973ac379c",
+   "size": 1520
+  },
+  "godot/assets/3d/characters/heroes/quentin_paul_live_lid1.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "68b177358a08b386c51a4a2544185f9b",
+   "size": 1503
+  },
+  "godot/assets/3d/characters/heroes/quentin_paul_live_mouth.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "8d64433070d2951963e64ad6bcab6190",
+   "size": 1138
+  },
+  "godot/assets/3d/characters/heroes/quentin_paul_live_rim.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "98854afd8d069972029aa1ffb9d4ef7d",
+   "size": 685
+  },
+  "godot/assets/3d/characters/heroes/quentin_paul_live_teeth0.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "c1dcb6b7db366675ca343930081234fc",
+   "size": 7759
+  },
+  "godot/assets/3d/characters/heroes/quentin_paul_live_teeth1.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "044e61a8bff4594f4bf18dc988af5d68",
+   "size": 9170
+  },
+  "godot/assets/3d/characters/heroes/quentin_paul_live_tongue.jpg": {
+   "at": "2027-01-01T23:26:29+00:00",
+   "md5": "367875353d929730bf06091d46c14183",
+   "size": 929
   },
   "godot/assets/3d/characters/heroes/ramirez.glb": {
    "at": "2026-12-22T17:50:48+00:00",
@@ -11199,6 +11654,16 @@
    "at": "2026-10-27T04:00:41+00:00",
    "md5": "070205a6c3de985a5e9ffc40466c047a",
    "size": 3166263
+  },
+  "godot/assets/art/hero/john_left.png": {
+   "at": "2027-01-01T23:26:33+00:00",
+   "md5": "548a3b398842e072846b75ba594c1f06",
+   "size": 1852173
+  },
+  "godot/assets/art/hero/john_page.png": {
+   "at": "2027-01-01T23:26:33+00:00",
+   "md5": "e96916811bd838c9868b2a1687e67e8a",
+   "size": 103447
   },
   "godot/assets/art/hero/kai_apartment_north_window.png": {
    "at": "2026-10-28T03:01:42+00:00",
