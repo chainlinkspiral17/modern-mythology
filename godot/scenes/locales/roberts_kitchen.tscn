@@ -413,14 +413,14 @@ metadata/fov = 36.0
 
 ; insert: the Polaroid, June 2009 in pencil on the border
 [node name="shot_insert_polaroid__roberts_kitchen" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.400, 1.120, -0.520)
+position = Vector3(-0.400, 1.120, -0.520)
 rotation = Vector3(-0.4945, 0.9917, 0.0)
 metadata/fov = 40.0
 
 ; rotation B (2026-10-03): the LIVING ROOM from its cased opening — the sofa under the window, the rug, the bookcase, the lamp
 [node name="shot_establish_b" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.450, 1.550, -3.550)
-rotation = Vector3(-0.2184, 2.6316, 0.0)
+position = Vector3(-1.720, 1.550, -3.720)
+rotation = Vector3(-0.2000, 2.5600, 0.0)
 metadata/fov = 58.0
 
 ; the DINING ROOM from the kitchen aisle (2026-10-03): the table under its pendant, the hutch, the sideboard under the front window
