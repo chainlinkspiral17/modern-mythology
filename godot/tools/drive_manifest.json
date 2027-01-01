@@ -125210,6 +125210,501 @@
    "md5": "18ab047cf5ed9732dccba618796dadd8",
    "size": 3056410
   },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/swatches.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "823b5891aa8e2830d9a039c44269d52b",
+   "size": 1642837
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v000.back.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "874ec4d4af48dd00838ddd7a9fcef717",
+   "size": 5427510
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v000.open.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v000.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "cf6dd38e406d5fa2a7ef15594b98f15d",
+   "size": 1492072
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v001.back.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "10d0afc06ac63704613d68a1b110c73b",
+   "size": 5117597
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v001.open.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v001.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "a5f18bbae5d418871aa8999801fe0e43",
+   "size": 1479979
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v001.ref.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "18dad4da5cb1da48519bd8a35664ef40",
+   "size": 4862492
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v002.back.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "0ce492bd988691f641931a134b8bed1c",
+   "size": 5081157
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v002.open.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v002.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "1e17f7cab36270e9e034fc7daec47d13",
+   "size": 1965917
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v002.ref.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "d1672e65d886446efe6d376da38bedd5",
+   "size": 2497373
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v003.back.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "a10f69566676d0e6dd03ff416c77d988",
+   "size": 4759671
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v003.open.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v003.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "388f623bba1c7ee9c1baf7b477bee925",
+   "size": 2704072
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v003.ref.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "d1672e65d886446efe6d376da38bedd5",
+   "size": 2497373
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v004.back.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "76b98ba2bf6ba94c2f40327076c5aac7",
+   "size": 5388503
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v004.open.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v004.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "e3037ddbe51757ef77b4e358fd13e350",
+   "size": 1796340
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v004.ref.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "490dae5732b7de9e4343c8331051221c",
+   "size": 3680571
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v005.back.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "17bb10c627593ece6ce7549d192f7f23",
+   "size": 5178272
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v005.open.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v005.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "e4eeeb2dcbe8522a2d2d81194144ac51",
+   "size": 2658555
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v005.ref.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "d1672e65d886446efe6d376da38bedd5",
+   "size": 2497373
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v006.back.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "a75d513d3f0655ced9e07623379c6b56",
+   "size": 5426243
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v006.open.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v006.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "ce69f45eaf24a6fe3703204ffa252005",
+   "size": 2176641
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v006.ref.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "812bc1df93b3a5f29774360c969bd359",
+   "size": 3408668
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v007.back.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "25d1eb44ad0c5eb2a364d5f6cfa53633",
+   "size": 5374694
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v007.open.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v007.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "3de8f44b5b7ada9a5a3e58425b55f230",
+   "size": 1545678
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v007.ref.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "70a163f85a142c20162914638de9d633",
+   "size": 5141840
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v008.back.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "7b2d9060c9915da4562c415e12c1f39a",
+   "size": 5172751
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v008.open.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v008.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "37759f10eaf8f09f593c4785ec560ac5",
+   "size": 1609031
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v008.ref.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "3176103a5527021a16a04e48fef52942",
+   "size": 3398718
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v009.back.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "fba8423804f3acf57b279f88d2f77dd4",
+   "size": 5193025
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v009.open.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v009.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "72a7e97fceeacd41245cb43323584811",
+   "size": 2494701
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v009.ref.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "65c37c127c0d7c103569ef6be0a3a30a",
+   "size": 1280635
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v010.back.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "5f313e5b89871e3f994dca4e2d54b7ed",
+   "size": 5328569
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v010.open.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v010.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "ce7e0f65cac558e2cb9b3b23801a774f",
+   "size": 1751608
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/ask/v010.ref.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "65c37c127c0d7c103569ef6be0a3a30a",
+   "size": 1280635
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/d000.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "7d3cc1918c74f59ab4629ee981cf7e9d",
+   "size": 961616
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/d001.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "7c3fafbe06a5450cddb4809d9aee71a8",
+   "size": 861265
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/d002.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "152d9211808ece8decaa979de80219d0",
+   "size": 1048086
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/d003.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "2789765267c407536eb9d19a78ef4d71",
+   "size": 1200560
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/d004.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "e60ec9cfeb14015a1f9298a50d829074",
+   "size": 1130598
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/d005.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "84fdb0e67691b779e6b30fec0c4afaca",
+   "size": 1073997
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/d006.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "ebab5273908eb959e06107477fac1855",
+   "size": 1196804
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/d007.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "d38344ef5dd5ad7ce88a4ce999538541",
+   "size": 998923
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/d008.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "f8eb011f4661e9dd01da16c49e813877",
+   "size": 1008629
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/d009.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "85822c23abfc81b2a2e9c1f28080bb3f",
+   "size": 1358297
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/d010.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "8bcf42fd682497a62d72ef32bf5e5837",
+   "size": 777664
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/g000.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "29568b5972776d4160f146fa00148cbd",
+   "size": 959671
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/g001.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "7c3fafbe06a5450cddb4809d9aee71a8",
+   "size": 861265
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/g002.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "152d9211808ece8decaa979de80219d0",
+   "size": 1048086
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/g003.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "2789765267c407536eb9d19a78ef4d71",
+   "size": 1200560
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/g004.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "67a1ee5e6e2bb1dde882e989d4994a0b",
+   "size": 1126329
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/g005.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "9df7ba155424067f5948a9eea8a2ab8a",
+   "size": 1064396
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/g006.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "e2ab413d374523ff6072e549bcb8f0aa",
+   "size": 1189567
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/g007.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "ebc9805e80400a2ffa08022c551cfc3d",
+   "size": 996239
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/g008.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "f8eb011f4661e9dd01da16c49e813877",
+   "size": 1008629
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/g009.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "171a34bc770af095aee818283ce4a0b3",
+   "size": 1337020
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/g010.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "43d6202c4ad609c685c7c46cfb0a448c",
+   "size": 740834
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v000.fits.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "49e6553d1ffbbba704628c9f67a14c3d",
+   "size": 122454
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v000.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "70a163f85a142c20162914638de9d633",
+   "size": 5141840
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v001.fits.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "d2ef455057d5e3462d6db3ce5d372ee1",
+   "size": 183056
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v001.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "33e9b20d8b3eb64ee856f125c0411af0",
+   "size": 4851826
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v002.fits.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "a690bd5dcb41979f7c36be1c53ae45d8",
+   "size": 276062
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v002.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "9db47e2a75189489e3bcc596eecf156b",
+   "size": 4953315
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v003.fits.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "25a7a1576ba03e143acbc94b12203059",
+   "size": 193723
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v003.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "5cb9d3e783c2bae21bb6784ee086fd30",
+   "size": 4670262
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v004.fits.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "1bc172731a7fdca9247654b1d92c3b4a",
+   "size": 207948
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v004.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "84578e8868383bd2b618b10910d4da0b",
+   "size": 4996569
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v005.fits.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "08b211f579dc9e48c27e9849860b0938",
+   "size": 221457
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v005.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "321c1abf49d0fa9d59b18a5cf7e15f74",
+   "size": 5003064
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v006.fits.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "cce2323dc54f01d596bb30558d4ef24b",
+   "size": 278372
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v006.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "aee48c9317d365b3db8f9ea9bb8639db",
+   "size": 5128170
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v007.fits.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "0f5189a2fa6716b0b70fa802d5388447",
+   "size": 141438
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v007.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "f70e34e41599f66fb2da0ed2c1687182",
+   "size": 5192489
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v008.fits.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "636e7fead75f380ae77b5d9504bc8c3e",
+   "size": 171133
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v008.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "18dad4da5cb1da48519bd8a35664ef40",
+   "size": 4862492
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v009.fits.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "f861d61814024f71ca2b7d99b1c84f25",
+   "size": 325345
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v009.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "d7d7cd254ba473e62a5b2d47d0b17ea9",
+   "size": 5102367
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v010.fits.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "ea4b6edeee6ae7de05bccab86dbff96d",
+   "size": 177708
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/painted/v010.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "593fefca9152458ef702c222873dc29c",
+   "size": 5114432
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/v000.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "3cf2e2d3c2fe78c1d96478749633740c",
+   "size": 791109
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/v001.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "985a90373d6f2054d189dc011f55450e",
+   "size": 708695
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/v002.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "be9dcb2e5ea135930c51d8e42b465c20",
+   "size": 758182
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/v003.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "f3f61b9b11569bf3b8965db5673dc530",
+   "size": 899662
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/v004.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "04d3a245a84f7a8df1fc80ce591e4b79",
+   "size": 841641
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/v005.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "b9b91bb7a6bd468febaea0cacb2e4cd3",
+   "size": 631735
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/v006.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "861fd9459bba45f41ab85926e9e6e9b0",
+   "size": 803065
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/v007.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "bc59d4bb3f1cbd8560e4a4ec9961a7a3",
+   "size": 766321
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/v008.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "eb61769cbc2283ea1d81f45e0f486a16",
+   "size": 854680
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/v009.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "389fbf1de569197ab44ed0c7a83870d0",
+   "size": 624578
+  },
+  "godot/assets/concept/scenes/angles/v5_armory_park/v010.png": {
+   "at": "2027-01-01T14:12:58+00:00",
+   "md5": "d92dc45a9e94c7aff7955f5fb30ed389",
+   "size": 388336
+  },
   "godot/assets/concept/scenes/angles/v5_bungalow/ask/v000.back.png": {
    "at": "2026-12-24T23:01:12+00:00",
    "md5": "4a129262e8bde5d05ef6d921bcc5f3f6",
