@@ -399,6 +399,24 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2027-01-01 · Major Arcana 6 to 9: the Roberts kitchen round Andy's paintings, the Iron Crow, Douglas's room, one ruined quarter
+
+- **Paintings came first: solve every camera against one room.** Andy painted the old kitchen while the new one was being built. Mark the same ten or
+  twenty corners in each painting by hand, solve all cameras and the room's measures together (soft loss, the old camera as a prior), and build the set to
+  that room. Each painter's picture stands a little beside its spot, so a wall moved to fit one picture alone breaks the next. In the plan: `at` the solved
+  camera, `was` the spot it was asked from, `painted_on` the old set's id.
+- **`"inside": true` or the room gets bent.** A room with a street out of its window reaches past 100 m, so `is_room` says no and `take`/`redo` pull the
+  paint over the set piece by piece. Every indoor plan with a long view needs the word.
+- **"taken" and "skip" in fixes/PLACE.json.** A thing one picture drew in another place (a stool, a chest) is painted from one angle only: give its box and
+  that angle under "taken"; give the bad corner of a picture under "skip". Look at it with `AngleLook.tscn` and a plan whose "look" is the painted angles.
+- **Test on a copy of the real folder.** shoot, redo, set on a copy, then md5 of the originals. "10 of 10 stand" comes before any new angle.
+- **One town, one model.** The chalk wall, the ruins and Joanna's house were corners of a whole county. One quarter for all three presets costs 0.8 million
+  triangles and every window, doorway and gap looks out on something real. Keep the old metres: markers, verses and crow props stay where they are.
+- **A cut in the ground is a wall too.** `deep_ruin.land` returns the cut; `chains` + `brink` hang the bank under it. Start the bank's first row under the
+  ground, or the smoothed line leaves a thread of sky at the lip.
+- **Plans can bring their own land.** `"add": "land_..."` lays an older landscape over the set. A set built whole must not carry it.
+- **Desks moved up leave their markers looking at the legs.** After a rebuild photograph every `shot_insert_*` and aim it again at the thing itself.
+
 ### 2027-01-01 · Major Arcana 5: St. Jude's, the Armory Park, Antonio's office rebuilt solid
 
 - **A borrowed kit carries its own town's words.** `deep_gallatin.water_tower` paints HARMONY CREEK on the tank; two Louisiana sets had it until the

@@ -1,0 +1,729 @@
+[gd_scene load_steps=29 format=3]
+
+; Graustark ruins (vol5 cameos + Lovers ch6). Full debug feature
+; parity per _VOL5_LOCALES_MANIFEST.md — PostProcess + MoodCycler
+; + LiminalProximityController + HUD all present.
+
+[ext_resource type="PackedScene" path="res://assets/3d/locales/graustark_ruins.glb" id="1_glb"]
+[ext_resource type="Script" path="res://scripts/DebugHUD.gd" id="3_hud"]
+[ext_resource type="Shader" path="res://assets/shaders/demoscene_post.gdshader" id="4_post"]
+[ext_resource type="Script" path="res://scripts/MoodCycler.gd" id="5_mood"]
+[ext_resource type="Shader" path="res://assets/shaders/ascii_render.gdshader" id="6_ascii"]
+[ext_resource type="Shader" path="res://assets/shaders/neon_edge.gdshader" id="7_neon"]
+[ext_resource type="Shader" path="res://assets/shaders/ascii_directional.gdshader" id="8_dir"]
+[ext_resource type="Shader" path="res://assets/shaders/starscape.gdshader" id="9_star"]
+[ext_resource type="Shader" path="res://assets/shaders/motion_ascii.gdshader" id="10_motion"]
+[ext_resource type="Shader" path="res://assets/shaders/gauss_blur.gdshader" id="11_blur"]
+[ext_resource type="Shader" path="res://assets/shaders/old_film.gdshader" id="12_oldfilm"]
+[ext_resource type="Script" path="res://scripts/PDRiffrocker.gd" id="13_riff"]
+[ext_resource type="Script" path="res://scripts/DebugMenu.gd" id="14_dbgm"]
+[ext_resource type="Shader" path="res://assets/shaders/liminal_proximity.gdshader" id="15_lim"]
+[ext_resource type="Script" path="res://scripts/LiminalProximityController.gd" id="16_limc"]
+[ext_resource type="FontFile" path="res://resources/fonts/Caveat-Variable.ttf" id="17_chalkhand"]
+[ext_resource type="FontFile" path="res://resources/fonts/ReenieBeanie-Regular.ttf" id="18_charcoalhand"]
+[ext_resource type="Script" path="res://scripts/HeroProp.gd" id="hp_hero_prop"]
+
+[sub_resource type="ShaderMaterial" id="Mat_Post"]
+shader = ExtResource("4_post")
+shader_parameter/palette_size = 14.0
+shader_parameter/dither_strength = 0.10
+shader_parameter/scanline_strength = 0.16
+shader_parameter/chromatic_aberration = 0.0008
+shader_parameter/ascii_strength = 0.0
+shader_parameter/ascii_color = Color(0.96, 0.86, 0.66, 1)
+shader_parameter/ascii_bg = Color(0.10, 0.08, 0.06, 1)
+
+[sub_resource type="ShaderMaterial" id="Mat_Ascii"]
+shader = ExtResource("6_ascii")
+shader_parameter/cell_size = 10.0
+shader_parameter/strength = 0.0
+shader_parameter/fg_color = Color(0.96, 0.86, 0.66, 1)
+shader_parameter/bg_color = Color(0.10, 0.08, 0.06, 1)
+shader_parameter/tint_from_scene = true
+shader_parameter/gamma = 0.85
+
+[sub_resource type="ShaderMaterial" id="Mat_Neon"]
+shader = ExtResource("7_neon")
+shader_parameter/strength = 0.0
+shader_parameter/edge_threshold = 0.10
+shader_parameter/edge_thickness = 1.6
+shader_parameter/edge_color = Color(0.96, 0.74, 0.32, 1)
+shader_parameter/fill_low = Color(0.42, 0.30, 0.16, 1)
+shader_parameter/fill_high = Color(0.10, 0.08, 0.06, 1)
+shader_parameter/fill_gradient = 1.0
+shader_parameter/edge_glow = 0.4
+shader_parameter/scene_blend = 0.0
+shader_parameter/bleed_lo = 0.78
+shader_parameter/bleed_hi = 0.96
+shader_parameter/sat_bleed = false
+shader_parameter/sat_lo = 0.40
+shader_parameter/sat_hi = 0.60
+shader_parameter/red_only = false
+shader_parameter/accent_r = 1.0
+shader_parameter/accent_g = 0.0
+shader_parameter/accent_b = 0.0
+shader_parameter/blend_mode = 0
+
+[sub_resource type="ShaderMaterial" id="Mat_DirAscii"]
+shader = ExtResource("8_dir")
+shader_parameter/strength = 0.0
+shader_parameter/cell_size = 10.0
+shader_parameter/edge_threshold = 0.10
+shader_parameter/line_color = Color(0.86, 0.62, 0.32, 1)
+shader_parameter/fill_color = Color(0.05, 0.04, 0.04, 1)
+shader_parameter/tint_from_scene = false
+shader_parameter/input_scale = 1.0
+shader_parameter/mono_with_red = false
+shader_parameter/mono_white = Color(0.96, 0.92, 0.84, 1)
+shader_parameter/mono_red = Color(0.96, 0.62, 0.32, 1)
+shader_parameter/red_threshold = 0.20
+
+[sub_resource type="ShaderMaterial" id="Mat_Starscape"]
+shader = ExtResource("9_star")
+shader_parameter/strength = 0.0
+shader_parameter/cell_size = 10.0
+shader_parameter/time_scale = 0.40
+shader_parameter/sky_thresh = 0.10
+shader_parameter/star_white = Color(0.96, 0.92, 0.84, 1)
+shader_parameter/galaxy_col = Color(0.78, 0.82, 0.95, 1)
+shader_parameter/chip_col = Color(0.62, 0.78, 0.92, 1)
+shader_parameter/galaxy_strength = 0.6
+shader_parameter/star_strength = 0.85
+shader_parameter/chip_strength = 0.45
+shader_parameter/cloud_edge_col = Color(0.62, 0.70, 0.82, 1)
+shader_parameter/cloud_core_col = Color(0.85, 0.88, 0.95, 1)
+shader_parameter/cloud_strength = 0.0
+shader_parameter/cloud_scale = 0.012
+shader_parameter/cloud_floor = 0.55
+shader_parameter/force_full = false
+
+[sub_resource type="ShaderMaterial" id="Mat_Motion"]
+shader = ExtResource("10_motion")
+shader_parameter/strength = 0.0
+shader_parameter/motion_speed = 0.0
+shader_parameter/motion_dir = Vector2(1, 0)
+shader_parameter/cell_size = 9.0
+shader_parameter/line_color = Color(0.96, 0.88, 0.74, 1)
+shader_parameter/trail_strength = 0.6
+shader_parameter/line_density = 0.85
+
+[sub_resource type="ShaderMaterial" id="Mat_Blur"]
+shader = ExtResource("11_blur")
+shader_parameter/strength = 0.0
+shader_parameter/blur_mode = 0
+shader_parameter/radius = 4.0
+shader_parameter/motion_dir = Vector2(1, 0)
+
+[sub_resource type="ShaderMaterial" id="Mat_OldFilm"]
+shader = ExtResource("12_oldfilm")
+shader_parameter/strength = 0.0
+shader_parameter/sim_fps = 18.0
+shader_parameter/tint_color = Color(0.96, 0.82, 0.62, 1)
+shader_parameter/tint_amount = 0.55
+shader_parameter/grain_strength = 0.18
+shader_parameter/flicker_strength = 0.20
+shader_parameter/vignette_strength = 0.55
+shader_parameter/scratch_strength = 0.10
+shader_parameter/judder_strength = 0.0
+
+[sub_resource type="ShaderMaterial" id="Mat_Liminal"]
+shader = ExtResource("15_lim")
+shader_parameter/strength = 0.0
+shader_parameter/edge_ca = 0.012
+shader_parameter/wobble_amp = 0.0018
+shader_parameter/wobble_freq = 0.85
+shader_parameter/tint_amount = 0.18
+shader_parameter/tint_color = Color(0.62, 0.74, 0.86, 1)
+
+[sub_resource type="ProceduralSkyMaterial" id="SkyMat_Win"]
+; (2026-10-07: the window is cut — a dusk sky past it, not a flat backdrop)
+sky_top_color = Color(0.22, 0.24, 0.42, 1)
+sky_horizon_color = Color(0.86, 0.60, 0.46, 1)
+sky_curve = 0.25
+ground_bottom_color = Color(0.12, 0.11, 0.12, 1)
+ground_horizon_color = Color(0.34, 0.28, 0.28, 1)
+sun_angle_max = 8.0
+
+[sub_resource type="Sky" id="Sky_Win"]
+sky_material = SubResource("SkyMat_Win")
+radiance_size = 3
+
+[sub_resource type="Environment" id="Env_Graustark"]
+background_mode = 2
+sky = SubResource("Sky_Win")
+background_color = Color(0.32, 0.28, 0.20, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.68, 0.56, 0.40, 1)
+ambient_light_energy = 0.95
+fog_enabled = true
+fog_sky_affect = 0.0
+fog_light_color = Color(0.62, 0.48, 0.32, 1)
+fog_light_energy = 0.4
+fog_density = 0.004
+adjustment_enabled = true
+adjustment_brightness = 1.02
+adjustment_contrast = 1.04
+adjustment_saturation = 0.88
+glow_enabled = true
+glow_intensity = 0.65
+glow_bloom = 0.10
+glow_blend_mode = 1
+glow_hdr_threshold = 0.95
+glow_hdr_scale = 2.2
+
+[node name="GraustarkRuins" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env_Graustark")
+
+; ── Three-light foundation ─────────────────────────────────────
+[node name="Key_TexasSun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.707, -0.5, 0.5, 0, 0.707, 0.707, -0.707, -0.5, 0.5, 4, 8, 4)
+light_color = Color(1.00, 0.84, 0.56, 1)
+light_energy = 0.80
+shadow_enabled = false
+metadata/daylight = true
+
+[node name="Fill_LimestoneBounce" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.707, -0.354, -0.612, 0, 0.866, -0.5, 0.707, -0.354, -0.612, -3, 4, 0)
+light_color = Color(0.92, 0.78, 0.58, 1)
+light_energy = 0.45
+shadow_enabled = false
+metadata/daylight = true
+
+; (2026-10-19, the vol 5 contact sheet) THE WRECK'S MORNING — "Sunlight —
+; thick and syrupy yellow, like old honey — drips through the cypress trees
+; lining the riverbank" (ch21 World): a low sun from the east-south-east,
+; behind the camera's right, warm on the hull's starboard side. The wreck
+; view only (suffixed).
+[node name="Back_PrairieSky" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.866, 0.354, -0.354, 0, 0.707, 0.707, 0.5, 0.612, -0.612, 0, 4, -8)
+light_color = Color(0.62, 0.74, 0.86, 1)
+light_energy = 0.30
+shadow_enabled = false
+
+; ── Signature self-luminous-landmark practicals ────────────────
+; A ~1 km god's-eye region backdrop can't carry a light at every
+; lamppost/window without violating the "economical, not crazy"
+; rule, but its iconic SELF-LUMINOUS fixtures (a lighthouse beacon,
+; the neon parapet signs) ARE the identity and must glow for the
+; dusk / candlelight arcana moods. Four practicals, each at the real
+; fixture geometry (blender (bx,by,bz) → godot (bx,bz,-by)).
+
+; Hermit — the lighthouse is DEAD since 2026-10-04 (broken at ten
+; metres, lantern room fallen; build_graustark _build_hermit_lighthouse_
+; ruin): its beacon is gone. The quarter's only light is Joanna's
+; writing candle on the desk in the patched shotgun house — blender
+; (54.05, -379.75, 1.365) → godot (54.05, 1.365, 379.75). It lights the
+; room and the east and south panes from outside at dusk and night.
+metadata/daylight = true
+
+[node name="Practical_Candle" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54.05, 1.68, 379.75)
+light_color = Color(1.0, 0.66, 0.34, 1)
+light_energy = 0.7
+omni_range = 4.5
+
+; Frasier's yard light (2026-10-05): sodium over the warehouse lot, so the
+; brick and the kudzu read in the Magician's purple night. Blender
+; (286, 350.05, 7.7) → godot.
+; The fence light (2026-10-05): halfway up the kudzu fence. Blender
+; (263.45, 371.0, 6.7) → godot.
+[node name="shot_insert_sinkhole" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(14.000, 2.600, 352.000)
+rotation = Vector3(-0.1800, 0.0850, 0.0)
+metadata/fov = 50.0
+
+[node name="shot_insert_chalk" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(42.850, 1.450, 374.850)
+rotation = Vector3(0.1868, -1.2337, 0.0)
+metadata/fov = 40.0
+
+[node name="shot_insert_rubble" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(34.600, 1.500, 366.400)
+rotation = Vector3(-0.3886, 2.1225, 0.0)
+metadata/fov = 50.0
+
+[node name="Night_Sky_Fill" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.2588, 0.9659, 0, -0.9659, 0.2588, 0, 8, 0)
+light_color = Color(0.56, 0.64, 0.86, 1)
+light_energy = 0.18
+shadow_enabled = false
+
+[node name="Interior" parent="." instance=ExtResource("1_glb")]
+
+; ── PostProcess shader stack ───────────────────────────────────
+[node name="PostProcess" type="CanvasLayer" parent="."]
+layer = 50
+script = ExtResource("5_mood")
+mood_strata = Array[String](["raw", "substrate_press", "linework_overlay", "linework_multiply", "linework", "blueprint_red", "lithograph", "noir", "ink_blue", "high_contrast_bw", "anime_motion", "motion_blur", "dream_blur", "macro_haze", "studio", "psychedelic_substrate", "silent_film_24", "silent_film_18", "silent_film_12", "morning_bright", "dawn_warm", "candlelight"])
+default_style_pack = ""
+
+[node name="NeonQuad" type="ColorRect" parent="PostProcess"]
+material = SubResource("Mat_Neon")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="BB_Before_DirAsciiQuad" type="BackBufferCopy" parent="PostProcess"]
+copy_mode = 2
+
+[node name="DirAsciiQuad" type="ColorRect" parent="PostProcess"]
+material = SubResource("Mat_DirAscii")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="BB_Before_AsciiQuad" type="BackBufferCopy" parent="PostProcess"]
+copy_mode = 2
+
+[node name="AsciiQuad" type="ColorRect" parent="PostProcess"]
+material = SubResource("Mat_Ascii")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="BB_Before_StarscapeQuad" type="BackBufferCopy" parent="PostProcess"]
+copy_mode = 2
+
+[node name="StarscapeQuad" type="ColorRect" parent="PostProcess"]
+material = SubResource("Mat_Starscape")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="BB_Before_MotionQuad" type="BackBufferCopy" parent="PostProcess"]
+copy_mode = 2
+
+[node name="MotionQuad" type="ColorRect" parent="PostProcess"]
+material = SubResource("Mat_Motion")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="BB_Before_BlurQuad" type="BackBufferCopy" parent="PostProcess"]
+copy_mode = 2
+
+[node name="BlurQuad" type="ColorRect" parent="PostProcess"]
+material = SubResource("Mat_Blur")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="BB_Before_Quad" type="BackBufferCopy" parent="PostProcess"]
+copy_mode = 2
+
+[node name="Quad" type="ColorRect" parent="PostProcess"]
+material = SubResource("Mat_Post")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="BB_Before_OldFilmQuad" type="BackBufferCopy" parent="PostProcess"]
+copy_mode = 2
+
+[node name="OldFilmQuad" type="ColorRect" parent="PostProcess"]
+material = SubResource("Mat_OldFilm")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="BB_Before_LiminalQuad" type="BackBufferCopy" parent="PostProcess"]
+copy_mode = 2
+
+[node name="LiminalQuad" type="ColorRect" parent="PostProcess"]
+material = SubResource("Mat_Liminal")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="LiminalProximityController" type="Node3D" parent="."]
+script = ExtResource("16_limc")
+post_process_path = NodePath("../PostProcess")
+location_json = ""
+
+[node name="PDRiffrocker" type="Node" parent="."]
+script = ExtResource("13_riff")
+
+[node name="HUD" type="CanvasLayer" parent="." groups=["ui"]]
+layer = 100
+
+[node name="DebugLabel" type="Label" parent="HUD"]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 600.0
+offset_bottom = 200.0
+script = ExtResource("3_hud")
+
+[node name="DebugMenu" type="VBoxContainer" parent="HUD"]
+offset_left = 16.0
+offset_top = 360.0
+offset_right = 520.0
+offset_bottom = 980.0
+script = ExtResource("14_dbgm")
+
+; insert: the chalked wall, charcoal against pale concrete (ch17_star)
+[node name="shot_insert_wall" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(40.000, 1.900, 372.000)
+rotation = Vector3(0.1000, -1.7680, 0.0)
+metadata/fov = 55.0
+
+[node name="shot_insert_crow" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(41.600, 3.520, 372.600)
+rotation = Vector3(-0.0248, 0.3970, 0.0)
+metadata/fov = 34.0
+
+; (pass 441) "The crow, behind her, took flight" (vol5 ch9 n105): the crow on the
+; fence post behind her at the sinkhole's lip, the void beyond
+[node name="shot_insert_crow__graustark_ruins_hermit" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(19.0, 1.75, 344.6)
+rotation = Vector3(0.0614, 0.5794, 0.0)
+metadata/fov = 24.0
+
+[node name="shot_insert_letter" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(53.120, 2.100, 380.720)
+rotation = Vector3(-0.6530, -2.0779, 0.0)
+metadata/fov = 36.0
+
+[node name="shot_insert_candle" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(53.350, 1.860, 379.250)
+rotation = Vector3(-0.2988, -2.2048, 0.0)
+metadata/fov = 36.0
+
+[node name="shot_insert_receipt" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(43.200, 1.420, 375.000)
+rotation = Vector3(-0.1050, -2.1137, 0.0)
+metadata/fov = 16.0
+
+[node name="shot_insert_notebook" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(53.100, 2.060, 380.860)
+rotation = Vector3(-0.6350, -1.0958, 0.0)
+metadata/fov = 38.0
+
+[node name="shot_closeup_person__graustark_ruins" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(54.600, 1.550, 387.200)
+rotation = Vector3(0.0103, 0.6683, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) graustark_ruins's frame in graustark_ruins_night
+[node name="shot_closeup_person__graustark_ruins_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(54.600, 1.550, 387.200)
+rotation = Vector3(0.0103, 0.6683, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) graustark_ruins's frame in graustark_ruins_hermit
+[node name="shot_closeup_person__graustark_ruins_hermit" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(54.600, 1.550, 387.200)
+rotation = Vector3(0.0103, 0.6683, 0.0)
+metadata/fov = 45.0
+
+[node name="shot_closeup_person_b__graustark_ruins" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(57.200, 1.400, 384.000)
+rotation = Vector3(-0.2808, 0.3652, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) graustark_ruins's frame in graustark_ruins_night
+[node name="shot_closeup_person_b__graustark_ruins_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(57.200, 1.400, 384.000)
+rotation = Vector3(-0.2808, 0.3652, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) graustark_ruins's frame in graustark_ruins_hermit
+[node name="shot_closeup_person_b__graustark_ruins_hermit" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(57.200, 1.400, 384.000)
+rotation = Vector3(-0.2808, 0.3652, 0.0)
+metadata/fov = 45.0
+
+[node name="shot_closeup_joanna" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(40.050, 1.150, 377.550)
+rotation = Vector3(-0.2992, -0.8036, 0.0)
+metadata/fov = 40.0
+
+[node name="shot_wide_house" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(51.450, 2.180, 382.950)
+rotation = Vector3(-0.1500, -0.5600, 0.0)
+metadata/fov = 62.0
+
+[node name="shot_wide_threshold" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(52.750, 1.450, 386.900)
+rotation = Vector3(0.0830, 0.3393, 0.0)
+metadata/fov = 50.0
+
+[node name="shot_wide_sinkhole" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(13.000, 1.750, 337.400)
+rotation = Vector3(-0.0033, 0.0926, 0.0)
+metadata/fov = 55.0
+
+[node name="shot_closeup_person_b__graustark_chalk_wall" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(42.600, 1.200, 375.600)
+rotation = Vector3(-0.4376, 2.0989, 0.0)
+metadata/fov = 40.0
+
+; ── THE CHALKED WALL (2026-10-19, the vol 5 contact sheet): the verses
+; themselves, word for word from the chapters, on the wall's west face
+; (blender x 43.85; left = north). They were word-stroke dashes in the GLB.
+; Lit (shaded): the moon and the flashlight show them, the dark keeps them.
+; The Hermit's three in chalk (ch9: two "downloaded", the third "her own");
+; the Star's four in charcoal, which exist only from the Star's night on —
+; suffixed to the Star twin and the Judgement morning.
+; Hands: Caveat (chalk) and Reenie Beanie (charcoal), both SIL OFL 1.1.
+[node name="Verse_Hermit_1" type="Label3D" parent="."]
+position = Vector3(43.832, 2.480, 373.700)
+rotation = Vector3(0, -1.5708, 0)
+pixel_size = 0.001
+shaded = true
+alpha_cut = 1
+modulate = Color(0.93, 0.92, 0.87, 0.95)
+outline_size = 0
+text = "The map is not the territory.\nThe territory eats the map.\nLines blur — walls breathe — the sinkhole sighs.\nMemory, a creepypasta told by ghosts\nTo ghosts."
+font = ExtResource("17_chalkhand")
+font_size = 88
+horizontal_alignment = 0
+vertical_alignment = 0
+
+[node name="Verse_Hermit_2" type="Label3D" parent="."]
+position = Vector3(43.832, 1.900, 373.700)
+rotation = Vector3(0, -1.5708, 0)
+pixel_size = 0.001
+shaded = true
+alpha_cut = 1
+modulate = Color(0.93, 0.92, 0.87, 0.95)
+outline_size = 0
+text = "Reflection in the stagnant pool\n(Oil-slick rainbow)\nShows the sky — shows the void — shows the face\nI wore before this one."
+font = ExtResource("17_chalkhand")
+font_size = 88
+horizontal_alignment = 0
+vertical_alignment = 0
+
+[node name="Verse_Hermit_3" type="Label3D" parent="."]
+position = Vector3(43.832, 1.380, 373.700)
+rotation = Vector3(0, -1.5708, 0)
+pixel_size = 0.001
+shaded = true
+alpha_cut = 1
+modulate = Color(0.93, 0.92, 0.87, 0.95)
+outline_size = 0
+text = "And the bird brings me the past\nIn small bright pieces.\nAnd I am being asked, in language\nI am only beginning to learn,\nTo read."
+font = ExtResource("17_chalkhand")
+font_size = 88
+horizontal_alignment = 0
+vertical_alignment = 0
+
+[node name="Verse_Star_1__graustark_chalk_wall_star__graustark_chalk_wall_morning" type="Label3D" parent="."]
+position = Vector3(43.832, 2.620, 370.350)
+rotation = Vector3(0, -1.5708, 0)
+pixel_size = 0.001
+shaded = true
+alpha_cut = 1
+modulate = Color(0.07, 0.07, 0.07, 0.95)
+outline_size = 0
+text = "They see through me now,\nGlass skin on bone frame.\nWords like incisions,\nBleeding truths I cannot name.\nThe ruin breathes — the Star burns cold,\nA pretty lie, beautifully told?\nNo. Only this:\nThe flaw, the fracture, the abyss."
+font = ExtResource("18_charcoalhand")
+font_size = 100
+horizontal_alignment = 0
+vertical_alignment = 0
+
+[node name="Verse_Star_2__graustark_chalk_wall_star__graustark_chalk_wall_morning" type="Label3D" parent="."]
+position = Vector3(43.832, 2.500, 371.550)
+rotation = Vector3(0, -1.5708, 0)
+pixel_size = 0.001
+shaded = true
+alpha_cut = 1
+modulate = Color(0.07, 0.07, 0.07, 0.95)
+outline_size = 0
+text = "Madness is just clarity\nWithout the comfort\nOf illusion."
+font = ExtResource("18_charcoalhand")
+font_size = 100
+horizontal_alignment = 0
+vertical_alignment = 0
+
+[node name="Verse_Star_3__graustark_chalk_wall_star__graustark_chalk_wall_morning" type="Label3D" parent="."]
+position = Vector3(43.832, 1.520, 370.350)
+rotation = Vector3(0, -1.5708, 0)
+pixel_size = 0.001
+shaded = true
+alpha_cut = 1
+modulate = Color(0.07, 0.07, 0.07, 0.95)
+outline_size = 0
+text = "I did not lose Douglas. I sent him.\nI did not lose myself. I have been spent.\nI am the page on which the older\nsystem writes its drafts.\nI do not own the writing.\nI have been writing it anyway."
+font = ExtResource("18_charcoalhand")
+font_size = 100
+horizontal_alignment = 0
+vertical_alignment = 0
+
+[node name="Verse_Star_4__graustark_chalk_wall_star__graustark_chalk_wall_morning" type="Label3D" parent="."]
+position = Vector3(43.832, 2.000, 371.950)
+rotation = Vector3(0, -1.5708, 0)
+pixel_size = 0.001
+shaded = true
+alpha_cut = 1
+modulate = Color(0.07, 0.07, 0.07, 0.95)
+outline_size = 0
+text = "And the bird flew southeast.\nAnd the wall held the name.\nAnd the post office, in the morning,\nwill receive the only letter\nI have ever truly written.\nI am ready.\nCome and find me."
+font = ExtResource("18_charcoalhand")
+font_size = 100
+horizontal_alignment = 0
+vertical_alignment = 0
+
+; THE WALL'S LIGHT. The Hermit (dusk into night): a moon key from the
+; west-south-west, behind the camera, raking the verse face — "the pale
+; moonlit surface" (ch17) — and Joanna's flashlight lying on her block,
+; aimed up at the verses ("by the failing light of the flashlight", ch9):
+; the warm pool the writing sits in. The Star: the moon alone, fuller.
+; Judgement's morning: a low dawn sun from the east-north-east behind the
+; wall (its broken top and the I-beam catch it) and the west sky's cool
+; fill on the verses. All unshadowed: a shadowed flashlight (the cat's
+; shadow on the wall) took Graustark to 14,316 draw calls, cap 2,000.
+[node name="Moon_Key__graustark_chalk_wall" type="DirectionalLight3D" parent="."]
+position = Vector3(30, 12, 368)
+rotation = Vector3(-0.5236, -1.2235, 0)
+light_color = Color(0.66, 0.74, 0.95, 1)
+light_energy = 0.55
+shadow_enabled = false
+
+[node name="Moon_Key__graustark_chalk_wall_star" type="DirectionalLight3D" parent="."]
+position = Vector3(30, 12, 368)
+rotation = Vector3(-0.5236, -1.2235, 0)
+light_color = Color(0.70, 0.77, 0.96, 1)
+light_energy = 1.0
+shadow_enabled = false
+
+; (pass 487) the Star's moon (Moon_Disc, 28 m out along the moon key):
+; a light just in front of it, toward the wall, so its face reads pale
+[node name="Moon_Face_Light__graustark_chalk_wall_star" type="OmniLight3D" parent="."]
+position = Vector3(14.430, 14.850, 378.790)
+light_color = Color(0.92, 0.94, 1.0, 1)
+light_energy = 2.5
+omni_range = 2.6
+shadow_enabled = false
+
+; (pass 487) "The moon tonight was a shard of broken mirror stuck in the
+; bruised velvet throat of the Graustark sky" (ch17 n8): from the wall,
+; up at the moon in the west-south-west
+[node name="shot_insert_moon__graustark_chalk_wall_star" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(36.000, 1.600, 371.000)
+rotation = Vector3(0.5236, 1.9180, 0.0)
+metadata/fov = 40.0
+
+; blender lens (41.375, -376.115, 0.505), aimed 30 deg north of east, 6 up
+[node name="Flashlight_Beam__graustark_chalk_wall" type="SpotLight3D" parent="."]
+position = Vector3(41.375, 0.505, 376.115)
+rotation = Vector3(0.105, -1.047, 0)
+light_color = Color(1.0, 0.80, 0.55, 1)
+light_energy = 3.0
+shadow_enabled = false
+spot_range = 6.0
+spot_angle = 26.0
+spot_attenuation = 1.0
+
+[node name="Sun_Dawn__graustark_chalk_wall_morning" type="DirectionalLight3D" parent="."]
+position = Vector3(56, 10, 370)
+rotation = Vector3(-0.2095, 1.885, 0)
+light_color = Color(1.0, 0.76, 0.50, 1)
+light_energy = 1.2
+shadow_enabled = false
+
+[node name="Fill_WestSky__graustark_chalk_wall_morning" type="DirectionalLight3D" parent="."]
+position = Vector3(30, 10, 372)
+rotation = Vector3(-0.6109, -1.5708, 0)
+light_color = Color(0.78, 0.82, 0.92, 1)
+light_energy = 0.40
+shadow_enabled = false
+
+; (pass 377) "Then he walked out of the church ... Mr. Quentin Paul": from the sidewalk up the front walk to the steps, the portico and the dark of the doors, the men at the left (it looked the other way, at a red parked car on the street)
+[node name="HP_Star_Crow" type="Node3D" parent="."]
+position = Vector3(40.500, 3.220, 369.929)
+script = ExtResource("hp_hero_prop")
+glb_path = "res://assets/3d/props/crow.glb"
+size_m = 0.34
+upright = true
+seat_center = true
+perch_axis = "z"
+head_dir = 1
+stand_in_root = NodePath("../Interior")
+hide_prefixes = PackedStringArray("Star_Crow_")
+
+; (pass 441) the hermit's crow at the sinkhole, on fence post 6 behind her
+; (vol5 ch9, graustark_ruins_hermit only)
+[node name="HP_Sinkhole_Crow__graustark_ruins_hermit" type="Node3D" parent="."]
+position = Vector3(17.224, 1.820, 341.811)
+script = ExtResource("hp_hero_prop")
+glb_path = "res://assets/3d/props/crow.glb"
+size_m = 0.34
+upright = true
+seat_center = true
+perch_axis = "z"
+head_dir = 1
+stand_in_root = NodePath("../Interior")
+hide_prefixes = PackedStringArray("Sinkhole_Crow_")
+
+[node name="HP_Roof_Crow" type="Node3D" parent="."]
+position = Vector3(52.500, 5.230, 383.179)
+script = ExtResource("hp_hero_prop")
+glb_path = "res://assets/3d/props/crow.glb"
+size_m = 0.34
+upright = true
+seat_center = true
+perch_axis = "z"
+head_dir = 1
+stand_in_root = NodePath("../Interior")
+hide_prefixes = PackedStringArray("Roof_Crow_")
+
+[node name="shot_insert_charcoal__graustark_chalk_wall_star" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(41.150, 1.150, 375.950)
+rotation = Vector3(-0.7760, -2.3457, 0.0)
+metadata/fov = 34.0
+
+; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
+[node name="shot_insert_envelope__graustark_shotgun_interior" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(53.160, 2.020, 381.020)
+rotation = Vector3(-0.6790, -1.9622, 0.0)
+metadata/fov = 35.0
+
+; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
+[node name="shot_insert_cats__graustark_chalk_wall" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(42.353, 0.524, 374.475)
+rotation = Vector3(-0.2618, -2.0887, 0.0)
+metadata/fov = 35.0
+
+; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
+[node name="shot_insert_rumpus__graustark_chalk_wall_star" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(40.700, 0.950, 377.200)
+rotation = Vector3(-0.3723, -1.1696, 0.0)
+metadata/fov = 42.0
+
+[node name="shot_insert_crow__graustark_chalk_wall_star" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(41.600, 3.520, 372.600)
+rotation = Vector3(-0.0248, 0.3970, 0.0)
+metadata/fov = 18.0
+
+; (pass 625) vol5 ch9 n114 'The crow settled on the patched roof above the door': the shotgun house's ridge and its crow from the yard
+[node name="shot_insert_roof__graustark_chalk_wall" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(44.500, 3.000, 376.000)
+rotation = Vector3(0.2168, -2.3064, 0.0)
+metadata/fov = 12.0
+
+; (pass 636) insert: at the lip, looking down into the void — vol5 ch9_hermit n95 'At the lip of the sinkhole proper she paused. The void breathed up at her' (the plain frame stands 16 m back on the grass)
+; (pass 740) "At the lip of the sinkhole proper she paused. The void breathed up
+; at her" (vol5 ch9 n95): it looked 30 degrees down at the near lip slab and
+; nothing else; back and up behind the fence, the lip below and the dark of
+; the hole across the frame to the far rim
+[node name="shot_insert_sinkhole__graustark_ruins_hermit" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(8.200, 4.000, 344.000)
+rotation = Vector3(-0.4202, -0.0106, 0.0)
+metadata/fov = 62.0
+
+; (pass 648) insert: Joanna's desk, the door on its two brick stacks, the notebook on it — vol5 ch9_hermit n117 'She sat at her small desk — a door laid across two stacks of bricks' (the plain frame sits on the door's top and reads as floor)
+[node name="shot_insert_notebook__graustark_shotgun_interior" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(52.850, 2.080, 381.100)
+rotation = Vector3(-0.5141, -1.0460, 0.0)
+metadata/fov = 42.0

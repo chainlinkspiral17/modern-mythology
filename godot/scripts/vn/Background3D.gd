@@ -558,8 +558,8 @@ const CAMERA_PRESETS := {
 		"far": 1200.0,   # (2026-10-31) its far scenery stood past the 200 m default
 	},
 	"graustark_ruins": {
-		"scene": "res://scenes/locales/graustark.tscn",
-		"requires_glb": "res://assets/3d/locales/graustark.glb",
+		"scene": "res://scenes/locales/graustark_ruins.tscn",
+		"requires_glb": "res://assets/3d/locales/graustark_ruins.glb",
 		# THE RUIN QUARTER is at blender (−12..66, −300..−390) —
 		# sinkhole (10,−300), chalked wall (44,−374), rubble field
 		# (46,−368), cottage (50,−380), skyline shells + leaning
@@ -579,8 +579,8 @@ const CAMERA_PRESETS := {
 	},
 	"graustark_ruins_night": {
 		# (pass 741) vol5 ch17 n120-123, the Star's walk home past the sinkhole: 'The void was, tonight, finished asking.' The ruins played in day; the star night's sky of graustark_chalk_wall_star.
-		"scene": "res://scenes/locales/graustark.tscn",
-		"requires_glb": "res://assets/3d/locales/graustark.glb",
+		"scene": "res://scenes/locales/graustark_ruins.tscn",
+		"requires_glb": "res://assets/3d/locales/graustark_ruins.glb",
 		# THE RUIN QUARTER is at blender (−12..66, −300..−390) —
 		# sinkhole (10,−300), chalked wall (44,−374), rubble field
 		# (46,−368), cottage (50,−380), skyline shells + leaning
@@ -603,8 +603,8 @@ const CAMERA_PRESETS := {
 	},
 	"graustark_ruins_hermit": {
 		# vol5 ch9 at the sinkhole: Joanna's animals with her (Rumpus, the calico, the crow on the fence post behind her — 'The crow, behind her, took flight')
-		"scene": "res://scenes/locales/graustark.tscn",
-		"requires_glb": "res://assets/3d/locales/graustark.glb",
+		"scene": "res://scenes/locales/graustark_ruins.tscn",
+		"requires_glb": "res://assets/3d/locales/graustark_ruins.glb",
 		# THE RUIN QUARTER is at blender (−12..66, −300..−390) —
 		# sinkhole (10,−300), chalked wall (44,−374), rubble field
 		# (46,−368), cottage (50,−380), skyline shells + leaning
@@ -624,8 +624,8 @@ const CAMERA_PRESETS := {
 	},
 	# ── VOL 5 — Hermit — Joanna's chalked wall + the crow's perch ─
 	"graustark_chalk_wall": {
-		"scene": "res://scenes/locales/graustark.tscn",
-		"requires_glb": "res://assets/3d/locales/graustark.glb",
+		"scene": "res://scenes/locales/graustark_ruins.tscn",
+		"requires_glb": "res://assets/3d/locales/graustark_ruins.glb",
 		# West of the wall (blender 44,−374; verses on its −x face)
 		# looking EAST: the rusted I-beam (40.5,−371 — the crow's
 		# perch) crosses frame-left in the near ground, the chalk
@@ -650,8 +650,8 @@ const CAMERA_PRESETS := {
 	# alone, fuller; the Star's four charcoal verses are on the wall from
 	# here on (Verse_Star_*, suffixed).
 	"graustark_chalk_wall_star": {
-		"scene": "res://scenes/locales/graustark.tscn",
-		"requires_glb": "res://assets/3d/locales/graustark.glb",
+		"scene": "res://scenes/locales/graustark_ruins.tscn",
+		"requires_glb": "res://assets/3d/locales/graustark_ruins.glb",
 		"camera_origin": Vector3(35.20, 1.75, 370.40),
 		"camera_rotation": Vector3(-0.021, -2.023, 0.0),
 		"fov": 56.0,
@@ -665,8 +665,8 @@ const CAMERA_PRESETS := {
 	# "the small clean clarity she had earned on the wall last night". A low
 	# dawn sun behind the wall, the west sky's fill on the verses.
 	"graustark_chalk_wall_morning": {
-		"scene": "res://scenes/locales/graustark.tscn",
-		"requires_glb": "res://assets/3d/locales/graustark.glb",
+		"scene": "res://scenes/locales/graustark_ruins.tscn",
+		"requires_glb": "res://assets/3d/locales/graustark_ruins.glb",
 		"camera_origin": Vector3(35.20, 1.75, 370.40),
 		"camera_rotation": Vector3(-0.021, -2.023, 0.0),
 		"fov": 56.0,
@@ -678,8 +678,8 @@ const CAMERA_PRESETS := {
 	},
 	# ── VOL 5 — Star — the cottage (the annual offering) ─────────
 	"graustark_shotgun_interior": {
-		"scene": "res://scenes/locales/graustark.tscn",
-		"requires_glb": "res://assets/3d/locales/graustark.glb",
+		"scene": "res://scenes/locales/graustark_ruins.tscn",
+		"requires_glb": "res://assets/3d/locales/graustark_ruins.glb",
 		# (2026-10-10) INSIDE Joanna's patched shotgun house (blender x
 		# 50.6-54.4, y -383.5..-377; floor top 0.78): "She sat at her small
 		# desk — a door laid across two stacks of bricks" (ch9), "Lit the
@@ -687,8 +687,8 @@ const CAMERA_PRESETS := {
 		# of shot_wide_house: just inside the door, NE to the desk under the
 		# east window, the candle on it. Night: the candle practicals are
 		# the light; the Texas sun stays suffixed to the day presets.
-		"camera_origin": Vector3(51.60, 1.62, 382.95),
-		"camera_rotation": Vector3(-0.123, -0.493, 0.0),
+		"camera_origin": Vector3(51.45, 2.18, 382.95),
+		"camera_rotation": Vector3(-0.150, -0.560, 0.0),
 		"fov": 62.0,
 		# (graustark.tscn has a flat background and one shared sun across eight
 		# presets; the walls shield the room, so only ambient and fog go dark)

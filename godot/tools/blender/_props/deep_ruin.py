@@ -74,7 +74,7 @@ def chains(cut, step=1.):
 
 def brink(s, P, ring, f, z, drop, seed=0, top=(.30, .25, .20, 1), cols=((.50, .36, .24, 1), (.42, .30, .22, 1), (.60, .48, .34, 1), (.46, .40, .34, 1), (.66, .58, .46, 1), (.54, .42, .30, 1), (.72, .68, .58, 1))):
     """the wall under the edge: soil, then layers that stand out or are eaten back, down `drop(x, y)` metres"""
-    prof = [(0., 0., top), (.05, .02, top), (.11, -.30, top), (.17, -.16, cols[0]), (.24, .10, cols[0]), (.31, -.12, cols[1]), (.38, .06, cols[2]), (.47, .30, cols[2]), (.50, .02, cols[3]), (.60, .22, cols[3]), (.68, .46, cols[4]), (.72, .20, cols[1]), (.82, .44, cols[5]), (.90, .78, cols[6]), (.94, .52, cols[3]), (1.06, 1.10, cols[2])]
+    prof = [(.004, -.7, top), (.002, .01, top), (.05, .02, top), (.11, -.30, top), (.17, -.16, cols[0]), (.24, .10, cols[0]), (.31, -.12, cols[1]), (.38, .06, cols[2]), (.47, .30, cols[2]), (.50, .02, cols[3]), (.60, .22, cols[3]), (.68, .46, cols[4]), (.72, .20, cols[1]), (.82, .44, cols[5]), (.90, .78, cols[6]), (.94, .52, cols[3]), (1.06, 1.10, cols[2])]
     R, C = [], []; e = .25; N = []
     for x, y in P: gx, gy = f(x + e, y) - f(x - e, y), f(x, y + e) - f(x, y - e); L = math.hypot(gx, gy) or 1.; N.append((-gx / L, -gy / L))
     m = len(P)
@@ -86,7 +86,7 @@ def brink(s, P, ring, f, z, drop, seed=0, top=(.30, .25, .20, 1), cols=((.50, .3
         R.append(row); C.append(c)
     V = [p for r in R for p in r]; F, K = [], []
     for i in range(len(R) - 1):
-        for j in range(m - 1): F.append([i * m + j, i * m + j + 1, (i + 1) * m + j + 1, (i + 1) * m + j]); K.append(shade(C[i + 1], .84 + .34 * noise(j * .5, i * 1.3, seed + 8)))
+        for j in range(m - 1): F.append([(i + 1) * m + j, (i + 1) * m + j + 1, i * m + j + 1, i * m + j]); K.append(shade(C[i + 1], .84 + .34 * noise(j * .5, i * 1.3, seed + 8)))
     s.add(V, F, K, closed=False)
 
 

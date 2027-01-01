@@ -1,19 +1,491 @@
-{"title": "The ruins of Graustark", "order": 47, "preset": "graustark_ruins", "far": 400, "art": "assets/vn/plates/chapter_v5_ch17.jpg", "test": 1, "more": "The ruins of Graustark after the sinkhole: roofless shells of brick and stained concrete, doorways that open onto nothing but sky, rusted beams, heaps of rubble and glass, a broken striped tower with its top fallen beside it, Joanna's one patched house standing among them, a dead bridge overhead, puddles, a fractured skyline, and a big low moon behind bruised cloud. Paint the whole country round it as far as the first image shows it: north, past the dead bridge, open broken ground round the sinkhole and on its far side a line of empty concrete frames; west and east a street of tilted slabs between roofless brick and concrete shells, dead trees and leaning poles, with taller gutted frames behind; south the railway on a wooden trestle over the black bayou, cypresses, a dark treeline and the faint stacks of a refinery. The farther off, the paler, softer and simpler. Sepia, rust and violet, quiet, no fire. Any writing on the walls is faint and unreadable.", "reach": 420, "add": "land_ruins", "drop": ["Cloud_*"], "stand": [[60.5, 3, 391.8], [47.4, 1.7, 381.6], [61.5, 1.7, 374], [32, 1.7, 384]], "named": 6,
+{
+ "title": "The ruins of Graustark",
+ "order": 47,
+ "preset": "graustark_ruins",
+ "set": "graustark_ruins",
+ "art": "assets/vn/plates/chapter_v5_ch17.jpg",
+ "test": 1,
+ "far": 400,
+ "more": "The ruined quarter of Graustark round a great sinkhole, the whole of it in the open air: an old river town where the ground gave way. Roofless shells of red brick and stained concrete with stepped broken tops and doorways onto nothing but sky, heaps of brick, tilted slabs of street with dry grass in the joints, bare black trees, leaning poles with slack wires, a dead concrete road bridge on round legs with its middle fallen in, a collapsed bandstand, one small patched grey-green wooden house on brick piers with a tin roof, a blue tarp and a picket fence. The sinkhole is vast and deep: crumbling banks of brown soil and pale limestone layers going down into shadow, slabs of road and dead trees slid into it, black water at the bottom, piles of dug-out white limestone along its edge. Round it all a fractured skyline of empty concrete frames; south a black bayou with cypresses and reeds and an old railway on a wooden trestle. Late light under heavy bruised cloud, sepia, rust and violet, ink outlines, damp and still. The farther off, the paler, softer and simpler. Every picture, poster, paper, lamp, shelf and piece of furniture that belongs in this look already has its shape in the first image: paint each of them once, where its shape stands, and hang or add nothing else. Where the first image shows bare wall, floor or ceiling, it stays bare.",
+ "reach": 420,
+ "drop": [
+  "Rumpus_*",
+  "Joanna_Cat*",
+  "Star_Crow*",
+  "Roof_Crow*",
+  "Sinkhole_Crow*",
+  "Moon_Shard*",
+  "Receipt_Chip*"
+ ],
+ "stand": [
+  [
+   63.5,
+   3.2,
+   393.5
+  ],
+  [
+   13,
+   1.75,
+   337.8
+  ],
+  [
+   8.2,
+   4,
+   343.5
+  ],
+  [
+   19,
+   1.75,
+   344.6
+  ],
+  [
+   54.6,
+   1.55,
+   387.2
+  ],
+  [
+   57.2,
+   1.5,
+   384
+  ],
+  [
+   30,
+   1.8,
+   392
+  ]
+ ],
+ "once": [
+  {
+   "what": "the small patched wooden house",
+   "box": [
+    50.181,
+    0.415,
+    375.375,
+    54.819,
+    5.24,
+    383.842
+   ]
+  },
+  {
+   "what": "the collapsed bandstand",
+   "box": [
+    36.427,
+    -0.22,
+    381.95,
+    43.211,
+    3.53,
+    388.08
+   ]
+  },
+  {
+   "what": "the brick corner of the fallen building",
+   "box": [
+    35.58,
+    -0.42,
+    359.48,
+    46.52,
+    11.395,
+    368.22
+   ]
+  },
+  {
+   "what": "the bare rusted steel frame",
+   "box": [
+    39.43,
+    -0.335,
+    361.03,
+    43.37,
+    10.92,
+    365.031
+   ]
+  },
+  {
+   "what": "the rusted steel beam over the gutted shop",
+   "box": [
+    40.27,
+    -0.22,
+    364.43,
+    40.73,
+    3.241,
+    376.62
+   ]
+  },
+  {
+   "what": "the crumbling stone archway",
+   "box": [
+    21.74,
+    -0.22,
+    374.729,
+    24.664,
+    6.92,
+    380.83
+   ]
+  },
+  {
+   "what": "the fallen library shelves",
+   "box": [
+    9.368,
+    0.013,
+    371.867,
+    21.134,
+    2.205,
+    383.076
+   ]
+  },
+  {
+   "what": "the doorway that stands alone",
+   "box": [
+    59.18,
+    -0.42,
+    368.383,
+    63.522,
+    3.27,
+    370.915
+   ]
+  },
+  {
+   "what": "the fallen piece of the bridge",
+   "box": [
+    41.969,
+    -9.114,
+    346.851,
+    61.196,
+    5.142,
+    357.504
+   ]
+  },
+  {
+   "what": "half of a wooden house fallen into the gap",
+   "box": [
+    50.516,
+    -10.242,
+    362.058,
+    56.568,
+    -3.336,
+    371.868
+   ]
+  },
+  {
+   "what": "the picket fence and its gate",
+   "box": [
+    44.922,
+    -0.121,
+    376.935,
+    57.667,
+    1.161,
+    388.465
+   ]
+  },
+  {
+   "what": "the bed of green herbs",
+   "box": [
+    54.958,
+    -0.03,
+    378.558,
+    56.842,
+    0.25,
+    382.642
+   ]
+  },
+  {
+   "what": "the clothesline with three cloths",
+   "box": [
+    54.397,
+    -0.32,
+    382.677,
+    57.069,
+    2.175,
+    385.667
+   ]
+  },
+  {
+   "what": "the rain barrel",
+   "box": [
+    54.49,
+    -0.02,
+    382.79,
+    55.19,
+    3.359,
+    383.789
+   ]
+  },
+  {
+   "what": "the stagnant pool with an oily rainbow film",
+   "box": [
+    33.451,
+    0.002,
+    373.44,
+    36.314,
+    0.054,
+    377.892
+   ]
+  },
+  {
+   "what": "the old wire fence along the sinkhole",
+   "box": [
+    -18.459,
+    -0.32,
+    330.34,
+    39.76,
+    1.845,
+    342.639
+   ]
+  },
+  {
+   "what": "the wooden railway trestle",
+   "box": [
+    -106.02,
+    -2.078,
+    435.78,
+    158.96,
+    5.075,
+    440.22
+   ]
+  },
+  {
+   "what": "the rusted beam jutting from the ground",
+   "box": [
+    34.034,
+    -1.15,
+    355.959,
+    38.905,
+    4.102,
+    359.982
+   ]
+  }
+ ],
  "angles": [
-  {"name": "the ruins, the bridge and the broken town", "at": [63, 10.5, 404, -0.2, 0.66, 66]},
-  {"name": "across the ruins from the corner", "at": [60.5, 3.0, 391.8, -0.031, 0.811, 62]},
-  {"name": "the tower and its fallen lantern", "at": [48, 1.7, 394.8, 0.04, 0.74, 64]},
-  {"name": "the back of the patched house", "at": [61.5, 1.7, 373, 0.019, 2.15, 62]},
-  {"name": "between the tower and the shell", "at": [48.4, 1.7, 381.4, -0.021, 0.859, 64]},
-  {"name": "to the bridge and the far shell", "at": [46.8, 1.7, 376.5, 0.069, -0.544, 62]},
-  {"name": "down on the broken street and the brick shells", "at": [60.5, 3, 391.8, -0.55, -1.571, 68]},
-  {"name": "the open ground, the dead tree and the bridge's end", "at": [60.5, 5.4, 391.8, -0.3, -0.393, 70]},
-  {"name": "the fallen lantern, the tower and the railway", "at": [32, 4.1, 384, -0.3, -1.963, 70]},
-  {"name": "under the bridge from the side street", "at": [32, 1.7, 384, -0.05, 0.0, 68]},
-  {"name": "over the slabs to the trestle", "at": [60.5, 3, 391.8, -0.55, -3.142, 68]},
-  {"name": "across the street to the railway and the cypresses", "at": [32, 1.7, 384, -0.05, -3.142, 68]},
-  {"name": "behind the tower, the shells to the west", "at": [47.4, 4.1, 381.6, -0.3, 1.963, 70]},
-  {"name": "up at the bridge", "at": [61.5, 1.7, 374, 0.5, 0.393, 68]},
-  {"name": "the shells to the east", "at": [61.5, 1.7, 374, -0.05, -2.356, 68]},
-  {"name": "along the patched house to its gate", "at": [47.4, 1.7, 381.6, -0.05, -2.356, 68]}],
- "look": [[60.5, 3.0, 391.8, -0.031, 0.811, 54], [61.08, 3.07, 390.14, -0.038, 0.947, 54], [59.39, 2.95, 390.41, -0.031, 0.834, 54], [58.93, 3.1, 392.52, -0.041, 0.676, 54]]}
+  {
+   "name": "the ruins from the corner, high",
+   "at": [
+    65.0,
+    8.0,
+    399.5,
+    -0.2,
+    0.7,
+    68.0
+   ]
+  },
+  {
+   "name": "across the yard to the broken town",
+   "at": [
+    63.5,
+    3.2,
+    393.5,
+    -0.037,
+    0.653,
+    62.0
+   ]
+  },
+  {
+   "name": "over the sinkhole from its edge",
+   "at": [
+    13.0,
+    1.8,
+    338.6,
+    -0.16,
+    0.09,
+    78.0
+   ]
+  },
+  {
+   "name": "down into the sinkhole",
+   "at": [
+    8.2,
+    5.0,
+    341.5,
+    -0.62,
+    -0.05,
+    80.0
+   ]
+  },
+  {
+   "name": "the sinkhole from the east",
+   "at": [
+    49.0,
+    3.4,
+    318.0,
+    -0.22,
+    1.45,
+    78.0
+   ]
+  },
+  {
+   "name": "the sinkhole from the far side",
+   "at": [
+    12.0,
+    3.0,
+    261.0,
+    -0.25,
+    3.1,
+    78.0
+   ]
+  },
+  {
+   "name": "the sinkhole from the west",
+   "at": [
+    -29.0,
+    3.0,
+    300.0,
+    -0.25,
+    -1.7,
+    78.0
+   ]
+  },
+  {
+   "name": "the gap behind the patched house",
+   "at": [
+    57.6,
+    2.6,
+    374.4,
+    -0.5,
+    0.45,
+    78.0
+   ]
+  },
+  {
+   "name": "the bandstand and the old street",
+   "at": [
+    43.2,
+    1.9,
+    392.4,
+    -0.02,
+    0.75,
+    76.0
+   ]
+  },
+  {
+   "name": "the old street to the west",
+   "at": [
+    29.5,
+    2.2,
+    395.0,
+    -0.06,
+    1.57,
+    76.0
+   ]
+  },
+  {
+   "name": "the old street to the east",
+   "at": [
+    66.0,
+    2.2,
+    395.0,
+    -0.03,
+    -1.57,
+    76.0
+   ]
+  },
+  {
+   "name": "over the side street to the gutted shop",
+   "at": [
+    28.9,
+    2.04,
+    390.076,
+    -0.042,
+    -0.703,
+    80.0
+   ]
+  },
+  {
+   "name": "the patched house from its gate",
+   "at": [
+    53.4,
+    1.7,
+    392.8,
+    0.02,
+    0.12,
+    74.0
+   ]
+  },
+  {
+   "name": "the yard and the back of the house",
+   "at": [
+    60.4,
+    2.264,
+    374.6,
+    -0.284,
+    3.003,
+    62.03
+   ]
+  },
+  {
+   "name": "the doorway onto nothing",
+   "at": [
+    62.6,
+    1.7,
+    363.0,
+    -0.02,
+    2.85,
+    76.0
+   ]
+  },
+  {
+   "name": "up under the dead bridge",
+   "at": [
+    29.627,
+    1.857,
+    345.214,
+    0.276,
+    -2.35,
+    80.0
+   ]
+  },
+  {
+   "name": "the library and the archway",
+   "at": [
+    27.0,
+    1.8,
+    376.5,
+    0.02,
+    1.35,
+    76.0
+   ]
+  },
+  {
+   "name": "south to the trestle and the bayou",
+   "at": [
+    31.0,
+    2.4,
+    400.5,
+    -0.05,
+    3.14,
+    78.0
+   ]
+  }
+ ],
+ "look": [
+  [
+   65.0,
+   8.0,
+   399.5,
+   -0.20500000000000002,
+   0.7,
+   54
+  ],
+  [
+   65.3,
+   8.06,
+   399.85,
+   -0.20500000000000002,
+   0.7799999999999999,
+   54
+  ],
+  [
+   65.5,
+   7.97,
+   399.3,
+   -0.20500000000000002,
+   0.73,
+   54
+  ],
+  [
+   64.8,
+   8.1,
+   399.8,
+   -0.20500000000000002,
+   0.61,
+   54
+  ]
+ ]
+}
