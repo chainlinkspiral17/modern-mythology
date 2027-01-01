@@ -1,0 +1,284 @@
+{
+ "_note": "St. Jude's Acadian Church on a Sunday in 1990-something, for chapter 5 of Major Arcana. Metres: the porch's middle is x 0, its doors z -9.7, the street z 1 to 8, north is -z. The set's own x -200, z -176 is 0 here.",
+ "light_bodies": true, "splat": "res://assets/3d/splats/v5_new_orleans_office.walk.bin",
+ "wings_only": true,
+ "light": {
+  "ambient": [
+   0.86,
+   0.76,
+   0.66
+  ],
+  "ambient_energy": 0.8,
+  "lamps": [
+   {
+    "at": [
+     9,
+     7,
+     9
+    ],
+    "color": [
+     1,
+     0.8,
+     0.54
+    ],
+    "energy": 2.4,
+    "range": 30
+   },
+   {
+    "at": [
+     0,
+     3.2,
+     -7.0
+    ],
+    "color": [
+     1,
+     0.72,
+     0.42
+    ],
+    "energy": 0.5,
+    "range": 5
+   }
+  ]
+ },
+ "cast": {
+  "maya": {
+   "model": "maya_daigle_age7_live",
+   "at": [
+    0,
+    0,
+    30
+   ],
+   "yaw": 0,
+   "here": false,
+   "give": 0.12,
+   "times": 0.66,
+   "mood": "neutral",
+   "lift": 0.14
+  },
+  "jimmy": {
+   "model": "jimmy_daigle_live",
+   "at": [
+    0,
+    0,
+    30
+   ],
+   "yaw": 0,
+   "here": false,
+   "give": 0.12,
+   "mood": "tired",
+   "lift": 0.14
+  },
+  "paul": {
+   "model": "quentin_paul_live",
+   "at": [
+    0,
+    0,
+    30
+   ],
+   "yaw": 0,
+   "here": false,
+   "give": 0.12,
+   "mood": "firm",
+   "lift": 0.14
+  },
+  "terry": {
+   "model": "aunt_terry_live",
+   "at": [
+    0,
+    0,
+    30
+   ],
+   "yaw": 0,
+   "here": false,
+   "give": 0.12,
+   "mood": "happy",
+   "lift": 0.12
+  },
+  "lady": {
+   "model": "aunt_terry_live",
+   "at": [
+    0,
+    0,
+    30
+   ],
+   "yaw": 0,
+   "here": false,
+   "give": 0.12,
+   "face": false,
+   "tint": [
+    0.95,
+    0.78,
+    0.8
+   ],
+   "lift": 0.1
+  },
+  "suit": {
+   "model": "guest_suit_live",
+   "at": [
+    0,
+    0,
+    30
+   ],
+   "yaw": 0,
+   "here": false,
+   "give": 0.12,
+   "face": false,
+   "tint": [
+    0.82,
+    0.8,
+    0.78
+   ],
+   "lift": 0.1
+  },
+  "karras": {
+   "model": "guest_karras_live",
+   "at": [
+    0,
+    0,
+    30
+   ],
+   "yaw": 0,
+   "here": false,
+   "give": 0.12,
+   "face": false,
+   "tint": [
+    0.86,
+    0.84,
+    0.84
+   ],
+   "lift": 0.1
+  },
+  "hurst": {
+   "model": "guest_phone_live",
+   "at": [
+    0,
+    0,
+    30
+   ],
+   "yaw": 0,
+   "here": false,
+   "give": 0.12,
+   "face": false,
+   "tint": [
+    0.86,
+    0.8,
+    0.74
+   ],
+   "lift": 0.1
+  },
+  "vb": {
+   "model": "van_man_b_live",
+   "at": [
+    0,
+    0,
+    30
+   ],
+   "yaw": 0,
+   "here": false,
+   "give": 0.12,
+   "face": false,
+   "tint": [
+    1,
+    0.93,
+    0.9
+   ],
+   "lift": 0.1
+  }
+ },
+ "wings": {
+  "out": {
+   "real": "v5_st_jude",
+   "near": 0.5,
+   "lawn": 0.6,
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "both": false,
+   "look": {
+    "wet": 0.22
+   },
+   "light": {
+    "ambient": [
+     0.86,
+     0.76,
+     0.66
+    ],
+    "ambient_energy": 0.8,
+    "lamps": [
+     {
+      "at": [
+       9,
+       7,
+       9
+      ],
+      "color": [
+       1,
+       0.8,
+       0.54
+      ],
+      "energy": 2.4,
+      "range": 30
+     },
+     {
+      "at": [
+       0,
+       3.2,
+       -7.0
+      ],
+      "color": [
+       1,
+       0.72,
+       0.42
+      ],
+      "energy": 0.5,
+      "range": 5
+     }
+    ]
+   },
+   "ground": [
+    [
+     -3.05,
+     -16,
+     2.95,
+     -9.7,
+     0.49,
+     0.49
+    ],
+    [
+     -3.05,
+     -9.7,
+     2.95,
+     -3.35,
+     0.49,
+     0.49
+    ],
+    [
+     -3.05,
+     -3.35,
+     2.95,
+     -2.85,
+     0.31,
+     0.31
+    ],
+    [
+     -40,
+     -2.85,
+     40,
+     0.9,
+     0.125,
+     0.125
+    ],
+    [
+     -40,
+     0.9,
+     40,
+     8.6,
+     -0.02,
+     -0.02
+    ]
+   ]
+  }
+ }
+}

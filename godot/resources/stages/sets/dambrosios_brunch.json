@@ -1,0 +1,577 @@
+{
+ "_note": "D'Ambrosio's dining room late on a Sunday morning (tools/splat/dambrosios/day.py): the same real room, its lamps low and the river by day in the windows. The service bar past the hall is the way to the kitchen.",
+ "light_bodies": true, "splat": "res://assets/3d/splats/v5_dambrosios_day.walk.bin",
+ "brush": false,
+ "light": {
+  "ambient": [
+   0.5,
+   0.48,
+   0.46
+  ],
+  "ambient_energy": 0.62,
+  "lamps": [
+   {
+    "at": [
+     -12.2,
+     2.25,
+     3.2
+    ],
+    "color": [
+     1.0,
+     0.68,
+     0.38
+    ],
+    "energy": 0.504,
+    "range": 5.0
+   },
+   {
+    "at": [
+     -13.6,
+     1.05,
+     3.0
+    ],
+    "color": [
+     1.0,
+     0.62,
+     0.3
+    ],
+    "energy": 0.06,
+    "range": 2.2
+   },
+   {
+    "at": [
+     -10.6,
+     2.25,
+     2.6
+    ],
+    "color": [
+     1.0,
+     0.66,
+     0.36
+    ],
+    "energy": 0.462,
+    "range": 3.4
+   },
+   {
+    "at": [
+     -14.6,
+     1.7,
+     3.0
+    ],
+    "color": [
+     0.46,
+     0.52,
+     0.72
+    ],
+    "energy": 0.059,
+    "range": 2.6
+   },
+   {
+    "at": [
+     -9.6,
+     1.6,
+     2.9
+    ],
+    "color": [
+     1.0,
+     0.68,
+     0.38
+    ],
+    "energy": 0.42,
+    "range": 2.8
+   },
+   {
+    "at": [
+     -11.15,
+     1.55,
+     0.35
+    ],
+    "color": [
+     1.0,
+     0.68,
+     0.38
+    ],
+    "energy": 0.483,
+    "range": 2.6
+   },
+   {
+    "at": [
+     -12.3,
+     2.3,
+     -0.6
+    ],
+    "color": [
+     1.0,
+     0.66,
+     0.36
+    ],
+    "energy": 0.462,
+    "range": 3.4
+   },
+   {
+    "at": [
+     -12.2,
+     2.2,
+     -2.4
+    ],
+    "color": [
+     1.0,
+     0.62,
+     0.32
+    ],
+    "energy": 0.63,
+    "range": 3.2
+   },
+   {
+    "at": [
+     -11.33,
+     1.4,
+     3.85
+    ],
+    "color": [
+     1.0,
+     0.64,
+     0.34
+    ],
+    "energy": 0.315,
+    "range": 1.8
+   },
+   {
+    "at": [
+     -15.3,
+     1.9,
+     2.6
+    ],
+    "color": [
+     0.92,
+     0.96,
+     1.0
+    ],
+    "energy": 2.0,
+    "range": 6.5
+   },
+   {
+    "at": [
+     -15.3,
+     1.9,
+     4.9
+    ],
+    "color": [
+     0.92,
+     0.96,
+     1.0
+    ],
+    "energy": 2.0,
+    "range": 6.5
+   },
+   {
+    "at": [
+     -10.1,
+     1.8,
+     -0.2
+    ],
+    "color": [
+     0.92,
+     0.96,
+     1.0
+    ],
+    "energy": 0.8,
+    "range": 3.6
+   }
+  ],
+  "sky": [
+   0.7,
+   0.785,
+   0.85
+  ]
+ },
+ "shine": [
+  {
+   "at": [
+    -12.0,
+    2.46,
+    3.5
+   ],
+   "colour": [
+    1,
+    0.55,
+    0.22
+   ],
+   "much": 0.56
+  },
+  {
+   "at": [
+    -14.62,
+    2.02,
+    1.17
+   ],
+   "colour": [
+    1,
+    0.55,
+    0.22
+   ],
+   "much": 0.21
+  },
+  {
+   "at": [
+    -11.55,
+    2.02,
+    5.88
+   ],
+   "colour": [
+    1,
+    0.55,
+    0.22
+   ],
+   "much": 0.21
+  },
+  {
+   "at": [
+    -13.95,
+    2.02,
+    5.88
+   ],
+   "colour": [
+    1,
+    0.55,
+    0.22
+   ],
+   "much": 0.21
+  },
+  {
+   "at": [
+    -9.35,
+    2.02,
+    5.88
+   ],
+   "colour": [
+    1,
+    0.55,
+    0.22
+   ],
+   "much": 0.21
+  },
+  {
+   "at": [
+    -12.49,
+    0.93,
+    2.44
+   ],
+   "colour": [
+    1,
+    0.55,
+    0.22
+   ],
+   "much": 0.087
+  },
+  {
+   "at": [
+    -13.52,
+    0.93,
+    3.13
+   ],
+   "colour": [
+    1,
+    0.55,
+    0.22
+   ],
+   "much": 0.087
+  },
+  {
+   "at": [
+    -13.22,
+    0.93,
+    4.3
+   ],
+   "colour": [
+    1,
+    0.55,
+    0.22
+   ],
+   "much": 0.087
+  },
+  {
+   "at": [
+    -11.21,
+    0.93,
+    3.94
+   ],
+   "colour": [
+    1,
+    0.55,
+    0.22
+   ],
+   "much": 0.087
+  },
+  {
+   "at": [
+    -12.2,
+    2.6,
+    -0.35
+   ],
+   "colour": [
+    1,
+    0.55,
+    0.22
+   ],
+   "much": 0.28
+  },
+  {
+   "at": [
+    -12.05,
+    2.45,
+    -2.6
+   ],
+   "colour": [
+    1,
+    0.55,
+    0.22
+   ],
+   "much": 0.28
+  },
+  {
+   "at": [
+    -9.32,
+    1.32,
+    4.62
+   ],
+   "colour": [
+    1,
+    0.55,
+    0.22
+   ],
+   "much": 0.14
+  }
+ ],
+ "life": {
+  "grain": 0.45,
+  "lights": [
+   {
+    "at": [
+     -12.49,
+     0.9,
+     2.44
+    ],
+    "reach": 0.45,
+    "kind": "flame",
+    "much": 0.072
+   },
+   {
+    "at": [
+     -13.52,
+     0.9,
+     3.13
+    ],
+    "reach": 0.45,
+    "kind": "flame",
+    "much": 0.072
+   },
+   {
+    "at": [
+     -13.22,
+     0.9,
+     4.3
+    ],
+    "reach": 0.45,
+    "kind": "flame",
+    "much": 0.072
+   },
+   {
+    "at": [
+     -11.21,
+     0.9,
+     3.94
+    ],
+    "reach": 0.45,
+    "kind": "flame",
+    "much": 0.072
+   },
+   {
+    "at": [
+     -14.1,
+     0.9,
+     1.9
+    ],
+    "reach": 0.45,
+    "kind": "flame",
+    "much": 0.072
+   },
+   {
+    "at": [
+     -10.09,
+     0.9,
+     1.76
+    ],
+    "reach": 0.45,
+    "kind": "flame",
+    "much": 0.072
+   },
+   {
+    "at": [
+     -14.04,
+     0.9,
+     5.3
+    ],
+    "reach": 0.45,
+    "kind": "flame",
+    "much": 0.072
+   },
+   {
+    "at": [
+     -9.94,
+     0.9,
+     5.24
+    ],
+    "reach": 0.45,
+    "kind": "flame",
+    "much": 0.072
+   }
+  ],
+  "dust": [
+   {
+    "from": [
+     -14.4,
+     0.8,
+     1.4
+    ],
+    "to": [
+     -10,
+     2.3,
+     5.6
+    ],
+    "count": 90
+   }
+  ]
+ },
+ "cast": {
+  "gloria": {
+   "model": "gloria_reyes_live",
+   "at": [
+    0,
+    0,
+    30
+   ],
+   "yaw": 0,
+   "here": false,
+   "give": 0.12,
+   "mood": "tired",
+   "lift": 0.14
+  },
+  "hector": {
+   "model": "hector_live",
+   "at": [
+    0,
+    0,
+    30
+   ],
+   "yaw": 0,
+   "here": false,
+   "give": 0.12,
+   "mood": "neutral",
+   "lift": 0.14
+  },
+  "paul": {
+   "model": "quentin_paul_live",
+   "at": [
+    0,
+    0,
+    30
+   ],
+   "yaw": 0,
+   "here": false,
+   "give": 0.12,
+   "mood": "firm",
+   "lift": 0.14
+  },
+  "karras": {
+   "model": "guest_karras_live",
+   "at": [
+    0,
+    0,
+    30
+   ],
+   "yaw": 0,
+   "here": false,
+   "give": 0.12,
+   "face": false,
+   "tint": [
+    0.86,
+    0.84,
+    0.84
+   ],
+   "lift": 0.1
+  },
+  "suit": {
+   "model": "guest_suit_live",
+   "at": [
+    0,
+    0,
+    30
+   ],
+   "yaw": 0,
+   "here": false,
+   "give": 0.12,
+   "face": false,
+   "tint": [
+    0.82,
+    0.8,
+    0.78
+   ],
+   "lift": 0.1
+  },
+  "hurst": {
+   "model": "guest_phone_live",
+   "at": [
+    0,
+    0,
+    30
+   ],
+   "yaw": 0,
+   "here": false,
+   "give": 0.12,
+   "face": false,
+   "tint": [
+    0.86,
+    0.8,
+    0.74
+   ],
+   "lift": 0.1
+  },
+  "vb": {
+   "model": "van_man_b_live",
+   "at": [
+    0,
+    0,
+    30
+   ],
+   "yaw": 0,
+   "here": false,
+   "give": 0.12,
+   "face": false,
+   "tint": [
+    1,
+    0.93,
+    0.9
+   ],
+   "lift": 0.1
+  },
+  "lady": {
+   "model": "aunt_terry_live",
+   "at": [
+    0,
+    0,
+    30
+   ],
+   "yaw": 0,
+   "here": false,
+   "give": 0.12,
+   "face": false,
+   "tint": [
+    0.95,
+    0.78,
+    0.8
+   ],
+   "lift": 0.1
+  }
+ }
+}
