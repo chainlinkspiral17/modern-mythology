@@ -175,7 +175,6 @@ func _rebuild() -> void:
 			var dev_btn2 := Button.new()
 			dev_btn2.text = "(dev) unlock TAROT GAUNTLET"
 			dev_btn2.flat = true
-			dev_btn2.focus_mode = Control.FOCUS_NONE
 			_apply_font(dev_btn2, SkinDB.F_CINZEL, 9, Color(0.42, 0.42, 0.42, 0.85))
 			dev_btn2.pressed.connect(func() -> void:
 				SaveSystem.mark_unlocked("tarot_gauntlet:menu_unlocked")
@@ -451,34 +450,10 @@ func _make_community_planned_tile() -> Control:
 
 
 # ── Tarot Gauntlet menu tile (gallery games row) ────────────────
-# Surfaces the wave-1 arcana as a consolidated menu — clicking the
-# tile opens a chapter picker that lists each authored arcana and
-# its scenarios. The per-arcana visualizers in the gallery still
-# work; this is the consolidated entry for players who want to
-# jump straight to a chapter without finding the arcana first.
-
-const GAUNTLET_ARCANA_INDEX := [
-	{"arcana": "fool",       "title": "0 · THE FOOL",            "host": "John Frank · the diner",          "location": "diner_interior",  "hand": "fool",       "scenarios_const": "FOOL_SCENARIOS"},
-	{"arcana": "magician",   "title": "I · THE MAGICIAN",        "host": "Frasier Temple · the cathedral",  "location": "cathedral",       "hand": "magician",   "scenarios_const": "MAGICIAN_SCENARIOS"},
-	{"arcana": "priestess",  "title": "II · THE HIGH PRIESTESS", "host": "Elicia Temple · the booth",       "location": "bungalow",        "hand": "priestess",  "scenarios_const": "PRIESTESS_SCENARIOS"},
-	{"arcana": "empress",    "title": "III · THE EMPRESS",       "host": "Nicola · the riverboat",          "location": "riverboat",       "hand": "empress",    "scenarios_const": "EMPRESS_SCENARIOS"},
-	{"arcana": "emperor",    "title": "IV · THE EMPEROR",        "host": "Dante · the office",              "location": "dante_office",    "hand": "emperor",    "scenarios_const": "EMPEROR_SCENARIOS"},
-	{"arcana": "hierophant", "title": "V · THE HIEROPHANT",      "host": "Sysop · ember.ash.rest.bbs",      "location": "rectory",         "hand": "hierophant", "scenarios_const": "HIEROPHANT_SCENARIOS"},
-	{"arcana": "lovers",     "title": "VI · THE LOVERS",         "host": "Sasha & Reed · the apartment",    "location": "apartment",       "hand": "lovers",     "scenarios_const": "LOVERS_SCENARIOS"},
-	{"arcana": "chariot",    "title": "VII · THE CHARIOT",       "host": "Cora · the midnight bus",         "location": "bus_interior",    "hand": "chariot",    "scenarios_const": "CHARIOT_SCENARIOS"},
-]
-
-# The wave-2 arcana (VIII-XXI) — content is stub-level (5 cards, 3-4
-# visitors, 1 setup each). Listed as dim placeholders so the menu
-# shows the full arc but they're not playable yet.
-const GAUNTLET_WAVE2_PLACEHOLDERS := [
-	"VIII · STRENGTH", "IX · THE HERMIT", "X · WHEEL OF FORTUNE",
-	"XI · JUSTICE", "XII · THE HANGED MAN", "XIII · DEATH",
-	"XIV · TEMPERANCE", "XV · THE DEVIL", "XVI · THE TOWER",
-	"XVII · THE STAR", "XVIII · THE MOON", "XIX · THE SUN",
-	"XX · JUDGEMENT", "XXI · THE WORLD",
-]
-
+# Clicking it opens the gauntlet's front page (_open_gauntlet): every
+# card, the nights and the scenarios it has. The per-arcana
+# visualizers in the gallery still work; this is the one entry for
+# players who want to get to a card without finding it first.
 
 func _make_tarot_gauntlet_tile() -> Control:
 	# Black + gold tile (vs CP's phosphor green) — visually distinct
@@ -510,19 +485,19 @@ func _make_tarot_gauntlet_tile() -> Control:
 	_apply_font(label, SkinDB.F_CINZEL, 14, C_GOLD)
 	vbox.add_child(label)
 	var sub := Label.new()
-	sub.text = "twenty-two chapters · pick a shift"
+	sub.text = "twenty-two cards · pick a night"
 	sub.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	sub.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_apply_font(sub, SkinDB.F_CINZEL, 9, Color(C_GOLD.r, C_GOLD.g, C_GOLD.b, 0.55))
 	vbox.add_child(sub)
 	var count := Label.new()
-	# Show how many chapters are playable today.
-	count.text = "[ %d / 22 unlocked ]" % GAUNTLET_ARCANA_INDEX.size()
+	var deck := load("res://scripts/gauntlet/Deck.gd") as GDScript
+	count.text = "[ %d / 22 collected ]" % (deck.get("ORDER") as Array).filter(func(c: String) -> bool: return GauntletState.has_card(c)).size()
 	count.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	count.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_apply_font(count, SkinDB.F_CINZEL, 8, Color(C_GOLD.r, C_GOLD.g, C_GOLD.b, 0.42))
 	vbox.add_child(count)
-	tile.pressed.connect(_open_gauntlet_chapter_picker)
+	tile.pressed.connect(func() -> void: _open_gauntlet())
 	return tile
 
 
@@ -651,138 +626,39 @@ func _make_daily_draw_tile() -> Control:
 	return tile
 
 
-func _scenarios_for_arcana(scenarios_const_name: String) -> Array:
-	# Look up the right constant by name. GDScript doesn't expose
-	# script-level constants by string lookup natively, so we map here.
-	match scenarios_const_name:
-		"FOOL_SCENARIOS":       return FOOL_SCENARIOS
-		"MAGICIAN_SCENARIOS":   return MAGICIAN_SCENARIOS
-		"PRIESTESS_SCENARIOS":  return PRIESTESS_SCENARIOS
-		"EMPRESS_SCENARIOS":    return EMPRESS_SCENARIOS
-		"EMPEROR_SCENARIOS":    return EMPEROR_SCENARIOS
-		"HIEROPHANT_SCENARIOS": return HIEROPHANT_SCENARIOS
-		"LOVERS_SCENARIOS":     return LOVERS_SCENARIOS
-		"CHARIOT_SCENARIOS":    return CHARIOT_SCENARIOS
-	return []
-
-
-func _open_gauntlet_chapter_picker() -> void:
-	var dlg := AcceptDialog.new()
-	dlg.title = "TAROT GAUNTLET · pick a chapter"
-	dlg.min_size = Vector2(720, 600)
-	dlg.get_ok_button().text = "back to gallery"
-	var scroll := ScrollContainer.new()
-	scroll.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	scroll.custom_minimum_size = Vector2(700, 560)
-	dlg.add_child(scroll)
-	var col := VBoxContainer.new()
-	col.add_theme_constant_override("separation", 14)
-	col.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	scroll.add_child(col)
-	_add_room_entry(col, dlg)
-	for entry in GAUNTLET_ARCANA_INDEX:
-		var ed: Dictionary = entry as Dictionary
-		var arcana_id: String = String(ed["arcana"])
-		# Section header
-		var hdr := Label.new()
-		hdr.text = String(ed["title"])
-		hdr.add_theme_font_size_override("font_size", 13)
-		hdr.add_theme_color_override("font_color", C_GOLD)
-		col.add_child(hdr)
-		var host_lbl := Label.new()
-		host_lbl.text = String(ed["host"])
-		host_lbl.add_theme_font_size_override("font_size", 12)
-		host_lbl.add_theme_color_override("font_color", Color(C_GOLD.r, C_GOLD.g, C_GOLD.b, 0.55))
-		col.add_child(host_lbl)
-		# Scenarios as buttons.
-		var scenarios: Array = _scenarios_for_arcana(String(ed["scenarios_const"]))
-		for scn in scenarios:
-			var scd: Dictionary = scn as Dictionary
-			var btn := Button.new()
-			btn.text = "  ▸  %s   ·   %s" % [String(scd.get("title", "")), String(scd.get("subtitle", ""))]
-			btn.alignment = HORIZONTAL_ALIGNMENT_LEFT
-			btn.flat = true
-			btn.focus_mode = Control.FOCUS_NONE
-			btn.add_theme_font_size_override("font_size", 12)
-			btn.add_theme_color_override("font_color", C_TXT)
-			var location: String = String(ed["location"])
-			var hand_override: String = String(scd.get("hand_override", ed["hand"]))
-			var scenario_id: String = String(scd.get("id", "the_leap"))
-			var reversed: bool = bool(scd.get("reversed", false))
-			var arcana_cap: String = arcana_id
-			btn.pressed.connect(func() -> void:
-				dlg.queue_free()
-				_launch_gauntlet(null, arcana_cap, location, hand_override, scenario_id, reversed))
-			col.add_child(btn)
-			# Flavor (dim).
-			if String(scd.get("flavor", "")) != "":
-				var fl := Label.new()
-				fl.text = "        " + String(scd["flavor"])
-				fl.add_theme_font_size_override("font_size", 12)
-				fl.add_theme_color_override("font_color", Color(C_TXT.r, C_TXT.g, C_TXT.b, 0.55))
-				fl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-				col.add_child(fl)
-		var rule := ColorRect.new()
-		rule.color = Color(C_GOLD.r, C_GOLD.g, C_GOLD.b, 0.18)
-		rule.custom_minimum_size = Vector2(0, 1)
-		col.add_child(rule)
-	# Wave-2 placeholders (dim, no buttons).
-	var w2_header := Label.new()
-	w2_header.text = "TO BE AUTHORED · WAVE 2"
-	w2_header.add_theme_font_size_override("font_size", 12)
-	w2_header.add_theme_color_override("font_color", Color(C_GOLD.r, C_GOLD.g, C_GOLD.b, 0.42))
-	col.add_child(w2_header)
-	for placeholder in GAUNTLET_WAVE2_PLACEHOLDERS:
-		var pl := Label.new()
-		pl.text = "  " + String(placeholder)
-		pl.add_theme_font_size_override("font_size", 12)
-		pl.add_theme_color_override("font_color", Color(C_TXT.r, C_TXT.g, C_TXT.b, 0.35))
-		col.add_child(pl)
-	dlg.add_to_group("ui")
-	add_child(dlg)
-	dlg.popup_centered()
-
-
-# The rebuilt gauntlet (Andy, 2027-01-01: "a rebuilt tarot gauntlet starting with the diner … FPS view"): the diner itself, from inside.
-# The older scenarios stand under it as they were.
+# The gauntlet's front page (Andy, 2027-01-01: "design a better layout for the tarot gauntlet splash screen/jump off menu"): all
+# twenty-two cards on the diner's counter, what each has to play, and which are yours. It is GauntletRoom's own first screen, so a night
+# starts from it without loading anything twice. The older scenarios are picked there too, and come back to it.
 const GAUNTLET_ROOM := "res://scenes/games/gauntlet_room/GauntletRoom.tscn"
 
-func _add_room_entry(col: VBoxContainer, dlg: AcceptDialog) -> void:
-	var hdr := Label.new()
-	hdr.text = "THE FOOL, REBUILT · FROM INSIDE THE DINER"
-	hdr.add_theme_font_size_override("font_size", 15)
-	hdr.add_theme_color_override("font_color", C_GOLD)
-	col.add_child(hdr)
-	var ready_here: bool = (load("res://scripts/gauntlet/GauntletRoom.gd") as GDScript).call("there")
-	var btn := Button.new()
-	btn.text = "  ▸  The Leap   ·   D'Ambrosio's, 3:47 AM. The first night is guided"
-	btn.alignment = HORIZONTAL_ALIGNMENT_LEFT
-	btn.disabled = not ready_here
-	btn.add_theme_font_size_override("font_size", 16)
-	btn.add_theme_color_override("font_color", C_TXT)
-	btn.pressed.connect(func() -> void:
-		dlg.queue_free()
-		_launch_gauntlet_room())
-	col.add_child(btn)
-	if not ready_here:
-		var why := Label.new()
-		why.text = "        Its diner isn't on this machine yet: start the game with play.sh once, and it is fetched and built."
-		why.add_theme_font_size_override("font_size", 12)
-		why.add_theme_color_override("font_color", Color(C_TXT.r, C_TXT.g, C_TXT.b, 0.55))
-		col.add_child(why)
-	var rule := ColorRect.new()
-	rule.color = Color(C_GOLD.r, C_GOLD.g, C_GOLD.b, 0.45)
-	rule.custom_minimum_size = Vector2(0, 1)
-	col.add_child(rule)
-
-
-func _launch_gauntlet_room() -> void:
+func _open_gauntlet(card: String = "fool") -> void:
 	var game: Control = (load(GAUNTLET_ROOM) as PackedScene).instantiate()
+	game.set("card", card)
 	game.z_index = 30
 	add_child(game)
 	game.connect("game_ended", func(_outcome: String, _summary: Dictionary) -> void:
-		game.queue_free())
+		game.queue_free()
+		open())
+	game.connect("older_wanted", func(s: Dictionary) -> void:
+		game.queue_free()
+		_play_older(s))
+
+
+func _play_older(s: Dictionary) -> void:
+	await get_tree().process_frame      # the room is gone before the board comes: two 3D trees in one frame crashed the Deck's renderer
+	await get_tree().process_frame
+	if not is_inside_tree():
+		return
+	var game: Control = TAROT_GAUNTLET_SCENE.instantiate()
+	game.call("start_scenario", String(s["arcana"]), String(s["location"]), String(s["hand"]), String(s["id"]))
+	game.z_index = 30
+	add_child(game)
+	game.connect("game_ended", func(_outcome: String, _summary: Dictionary) -> void:
+		game.queue_free()
+		await get_tree().process_frame
+		await get_tree().process_frame
+		if is_inside_tree():
+			_open_gauntlet(String(s["arcana"])))
 
 
 func _launch_community_planned() -> void:

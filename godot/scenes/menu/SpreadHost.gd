@@ -21,7 +21,6 @@ signal closed
 const TAROT_GAUNTLET_SCENE := preload("res://scenes/games/TarotGauntletGame.tscn")
 const GAMES_ROOT := "res://resources/games/"
 const CORE_DECK_PATH := "res://resources/games/framework/action_tableau_core.json"
-const CARD_ART_DIR := "res://resources/games/gauntlet_cards/"
 const NON_ARCANA_DIRS := ["framework", "hands", "locations", "gauntlet_cards",
 		"community_planned", "vol7"]
 
@@ -244,11 +243,8 @@ func _on_daily_ended(outcome: String, _summary: Dictionary) -> void:
 	_render_daily(outcome)
 
 
-func _card_art(arcana: String, size: Vector2i) -> Texture2D:
-	var hero := HeroImage.new()
-	if not hero.load_from(CARD_ART_DIR + arcana + ".json"):
-		return null
-	return hero.texture(size)
+func _card_art(arcana: String, _size: Vector2i) -> Texture2D:
+	return (load("res://scripts/gauntlet/Deck.gd") as GDScript).call("face", arcana) as Texture2D   # one deck for every tarot game
 
 
 # ── Views ────────────────────────────────────────────────────────
@@ -299,6 +295,7 @@ func _card_row(v: VBoxContainer, cards: Array, idx_current: int) -> void:
 		art.texture = _card_art(String(cd["arcana"]), Vector2i(220, 340))
 		art.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 		art.custom_minimum_size = Vector2(220, 340)
+		art.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		art.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		var oc: String = String(cd.get("outcome", ""))
 		if oc == "" and i != idx_current:
