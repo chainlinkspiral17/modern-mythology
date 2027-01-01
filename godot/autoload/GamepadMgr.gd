@@ -193,6 +193,13 @@ func _tick_dirs(delta: float) -> void:
 
 
 func _tick_cursor(delta: float) -> void:
+	# (2027-01-01) a surface one looks about in with the right stick (GauntletRoom.gd) keeps it for that
+	for n: Node in get_tree().get_nodes_in_group("looks_itself"):
+		if n is CanvasItem and (n as CanvasItem).is_visible_in_tree():
+			_cursor_active = false
+			if _cursor_dot != null:
+				_cursor_dot.visible = false
+			return
 	var rx := Input.get_joy_axis(0, JOY_AXIS_RIGHT_X)
 	var ry := Input.get_joy_axis(0, JOY_AXIS_RIGHT_Y)
 	var v := Vector2(rx, ry)

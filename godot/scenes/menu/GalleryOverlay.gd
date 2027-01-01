@@ -680,6 +680,7 @@ func _open_gauntlet_chapter_picker() -> void:
 	col.add_theme_constant_override("separation", 14)
 	col.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	scroll.add_child(col)
+	_add_room_entry(col, dlg)
 	for entry in GAUNTLET_ARCANA_INDEX:
 		var ed: Dictionary = entry as Dictionary
 		var arcana_id: String = String(ed["arcana"])
@@ -741,6 +742,47 @@ func _open_gauntlet_chapter_picker() -> void:
 	dlg.add_to_group("ui")
 	add_child(dlg)
 	dlg.popup_centered()
+
+
+# The rebuilt gauntlet (Andy, 2027-01-01: "a rebuilt tarot gauntlet starting with the diner … FPS view"): the diner itself, from inside.
+# The older scenarios stand under it as they were.
+const GAUNTLET_ROOM := "res://scenes/games/gauntlet_room/GauntletRoom.tscn"
+
+func _add_room_entry(col: VBoxContainer, dlg: AcceptDialog) -> void:
+	var hdr := Label.new()
+	hdr.text = "THE FOOL, REBUILT · FROM INSIDE THE DINER"
+	hdr.add_theme_font_size_override("font_size", 15)
+	hdr.add_theme_color_override("font_color", C_GOLD)
+	col.add_child(hdr)
+	var ready_here: bool = (load("res://scripts/gauntlet/GauntletRoom.gd") as GDScript).call("there")
+	var btn := Button.new()
+	btn.text = "  ▸  The Leap   ·   D'Ambrosio's, 3:47 AM. The first night is guided"
+	btn.alignment = HORIZONTAL_ALIGNMENT_LEFT
+	btn.disabled = not ready_here
+	btn.add_theme_font_size_override("font_size", 16)
+	btn.add_theme_color_override("font_color", C_TXT)
+	btn.pressed.connect(func() -> void:
+		dlg.queue_free()
+		_launch_gauntlet_room())
+	col.add_child(btn)
+	if not ready_here:
+		var why := Label.new()
+		why.text = "        Its diner isn't on this machine yet: start the game with play.sh once, and it is fetched and built."
+		why.add_theme_font_size_override("font_size", 12)
+		why.add_theme_color_override("font_color", Color(C_TXT.r, C_TXT.g, C_TXT.b, 0.55))
+		col.add_child(why)
+	var rule := ColorRect.new()
+	rule.color = Color(C_GOLD.r, C_GOLD.g, C_GOLD.b, 0.45)
+	rule.custom_minimum_size = Vector2(0, 1)
+	col.add_child(rule)
+
+
+func _launch_gauntlet_room() -> void:
+	var game: Control = (load(GAUNTLET_ROOM) as PackedScene).instantiate()
+	game.z_index = 30
+	add_child(game)
+	game.connect("game_ended", func(_outcome: String, _summary: Dictionary) -> void:
+		game.queue_free())
 
 
 func _launch_community_planned() -> void:

@@ -37,6 +37,7 @@ on the Drive with the voice lines (DRIVE_DIRS).
     python3 godot/tools/voice_recast.py cast
     python3 godot/tools/voice_recast.py lines <voice key>
     python3 godot/tools/voice_recast.py needs [<vol>]   (rewritten / never voiced)
+    python3 godot/tools/voice_recast.py gauntlet [<script>]   (the tarot gauntlet's own lines)
 
 The Voice Studio's NEEDS A VOICE panel (1c) uses needs(): every line whose
 words were rewritten after its take (listed in voice_rewrites.json, or found
@@ -149,7 +150,7 @@ def _vmap():
 def _scene_file(scene_id):
     if not _SCENE_ID.match(scene_id or ""):
         return None
-    hits = sorted(VC.SCENES_ROOT.glob(f"vol*/{scene_id}.json"))
+    hits = sorted(VC.SCENES_ROOT.glob(f"vol*/{scene_id}.json")) + sorted((VC.SCENES_ROOT / VC.GAUNTLET).glob(f"{scene_id}.json"))
     return hits[0] if hits else None
 
 
@@ -340,7 +341,12 @@ def needs(vol=None, what="both", key=None, summary_only=False):
     want_vol = None if vol in (None, "", "all") else str(vol)
     lines = []
     vols, voices = {}, {}
+    gaunt = {}
     for sid, v, i, n, k, chain in _iter_lines(vmap):
+        if sid not in gaunt:
+            gaunt[sid] = _is_gauntlet(sid)
+        if gaunt[sid]:
+            continue                          # the tarot gauntlet has its own section (1d): gauntlet()
         take = _take_on_disk(sid, i, n)
         why = changed(sid, i, n, k, take)
         need = "rewritten" if why else ("missing" if not take else "")
@@ -370,6 +376,60 @@ def needs(vol=None, what="both", key=None, summary_only=False):
     return {"mode": "needs", "vol": want_vol or "all", "what": what, "voice": key or "",
             "summary": summary, "lines": lines,
             "chars": sum(len(VC.speakable_text(l["text"])) for l in lines)}
+
+
+def gauntlet(scene_id=None):
+    """The TAROT GAUNTLET's section (1d; Andy, 2027-01-01: "I'd also like tarot
+    gauntlet text or dialogue to have a section in the audio studio for
+    generating new assets"). Every script in resources/scenes/gauntlet/ with how
+    many of its lines have a take, and, for one (`scene_id`), EVERY line it
+    speaks: speaker, the voice that reads it, its take, a waiting one, and what
+    it still needs. A new scenario's script shows up here by being in the folder."""
+    _SCAN.clear()
+    _NAMED.clear()
+    vmap = _vmap()
+    changed = _Changed(vmap)
+    chars = vmap.get("characters", {})
+    scripts, lines, voices = [], [], {}
+    for path in VC.find_scenes(vol_filter=VC.GAUNTLET):
+        data = VC.load_scene(path)
+        sid = data["id"]
+        s = {"id": sid, "title": data.get("title") or sid, "lines": 0, "missing": 0, "rewritten": 0, "waiting": 0,
+             "chars_needed": 0}
+        scripts.append(s)
+        for _sid, v, i, n, k, chain in _iter_lines(vmap, only=sid):
+            take = _take_on_disk(sid, i, n)
+            why = changed(sid, i, n, k, take)
+            need = "rewritten" if why else ("" if take else "missing")
+            pend = _pending(sid, i)
+            size = len(VC.speakable_text(n.get("text", "")))
+            s["lines"] += 1
+            s["waiting"] += bool(pend)
+            if need:
+                s[need] += 1
+                s["chars_needed"] += 0 if pend else size
+            if sid != scene_id:
+                continue
+            if n["t"] != "narrate" and n.get("char"):
+                chain = [c for c in chain if not c.startswith(VC.NARRATOR)] or [k]
+            who = _speaker(vmap, chain)            # somebody with no voice chosen is named, never read by the narrator
+            w = voices.setdefault(who, {"key": who, "as": n.get("char") or "the narrator", "lines": 0, "need": 0, "chars_needed": 0,
+                                        "voice_id": bool(((chars.get(who) or {}).get("voice_id") or "").strip())})
+            w["lines"] += 1
+            if need:
+                w["need"] += 1
+                w["chars_needed"] += 0 if pend else size
+            lines.append({
+                "scene": sid, "vol": v, "index": i, "kind": n["t"], "char": n.get("char") or "",
+                "text": n.get("text", ""), "chain": chain, "role": "own", "speaker": who,
+                "take": take, "take_url": ("/" + take) if take else "",
+                "borrowed": bool(take) and f"/voice/{sid}/" not in take,
+                "pending": pend, "pending_url": ("/" + pend) if pend else "",
+                "replaced": len(_replaced(sid, i)),
+                "rewritten": need == "rewritten", "need": need, "why": why,
+            })
+    return {"mode": "gauntlet", "scene": scene_id or "", "scripts": scripts, "lines": lines,
+            "voices": sorted(voices.values(), key=lambda r: (-r["lines"], r["key"]))}
 
 
 def _node(scene_id, index):
@@ -496,6 +556,11 @@ def _others_files(data, index):
     return out
 
 
+def _is_gauntlet(scene_id):
+    """One of the tarot gauntlet's scripts (resources/scenes/gauntlet/)."""
+    return bool(scene_id) and (VC.SCENES_ROOT / VC.GAUNTLET / f"{scene_id}.json").is_file()
+
+
 def _own_take(data, index):
     """The line's current take when it is ITS OWN: the file its key names, on
     disk, that no other line of the scene also names. (2026-12-23) Many vol 6
@@ -503,6 +568,8 @@ def _own_take(data, index):
     after they were recorded), so "NNN.mp3" is often ANOTHER line's take."""
     n = (data.get("nodes") or [])[index]
     v = (n or {}).get("voice") or ""
+    if v and _is_gauntlet(data.get("id")) and f"/voice/{data['id']}/" not in v:
+        return ""                     # the gauntlet borrows some of volume 5's takes: that chapter still plays them
     if v and (VC.REPO / v).is_file() and v not in _others_files(data, index):
         return v
     return ""
@@ -623,13 +690,23 @@ def discard(scene_id, index):
 
 
 def main(argv):
-    if not argv or argv[0] not in ("cast", "lines", "needs"):
+    if not argv or argv[0] not in ("cast", "lines", "needs", "gauntlet"):
         print(__doc__)
         return 1
     if argv[0] == "cast":
         for r in cast():
             print(f"{r['key']:<28} {r['lines']:>5} lines  {r['voiced']:>5} with a take  {r['scenes']:>4} scenes"
                   + ("" if r["voice_id"] else "  (no voice ID)"))
+        return 0
+    if argv[0] == "gauntlet":
+        d = gauntlet(argv[1] if len(argv) > 1 else None)
+        for l in d["lines"]:
+            print(f"#{l['index']:03d} {l['need'] or 'has a take':<10} {l['speaker']:<16} {VC.speakable_text(l['text'])[:80]}")
+        for w in d["voices"]:
+            print(f"voice {w['key']}: {w['lines']} line(s), {w['need']} to record" + ("" if w["voice_id"] else "  (NO VOICE CHOSEN)"))
+        for s in d["scripts"]:
+            print(f"{s['id']}: {s['lines']} lines, {s['missing']} with no take, {s['rewritten']} reworded since, "
+                  f"{s['chars_needed']} characters to speak")
         return 0
     if argv[0] == "needs":
         d = needs(vol=argv[1] if len(argv) > 1 else None, what="rewritten")

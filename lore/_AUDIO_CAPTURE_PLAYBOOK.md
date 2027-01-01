@@ -193,6 +193,11 @@ context keeps running into a fake sink, and the meters still move.
   line a voice speaks, resolved by voice_common — the same rules the game and
   elevenlabs_render.py use — so a stand-in (a character with no voice of its
   own, read by the narrator) and a chorus line are found too, and flagged.
+- **The tarot gauntlet has its own section (1d, 2027-01-01).** `resources/scenes/gauntlet/*.json` are scripts in a scene's shape
+  (each line also has a "key" the game asks for); `voice_recast.gauntlet()` lists every line of one with its voice, its take and
+  what it still needs. A new scenario shows up by its file being there. New lines go at the END: a take is filed by its line's
+  number. A line may borrow another scene's take; KEEP then gives it one of its own and never moves the borrowed file. Nobody
+  there is read by a stand-in: a speaker with no voice chosen is named, and skipped.
 - A generated take costs money: it is written to godot/tools/voice_takes/ the
   moment it arrives, before anyone listens. KEEP is the separate decision that
   puts it in the game; the take it replaces is moved, never deleted

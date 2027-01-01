@@ -185,6 +185,24 @@
       </div>
     </div>
 
+    <div class="step" id="gauntStep">
+      <h2>1d · Tarot gauntlet</h2>
+      <p>Everything a gauntlet scenario says out loud: each line with its speaker and voice, its recording if it has one, and what still needs one. A line whose words change later shows up here as needing a new take. New takes are saved at once and wait beside the game until you KEEP them. The scenario plays without recordings too. Needs Hero Studio running.</p>
+      <select id="gauntScene"><option value="">— the scenarios load from Hero Studio —</option></select>
+      <label><input type="checkbox" id="gauntNeedOnly"> only the lines that still need a recording</label>
+      <select id="gauntVoice" style="margin-top:4px"><option value="">every speaker</option></select>
+      <div style="margin-top:6px"><button id="gauntLoadBtn">Show the lines</button></div>
+      <p id="gauntStatus" class="status"></p>
+      <div id="gauntVoices" class="status"></div>
+      <div id="gauntActions" style="display:none">
+        <div style="margin-top:6px; display:flex; gap:6px; flex-wrap:wrap">
+          <button id="gauntGenAll" class="primary">Generate what's missing</button>
+          <button id="gauntKeepAll">Keep all new takes</button>
+        </div>
+        <p class="status">Generate asks first, with the number of characters. It does only the lines in the list with no take, or a take that says old words. Each row has its own ⚡ Generate for a single line, or to redo one you don't like.</p>
+      </div>
+    </div>
+
     <div class="step">
       <h2>2 · Pick a method</h2>
       <label><input type="radio" name="mode" value="record" checked> Record yourself (mic)</label>
@@ -456,9 +474,9 @@ $('sceneFile').addEventListener('change', async (e) => {
 function renderScene() {
   $('sceneInfo').style.display = 'flex';
   const asPerf = perf && perf.key;
-  const asNeeds = perf && perf.mode === 'needs';
-  $('sceneIdPill').textContent = asNeeds ? `needs a voice · ${perf.label}` : asPerf ? `performance · ${perf.key}` : (scene ? scene.id : perf.scene);
-  $('sceneTitlePill').textContent = asNeeds ? `${new Set(lines.map(l => l.scene)).size} scenes · ${new Set(lines.map(l => l.speaker)).size} voice(s)`
+  const asNeeds = perf && perf.mode === 'needs', asGaunt = perf && perf.mode === 'gauntlet';
+  $('sceneIdPill').textContent = asGaunt ? `tarot gauntlet · ${perf.label}` : asNeeds ? `needs a voice · ${perf.label}` : asPerf ? `performance · ${perf.key}` : (scene ? scene.id : perf.scene);
+  $('sceneTitlePill').textContent = asGaunt ? `${new Set(lines.map(l => l.speaker)).size} voice(s)` : asNeeds ? `${new Set(lines.map(l => l.scene)).size} scenes · ${new Set(lines.map(l => l.speaker)).size} voice(s)`
     : asPerf ? `${new Set(lines.map(l => l.scene)).size} scenes · voice ${perf.voice_id || '(no ID)'}` : ((scene && scene.title) || '—');
   $('lineCountPill').textContent = `${lines.length} lines`;
   updateRecordedCount();
@@ -1103,7 +1121,7 @@ async function renderEleven(line) {
   // (or no voice_map imported) falls back to the scene's narrator.
   const chain = line.chain.slice();
   const known = voiceMeta.known || [];
-  if (chain.length === 1 && !known.includes(chain[0])) {
+  if (!line.own && chain.length === 1 && !known.includes(chain[0])) {
     narratorChain(line.sceneObj || scene).forEach(k => { if (!chain.includes(k)) chain.push(k); });
   }
   const hit = chain.find(k => (voiceMap[k] || '').trim());
@@ -1401,7 +1419,7 @@ function refreshPerfRow(listIdx) {
       : 'WORDS REWRITTEN — the take in the game still says the old words: make a new one';
     target.appendChild(w);
   }
-  if (line.take_url) target.appendChild(_player(HS + line.take_url, 'in the game now'));
+  if (line.take_url) target.appendChild(_player(HS + line.take_url, line.borrowed ? 'in the game now (volume 5\'s own recording of this line)' : 'in the game now'));
   else {
     const n = document.createElement('div'); n.className = 'status'; n.textContent = 'no take in the game yet';
     target.appendChild(n);
@@ -1447,7 +1465,7 @@ function refreshPerfRow(listIdx) {
   }
 }
 
-function kst() { return (perf && perf.mode === 'needs') ? $('needStatus') : $('perfStatus'); }
+function kst() { return $(perf && perf.mode === 'gauntlet' ? 'gauntStatus' : perf && perf.mode === 'needs' ? 'needStatus' : 'perfStatus'); }
 
 async function keepTakes(idxs) {
   const items = idxs.filter(i => lines[i].pending_url).map(i => ({ scene: lines[i].scene, index: lines[i].index }));
@@ -1464,7 +1482,7 @@ async function keepTakes(idxs) {
       if (!r) return;
       if (r.error) { lines[i].status = 'not kept: ' + r.error; lines[i].statusClass = 'bad'; }
       else {
-        lines[i].take_url = '/' + r.take; lines[i].pending_url = ''; lines[i].audioBlob = null; lines[i].rewritten = false;
+        lines[i].take_url = '/' + r.take; lines[i].pending_url = ''; lines[i].audioBlob = null; lines[i].rewritten = false; lines[i].need = ''; lines[i].borrowed = false;
         lines[i].replaced = (lines[i].replaced || 0) + ((r.archived || []).length ? 1 : 0);
         lines[i].status = 'in the game now' + ((r.archived || []).length ? ' (the old take is kept: Restore)' : '');
         lines[i].statusClass = 'good';
@@ -1608,6 +1626,7 @@ async function loadNeeds() {
       (lines.length > 3000 ? ' · a long list: pick one voice to make it shorter' : '');
     $('needStatus').className = 'status good';
     $('needActions').style.display = '';
+    $('gauntActions').style.display = 'none';
     $('perfActions').style.display = 'none';
     $('helpBanner').style.display = 'none';
     useElevenForLists();
@@ -1623,6 +1642,7 @@ async function loadNeeds() {
 
 // the voice a line will be generated in — renderEleven's own resolution
 function voiceKeyFor(line) {
+  if (line.own) return line.chain.find(k => (voiceMap[k] || '').trim()) || '';      // the gauntlet's: nobody is read by a stand-in
   const chain = line.chain.slice();
   const known = voiceMeta.known || [];
   if (chain.length === 1 && !known.includes(chain[0])) {
@@ -1634,14 +1654,14 @@ function voiceKeyFor(line) {
 $('needVol').addEventListener('change', () => loadNeedSummary($('needVol').value));
 $('needLoadBtn').addEventListener('click', loadNeeds);
 $('needKeepAll').addEventListener('click', () => keepTakes(lines.map((_, i) => i)));
-$('needGenAll').addEventListener('click', async () => {
-  if (!perf || perf.mode !== 'needs') return;
-  const todo = lines.map((l, i) => i).filter(i => !lines[i].pending_url);
-  if (!todo.length) { $('needStatus').textContent = 'every line already has a new take waiting'; return; }
-  if (!$('elevenKey').value.trim()) { $('needStatus').textContent = 'paste the ElevenLabs API key first (ElevenLabs method)'; return; }
+async function generateNeeded(mode) {                    // 1c's list, and 1d's: each line in its own voice
+  if (!perf || perf.mode !== mode) return;
+  const todo = lines.map((l, i) => i).filter(i => !lines[i].pending_url && lines[i].need);
+  if (!todo.length) { kst().textContent = 'every line here has its take, or a new one waiting'; return; }
+  if (!$('elevenKey').value.trim()) { kst().textContent = 'paste the ElevenLabs API key first (ElevenLabs method)'; return; }
   const go = todo.filter(i => voiceKeyFor(lines[i]));
   const skipped = todo.filter(i => !voiceKeyFor(lines[i]));
-  if (!go.length) { $('needStatus').textContent = `none of these ${todo.length} line(s) has a voice ID in the voice map yet`; return; }
+  if (!go.length) { kst().textContent = `none of these ${todo.length} line(s) has a voice ID in the voice map yet`; return; }
   const byVoice = {};
   go.forEach(i => { const k = voiceKeyFor(lines[i]); byVoice[k] = (byVoice[k] || 0) + 1; });
   const chars = go.reduce((n, i) => n + speakableText(lines[i].text).length, 0);
@@ -1667,11 +1687,99 @@ $('needGenAll').addEventListener('click', async () => {
       lines[i].status = 'Failed: ' + err.message; lines[i].statusClass = 'bad'; failed++;
       refreshPlayer(i);
     }
-    $('needStatus').textContent = `generated ${done} of ${go.length}` + (failed ? ` · ${failed} failed` : '') +
+    kst().textContent = `generated ${done} of ${go.length}` + (failed ? ` · ${failed} failed` : '') +
       (skipped.length ? ` · ${skipped.length} skipped (no voice ID)` : '') + ' — listen, then Keep all new takes';
     await new Promise(r => setTimeout(r, 200));
   }
-});
+}
+$('needGenAll').addEventListener('click', () => generateNeeded('needs'));
+
+// ── THE TAROT GAUNTLET'S LINES (2027-01-01) ──────────────────────────────
+// Andy: "I'd also like tarot gauntlet text or dialogue to have a section in the
+// audio studio for generating new assets." Every script in
+// resources/scenes/gauntlet/ (voice_recast.gauntlet); the table, the new takes
+// and KEEP are 1b's, Generate is 1c's.
+let gaunt = null, _gauntTimer = null;
+const gauntHs = async id => {
+  const d = await hsJson('/api/voice/gauntlet' + (id ? '?id=' + encodeURIComponent(id) : ''));
+  if (!d.scripts) throw new Error('this Hero Studio is older than the section: close it and start it again');
+  return d;
+};
+function gauntCount(s) {
+  const n = s.missing + s.rewritten;
+  return `${s.lines} lines · ` + (n ? `${s.missing} to record` + (s.rewritten ? `, ${s.rewritten} reworded` : '') : 'all recorded') + (s.waiting ? ` · ${s.waiting} waiting for KEEP` : '');
+}
+async function loadGauntlet() {
+  try {
+    const d = await gauntHs('');
+    const sel = $('gauntScene'), was = sel.value;
+    sel.innerHTML = '';
+    d.scripts.forEach(s => { const o = document.createElement('option'); o.value = s.id; o.textContent = `${s.title} — ${gauntCount(s)}`; sel.appendChild(o); });
+    if (!d.scripts.length) { $('gauntStatus').textContent = 'no gauntlet scripts in this copy of the game yet'; return; }
+    if (was) sel.value = was;
+    await pickGauntlet();
+  } catch (e) {
+    $('gauntStatus').textContent = /older/.test(e.message) ? 'The lines cannot be read: ' + e.message + '.' : 'Hero Studio is not running, so the lines cannot be read — start it: bash godot/tools/hero_studio.sh (this tries again every 10 s)';
+    $('gauntStatus').className = 'status bad';
+    clearTimeout(_gauntTimer);
+    _gauntTimer = setTimeout(loadGauntlet, 10000);
+  }
+}
+async function pickGauntlet() {                          // who speaks in it, and who has no voice yet: before anything is opened or paid for
+  gaunt = await gauntHs($('gauntScene').value);
+  const s = gaunt.scripts.find(x => x.id === gaunt.scene);
+  $('gauntStatus').className = 'status';
+  $('gauntStatus').textContent = `${gauntCount(s)} · ${s.chars_needed} characters to speak`;
+  const v = $('gauntVoice'), was = v.value;
+  v.innerHTML = '<option value="">every speaker</option>';
+  $('gauntVoices').innerHTML = '';
+  gaunt.voices.forEach(w => {
+    const name = w.key.startsWith('_narrator') ? 'The narrator' : w.as;
+    const o = document.createElement('option'); o.value = w.key; o.textContent = `${name} — ${w.need} of ${w.lines} to record`; v.appendChild(o);
+    if (w.voice_id) return;
+    const d = document.createElement('div'); d.className = 'status warn';
+    d.textContent = `${name} has no voice chosen yet: paste a voice ID for "${w.key}" in the voice map to generate those ${w.lines} lines.`;
+    $('gauntVoices').appendChild(d);
+  });
+  v.value = was;
+}
+async function showGauntlet() {
+  try {
+    await pickGauntlet();
+    const s = gaunt.scripts.find(x => x.id === gaunt.scene), only = $('gauntNeedOnly').checked, who = $('gauntVoice').value;
+    const pick = gaunt.lines.filter(l => (!only || l.need) && (!who || l.speaker === who));
+    perf = { key: '', mode: 'gauntlet', label: s.title, voice_id: '', lines: pick };
+    scene = null;
+    lines = pick.map(l => ({
+      index: l.index, kind: l.kind, char: l.char || l.speaker, rawChar: l.char || '',
+      charKey: l.chain[0], chain: l.chain, text: l.text, speaker: l.speaker, need: l.need, borrowed: l.borrowed, own: true,
+      scene: l.scene, vol: l.vol, sceneObj: { id: l.scene, vol: l.vol }, role: 'own',
+      take_url: l.take_url, pending_url: l.pending_url, replaced: l.replaced, rewritten: !!l.rewritten, why: l.why || '',
+      audioBlob: null, audioUrl: null, status: '',
+    }));
+    const todo = pick.filter(l => l.need && !l.pending_url);
+    $('gauntStatus').textContent = `${lines.length} line(s) listed · ${todo.length} to record, ${todo.reduce((n, l) => n + speakableText(l.text).length, 0)} characters` +
+      (s.waiting ? ` · ${s.waiting} new take(s) waiting` : '');
+    $('gauntStatus').className = 'status good';
+    $('gauntActions').style.display = '';
+    $('needActions').style.display = 'none';
+    $('perfActions').style.display = 'none';
+    $('helpBanner').style.display = 'none';
+    useElevenForLists();
+    $('exportBtn').disabled = true;
+    renderScene();
+    buildVoiceMap();
+    updateKeepAll();
+  } catch (e) {
+    $('gauntStatus').textContent = 'Could not read the lines: ' + e.message;
+    $('gauntStatus').className = 'status bad';
+  }
+}
+$('gauntScene').addEventListener('change', () => pickGauntlet().catch(e => { $('gauntStatus').textContent = e.message; }));
+$('gauntLoadBtn').addEventListener('click', showGauntlet);
+$('gauntGenAll').addEventListener('click', () => generateNeeded('gauntlet'));
+$('gauntKeepAll').addEventListener('click', () => keepTakes(lines.map((_, i) => i)));
+loadGauntlet();
 loadNeedSummary();
 
 // Restore voice map + imported aliases on page load: this browser's copy,

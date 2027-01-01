@@ -1,0 +1,1376 @@
+extends Control
+## GauntletRoom — the tarot gauntlet played from inside the room (draft 1, 2027-01-01).
+##
+## Andy, 2027-01-01: "a rebuilt tarot gauntlet starting with the diner and using the newest assets … a streamlined and playable version of
+## the game with a FPS view, able to look around the fixed perspectives depending on the locale, with clear and minimal UI to allow for
+## choices. Easy first scenario should be a guided tutorial showing how the systems work for a few turns, then letting the players finish
+## it. Any subsequent restarts will start fresh without the tutorial unless selected."
+##
+## The rules are RoomNight.gd, the words resources/scenes/gauntlet/<script>.json, the room the same painted diner and the same people the
+## novel's chapter 0 has (StageView, SplatStage). This puts an eye in it, shows what the rules say happened, and asks what next.
+## The old gauntlet (scenes/games/TarotGauntletGame) stands beside it, unchanged.
+##
+## Looking: mouse or right stick. Turning to the next thing: A D, arrows, left stick or the cross. Doing it: click, Space or A.
+## Which of several: wheel, up and down. Cards: C or X. Let the room move: R or Y. What a door wants: Tab or LB.
+
+signal game_ended(outcome: String, summary: Dictionary)
+
+const StageView := preload("res://scripts/vn/StageView.gd")
+const LipSync := preload("res://scripts/vn/LipSync.gd")
+const Night := preload("res://scripts/gauntlet/RoomNight.gd")
+const Hud := preload("res://scripts/gauntlet/RoomHud.gd")
+const Signs := preload("res://scripts/gauntlet/RoomSigns.gd")
+const Dog := preload("res://scripts/gauntlet/FaithDog.gd")
+const KEPT := "user://gauntlet_room.json"
+const HERE := "res://resources/games/gauntlet_room/"
+const SONG := "res://assets/audio/bgm/vol5_cicadas_dusk.ogg"
+const OPENING := Vector3(-2.55, 1.42, 1.15)      # the title looks at John from the room
+const NAMES := {"till": "The register", "coffee": "Coffee", "rag": "The counter", "faith": "Faith", "penny": "A scratched penny"}
+
+var scenario_id := "the_leap"
+var room_id := "diner"
+var d := {}
+var room := {}
+var lines := {}                          ## key -> the line's node
+var night: RefCounted
+var view: SubViewportContainer
+var stage: Node3D
+var hud: Control
+var signs: Node3D
+var dog: Node3D
+var mode := "title"                      ## title, play, rest (paused), end
+var busy := false                        ## something is happening that the player waits for
+var at := OPENING
+var way := Vector3.ZERO                  ## tip, turn
+var lens := 50.0
+var _aim: Variant = null                 ## where the eye is being turned to, in the room
+var _hurry := 1.0
+var _clock := 0.0
+var _range: Array = []
+var _voice := AudioStreamPlayer.new()
+var _say := 0                            ## which telling this is: a newer one ends the older
+var _skip := false
+var _track := {}
+var _said := 0.0
+var _mute_len := 0.0
+var _places := {}                        ## on -> Vector3
+var _talked_to := ""
+var _mouse_look := Vector2.ZERO
+var _sitting := {}                       ## who has a seat
+var _dog_at := "counter"
+var _run := 0                            ## this night: whatever was still going on from the last one stops
+var _tune := ""                         ## what played before the room, to go back to
+var _forced := {}                        ## tests: {"guide": bool, "seed": int}
+var kept := {}
+
+
+class Eye extends RefCounted:
+	var at := Vector3.ZERO
+	var way := Vector3.ZERO
+	var lens := 50.0
+	var of: Control
+	func step(delta: float) -> void:
+		of.call("_eye", delta)
+	func turn(_event: InputEvent) -> void:
+		pass
+	func end() -> void:
+		pass
+
+var eye := Eye.new()
+
+
+## true where this machine has everything the room needs
+static func there(id := "diner") -> bool:
+	if not FileAccess.file_exists(HERE + "room_%s.json" % id) or not Dog.there():
+		return false
+	var spec: Variant = JSON.parse_string(FileAccess.get_file_as_string("res://resources/stages/sets/%s.json" % id))
+	if not spec is Dictionary or not FileAccess.file_exists(String(spec["splat"]).replace(".walk.bin", ".set.bin")):
+		return false
+	for who: String in spec["cast"]:
+		if not ResourceLoader.exists(StageView.SplatStage.figure(String(spec["cast"][who]["model"]))):
+			return false
+	return true
+
+
+func _ready() -> void:
+	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	mouse_filter = Control.MOUSE_FILTER_STOP
+	for g: String in ["ui", "game_surface", "trip_local", "looks_itself"]:
+		add_to_group(g)
+	var screen := get_node_or_null("/root/ScreenMgr")
+	if screen != null:
+		screen.call("request_wide", self)
+	d = JSON.parse_string(FileAccess.get_file_as_string(HERE + scenario_id + ".json"))
+	room_id = String(d["set"])
+	room = JSON.parse_string(FileAccess.get_file_as_string(HERE + "room_%s.json" % room_id))
+	var script: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://resources/scenes/gauntlet/%s.json" % d["script"]))
+	for n: Dictionary in script["nodes"]:
+		lines[String(n["key"])] = n
+	if FileAccess.file_exists(KEPT):
+		var k: Variant = JSON.parse_string(FileAccess.get_file_as_string(KEPT))
+		kept = k if k is Dictionary else {}
+	for p: String in room["at"]:
+		_places[p] = _v(room["at"][p])
+	var back := ColorRect.new()
+	back.color = Color.BLACK
+	back.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	back.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	add_child(back)
+	_voice.bus = "Voice" if AudioServer.get_bus_index("Voice") >= 0 else "Master"
+	add_child(_voice)
+	var layer := CanvasLayer.new()
+	layer.layer = 60
+	add_child(layer)
+	hud = Hud.new()
+	hud.room = self
+	layer.add_child(hud)
+	visibility_changed.connect(func() -> void: layer.visible = visible)
+	_tune = String(AudioMgr.get("_current_src"))
+	AudioMgr.call("stop_bgm")
+	_raise()
+
+
+func _exit_tree() -> void:
+	if _tune != "":
+		AudioMgr.call("play_bgm", _tune)
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+
+
+static func _v(a: Array) -> Vector3:
+	return Vector3(a[0], a[1], a[2])
+
+
+# ── the room ──
+
+func _raise() -> void:
+	var spec: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://resources/stages/sets/%s.json" % room_id))
+	(spec["cast"] as Dictionary).merge(room.get("cast", {}), true)
+	if view != null:
+		view.queue_free()
+	view = StageView.new()
+	view.soft = false
+	add_child(view)
+	move_child(view, 1)
+	if not bool(view.call("raise", spec, true)):
+		push_warning("[GauntletRoom] no such room on this machine: %s" % room_id)
+		game_ended.emit("none", {})
+		return
+	stage = view.stage
+	stage.set("talk_room", 0.0)
+	eye.of = self
+	stage.set("stroll", eye)
+	signs = Signs.new()
+	stage.add_child(signs)
+	signs.call("open", stage, room)
+	if ResourceLoader.exists(SONG):
+		signs.call("tune", load(SONG))
+	dog = Dog.new()
+	stage.add_child(dog)
+	dog.call("wake")
+	_fit()
+	get_viewport().size_changed.connect(_fit)
+	_title()
+
+
+## the room is drawn at the screen's own pixels: a view inside a scaled canvas would be 720 lines blown up
+func _fit() -> void:
+	if view == null:
+		return
+	var area := get_viewport_rect().size
+	var k := maxf(get_viewport().get_screen_transform().get_scale().y, 0.1)
+	view.set_anchors_preset(Control.PRESET_TOP_LEFT)
+	view.scale = Vector2.ONE / k
+	view.size = (area * k).round()
+	view.position = Vector2.ZERO
+	var st := get_node_or_null("/root/Settings")
+	if st != null and st.has_method("get_3d_scale"):
+		view.call("fine", float(st.call("get_3d_scale")))
+
+
+func cue(list: Array) -> void:
+	for c: Dictionary in list:
+		stage.call("_do", c, false)
+
+
+## everybody as they are when a night begins
+func _set_out() -> void:
+	signs.call("all_quiet")
+	for p: String in ["bills", "paperback", "mandala_notebook", "cup#stranger", "cup#frasier", "cup#patron", "cup#mine", "rag", "coffee_pot"]:
+		cue([{"prop": p, "gone": true}])
+	for who: String in room["people"]:
+		stage.call("here", who, false)
+	_sitting = {}
+	for t: String in d["things"]:
+		signs.call("thing", t, true)
+	cue([{"prop": "coffee_pot", "at": [0.10, 1.108, 3.76], "yaw": 115}, {"prop": "rag", "at": [-0.72, 1.112, 3.70], "yaw": 18}])
+	cue(room["people"]["stranger"]["start"])
+	_sitting["stranger"] = true
+	var s: Dictionary = room["spots"]["counter"]
+	dog.call("put", _v(s["dog"]), deg_to_rad(float(s["dog_yaw"])), "lie")
+	dog.set("look", null)
+	dog.set("wag", 0.05)
+	_dog_at = "counter"
+
+
+func _title() -> void:
+	mode = "title"
+	_run += 1
+	_hush()
+	night = null
+	hud.night = null
+	_inside()
+	_set_out()
+	cue([{"who": "john", "here": true, "at": [-0.85, 0.15, 4.13], "yaw": 3.1416, "do": "wipe", "look": [-1.2, 1.1, 3.2], "now": true}, {"prop": "rag", "grip": ["john", "r", 0.75], "off": [0, -0.03, 0.0], "yaw": 18}])
+	at = OPENING
+	_range = []
+	way = _toward(Vector3(-0.35, 1.30, 4.0))
+	_aim = null
+	var been := bool((kept.get("guided", {}) as Dictionary).get(scenario_id, false))
+	hud.menu_head = ["TAROT GAUNTLET  ·  0", "The Leap", "D'Ambrosio's, three forty-seven in the morning. You have been wiping this spot for eleven years. Get out."]
+	hud.menu_card = "fool"
+	if been:
+		hud.menu = [{"id": "begin", "label": "Begin"}, {"id": "guide", "label": "Begin with the guide", "note": "the first two turns, shown"}, {"id": "leave", "label": "Leave"}]
+	else:
+		hud.menu = [{"id": "guide", "label": "Begin", "note": "the first two turns are shown to you"}, {"id": "begin", "label": "Begin without the guide"}, {"id": "leave", "label": "Leave"}]
+	hud.pick = 0
+	_mouse(false)
+
+
+func begin(guided: bool) -> void:
+	_run += 1
+	var run := _run
+	mode = "play"
+	busy = true
+	hud.menu = []
+	hud.menu_card = ""
+	hud.talk = []
+	hud.hand_open = false
+	hud.tip = ""
+	hud.omen_line = ["", "", ""]
+	hud.omen_side = 0.0
+	hud.big = ["", 0.0]
+	_hush()
+	_mouse(true)
+	if guided:                                 # from now on a fresh start goes without, unless it is asked for
+		var g: Dictionary = kept.get("guided", {})
+		g[scenario_id] = true
+		kept["guided"] = g
+		_keep()
+	night = Night.new()
+	var ev: Array = night.call("begin", d, int(_forced.get("seed", randi())), guided)
+	signs.call("dip", func() -> void:
+		_inside()
+		stage.call("here", "john", false)
+		_set_out()
+		hud.night = night
+		hud.heat = 0.0
+		_stand(String(d["start"])))
+	await _wait(1.0)
+	if run != _run:
+		return
+	_tell(["open_1", "open_2"] if not guided else ["open_2"])
+	await _wait(0.6)
+	if run != _run:
+		return
+	await _show(ev)
+	if run == _run:
+		busy = false
+
+
+func _inside() -> void:
+	if String(stage.get("_wing")) != "":
+		stage.call("_to_wing", "")
+
+
+func _keep() -> void:
+	var f := FileAccess.open(KEPT, FileAccess.WRITE)
+	if f != null:
+		f.store_string(JSON.stringify(kept, " "))
+
+
+func _stand(spot: String) -> void:
+	var s: Dictionary = room["spots"][spot]
+	at = _v(s["eye"])
+	way = Vector3(deg_to_rad(float(s["look"][1])), deg_to_rad(float(s["look"][0])), 0)
+	_range = s.get("range", [])
+	_aim = null
+
+
+func _wait(seconds: float) -> void:
+	var t := 0.0
+	while t < seconds and is_inside_tree():
+		await get_tree().process_frame
+		t += get_process_delta_time() * _hurry
+
+
+# ── the eye ──
+
+func _toward(p: Vector3) -> Vector3:
+	var v := (p - at).normalized()
+	return Vector3(asin(clampf(v.y, -1.0, 1.0)), atan2(-v.x, -v.z), 0)
+
+
+func _eye(delta: float) -> void:
+	_clock += delta
+	if mode == "play" and not busy and hud.talk.is_empty() and not hud.hand_open:
+		var pads := Input.get_connected_joypads()
+		var stick := Vector2.ZERO
+		if not pads.is_empty():
+			stick = Vector2(Input.get_joy_axis(pads[0], JOY_AXIS_RIGHT_X), Input.get_joy_axis(pads[0], JOY_AXIS_RIGHT_Y))
+			stick = stick.normalized() * pow(clampf((stick.length() - 0.16) / 0.84, 0.0, 1.0), 1.6)
+		if stick.length() > 0.01:
+			hud.pad = true
+			_aim = null
+			way.y -= stick.x * 2.5 * delta
+			way.x -= stick.y * 1.7 * delta
+		if _mouse_look.length() > 0.0:
+			_aim = null
+			way.y -= _mouse_look.x
+			way.x -= _mouse_look.y
+	_mouse_look = Vector2.ZERO
+	if _aim != null:
+		var to := _toward(_aim)
+		var k := 1.0 - exp(-7.5 * delta)
+		way.y += wrapf(to.y - way.y, -PI, PI) * k
+		way.x += (to.x - way.x) * k
+		if absf(wrapf(to.y - way.y, -PI, PI)) < 0.002 and absf(to.x - way.x) < 0.002 and not busy:
+			_aim = null
+	way.x = clampf(way.x, -1.20, 0.75)
+	if _range.size() == 2 and not busy:
+		var mid := deg_to_rad((float(_range[0]) + float(_range[1])) * 0.5)
+		var half := deg_to_rad((float(_range[1]) - float(_range[0])) * 0.5)
+		way.y = mid + clampf(wrapf(way.y - mid, -PI, PI), -half, half)
+	# somebody breathing, not a tripod
+	eye.at = at + Vector3(sin(_clock * 0.43) * 0.004, sin(_clock * 1.25) * 0.0045, 0)
+	eye.way = way + Vector3(sin(_clock * 0.61) * 0.0016, sin(_clock * 0.37) * 0.0020, 0)
+	if mode == "title":
+		eye.at = at + Vector3(sin(_clock * 0.11) * 0.22, sin(_clock * 0.17) * 0.03, 0)
+		eye.way = _toward_from(eye.at, Vector3(-0.35, 1.30, 4.0))
+	eye.lens = lens if mode != "title" else 40.0
+
+
+func _toward_from(from: Vector3, p: Vector3) -> Vector3:
+	var v := (p - from).normalized()
+	return Vector3(asin(clampf(v.y, -1.0, 1.0)), atan2(-v.x, -v.z), 0)
+
+
+# ── what there is to turn to ──
+
+## every mark in the room just now: {on, at, kind: thing | person | omen | spot | exit, name, tag}
+func marks() -> Array:
+	var out: Array = []
+	if night == null or String(night.get("over")) != "":
+		return out
+	var spot: String = night.get("spot")
+	var om: Dictionary = night.get("omen")
+	var got := {}
+	for o: Dictionary in night.call("offers", spot):
+		var on: String = o["on"]
+		if got.has(on):
+			continue
+		got[on] = true
+		if on == "omen":
+			out.append({"on": on, "at": _places["omen:" + String(om["id"])], "kind": "omen", "name": String(om["name"]), "tag": _omen_says(om)})
+		elif (d["people"] as Dictionary).has(on):
+			var p: Dictionary = night.get("people")[on]
+			if not _sitting.has(on):
+				continue
+			out.append({"on": on, "at": _places[on], "kind": "person", "name": String(d["people"][on]["name"]), "tag": "Wants a coffee" if p["talked"] and not p["coffee"] else ("Has a coffee. Hasn't seen you." if p["coffee"] and not p["talked"] else "Hasn't seen you")})
+		elif on.begins_with("exit:"):
+			out.append({"on": on, "at": _places[on], "kind": "exit", "name": String(d["doors"][on.get_slice(":", 1)]["name"]), "tag": "It wants " + ", ".join(night.call("wants")) if not bool(night.call("ready_to_leap")) else "Everything it wants, you have"})
+		elif _places.has(on):
+			out.append({"on": on, "at": _places[on], "kind": "thing", "name": NAMES.get(on, String((d["things"].get(on, {}) as Dictionary).get("name", on))), "tag": _thing_says(on)})
+	for s: String in room["spots"]:
+		if s == spot:
+			continue
+		var tag := ""
+		var hot := false
+		if not om.is_empty() and not bool(om["ok"]) and String(om["at"]) == s:
+			tag = String(om["name"])
+			hot = true
+		out.append({"on": "spot:" + s, "at": _v(room["spots"][s]["sign"]), "kind": "spot", "name": String(room["spots"][s]["name"]), "tag": tag, "hot": hot})
+	if String(night.call("want")) == "look:clock":
+		out = [{"on": "clock", "at": _places["clock"], "kind": "thing", "name": "The clock", "tag": "3:47. It said that before."}]
+	return out
+
+
+func _thing_says(on: String) -> String:
+	match on:
+		"till", "cassette", "penny":
+			return "Something small: one of three"
+		"stick":
+			return "Something to carry it on"
+		"cloth":
+			return "Something to carry it in"
+		"faith":
+			return "Under the counter" if int(night.get("faith")) == 0 else "Listening"
+		"rag":
+			return "The same spot"
+	return ""
+
+
+## in plain words, what happens if nobody puts it right
+func _omen_says(om: Dictionary) -> String:
+	var h: Dictionary = om.get("hit", {})
+	var out: Array[String] = []
+	if h.has("breath"):
+		out.append("costs you a breath next turn")
+	if h.has("dog"):
+		out.append("sends Faith back under the counter" if int(night.get("faith")) >= 2 else "inertia up by one")
+	if h.has("back"):
+		out.append("puts you back at the counter")
+	if h.has("cold"):
+		out.append("coffee goes cold")
+	if h.has("sooner"):
+		out.append("somebody leaves sooner")
+	if h.has("inertia"):
+		out.append("inertia up by %s" % ["", "one", "two", "three"][int(h["inertia"])])
+	return "If it lands: " + ", ".join(out)
+
+
+func _process(delta: float) -> void:
+	if view == null or stage == null:
+		return
+	_said += delta
+	if night == null or mode != "play":
+		return
+	var cam: Camera3D = stage.get("camera")
+	var k := view.scale.x
+	var best := ""
+	var near_best := 0.0
+	var list: Array = []
+	var fwd := -cam.global_transform.basis.z
+	var free: bool = not busy and hud.talk.is_empty() and not hud.hand_open
+	for m: Dictionary in marks():
+		var p: Vector3 = m["at"]
+		var ang := rad_to_deg(fwd.angle_to(p - cam.global_position))
+		var seen := not cam.is_position_behind(p)
+		var near := clampf(1.0 - (ang - 2.0) / (20.0 if m["kind"] != "spot" else 16.0), 0.0, 1.0)
+		var px := cam.unproject_position(p) * k if seen else Vector2.ZERO
+		if not Rect2(Vector2(8, 8), hud.size - Vector2(16, 16)).has_point(px):
+			seen = false
+		m["pos"] = px
+		m["seen"] = seen and free
+		m["near"] = near
+		list.append(m)
+		var pull := near + (0.06 if m["on"] == hud.focus else 0.0) - (0.10 if m["kind"] == "spot" else 0.0)
+		if m["kind"] == "spot" and int(night.get("breaths")) <= 0 and not bool(night.get("free_walk")):
+			continue                                # nowhere to go without a breath: the room's turn is the next thing
+		if seen and near > 0.25 and pull > near_best:
+			near_best = pull
+			best = m["on"]
+	hud.spots = list
+	if not free:
+		best = ""
+	if best != hud.focus:
+		hud.focus = best
+		hud.pick = 0
+		if best != "" and hud.menu.is_empty():
+			SFXBank.play("button_hover", 0.35)
+	hud.offers = _offers_on(best) if best != "" else []
+	hud.pick = clampi(hud.pick, 0, maxi(hud.offers.size() - 1, 0)) if hud.talk.is_empty() and hud.menu.is_empty() else hud.pick
+	hud.asks_wait = free and int(night.get("breaths")) <= 0 and bool(night.call("allowed", "wait")) or (free and String(night.call("want")) == "wait")
+	# the sign of what is coming, and which way it is
+	var om: Dictionary = night.get("omen")
+	hud.omen_side = 0.0
+	if free and not om.is_empty() and not bool(om["ok"]) and hud.omen_line[0] != "":
+		var p: Vector3 = _places["omen:" + String(om["id"])] if String(om["at"]) == String(night.get("spot")) else _v(room["spots"][om["at"]]["sign"])
+		var px := cam.unproject_position(p) * k
+		if cam.is_position_behind(p) or px.x < 20 or px.x > hud.size.x - 20:
+			hud.omen_side = signf(wrapf(way.y - _toward(p).y, -PI, PI))
+	# a dog at heel looks up at you now and then
+	if int(night.get("faith")) >= 1 and hud.talk.is_empty():
+		dog.set("look", cam.global_position if fposmod(_clock, 9.0) < 5.5 or hud.focus == "faith" else null)
+	if String(night.call("want")) == "look:clock" and free and hud.focus == "clock" and near_best > 0.72:
+		_do("look:clock")
+
+
+func _offers_on(on: String) -> Array:
+	var out: Array = []
+	if on == "clock":
+		return out
+	if on.begins_with("spot:"):
+		out = night.call("offers", on.get_slice(":", 1))
+	else:
+		for o: Dictionary in night.call("offers"):
+			if String(o["on"]) == on:
+				out.append(o)
+	for o: Dictionary in out:
+		if String(o["why"]) == "" and not bool(night.call("allowed", o["id"])):
+			o["why"] = "In a moment"
+	return out
+
+
+# ── hands on it ──
+
+func _mouse(look: bool) -> void:
+	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED if look and not _forced.has("seed") else Input.MOUSE_MODE_VISIBLE
+
+
+func _input(event: InputEvent) -> void:
+	if not is_visible_in_tree() or view == null:
+		return
+	if event is InputEventMouseMotion:
+		var mm := event as InputEventMouseMotion
+		if mm.device == 97:
+			return
+		if mm.relative.length() > 1.5:
+			hud.pad = false
+		if Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
+			_mouse_look += mm.screen_relative * 0.0016
+		else:
+			_hover(mm.position)
+		return
+	if event is InputEventMouseButton and (event as InputEventMouseButton).pressed:
+		var mb := event as InputEventMouseButton
+		hud.pad = false
+		get_viewport().set_input_as_handled()
+		match mb.button_index:
+			MOUSE_BUTTON_WHEEL_UP:
+				_move(-1)
+			MOUSE_BUTTON_WHEEL_DOWN:
+				_move(1)
+			MOUSE_BUTTON_LEFT:
+				if Input.mouse_mode != Input.MOUSE_MODE_CAPTURED and not _hover(mb.position) and (not hud.menu.is_empty() or not hud.talk.is_empty() or hud.hand_open):
+					_hush_line()
+				else:
+					_yes()
+			MOUSE_BUTTON_RIGHT:
+				_no()
+		return
+	if event is InputEventJoypadButton:
+		var jb := event as InputEventJoypadButton
+		if jb.button_index in [JOY_BUTTON_DPAD_UP, JOY_BUTTON_DPAD_DOWN, JOY_BUTTON_DPAD_LEFT, JOY_BUTTON_DPAD_RIGHT]:
+			hud.pad = true
+			return                                  # GamepadMgr makes arrows of these
+		get_viewport().set_input_as_handled()
+		if not jb.pressed:
+			return
+		hud.pad = true
+		match jb.button_index:
+			JOY_BUTTON_A:
+				_yes()
+			JOY_BUTTON_B:
+				_no()
+			JOY_BUTTON_X:
+				_hand()
+			JOY_BUTTON_Y:
+				_let_go()
+			JOY_BUTTON_LEFT_SHOULDER, JOY_BUTTON_RIGHT_SHOULDER:
+				hud.show_wants = 5.0
+			JOY_BUTTON_START:
+				_rest()
+			JOY_BUTTON_BACK:
+				hud.visible = not hud.visible
+		return
+	if event is InputEventKey:
+		var ke := event as InputEventKey
+		if ke.device != 97 and ke.pressed:
+			hud.pad = false
+		if ke.keycode in [KEY_F11, KEY_F12, KEY_PRINT] or ke.ctrl_pressed or ke.alt_pressed or ke.meta_pressed:
+			return
+		get_viewport().set_input_as_handled()
+		if not ke.pressed:
+			return
+		var code := ke.physical_keycode if ke.physical_keycode != 0 else ke.keycode
+		match code:
+			KEY_UP, KEY_W:
+				_move(-1)
+			KEY_DOWN, KEY_S:
+				_move(1)
+			KEY_LEFT, KEY_A:
+				_turn_to_next(1)
+			KEY_RIGHT, KEY_D:
+				_turn_to_next(-1)
+			KEY_SPACE, KEY_ENTER, KEY_KP_ENTER, KEY_E:
+				if not ke.echo:
+					_yes()
+			KEY_ESCAPE, KEY_BACKSPACE:
+				if not ke.echo:
+					_no()
+			KEY_C:
+				_hand()
+			KEY_R:
+				if not ke.echo:
+					_let_go()
+			KEY_TAB:
+				hud.show_wants = 5.0
+			KEY_F4:
+				hud.visible = not hud.visible
+
+
+func _hover(p: Vector2) -> bool:
+	for b: Dictionary in hud.boxes:
+		if (b["r"] as Rect2).has_point(p):
+			if b.has("pick"):
+				hud.pick = int(b["pick"])
+			if b.has("card") and hud.hand_open:
+				hud.hand_pick = int(b["card"])
+			return true
+	return false
+
+
+func _move(by: int) -> void:
+	if hud.hand_open:
+		_hand_to(by)
+		return
+	var n: int = hud.menu.size() if not hud.menu.is_empty() else (hud.talk.size() if not hud.talk.is_empty() else hud.offers.size())
+	if n > 1:
+		hud.pick = posmod(hud.pick + by, n)
+		SFXBank.play("button_hover", 0.5)
+	elif mode == "play" and not busy and hud.talk.is_empty():
+		_aim = null
+		way.x = clampf(way.x - by * 0.16, -1.2, 0.75)
+
+
+func _hand_to(by: int) -> void:
+	hud.hand_pick = posmod(hud.hand_pick + by, maxi((night.get("cards") as Array).size(), 1))
+	SFXBank.play("button_hover", 0.5)
+
+
+## the nearest thing to the left (1) or the right (-1) of where one looks
+func _turn_to_next(side: int) -> void:
+	if hud.hand_open:
+		_hand_to(-side)
+		return
+	if not hud.menu.is_empty() or not hud.talk.is_empty():
+		return
+	if mode != "play" or busy:
+		return
+	var from := way.y if _aim == null else _toward(_aim).y
+	var best := INF
+	var to: Variant = null
+	for m: Dictionary in marks():
+		var t := _toward(m["at"])
+		if _range.size() == 2:
+			var mid := deg_to_rad((float(_range[0]) + float(_range[1])) * 0.5)
+			if absf(wrapf(t.y - mid, -PI, PI)) > deg_to_rad((float(_range[1]) - float(_range[0])) * 0.5) + 0.25:
+				continue
+		var off := wrapf((t.y - from) * side, 0.0, TAU)
+		if m["on"] == hud.focus or off < 0.012:
+			continue
+		if off < best:
+			best = off
+			to = m["at"]
+	if to != null:
+		_aim = to
+
+
+func _yes() -> void:
+	if not hud.menu.is_empty():
+		_choose(String(hud.menu[hud.pick]["id"]))
+		return
+	if night == null:
+		return
+	if hud.hand_open:
+		var c: Array = night.get("cards")
+		if not c.is_empty():
+			var id := "card:" + String(c[hud.hand_pick])
+			if not (night.call("can") as Array).has(id):
+				SFXBank.play("button_click", 0.3)
+				return
+			hud.hand_open = false
+			_mouse(true)
+			_do(id)
+		return
+	if not hud.talk.is_empty():
+		var i: int = hud.pick
+		hud.talk = []
+		_mouse(true)
+		_do("reply:%d" % i)
+		return
+	if busy:
+		_skip = true
+		_hurry = 3.0
+		return
+	if hud.focus != "" and not hud.offers.is_empty():
+		var o: Dictionary = hud.offers[clampi(hud.pick, 0, hud.offers.size() - 1)]
+		if String(o["why"]) == "":
+			_do(o["id"])
+		else:
+			SFXBank.play("button_click", 0.3)
+			if String(o["id"]).begins_with("leap:"):
+				hud.show_wants = 5.0
+				if (night.get("held") as Dictionary).is_empty():
+					_tell(["door_not"])
+		return
+	if hud.asks_wait:
+		_let_go()
+	else:
+		_hush_line()
+
+
+func _no() -> void:
+	if hud.hand_open:
+		hud.hand_open = false
+		_mouse(true)
+	elif mode == "rest":
+		_choose("on")
+	elif mode == "play" and hud.talk.is_empty():
+		_rest()
+
+
+func _hand() -> void:
+	if night == null or busy or mode != "play" or not hud.talk.is_empty() or (night.get("cards") as Array).is_empty() or String(night.call("want")) != "":
+		return
+	hud.hand_open = not hud.hand_open
+	hud.hand_pick = clampi(hud.hand_pick, 0, (night.get("cards") as Array).size() - 1)
+	SFXBank.play("hand_deal", 0.4)
+	_mouse(not hud.hand_open)
+
+
+func _let_go() -> void:
+	if night != null and not busy and mode == "play" and hud.talk.is_empty() and not hud.hand_open and (night.call("can") as Array).has("wait"):
+		_do("wait")
+
+
+func _rest() -> void:
+	if mode != "play" or busy:
+		return
+	mode = "rest"
+	hud.menu_head = ["TURN %d" % int(night.get("turn")), "A moment", "The clock doesn't mind."]
+	hud.menu_card = ""
+	hud.menu = [{"id": "on", "label": "Go on"}, {"id": "begin", "label": "Start the night again"}, {"id": "guide", "label": "Start again with the guide", "note": "the first two turns, shown"}, {"id": "leave", "label": "Leave the diner", "note": "this night isn't kept"}]
+	hud.pick = 0
+	_mouse(false)
+
+
+func _choose(id: String) -> void:
+	SFXBank.play("button_click", 0.5)
+	match id:
+		"begin":
+			begin(false)
+		"guide":
+			begin(true)
+		"on":
+			hud.menu = []
+			mode = "play"
+			_mouse(true)
+		"leave":
+			_run += 1
+			_hush()
+			_mouse(false)
+			game_ended.emit(String(night.get("over")) if night != null else "none", {"scenario": scenario_id})
+
+
+# ── doing it, and showing what came of it ──
+
+func _do(id: String) -> void:
+	var run := _run
+	var ev: Array = night.call("act", id)
+	if ev.is_empty() and id != "look:clock":
+		return
+	busy = true
+	_hurry = 1.0
+	_skip = false
+	var to := id.get_slice(":", 1)
+	if (id.begins_with("give:") or id.begins_with("talk:")) and night.get("people").has(to) and not _sitting.has(to):
+		_sit(to)                         # still on the way over: the lights dip, and they have got there
+		await _wait(0.7)
+		if run != _run:
+			return
+	await _show(ev)
+	if run == _run:
+		busy = false
+		_hurry = 1.0
+
+
+func _show(ev: Array) -> void:
+	var run := _run
+	for e: Dictionary in ev:
+		if run != _run or not is_inside_tree():
+			return
+		await _one(e)
+
+
+func _one(e: Dictionary) -> void:
+	var run := _run
+	var line := String(e.get("line", ""))
+	match String(e["ev"]):
+		"turn":
+			hud.flash["breath"] = 1.0
+		"guide":
+			hud.tip = _tip(e)
+			if line != "":
+				_tell([line])
+		"guide_over":
+			hud.tip = ""
+			hud.show_wants = 9.0
+		"walk":
+			if bool(e.get("pulled", false)):
+				signs.call("dip", func() -> void: _stand(String(e["to"])))
+				_dog_to(String(e["to"]), true)
+				await _wait(0.9)
+			else:
+				await _walk(String(e["from"]), String(e["to"]))
+		"pour":
+			SFXBank.play("vn_pour", 0.5)
+			_aim = Vector3(0.0, 1.16, 3.72)
+			cue([{"prop": "cup#mine", "at": [-0.12, 1.108, 3.66], "yaw": 200}])
+			_tell([line])
+			await _wait(1.5)
+			cue([{"prop": "cup#mine", "gone": true}])
+		"give":
+			var w: Dictionary = room["people"][e["who"]]
+			var c: Array = w["cup"]
+			_aim = (_v(c) + _places[e["who"]]) * 0.5
+			await _wait(0.35)
+			cue([{"prop": "cup#" + String(e["who"]), "at": c, "yaw": float(w.get("cup_yaw", 0.0))}])
+			SFXBank.play("vn_cup_down", 0.5)
+			cue([{"who": e["who"], "look": c}])
+			_tell([line])
+			await _wait(1.5)
+			_settle(String(e["who"]))
+		"talk":
+			_talked_to = e["who"]
+			_look_at(_talked_to, true)
+			_aim = _face(_talked_to)
+			await _wait(0.6)
+			await _tell([line], true)
+			if run != _run:
+				return
+			var rs: Array = []
+			for r: Dictionary in d["people"][_talked_to]["replies"]:
+				rs.append({"say": r["say"], "text": _bare(String(lines[r["say"]]["text"])), "hides": bool(r.get("hides", false))})
+			hud.talk = rs
+			hud.pick = 0
+			_mouse(false)
+		"reply":
+			_aim = _face(_talked_to)
+			await _tell([line], true)
+			if run != _run:
+				return
+			await _tell([e["back"]], true)
+			_settle(_talked_to)
+		"seen":
+			SFXBank.play("lore_token_reveal", 0.5)
+			hud.flash["eye%d" % (int(night.call("seen")) - 1)] = 1.0
+			stage.call("act", e["who"], {"mood": "happy"})
+			await _wait(0.5)
+		"dealt":
+			SFXBank.play("card_flip", 0.6)
+			hud.big = [String(e["card"]), 2.6]
+			await _wait(2.3)
+		"take":
+			var what := String(e["what"])
+			if _places.has(what):
+				_aim = _places[what]
+			await _wait(0.35)
+			SFXBank.play("vn_paper" if what in ["cloth", "till"] else "card_place", 0.5)
+			signs.call("thing", what, false)
+			hud.flash[String(d["things"][what]["one_of"])] = 1.0
+			_tell([line])
+			await _wait(1.2)
+		"bundle":
+			await _tell([line], true)
+			for k: String in ["stick", "cloth", "small"]:
+				hud.flash[k] = 1.0
+			SFXBank.play("scenario_unlock", 0.4)
+		"faith":
+			var to := int(e["to"])
+			if line != "":
+				_aim = _places["faith"]
+				await _wait(0.5)
+				dog.set("look", at)
+				dog.set("wag", 0.55)
+				_tell([line])
+				await _wait(1.4)
+			if to == 2:
+				hud.flash["paw"] = 1.0
+				dog.set("wag", 0.8)
+				_dog_to(String(night.get("spot")))
+				await _wait(1.2)
+			elif line == "":                          # back where it is dark
+				dog.set("wag", 0.0)
+				_dog_to("counter", false, true)
+		"wipe":
+			_aim = _places["rag"]
+			SFXBank.play("vn_paper", 0.25)
+			hud.flash["breath"] = 1.0
+			_rag_round()
+			_tell([line])
+			await _wait(1.3)
+		"settled":
+			_aim = _places["omen:" + String(e["omen"])]
+			await _wait(0.45)
+			signs.call("sign_", e["omen"], false, true)
+			SFXBank.play("vn_light_switch" if e["omen"] == "tube" else "button_click", 0.4)
+			hud.omen_line = ["", "", ""]
+			_tell([line])
+			await _wait(1.3)
+		"card":
+			SFXBank.play("card_place", 0.7)
+			hud.big = [String(e["card"]), 1.4]
+			hud.flash["breath"] = 1.0
+			await _wait(1.1)
+		"inertia":
+			hud.flash["inertia"] = 1.0
+			if line != "":
+				_tell([line], false, true)
+		"room":
+			hud.omen_line = ["", "", ""]
+			hud.tip = ""
+			await _wait(0.25)
+		"landed":
+			signs.call("sign_", e["omen"], false)
+			SFXBank.play("vn_door_close", 0.25)
+			if line != "":
+				await _tell([line], true)
+		"cold":
+			pass
+		"goes":
+			var who := String(e["who"])
+			_sitting.erase(who)
+			if String(e.get("says", "")) != "":
+				if _close(who):
+					_look_at(who, true)
+				await _tell([e["says"]], true)
+				if run != _run:
+					return
+			signs.call("dip", func() -> void: cue(room["people"][who]["go"]))
+			SFXBank.play("vn_shop_bell" if who != "frasier" else "vn_door_close", 0.18)
+			if line != "":
+				_tell([line], false, true)
+			_gone_after(who, float(room["people"][who]["go_for"]))
+			await _wait(1.2)
+		"comes":
+			var who := String(e["who"])
+			SFXBank.play("vn_shop_bell", 0.5 if who != "frasier" else 0.35)
+			cue(room["people"][who]["come"])
+			_seat_after(who, float(room["people"][who]["come_for"]))
+			if line != "":
+				await _tell([line], true)
+		"omen":
+			var om: Dictionary = night.get("omen")
+			signs.call("sign_", e["omen"], true)
+			hud.omen_line = [String(om["name"]), "", _omen_says(om)]
+			hud.flash["breath"] = 1.0
+			_tell([line], false, true)
+			await _wait(0.4)
+		"leap":
+			await _leap(e)
+		"lost":
+			await _lost(e)
+
+
+func _tip(e: Dictionary) -> String:
+	var t := String(e.get("tip", ""))
+	return t.replace("%LOOK%", "the right stick, or the left to turn to the next thing" if hud.pad else "the mouse, or A and D to turn to the next thing")
+
+
+func _close(who: String) -> bool:
+	return String(d["people"][who]["at"]) == String(night.get("spot"))
+
+
+func _face(who: String) -> Vector3:
+	return stage.call("face_of", who)
+
+
+func _look_at(who: String, yes: bool) -> void:
+	stage.call("act", who, {"look": [at.x, at.y - 0.04, at.z] if yes else (room["people"][who]["cup"])})
+
+
+## back to what they were doing: once they have seen you, they look up at you
+func _settle(who: String) -> void:
+	if bool(night.get("people")[who]["seen"]):
+		_look_at(who, true)
+	else:
+		_look_at(who, false)
+
+
+func _gone_after(who: String, seconds: float) -> void:
+	var run := _run
+	await _slow(seconds)
+	if run == _run and not _sitting.has(who):
+		stage.call("here", who, false)
+
+
+## they have walked to their place: the lights dip, and they are sitting
+func _seat_after(who: String, seconds: float) -> void:
+	var run := _run
+	await _slow(seconds)
+	if run != _run or _sitting.has(who) or not bool(night.get("people")[who]["here"]):
+		return
+	_sit(who)
+
+
+func _sit(who: String) -> void:
+	_sitting[who] = true
+	signs.call("dip", func() -> void: cue(room["people"][who]["sit"]))
+
+
+## seconds of the room's own time: a skip doesn't hurry people along
+func _slow(seconds: float) -> void:
+	var t := 0.0
+	while t < seconds and is_inside_tree():
+		await get_tree().process_frame
+		if mode != "rest":
+			t += minf(get_process_delta_time(), 0.1)
+
+
+func _rag_round() -> void:
+	var run := _run
+	var t := 0.0
+	while t < 1.3 and run == _run and is_inside_tree():
+		var k := sin(PI * t / 1.3)
+		cue([{"prop": "rag", "at": [-0.72 + 0.16 * k * cos(t * 7.0), 1.112, 3.66 - 0.10 * k * sin(t * 7.0)], "yaw": 18 + 20 * k}])
+		await get_tree().process_frame
+		t += get_process_delta_time()
+
+
+# ── walking ──
+
+func _way(from: String, to: String) -> Array:
+	var ways: Dictionary = room["ways"]
+	if ways.has(from + "-" + to):
+		return (ways[from + "-" + to] as Array).duplicate()
+	var b: Array = (ways.get(to + "-" + from, []) as Array).duplicate()
+	b.reverse()
+	return b
+
+
+func _walk(from: String, to: String) -> void:
+	var run := _run
+	_aim = null
+	var s: Dictionary = room["spots"][to]
+	var end := _v(s["eye"])
+	var c := Curve3D.new()
+	c.bake_interval = 0.05
+	var pts: Array = [at]
+	for p: Array in _way(from, to):
+		pts.append(Vector3(p[0], 1.60, p[1]))
+	pts.append(end)
+	for i in pts.size():                       # corners taken as people take them
+		var before: Vector3 = pts[maxi(i - 1, 0)]
+		var after: Vector3 = pts[mini(i + 1, pts.size() - 1)]
+		var p: Vector3 = pts[i]
+		var along := (after - before).normalized()
+		var reach := minf(p.distance_to(before), p.distance_to(after)) * 0.38 if i > 0 and i < pts.size() - 1 else 0.0
+		c.add_point(p, -along * reach, along * reach)
+	var long := c.get_baked_length()
+	var secs := clampf(long / 2.7, 0.9, 4.6)
+	_dog_to(to)
+	var u := 0.0
+	var way0 := way
+	var steps := 0.0
+	var om: Dictionary = night.get("omen")
+	var look := Vector3(deg_to_rad(float(s["look"][1])), deg_to_rad(float(s["look"][0])), 0)
+	if not om.is_empty() and not bool(om["ok"]) and String(om["at"]) == to and to != "booth":
+		look = _toward_from(end, _places["omen:" + String(om["id"])])
+	var foot := 0
+	while u < 1.0 and run == _run and is_inside_tree():
+		await get_tree().process_frame
+		u = minf(u + get_process_delta_time() * _hurry / secs, 1.0)
+		var k := u * u * (3.0 - 2.0 * u)
+		var far := k * long
+		var p := c.sample_baked(far, true)
+		steps = far / 0.74
+		var gait := sin(PI * u)
+		at = p + Vector3(0, absf(sin(PI * steps)) * 0.020 * gait - 0.008 * gait, 0)
+		if int(steps) != foot and gait > 0.3:
+			foot = int(steps)
+			_step_sound()
+		var ahead := c.sample_baked(minf(far + 1.5, long), true)
+		var go := (ahead - p)
+		var along := Vector3(-0.10, atan2(-go.x, -go.z), 0) if go.length() > 0.2 else look
+		var a := smoothstep(0.0, 0.22, u)
+		var b := smoothstep(0.62, 0.98, u)
+		var turned := way0.y + wrapf(along.y - way0.y, -PI, PI) * a
+		way.y = lerp_angle(way.y, turned + wrapf(look.y - turned, -PI, PI) * b, 1.0 - exp(-9.0 * get_process_delta_time() * _hurry))
+		way.x = lerpf(way.x, lerpf(lerpf(way0.x, along.x, a), look.x, b), 1.0 - exp(-9.0 * get_process_delta_time() * _hurry))
+	if run != _run:
+		return
+	at = end
+	_range = s.get("range", [])
+	_aim = end + Basis.from_euler(Vector3(look.x, look.y, 0)) * Vector3(0, 0, -4)
+	await _wait(0.25)
+
+
+var _foot := AudioStreamPlayer.new()
+
+## a shoe on old tile: made here, there is no such sound yet
+func _step_sound() -> void:
+	if _foot.get_parent() == null:
+		var w := AudioStreamWAV.new()
+		w.format = AudioStreamWAV.FORMAT_16_BITS
+		w.mix_rate = 22050
+		var b := PackedByteArray()
+		b.resize(22050 / 5 * 2)
+		var low := 0.0
+		for i in 22050 / 5:
+			var s := i / 22050.0
+			var n := randf() * 2.0 - 1.0
+			low = lerpf(low, n, 0.16)
+			var v := low * exp(-s * 46.0) * 0.9 + sin(TAU * 88.0 * s) * exp(-s * 38.0) * 0.5 + n * exp(-absf(s - 0.055) * 190.0) * 0.07
+			b.encode_s16(i * 2, int(clampf(v, -1.0, 1.0) * 15000.0))
+		w.data = b
+		_foot.stream = w
+		_foot.bus = "SFX" if AudioServer.get_bus_index("SFX") >= 0 else "Master"
+		add_child(_foot)
+	_foot.volume_db = -19.0 + randf() * 2.5
+	_foot.pitch_scale = 0.9 + randf() * 0.2
+	_foot.play()
+
+
+func _dog_to(spot: String, at_once := false, lie := false) -> void:
+	if int(night.get("faith")) < 2 and not lie:
+		return
+	var s: Dictionary = room["spots"][spot]
+	var to := _v(s["dog"])
+	var yaw := deg_to_rad(float(s["dog_yaw"]))
+	if at_once:
+		dog.call("put", to, yaw, "sit")
+		_dog_at = spot
+		return
+	var pts: Array = []
+	for p: Array in _way(_dog_at, spot):
+		pts.append(Vector3(p[0], to.y if p[1] > 3.9 and p[0] < 3.1 else 0.0, p[1]))
+	pts.append(to)
+	dog.call("go", pts, "lie" if lie else "sit", yaw)
+	_dog_at = spot
+
+
+# ── words ──
+
+static func _bare(s: String) -> String:
+	var out := RegEx.create_from_string("\\[[^\\]]*\\]").sub(s, "", true).strip_edges()
+	return out.trim_prefix("\"").trim_suffix("\"").replace(" Joneses.", " Joneses.")
+
+
+## say these, one after another. `hold`: whoever asked waits for them. `after`: when what is being said is over
+var _queue: Array = []
+var _telling := false
+
+func _tell(keys: Array, hold := false, after := false) -> void:
+	if not after:
+		_say += 1
+		_queue = []
+		_hush_line()
+	for k: String in keys:
+		if k != "" and lines.has(k):
+			_queue.append(k)
+	if hold:
+		await _speak(_say)
+	elif not _telling or not after:
+		_speak(_say)
+
+
+func _speak(mine: int) -> void:
+	_telling = true
+	while mine == _say and not _queue.is_empty() and is_inside_tree():
+		var n: Dictionary = lines[_queue.pop_front()]
+		var kind := String(n["t"])
+		hud.who = String(n.get("char", "")) if kind == "say" else ""
+		hud.words = _bare(String(n["text"]))
+		var long := _sound(n)
+		_skip = false
+		var t := 0.0
+		while t < long and mine == _say and not _skip and is_inside_tree():
+			await get_tree().process_frame
+			if mode != "rest":
+				t += get_process_delta_time()
+		if mine == _say:
+			_voice.stop()
+			_track = {}
+			stage.call("hear", {}, "", Callable())
+			_skip = false
+			_hurry = 1.0
+	if mine == _say:
+		hud.words = ""
+		hud.who = ""
+		_telling = false
+
+
+## the take, when there is one, with the mouth that goes with it; else as long as it takes to read, and a mouth that says it quietly
+func _sound(n: Dictionary) -> float:
+	var src := String(n.get("voice", ""))
+	var text := _bare(String(n["text"]))
+	var part: Dictionary = n.get("voice_part", {})
+	var who := String(n.get("char", "")) if String(n["t"]) == "say" else ""
+	_said = 0.0
+	if src != "" and ResourceLoader.exists("res://" + src):
+		_voice.stream = load("res://" + src)
+		_voice.play(float(part.get("from", 0.0)))
+		_track = LipSync.track(src)
+		var long := _voice.stream.get_length()
+		if part.has("to"):
+			long = float(part["to"])
+		long -= float(part.get("from", 0.0))
+		if who != "" and who != "John":
+			stage.call("hear", _track, who, func() -> float: return _voice.get_playback_position() if _voice.playing else 999.0)
+		return long + 0.35
+	var secs := clampf(0.9 + text.length() * 0.050, 1.9, 12.0)
+	if who != "" and who != "John":
+		_track = _quiet_mouth(text, secs - 0.5)
+		stage.call("hear", _track, who, func() -> float: return _said)
+	return secs
+
+
+static func _quiet_mouth(text: String, secs: float) -> Dictionary:
+	var names := ["v_aa", "v_eh", "v_ee", "v_oh", "v_oo", "v_ll", "v_ss"]
+	var many := int(secs * 30.0) + 2
+	var curves := {}
+	for k: String in names:
+		var c: Array = []
+		c.resize(many)
+		c.fill(0.0)
+		curves[k] = c
+	var low := text.to_lower()
+	for i in low.length():
+		var shape: String = {"a": "v_aa", "e": "v_eh", "i": "v_ee", "y": "v_ee", "o": "v_oh", "u": "v_oo", "w": "v_oo", "l": "v_ll", "t": "v_ll", "d": "v_ll", "s": "v_ss", "c": "v_ss"}.get(low[i], "")
+		if shape == "":
+			continue
+		var mid := float(i) / low.length() * secs * 30.0
+		var c: Array = curves[shape]
+		for f in range(maxi(0, int(mid) - 4), mini(many, int(mid) + 5)):
+			c[f] = maxf(float(c[f]), 42.0 * exp(-pow((f - mid) / 2.2, 2.0)))
+	return {"len": secs, "fps": 30, "curves": curves, "who": ""}
+
+
+func _hush_line() -> void:
+	_skip = true
+
+
+func _hush() -> void:
+	_say += 1
+	_queue = []
+	_telling = false
+	_voice.stop()
+	hud.words = ""
+	hud.who = ""
+	hud.tip = ""
+	if stage != null:
+		stage.call("hear", {}, "", Callable())
+
+
+# ── how it ends ──
+
+func _leap(e: Dictionary) -> void:
+	var run := _run
+	var by := String(e["by"])
+	hud.omen_line = ["", "", ""]
+	hud.tip = ""
+	SFXBank.play("threshold_cross", 0.6)
+	var pts: Array = [at]
+	for p: Array in room["leave"][by]:
+		pts.append(Vector3(p[0], 1.60, p[1]))
+	var c := Curve3D.new()
+	c.bake_interval = 0.05
+	for i in pts.size():
+		var along: Vector3 = ((pts[mini(i + 1, pts.size() - 1)] as Vector3) - pts[maxi(i - 1, 0)]).normalized()
+		c.add_point(pts[i], -along * 0.5 if i > 0 else Vector3.ZERO, along * 0.5 if i < pts.size() - 1 else Vector3.ZERO)
+	var dp: Array = pts.slice(1).map(func(q: Vector3) -> Vector3: return Vector3(q.x + 0.35, 0.0, q.z + 0.2))
+	dog.call("go", dp, "stand", dog.get("rotation").y)
+	dog.set("wag", 1.0)
+	_tell([e["line"], "end_faith"])
+	var long := c.get_baked_length()
+	var secs := minf(long / 0.95, 4.2)                       # not all the way: the lights dip, and one is outside
+	var t := 0.0
+	await _wait(0.5)
+	while t < secs and run == _run and is_inside_tree():
+		await get_tree().process_frame
+		t += minf(get_process_delta_time(), 0.1)
+		var far := minf(0.95 * (t - 0.6 * (1.0 - exp(-t / 0.6))), long)
+		var p := c.sample_baked(far, true)
+		at = p + Vector3(0, absf(sin(PI * far / 0.74)) * 0.018, 0)
+		var go := c.sample_baked(minf(far + 1.2, long), true) - p
+		if go.length() > 0.25:
+			way.y = lerp_angle(way.y, atan2(-go.x, -go.z), 1.0 - exp(-2.6 * get_process_delta_time()))
+		way.x = lerpf(way.x, -0.09, 1.0 - exp(-2.0 * get_process_delta_time()))
+	if run != _run:
+		return
+	SFXBank.play("vn_shop_bell" if by == "door" else "vn_door_open", 0.5)
+	await _outside(by, run)
+	if run != _run:
+		return
+	SFXBank.play("win_chord", 0.5)
+	kept["wins"] = int(kept.get("wins", 0)) + 1
+	var ends: Dictionary = kept.get("ends", {})
+	ends[by + ":" + String(e["end"])] = true
+	kept["ends"] = ends
+	_keep()
+	_end("THE FOOL, UPRIGHT", "You leapt", ends, String(e["end"]))
+	_tell([e["end"], "end_last"])
+
+
+## down the steps, in the rain, looking back at it once: the same boat chapter 0 sees the stranger leave. Where this machine hasn't got it
+## painted, the walk ends in the dark of the doorway.
+func _outside(by: String, run: int) -> void:
+	var o: Dictionary = room.get("outside", {})
+	if o.is_empty() or not (stage.get("_wings") as Dictionary).has(String(o["wing"])):
+		await _wait(1.5)
+		return
+	var w: Dictionary = o[by]
+	var from := _v(w["from"])
+	var to := _v(w["to"])
+	signs.call("dip", func() -> void:
+		stage.call("_to_wing", String(o["wing"]))
+		at = from
+		_aim = null
+		_range = []
+		dog.call("put", _v(w["dog"][0]), -PI / 2, "stand")
+		dog.call("go", (w["dog_to"] as Array).map(func(q: Array) -> Vector3: return _v(q)), "sit", float(w["dog_yaw"]))
+		way = _toward(dog.call("face")))
+	await _wait(0.5)
+	var t := 0.0
+	var secs := 10.5
+	while t < secs and run == _run and is_inside_tree():
+		await get_tree().process_frame
+		t += minf(get_process_delta_time(), 0.1)
+		var u := t / secs
+		var k := u * u * (3.0 - 2.0 * u)
+		at = from.lerp(to, k) + Vector3(0, absf(sin(PI * k * from.distance_to(to) / 0.74)) * 0.014 * sin(PI * u), 0)
+		var up := smoothstep(0.06, 0.44, u)                   # her first, then the boat over her
+		way = _toward((dog.call("face") as Vector3).lerp(_v(w["look"]), up))
+		if u > 0.45 and hud.words == "":
+			break
+
+
+func _lost(e: Dictionary) -> void:
+	var run := _run
+	hud.omen_line = ["", "", ""]
+	hud.tip = ""
+	signs.call("all_quiet")
+	SFXBank.play("loss_thud", 0.6)
+	_hush()
+	signs.call("dip", func() -> void:
+		if String(night.get("spot")) != "counter" or String(e["why"]) == "inertia":
+			_stand("counter")
+		way = Vector3(-0.52, 0.02, 0)
+		_aim = null)
+	await _wait(1.1)
+	if run != _run:
+		return
+	_wipe_for_ever(run)
+	await _tell([e["line"], "lose_last"], true)
+	if run != _run:
+		return
+	kept["losses"] = int(kept.get("losses", 0)) + 1
+	_keep()
+	_end("THE FOOL, REVERSED", "You stayed", {}, String(e["why"]))
+
+
+func _wipe_for_ever(run: int) -> void:
+	var t := 0.0
+	while run == _run and is_inside_tree():
+		var k := minf(t * 0.6, 1.0)
+		cue([{"prop": "rag", "at": [-0.80 + 0.15 * k * cos(t * 2.6), 1.112, 3.64 + 0.09 * k * sin(t * 2.6)], "yaw": 18 + 12 * sin(t * 2.6)}])
+		await get_tree().process_frame
+		t += get_process_delta_time()
+
+
+func _end(small: String, large: String, ends: Dictionary, how: String) -> void:
+	mode = "end"
+	var said := ""
+	match how:
+		"inertia":
+			said = "Inertia filled the clock on turn %d. Next time, put right what the room is doing before your breaths run out." % int(night.get("turn"))
+		"empty":
+			said = "There was nobody left who could have seen you. Two of them have to, before they go."
+		_:
+			said = "Out on turn %d, by %s. %s" % [int(night.get("turn")), "the front door" if String(night.get("left_by")) == "door" else "the river side", "There are %d other ways to leave." % (6 - ends.size()) if ends.size() < 6 else "That is every way there is to leave."]
+	hud.menu_head = [small, large, said]
+	hud.menu_card = "fool"
+	hud.menu = [{"id": "begin", "label": "Another night"}, {"id": "guide", "label": "Another night, with the guide"}, {"id": "leave", "label": "Leave"}]
+	hud.pick = 0
+	_mouse(false)
