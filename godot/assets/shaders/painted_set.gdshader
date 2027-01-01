@@ -15,6 +15,7 @@ uniform vec4 light_at[10];
 uniform vec3 light_colour[10];
 uniform float light_on[10];
 uniform vec3 from = vec3(0.0);           // a loose piece: where in the room its own middle is
+uniform mat3 turned = mat3(1.0);         // and how far it has turned (a door on its hinge)
 uniform float energy = 0.0;              // a place that is alive by itself: Frasier's model city (Andy: "lit up with particle effects or a shader to make it feel alive with energy and light")
 uniform vec3 energy_low;
 uniform vec3 energy_high;
@@ -45,6 +46,7 @@ uniform vec3 sway_high[4];
 uniform float sway_far = 0.012;
 uniform float wind = 0.0;                // its own clock
 uniform bool felt = false;               // a set that says which way each corner faces and how it shines (SplatScene "feel")
+uniform bool whole = false;              // packed since 2026-12-31: all it says of its shine arrives (SplatScene _felt). An older set keeps the look it was passed with
 uniform int shines = 0;                  // the lamps and windows that show in what is polished
 uniform vec4 shine_at[12];               // where, how much
 uniform vec3 shine_colour[12];
@@ -122,16 +124,25 @@ void fragment() {
 		r += r * mix(vec3(1.0), light_colour[k], 0.5) * near + light_colour[k] * max(near, 0.0) * 0.018;
 	}
 	if (felt && polish.x > 0.004 && shines > 0) {              // varnish, brass, glass over a picture: the lamps show in it, and go along as one walks by
-		vec3 n = normalize(faces);
+		vec3 here = from + turned * (at - from);
+		vec3 n = normalize(turned * faces);
 		vec3 v = normalize((INV_VIEW_MATRIX[3].xyz) - (MODEL_MATRIX * vec4(at - from, 1.0)).xyz);
 		n *= dot(n, v) < 0.0 ? -1.0 : 1.0;
 		float dull = mix(0.05, 0.55, polish.y);
 		dull += 0.10 * (texture(paint, uv, 2.0).g - 0.35);         // where the wood is worn it is duller
 		float a2 = pow(clamp(dull, 0.04, 0.8), 4.0);
+		vec3 bent = fwidth(n);
+		a2 = whole ? min(a2 + min(dot(bent, bent) * 0.25, 0.25), 0.5) : a2;        // a thin bead turns within a pixel: its glint would break into dots
 		float edge = 0.05 + 0.95 * pow(1.0 - clamp(dot(n, v), 0.0, 1.0), 5.0);
 		vec3 lit = vec3(0.0);
+		float metal = whole ? smoothstep(0.90, 0.99, polish.x) : 0.0;             // brass has the lamps in it wherever it is turned, and in its own colour
+		vec3 round_ = vec3(0.0);
+		vec3 back = reflect(-v, n);
+		bool wall = whole && abs(n.y) < 0.5 && metal < 0.5;                  // a board stands on end: the lamp runs up and down its grain
+		vec3 along = wall ? normalize(vec3(0.0, 1.0, 0.0) - n * n.y) : vec3(0.0);
+		float worn = whole ? clamp(texture(paint, uv).g / max(texture(paint, uv, 3.5).g, 0.02), 0.45, 1.5) : 1.0;
 		for (int k = 0; k < shines; k++) {
-			vec3 to = shine_at[k].xyz - at;
+			vec3 to = shine_at[k].xyz - here;
 			float d2 = dot(to, to);
 			vec3 l = to * inversesqrt(d2);
 			vec3 h = normalize(l + v);
@@ -139,9 +150,18 @@ void fragment() {
 			float d = nh * nh * (a2 - 1.0) + 1.0;
 			float soft = a2 + 0.0016 / max(d2, 0.02);              // a lamp has a size
 			d = nh * nh * (soft - 1.0) + 1.0;
+			if (wall) {
+				float up_ = dot(h, along);
+				float side_ = dot(h, cross(n, along));
+				d = nh * nh * soft + up_ * up_ * 0.30 + side_ * side_ * 2.6;
+			}
 			lit += shine_colour[k] * shine_at[k].w * soft / (d * d) * clamp(dot(n, l), 0.0, 1.0) / (0.35 + d2);
+			if (metal > 0.0) {
+				round_ += shine_colour[k] * shine_at[k].w * (pow(max(dot(back, l), 0.0), 5.0) + 0.22) / (0.9 + d2);
+			}
 		}
-		r += lit * polish.x * polish.x * 16.0 * edge * 1.6;
+		edge = mix(edge, 0.34, metal);
+		r += lit * mix(worn, 1.0, metal) * polish.x * polish.x * 16.0 * edge * 1.6 + round_ * metal * vec3(1.0, 0.80, 0.52) * 0.55;
 	}
 	if (leaves > 0) {
 		vec3 face_ = abs(normalize(cross(dFdx(at), dFdy(at))));

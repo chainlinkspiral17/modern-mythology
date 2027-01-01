@@ -176,9 +176,10 @@ func load_set(path: String) -> bool:
 	a[Mesh.ARRAY_INDEX] = idx.slice(0, int(h.get("still", idx.size() / 3)) * 3 - glass)
 	var mesh := ArrayMesh.new()
 	var fmt := 0
+	var whole := bool(h.get("whole", false))     # the renderer hands on only the first of four small numbers (RealPlace.gd found it too), so what was polished never shone.
 	if h.has("feel"):                            # and says of each corner which way it faces and how it shines: x and y of the way it faces, how much, how dull
-		a[Mesh.ARRAY_CUSTOM0] = raw.slice(int(h["feel"]), int(h["feel"]) + n * 4)
-		fmt = Mesh.ARRAY_CUSTOM_RGBA8_UNORM << Mesh.ARRAY_FORMAT_CUSTOM0_SHIFT
+		a[Mesh.ARRAY_CUSTOM0] = _felt(raw.slice(int(h["feel"]), int(h["feel"]) + n * 4), whole)
+		fmt = (Mesh.ARRAY_CUSTOM_RGBA_FLOAT if whole else Mesh.ARRAY_CUSTOM_RGBA8_UNORM) << Mesh.ARRAY_FORMAT_CUSTOM0_SHIFT
 	mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, a, [], {}, fmt)
 	var img := Image.create_from_data(int(h["wide"]), int(h["tall"]), true, Image.FORMAT_DXT1, raw.slice(n * 10 + tris, int(h.get("feel", raw.size()))))
 	if img == null or img.is_empty():
@@ -187,6 +188,7 @@ func load_set(path: String) -> bool:
 	mat.shader = SET_SHADER
 	mat.set_shader_parameter("paint", ImageTexture.create_from_image(img))
 	mat.set_shader_parameter("felt", h.has("feel"))
+	mat.set_shader_parameter("whole", whole)
 	_set = MeshInstance3D.new()
 	_set.mesh = mesh
 	_set.material_override = mat
@@ -198,6 +200,7 @@ func load_set(path: String) -> bool:
 		_glass.mesh = clear
 		var gm := ShaderMaterial.new()
 		gm.shader = GLASS_SHADER
+		gm.set_shader_parameter("whole", whole)
 		_glass.material_override = gm
 		_set.add_child(_glass)
 	add_child(_set)
@@ -210,17 +213,23 @@ func load_set(path: String) -> bool:
 		var top := Vector3(l["top"][0], l["top"][1], l["top"][2])
 		var v2 := PackedVector3Array()
 		var uv2 := PackedVector2Array()
+		var felt := PackedByteArray()             # a door shines like the wall it hangs in
+		var feel := int(h.get("feel", 0))
 		for i in range(int(l["start"]) * 3, (int(l["start"]) + int(l["tris"])) * 3):
 			v2.append(v[idx[i]] - top)
 			uv2.append(uv[idx[i]])
+			if feel > 0:
+				felt.append_array(raw.slice(feel + idx[i] * 4, feel + idx[i] * 4 + 4))
 		if v2.is_empty():
 			continue
 		var b := []
 		b.resize(Mesh.ARRAY_MAX)
 		b[Mesh.ARRAY_VERTEX] = v2
 		b[Mesh.ARRAY_TEX_UV] = uv2
+		if feel > 0:
+			b[Mesh.ARRAY_CUSTOM0] = _felt(felt, whole)
 		var one := ArrayMesh.new()
-		one.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, b)
+		one.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, b, [], {}, fmt)
 		var mi := MeshInstance3D.new()
 		mi.mesh = one
 		mi.material_override = mat.duplicate()
@@ -231,6 +240,19 @@ func load_set(path: String) -> bool:
 		loose[String(l["name"])] = mi
 	_walk_camera()
 	return true
+
+
+## four small numbers a corner, as the renderer takes them whole. A set packed before 2026-12-31 keeps the look it was passed with: its
+## lamps never showed in its varnish, and they were set by eye without that.
+func _felt(small: PackedByteArray, whole: bool) -> Variant:
+	if not whole:
+		return small
+	var many := small.size() / 4
+	var tall := int(ceil(many / 4096.0))
+	small.resize(4096 * tall * 4)
+	var i := Image.create_from_data(4096, tall, false, Image.FORMAT_RGBA8, small)
+	i.convert(Image.FORMAT_RGBAF)
+	return i.get_data().slice(0, many * 16).to_float32_array()
 
 
 var _set: MeshInstance3D
@@ -245,7 +267,7 @@ func shine(list: Array) -> void:
 		at.append(Vector4(l["at"][0], l["at"][1], l["at"][2], float(l.get("much", 1.0))))
 		var c: Array = l.get("colour", [1.0, 0.6, 0.25])
 		tone.append(Vector3(c[0], c[1], c[2]))
-	for m: MeshInstance3D in [_set, _glass]:
+	for m: MeshInstance3D in [_set, _glass] + loose.values():
 		if m != null:
 			var sm := m.material_override as ShaderMaterial
 			sm.set_shader_parameter("shines", at.size())
@@ -253,6 +275,15 @@ func shine(list: Array) -> void:
 			sm.set_shader_parameter("shine_colour", tone)
 
 var loose: Dictionary = {}                 # name -> what hangs from a wire (StageLife.gd swings it)
+
+
+## a door of the room turns on its hinge (the piece by that name whose "top" is the hinge), degrees
+func swing(what: String, deg: float) -> void:
+	if not loose.has(what):
+		return
+	var m: MeshInstance3D = loose[what]
+	m.rotation.y = deg_to_rad(deg)
+	(m.material_override as ShaderMaterial).set_shader_parameter("turned", Basis(Vector3.UP, m.rotation.y))
 
 
 func set_material() -> ShaderMaterial:

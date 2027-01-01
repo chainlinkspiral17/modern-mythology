@@ -452,6 +452,8 @@ func _hang(delta: float) -> void:
 			d["now"] = lerpf(float(d["from"]), float(d["to"]), smoothstep(0.0, 1.0, clampf(float(d["t"]) / float(d["over"]), 0.0, 1.0)))
 		if _wing != "" and _wings[_wing].has("shown"):
 			(_wings[_wing]["shown"] as PaintedRoom).swing(id, float(d["now"]))
+		elif _place != null and _place.has_method("swing"):      # a real room's own door (SplatScene "loose")
+			_place.call("swing", id, float(d["now"]))
 
 
 func _lay_out() -> void:

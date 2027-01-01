@@ -536,6 +536,29 @@ static func make(id: String) -> Node3D:
 				_glass(n, [[0.010, 0.080], [0.0155, 0.086], [0.018, 0.112], [0.017, 0.114]], -1.0, 6.0, 12)
 		"stopper":
 			_glass(n, [[0.010, -0.017], [0.0155, -0.011], [0.018, 0.015], [0.017, 0.017]], -1.0, 6.0, 12)
+		"glass_upturned":                                # its fellows on the tray, mouth down until somebody comes to drink
+			_glass(n, [[0.0385, 0.0], [0.0350, 0.052], [0.0335, 0.097], [0.0310, 0.100]], -1.0, 9.0, 40)
+			_stands(n, 0.0, 0.036, Color(0, 0, 0, 0))
+		"brass_tray":                                    # what the decanter stands on: a floor, a rim turned up, two ears
+			const BRASS := Color(0.50, 0.335, 0.125)
+			_box(n, Vector3(0.40, 0.003, 0.36), Vector3(0, 0.0085, 0), BRASS)
+			for r: Array in [[Vector3(0.40, 0.022, 0.004), Vector3(0, 0.013, 0.18)], [Vector3(0.40, 0.022, 0.004), Vector3(0, 0.013, -0.18)], [Vector3(0.004, 0.022, 0.36), Vector3(0.20, 0.013, 0)], [Vector3(0.004, 0.022, 0.36), Vector3(-0.20, 0.013, 0)]]:
+				_box(n, r[0], r[1], BRASS)
+				_round(n, 0.0032, 0.0032, maxf(r[0].x, r[0].z) + 0.004, r[1] + Vector3(0, 0.011, 0), BRASS.lightened(0.12), Vector3(0, 0, PI * 0.5) if r[0].x > 0.1 else Vector3(PI * 0.5, 0, 0))
+			for x: float in [-0.19, 0.19]:
+				for z: float in [-0.17, 0.17]:
+					_round(n, 0.007, 0.005, 0.007, Vector3(x, 0.0035, z), BRASS)
+			for c: Node in n.get_children():
+				var m := (c as MeshInstance3D).material_override as StandardMaterial3D
+				m.roughness = 0.30
+				m.metallic = 0.35
+				m.metallic_specular = 0.9
+		"matchbox":                                      # by the ashtray
+			_box(n, Vector3(0.056, 0.0145, 0.036), Vector3.ZERO, Color(0.52, 0.40, 0.24))
+			_box(n, Vector3(0.0562, 0.010, 0.0362), Vector3(0.0012, 0, 0), Color(0.80, 0.74, 0.60))
+			_box(n, Vector3(0.050, 0.0149, 0.030), Vector3.ZERO, Color(0.34, 0.075, 0.05))
+			_box(n, Vector3(0.056, 0.009, 0.0364), Vector3.ZERO, Color(0.13, 0.08, 0.06))
+			_stands(n, -0.0073, 0.030, Color(0, 0, 0, 0))
 		"pour":                                          # the thread of bourbon from neck to glass
 			_round(n, 0.0016, 0.0032, 0.10, Vector3(0, -0.05, 0), Color(0.86, 0.42, 0.10, 0.92))
 		"smear":                                         # what the new brass leaves on a palm
@@ -561,12 +584,19 @@ static func make(id: String) -> Node3D:
 				t.texture_filter = BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC
 				n.add_child(t)
 		"lighter", "lighter_lit":         # brass, its lid shut, or thrown back and burning
-			_box(n, Vector3(0.012, 0.038, 0.036), Vector3(0, -0.008, 0), Color(0.62, 0.44, 0.18))
+			_case(n, Vector3(0.0125, 0.038, 0.037), 0.0022, Transform3D(Basis.IDENTITY, Vector3(0, -0.008, 0)))
+			_round(n, 0.0013, 0.0013, 0.026, Vector3(0, 0.0112, 0.0190), Color(0.50, 0.35, 0.15), Vector3(0, 0, PI / 2))      # its hinge
+			(n.get_child(n.get_child_count() - 1) as Node3D).scale = Vector3(1, 0.44, 1)
+			var lid := Transform3D(Basis.IDENTITY, Vector3(0, 0.0112, 0.0190))
 			if id.get_slice("#", 0) == "lighter":
-				_box(n, Vector3(0.012, 0.017, 0.036), Vector3(0, 0.0205, 0), Color(0.68, 0.49, 0.21))
+				_case(n, Vector3(0.0125, 0.0175, 0.037), 0.0022, Transform3D(Basis.IDENTITY, Vector3(0, 0.0200, 0)))
 			else:
-				_box(n, Vector3(0.012, 0.017, 0.036), Vector3(0, 0.017, 0.030), Color(0.60, 0.42, 0.17), Vector3(1.9, 0, 0))
-				_box(n, Vector3(0.008, 0.012, 0.016), Vector3(0, 0.017, 0.004), Color(0.40, 0.37, 0.33))
+				lid.basis = Basis(Vector3(1, 0, 0), 2.05)                    # thrown back on it, and hollow
+				_case(n, Vector3(0.0125, 0.0175, 0.037), 0.0022, lid * Transform3D(Basis.IDENTITY, Vector3(0, 0.0088, -0.0190)))
+				_box(n, Vector3(0.0102, 0.0006, 0.0340), lid * Vector3(0, -0.0001, -0.0190), Color(0.035, 0.022, 0.012), Vector3(2.05, 0, 0))
+				_case(n, Vector3(0.0088, 0.0150, 0.0170), 0.0030, Transform3D(Basis.IDENTITY, Vector3(0, 0.0165, 0.004)), Vector3(0.62, 0.60, 0.56), 1.0)      # the wind guard
+				_box(n, Vector3(0.0056, 0.0006, 0.0125), Vector3(0, 0.0240, 0.004), Color(0.03, 0.025, 0.02))
+				_round(n, 0.0038, 0.0038, 0.0052, Vector3(0, 0.0165, -0.0098), Color(0.30, 0.28, 0.26), Vector3(0, 0, PI / 2))      # the wheel
 				var f := MeshInstance3D.new()      # the flame: a small leaf of light that always faces the lens
 				var q := QuadMesh.new()
 				q.size = Vector2(0.030, 0.068)
@@ -576,7 +606,7 @@ static func make(id: String) -> Node3D:
 				fm.shader = load("res://assets/shaders/lighter_flame.gdshader")
 				fm.render_priority = 6
 				f.material_override = fm
-				f.position = Vector3(0, 0.021, 0.004)
+				f.position = Vector3(0, 0.0225, 0.004)
 				n.add_child(f)
 				var glow := OmniLight3D.new()
 				glow.light_color = Color(1.0, 0.62, 0.26)
@@ -722,6 +752,41 @@ static func _box(to: Node3D, size: Vector3, at: Vector3, color: Color, turned :=
 	var b := BoxMesh.new()
 	b.size = size
 	_piece(to, b, at, color, turned)
+
+
+## a small case with its edges rounded off, of a metal that mirrors the room (brass.gdshader)
+static func _case(to: Node3D, size: Vector3, soft: float, at: Transform3D, metal := Vector3(0.92, 0.57, 0.18), holes := 0.0) -> void:
+	var st := SurfaceTool.new()
+	st.begin(Mesh.PRIMITIVE_TRIANGLES)
+	var rows := []
+	for i in 5: rows.append([-PI / 2 + PI / 8 * i, -size.y / 2 + soft])
+	for i in 5: rows.append([PI / 8 * i, size.y / 2 - soft])
+	var spot := func(i: int, k: int) -> void:
+		var a := (floorf(k / 5.0) + (k % 5) / 4.0) * PI / 2
+		var up: float = rows[i][0]
+		var n := Vector3(cos(a) * cos(up), sin(up), sin(a) * cos(up))
+		var q := int(k / 5.0) % 4
+		var c := Vector3((size.x / 2 - soft) * (1.0 if q == 0 or q == 3 else -1.0), rows[i][1], (size.z / 2 - soft) * (1.0 if q < 2 else -1.0))
+		st.set_normal(n)
+		st.add_vertex(c + n * soft)
+	for i in rows.size() - 1:
+		for k in 20:
+			for c: Vector2i in [Vector2i(0, 0), Vector2i(1, 1), Vector2i(0, 1), Vector2i(0, 0), Vector2i(1, 0), Vector2i(1, 1)]:
+				spot.call(i + c.x, (k + c.y) % 20)
+	for i: int in [0, rows.size() - 1]:
+		for k in range(1, 19):
+			for c: int in ([0, k, k + 1] if i == 0 else [0, k + 1, k]):
+				spot.call(i, c)
+	var m := MeshInstance3D.new()
+	m.mesh = st.commit()
+	var look := ShaderMaterial.new()
+	look.shader = load("res://assets/shaders/brass.gdshader")
+	look.set_shader_parameter("metal", metal)
+	look.set_shader_parameter("holes", holes)
+	look.render_priority = 3
+	m.material_override = look
+	m.transform = at
+	to.add_child(m)
 
 
 ## many small boxes of one color, as one thing to draw: each a place with its size in it

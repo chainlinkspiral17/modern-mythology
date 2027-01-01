@@ -399,6 +399,28 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2026-12-31 · chapter 4 in the same office, relit to match the paintings (Major Arcana)
+
+- **Ask the shader what it was given.** Nothing polished had ever shone in the built rooms, however high the lamps in `shine` were set: this
+  renderer hands a shader only the first of the four small numbers of `ARRAY_CUSTOM_RGBA8_UNORM`. Paint the number itself on the screen
+  (`ALBEDO = vec3(polish, ...)`) before turning a knob a second time. `SplatScene.gd _felt()` sends them as floats for a pack whose header says
+  `whole` (`comp.py` writes it now). The rooms packed before that (Elicia's, D'Ambrosio's, the prologue's) keep the look they were passed with;
+  to switch one on, set `whole` in its header, divide its `shine` by about twenty and look at every shot again.
+- **Dark wood is dark paint and bright glints.** Dante's office was too light for a week because the light was asked to do the varnish's work.
+  Take the base down to what the painting has in its shadows, then let the lamps show in it: long along the grain on a wall, round on brass.
+- **A thin bead's glint breaks into dots.** Widen the shine by how fast the surface turns within a pixel (`fwidth` of the way it faces).
+- **A tail run twice doubles the picture.** `comp.py` cut a room's `build.py` at one spelling of its last line; the office spelled it the other
+  way, ran it all, and the paint lay askew of the light. Check the atlas' height after every pack.
+- **A door is a loose piece with a hinge** (`R.leaf`, `SplatScene.swing()`), and there has to be somewhere behind it: a few metres of corridor.
+- **What he looks at has to be there.** "Below, Friday night was unfolding" showed an empty restaurant, because the guests sat under the sill.
+  Work out the steepest line over a sill before seating anybody, and bring the camera to the glass.
+- **One place per thing, written down once.** The tray, the glasses, the card and the lighter each have one constant in the shot script; every
+  shot says where they are, and a shot that goes on from the last one says nothing.
+- **A small thing in a hand is judged at the size of a fist on an ultrawide screen.** Dante's lighter measured well (no gap to the hand) and sat
+  inside the fist, the flame coming out of a knuckle. Put the held thing's middle where the fingers end, not where the palm is, try the hold from
+  three cameras close up, and point the fingers the way the forearm already goes: a wrist is straight before it is anything else.
+- **A prop that is opaque is painted over by the brush.** `ALPHA = 1.0` and `render_priority 3` draw it with the people (`brass.gdshader`, `_case()`).
+
 ### 2026-12-31 · chapter 3 in the same dining room, and Dante's office (Major Arcana)
 
 - **Once the room is real, bring the camera in.** Thirty of Nicola's shots had been taken from across the restaurant, because the old

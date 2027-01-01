@@ -2,9 +2,10 @@
  "title": "Chapter 3, The Empress",
  "files": {
   "assets/3d/splats/v5_dante_office.set.bin": {
-   "size": 37031473,
-   "md5": "3630a3e9eaa2594ece6be7de904bc32c",
-   "parts": 6
+   "size": 36915881,
+   "md5": "0ebe1b458c27974117d0eb21c4642ac4",
+   "parts": 6,
+   "v": 2
   }
  }
 }
