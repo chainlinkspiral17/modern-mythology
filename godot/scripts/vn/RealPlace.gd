@@ -169,6 +169,31 @@ func load_place(place: String, where := WHERE, h := {}) -> bool:
 		gi.material_override = gm
 		gi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 		add_child(gi)
+	if head.has("water"):                      # a river: its own skin over the bottom, and the place upside down in it
+		var w: Dictionary = head["water"]
+		road = float(w["level"])
+		var wm := _mat("real_water")
+		wm.set_shader_parameter("sky", sky)
+		wm.render_priority = -20
+		if w.has("flow"):
+			wm.set_shader_parameter("flow", Vector2(w["flow"][0], w["flow"][1]))
+		var off_shore := _slice(body, "water.d").to_float32_array()
+		var uv := PackedVector2Array()
+		uv.resize(off_shore.size())
+		for i in off_shore.size():
+			uv[i] = Vector2(off_shore[i], 0.0)
+		var wa := []
+		wa.resize(Mesh.ARRAY_MAX)
+		wa[Mesh.ARRAY_VERTEX] = _slice(body, "water.v").to_vector3_array()
+		wa[Mesh.ARRAY_TEX_UV] = uv
+		var wq := ArrayMesh.new()
+		wq.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, wa)
+		var wi := MeshInstance3D.new()
+		wi.mesh = wq
+		wi.material_override = wm
+		wi.layers = GROUND_LAYER
+		wi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		add_child(wi)
 	_glows()
 	_sky = MeshInstance3D.new()
 	var ball := SphereMesh.new()
@@ -626,6 +651,29 @@ func _thin(eye: Vector3) -> void:
 		mm.visible_instance_count = mini(int(ceilf(share * 1.12 * mm.instance_count)), mm.instance_count)
 
 
+## for whoever tunes a place: what is drawn of it just now, by kind, for the eye and for the mirror
+func weigh() -> Dictionary:
+	var out := {}
+	for b: Array in _bits:
+		var g := b[0] as GeometryInstance3D
+		var n := 0
+		var what := "solid"
+		if g is MultiMeshInstance3D:
+			var mm := (g as MultiMeshInstance3D).multimesh
+			n = (mm.instance_count if mm.visible_instance_count < 0 else mm.visible_instance_count) * (mm.mesh.get_faces().size() / 3)
+			for c: Array in _crowds:
+				if c[0] == mm:
+					what = c[6] + " " + str(_crowds.size() if c[6] == "" else "")
+		elif g is MeshInstance3D and (g as MeshInstance3D).mesh is ArrayMesh:
+			for k in (g as MeshInstance3D).mesh.get_surface_count():
+				n += ((g as MeshInstance3D).mesh as ArrayMesh).surface_get_array_index_len(k) / 3
+		for k: int in [0, 1]:
+			if g.layers & (MIRROR_LAYER if k == 1 else ~MIRROR_LAYER):
+				var key := what + (" mirror" if k == 1 else "")
+				out[key] = int(out.get(key, 0)) + n
+	return out
+
+
 func _pass(from: Texture2D, tail: bool) -> SubViewport:
 	var v := SubViewport.new()
 	v.disable_3d = true
@@ -640,8 +688,69 @@ func _pass(from: Texture2D, tail: bool) -> SubViewport:
 	return v
 
 
+## Seen from indoors only what lies behind a window is drawn, and only that lies in the water: panes are boxes round the glass,
+## [x0, y0, z0, x1, y1, z1]. And the room one stands in is no business of the river's mirror.
+var panes: Array = []
+var _bits: Array = []                      # [what is drawn, its middle, how big it is round that, the layers it was given]
+var _bits_from := Vector3.INF
+var _bits_next := 0
+func _through(eye: Vector3) -> void:
+	if _bits.is_empty():
+		for c: Node in find_children("*", "GeometryInstance3D", true, false):
+			var g := c as GeometryInstance3D
+			if g == _sky or g.layers & ~MIRROR_LAYER == 0:
+				continue
+			var b := g.global_transform * (g.custom_aabb if g.custom_aabb.has_volume() else g.get_aabb())      # (a crowd of leaves says itself how far it reaches)
+			_bits.append([g, b.get_center(), b.size.length() * 0.5, g.layers])
+		_sky.layers |= MIRROR_LAYER
+	var looks: Array = []                  # through each pane, the four sides of what can be seen there
+	for p: Array in panes:
+		var lo := Vector3(p[0], p[1], p[2])
+		var hi := Vector3(p[3], p[4], p[5])
+		var thin := (hi - lo).min_axis_index()
+		if eye.x > lo.x - 0.35 and eye.y > lo.y - 0.35 and eye.z > lo.z - 0.35 and eye.x < hi.x + 0.35 and eye.y < hi.y + 0.35 and eye.z < hi.z + 0.35:
+			looks = [[]]                   # one stands in it
+			break
+		var mid := (lo + hi) * 0.5
+		var u := Vector3.ZERO
+		var v := Vector3.ZERO
+		u[(thin + 1) % 3] = (hi - lo)[(thin + 1) % 3] * 0.5 + 0.10
+		v[(thin + 2) % 3] = (hi - lo)[(thin + 2) % 3] * 0.5 + 0.10
+		var at := [mid - u - v, mid + u - v, mid + u + v, mid - u + v]
+		var sides: Array = []
+		for k in 4:
+			var n: Vector3 = ((at[k] as Vector3) - eye).cross((at[(k + 1) % 4] as Vector3) - eye).normalized()
+			sides.append(n if n.dot(mid - eye) < 0.0 else -n)      # away from the pane
+		looks.append(sides)
+	var cut := _bits_from.distance_to(eye) > 0.25
+	_bits_from = eye if cut else _bits_from.lerp(eye, 0.2)
+	var many := _bits.size() if cut else ceili(_bits.size() / 6.0)      # a few at a time while the camera glides; all at once after a cut
+	for i in many:
+		var b: Array = _bits[_bits_next]
+		_bits_next = (_bits_next + 1) % _bits.size()
+		var g := b[0] as GeometryInstance3D
+		if g == null:
+			continue
+		var is_ := int(b[3])
+		var to: Vector3 = (b[1] as Vector3) - eye
+		var down: Vector3 = Vector3(b[1].x, 2.0 * road - b[1].y, b[1].z) - eye
+		var here := false
+		var there := false
+		for sides: Array in looks:
+			var a := true
+			var c := true
+			for n: Vector3 in sides:
+				a = a and n.dot(to) < float(b[2])
+				c = c and n.dot(down) < float(b[2])
+			here = here or a
+			there = there or c
+		g.layers = (is_ if here else 0) | (MIRROR_LAYER if there and is_ & 1 else 0)
+
+
 ## the road's mirror: the same place from as far under the water as the camera is above it
 func look(cam: Camera3D) -> void:
+	if not panes.is_empty():
+		_through(cam.global_position)
 	if head.get("dry", false):                 # nothing here lies wet enough to show the place upside down: that picture is saved
 		cam.far = maxf(cam.far, 4000.0)
 		cam.cull_mask &= ~MIRROR_LAYER
@@ -679,6 +788,7 @@ func look(cam: Camera3D) -> void:
 		_spray.set_shader_parameter("tall", size.y)
 	_mirror_cam.current = true
 	_mirror_cam.fov = cam.fov
+	_mirror_cam.cull_mask = MIRROR_LAYER if not panes.is_empty() else 1 | MIRROR_LAYER
 	_mirror_cam.near = cam.near
 	_mirror_cam.far = maxf(cam.far, 4000.0)
 	cam.far = maxf(cam.far, 4000.0)            # its sky is that far off

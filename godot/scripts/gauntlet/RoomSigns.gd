@@ -213,11 +213,70 @@ func _make_things() -> void:
 	_place("page", page, Vector3(-1.28, 1.110, 3.44), Vector3(0, 0.45, 0))
 	var penny := Node3D.new()
 	Props._round(penny, 0.0095, 0.0095, 0.0016, Vector3.ZERO, Color(0.60, 0.30, 0.15))
+	var booking := Node3D.new()                          # a stiff little card with a ruled line to write on, folded to stand
+	for side: float in [-1.0, 1.0]:
+		Props._box(booking, Vector3(0.104, 0.0016, 0.066), Vector3(0, 0.0300, 0.0140 * side), Color(0.90, 0.86, 0.76), Vector3(1.13 * side, 0, 0))
+		for l: Array in [[0.018, 0.040, 0.0030, Color(0.45, 0.12, 0.12)], [0.002, 0.078, 0.0010, Color(0.35, 0.30, 0.28)], [-0.013, 0.078, 0.0010, Color(0.35, 0.30, 0.28)], [-0.007, 0.034, 0.0034, Color(0.10, 0.10, 0.22)]]:
+			var up := Basis(Vector3.RIGHT, 1.13 * side)
+			Props._box(booking, Vector3(l[1], 0.0004, l[2]), Vector3(0, 0.0300, 0.0140 * side) + up * Vector3(0, 0.0010, -float(l[0]) * side), l[3], Vector3(1.13 * side, 0, 0))
+	_place("booking", booking, Vector3(-7.76, 0.762, 0.53), Vector3(0, 1.25, 0))
+	var pad := Node3D.new()                              # an order pad: green lines, a carbon under it, the stubs of the torn ones along the top
+	Props._box(pad, Vector3(0.086, 0.0070, 0.150), Vector3(0, 0.0035, 0), Color(0.34, 0.32, 0.28))
+	Props._box(pad, Vector3(0.084, 0.0012, 0.136), Vector3(0, 0.0076, 0.006), Color(0.86, 0.88, 0.78))
+	Props._box(pad, Vector3(0.088, 0.0090, 0.014), Vector3(0, 0.0045, -0.069), Color(0.50, 0.13, 0.10))
+	for i in 9:
+		Props._box(pad, Vector3(0.074, 0.0004, 0.0009), Vector3(0, 0.0084, -0.036 + 0.0115 * i), Color(0.36, 0.52, 0.42))
+	Props._box(pad, Vector3(0.0009, 0.0004, 0.100), Vector3(0.018, 0.0084, 0.010), Color(0.62, 0.26, 0.24))
+	_place("ticket", pad, Vector3(-1.02, 1.108, 3.46), Vector3(0, 0.35, 0))
+	var spoon := _spoon()
+	_place("spoon", spoon, Vector3(-0.08, 1.108, 3.28), Vector3(0, 0.5, 0))
+	var menu := Node3D.new()                             # a menu folded in three: a column of names, every one of them struck out
+	Props._box(menu, Vector3(0.110, 0.0016, 0.165), Vector3(0, 0.0010, 0), Color(0.78, 0.71, 0.56))
+	Props._box(menu, Vector3(0.108, 0.0016, 0.163), Vector3(0.001, 0.0060, 0), Color(0.86, 0.79, 0.64), Vector3(0, 0, 0.045))
+	Props._box(menu, Vector3(0.060, 0.0006, 0.0090), Vector3(0, 0.0072, -0.062), Color(0.40, 0.09, 0.08), Vector3(0, 0, 0.045))
+	for i in 7:
+		var y_ := -0.042 + 0.0155 * i
+		Props._box(menu, Vector3(0.052 + 0.012 * ((i * 5) % 3), 0.0005, 0.0034), Vector3(-0.006, 0.0069, y_), Color(0.26, 0.21, 0.19), Vector3(0, 0, 0.045))
+		if i < 6:
+			Props._box(menu, Vector3(0.088, 0.0005, 0.0012), Vector3(0, 0.0075, y_), Color(0.12, 0.13, 0.30), Vector3(0, 0.03 * ((i % 3) - 1), 0.045))
+	_place("menu", menu, Vector3(-7.74, 0.762, 0.50), Vector3(0, 1.25, 0))
 	_place("penny", penny, Vector3(2.52, 0.7615, -3.16), Vector3.ZERO)
 	var till := Node3D.new()                             # folded notes under the edge of the register
 	for i in 3:
 		Props._box(till, Vector3(0.135, 0.0015, 0.062), Vector3(0.004 * i, 0.002 * i, 0.003 * i), Color(0.50, 0.56, 0.42).darkened(0.07 * i), Vector3(0, 0.05 * i, 0))
 	_place("till", till, Vector3(-3.14, 1.105, 3.62), Vector3(0, 0.3, 0))
+
+
+## a teaspoon lying on its back: the bowl is hollow, the handle rises out of it and comes down again
+func _spoon() -> MeshInstance3D:
+	var st := SurfaceTool.new()
+	st.begin(Mesh.PRIMITIVE_TRIANGLES)
+	var along := 44
+	var across := 10
+	for i in along + 1:
+		var z := 0.148 * i / along
+		var in_bowl := clampf(1.0 - pow((z - 0.0225) / 0.0225, 2.0), 0.0, 1.0)
+		var wide := maxf(0.0148 * sqrt(in_bowl), smoothstep(0.030, 0.050, z) * lerpf(0.0021, 0.0050, smoothstep(0.05, 0.146, z)) * (1.0 - 0.55 * smoothstep(0.141, 0.148, z)))
+		var high := 0.0052 + 0.0070 * sin(PI * smoothstep(0.036, 0.150, z)) - 0.0040 * smoothstep(0.10, 0.148, z)
+		for k in across + 1:
+			var x := lerpf(-1.0, 1.0, float(k) / across)
+			st.set_smooth_group(0)
+			st.add_vertex(Vector3(x * wide, high - 0.0046 * in_bowl * (1.0 - x * x), z))
+	for i in along:
+		for k in across:
+			var a := i * (across + 1) + k
+			for q: int in [a, a + 1, a + across + 1, a + 1, a + across + 2, a + across + 1]:
+				st.add_index(q)
+	st.generate_normals()
+	var m := StandardMaterial3D.new()
+	m.albedo_color = Color(0.60, 0.58, 0.55)
+	m.metallic = 0.75
+	m.roughness = 0.28
+	m.cull_mode = BaseMaterial3D.CULL_DISABLED
+	var n := MeshInstance3D.new()
+	n.mesh = st.commit()
+	n.material_override = m
+	return n
 
 
 func _place(id: String, n: Node3D, at: Vector3, turned: Vector3) -> void:

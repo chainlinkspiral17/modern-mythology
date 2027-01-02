@@ -175,6 +175,10 @@ func _stills(r: Array) -> void:
 				continue
 			await get_tree().process_frame
 			await RenderingServer.frame_post_draw
+			if args.has("tell"):                   # --tell 1: how much is drawn in each
+				print("[drawn] n%s_%d%s %.2f M triangles, %d calls" % [r[0], k, "abcdefghijklmnop"[m], RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_PRIMITIVES_IN_FRAME) / 1e6, RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_DRAW_CALLS_IN_FRAME)])
+				if st.get("_outside") != null:
+					print("          outside: ", (st.get("_outside") as Node).call("weigh"))
 			get_viewport().get_texture().get_image().save_jpg("%s/n%02d_%d%s.jpg" % [args["stills"], int(r[0]), k, "abcdefghijklmnop"[m]], 0.92)
 			if args.has("near"):                   # --near 1.5: twice more with the camera turned by so many pixels and nobody moving: what flips between them flickers (tools/splat/flicker.py)
 				var eye: Camera3D = st.get("camera")

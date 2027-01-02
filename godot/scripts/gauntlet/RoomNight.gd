@@ -13,6 +13,13 @@ extends RefCounted
 ##   minds     whoever has seen you puts right what the room does at their own table, as long as they stay
 ##   two_from  from that turn on the room does two things at once, never in the same place
 ##   stays     how much longer somebody stays once they have seen you · left: what it costs when one goes who hasn't
+##   words     (the_split_shift.json) people who won't cross the floor to each other: each has "beats", and one carries what they say. A beat
+##             can "need" a word brought to them, and "gives" one to carry on; "room" is how many one can keep straight at a time.
+##             A hit of "forget" drives the last one out of your head: whoever said it has to be asked again.
+##             They have seen you once every beat of theirs is over. "sits": how much longer a coffee keeps somebody
+##   orders    (the_rush.json) a plate is somebody's: talking takes the order, the kitchen has it up the turn after, and it stays hot for
+##             "hot" turns, on the counter or in your hand. Cold, it goes back and costs one. "hands": how much one carries, coffee
+##             included. "waits": how much longer somebody stays once they have ordered. A hit of "burn" sends back what stands ready
 ##   gift      a small thing that is there only once its owner has seen you · swap: what one carries can be changed for another
 ##
 ##   var n := RoomNight.new(); n.begin(scenario, seed, guided)
@@ -39,6 +46,13 @@ var omen: Dictionary:                   ## the first of them that is still to co
 				return o
 		return omens[0] if not omens.is_empty() else {}
 var talking := ""
+var beat := -1                          ## which beat of theirs, on a night with words
+var words: Array[String] = []           ## what one is carrying for somebody, oldest first
+var lost: Array[String] = []            ## what the room has talked out of one's head: whoever said it will say it again
+var room_for := 2
+var fire: Array = []                    ## on a night with orders: what is cooking, {who, at: the turn it is up}
+var up: Array = []                      ## what stands ready, {who, hot: turns left}
+var tray: Array = []                    ## and what one is carrying
 var still := false                      ## the Moon is out: inertia doesn't rise this turn
 var free_walk := false
 var roam := false                       ## the Chariot is out: walking costs nothing this turn
@@ -60,7 +74,8 @@ func begin(scenario: Dictionary, seed_: int, guide: bool) -> Array:
 	spot = String(d["start"])
 	for id: String in d["people"]:
 		var p: Dictionary = d["people"][id]
-		people[id] = {"here": int(p["comes"]) <= 1, "gone": false, "coffee": false, "talked": false, "seen": false, "goes": int(p["goes"])}
+		people[id] = {"here": int(p["comes"]) <= 1, "gone": false, "coffee": false, "talked": false, "seen": false, "goes": int(p["goes"]), "done": []}
+	room_for = int(d.get("room", 2))
 	var ev: Array = [{"ev": "turn", "turn": 1}]
 	if guided:
 		ev.append(_guide_event())
@@ -91,7 +106,53 @@ func wish(who: String) -> String:
 
 
 func has_for(who: String) -> bool:
+	if wish(who) == "plate" and d.has("orders"):
+		return tray.any(func(p: Dictionary) -> bool: return p["who"] == who)
 	return plate if wish(who) == "plate" else coffee
+
+
+func hands_full() -> bool:
+	return d.has("orders") and tray.size() + int(coffee) >= int(d["orders"]["hands"])
+
+
+## what can be said in answer, now
+func replies() -> Array:
+	var p: Dictionary = d["people"][talking]
+	return p["beats"][beat]["replies"] if beat >= 0 else p["replies"]
+
+
+## what there is to say to somebody just now: what they want carried, and what was brought for them
+func open_beats(who: String) -> Array[int]:
+	var out: Array[int] = []
+	var bs: Array = d["people"][who].get("beats", [])
+	for i in bs.size():
+		if not i in people[who]["done"] and (not (bs[i] as Dictionary).has("needs") or String(bs[i]["needs"]) in words):
+			out.append(i)
+	return out
+
+
+## whom they know they are waiting to hear from
+func hears(who: String) -> Array[String]:
+	var out: Array[String] = []
+	var bs: Array = d["people"][who].get("beats", [])
+	for i in bs.size():
+		if not i in people[who]["done"] and (bs[i] as Dictionary).has("needs") and not (bs[i] as Dictionary).has("gives"):
+			out.append(String(d["words"][bs[i]["needs"]]["from"]))
+	return out
+
+
+## what one is carrying for them
+func word_for(who: String) -> bool:
+	return words.any(func(w: String) -> bool: return String(d["words"][w]["to"]) == who)
+
+
+## whether they have said what they want carried
+func asked(who: String) -> bool:
+	var bs: Array = d["people"][who].get("beats", [])
+	for i in bs.size():
+		if not (bs[i] as Dictionary).has("needs") and not i in people[who]["done"]:
+			return false
+	return true
 
 
 func seen() -> int:
@@ -130,7 +191,7 @@ func offers(at: String = spot) -> Array:
 	var here := at == spot
 	if talking != "":
 		var i := 0
-		for r: Dictionary in d["people"][talking]["replies"]:
+		for r: Dictionary in replies():
 			out.append({"id": "reply:%d" % i, "say": r["say"], "label": "", "cost": 0, "on": talking, "hides": bool(r.get("hides", false)), "card": String(r.get("card", ""))})
 			i += 1
 		return out
@@ -142,10 +203,23 @@ func offers(at: String = spot) -> Array:
 		var p: Dictionary = people[id]
 		if String(d["people"][id]["at"]) != at or not p["here"]:
 			continue
-		if has_for(id) and not p["coffee"]:
+		if has_for(id) and not p["coffee"] and not p["seen"]:
 			out.append(_offer("give:" + id, "Set the %s down" % wish(id), 1, id))
-		if not p["talked"]:
-			out.append(_offer("talk:" + id, "Talk", 1, id))
+		if d.has("words"):
+			for i: int in open_beats(id):
+				var b: Dictionary = d["people"][id]["beats"][i]
+				var o := _offer("talk:%s:%d" % [id, i], "Ask what it is" if not b.has("needs") else "Pass it on: %s" % d["words"][b["needs"]]["about"], 1, id)
+				if not b.has("needs") and words.size() >= room_for and b.has("gives"):
+					o["why"] = "You are carrying enough"
+				out.append(o)
+			for w: String in lost:
+				if String(d["words"][w]["from"]) == id:
+					var o := _offer("again:" + w, "Ask again: %s" % d["words"][w]["about"], 1, id)
+					if words.size() >= room_for:
+						o["why"] = "You are carrying enough"
+					out.append(o)
+		elif not p["talked"]:
+			out.append(_offer("talk:" + id, "Talk" if not d.has("orders") or wish(id) != "plate" else "Take the order", 1, id))
 	for t: String in d["things"]:
 		var th: Dictionary = d["things"][t]
 		if String(th["at"]) != at or held.get(th["one_of"], "") == t or (held.has(th["one_of"]) and not bool(d.get("swap", false))) or (th.has("gift") and not people[th["gift"]]["seen"]):
@@ -156,11 +230,20 @@ func offers(at: String = spot) -> Array:
 			if p["here"] and not p["seen"]:
 				o["why"] = "His elbow is on it"
 		out.append(o)
-	if at == String(d.get("plates", "")) and not plate:
+	if at == String(d.get("plates", "")) and d.has("orders"):
+		for p: Dictionary in up:
+			var o := _offer("plate:" + String(p["who"]), "Take %s plate" % whose(p["who"]), 1, "pass")
+			if hands_full():
+				o["why"] = "Your hands are full"
+			out.append(o)
+	elif at == String(d.get("plates", "")) and not plate:
 		out.append(_offer("plate", "Take the plate", 1, "pass"))
 	if at == String(d["start"]):
 		if not coffee:
-			out.append(_offer("pour", "Pour a coffee", 1, "coffee"))
+			var o := _offer("pour", "Pour a coffee", 1, "coffee")
+			if hands_full():
+				o["why"] = "Your hands are full"
+			out.append(o)
 		if faith < 2:
 			out.append(_offer("faith", "Say her name" if faith == 0 else "Say it again", 1, "faith"))
 		var w := _offer("wipe", "Wipe it", 0, "rag")
@@ -221,9 +304,11 @@ func card_helps(c: String) -> bool:
 		"chariot":
 			return not roam
 		"priestess":
-			return not known
+			return not known and room_for <= int(d.get("room", 2))
 		"empress":
-			return not coffee or not plate
+			if d.has("orders"):
+				return not fire.is_empty() or (up + tray).any(func(p: Dictionary) -> bool: return int(p["hot"]) < int(d["orders"]["hot"]))
+			return not coffee or (d.has("plates") and not plate)
 		"sun":
 			return not waiting().is_empty()
 	return true
@@ -304,35 +389,69 @@ func act(id: String) -> Array:
 			ev.append({"ev": "pour", "line": "pour"})
 		"plate":
 			breaths -= 1
-			plate = true
-			ev.append({"ev": "plate", "line": String(d.get("plate_line", ""))})
+			if d.has("orders"):
+				for p: Dictionary in up.duplicate():
+					if p["who"] == which:
+						up.erase(p)
+						tray.append(p)
+			else:
+				plate = true
+			ev.append({"ev": "plate", "who": which, "line": String(d.get("plate_line", ""))})
 		"give":
 			breaths -= 1
 			if wish(which) == "plate":
 				plate = false
+				tray = tray.filter(func(p: Dictionary) -> bool: return p["who"] != which)
 			else:
 				coffee = false
 			people[which]["coffee"] = true
 			ev.append({"ev": "give", "who": which, "what": wish(which), "line": String(d["people"][which]["give"])})
+			people[which]["goes"] = int(people[which]["goes"]) + int(d.get("sits", 0))
 			_see(which, ev)
+		"again":
+			breaths -= 1
+			lost.erase(which)
+			words.append(which)
+			ev.append({"ev": "again", "who": String(d["words"][which]["from"]), "line": String(d["people"][String(d["words"][which]["from"])].get("again", ""))})
+			ev.append({"ev": "word", "word": which})
 		"talk":
 			breaths -= 1
 			talking = which
-			ev.append({"ev": "talk", "who": which, "line": String(d["people"][which]["hello"])})
+			beat = int(id.get_slice(":", 2)) if d.has("words") else -1
+			ev.append({"ev": "talk", "who": which, "line": String(d["people"][which]["hello"] if beat < 0 else d["people"][which]["beats"][beat]["hello"])})
 		"reply":
 			var who := talking
-			var r: Dictionary = d["people"][who]["replies"][int(which)]
+			var r: Dictionary = replies()[int(which)]
+			var of: Dictionary = d["people"][who]["beats"][beat] if beat >= 0 else {}
 			talking = ""
 			ev.append({"ev": "reply", "who": who, "line": r["say"], "back": r["back"], "hides": bool(r.get("hides", false))})
 			if bool(r.get("hides", false)):      # back to being the waiter: it costs nothing now
 				breaths += 1
 				_gain(1, ev)
+			elif beat >= 0:
+				(people[who]["done"] as Array).append(beat)
+				if of.has("needs"):
+					words.erase(String(of["needs"]))
+					ev.append({"ev": "said", "word": of["needs"], "who": who})
+				if of.has("gives"):
+					words.append(String(of["gives"]))
+					ev.append({"ev": "word", "word": of["gives"]})
+				if (people[who]["done"] as Array).size() >= (d["people"][who]["beats"] as Array).size():
+					people[who]["card"] = String(r.get("card", ""))
+					people[who]["talked"] = true
+					_saw(who, ev)
+				elif r.has("card"):
+					_deal(String(r["card"]), ev)
 			else:
 				people[who]["talked"] = true
 				people[who]["card"] = String(r["card"])
 				if known and not people[who]["coffee"]:
 					known = false
 					people[who]["coffee"] = true
+				elif d.has("orders") and wish(who) == "plate":
+					fire.append({"who": who, "at": turn + 1})
+					people[who]["goes"] = int(people[who]["goes"]) + int(d["orders"].get("waits", 0))
+					ev.append({"ev": "ticket", "who": who})
 				_see(who, ev)
 		"take":
 			breaths -= 1
@@ -378,10 +497,18 @@ func act(id: String) -> Array:
 				"chariot":
 					roam = true
 				"priestess":
-					known = true
+					if d.has("words"):
+						room_for += 1
+					else:
+						known = true
 				"empress":
-					coffee = true
-					plate = true
+					if d.has("orders"):
+						for p: Dictionary in up + tray:
+							p["hot"] = int(d["orders"]["hot"])
+						_cooked(ev, 99)
+					else:
+						coffee = true
+						plate = d.has("plates")
 				"sun":
 					for w: String in waiting():
 						people[w]["goes"] = int(people[w]["goes"]) + 2
@@ -403,10 +530,16 @@ var _had_strength := false
 func _see(who: String, ev: Array) -> void:
 	var p: Dictionary = people[who]
 	if p["coffee"] and p["talked"] and not p["seen"]:
-		p["seen"] = true
-		p["goes"] = int(p["goes"]) + int(d.get("stays", 0))
-		ev.append({"ev": "seen", "who": who})
-		_gain(-1, ev)
+		_saw(who, ev)
+
+
+func _saw(who: String, ev: Array) -> void:
+	var p: Dictionary = people[who]
+	p["seen"] = true
+	p["goes"] = int(p["goes"]) + int(d.get("stays", 0))
+	ev.append({"ev": "seen", "who": who})
+	_gain(-1, ev)
+	if String(p["card"]) != "":
 		_deal(String(p["card"]), ev)
 
 
@@ -459,11 +592,23 @@ func _room_moves(ev: Array) -> void:
 		var line := "om_%s_hit" % om["id"]
 		if hit.has("dog"):
 			line = "faith_back" if faith == 2 else ""
+		if hit.has("forget"):
+			line = String(om.get("forget_line" if not words.is_empty() else "idle_line", line))
+		if hit.has("burn") and not up.is_empty():
+			line = String(om.get("burn_line", line))
 		ev.append({"ev": "landed", "omen": om["id"], "line": line})
+		if hit.has("forget") and not words.is_empty():
+			lost.append(words.pop_back())
+			ev.append({"ev": "forgot", "word": lost[-1]})
 		next += int(hit.get("breath", 0))
 		if bool(hit.get("cold", false)) and coffee:
 			coffee = false
 			ev.append({"ev": "cold"})
+		if hit.has("burn"):
+			for p: Dictionary in up:
+				fire.append({"who": p["who"], "at": turn + 2})
+			up = []
+			ev.append({"ev": "pass"})
 		if hit.has("dog"):
 			if faith == 2:
 				faith = 1
@@ -487,11 +632,25 @@ func _room_moves(ev: Array) -> void:
 	roam = false
 	wiped = 0
 	omens = []
+	for p: Dictionary in up + tray:
+		p["hot"] = int(p["hot"]) - 1
+		if int(p["hot"]) <= 0:
+			up.erase(p)
+			tray.erase(p)
+			fire.append({"who": p["who"], "at": turn + 2})
+			ev.append({"ev": "sent_back", "who": p["who"], "line": String(d["orders"].get("cold", ""))})
+			_gain(1, ev)
+			if over != "":
+				return
 	for id: String in people:
 		var p: Dictionary = people[id]
 		if p["here"] and turn >= int(p["goes"]):
 			p["here"] = false
 			p["gone"] = true
+			for l: Array in [fire, up, tray]:                 # and nobody is waiting for that plate any more
+				for o: Dictionary in l.duplicate():
+					if o["who"] == id:
+						l.erase(o)
 			ev.append({"ev": "goes", "who": id, "says": String(d["people"][id].get("says", "")), "line": String(d["people"][id].get("go", ""))})
 			if not p["seen"] and int(d.get("left", 0)) > 0:
 				_gain(int(d["left"]), ev)
@@ -512,9 +671,23 @@ func _room_moves(ev: Array) -> void:
 		if not p["here"] and not p["gone"] and int(d["people"][id]["comes"]) <= turn:
 			p["here"] = true
 			ev.append({"ev": "comes", "who": id, "line": String(d["people"][id].get("come", ""))})
+	_cooked(ev, turn)
 	if turn == int(d.get("two_from", 999)):
 		ev.append({"ev": "two", "line": String(d.get("two", ""))})
 	_next_omen(ev)
+
+
+func _cooked(ev: Array, by: int) -> void:
+	for p: Dictionary in fire.duplicate():
+		if int(p["at"]) <= by:
+			fire.erase(p)
+			up.append({"who": p["who"], "hot": int(d["orders"]["hot"])})
+			ev.append({"ev": "up", "who": p["who"]})
+
+
+## "Frasier's", "the patron's"
+func whose(who: String) -> String:
+	return String(d["people"][who]["name"]).replace("The ", "the ") + "'s"
 
 
 ## never the same twice until all of them have been; the guide says which comes first

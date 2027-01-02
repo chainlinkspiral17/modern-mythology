@@ -8,7 +8,7 @@ def mat(n):
         elif n=='plain': IM[n]=(np.ones((8,8,3),'f'),100)
         else: IM[n]=(np.minimum((cv2.imread(T+n+'.png')[...,::-1]/M[n]['k']).astype('f'),2.)**2,M[n]['S'])
     return IM[n]
-def S(m,base=.3,tint=(1,1,1),off=None,rot=0,zoom=1.,fit=None,edge=0.,edge_w=.012,fn=None,kind='solid',res=500,crop=None,flip=0,soft=1.,gloss=0.,dull=.5): return dict(soft=soft,gloss=gloss,dull=dull,m=m,base=base,tint=np.array(tint,'f'),off=off,rot=rot,zoom=zoom,fit=fit if fit is not None else (m[0]=='/' or (m!='plain' and M[m]['frac'])),edge=edge,edge_w=edge_w,fn=fn,kind=kind,res=res,crop=crop,flip=flip)
+def S(m,base=.3,tint=(1,1,1),off=None,rot=0,zoom=1.,fit=None,edge=0.,edge_w=.012,fn=None,kind='solid',res=500,crop=None,flip=0,soft=1.,gloss=0.,dull=.5,weave=None): return dict(weave=weave,soft=soft,gloss=gloss,dull=dull,m=m,base=base,tint=np.array(tint,'f'),off=off,rot=rot,zoom=zoom,fit=fit if fit is not None else (m[0]=='/' or (m!='plain' and M[m]['frac'])),edge=edge,edge_w=edge_w,fn=fn,kind=kind,res=res,crop=crop,flip=flip)
 def V(s,**k): q=dict(s); q.update(k); return q
 class Room:
     def __init__(s,seed=1): s.L=[]; s.r=np.random.default_rng(seed); s.tag=''

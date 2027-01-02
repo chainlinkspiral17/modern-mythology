@@ -3,6 +3,7 @@ shader_type spatial;
 render_mode unshaded, cull_disabled, shadows_disabled, fog_disabled;
 #include "res://assets/shaders/real_light.gdshaderinc"
 #include "res://assets/shaders/real_splat.gdshaderinc"
+uniform float dew = 1.0;                  // none of an evening
 varying vec3 paint;
 void vertex() {
 	int i = INSTANCE_ID + first;
@@ -26,7 +27,7 @@ void vertex() {
 	if (drop) {
 		up = 1.0;
 		float few = min(1.0, pow(8.0 / max(d0, 0.1), 1.3));             // farther off fewer show, each of them large enough to hold still; they shrink away, none goes out at once
-		vec2 o = UV2 * max(size * 0.036, d0 * 0.00085) * smoothstep(0.0, 0.10, few - 0.95 * fract(e.b * 53.7 + UV.x * 1.7)) * smoothstep(32.0, 20.0, d0);
+		vec2 o = dew * UV2 * max(size * 0.036, d0 * 0.00085) * smoothstep(0.0, 0.10, few - 0.95 * fract(e.b * 53.7 + UV.x * 1.7)) * smoothstep(32.0, 20.0, d0);
 		w += INV_VIEW_MATRIX[0].xyz * o.x + INV_VIEW_MATRIX[1].xyz * o.y;
 	}
 	float d = distance(w, CAMERA_POSITION_WORLD);

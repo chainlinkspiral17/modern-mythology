@@ -13,6 +13,8 @@ const SANS := "res://resources/fonts/Inter-Variable.ttf"
 const KNOWN := ["mirror_shard", "mirror_shard_two", "teacup", "teacup_only", "saucer", "script_page", "her_phone", "her_phone_lit", "her_phone_ask", "her_phone_type", "her_phone_sent",
 	"watering_can", "watering_can_pours", "laptop", "laptop_shuts", "laptop_shut", "laptop_opens", "laptop_page", "laptop_types", "tarot_box", "tarot_cards", "lens_long", "lens_short", "hard_drive", "wine", "papers", "packing_tape", "monitor", "monitor_wakes", "monitor_off", "peel", "glints", "office_chair"]
 
+const BASIL := Vector3(3.40, 1.1205, -0.215)      # the soil in its pot (tools/splat/bungalow/build.py)
+
 var kind := ""
 var _t := 0.0
 var _parts := {}
@@ -328,8 +330,17 @@ func _build() -> void:
 		"papers":
 			for i in 5:
 				_box(Vector3(0.21, 0.0011, 0.297), Vector3(0.006 * sin(i * 2.3), 0.0008 + 0.0013 * i, 0.008 * cos(i * 1.9)), Color(0.83, 0.77, 0.64).darkened(0.05 * (i % 3)), Vector3(0, 0.09 * sin(i * 1.7), 0))
-			for i in 15:
-				_box(Vector3(0.10 + 0.06 * absf(sin(i * 1.7)), 0.0003, 0.0022), Vector3(-0.018 + 0.012 * sin(i * 2.9), 0.0077, -0.115 + i * 0.016), Color(0.20, 0.17, 0.16), Vector3(0, 0.09 * sin(4 * 1.7), 0))
+			var page := Node3D.new()                  # a typed page: her show's name and what stands in it, in the words of the chapter itself
+			page.position = Vector3(0.006 * sin(4 * 2.3), 0.0071, 0.008 * cos(4 * 1.9))
+			page.rotation.y = 0.09 * sin(4 * 1.7)
+			add_child(page)
+			var ink := Color(0.17, 0.14, 0.13)
+			var y := -0.128
+			for l: Array in [["WHISPERS FROM THE LIMINAL", 0.0100, -0.060, 0.016], ["INT. BUNGALOW. DUSK.", 0.0078, -0.084, 0.012], ["Illusion was the real power. Control the perception, control the reality.", 0.0078, -0.084, 0.028],
+					["ELICIA", 0.0078, -0.012, 0.0095], ["(to no one)", 0.0078, -0.022, 0.0095], ["Realize free will is an illusion and embrace the comforting void.", 0.0078, -0.052, 0.031],
+					["The set starts to collapse around the actors.", 0.0078, -0.084, 0.020], ["ELICIA", 0.0078, -0.012, 0.0095], ["Define okay.", 0.0078, -0.052, 0.015], ["CUT TO:", 0.0078, 0.050, 0.014]]:
+				_words(l[0], Vector3(l[2], 0.0008, y), l[1], ink, TYPE, 0.168 if l[2] < -0.055 else 0.118, page, false, false)
+				y += l[3] * 1.25
 		"packing_tape":
 			var t := TorusMesh.new()
 			t.inner_radius = 0.038
@@ -417,7 +428,7 @@ func _phone(how: String) -> void:
 	if how == "lit":
 		_words("7:42", Vector3(0, 0.0086, -0.056), 0.026, pale, SANS, 0.066, null, true)
 		_sheet(Vector2(0.060, 0.021), Vector3(0, 0.0082, 0.000), Color(0.16, 0.175, 0.22), null, null, true)
-		_words("1 new message", Vector3(0, 0.0086, -0.0055), 0.0085, pale, SANS, 0.058, null, true)
+		_words("1 new message", Vector3(0, 0.0086, -0.0045), 0.0070, pale, SANS, 0.058, null, true)
 		return
 	_words("Mackenzie Roberts", Vector3(0, 0.0086, -0.0655), 0.0072, pale, SANS, 0.066, null, true)
 	_words("7:42 PM", Vector3(0, 0.0086, -0.046), 0.0056, dim, SANS, 0.066, null, true)
@@ -453,37 +464,30 @@ func _bubble(at: Vector3, size: Vector2, color: Color) -> void:
 
 # ---- the watering can: copper gone dull, its handle over the top
 func _can(pours: bool) -> void:
-	var c := Color(0.52, 0.30, 0.17)
-	_lathe([[0.0, 0.0], [0.060, 0.001], [0.062, 0.004], [0.057, 0.055], [0.049, 0.098], [0.045, 0.104]], null, c, true, 0.6)
-	_lathe([[0.045, 0.104], [0.042, 0.100], [0.050, 0.055], [0.0, 0.050]], null, Color(0.10, 0.06, 0.04), true, 0.2)
-	_tube([Vector3(0.050, 0.030, 0), Vector3(0.090, 0.055, 0), Vector3(0.125, 0.105, 0), Vector3(0.158, 0.132, 0)], 0.0135, 0.0058, c.lightened(0.05), 0.6)
-	_rod(0.0075, 0.0150, 0.016, Vector3(0.164, 0.137, 0), c.lightened(0.08), Vector3(0, 0, -0.88), null, 0.4, 0.6)
-	_tube([Vector3(0.030, 0.100, 0), Vector3(0.026, 0.150, 0), Vector3(-0.012, 0.172, 0), Vector3(-0.060, 0.150, 0), Vector3(-0.074, 0.095, 0), Vector3(-0.058, 0.035, 0)], 0.0052, 0.0052, c.darkened(0.12), 0.6)
-	if pours:
-		var p := CPUParticles3D.new()
-		p.name = "water"
-		p.amount = 130
-		p.lifetime = 0.42
-		p.emission_shape = CPUParticles3D.EMISSION_SHAPE_SPHERE
-		p.emission_sphere_radius = 0.008
-		p.local_coords = false
-		p.direction = Vector3(0.7, 0.35, 0)
-		p.spread = 9.0
-		p.initial_velocity_min = 0.42
-		p.initial_velocity_max = 0.62
-		p.gravity = Vector3(0, -7.0, 0)
-		var d := BoxMesh.new()
-		d.size = Vector3(0.0022, 0.013, 0.0022)
-		p.mesh = d
-		p.particle_flag_align_y = true
-		p.color = Color(1.0, 0.90, 0.72, 0.55)
-		var m := _mat(Color(1.0, 0.92, 0.78, 0.55), null, 0.1, 0.9)
-		m.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
-		m.render_priority = 5
-		p.material_override = m
-		p.position = Vector3(0.170, 0.142, 0)
-		p.preprocess = 0.6
+	var c := Color(0.40, 0.235, 0.14)
+	_lathe([[0.0, 0.0], [0.058, 0.0005], [0.0625, 0.002], [0.0632, 0.005], [0.0622, 0.008], [0.0600, 0.010], [0.0590, 0.030], [0.0575, 0.052], [0.0582, 0.0545], [0.0582, 0.0570], [0.0568, 0.0595], [0.0530, 0.082], [0.0485, 0.098], [0.0470, 0.1025], [0.0480, 0.1040], [0.0478, 0.1062], [0.0455, 0.1070]], null, c, true, 0.75)
+	_lathe([[0.0455, 0.1070], [0.0440, 0.1055], [0.0445, 0.098], [0.0520, 0.060], [0.0530, 0.050]], null, Color(0.20, 0.10, 0.05), true, 0.3)
+	_lathe([[0.0, 0.068], [0.050, 0.068], [0.0512, 0.0684]], null, Color(0.05, 0.045, 0.04), true, 1.0)      # what is in it
+	_lathe([[0.0, 0.0], [0.0001, 0.0]], null, c, true, 0.5)
+	_tube([Vector3(0.052, 0.026, 0), Vector3(0.078, 0.040, 0), Vector3(0.102, 0.072, 0), Vector3(0.128, 0.108, 0), Vector3(0.160, 0.133, 0)], 0.0140, 0.0056, c.lightened(0.03), 0.75)
+	_tube([Vector3(0.0535, 0.020, 0), Vector3(0.0570, 0.029, 0), Vector3(0.0560, 0.041, 0)], 0.0175, 0.0150, c.darkened(0.18), 0.5)      # where it is soldered on
+	_rod(0.0062, 0.0125, 0.013, Vector3(0.1655, 0.1375, 0), c.lightened(0.05), Vector3(0, 0, -0.88), null, 0.35, 0.7)
+	_tube([Vector3(0.100, 0.070, 0), Vector3(0.075, 0.090, 0), Vector3(0.047, 0.100, 0)], 0.0022, 0.0022, c.darkened(0.1), 0.7)            # the stay between the spout and the rim
+	_tube([Vector3(0.034, 0.104, 0), Vector3(0.033, 0.140, 0), Vector3(0.020, 0.163, 0), Vector3(-0.012, 0.172, 0), Vector3(-0.044, 0.163, 0), Vector3(-0.070, 0.135, 0), Vector3(-0.078, 0.095, 0), Vector3(-0.071, 0.058, 0), Vector3(-0.056, 0.036, 0)], 0.0052, 0.0050, c.darkened(0.10), 0.75)
+	for z: float in [-0.0105, 0.0105]:                                                                                                  # rivets
+		_rod(0.0024, 0.0018, 0.0016, Vector3(-0.0600, 0.036, z), c.lightened(0.15), Vector3(0, 0, PI * 0.5), null, 0.3, 0.8)
+	if pours:                                                                                                                           # into the basil on the sill (Andy: "Elicia watering the window sill, not the plant")
+		var lip := Node3D.new()
+		lip.position = Vector3(0.1700, 0.1415, 0)
+		add_child(lip)
+		var p := preload("res://scripts/vn/Pour.gd").new()
+		p.mouth = lip
+		p.into = BASIL
+		p.rim = 0.050
+		p.thick = 0.0046
+		p.tone = Color(1.0, 0.90, 0.74)
 		add_child(p)
+		_parts["pour"] = p
 
 
 # ---- the laptop: its keys toward +z, the lid's hinge at -z. "laptop" plays the cut, "laptop_page" is a page not yet begun
@@ -823,6 +827,9 @@ func _process(delta: float) -> void:
 		var u: Array = _parts["under"]
 		(u[0] as Node3D).position = global_transform.basis.orthonormalized().inverse() * (Vector3(0.7, 0, -0.7) * float(u[1]))
 	match kind:
+		"watering_can_pours":                     # by this thing's own clock: a film's is not the wall's
+			(_parts["pour"] as Node).set_process(false)
+			(_parts["pour"] as Node).call("tick", delta)
 		"mirror_shard", "mirror_shard_two":
 			(_parts["glass"] as ShaderMaterial).set_shader_parameter("clock", _t)
 			_look_back()

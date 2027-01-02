@@ -2,7 +2,7 @@
 import os,sys; sys.path.insert(0,os.path.dirname(os.path.abspath(sys.argv[0]))); from where import *
 import sys,json,struct,gzip,numpy as np,cv2,time; out=sys.argv[1]; sys.argv=['x']; t0=time.time()
 exec(__import__('re').split(r"exec\(open\((HERE|BUNG)\+'/tail\.py'\)",open('build.py').read())[0])      # each room's build.py ends by calling tail.py; here only its shapes are wanted
-sys.path.insert(0,G+'tools/splat'); import os; os.environ.setdefault('OPENBLAS_NUM_THREADS','1')
+sys.path.insert(0,os.environ.get('GODOT_DIR',G if isinstance(G,str) else '').rstrip('/')+'/tools/splat'); import os; os.environ.setdefault('OPENBLAS_NUM_THREADS','1')
 from paint_set import bc1
 for q in R.L: q['spec']=V(q['spec'],res=q['spec']['res']*RES.get(q['tag'],1.))
 H=int(np.ceil(R.pack(8192,RS)/512)*512); W=8192; Lt=np.load('out/light_d.npy').astype('f'); EXP=globals().get('EXPO',2.1); TOE=globals().get('TOE',0.); GR=np.array(globals().get('GRADE',[1.10,.97,.80]),'f')
@@ -12,10 +12,17 @@ def tone(x):
 def one(i):
     q=R.L[i]; w,h=q['tw'],q['th']; a=R.skin(q,w,h)
     if q['spec']['kind']=='glass': return i,np.zeros((h,w,3),np.uint8)
-    if q['spec']['kind']=='glow': c=np.clip(a*.9,0,None); c=c/(1+np.maximum(c-.6,0)*.6)
+    if q['spec']['kind']=='glow': c=np.clip(a*np.array(globals().get('GLOW',.9),'f'),0,None); c=c/(1+np.maximum(c-.6,0)*.6)
     else:
         x,y=q['x']//4,q['y']//4; l=np.pad(Lt[y:y+h//4,x:x+w//4],((1,1),(1,1),(0,0)),mode='edge'); X,Y=np.meshgrid((np.arange(w)+.5)/4+.5,(np.arange(h)+.5)/4+.5); l=cv2.remap(l,X.astype('f'),Y.astype('f'),cv2.INTER_LINEAR); c=tone(a*np.maximum(l,0))
     c=np.clip(c,0,1)**(1/4.4)*255; n=np.random.default_rng(i).random(c.shape[:2],'f')[...,None]-.5; return i,np.clip(c+n+.5,0,255).astype(np.uint8)
+def weave(sp):
+    """what a thing is like close up (weave.py): which of the seven, one more than its place, 0 for none; and whether its grain lies across"""
+    if sp.get('weave') is not None: k=sp['weave']
+    elif sp['kind'] in ('leaf','glow','glass'): k=0
+    else: k={'wood':1,'floor':1,'chest':1,'card':3,'plaster':4,'tape':5,'brocade':2,'kilim':2,'throw':2,'lace':2,'seat':2,'rug1':6,'rug2':6,'rug3':6,'shag':6,'carpet':6}.get(sp['m'],0)
+    if k==0 and sp.get('weave') is None and sp['m']=='plain': k=5 if sp['kind']=='paper' else 2 if sp['kind']=='cloth' else 7 if sp['fn'] is not None and sp['fn'].__name__ in ('cloth','gilt') else 0
+    return k,int(bool(sp['rot'])!=(sp['m']=='floor'))
 if __name__=='__main__':
     from multiprocessing import Pool
     img=np.zeros((H,W,3),np.uint8)
@@ -24,10 +31,10 @@ if __name__=='__main__':
     print('painted',round(time.time()-t0),H,flush=True); cv2.imwrite('out/set_small.jpg',cv2.resize(img[...,::-1],(2048,H//4),interpolation=cv2.INTER_AREA))
     P,U,F,K=R.mesh(W,H); isg=np.array([q['spec']['kind']=='glass' for q in R.L])[K]; lf=getattr(R,'leaf',None); isl=(K>=lf[0])&(K<lf[1]) if lf else np.zeros(len(K),bool)      # a leaf that turns on its hinge is a piece by itself: R.leaf=(first, last, hinge)
     F=np.concatenate([F[~isg&~isl],F[isl],F[isg]]); LO=[dict(name='door',top=list(map(float,lf[2])),start=int((~isg&~isl).sum()),tris=int(isl.sum()))] if lf else []; FE=R.feel(); F=F[:,::-1]     # the game turns a front the other way round
-    lo,hi=P.min(0),P.max(0); v=np.concatenate([np.round((P-lo)/(hi-lo)*65535),np.round(np.clip(U,0,1)*65535)],1).astype('<u2'); m=[]; w,h,im=W,H,img
+    lo,hi=P.min(0),P.max(0); v=P.astype('<f4').tobytes()+np.clip(U,0,1).astype('<f4').tobytes(); m=[]; w,h,im=W,H,img
     while True:
         m.append(bc1(np.pad(im,((0,-h%4),(0,-w%4),(0,0)),'edge')) if (h%4 or w%4) else bc1(im)); 
         if w==1 and h==1: break
         w,h=max(w//2,1),max(h//2,1); im=cv2.resize(im,(w,h),interpolation=cv2.INTER_AREA).reshape(h,w,3)
-    m=[x if isinstance(x,bytes) else x.tobytes() for x in m]; body=v.tobytes()+F.astype('<u4').tobytes()+b''.join(m)+FE.tobytes(); j=json.dumps(dict(points=len(P),tris=len(F),still=len(F)-int(isl.sum()),glass=int(isg.sum()),feel=len(body)-len(FE)*4,loose=LO,low=lo.tolist(),span=(hi-lo).tolist(),wide=W,tall=H,mips=len(m),raw=len(body),whole=True)).encode()
+    m=[x if isinstance(x,bytes) else x.tobytes() for x in m]; WE=np.concatenate([np.tile(np.array([[*weave(q['spec']),0,0]],'u1'),(q['P'].shape[0]*q['P'].shape[1],1)) for q in R.L]); pm=np.concatenate([np.full(q['P'].shape[0]*q['P'].shape[1],min(65535,q['tw']/q['w']*8)) for q in R.L]).astype('<u2'); WE[:,2]=pm&255; WE[:,3]=pm>>8; body=v+F.astype('<u4').tobytes()+b''.join(m)+FE.tobytes()+WE.tobytes(); j=json.dumps(dict(points=len(P),tris=len(F),still=len(F)-int(isl.sum()),glass=int(isg.sum()),feel=len(body)-len(FE)*8,weave=len(body)-len(WE)*4,exact=True,loose=LO,low=lo.tolist(),span=(hi-lo).tolist(),wide=W,tall=H,mips=len(m),raw=len(body),whole=True)).encode()
     open(out,'wb').write(b'MMP1'+struct.pack('<I',len(j))+j+gzip.compress(body,6)); print(out,round(os.path.getsize(out)/1e6,1),'MB',round(time.time()-t0))

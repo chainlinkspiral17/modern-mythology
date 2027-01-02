@@ -62,6 +62,12 @@ uniform bool whole = false;              // packed since 2026-12-31: all it says
 uniform int shines = 0;                  // the lamps and windows that show in what is polished
 uniform vec4 shine_at[12];               // where, how much
 uniform vec3 shine_colour[12];
+uniform bool woven = false;              // a set that says what each thing is like close up (tools/splat/bungalow/weave.py, SplatScene "weave")
+uniform sampler2DArray weave : filter_linear_mipmap_anisotropic, repeat_enable;
+const float WIDE[8] = {1.0, 0.30, 0.062, 0.21, 0.42, 0.11, 0.105, 0.085};      // how many metres a square of it is: none, wood, cloth, board, plaster, paper, rug, leather
+const float TELLS[8] = {0.0, 0.70, 0.70, 0.55, 0.65, 1.0, 0.85, 0.8};            // how much its light and dark shows
+const float LEANS[8] = {0.0, 0.34, 0.36, 0.16, 0.20, 0.40, 0.55, 0.45};        // how much its slopes do
+varying flat vec2 woof;
 varying vec3 at;
 varying vec3 faces;
 varying vec2 polish;                     // how much it shines, how dull it is
@@ -95,6 +101,7 @@ void vertex() {
 		}
 		polish = CUSTOM0.zw;
 	}
+	woof = UV2;
 	for (int k = 0; k < sways; k++) {
 		if (all(greaterThan(at, sway_low[k])) && all(lessThan(at, sway_high[k]))) {
 			float hang = (sway_high[k].y - at.y) / (sway_high[k].y - sway_low[k].y);
@@ -119,7 +126,8 @@ void fragment() {
 	float close = grain * smoothstep(0.62, 0.16, per);
 	vec2 uv = UV;
 	float tooth = 0.0;
-	if (close > 0.01) {
+	int stuff = woven ? int(woof.x + 0.01) : 0;
+	if (close > 0.01 && stuff == 0) {
 		vec3 up = abs(normalize(cross(dFdx(at), dFdy(at))));
 		vec2 p = up.y > max(up.x, up.z) ? at.xz : up.x > up.z ? at.zy : at.xy;
 		float wide = max(length(dFdx(p)), length(dFdy(p)));                  // a pixel, in metres: nothing finer than that
@@ -135,6 +143,44 @@ void fragment() {
 	vec3 r = texture(paint, uv, -sharp).rgb;
 	r *= 1.0 + 0.20 * tooth;
 	r *= r;
+	vec3 leans = vec3(0.0);                                                  // how the thing's own grain turns its face here
+	if (stuff > 0) {
+		float in_ = smoothstep(1.5, 0.55, per);
+		if (in_ > 0.01) {
+			vec2 m = UV * grid / woof.y;
+			bool across = fract(woof.x) > 0.25;
+			vec3 t = texture(weave, vec3((across ? m.yx : m) / WIDE[stuff], float(stuff - 1))).rgb * 2.0 - 1.0;
+			r *= max(1.0 + TELLS[stuff] * in_ * t.r, 0.12);
+			vec2 s = (across ? t.bg : t.gb) * LEANS[stuff] * in_;
+			vec3 px = dFdx(at);
+			vec3 py = dFdy(at);
+			vec3 nn = normalize(cross(py, px));
+			vec2 ux = dFdx(m);
+			vec2 uy = dFdy(m);
+			vec3 a_ = cross(py, nn);
+			vec3 b_ = cross(nn, px);
+			vec3 tu = a_ * ux.x + b_ * uy.x;
+			vec3 tv = a_ * ux.y + b_ * uy.y;
+			float big = inversesqrt(max(max(dot(tu, tu), dot(tv, tv)), 1e-20));
+			leans = -(tu * s.x + tv * s.y) * big * 2.2;
+			if (felt && shines > 0) {                                        // and the lamps and windows of the room lie across it
+				vec3 here = from + turned * (at - from);
+				vec3 n = normalize(turned * faces);
+				n *= dot(n, INV_VIEW_MATRIX[3].xyz - (MODEL_MATRIX * vec4(at - from, 1.0)).xyz) < 0.0 ? -1.0 : 1.0;
+				vec3 n2_ = normalize(n + turned * leans);
+				float flat_ = 0.10;
+				float bumped = 0.10;
+				for (int k = 0; k < shines; k++) {
+					vec3 to = shine_at[k].xyz - here;
+					float d2 = dot(to, to);
+					float much = shine_at[k].w * dot(shine_colour[k], vec3(0.3, 0.6, 0.1)) * inversesqrt(d2) / (0.3 + d2);
+					flat_ += much * max(dot(n, to) + 0.15, 0.0);
+					bumped += much * max(dot(n2_, to) + 0.15, 0.0);
+				}
+				r *= clamp(bumped / flat_, 0.45, 1.7);
+			}
+		}
+	}
 	for (int k = 0; k < lights; k++) {
 		vec3 to = at - light_at[k].xyz;
 		float near = exp(-dot(to, to) / (light_at[k].w * light_at[k].w) * 2.0) * light_on[k];
@@ -142,7 +188,7 @@ void fragment() {
 	}
 	if (felt && polish.x > 0.004 && shines > 0) {              // varnish, brass, glass over a picture: the lamps show in it, and go along as one walks by
 		vec3 here = from + turned * (at - from);
-		vec3 n = normalize(turned * faces);
+		vec3 n = normalize(turned * (faces + leans * 0.35));
 		vec3 v = normalize((INV_VIEW_MATRIX[3].xyz) - (MODEL_MATRIX * vec4(at - from, 1.0)).xyz);
 		n *= dot(n, v) < 0.0 ? -1.0 : 1.0;
 		float dull = mix(0.05, 0.55, polish.y);
@@ -178,7 +224,12 @@ void fragment() {
 			}
 		}
 		edge = mix(edge, 0.34, metal);
-		r += lit * mix(worn, 1.0, metal) * polish.x * polish.x * 16.0 * edge * 1.6 + round_ * metal * vec3(1.0, 0.80, 0.52) * 0.55;
+		vec3 gleam = lit * mix(worn, 1.0, metal) * polish.x * polish.x * 16.0 * edge * 1.6 + round_ * metal * vec3(1.0, 0.80, 0.52) * 0.55;
+		if (woven) {                                            // varnish takes the lamp up softly, it is no mirror; and an edge that turns within a pixel or two would show it as a row of dots
+			gleam /= 1.0 + 30.0 * dot(bent, bent) * (1.0 - metal);
+			gleam /= 1.0 + dot(gleam, vec3(0.3, 0.6, 0.1)) * mix(3.4, 1.2, metal);
+		}
+		r += gleam;
 	}
 	if (leaves > 0) {
 		vec3 face_ = abs(normalize(cross(dFdx(at), dFdy(at))));

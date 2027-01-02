@@ -177,9 +177,8 @@ func _scenario(id: String) -> void:
 	scenario_id = id
 	d = JSON.parse_string(FileAccess.get_file_as_string(HERE + id + ".json"))
 	lines = {}
-	for f: String in [String(d.get("also", "")), String(d["script"])]:      # what both nights say is said once
-		if f == "":
-			continue
+	var also: Variant = d.get("also", [])
+	for f: String in (also if also is Array else [also]) + [d["script"]]:      # what several nights say is said once
 		var script: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://resources/scenes/gauntlet/%s.json" % f))
 		for n: Dictionary in script["nodes"]:
 			lines[String(n["key"])] = n
@@ -283,10 +282,10 @@ func cue(list: Array) -> void:
 ## everybody as they are when a night begins
 func _set_out() -> void:
 	signs.call("all_quiet")
-	for p: String in ["bills", "paperback", "mandala_notebook", "cup#mine", "rag", "coffee_pot", "plate#up"]:
+	for p: String in ["bills", "paperback", "mandala_notebook", "cup#mine", "rag", "coffee_pot", "plate#up", "tape_recorder"]:
 		cue([{"prop": p, "gone": true}])
 	for who: String in stage.get("_who"):
-		cue([{"prop": "cup#" + who, "gone": true}, {"prop": "plate#" + who, "gone": true}])
+		cue([{"prop": "cup#" + who, "gone": true}, {"prop": "plate#" + who, "gone": true}, {"prop": "plate#up_" + who, "gone": true}])
 		if who != "john":
 			stage.call("here", who, false)
 	_sitting = {}
@@ -513,7 +512,10 @@ func marks() -> Array:
 		if bool(d.get("minds", false)):                # a full room: who is waiting over there, and for what
 			for w: String in night.call("waiting", s):
 				there_.append(_wants_short(w))
-			if s == String(d.get("plates", "")) and not bool(night.get("plate")):
+			if d.has("orders"):
+				if s == String(d["plates"]) and _up_says() != "":
+					there_.append(_up_says())
+			elif s == String(d.get("plates", "")) and not bool(night.get("plate")):
 				there_.append("A plate is up")
 		out.append({"on": "spot:" + s, "at": _v(room["spots"][s]["sign"]), "kind": "spot", "name": String(room["spots"][s]["name"]), "tag": tag, "more": ", ".join(there_), "hot": hot})
 	if String(night.call("want")) == "look:clock":
@@ -525,6 +527,10 @@ func marks() -> Array:
 
 func _person_says(who: String, p: Dictionary) -> String:
 	var wish: String = night.call("wish", who)
+	if d.has("words"):
+		return _word_says(who, p)
+	if d.has("orders") and wish == "plate":
+		return _order_says(who, p)
 	if not bool(d.get("minds", false)):
 		return "Wants a coffee" if p["talked"] and not p["coffee"] else ("Has a coffee. Hasn't seen you." if p["coffee"] and not p["talked"] else "Hasn't seen you")
 	var out := "Has a %s. Hasn't talked to you" % wish
@@ -533,8 +539,35 @@ func _person_says(who: String, p: Dictionary) -> String:
 	return out + (". Leaves after this turn" if int(p["goes"]) <= int(night.get("turn")) else "")
 
 
+## on a night with orders: where this one's plate is
+func _order_says(who: String, p: Dictionary) -> String:
+	var out := "Ready to order"
+	if p["seen"]:
+		return "Has seen you"
+	if p["talked"]:
+		out = "Waiting for a plate. " + ("You have it" if bool(night.call("has_for", who)) else ("It's up" if (night.get("up") as Array).any(func(q: Dictionary) -> bool: return q["who"] == who) else "It's cooking"))
+	return out + (". Leaves after this turn" if int(p["goes"]) <= int(night.get("turn")) else "")
+
+
+## on a night when one carries what people say: what this one waits for, and how long
+func _word_says(who: String, p: Dictionary) -> String:
+	if p["seen"]:
+		return "Has seen you"
+	var out := "You have word for %s" % d["people"][who]["name"]
+	if not bool(night.call("word_for", who)):
+		var from: Array = (night.call("hears", who) as Array).map(func(w: String) -> String: return String(d["people"][w]["name"]))
+		out = "Wants a word carried to somebody" if not bool(night.call("asked", who)) else "Waiting to hear from " + _and(PackedStringArray(from))
+	if int(p["goes"]) <= int(night.get("turn")):
+		out += ". Leaves after this turn" + ("" if p["coffee"] else ", unless there's coffee")
+	return out
+
+
 func _wants_short(who: String) -> String:
 	var p: Dictionary = night.get("people")[who]
+	if d.has("words"):
+		return "%s (%s%s)" % [d["people"][who]["name"], "you have word" if bool(night.call("word_for", who)) else ("waiting" if bool(night.call("asked", who)) else "wants a word"), ", leaving" if int(p["goes"]) <= int(night.get("turn")) else ""]
+	if d.has("orders") and night.call("wish", who) == "plate":
+		return "%s (%s%s)" % [d["people"][who]["name"], "waiting" if p["talked"] else "to order", ", leaving" if int(p["goes"]) <= int(night.get("turn")) else ""]
 	return "%s (%s%s)" % [d["people"][who]["name"], night.call("wish", who) if not p["coffee"] else "talk", ", leaving" if int(p["goes"]) <= int(night.get("turn")) else ""]
 
 
@@ -554,7 +587,7 @@ func _thing_says(on: String) -> String:
 		"till", "cassette", "penny", "page", "tape":
 			return "Something small: one of three" if not bool(d.get("minds", false)) else "One small thing to carry. The choice is yours."
 		"pass":
-			return "Somebody will want this"
+			return "Somebody will want this" if not d.has("orders") else _up_says()
 		"stick":
 			return "Something to carry it on"
 		"cloth":
@@ -576,6 +609,10 @@ func _omen_says(om: Dictionary) -> String:
 		out.append("sends Faith back under the counter" if int(night.get("faith")) >= 2 else "raises inertia by one")
 	if h.has("back"):
 		out.append("puts you back at the counter")
+	if h.has("forget") and not (night.get("words") as Array).is_empty():
+		out.append("takes the last thing you were told")
+	if h.has("burn") and not (night.get("up") as Array).is_empty():
+		out.append("sends back every plate that is up")
 	if h.has("cold"):
 		out.append("turns your coffee cold")
 	if h.has("sooner"):
@@ -591,10 +628,37 @@ func _omen_says(om: Dictionary) -> String:
 
 ## there is always one more plate up, until your hands are full of it
 func _plate_up() -> void:
+	if d.has("orders"):                          # each with its own place, so that nothing slides along when one is taken
+		var there_ := {}
+		for p: Dictionary in night.get("up"):
+			there_[String(p["who"])] = true
+		for who: String in d["people"]:
+			if night.call("wish", who) == "plate":
+				var at_: Array = room["pass_row"][_pass_place(who)]
+				cue([{"prop": "plate#up_" + who, "at": at_, "yaw": 20 + 47 * _pass_place(who)} if there_.has(who) else {"prop": "plate#up_" + who, "gone": true}])
+		return
 	var yes: bool = d.has("plates") and not bool(night.get("plate"))
 	if yes != _plate_there:
 		_plate_there = yes
 		cue([{"prop": "plate#up", "at": room["pass"], "yaw": 20} if yes else {"prop": "plate#up", "gone": true}])
+
+
+## whose plate stands where on the counter's end
+func _pass_place(who: String) -> int:
+	var k := 0
+	for w: String in d["people"]:
+		if w == who:
+			break
+		k += int(night.call("wish", w) == "plate")
+	return k % (room["pass_row"] as Array).size()
+
+
+## what is up, as it is told from across the room
+func _up_says() -> String:
+	var out := PackedStringArray()
+	for p: Dictionary in night.get("up"):
+		out.append("%s plate%s" % [night.call("whose", p["who"]), " (cold after this turn)" if int(p["hot"]) <= 1 else ""])
+	return "" if out.is_empty() else "Up: " + ", ".join(out)
 
 
 func _process(delta: float) -> void:
@@ -1017,7 +1081,9 @@ func _do(id: String) -> void:
 	if not hud.guide.is_empty() and bool(hud.guide.get("last", false)):
 		hud.guide = {}
 	var to := id.get_slice(":", 1)
-	if (id.begins_with("give:") or id.begins_with("talk:")) and night.get("people").has(to) and not _sitting.has(to):
+	if id.begins_with("again:"):
+		to = String(d["words"][to]["from"])
+	if (id.begins_with("give:") or id.begins_with("talk:") or id.begins_with("again:")) and night.get("people").has(to) and not _sitting.has(to):
 		_sit(to)                         # still on the way over: the lights dip, and they have got there
 		await _wait(0.7)
 		if run != _run:
@@ -1078,9 +1144,13 @@ func _one(e: Dictionary) -> void:
 			await _wait(1.5)
 			_settle(String(e["who"]))
 		"plate":
-			_aim = _places["pass"]
+			_aim = _places["pass"] if not d.has("orders") else _v(room["pass_row"][_pass_place(String(e["who"]))])
 			await _wait(0.35)
-			cue([{"prop": "plate#up", "gone": true}])
+			if d.has("orders"):
+				_plate_up()
+				hud.flash["plate"] = 1.0
+			else:
+				cue([{"prop": "plate#up", "gone": true}])
 			SFXBank.play("vn_cup_down", 0.4)
 			_tell([line], false, _plates > 0)
 			_plates += 1
@@ -1095,7 +1165,7 @@ func _one(e: Dictionary) -> void:
 			if run != _run:
 				return
 			var rs: Array = []
-			for r: Dictionary in d["people"][_talked_to]["replies"]:
+			for r: Dictionary in night.call("replies"):
 				rs.append({"say": r["say"], "text": _bare(String(lines[r["say"]]["text"])), "hides": bool(r.get("hides", false))})
 			hud.talk = rs
 			hud.pick = 0
@@ -1198,6 +1268,28 @@ func _one(e: Dictionary) -> void:
 			_tell([line], false, true)
 		"cold":
 			pass
+		"up", "pass", "ticket":
+			_plate_up()
+			if e["ev"] == "up":
+				SFXBank.play("vn_cup_down", 0.25)
+			_omens_now()
+		"sent_back":
+			_plate_up()
+			if line != "":
+				await _tell([line], true)
+		"word", "forgot":
+			hud.flash["word"] = 1.0
+			_omens_now()
+		"said":
+			_omens_now()
+		"again":
+			_look_at(String(e["who"]), true)
+			_aim = _face(String(e["who"]))
+			await _wait(0.4)
+			await _tell([line], true)
+			if run != _run:
+				return
+			_settle(String(e["who"]))
 		"goes":
 			var who := String(e["who"])
 			_sitting.erase(who)
@@ -1252,7 +1344,7 @@ func _face(who: String) -> Vector3:
 
 
 func _look_at(who: String, yes: bool) -> void:
-	stage.call("act", who, {"look": [at.x, at.y - 0.04, at.z] if yes else _seat(who).get("cup", _seat(who).get("plate"))})
+	stage.call("act", who, {"look": [at.x, at.y - 0.04, at.z] if yes else _seat(who).get(night.call("wish", who), _seat(who).get("cup", _seat(who).get("plate")))})
 
 
 ## back to what they were doing: once they have seen you, they look up at you

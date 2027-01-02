@@ -134,6 +134,10 @@ func open(spec: Dictionary) -> bool:
 		_place.visible = not bool(spec.get("wings_only", false))      # everything of this scene is played out of doors: it opens in the dark, not on the room that lends it its camera
 	marks = marks_of(String(spec["splat"])) if not spec.has("rooms") else []
 	_spec = spec
+	if spec.has("outside") and RealPlace.there(String(spec["outside"]["real"])):      # what lies outside this room's windows, really there (RealPlace.gd), and moving: {"real", optional "near", "lawn", "mirror", "look", "at"}
+		_outside = RealPlace.new()
+		add_child(_outside)
+		_dress_outside(spec["outside"])
 	if spec.has("outlook") and FileAccess.file_exists(String(spec["outlook"]["picture"])):      # the street from the painting that looks out at it, where this machine has it
 		_outlook = StageOutlook.new()
 		add_child(_outlook)
@@ -291,9 +295,46 @@ var _wings: Dictionary = {}        # name -> {place, at, life, lamps, ambient, e
 var _wing := ""
 var _env: Environment
 var _beyond: Node3D
+var _outside: RealPlace            # what lies outside the windows, built (RealPlace.gd)
 var _outlook: Node3D               # what lies outside the window (StageOutlook.gd)
 var _covers: Node3D                # what lies over whoever is in bed (StageCovers.gd)
 var _day: Node3D                   # the hour, where a room has more than one (StageDay.gd)
+
+## whether one of the windows is in the picture: with none there, nothing out there is drawn. "panes": [[x0, y0, z0, x1, y1, z1], …]
+func _sees_out() -> bool:
+	var panes: Array = _spec["outside"].get("panes", [])
+	if panes.is_empty():
+		return true
+	var sides := camera.get_frustum()
+	for p: Array in panes:
+		var out := false
+		for s: Plane in sides:
+			var all_ := true
+			for i in 8:
+				if not s.is_point_over(Vector3(p[3 * (i & 1)], p[1 + 3 * (i >> 1 & 1)], p[2 + 3 * (i >> 2 & 1)])):
+					all_ = false
+					break
+			if all_:
+				out = true
+				break
+		if not out:
+			return true
+	return false
+
+
+func _dress_outside(d: Dictionary) -> void:
+	_outside.load_place(String(d["real"]))
+	_outside.position = _v(d.get("at", [0, 0, 0]))
+	for k: String in d.get("look", {}):
+		var v: Variant = d["look"][k]
+		_outside.set_all(k, (Vector3(v[0], v[1], v[2]) if v.size() == 3 else Vector4(v[0], v[1], v[2], v[3])) if v is Array else float(v))
+	_outside.lawn = float(d.get("lawn", 1.0))
+	_outside.panes = d.get("panes", [])
+	_outside.near = float(d.get("near", 1.0))
+	var settings := get_node_or_null("/root/Settings")
+	_outside.lighter({"balanced": 1, "fast": 2}.get(String(settings.get("detail_3d")), 0) if settings != null else 0)
+	_outside.mirror_share *= float(d.get("mirror", 0.8))
+
 
 func _open_wing(id: String, d: Dictionary) -> void:
 	var p: Node3D
@@ -572,6 +613,8 @@ func _to_wing(id: String) -> void:
 			_wings[id]["place"].call("throw_on", _covers.get("mat"))
 	if _outlook != null:
 		_outlook.visible = id == ""
+	if _outside != null:
+		_outside.visible = id == "" or keep
 	if life != null:
 		life.call("away", id != "")
 	for n: String in _wings:
@@ -1617,6 +1660,11 @@ func _process(real: float) -> void:
 		(_wings[_wing]["place"] as RealPlace).clock = _clock
 		(_wings[_wing]["place"] as RealPlace).roadless = bool(_shot.get("roadless", false))      # no road in this picture: its mirror rests
 		(_wings[_wing]["place"] as RealPlace).look(camera)
+	if _outside != null and (_wing == "" or bool(_wings[_wing].get("keep", false))):
+		_outside.visible = _sees_out()
+	if _outside != null and _outside.visible:
+		_outside.clock = _clock
+		_outside.look(camera)
 	if city != null:
 		city.set("talking", _said < float(_track.get("len", 0.0)) and _speaker not in ["", "narrator"])
 	if stroll != null:                         # somebody walks about in it (StageView.gd): the shot waits

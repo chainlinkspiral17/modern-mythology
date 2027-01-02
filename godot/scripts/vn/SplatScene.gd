@@ -186,6 +186,13 @@ func load_set(path: String) -> bool:
 	if h.has("feel"):                            # and says of each corner which way it faces and how it shines: x and y of the way it faces, how much, how dull
 		a[Mesh.ARRAY_CUSTOM0] = _felt(raw.slice(int(h["feel"]), int(h["feel"]) + n * 4), whole)
 		fmt = (Mesh.ARRAY_CUSTOM_RGBA_FLOAT if whole else Mesh.ARRAY_CUSTOM_RGBA8_UNORM) << Mesh.ARRAY_FORMAT_CUSTOM0_SHIFT
+	if h.has("weave"):                           # what each thing is like close up (tools/splat/bungalow/weave.py): which of the seven, whether its grain lies across, and how many spots of paint it has to a metre
+		var w := int(h["weave"])
+		var uv_w := PackedVector2Array()
+		uv_w.resize(n)
+		for i in n:
+			uv_w[i] = Vector2(raw.decode_u8(w + i * 4) + 0.5 * raw.decode_u8(w + i * 4 + 1), raw.decode_u16(w + i * 4 + 2) / 8.0)
+		a[Mesh.ARRAY_TEX_UV2] = uv_w
 	mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, a, [], {}, fmt)
 	var img := Image.create_from_data(int(h["wide"]), int(h["tall"]), true, Image.FORMAT_DXT1, raw.slice(n * wide_v + tris, int(h.get("feel", raw.size()))))
 	if img == null or img.is_empty():
@@ -195,6 +202,9 @@ func load_set(path: String) -> bool:
 	mat.set_shader_parameter("paint", ImageTexture.create_from_image(img))
 	mat.set_shader_parameter("felt", h.has("feel"))
 	mat.set_shader_parameter("whole", whole)
+	var weave := _weaves() if h.has("weave") else null
+	mat.set_shader_parameter("woven", weave != null)
+	mat.set_shader_parameter("weave", weave)
 	_set = MeshInstance3D.new()
 	_set.mesh = mesh
 	_set.material_override = mat
@@ -246,6 +256,26 @@ func load_set(path: String) -> bool:
 		loose[String(l["name"])] = mi
 	_walk_camera()
 	return true
+
+
+static var _weave: Texture2DArray
+## wood, cloth, board, plaster, paper, rug, leather as they are to the touch: seven squares, one under the other, each with its smaller sizes
+static func _weaves() -> Texture2DArray:
+	const WEAVE := "res://assets/3d/splats/real_weave.png"
+	if _weave == null and FileAccess.file_exists(WEAVE):
+		var all_ := Image.new()
+		if all_.load(WEAVE) != OK:
+			return null
+		all_.convert(Image.FORMAT_RGB8)
+		var side := all_.get_width()
+		var each: Array[Image] = []
+		for k in all_.get_height() / side:
+			var one := all_.get_region(Rect2i(0, k * side, side, side))
+			one.generate_mipmaps()
+			each.append(one)
+		_weave = Texture2DArray.new()
+		_weave.create_from_images(each)
+	return _weave
 
 
 ## four small numbers a corner, as the renderer takes them whole. A set packed before 2026-12-31 keeps the look it was passed with: its

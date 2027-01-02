@@ -150,7 +150,7 @@ def splats(name,P,N,S_,A,C,l,seed,cell,klass,tag=None):
 head={}
 tk_=(L['K']!=0)|(L['S']>=.075)|(R.random(len(L['S']))<.64); L['S']=np.where((L['K']==0)&(L['S']<.075),L['S']*1.20,L['S']); L={k_:v_[tk_] for k_,v_ in L.items()}; C=C[tk_]; lt=lt[tk_]            # the near oak: three leaves for five, each a quarter larger
 we_=(not ELSE)&(L['P'][:,0]>108)&(L['P'][:,0]<131)&(np.abs(L['P'][:,2])<86); M3=np.array([-1,1,1.]); L={k_:np.concatenate([v_,(v_[we_]*M3+np.array([WEST,0,0]) if k_=='P' else v_[we_]*M3 if k_=='N' else v_[we_])]) for k_,v_ in L.items()}; C=np.concatenate([C,C[we_]*LIT]); lt=np.concatenate([lt,lt[we_]])      # the woods in the west
-fine=np.where(L['K']==4,3,np.where(L['K']==3,2,np.where(L['S']<.092,0,1))); splats('leaf',L['P'],L['N'],L['S'],L['A'],C,lt,R.integers(0,256,len(C)).astype(np.uint8),12.,fine,np.where(L['K']==2,8+fine,fine))
+fine=np.where(L['K']==4,3,np.where(L['K']==3,2,np.where(L['S']<.092,0,1))); splats('leaf',L['P'],L['N'],L['S'],L['A'],C,lt,R.integers(0,256,len(C)).astype(np.uint8),12.,fine,np.where(L['K']==2,8+fine,np.where((L['K']==5)&bool(getattr(PLACE_,'WATER_',False)),4,fine)))      # 4: a strand of moss, a blade of reed: narrow (real_leaf.gdshader)
 # grass: on every lawn, close where the camera goes, wider and fewer farther off
 fl=F[(K[F]==12).all(1)&(Nn[F][:,:,1].min(1)>.7)]; tri=P[fl]; a=np.linalg.norm(np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0]),axis=1)/2; m=tri.mean(1); THICK=lambda q: np.where(q<4.5,330,np.where(q<9,185,np.where(q<18,90,np.where(q<40,44,20)))); dd=np.minimum.reduce([off(q[:,[0,2]]) for q in (m,tri[:,0],tri[:,1],tri[:,2])]); vis=(tri[:,:,0].max(1)>-121)&(tri[:,:,0].min(1)<75)&(True if not ELSE else dd<62); 
 import yards as YD_                                     # before the houses farther off the lawn is as thick as it looks from the street
@@ -178,5 +178,7 @@ for i,nm in enumerate(BB.N):
     if nm.startswith('Sprinkler_Head_') or nm=='Miller_Cracked_Head':
         mm_=BB.W==i; br=mm_&(BB.C[:,0]>BB.C[:,2]*2.5); q=BB.T[br if br.any() else mm_].reshape(-1,3); top=q[q[:,1]>q[:,1].max()-.05]; p=nm.split('_'); arc=[int(p[4][1:]),int(p[5])] if nm.startswith('Spr') else [150,170]; head['heads']['_'.join(p[:4]) if nm.startswith('Spr') else nm]={'nozzle':top.mean(0).round(4).tolist(),'arc':arc}
 if getattr(PLACE_,'GLASS',None) is not None: g_=PLACE_.GLASS; add('glass.v',g_[0].reshape(-1,3).astype('<f4')); add('glass.n',g_[1].reshape(-1,3).astype('<f4'))
+if hasattr(PLACE_,'water'):                             # a river: its skin, how far off the shore each corner lies, and how high it stands
+    wt_,wd_=PLACE_.water(); add('water.v',wt_.reshape(-1,3).astype('<f4')); add('water.d',wd_.reshape(-1).astype('<f4')); head['water']=dict(level=PLACE_.LEVEL,**getattr(PLACE_,'RIVER',{}))
 head['doors']=DOORS_; head['parts']=parts; head['cells']=CELLS; head['tris']={'ground':int(fg.sum()),'solid':int(fs.sum()),'wood':len(WD)}; h=json.dumps(head).encode(); h+=b' '*((4-len(h)%4)%4); body=b''.join(blob); z=gzip.compress(body,3)
 open(OUT,'wb').write(b'MMR1'+struct.pack('<III',len(h),len(body),len(z))+h+z); print('%.0f MB'%((len(z)+len(h))/1e6))
