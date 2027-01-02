@@ -1,6 +1,6 @@
 """comp.py OUT.set.bin [LIGHT.npy]: paint x light, as the game reads it (MMP1). With a light of another hour (LIGHT.npy, as den.py leaves it, or what relight.py makes of it) only the picture is written, to OUT: NAME.eve.bin lies beside NAME.set.bin"""
 import os,sys; sys.path.insert(0,os.path.dirname(os.path.abspath(sys.argv[0]))); from where import *
-import sys,json,struct,gzip,numpy as np,cv2,time; out=OUT_=sys.argv[1]; EVE=sys.argv[2] if len(sys.argv)>2 else ''; sys.argv=['x']; t0=time.time()
+import sys,json,struct,gzip,numpy as np,cv2,time; out=OUT_=sys.argv[1]; EVE=sys.argv[2] if len(sys.argv)>2 else ''; sys.argv=['x']; began_=time.time()
 exec(__import__('re').split(r"exec\(open\((HERE|BUNG)\+'/tail\.py'\)",open('build.py').read())[0])      # each room's build.py ends by calling tail.py; here only its shapes are wanted
 sys.path.insert(0,os.environ.get('GODOT_DIR',G if isinstance(G,str) else '').rstrip('/')+'/tools/splat'); import os; os.environ.setdefault('OPENBLAS_NUM_THREADS','1')
 from paint_set import bc1; out=OUT_      # (a room may have used the name)
@@ -30,7 +30,7 @@ if __name__=='__main__':
     img=np.zeros((H,W,3),np.uint8)
     with Pool(int(os.environ.get('HANDS',4))) as p:
         for i,k in p.imap_unordered(one,range(len(R.L)),chunksize=24): q=R.L[i]; x,y,w,t=q['x'],q['y'],q['tw'],q['th']; g=q.get('g',8); img[y-g:y+t+g,x-g:x+w+g]=np.pad(k,((g,g),(g,g),(0,0)),mode='edge')
-    print('painted',round(time.time()-t0),H,flush=True); cv2.imwrite('out/set_small.jpg',cv2.resize(img[...,::-1],(2048,H//4),interpolation=cv2.INTER_AREA))
+    print('painted',round(time.time()-began_),H,flush=True); cv2.imwrite('out/set_small.jpg',cv2.resize(img[...,::-1],(2048,H//4),interpolation=cv2.INTER_AREA))
     P,U,F,K=R.mesh(W,H); isg=np.array([q['spec']['kind']=='glass' for q in R.L])[K]; lf=[('door',*R.leaf)] if getattr(R,'leaf',None) else getattr(R,'leaves',[]); own=[(K>=f[1])&(K<f[2])&~isg for f in lf]; isl=np.any(own,0) if own else np.zeros(len(K),bool)      # a leaf that turns on its hinge, a lamp that swings on its wire, is a piece by itself: R.leaf=(first, last, hinge), or R.leaves=[(name, first, last, where it hangs)]
     LO=[]; F_=[F[~isg&~isl]]
     for f,o in zip(lf,own): LO.append(dict(name=f[0],top=list(map(float,f[3])),start=int(sum(map(len,F_))),tris=int(o.sum()))); F_.append(F[o])
@@ -48,4 +48,4 @@ if __name__=='__main__':
     if globals().get('AROUND') and os.path.exists('out/around.png'): q=open('out/around.png','rb').read(); AR=dict(around={'from':len(body),'bytes':len(q),'at':list(AROUND[0]),'low':list(AROUND[1]),'high':list(AROUND[2]),'much':(EXP*GR).tolist()}); ends=len(body); body+=q
     else: ends=len(body)
     j=json.dumps(dict(points=len(P),tris=len(F),still=len(F)-int(isl.sum()),glass=int(isg.sum()),feel=ends-len(FE)*8,weave=ends-len(WE)*4,**AR,exact=True,loose=LO,low=lo.tolist(),span=(hi-lo).tolist(),wide=W,tall=H,mips=len(m),raw=len(body),whole=True)).encode()
-    open(out,"wb").write(b"MMP1"+struct.pack('<I',len(j))+j+gzip.compress(body,6)); print(out,round(os.path.getsize(out)/1e6,1),'MB',round(time.time()-t0))
+    open(out,"wb").write(b"MMP1"+struct.pack('<I',len(j))+j+gzip.compress(body,6)); print(out,round(os.path.getsize(out)/1e6,1),'MB',round(time.time()-began_))

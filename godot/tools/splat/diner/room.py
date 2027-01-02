@@ -137,7 +137,13 @@ def framed(W_,u,y,w,h,what,fit=(0,0,1,1),base=.42,off=.012,lit=False,mat=0.):
     R.flat(o+E_*mat-np.array([0,mat,0])+N_*.0012*(mat>0),E_*(w-2*mat),(0,-(h-2*mat),0),S(what,base,fn=old,res=700,gloss=4.,dull=.10,crop=fit,fit=True,weave=5))
     if lit:
         c=pt(W_,u,y+h/2+.10,off+.11); R.tube([pt(W_,u,y+h/2+.05,off),pt(W_,u,y+h/2+.13,off+.03),c],.006,BRASS,n=8); a,b=c-E_*.17,c+E_*.17; R.tube([a,b],.018,BRASS,n=14); R.tube([c-E_*.15+np.array([0,-.012,0]),c+E_*.15+np.array([0,-.012,0])],.011,BULB(5.,(1.,.76,.42)),n=8); q=c+np.array([0,-.05,0]); lamp(*q,3.2,(1.,.70,.36),.02)
-framed(WW,U_(2.21),1.56,1.02,.66,'f_boat7',(.07,.08,.86,.84),.44,.040); framed(WW,U_(2.21),2.58,1.06,.70,'f_boat5',(.02,.04,.98,.97),.44,.040); framed(WW,U_(3.72),1.56,1.02,.66,BUNG+'/tex/boat.png',(.03,.06,.97,.94),.40,.040); framed(WW,U_(3.72),2.58,1.06,.70,'f_boat4',(.02,.02,.96,.96),.44,.040); framed(WW,U_(5.58),2.55,.92,.72,'n_ship',(.18,.06,.86,.94),.44,.040) if 0 else None
+def shot_of_her():
+    """the boat herself, photographed: Andy's own painting of her with her wheel, as an old brown print; the one by booth one hangs close to the camera and has to be sharp"""
+    f=BUNG+'/tex/f_boat_own.png'; src=os.environ.get('RIVER',WORK+'/../river/in')+'/v001.png'
+    if os.path.exists(f) or not os.path.exists(src): return f
+    i=cv2.imread(src).astype('f')/255; i=i[40:1052,486:2048]; g=(i@np.array([.10,.62,.28],'f')); bl=cv2.GaussianBlur(g,(0,0),60); g=np.clip(g+.25*(g-cv2.GaussianBlur(g,(0,0),2.2)),0,1); g=np.clip(g**.62*1.05*(.75+.25*.22/np.maximum(bl,.10)),0,1); h,w=g.shape; r=np.random.default_rng(3)
+    y,x=np.mgrid[0:h,0:w]; v=1-.35*np.clip(np.hypot((x/w-.5)*1.15,(y/h-.5)*1.15)-.35,0,1); g=.055+.80*g*v+.020*cv2.GaussianBlur(r.normal(0,1,(h,w)).astype('f'),(0,0),.8)*2; cv2.imwrite(f,np.clip(g[...,None]*np.array([.86,.97,1.0])*255,0,255).astype('u1')); return f
+framed(WW,U_(2.21),1.56,1.02,.66,shot_of_her(),(.0,.0,1.,1.),.62,.040); framed(WW,U_(2.21),2.58,1.06,.70,'f_boat5',(.02,.04,.98,.97),.44,.040); framed(WW,U_(3.72),1.56,1.02,.66,BUNG+'/tex/boat.png',(.03,.06,.97,.94),.40,.040); framed(WW,U_(3.72),2.58,1.06,.70,'f_boat4',(.02,.02,.96,.96),.44,.040); framed(WW,U_(5.58),2.55,.92,.72,'n_ship',(.18,.06,.86,.94),.44,.040) if 0 else None
 framed(NW,4.95,1.68,1.10,.64,'f_boat3',(.055,.12,.945,.92),.50,.006,True,.05); framed(NW,9.55,1.68,1.10,.56,'f_boat9',(.02,.10,.95,.96),.50,.006,True,.04); framed(NW,12.1,1.68,.92,.62,'f_boat10',(.03,.10,.95,.97),.50,.006,True,.04)
 framed(EW,6.35,1.76,1.36,.92,'f_boat1',(.035,.05,.965,.94),.44,.006)
 for u,y,w,h,q in ((.52,2.0,.44,.34,(.0,.0,1.,.5)),(1.20,2.02,.40,.32,(.0,.35,1.,.9)),(.85,1.52,.36,.46,(.15,.05,.85,.95))): framed(EW,u,y,w,h,'n_ship',q,.40,.006) if u>.8 and h>.4 else None

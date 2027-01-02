@@ -6,6 +6,21 @@
    "md5": "aab0eb0dab3e60b4cd3ae7a766387054",
    "parts": 14,
    "v": 2
+  },
+  "assets/3d/splats/v5_warehouse_yard.set.bin": {
+   "size": 82428207,
+   "md5": "ea707a54678b55e12ba81138588500ad",
+   "parts": 12
+  },
+  "assets/3d/splats/v5_works_yard.real.bin": {
+   "size": 72674240,
+   "md5": "814aba5d686160685da81b4867a1e349",
+   "parts": 11
+  },
+  "assets/3d/splats/v5_works_yard.sky.png": {
+   "size": 13454398,
+   "md5": "e6dbc094d9023c047547cae9f5149ca5",
+   "parts": 2
   }
  }
 }

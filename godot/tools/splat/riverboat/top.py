@@ -79,6 +79,7 @@ for s,X in ((-1,-6.45),(1,6.45)):
         if len(P)>1: R.tube(P,.024,GLOWS(5.,(1.,.030,.022),300),n=8); R.tube(P,.011,GLOWS(6.,(1.,.20,.14),200),n=6)
         for i in range(0,len(P),max(4,len(P)//3)): B3(P[i],P[i]-[s*.10,0,0],.008,IRON,5)
     for z in np.linspace(NZ-2.4,NZ+2.4,6): light((X+s*.16,NY+.85,z),15.,(1.,.06,.035),.16)
+SIGN=dict(pts=np.concatenate([np.concatenate([np.linspace(q[i],q[i+1],max(1,int(np.linalg.norm(q[i+1]-q[i])/.02)),endpoint=False) for i in range(len(q)-1)]) for q in runs if len(q)>1]),y=NY+.42,top=NY+NH_-.06,z=NZ,l=NL-.14,h=NH_-.12)      # where the tube runs, for the red it throws on its own board (extra.py)
 # ---- the wheel: four rings of twelve arms, planks across them, an iron shaft, and the two timbers that carry it
 R.tag='wheel'; WC=np.array([0,-.10,15.55]); RW=2.42; TM=S('n_board',.036,(2.2,.42,.55),res=560,gloss=5.,dull=.24,edge=.7,edge_w=.006,weave=1); TMX=V(TM,rot=1); on=lambda x,a,r_:WC+np.array([x,r_*np.sin(a),r_*np.cos(a)])
 for x in (-4.1,-1.37,1.37,4.1):

@@ -1,0 +1,247 @@
+{
+ "_note": "What moves round Frasier's warehouse besides the camera, where the whole place is built. PlaceLife.gd reads it: the smoke and the flames of the works, lights that blink on the stacks. Metres as in tools/splat/warehouse_yard.",
+ "place": "v5_works_yard",
+ "wind": [
+  0.75,
+  0,
+  0.35
+ ],
+ "river": -999.0,
+ "folk": [
+  {
+   "_": "Frasier on the iron gallery inside the big window, a cogwheel held up to the lamp",
+   "who": "frasier_temple_live",
+   "tall": 1.78,
+   "at": [
+    1.75,
+    3.15,
+    -6.3
+   ],
+   "looks": -70,
+   "stand": [
+    "sip",
+    "stand_wait"
+   ],
+   "holds": [
+    "r",
+    0.13
+   ]
+  }
+ ],
+ "flare": [
+  {
+   "at": [
+    168,
+    51.5,
+    -44
+   ],
+   "size": 9.0
+  },
+  {
+   "at": [
+    182,
+    43.5,
+    -88
+   ],
+   "size": 9.0
+  },
+  {
+   "at": [
+    -118,
+    55.5,
+    168
+   ],
+   "size": 9.0
+  },
+  {
+   "at": [
+    70,
+    49.5,
+    -262
+   ],
+   "size": 9.0
+  }
+ ],
+ "smoke": [
+  {
+   "at": [
+    168,
+    55.0,
+    -44
+   ],
+   "puffs": 13,
+   "life": 15.0,
+   "rise": 2.4,
+   "wide": [
+    3.0,
+    20.0
+   ],
+   "dense": 0.24,
+   "colour": [
+    0.11,
+    0.062,
+    0.04
+   ]
+  },
+  {
+   "at": [
+    182,
+    47.0,
+    -88
+   ],
+   "puffs": 13,
+   "life": 15.0,
+   "rise": 2.4,
+   "wide": [
+    3.0,
+    20.0
+   ],
+   "dense": 0.24,
+   "colour": [
+    0.11,
+    0.062,
+    0.04
+   ]
+  },
+  {
+   "at": [
+    -118,
+    59.0,
+    168
+   ],
+   "puffs": 13,
+   "life": 15.0,
+   "rise": 2.4,
+   "wide": [
+    3.0,
+    20.0
+   ],
+   "dense": 0.24,
+   "colour": [
+    0.11,
+    0.062,
+    0.04
+   ]
+  },
+  {
+   "at": [
+    70,
+    53.0,
+    -262
+   ],
+   "puffs": 13,
+   "life": 15.0,
+   "rise": 2.4,
+   "wide": [
+    3.0,
+    20.0
+   ],
+   "dense": 0.24,
+   "colour": [
+    0.11,
+    0.062,
+    0.04
+   ]
+  },
+  {
+   "at": [
+    190,
+    62,
+    -50
+   ],
+   "puffs": 12,
+   "life": 16.0,
+   "rise": 2.0,
+   "wide": [
+    2.4,
+    18.0
+   ],
+   "dense": 0.2,
+   "colour": [
+    0.15,
+    0.088,
+    0.06
+   ]
+  },
+  {
+   "at": [
+    150,
+    58,
+    -190
+   ],
+   "puffs": 12,
+   "life": 16.0,
+   "rise": 2.0,
+   "wide": [
+    2.4,
+    18.0
+   ],
+   "dense": 0.2,
+   "colour": [
+    0.15,
+    0.088,
+    0.06
+   ]
+  },
+  {
+   "at": [
+    -140,
+    60,
+    210
+   ],
+   "puffs": 12,
+   "life": 16.0,
+   "rise": 2.0,
+   "wide": [
+    2.4,
+    18.0
+   ],
+   "dense": 0.2,
+   "colour": [
+    0.15,
+    0.088,
+    0.06
+   ]
+  },
+  {
+   "at": [
+    255,
+    58,
+    40
+   ],
+   "puffs": 12,
+   "life": 16.0,
+   "rise": 2.0,
+   "wide": [
+    2.4,
+    18.0
+   ],
+   "dense": 0.2,
+   "colour": [
+    0.15,
+    0.088,
+    0.06
+   ]
+  },
+  {
+   "at": [
+    90,
+    58,
+    -320
+   ],
+   "puffs": 12,
+   "life": 16.0,
+   "rise": 2.0,
+   "wide": [
+    2.4,
+    18.0
+   ],
+   "dense": 0.2,
+   "colour": [
+    0.15,
+    0.088,
+    0.06
+   ]
+  }
+ ]
+}

@@ -6,7 +6,7 @@ DIN=WORK+'/cafe'; sys.path[:0]=[DIN,BUNG,WORK+'/jude']
 from frame import *
 import joinery as J, things as T, lived as LV
 from things import turn
-RES={'floor':.9,'wall':.66,'ceil':.42,'rooms':.5,'wood':.72,'lamp':.8,'top':1.1,'small':1.05,'pass':.72,'cook':.60,'high':.5,'seat':.86,'juke':1.1,'pics':.8}; WIDE=16384; RS=.74; EXPO=2.0; GRADE=[1.,1.,1.]; FLOOR=.004; LIFT=(3.4,.055); GLOW=1.0; AROUND=((-.9,1.6,3.2),(-.9,1.2,3.5),(-.9,1.6,2.4))
+RES={'floor':.9,'wall':.66,'ceil':.42,'rooms':.5,'wood':.72,'lamp':.8,'top':1.1,'small':1.05,'pass':.72,'cook':.60,'high':.5,'seat':.86,'juke':1.1,'pics':.8}; WIDE=16384; RS=.74; EXPO=2.0; GRADE=[1.,1.,1.]; FLOOR=.004; LIFT=(1.5,.045); GLOW=1.0; AROUND=((-.9,1.6,3.2),(-.9,1.2,3.5),(-.9,1.6,2.4))
 R=Room(61); R.lights=[]; R.leaves=[]; rn=np.random.default_rng(23); HT=3.4; XW,XE,ZN,ZS=-9.,4.95,-6.,6.75
 NW=((XW,ZN),(XE,ZN)); EW=((XE,ZN),(XE,6.)); SW=((3.,ZS),(XW,ZS)); SX=((XE,6.),(3.,6.)); WW=((XW,ZS),(XW,ZN))          # each seen from within: its normal looks into the room
 STEEL=S('f_top',.050,(1.03,1.,.95),res=700,gloss=16.,dull=.25,weave=0); HOOD=S('f_top',.054,(1.03,1.,.95),res=520,rot=1,gloss=16.,dull=.31,weave=0); STEELX=V(STEEL,rot=1); DIM_=V(STEEL,base=.036,gloss=16.,dull=.38); CHROME=S('plain',.105,(1.03,1.,.95),res=420,gloss=16.,dull=.13,weave=0)
@@ -31,5 +31,5 @@ def pot(x,y,z,r,h,lid=True,sp=None,long=None,k=True):
 def screwed(pts,out,sp=None,r=.006):
     for p in pts: R.lathe([(0,r*.7),(r*.7,r*.55),(r,0)],tuple(p),sp or CHROME,n=9,axis={0:'x',1:'y',2:'z'}[int(np.argmax(np.abs(out)))]) if np.sum(out)>0 else R.lathe([(r,0),(r*.7,-r*.55),(0,-r*.7)],tuple(p),sp or CHROME,n=9,axis={0:'x',1:'y',2:'z'}[int(np.argmax(np.abs(out)))])
 exec(open('room.py').read())
-if not os.environ.get('BARE'): exec(open('counter.py').read()); exec(open('kitchen.py').read()); exec(open('seats.py').read())
+if not os.environ.get('BARE'): exec(open('counter.py').read()); exec(open('kitchen.py').read()); exec(open('seats.py').read()); exec(open('extra.py').read())
 exec(open(BUNG+'/tail.py').read())

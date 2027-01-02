@@ -42,6 +42,7 @@ var _sets := {}                           # name -> PaintedSet
 var _lives := {}                          # name -> what moves in it, PlaceLife
 var exact := false                        # a film taken in pieces: the people walk every step from the start
 var _folk: Node = null                    # who is behind the windows, once for all the shots
+var _folk_in := ""                        # in which built place they stand, if it is one
 var _eyes: Array = []                     # two views, so that one shot can melt into the next: {box, view, cam, holder}
 var _now := -1
 var _ends: PackedFloat32Array = []
@@ -183,7 +184,7 @@ func _set_of(what: String) -> Node3D:
 		var looks: Dictionary = plan.get("look", {}).duplicate()
 		looks.merge(c["real"].get("look", {}), true)
 		for k: String in looks:
-			there_.set_all(k, Vector4(looks[k][0], looks[k][1], looks[k][2], looks[k][3]) if looks[k] is Array else float(looks[k]))
+			there_.set_all(k, (Vector3(looks[k][0], looks[k][1], looks[k][2]) if (looks[k] as Array).size() == 3 else Vector4(looks[k][0], looks[k][1], looks[k][2], looks[k][3])) if looks[k] is Array else float(looks[k]))
 		if plan.has("sprinklers"):             # they start by the plan's own clock, and the water runs on by the other
 			var never := {}
 			for h: String in plan["sprinklers"]:
@@ -193,6 +194,22 @@ func _set_of(what: String) -> Node3D:
 		else:
 			there_.sprinklers(c["real"].get("sprinklers", {}))
 		_lighter(there_)
+		var lively := String((plan.get("lives", {}) as Dictionary).get(c["place"], ""))      # "lives": {place: what moves in it besides the camera (PlaceLife.gd)}: rain, smoke
+		if lively != "":
+			var stir := PlaceLife.new()
+			if stir.raise("res://resources/stages/%s.json" % lively, null):
+				there_.add_child(stir)
+				_lives[what] = stir
+				if _folk == null and stir.life.has("folk"):      # and who is in its rooms: real bodies, on the real floor
+					_folk = PlacePeople.new()
+					add_child(_folk)
+					_folk.exact = exact
+					_folk_in = what
+					if not _folk.stand_in(stir.life, there_):
+						_folk.free()
+						_folk = null
+			else:
+				stir.free()
 		_sets[what] = there_
 		return there_
 	var one: Node3D = PaintedSet.new() if c["relief"] == "" else ReliefSet.new()
@@ -241,6 +258,9 @@ func _let_go(what: String, from: int) -> void:
 	for i in range(from, _ends.size()):
 		if plan["shots"][i]["set"] == what:
 			return
+	if _folk != null and _folk_in == what:
+		_folk.free()
+		_folk = null
 	(_sets[what] as Node).free()
 	_sets.erase(what)
 	_lives.erase(what)
@@ -445,7 +465,9 @@ func _step(d: float) -> void:
 	for i in _sets.size():
 		var one: String = _sets.keys()[i]
 		var lit := glow
-		if under >= 0 and one == String(plan["shots"][under]["set"]):      # never two signs in one picture: the one goes out before the other comes on
+		if under >= 0 and plan["shots"][under]["set"] == plan["shots"][k]["set"]:      # one place, seen twice: one sign
+			pass
+		elif under >= 0 and one == String(plan["shots"][under]["set"]):      # never two signs in one picture: the one goes out before the other comes on
 			lit *= 1.0 - smoothstep(0.0, 0.42, much)
 		elif under >= 0 and one == String(plan["shots"][k]["set"]):
 			lit *= smoothstep(0.58, 1.0, much)
@@ -599,6 +621,9 @@ func _real(i: int, k: int, it: RealPlace, much: float, then: float) -> void:
 			for t: Array in o["times"]:
 				on = maxf(on, smoothstep(float(t[0]), float(t[0]) + 0.03, clock) * (1.0 - smoothstep(float(t[1]), float(t[1]) + 0.12, clock)))
 			it.flash(String(o.get("name", "wink")), o["at"], float(o["size"]), on)
+	if _lives.has(plan["shots"][k]["set"]):
+		_lives[plan["shots"][k]["set"]].said = clock
+		_lives[plan["shots"][k]["set"]].tick(_life, cam)
 	it.mirror_y = float(plan["shots"][k].get("mirror", NAN))      # "mirror": how high the wet lies that this shot looks at
 	it.look(cam)
 

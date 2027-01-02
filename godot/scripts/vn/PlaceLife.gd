@@ -54,6 +54,8 @@ func raise(path: String, painted: Node3D, shot := "") -> bool:
 	_rain()
 	if h.has("drop"):
 		_splashes((h["drop"] as PackedByteArray).to_float32_array())
+	elif life.has("drops"):
+		_splashes(_falls(life["drops"]))
 	if h.has("panes") and painted != null and painted.get("mat") != null:
 		_windows(h["panes"], painted.get("mat"))
 	_smoke()
@@ -269,6 +271,18 @@ func _rain() -> void:
 	for d: Array in life.get("dry", []):
 		m.set_shader_parameter("dry_lo", _v(d[0]))
 		m.set_shader_parameter("dry_hi", _v(d[1]))
+
+
+## where the rain comes down in a place that is built: "drops": [{"box": [x0, z0, x1, z1], "y", "many", "kind": 0 stones, 1 a rail, 2 the river, "tone": [r, g, b]}]
+static func _falls(all: Array) -> PackedFloat32Array:
+	var luck := RandomNumberGenerator.new()
+	luck.seed = 11
+	var d := PackedFloat32Array()
+	for b: Dictionary in all:
+		var t: Array = b.get("tone", [0.10, 0.07, 0.04])
+		for i in int(b["many"]):
+			d.append_array([luck.randf_range(b["box"][0], b["box"][2]), float(b["y"]), luck.randf_range(b["box"][1], b["box"][3]), float(b.get("kind", 0)), t[0], t[1], t[2]])
+	return d
 
 
 func _splashes(d: PackedFloat32Array) -> void:

@@ -18,7 +18,7 @@ extends Node3D
 
 const WHERE := "res://assets/3d/splats/"
 const SHADERS := "res://assets/shaders/"
-const BARE := ["v5_river_city", "v5_river_wharf", "v5_river_front"]             # places with no ground near by: a city over water needs none of the street's pictures
+const BARE := ["v5_river_city", "v5_river_wharf", "v5_river_front", "v5_works_yard"]             # places with no ground near by: a city over water needs none of the street's pictures
 const GROUND_LAYER := 2                    # what the mirror must not see: the ground it lies on
 const GRASS_LAYER := 4
 const FAR_LIGHTS := 16                     # lamps over the water: the mirror has its own of them, drawn out
@@ -31,7 +31,6 @@ var clock := 0.0:
 		clock = v
 		for m in mats:
 			m.set_shader_parameter("clock", v)
-var neon := 1.0                            # (these four so that PlaceOpening.gd plays it like the others)
 var dusk := 0.0
 var air := {}
 var mat: ShaderMaterial
@@ -325,6 +324,8 @@ func _city(body: PackedByteArray) -> void:
 
 ## what the place itself says of its morning: the sun, if it is up, the air, how wet it is (pack.py puts it in the file); whoever films it may say otherwise after
 func _as_it_is() -> void:
+	set_all("neon_low", _neon_box[0])
+	set_all("neon_high", _neon_box[1])
 	if head.has("tower"):
 		set_all("tower", Vector4(head["tower"][0], head["tower"][1], head["tower"][2], head["tower"][3]))
 	if head.has("sun"):
@@ -861,6 +862,13 @@ func _through(eye: Vector3) -> void:
 ## A building of it that was made by itself, finer than the street it stands in (before load_place): {"splat", "cut": [the boxes of the street's own one],
 ## "shine", "tone": [r, g, b], "wet": [[from this height, to this height]…], what of it lies under the rain}
 var _made: Array = []                      # [what was made by itself, how it is wet]
+var neon := 1.0:                           # a sign with a mind of its own: "neon": [low, high], the box it hangs in
+	set(v):
+		neon = v
+		set_all("neon", v)
+		for m: Array in _made:
+			(m[0].call("set_material") as ShaderMaterial).set_shader_parameter("neon", v)
+var _neon_box := [Vector3.ONE, Vector3.ZERO]
 func stand_in(all: Array) -> void:
 	for b: Dictionary in all:
 		var path := String(b["splat"])
@@ -875,6 +883,10 @@ func stand_in(all: Array) -> void:
 		own.shine(b.get("shine", []))
 		if b.has("tone"):                     # the same building at another hour than it was lit for
 			own.set_material().set_shader_parameter("in_gain", Vector3(b["tone"][0], b["tone"][1], b["tone"][2]))
+		if b.has("neon"):
+			for k in 2:
+				own.set_material().set_shader_parameter(["neon_low", "neon_high"][k], Vector3(b["neon"][k][0], b["neon"][k][1], b["neon"][k][2]))
+				_neon_box[k] = Vector3(b["neon"][k][0], b["neon"][k][1], b["neon"][k][2])
 		cut.append_array(b.get("cut", []))
 		_made.append([own, b.get("wet", [])])
 

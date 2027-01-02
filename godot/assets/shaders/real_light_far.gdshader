@@ -7,8 +7,12 @@ uniform float clock = 0.0;
 uniform float mirror_ = 0.0;
 uniform float moves = 0.0;                 // 1: the instance's own axes are its way: its first column goes from where it starts to where it ends
 uniform float clay = 0.0;
+uniform float neon = 1.0;                  // a sign that flickers: what is red in this box
+uniform vec3 neon_low = vec3(1.0);
+uniform vec3 neon_high = vec3(0.0);
 varying flat vec3 tint;
 varying flat float core;
+varying flat float tube;                   // a bent tube of light is no row of bulbs: only its glow in the air
 void vertex() {
 	vec3 c = MODEL_MATRIX[3].xyz;
 	float r = INSTANCE_CUSTOM.a;
@@ -18,6 +22,7 @@ void vertex() {
 		c += MODEL_MATRIX[0].xyz * p;
 		t *= smoothstep(0.0, 0.02, p) * smoothstep(1.0, 0.98, p);
 	}
+	if (all(greaterThan(c, neon_low)) && all(lessThan(c, neon_high)) && t.g < t.r * 0.25) { t *= neon; tube = 1.0; } else { tube = 0.0; }
 	vec3 to = CAMERA_POSITION_WORLD - c;
 	float d = length(to);
 	float dot_ = d * 0.5 * (2.0 / PROJECTION_MATRIX[1][1]) / VIEWPORT_SIZE.y;      // half a dot of the screen, there
@@ -35,6 +40,6 @@ void fragment() {
 	float r = length(q);
 	vec3 o;
 	if (mirror_ > 0.5) { o = tint * exp(-q.x * q.x * 7.0) * pow(max(1.0 - abs(q.y), 0.0), 1.4) * 0.95; }
-	else { float a = max(1.0 - r, 0.0); o = tint * (0.14 * a * a * a + 0.11 * a * a * a * a * a * a * a * a) + mix(tint, vec3(1.0, 0.93, 0.80) * length(tint), 0.45) * smoothstep(core * 1.25, core * 0.55, r) * 1.1; }
+	else { float a = max(1.0 - r, 0.0); o = tint * (0.14 * a * a * a + 0.11 * a * a * a * a * a * a * a * a) + mix(tint, vec3(1.0, 0.93, 0.80) * length(tint), 0.45) * smoothstep(core * 1.25, core * 0.55, r) * 1.1 * (1.0 - tube); }
 	ALBEDO = clay > 0.5 ? vec3(0.0) : o;
 }
