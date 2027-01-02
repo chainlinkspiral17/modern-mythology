@@ -127,6 +127,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -667,6 +672,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -1016,6 +1026,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -1293,6 +1308,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -1654,6 +1674,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -1941,6 +1966,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -2361,6 +2391,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -2648,6 +2683,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -2930,6 +2970,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -3235,6 +3280,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -3781,6 +3831,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -4124,6 +4179,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -4482,6 +4542,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -5019,6 +5084,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -5323,6 +5393,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -5604,6 +5679,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -6063,6 +6143,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -6374,6 +6459,11 @@
      },
      {
       "prop": "towel",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -6744,6 +6834,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -7059,6 +7154,11 @@
      },
      {
       "prop": "towel",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -7475,6 +7575,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -7824,6 +7929,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -8203,6 +8313,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -8632,6 +8747,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -9015,6 +9135,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -9365,6 +9490,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -9831,6 +9961,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -10182,6 +10317,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -10538,6 +10678,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -10951,6 +11096,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -11298,6 +11448,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -11629,6 +11784,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -11978,6 +12138,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -12333,6 +12498,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -12738,6 +12908,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -13075,6 +13250,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -13425,6 +13605,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -13890,6 +14075,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -14232,6 +14422,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -14589,6 +14784,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -14940,6 +15140,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -15277,6 +15482,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -15647,6 +15857,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -15855,6 +16070,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -16034,6 +16254,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -16375,6 +16600,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -16833,6 +17063,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -17193,6 +17428,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -17543,6 +17783,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -17773,6 +18018,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -18067,6 +18317,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -18426,6 +18681,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -18656,6 +18916,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -19254,6 +19519,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -19692,6 +19962,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -19975,6 +20250,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -20337,6 +20617,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -20683,6 +20968,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -21144,6 +21434,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -21498,6 +21793,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -21848,6 +22148,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -22189,6 +22494,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -22526,6 +22836,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -22925,6 +23240,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -23463,6 +23783,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -23928,6 +24253,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -24407,6 +24737,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -24748,6 +25083,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -24973,6 +25313,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -25211,6 +25556,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -25581,6 +25931,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -25938,6 +26293,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -26285,6 +26645,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -26625,6 +26990,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -27279,6 +27649,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -27636,6 +28011,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -27903,6 +28283,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -28320,6 +28705,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -28638,6 +29028,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -28937,6 +29332,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -29265,6 +29665,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -29832,6 +30237,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -30197,6 +30607,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -30744,6 +31159,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -31054,6 +31474,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -31392,6 +31817,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -31747,6 +32177,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -32125,6 +32560,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -32495,6 +32935,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -32855,6 +33300,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -33197,6 +33647,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -33547,6 +34002,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -33893,6 +34353,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -34235,6 +34700,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -34640,6 +35110,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -35005,6 +35480,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -35365,6 +35845,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -35707,6 +36192,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -36055,6 +36545,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -36591,6 +37086,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -36940,6 +37440,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -37178,6 +37683,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -37549,6 +38059,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -37899,6 +38414,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -38242,6 +38762,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -38595,6 +39120,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -38940,6 +39470,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -39316,6 +39851,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -39661,6 +40201,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -40032,6 +40577,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -40385,6 +40935,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -40730,6 +41285,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -41208,6 +41768,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -41668,6 +42233,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -42133,6 +42703,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -42473,6 +43048,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -42844,6 +43424,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -43088,28 +43673,28 @@
    {
     "id": "down_the_sink",
     "from": [
-     -1.3,
-     1.4,
-     -6.6
+     -2.52,
+     1.44,
+     -6.52
     ],
     "to": [
-     -1.38,
-     1.34,
-     -6.6
+     -2.46,
+     1.38,
+     -6.56
     ],
     "look": [
-     -1.9,
-     0.98,
+     -1.92,
+     0.99,
      -6.5
     ],
     "look_to": [
-     -1.92,
+     -1.93,
      0.93,
-     -6.55
+     -6.54
     ],
     "fov": [
-     44,
-     38
+     46,
+     40
     ],
     "over": 6.5,
     "t": 5.5,
@@ -43197,6 +43782,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -43320,19 +43910,19 @@
       },
       "r": {
        "at": [
-        -1.86,
-        1.1,
-        -6.52
+        -1.88,
+        1.13,
+        -6.55
        ],
        "fingers": [
-        0.15,
-        -0.55,
-        0.82
+        0.25,
+        -0.66,
+        0.7
        ],
        "palm": [
-        0.95,
-        0.1,
-        -0.1
+        0.68,
+        -0.66,
+        -0.32
        ],
        "pose": "mug",
        "world": true,
@@ -43340,8 +43930,17 @@
       }
      },
      {
+      "prop": "weaver_mug_empties",
+      "at_s": 1.4,
+      "held": {
+       "by": "mackenzie",
+       "side": "r",
+       "as": "weaver"
+      }
+     },
+     {
       "prop": "weaver_mug",
-      "at_s": 2.2,
+      "at_s": 3.1,
       "held": {
        "by": "mackenzie",
        "side": "r",
@@ -43504,7 +44103,17 @@
      {
       "prop": "weaver_mug_half",
       "gone": true,
-      "at_s": 2.2
+      "at_s": 1.4
+     },
+     {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 3.1
+     },
+     {
+      "prop": "weaver_mug_half",
+      "gone": true,
+      "at_s": 3.1
      }
     ]
    },
@@ -43631,6 +44240,11 @@
      },
      {
       "prop": "towel",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -44066,6 +44680,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -44640,6 +45259,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -44983,6 +45607,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -45332,6 +45961,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -45702,6 +46336,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -46063,6 +46702,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -46310,6 +46954,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -46567,6 +47216,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -46937,6 +47591,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -47180,6 +47839,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -47431,6 +48095,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_full",
       "gone": true,
       "at_s": 0
@@ -47675,6 +48344,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -48040,6 +48714,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },
@@ -48410,6 +49089,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -48776,6 +49460,11 @@
       "at_s": 0
      },
      {
+      "prop": "weaver_mug_empties",
+      "gone": true,
+      "at_s": 0
+     },
+     {
       "prop": "weaver_mug_half",
       "gone": true,
       "at_s": 0
@@ -49138,6 +49827,11 @@
      },
      {
       "prop": "weaver_mug",
+      "gone": true,
+      "at_s": 0
+     },
+     {
+      "prop": "weaver_mug_empties",
       "gone": true,
       "at_s": 0
      },

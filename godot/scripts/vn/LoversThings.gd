@@ -6,8 +6,9 @@ extends "res://scripts/vn/Ch1Things.gd"
 ##
 ## The photograph is one card: "polaroid" has the brother's hands in his pockets, "polaroid_waves" has him waving, and both say "He waved." on the back.
 
+const SINK_FLOOR := 0.785      ## what she tips out lands on it
 const HER_MUG := Vector3(0.60, 1.020, -6.58)      ## where the coffee in it stands, by the stove
-const NAMES := ["pipe_wrench", "drip", "drip_fast", "weaver_mug", "weaver_mug_full", "weaver_mug_half", "percolator", "percolator_pours", "casserole", "driftwood", "towel", "old_tap", "door_light", "hall_coats", "back_coats",
+const NAMES := ["pipe_wrench", "drip", "drip_fast", "weaver_mug", "weaver_mug_full", "weaver_mug_half", "weaver_mug_empties", "percolator", "percolator_pours", "casserole", "driftwood", "towel", "old_tap", "door_light", "hall_coats", "back_coats",
 	"envelope_bunched", "envelope_hers", "envelope_open", "polaroid", "polaroid_waves", "roberts_screen", "roberts_screen_opens", "roberts_screen_open", "roberts_screen_shuts", "brown_bird"]
 const WAGONS := ["roberts_wagon", "roberts_wagon_opens", "roberts_wagon_open", "roberts_wagon_shuts"]
 const PIC := "res://assets/3d/splats/%s.webp"
@@ -138,7 +139,7 @@ func _build() -> void:
 			ring.ring_segments = 6
 			_parts["ring"] = _add(ring, _clear(Color(0.94, 0.96, 0.96, 0.5), 0.8, 6), Vector3(0, -0.34, 0))
 			_drop(0.0)
-		"weaver_mug", "weaver_mug_full", "weaver_mug_half":        # standing on y = 0, its ear to +x, the words to ±z
+		"weaver_mug", "weaver_mug_full", "weaver_mug_half", "weaver_mug_empties":        # standing on y = 0, its ear to +x, the words to ±z
 			_ground(0.090, 0.090, 0.5)
 			var glaze := _pic("v5_weaver_mug")
 			var skin := _mat(Color.WHITE if glaze != null else Color(0.84, 0.80, 0.72), glaze, 0.28, 0.55)
@@ -148,7 +149,10 @@ func _build() -> void:
 				return Vector3(-cos(a) * r, 0.1005 * (1.0 - v), sin(a) * r), skin)
 			_lathe([[0.0430, 0.1005], [0.0418, 0.1025], [0.0398, 0.1005], [0.0385, 0.050], [0.0370, 0.006], [0.0, 0.006]], null, Color(0.80, 0.76, 0.68), true, 0.5)
 			_tube([Vector3(0.0405, 0.083, 0), Vector3(0.060, 0.084, 0), Vector3(0.073, 0.068, 0), Vector3(0.073, 0.046, 0), Vector3(0.061, 0.028, 0), Vector3(0.0405, 0.024, 0)], 0.0062, 0.0055, Color(0.82, 0.78, 0.70), 0.5)
-			if kind != "weaver_mug":
+			if kind == "weaver_mug_empties":      # tipped over the basin: what was cold in it goes down the sink
+				_parts["brim"] = Node3D.new()
+				add_child(_parts["brim"])
+			elif kind != "weaver_mug":
 				var up := 0.090 if kind == "weaver_mug_full" else 0.055
 				_rod(0.0388, 0.0388, 0.0012, Vector3(0, up, 0), Color(0.085, 0.040, 0.020), Vector3.ZERO, null, 0.08, 0.7)
 				load("res://scripts/vn/StageProps.gd")._steam(self, Vector3(0, 0.165, 0), Vector2(0.085, 0.13), 0.40)
@@ -165,15 +169,7 @@ func _build() -> void:
 				var lip := Node3D.new()
 				lip.position = Vector3(-0.106, 0.162, 0)
 				add_child(lip)
-				var p := preload("res://scripts/vn/Pour.gd").new()
-				p.mouth = lip
-				p.into = HER_MUG
-				p.rim = 0.034
-				p.thick = 0.0040
-				p.tone = Color(0.20, 0.095, 0.045)
-				p.body = 0.86
-				p.soaks = false
-				add_child(p)
+				_pour(lip, HER_MUG, 0.0040, 0.034)
 		"casserole":                           # foil over it, pressed back down by somebody's fingers
 			_ground(0.34, 0.25, 0.7)
 			_lathe_box(0.160, 0.112, 0.072, Color(0.40, 0.235, 0.165))
@@ -332,6 +328,42 @@ func _bronze(much := 1.0) -> StandardMaterial3D:
 	m.uv1_triplanar = true
 	m.uv1_scale = Vector3.ONE * 9.0
 	return m
+
+
+## coffee, from a lip to a spot in the room (Pour.gd)
+func _pour(from: Node3D, to: Vector3, thick: float, rim: float) -> Node3D:
+	var p := preload("res://scripts/vn/Pour.gd").new()
+	p.mouth = from
+	p.into = to
+	p.rim = rim
+	p.thick = thick
+	p.tone = Color(0.20, 0.095, 0.045)
+	p.body = 0.86
+	p.soaks = false
+	add_child(p)
+	return p
+
+
+## it goes over whichever side of the brim is lowest, once the mug is tipped enough for half a cup to reach it, and it is soon all out
+func _empty(delta: float) -> void:
+	var down := global_basis.orthonormalized().inverse() * Vector3.DOWN
+	var side := Vector3(down.x, 0, down.z).normalized()
+	var brim: Node3D = _parts["brim"]
+	if OS.has_environment("POUR_SAY"):
+		print("[mug] ", down.y)
+	brim.position = side * 0.0415 + Vector3(0, 0.1020, 0)
+	if not _parts.has("pour"):
+		if down.y > -0.64:
+			_parts["pour"] = _pour(brim, Vector3.ZERO, 0.0056, 0.05)
+			_t = 0.0
+		else:
+			return
+	_t += delta
+	var out := global_basis.orthonormalized() * side
+	var land := brim.global_position + Vector3(out.x, 0, out.z) * 0.07
+	_parts["pour"].set("into", Vector3(land.x, SINK_FLOOR, land.z))
+	if _t > 1.25:
+		_parts["pour"].call("stop")
 
 
 func _old_tap() -> void:
@@ -679,6 +711,8 @@ func _process(delta: float) -> void:
 	if _parts.has("drop"):
 		_t += delta
 		_drop(_t)
+	elif _parts.has("brim"):
+		_empty(delta)
 	elif _parts.has("bird"):                    # it says something, turns its head, says it again
 		_t += delta
 		var b := fposmod(_t, 3.1)
