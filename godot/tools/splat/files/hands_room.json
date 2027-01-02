@@ -18,9 +18,10 @@
    "parts": 3
   },
   "assets/3d/characters/heroes/hands/dante_dambrosio_live.glb": {
-   "size": 12195060,
-   "md5": "b2ca0eb2ea0da252a6fb526d3750ea1f",
-   "parts": 2
+   "size": 12195480,
+   "md5": "da20951a70c26e9acbfc35ffb9879f83",
+   "parts": 2,
+   "v": 2
   },
   "assets/3d/characters/heroes/hands/dickens_dean_live.glb": {
    "size": 11920652,
@@ -33,9 +34,10 @@
    "parts": 2
   },
   "assets/3d/characters/heroes/hands/gloria_reyes_live.glb": {
-   "size": 13081808,
-   "md5": "75f727811d43a6210bc8f2097995817e",
-   "parts": 2
+   "size": 14131852,
+   "md5": "bc1c7016e2caa537fd404462442cfe1f",
+   "parts": 3,
+   "v": 2
   },
   "assets/3d/characters/heroes/hands/guest_karras_live.glb": {
    "size": 13637296,
@@ -53,14 +55,16 @@
    "parts": 3
   },
   "assets/3d/characters/heroes/hands/hector_live.glb": {
-   "size": 12943152,
-   "md5": "a8c0a5bdb053a447df3b5afebc08aa2f",
-   "parts": 2
+   "size": 12942164,
+   "md5": "074c2698ecb3d7bffef0c4cbfb275828",
+   "parts": 2,
+   "v": 2
   },
   "assets/3d/characters/heroes/hands/jimmy_daigle_live.glb": {
-   "size": 13402884,
-   "md5": "0009e729ec2d8643f010ac7f78f690a3",
-   "parts": 2
+   "size": 13403520,
+   "md5": "9f5a30b319ca7c7df7b884c15eee5eac",
+   "parts": 2,
+   "v": 2
   },
   "assets/3d/characters/heroes/hands/john_frank_live.glb": {
    "size": 12404156,
@@ -73,9 +77,10 @@
    "parts": 2
   },
   "assets/3d/characters/heroes/hands/maya_daigle_age7_live.glb": {
-   "size": 23425940,
-   "md5": "1f4375fa8f88dc7105e72e290d716351",
-   "parts": 4
+   "size": 23425148,
+   "md5": "662f2a8c25155056cb9f373342416784",
+   "parts": 4,
+   "v": 2
   },
   "assets/3d/characters/heroes/hands/nicola_live.glb": {
    "size": 12706888,
@@ -83,19 +88,22 @@
    "parts": 2
   },
   "assets/3d/characters/heroes/hands/philip_live.glb": {
-   "size": 12387964,
-   "md5": "1623c7b0ea019b13390cb4910b7db5c9",
-   "parts": 2
+   "size": 12388008,
+   "md5": "bc542c9f51f0c707c4444d27ffa26fb5",
+   "parts": 2,
+   "v": 2
   },
   "assets/3d/characters/heroes/hands/sammy_live.glb": {
-   "size": 12485288,
-   "md5": "e3cd7ce3c4449e77a1abb839a97794fd",
-   "parts": 2
+   "size": 12485456,
+   "md5": "844461ff171f64729403b78f83d65b0d",
+   "parts": 2,
+   "v": 2
   },
   "assets/3d/characters/heroes/hands/van_man_b_live.glb": {
-   "size": 14758340,
-   "md5": "53033855f8027a2858b0fbddeb3d98f7",
-   "parts": 3
+   "size": 14753536,
+   "md5": "52b2a9b25caf62c5d489b51ee4af00dd",
+   "parts": 3,
+   "v": 2
   }
  }
 }

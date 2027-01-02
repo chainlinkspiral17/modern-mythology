@@ -5,7 +5,8 @@ def rows(f):
     R={}
     for l in open(f):
         r=json.loads(l)
-        for p in r[2:]: R.setdefault((r[0],p[0]),[]).append([r[1]]+p[2:])
+        for p in r[2:]:
+          if p[0]!='#': R.setdefault((r[0],p[0]),[]).append([r[1]]+p[2:])
     return R
 def smooth(v,n=3): return v
 def main(d,show=12):

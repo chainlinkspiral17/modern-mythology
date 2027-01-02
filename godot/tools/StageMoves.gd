@@ -55,6 +55,11 @@ func _ready() -> void:
 					var at := sk.global_transform * (sk.get_bone_global_pose(b).origin if b >= 0 else Vector3.ZERO)
 					p.append_array([snappedf(at.x, 0.0001), snappedf(at.y, 0.0001), snappedf(at.z, 0.0001)])
 				row.append(p)
+			for id: String in (st.get("_props") as Dictionary):      # and the small things: ["#", which, whose hand it is in, where]
+				var t: Node3D = st.get("_props")[id]
+				if t.visible and f % 3 == 0:
+					var h: Dictionary = t.get_meta("held", {})
+					row.append(["#", id, String(h.get("by", "")), snappedf(t.global_position.x, 0.001), snappedf(t.global_position.y, 0.001), snappedf(t.global_position.z, 0.001)])
 			out.store_line(JSON.stringify(row))
 			if args.has("arms") and (st.get("_who") as Dictionary).has(args["arms"]):      # --arms nicola: what each of her hands is at, frame by frame
 				var say := "ARMS %d %.2f" % [i, f / fps]

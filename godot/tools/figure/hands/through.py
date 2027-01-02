@@ -13,7 +13,7 @@ for D in sys.argv[1:]:
         act=idx.split('index_')[1][:-4]; name={int(l.split()[0]):' '.join(l.split()[1:3]) for l in open(idx)}; W=collections.defaultdict(list)
         for f in glob.glob('%s/moves_%s_*.jsonl'%(D,act)):
             for l in open(f):
-                r=json.loads(l); P=[(p[0],np.array(p[2:29]).reshape(9,3)) for p in r[2:]]
+                r=json.loads(l); P=[(p[0],np.array(p[2:29]).reshape(9,3)) for p in r[2:] if p[0]!='#']
                 for i in range(len(P)):
                     for j in range(i):
                         A,B=P[i][1],P[j][1]

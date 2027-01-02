@@ -4771,3 +4771,7 @@ Andy, after playing chapters 0 to 5: "The interiors are all super rough and unre
 - **Nobody stops dead.** A new order in the middle of a step finishes that step; a new way takes over the old pace; corners are rounded.
 - **A walk played quicker than it was recorded swings its arms less**, or they fly about. Dante's walk is left alone: Andy likes it.
 - **Who walks through whom** is measured from the same tracks: `hands/through.py DIR`.
+- **A resting hand lies beside the cups and plates**, never in them (`SplatStage._beside_things`; `hands/hits.py DIR` lists whoever still
+  goes through one). How wide a thing stands is measured from its own points above the saucer.
+- **What is turned in at a hem follows the sleeve's bend.** Carried straight on, the inner edge of a rolled sleeve came out behind the
+  elbow as a patch of skin. Look at every elbow from behind, in the real room and its light, not only in front of bright pink.

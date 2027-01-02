@@ -32,6 +32,7 @@ size, build and skin.
 | `st.py SCENE OUT all --moves` | no pictures: every joint of everybody, 30 times a second, a chapter a minute (`StageMoves.tscn`) |
 | `stagejolt.py OUT` | what jerks in those tracks, the worst first |
 | `through.py OUT` | who stands in, or walks through, whom, and whose arm goes into whose trunk |
+| `hits.py OUT` | whose free hand lies in, or goes through, a thing on the table (needs `StageMoves.gd`, which also writes down where the things are) |
 | `cues.py`, `arms.py`, `trk.py` | what somebody is told in a shot; what each hand is at, frame by frame; one joint's place and pace |
 | `sheet.py OUT FILES` | the close pictures of `--hands` on one sheet |
 | `SocketCheck.gd`, `sockv.py` | every face before magenta from nine sides, and how much of it shows beside the eyes |

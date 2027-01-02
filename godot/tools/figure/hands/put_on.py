@@ -8,7 +8,7 @@ WHO={'elicia':who(.236,(.155,1.396),(36,-1,-9),(65,14,17),stain=[(lambda c:(np.a
 'nicola':who(.212,(.138,1.392),(19,37,3),(76,15,15),fore=.1240,tip=(93,1,1),hole={'_l':(0,.040,.198),'_r':(0,.02,.19)},joint=.055,pad=0,**WOMAN),
 'dante_dambrosio':who(.050,(.188,1.385),WHITE,(53,14,11),bare=.243,side=(8,0,2),vest=.018,joint=.060,pad=0,age=.85,muscle=.55,weight=.45,thick=.2),
 'sammy':who(-.028,(.166,1.374),(96,0,0),(61,18,16),bare=.243,side=(8,0,0),vest=.018,joint=.060,pad=0,age=.9,muscle=.45,weight=.45,thick=.15),
-'gloria_reyes':who(.018,(.150,1.392),(90,-1,5),(64,15,20),bare=.232,joint=.058,pad=0,hole={'_l':(.045,.01,.285),'_r':(.0,0,.275)},swap=('_l','_r',(.169,1.392),(0,0,-.026)),**{**WOMAN,'muscle':.5}),
+'gloria_reyes':who(.018,(.150,1.392),(90,-1,5),(64,15,20),bare=.232,joint=.058,pad=0,hole={'_l':(.130,.01,.268),'_r':(.0,0,.238)},lined=((.03,1.02,-.24),(.24,1.42,.06)),swap=('_l','_r',(.169,1.392),(0,0,-.026)),**{**WOMAN,'muscle':.5}),
 'van_man_b':who(-.055,(.150,1.440),(18,2,-11),(63,16,19),bare=.262,bias=-28,collar=dict(front=(.024,1.547),back=(-.136,1.603),half=.070,open=.20,colour=(18,2,-11),skincolour=(63,18,24)),joint=.058,pad=0,muscle=.6,weight=.55,thick=.25),
 'hector':who(.121,(.188,1.375),[(88,0,4),(74,3,9),(62,4,11)],(50,20,15),side=[(88,0,4),(76,2,8)],bare=.250,joint=.060,pad=0,muscle=.6,weight=.55,thick=.2),
 'antonio':who(.246,(.185,1.360),(91,0,5),(49,16,15),side=(88,0,5),elbow=.290,joint=.062,pad=0,muscle=.55,weight=.6,thick=.25,age=.7),
@@ -149,6 +149,8 @@ def go(path,spec,out,say=print):
         for q_ in spec['front']: V,F,x_=front.go(b,V,F,q_,L_,say); fl+=[x_] if x_ else []
     if spec.get('strap'): import front; V,F,x_=front.ribbon(b,V,F,spec['strap'],say); fl.append(x_)
     if st: V,F=flank.plug(V,F,lambda P:(P[:,1]>.80*K)&(P[:,1]<1.46*K)&(np.abs(P[:,0])<.26*K),say=say)
+    if spec.get('lined'):        # behind a rag in the cloth there is cloth, never the room: this stretch gets an inner side
+        lo_,hi_=[np.array(q_)*K for q_ in spec['lined']]; c_=V[F][:,:,:3].mean(1); q_=((c_>lo_)&(c_<hi_)).all(1); u_,g_=np.unique(F[q_],return_inverse=True); n_=V[u_].copy(); n_[:,:3]-=n_[:,3:6]*.004; F=np.r_[F,g_.reshape(-1,3)[:,::-1]+len(V)]; V=np.vstack([V,n_]); say('lined:',int(q_.sum()),'pieces')
     sleeves=[]; bares=[]
     if spec.get('sleeve'):
         import sleeve; b0=b.W; b.W=np.pad(b.W,((0,0),(0,n_bones-b.W.shape[1]))); hemt=min(s_['hem'] for s_ in rep.values()) if not st else st['hem']*b.tall/1.9; ya=np.abs(HV[:,1]+.012)<.007; wr_=ring(np.arctan2(HV[ya,2],HV[ya,0]),np.hypot(HV[ya,0],HV[ya,2]))

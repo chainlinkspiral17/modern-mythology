@@ -2103,6 +2103,70 @@ func _regrip(id: String, side: String, o: Dictionary, order: Dictionary) -> void
 	order["pose"] = Fingers.tapping(new["pose"], o["taps"], _clock * float(o.get("beat", 3.0))) if o.has("taps") else new["pose"]
 
 
+## a hand that only rests on a table rests beside the cup that stands there, not in it
+func _beside_things(id: String, order: Dictionary) -> Vector3:
+	var at: Vector3 = order["at"]
+	if order.get("pose", "easy") is String and String(order.get("pose", "easy")) in ["glass", "bottle", "grip", "pinch", "mug", "fist"] or not order.get("pose", "easy") is String:
+		return at
+	var node: Node3D = _who[id]["node"]
+	var to := node.global_transform.affine_inverse()
+	var f: Vector3 = (order["fingers"] as Vector3).normalized()
+	for turn_ in 2:                              # out of the way of one it may come to lie in the next
+		for name_: String in _props:
+			var p: Node3D = _props[name_]
+			if not p.visible or p.has_meta("held") or p.has_meta("drive"):
+				continue
+			var t := to * p.global_position
+			if Vector2(t.x - at.x, t.z - at.z).length() > 0.34 or absf(t.y - at.y) > 0.4:
+				continue
+			var foot := _foot_of(p)
+			if foot.x <= 0.0 or foot.x > 0.15 or foot.y < 0.02 or at.y > t.y + foot.y + 0.085 or at.y < t.y - 0.05 or _takes(id, name_):
+				continue
+			var worst := 0.0
+			var push := Vector3.ZERO
+			for along: float in [-0.10, -0.04, 0.03, 0.09, 0.15]:      # from the cuff to the fingertips
+				var q := at + f * along
+				var off := Vector3(q.x - t.x, 0, q.z - t.z)
+				var lacks := foot.x + (0.055 if along < 0.1 else 0.032) - off.length()
+				if lacks > worst:
+					worst = lacks
+					var across := Vector3(f.z, 0, -f.x).normalized()      # it gives way sideways, and never back into its own sleeve
+					push = across * signf(across.dot(off) if absf(across.dot(off)) > 0.004 else -at.x) * (sqrt(maxf(pow(off.length() + lacks, 2.0) - pow(off.dot(f), 2.0), 0.0)) - absf(across.dot(off)))
+			at += push
+	return at
+
+
+## how wide a thing stands (half of it) and how high
+func _foot_of(p: Node3D) -> Vector2:
+	if p.has_meta("foot"):
+		return p.get_meta("foot")
+	var wide := PackedFloat32Array()
+	var high := PackedFloat32Array()
+	var back := p.global_transform.affine_inverse()
+	for m: MeshInstance3D in p.find_children("*", "MeshInstance3D", true, false) + ([p] if p is MeshInstance3D else []):
+		if m.mesh == null or not m.is_visible_in_tree():
+			continue
+		var by := back * m.global_transform
+		for v: Vector3 in m.mesh.get_faces():
+			var q := by * v
+			if q.y > 0.018 and q.y < 0.4:            # a saucer's rim is no hindrance, the cup on it is
+				wide.append(Vector2(q.x, q.z).length())
+				high.append(q.y)
+	wide.sort()
+	high.sort()
+	var out := Vector2.ZERO if wide.size() < 12 else Vector2(wide[int(wide.size() * 0.9)], high[int(high.size() * 0.95)])
+	p.set_meta("foot", out)
+	return out
+
+
+## whether somebody has, takes or puts down that thing in this shot
+func _takes(id: String, thing: String) -> bool:
+	for c: Dictionary in _shot.get("cues", []):
+		if c.get("prop", "") == thing and (c.get("held", {}) as Dictionary).get("by", "") == id:
+			return true
+	return false
+
+
 ## a telephone at the ear: its top stays there and its other end swings forward toward the mouth, so that the wrist is in front of the shoulder and
 ## not on top of it, and the elbow hangs down in front
 func _at_ear(id: String, side: String, lies: Transform3D, order: Dictionary) -> Transform3D:
@@ -2242,6 +2306,8 @@ func _hands(id: String, delta := -1.0) -> void:
 			if o.has("takes"):
 				order["id"] = o.hash()
 			_regrip(id, h, o, order)
+			if not (o.has("puts") or o.has("of") or o.has("on") or o.has("page") or o.has("writes") or o.has("lips")) and order.has("fingers"):
+				order["at"] = _beside_things(id, order)
 			if arms == null:
 				b.call("hand", h, order)
 				continue
