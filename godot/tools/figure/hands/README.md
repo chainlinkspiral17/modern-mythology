@@ -13,11 +13,20 @@ size, build and skin.
 | `paint.py` | its skin in even brightness, multiplied by each person's own skin tone |
 | `put_on.py NAME` | takes the sculpted hands off at the cuff, closes the sleeve, adds cuff and watch, puts the pair on |
 | `tidy.py` | paints over what the old hands left on the clothes |
-| `flank.py` | the coat's side under the arm, made anew (an older step left it in rags) |
+| `sleeve.py` | one sound jacket sleeve: even rings from the armhole to the hem, shaped after the old sleeve, sewn in with a seam, in the coat's own two colours. Used where `WHO` in `put_on.py` gives a figure's armpit (`sleeve=dict(pit=(x, y))`) |
+| `flank.py` | the coat's side under the arm, cut clean and made anew (an older step left it in rags) |
 | `grips.py "names"` | fits the fingers round a thing by its real surface, thumb against them, nothing inside anything; writes `grips.json` |
+| `one.py NAME`, `keep.py NAMES` | one grip solved alone; and, once it looks right, put into `grips.json` |
 | `export.py` | `grips.json` and the shapes set by hand to `resources/figures/real_hands.json`, which the game reads |
+| `Dump.gd` + `feel.py FILE` | the check that counts: his real skin, moment by moment, against what he holds, the table, his own body and his sleeves, and whether a thing held is touched at every moment |
+| `Dump.gd` + `jolt.py FILES` | every sudden change of pace of a hand, an elbow, a finger or the head. A person stays under about 15 m/s2 and 1.4 m/s; what is over that looks like a machine |
+| `Film.gd` | a whole move, picture by picture, as the room shows it. Nothing is ready before this was looked at |
 | `MoveCheck.gd` | every move of the hands room at 60 pictures a second: hand off its target, fingers inside the table, the quickest turns |
 | `MoveTest.gd` | pictures of a move at given moments from given sides |
 
 In the game: `scripts/vn/Fingers.gd` (shapes), `scripts/vn/HandPlay.gd` (reach, carry, let go), `scripts/vn/HandsRoom.gd`
 (the room, `play.sh hands` or THE HANDS ROOM in the menu). `where.py` says where the big files lie.
+
+The movement itself is recorded (`../moves.py`, CMU's free recordings, in `assets/3d/motion/moves.bin`): `HandPlay.gd` takes the
+pace, the swing, the elbow and the back from a stretch of a recording and only the ends of the way are this scene's own.
+A body built anew goes up as a new version beside the old one, never over it.

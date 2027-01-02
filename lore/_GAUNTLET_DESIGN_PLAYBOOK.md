@@ -229,6 +229,19 @@ Aim for a medium night: careful nine in ten, plain about half, random never, nin
 script (`"also"`), so nothing is recorded twice. The same person can have another seat on another night (`"place"`), and people who are
 not in the novel's diner are fetched only on a night that has them (`"guests"` in the room).
 
+**The third night, The Split Shift** (`split_shift.json`, `"words"` in the scenario; Andy, 2027-01-01: "Set them at night"): three people
+who need a word from each other and won't cross the floor, and you carry it. Nobody has to be brought anything; a coffee only keeps them
+longer. Two things at once is as much as one can keep straight, each answer is the next thing to carry, and what the room does can drive
+the last one out of your head, so that it has to be asked for again. What one carries stands over the breaths, where the coffee stands.
+About eight turns; careful nine in ten, plain about half.
+
+**The fourth night, The Rush** (`the_rush.json`, `"orders"`): a plate is somebody's. Taking the order is the talk, the kitchen has it up
+the turn after, it stays hot for three turns on the counter or in your hands, and then it goes back and costs one inertia. Two hands,
+coffee included. Somebody who has ordered waits longer, so taking an order is also how one keeps people. The grill, left alone, sends
+back everything that stands ready. About eleven turns; careful better than nine in ten, plain about one in four: the first hard one.
+
+Each night adds one idea, says it in its three opening lines, and has no guide. Keep to that.
+
 Next: Andy's notes from playing; John's own hands; a face that speaks for the patron; the nights after this one; then another room.
 
 

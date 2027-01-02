@@ -677,6 +677,20 @@ static func make(id: String) -> Node3D:
 		"pen":
 			_round(n, 0.0037, 0.004, 0.121, Vector3(0, 0.007, 0), Color(0.07, 0.07, 0.10))
 			_round(n, 0.0006, 0.0036, 0.014, Vector3(0, -0.0605, 0), Color(0.30, 0.29, 0.30))      # its point
+		"tape_recorder":                  # Elicia's: a flat portable, a cassette turning under its window, one red lamp
+			_box(n, Vector3(0.132, 0.036, 0.236), Vector3(0, 0.018, 0), Color(0.075, 0.073, 0.078))
+			_box(n, Vector3(0.124, 0.004, 0.228), Vector3(0, 0.037, 0), Color(0.33, 0.325, 0.31))
+			for i in 11:                       # the grille its small speaker looks out of
+				_box(n, Vector3(0.088, 0.0016, 0.0030), Vector3(-0.010, 0.0396, -0.100 + 0.0068 * i), Color(0.05, 0.05, 0.055))
+			_box(n, Vector3(0.110, 0.0020, 0.074), Vector3(0, 0.0396, 0.022), Color(0.055, 0.052, 0.055))      # the lid, and what is under its window
+			_box(n, Vector3(0.096, 0.0012, 0.052), Vector3(0, 0.0410, 0.022), Color(0.80, 0.74, 0.60))
+			_box(n, Vector3(0.060, 0.0010, 0.016), Vector3(0, 0.0420, 0.022), Color(0.10, 0.065, 0.05))
+			for side: float in [-1.0, 1.0]:
+				_round(n, 0.0068, 0.0068, 0.0012, Vector3(0.0205 * side, 0.0426, 0.022), Color(0.88, 0.85, 0.78))
+				_round(n, 0.0030, 0.0030, 0.0014, Vector3(0.0205 * side, 0.0429, 0.022), Color(0.10, 0.09, 0.09))
+			for i in 5:                        # its keys, one of them down
+				_box(n, Vector3(0.0195, 0.009 if i != 3 else 0.005, 0.021), Vector3(-0.0460 + 0.0225 * i, 0.0420 if i != 3 else 0.0395, 0.092), Color(0.60, 0.16, 0.12) if i == 0 else Color(0.62, 0.61, 0.58))
+			_lamp(n, Vector3(0.052, 0.0405, -0.066), Color(1.0, 0.16, 0.10), 2)
 		"bills":
 			_box(n, Vector3(0.155, 0.002, 0.066), Vector3.ZERO, Color(0.36, 0.42, 0.30), Vector3(0, 0.3, 0))
 			_box(n, Vector3(0.155, 0.002, 0.066), Vector3(0.02, 0.002, 0.012), Color(0.40, 0.46, 0.33), Vector3(0, 0.05, 0))

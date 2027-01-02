@@ -112,7 +112,7 @@ func _light_up() -> void:
 	back.light_energy = 0.26
 	add_child(back)
 	_fill = OmniLight3D.new()                  # from the room behind him, for what he does at the door
-	_fill.position = Vector3(0.9, 1.7, -0.3)
+	_fill.position = Vector3(-1.1, 1.7, -0.2)
 	_fill.light_color = Color(1.0, 0.93, 0.85)
 	_fill.light_energy = 0.9
 	_fill.omni_range = 2.6
@@ -321,8 +321,8 @@ func _make_things() -> void:
 	clear.cull_mode = BaseMaterial3D.CULL_DISABLED
 	clear.render_priority = 2
 	var glass := Node3D.new()
-	glass.add_child(_turned([[0.0, 0.0], [0.031, 0.0], [0.033, 0.002], [0.038, 0.105], [0.0375, 0.1062], [0.0362, 0.105], [0.0318, 0.012], [0.0, 0.010]], clear))
-	glass.add_child(_liquid([[0.0, 0.0105], [0.0312, 0.0125], [0.0358, 0.104], [0.0, 0.104]], 0.046, Color(0.62, 0.30, 0.08), 0.72))
+	glass.add_child(_turned([[0.0, 0.0], [0.030, 0.0], [0.032, 0.002], [0.037, 0.125], [0.0365, 0.1262], [0.0353, 0.125], [0.0308, 0.014], [0.0, 0.012]], clear))
+	glass.add_child(_liquid([[0.0, 0.0125], [0.0302, 0.0145], [0.0349, 0.124], [0.0, 0.124]], 0.060, Color(0.62, 0.30, 0.08), 0.72))
 	_things["tumbler"] = glass
 	var clay := _mat(Color(0.20, 0.30, 0.40), 0.38)
 	var mug := Node3D.new()
@@ -335,6 +335,8 @@ func _make_things() -> void:
 	mug.add_child(_bar(ear, 0.0055, clay))
 	_things["mug"] = mug
 	_things["phone"] = StageProps.make("work_phone")
+	for l: Node in (_things["phone"] as Node).find_children("*", "Light3D", true, false):      # this room is light: its glow would wash the hand out
+		(l as Light3D).light_energy *= 0.22
 	var pen := Node3D.new()
 	var dark := _mat(Color(0.07, 0.08, 0.10), 0.25)
 	pen.add_child(_turned([[0.0004, 0.0], [0.0011, 0.004], [0.0016, 0.0062]], _mat(Color(0.75, 0.72, 0.65), 0.25, 0.9), 20))
@@ -342,9 +344,9 @@ func _make_things() -> void:
 	pen.add_child(_turned([[0.00485, 0.066], [0.0050, 0.067], [0.0050, 0.071], [0.00485, 0.072]], _mat(Color(0.75, 0.60, 0.32), 0.25, 0.9), 24))
 	_things["pen"] = pen
 	var plate := Node3D.new()
-	var china := _mat(Color(0.88, 0.87, 0.83), 0.22)
-	plate.add_child(_turned([[0.0, 0.0015], [0.053, 0.0015], [0.055, 0.0], [0.060, 0.0005], [0.066, 0.0055], [0.110, 0.0082], [0.129, 0.0112], [0.131, 0.0125], [0.129, 0.0135], [0.108, 0.0115], [0.080, 0.0085], [0.070, 0.0062], [0.0, 0.0055]], china, 96))
-	plate.add_child(_turned([[0.118, 0.01285], [0.1215, 0.0133]], _mat(Color(0.20, 0.30, 0.46), 0.3), 96))
+	var china := _mat(Color(0.60, 0.59, 0.555), 0.22)
+	plate.add_child(_turned([[0.0, 0.0015], [0.053, 0.0015], [0.055, 0.0], [0.060, 0.0005], [0.066, 0.0055], [0.110, 0.0082], [0.129, 0.0112], [0.131, 0.0125], [0.129, 0.0137], [0.108, 0.0126], [0.083, 0.0112], [0.079, 0.0102], [0.074, 0.0088], [0.0, 0.0084]], china, 96))
+	plate.add_child(_turned([[0.1185, 0.01330], [0.1220, 0.01348]], _mat(Color(0.20, 0.30, 0.46), 0.3), 96))
 	_things["plate"] = plate
 	var card := Node3D.new()
 	_box(card, Vector3(0.060, 0.090, 0.0008), Vector3.ZERO, _mat(Color(0.90, 0.87, 0.78), 0.8))
@@ -404,7 +406,13 @@ func choose(i: int) -> void:
 	_pan = Vector3.ZERO
 	var view: Array = {"body": [0.42, -0.05, 3.3], "both": [0.25, -0.30, 1.35], "r": [-0.55, -0.20, 0.95]}[focus]
 	if MOVES[at][1] in ["_m_door"]:
-		view = [1.95, -0.22, 1.05]
+		view = [-1.85, -0.22, 1.25]
+	elif MOVES[at][1] == "_m_phone":
+		view = [-0.50, -0.88, 0.85]
+	elif MOVES[at][1] == "_m_talk":
+		view = [0.25, -0.16, 1.9]
+	elif MOVES[at][1] == "_m_point":           # from beside the arm, not along the finger
+		view = [0.62, -0.12, 1.55]
 	yaw = view[0]
 	pitch = view[1]
 	far = view[2]
@@ -415,6 +423,9 @@ func choose(i: int) -> void:
 func _start() -> void:
 	clock = 0.0
 	_done = 0
+	_slid = []
+	if _ink != null:
+		_ink.visible = false
 	_plan = []
 	for s: String in ["l", "r"]:
 		hands.call("drop", s)
@@ -482,8 +493,12 @@ func _lips() -> Vector3:
 	return t * Fingers.lips("quentin_paul")
 
 
-func _left_lies(p := Vector3(0.20, TOP, 0.42), turned := 0.50) -> void:
-	_do(0.0, func() -> void: hands.call("go", "l", {"hand": hands.call("wrist_for", "table", "l", Transform3D(Basis(Vector3.UP, turned), p)), "pose": "table", "takes": 0.05}))
+func _left_lies(p := Vector3(0.150, TOP, 0.535), turned := -0.50) -> void:
+	_do(0.0, func() -> void: _rests("l", p, turned, 0.05, null, "table_easy"))
+
+
+func _right_lies(p := Vector3(-0.285, TOP, 0.47), turned := 0.12, pose := "table") -> void:
+	_do(0.0, func() -> void: _rests("r", p, turned, 0.05, null, pose))
 
 
 func _m_stand() -> void:
@@ -501,17 +516,21 @@ func _up_front() -> Transform3D:
 	return Transform3D(HandPlay.facing(Vector3(-0.06, 1.0, 0.16), Vector3(0.50, -0.08, 1.0)), Vector3(-0.235, 0.985, 0.40))
 
 
+const RAISE := ["device", 1.0, 1.85, true]
+const LOWER := ["device", 6.95, 7.85, true]
+
 func _m_open() -> void:
 	_sit()
 	_left_lies()
-	_long = 13.5
+	_right_lies()
+	_long = 15.0
 	var up := _up_front()
-	_do(0.5, func() -> void: hands.call("go", "r", {"hand": up, "pose": "easy", "takes": 1.2}))
-	var t := 2.0
-	for p: Array in [["flat", 0.8], ["spread", 0.6], ["rest", 0.9], ["fist", 1.0], ["rest", 1.0], ["open", 0.9], ["fist", 0.8], ["easy", 1.0]]:
-		_do(t, func() -> void: hands.call("go", "r", {"hand": up, "pose": p[0], "takes": p[1], "arc": 0.0, "apart": 0.34}))
-		t += float(p[1]) + 0.45
-	_do(t, func() -> void: hands.call("leave", "r"))
+	_do(0.5, func() -> void: hands.call("go", "r", {"hand": up, "pose": "loose", "takes": 1.5, "as": RAISE}))
+	var t := 2.3
+	for p: Array in [["flat", 0.9], ["spread", 0.7], ["loose", 1.0], ["fist", 1.1], ["loose", 1.1], ["open", 1.0], ["fist", 0.9], ["loose", 1.1]]:
+		_do(t, func() -> void: hands.call("shape", "r", p[0], p[1], 0.34))
+		t += float(p[1]) + 0.35
+	_do(t, func() -> void: _rests("r", Vector3(-0.285, TOP, 0.47), 0.12, 1.5, LOWER))
 	_do(0.6, func() -> void: _look = up.origin + Vector3(0, 0.1, 0))
 	_do(t, func() -> void: _look = null)
 
@@ -519,212 +538,318 @@ func _m_open() -> void:
 func _m_thumb() -> void:
 	_sit()
 	_left_lies()
-	_long = 9.5
+	_right_lies()
+	_long = 10.5
 	var up := _up_front()
-	_do(0.5, func() -> void: hands.call("go", "r", {"hand": up, "pose": "open", "takes": 1.2}))
+	_do(0.5, func() -> void: hands.call("go", "r", {"hand": up, "pose": "open", "takes": 1.5, "as": RAISE}))
 	_do(0.6, func() -> void: _look = up.origin + Vector3(0, 0.1, 0))
-	var t := 1.9
+	var t := 2.1
 	for p: String in ["pinch", "pinch_middle", "pinch_ring", "pinch_pinky", "pinch_ring", "pinch_middle", "pinch"]:
-		_do(t, func() -> void: hands.call("go", "r", {"hand": up, "pose": p, "takes": 0.55, "arc": 0.0, "apart": 0.0}))
+		_do(t, func() -> void: hands.call("shape", "r", p, 0.62, 0.0))
 		t += 0.78
-	_do(t, func() -> void: hands.call("leave", "r"))
-	_do(t, func() -> void: _look = null)
+	_do(t + 0.2, func() -> void: hands.call("shape", "r", "loose", 0.8))
+	_do(t + 0.5, func() -> void: _rests("r", Vector3(-0.285, TOP, 0.47), 0.12, 1.5, LOWER))
+	_do(t + 0.3, func() -> void: _look = null)
 
 
 func _m_point() -> void:
 	_stand()
-	_long = 7.5
+	_long = 8.5
 	var there := Vector3(-0.9, 1.35, 1.6)
 	var from := Vector3(-0.19, 1.36, 0.0)
 	var d := (there - from).normalized()
+	var aims := func(up: float, far_: float) -> Transform3D:
+		return Transform3D(HandPlay.facing(d + Vector3(0, up, 0), Vector3(0.55, -0.85, 0.1)), from + d * far_ + Vector3(0, up * 0.35, 0))
 	_do(0.4, func() -> void: _look = there)
-	_do(0.7, func() -> void: hands.call("go", "r", {"hand": Transform3D(HandPlay.facing(d + Vector3(0, 0.02, 0), Vector3(0.55, -0.85, 0.1)), from + d * 0.515), "pose": "point", "takes": 1.05, "arc": 0.03}))
-	_do(3.0, func() -> void: hands.call("go", "r", {"hand": Transform3D(HandPlay.facing(d + Vector3(0.03, -0.10, 0), Vector3(0.55, -0.85, 0.1)), from + d * 0.505 + Vector3(0, -0.02, 0)), "pose": "point", "takes": 0.28, "arc": 0.0}))
-	_do(3.3, func() -> void: hands.call("go", "r", {"hand": Transform3D(HandPlay.facing(d + Vector3(0, 0.02, 0), Vector3(0.55, -0.85, 0.1)), from + d * 0.515), "pose": "point", "takes": 0.45, "arc": 0.0}))
-	_do(4.7, func() -> void: hands.call("leave", "r"))
-	_do(4.9, func() -> void: _look = null)
+	_do(0.75, func() -> void: hands.call("go", "r", {"hand": aims.call(0.02, 0.55), "pose": "point", "takes": 1.25, "arc": 0.0, "as": ["board", 1.15, 1.95], "loose": 0.3}))
+	_do(2.9, func() -> void: hands.call("go", "r", {"hand": aims.call(0.13, 0.52), "pose": "point", "takes": 0.42, "arc": 0.0, "as": null}))
+	_do(3.22, func() -> void: hands.call("go", "r", {"hand": aims.call(-0.01, 0.56), "pose": "point", "takes": 0.40, "arc": 0.0, "as": null}))
+	_do(3.6, func() -> void: hands.call("go", "r", {"hand": aims.call(0.02, 0.55), "pose": "point", "takes": 0.7, "arc": 0.0, "as": null}))
+	_do(5.1, func() -> void: hands.call("shape", "r", "loose", 0.7))
+	_do(5.2, func() -> void: hands.call("leave", "r", 1.45, ["board", 13.2, 14.05]))
+	_do(5.0, func() -> void: _look = null)
 
 
 func _m_reach() -> void:
 	_sit()
 	_left_lies()
-	_long = 9.0
+	_right_lies(Vector3(-0.19, TOP, 0.52), 0.35, "table_easy")
+	_long = 8.0
 	var spot := Vector3(-0.16, TOP + 0.0006, 0.66)
-	# a card lies flat: its near edge is lifted between thumb and forefinger
+	# a card lies flat: two fingers on it, and it comes along over the table
 	var flat := Basis(Vector3(0, 1, 0), 0.25) * Basis(Vector3.RIGHT, -PI / 2)
-	var card := _put("card", spot, flat)
-	_do(0.5, func() -> void: _look = spot)
-	_do(0.9, func() -> void: hands.call("go", "r", {"hand": hands.call("wrist_for", "table", "r", Transform3D(Basis(Vector3.UP, -0.10), spot + Vector3(-0.005, 0.0015, -0.055))), "pose": "table", "takes": 1.25, "arc": 0.05}))
-	_do(2.9, func() -> void: hands.call("go", "r", {"hand": hands.call("wrist_for", "table", "r", Transform3D(Basis(Vector3.UP, -0.30), Vector3(-0.20, TOP, 0.42))), "pose": "table", "takes": 1.2, "arc": 0.045}))
-	_do(5.0, func() -> void: hands.call("leave", "r"))
-	_do(3.1, func() -> void: _look = null)
-	card.visible = true
+	_put("card", spot, flat)
+	_do(0.4, func() -> void: _look = spot)
+	_do(0.9, func() -> void: _rests("r", spot + Vector3(-0.005, 0.0015, -0.055), -0.10, 1.5, ["glass", 3.55, 4.62]))
+	_do(2.9, func() -> void:
+		_slid = [(_things["card"] as Node3D).transform, hands.call("now", "r")]
+		hands.call("go", "r", {"hand": hands.call("wrist_for", "table", "r", Transform3D(Basis(Vector3.UP, 0.10), Vector3(-0.14, TOP + 0.0015, 0.53))), "pose": "table", "takes": 1.35, "arc": 0.0, "as": ["glass", 4.93, 5.5], "lies": true, "loose": 0.0, "flat": true}))
+	_do(4.3, func() -> void: _slid = [])
+	_do(4.7, func() -> void: _rests("r", Vector3(-0.19, TOP, 0.52), 0.35, 1.0, "draw", "table_easy"))
+	_do(4.6, func() -> void: _look = null)
+
+
+var _slid: Array = []                 # a card under two fingers: where it lay, and where the hand was then
 
 
 func _m_table() -> void:
 	_sit()
-	_long = 11.0
-	var l := Vector3(0.17, TOP, 0.45)
-	var r := Vector3(-0.17, TOP, 0.45)
-	_do(0.4, func() -> void: hands.call("go", "r", {"hand": hands.call("wrist_for", "table", "r", Transform3D(Basis(Vector3.UP, -0.42), r)), "pose": "table", "takes": 1.15, "arc": 0.05}))
-	_do(0.65, func() -> void: hands.call("go", "l", {"hand": hands.call("wrist_for", "table", "l", Transform3D(Basis(Vector3.UP, 0.42), l)), "pose": "table", "takes": 1.15, "arc": 0.05}))
+	_long = 12.5
+	_do(0.5, func() -> void: _rests("r", Vector3(-0.145, TOP, 0.55), 0.30, 1.6, ["glass", 0.95, 2.2, true]))
+	_do(0.72, func() -> void: _rests("l", Vector3(0.150, TOP, 0.500), -0.62, 1.5, ["glass", 1.0, 2.2, false], "table_easy"))
 	# a finger or two, waiting
-	var t := 3.0
+	var t := 3.2
 	for i in 3:
 		for f: String in ["ring", "middle", "index"]:
 			var up := Fingers.shape("table").duplicate()
 			up["real"] = (up["real"] as Dictionary).duplicate()
 			var a: Array = (up["real"][f] as Array).duplicate()
-			a[0] = float(a[0]) - 13.0
+			a[0] = float(a[0]) - 11.0 - 2.0 * i
 			up["real"][f] = a
-			_do(t, func() -> void: _tap("r", up, 0.13))
-			_do(t + 0.13, func() -> void: _tap("r", Fingers.shape("table"), 0.09))
-			t += 0.17
-		t += 0.55
-	_do(6.6, func() -> void: hands.call("go", "r", {"hand": hands.call("wrist_for", "table", "r", Transform3D(Basis(Vector3.UP, -0.75), Vector3(-0.07, TOP, 0.47))), "pose": "table", "takes": 0.9, "arc": 0.02}))
-	_do(8.6, func() -> void: hands.call("leave", "r"))
-	_do(8.9, func() -> void: hands.call("leave", "l"))
+			_do(t, func() -> void: hands.call("shape", "r", up, 0.15, 0.0))
+			_do(t + 0.14, func() -> void: hands.call("shape", "r", "table", 0.10, 0.0))
+			t += 0.17 + 0.012 * i
+		t += 0.50 + 0.2 * i
+	# one hand goes over the other
+	_do(6.9, func() -> void: _rests("r", Vector3(-0.060, TOP, 0.585), 0.72, 1.1, ["device", 1.95, 2.4, false], "table_easy"))
+	_do(9.3, func() -> void: hands.call("leave", "r", 1.6))
+	_do(9.62, func() -> void: hands.call("leave", "l", 1.6))
 
 
-func _tap(s: String, sh: Dictionary, takes: float) -> void:
-	hands.call("go", s, {"hand": (hands.get("_s")[s] as Dictionary)["hand"], "takes": takes, "arc": 0.0, "apart": 0.0})
-	(hands.get("_s")[s] as Dictionary)["pose"] = sh
-
-
-func _drinks(thing: String, n: Node3D, lies: Transform3D, lip: float, up: Basis, way: Vector3, pre := "") -> void:
-	var o := {"to": thing, "on": n, "takes": 1.25, "arc": 0.04}
-	if pre != "":
-		o["pre"] = pre
-		o["from_side"] = Vector3(0, 0.01, 0.055)
-	_do(0.5, func() -> void: _look = n.global_position + Vector3(0, 0.05, 0))
+func _drinks(thing: String, n: Node3D, lies: Transform3D, lip: float, up: Basis, way: Vector3, pre := "", turns := 0.0) -> void:
+	var o := {"to": thing, "on": n, "takes": 1.5, "as": ["glass", 3.55, 4.60]}
+	var ear := turns != 0.0                # fingers go through a handle straight on and come out of it the same way; round a glass they come from behind it, open
+	o["pre"] = pre
+	o["from_side"] = Vector3(0, 0.005, 0.075) if ear else Vector3(0, 0.07, 0.060)
+	var at_lips := func(tip: float) -> Transform3D:
+		var b := Basis(Vector3.RIGHT, tip) * up
+		var rim := b * Vector3(0, lip, 0) + (b * Vector3(0, 0, -1)).normalized() * way.x
+		return Transform3D(b * Basis(Vector3.UP, turns) * lies.basis, _lips() - rim + Vector3(0, way.y, way.z))
+	_do(0.4, func() -> void: _look = n.global_position + Vector3(0, 0.05, 0))
 	_do(0.8, func() -> void: hands.call("go", "r", o))
-	_do(2.5, func() -> void: _look = null)
-	_do(2.5, func() -> void:
-		var level := Transform3D(lies.basis, Vector3(-0.09, TOP + 0.24, 0.40))
-		hands.call("carry", "r", level, 0.85, 0.02))
-	_do(3.25, func() -> void:
-		var rim := up * Vector3(0, lip, 0) + (up * Vector3(0, 0, -1)).normalized() * way.x
-		hands.call("carry", "r", Transform3D(up * lies.basis, _lips() - rim + Vector3(0, way.y, way.z)), 0.95, 0.015, Vector3(-0.75, -0.75, -0.1)))
-	_do(4.25, func() -> void:
-		var more := Basis(Vector3.RIGHT, -0.30) * up
-		var rim := more * Vector3(0, lip, 0) + (more * Vector3(0, 0, -1)).normalized() * way.x
-		hands.call("carry", "r", Transform3D(more * lies.basis, _lips() - rim + Vector3(0, way.y, way.z)), 0.7, 0.0, Vector3(-0.75, -0.70, -0.1)))
-	_do(5.6, func() -> void: hands.call("carry", "r", Transform3D(lies.basis, Vector3(-0.10, TOP + 0.22, 0.42)), 1.0, 0.0))
-	_do(6.35, func() -> void: _look = lies.origin)
-	_do(6.6, func() -> void: hands.call("carry", "r", lies, 1.0, 0.0))
-	_do(7.75, func() -> void: hands.call("let_go", "r", 0.6, Vector3(0, -0.085, -0.015) if pre == "" else Vector3(0, -0.02, -0.075)))
-	_do(8.3, func() -> void: hands.call("go", "r", {"hand": hands.call("wrist_for", "table", "r", Transform3D(Basis(Vector3.UP, -0.35), Vector3(-0.24, TOP, 0.44))), "pose": "table", "takes": 0.9, "arc": 0.03}))
-	_do(8.3, func() -> void: _look = null)
-	_do(10.0, func() -> void: hands.call("leave", "r"))
-	_long = 12.0
+	_do(2.5, func() -> void: _look = Vector3(0.1, 1.25, 2.2))
+	var out_: Variant = null if not ear else Vector3(-0.62, -0.85, 0.05)
+	_do(2.55, func() -> void: hands.call("carry", "r", at_lips.bind(0.10), 1.65, 0.02, out_, ["glass", 4.95, 6.20]))
+	_do(4.05, func() -> void: hands.call("carry", "r", at_lips.bind(-0.28), 1.0, 0.0, out_, ["glass", 6.15, 6.60]))
+	_do(5.35, func() -> void: hands.call("carry", "r", at_lips.bind(-0.10), 0.4, 0.0, out_, null))
+	_do(5.6, func() -> void: hands.call("carry", "r", lies, 2.05, 0.03, null, ["glass", 6.65, 8.12]))
+	_do(6.3, func() -> void: _look = lies.origin)
+	_do(7.85, func() -> void: hands.call("let_go", "r", 0.9, Vector3(0, -0.15, -0.035) if not ear else Vector3(0, -0.02, -0.10), pre))
+	_do(8.6, func() -> void: _rests("r", Vector3(-0.285, TOP, 0.47), 0.12, 1.1, ["glass", 8.14, 8.72]))
+	_do(8.4, func() -> void: _look = null)
+	_long = 11.0
+
+
+## a hand put down on the table, lying there as a hand does
+func _rests(s: String, p: Vector3, turned: float, takes: float, as_: Variant = "reach", pose := "table") -> void:
+	hands.call("go", s, {"hand": hands.call("wrist_for", pose, s, Transform3D(Basis(Vector3.UP, turned), p)), "pose": pose, "takes": takes, "arc": 0.03, "as": as_, "lies": true})
 
 
 func _m_glass() -> void:
 	_sit()
 	_left_lies()
+	_right_lies()
 	var lies := _round_to("tumbler", "r", Vector3(-0.17, TOP, 0.58), Vector3(0.55, 0.0, 0.83))
 	var n := _put("tumbler", lies.origin, lies.basis)
-	_drinks("tumbler", n, lies, 0.1058, Basis(Vector3.RIGHT, -0.62), Vector3(0.036, -0.004, 0.004))
+	_drinks("tumbler", n, lies, 0.1260, Basis(Vector3.RIGHT, -0.62), Vector3(0.036, -0.004, 0.004), "tumbler_pre")
 
 
 func _m_mug() -> void:
 	_sit()
 	_left_lies()
+	_right_lies()
 	var lies := Transform3D(Basis(Vector3.UP, 2.35), Vector3(-0.13, TOP, 0.58))      # its ear toward the hand that takes it
 	var n := _put("mug", lies.origin, lies.basis)
-	_drinks("mug", n, lies, 0.0950, Basis(Vector3.RIGHT, -0.42), Vector3(0.040, -0.004, 0.004), "mug_pre")
+	_drinks("mug", n, lies, 0.0950, Basis(Vector3.RIGHT, -0.42), Vector3(0.040, -0.004, 0.004), "mug_pre", 0.75)
 
 
 func _m_phone() -> void:
 	_stand()
-	_long = 11.5
+	_long = 12.5
 	var n := _put("phone", Vector3(-0.2, 1.0, 0.3))
-	var low := Transform3D(HandPlay.facing(Vector3(0.05, -1.0, 0.25), Vector3(0.93, 0.05, 0.35)), Vector3(-0.245, 0.93, 0.10))
+	var low := Transform3D(HandPlay.facing(Vector3(0.05, -1.0, 0.25), Vector3(0.93, 0.05, 0.35)), Vector3(-0.315, 0.93, 0.04))
 	_do(0.0, func() -> void:
 		hands.call("go", "r", {"to": "phone", "at": hands.call("thing_in", "phone", "r", low), "takes": 0.01})
 		((hands.get("_s") as Dictionary)["r"] as Dictionary)["held"] = {"thing": "phone", "node": n})
-	_do(1.2, func() -> void: _read(n, 1.35))
-	_do(1.35, func() -> void: _look = Vector3(-0.09, 1.27, 0.34))
-	var t := 3.2
-	for i in 3:                                # the thumb goes over the screen
-		_do(t, func() -> void: _thumb(Vector2(7.0, 15.0), 0.34))
-		_do(t + 0.36, func() -> void: _thumb(Vector2(-4.0, 2.0), 0.42))
-		t += 1.25
-	_do(7.4, func() -> void: _look = null)
-	_do(7.7, func() -> void: hands.call("carry", "r", hands.call("thing_in", "phone", "r", low), 1.35, 0.0, Vector3(-0.5, -0.2, -0.9)))
+	_do(1.2, func() -> void: _read(n, 1.55))
+	_do(1.3, func() -> void: _look = Vector3(-0.09, 1.27, 0.34))
+	var t := 3.5
+	for i in 4:                                # the thumb goes up the screen and comes back over it
+		_do(t, func() -> void: _thumb(1.0, 0.30))
+		_do(t + 0.34, func() -> void: _thumb(0.0, 0.55))
+		t += [1.05, 1.5, 0.95, 1.2][i]
+	_do(8.3, func() -> void: _look = null)
+	_do(8.6, func() -> void: hands.call("carry", "r", hands.call("thing_in", "phone", "r", low), 1.6, 0.0, null, LOWER))
 
 
 func _read(_n: Node3D, takes: float) -> void:
-	var eye := Vector3(0.0, 1.66, 0.10)
-	var p := Vector3(-0.07, 1.29, 0.36)
-	var z := (eye - p).normalized()
+	var p := Vector3(-0.07, 1.25, 0.35)
+	var z := (Vector3(0.0, 1.66, 0.10) - p).normalized()
 	var x := Vector3.UP.cross(z).normalized()
-	hands.call("carry", "r", Transform3D(Basis(x, z.cross(x), z), p), takes, 0.0, Vector3(-0.45, -1.0, -0.15))
+	hands.call("carry", "r", Transform3D(Basis(x, z.cross(x), z) * Basis(Vector3.BACK, 0.10), p), takes, 0.0, null, RAISE)
 
 
-func _thumb(by: Vector2, takes: float) -> void:
-	var m: Dictionary = (hands.get("_s") as Dictionary)["r"]
-	var sh := Fingers.shape("phone").duplicate()
-	sh["real"] = (sh["real"] as Dictionary).duplicate()
-	var t: Array = (sh["real"]["thumb"] as Array).duplicate()
-	t[0] = float(t[0]) + by.x
-	t[1] = float(t[1]) + by.y
-	t[3] = float(t[3]) + by.y * 0.4
-	sh["real"]["thumb"] = t
-	hands.call("go", "r", {"hand": m["hand"], "takes": takes, "arc": 0.0, "apart": 0.0})
-	((hands.get("_s") as Dictionary)["r"] as Dictionary)["pose"] = sh
+func _thumb(far_: float, takes: float) -> void:
+	hands.call("shape", "r", Fingers.mix_real("phone", "phone_up", far_), takes, 0.0)
 
 
 func _m_pen() -> void:
 	_sit()
 	_put("sheet", Vector3(-0.06, TOP, 0.50), Basis(Vector3.UP, 0.22))
-	_left_lies(Vector3(0.13, TOP + 0.0012, 0.50), 0.35)
+	_left_lies(Vector3(0.115, TOP + 0.0012, 0.55), -0.55)
 	var n := _put("pen", Vector3(-0.15, TOP, 0.5))
-	_long = 11.0
+	_long = 14.0
+	_spell()
+	var first: Vector3 = _words[0]["at"]
 	_do(0.0, func() -> void:
-		hands.call("go", "r", {"to": "pen", "at": _writes(Vector3(-0.15, TOP + 0.05, 0.47)), "takes": 0.01})
+		hands.call("go", "r", {"to": "pen", "at": _writes(first + Vector3(-0.02, 0.055, -0.01)), "takes": 0.01})
 		((hands.get("_s") as Dictionary)["r"] as Dictionary)["held"] = {"thing": "pen", "node": n})
 	_do(0.2, func() -> void: _look = Vector3(-0.08, TOP, 0.48))
-	_do(0.7, func() -> void: hands.call("carry", "r", _writes(Vector3(-0.13, TOP + 0.0016, 0.475)), 0.7, 0.0))
-	_do(1.45, func() -> void: _writing = {"t": 0.0, "from": Vector3(-0.13, TOP + 0.0016, 0.475), "long": 6.2})
-	_do(7.7, func() -> void:
-		_writing = {}
-		hands.call("carry", "r", _writes(Vector3(-0.10, TOP + 0.055, 0.50)), 0.8, 0.01))
-	_do(8.0, func() -> void: _look = null)
+	_do(0.9, func() -> void: hands.call("carry", "r", _writes(first + Vector3(0, 0.0045, 0)), 0.85, 0.0, null, ["device", 1.95, 2.35, false]))
+	_do(1.8, func() -> void: _writing = {"t": 0.0})
 
 
 var _writing := {}
+var _words: Array = []                # one after the other: where its middle is, when it begins, how long it takes, how wide it is
+var _line := []                       # what has been written
+var _ink: MeshInstance3D
+const PAGE := 0.22                    # how the sheet is turned
+
+func _spell() -> void:
+	_words = []
+	_line = []
+	if _ink == null:
+		_ink = MeshInstance3D.new()
+		_ink.material_override = _mat(Color(0.05, 0.07, 0.20), 0.8)
+		(_ink.material_override as BaseMaterial3D).cull_mode = BaseMaterial3D.CULL_DISABLED
+		_ink.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		_holder.add_child(_ink)
+	_ink.visible = true
+	_ink.mesh = ImmediateMesh.new()
+	var x := 0.0
+	var t := 0.0
+	var k := 0
+	for letters: int in [5, 2, 7, 4, 3, 6]:
+		var wide := letters * 0.0036
+		var long := letters * (0.205 + 0.02 * sin(k * 2.1))
+		_words.append({"at": Vector3(-0.135, TOP + 0.0016, 0.475) + Basis(Vector3.UP, PAGE) * Vector3(x + wide * 0.5, 0, 0), "from": t, "long": long, "wide": wide, "letters": letters, "seed": k * 1.7})
+		x += wide + 0.0055
+		t += long + (0.42 if k != 2 else 0.95)      # after the third word he thinks a moment
+		k += 1
+
 
 ## the pen with its point there, in a hand whose heel lies on the page
 func _writes(p: Vector3) -> Transform3D:
-	var h := HandPlay.facing(Vector3(0.524, 0.407, 0.748), Vector3(0.372, -0.90, 0.229))
+	var h := HandPlay.facing(Vector3(0.466, 0.409, 0.784), Vector3(0.487, -0.86, 0.159))
 	return Transform3D(h * (Fingers.real_hold("pen", "r")["basis"] as Basis), p)
 
 
+## where the point is, this far into a word: letters leaning to the right, tall ones and small ones
+func _letter(w: Dictionary, u: float) -> Vector3:
+	var n: float = w["letters"]
+	var a := u * n
+	var tall := 1.0 + 0.9 * smoothstep(0.55, 0.95, sin(floorf(a) * 2.4 + float(w["seed"]) * 3.0))
+	var c := a * TAU
+	var up := (0.5 - 0.5 * cos(c)) * 0.0036 * lerpf(tall, 1.0, absf(fposmod(a, 1.0) - 0.5) * 2.0)
+	return Basis(Vector3.UP, PAGE) * Vector3((u - 0.5) * float(w["wide"]) + sin(c) * 0.0010 + up * 0.28, 0, -up + 0.0014)
+
+
+## The heel of the hand lies on the page and the hand turns on it, stroke by stroke; for the next word the point comes up first,
+## then the heel, the whole forearm is carried over, and it comes down again with its weight
 func _write_on(delta: float) -> void:
 	_writing["t"] = float(_writing["t"]) + delta
 	var t: float = _writing["t"]
-	var line := t * 0.0145                       # a hand writes a line in small loops, and lifts between words
-	var word := fposmod(t, 1.15)
-	var lift := smoothstep(0.92, 0.98, word) * (1.0 - smoothstep(1.08, 1.15, word)) * 0.006
-	var c := t * TAU * 2.1
-	var p: Vector3 = (_writing["from"] as Vector3) + Basis(Vector3.UP, 0.22) * Vector3(line + sin(c) * 0.0017, 0, -cos(c) * 0.0027 * (1.0 + 0.5 * sin(t * 3.1)) * (1.0 if lift < 0.001 else 0.3)) + Vector3(0, lift, 0)
-	hands.call("carry", "r", _writes(p), 0.001, 0.0)
+	var i := 0
+	while i < _words.size() - 1 and t >= float(_words[i + 1]["from"]):
+		i += 1
+	var w: Dictionary = _words[i]
+	var u := (t - float(w["from"])) / float(w["long"])
+	var anchor: Vector3 = w["at"]
+	var tip: Vector3 = anchor + _letter(w, clampf(u, 0.0, 1.0))
+	var up := 0.0
+	var heel_up := 0.0
+	var press := 0.0
+	if u > 1.0:                                # over to the next word, or off the page at the end of the line
+		var last := i == _words.size() - 1
+		var gap := (float(_words[i + 1]["from"]) - float(w["from"]) - float(w["long"])) if not last else 1.0
+		var g := clampf((t - float(w["from"]) - float(w["long"])) / gap, 0.0, 1.0)
+		if last:
+			_writing = {}
+			_look = null
+			hands.call("carry", "r", _writes(anchor + Vector3(-0.01, 0.045, -0.015)), 1.1, 0.0, null, ["device", 6.25, 6.7, false])
+			return
+		var long_gap := gap > 0.6
+		var to: Dictionary = _words[i + 1]
+		var k := HandPlay.ease_((g - 0.15) / 0.62)
+		tip = tip.lerp((to["at"] as Vector3) + _letter(to, 0.0), k)
+		anchor = anchor.lerp(to["at"], k)
+		up = (smoothstep(0.0, 0.26, g) - HandPlay.ease_((g - 0.62) / 0.38)) * (0.0085 if not long_gap else 0.019)
+		heel_up = (smoothstep(0.12, 0.42, g) - smoothstep(0.55, 0.86, g)) * (0.0055 if not long_gap else 0.011)
+		press = exp(-pow((g - 0.97) / 0.06, 2.0)) * 0.5
+	else:                                      # every stroke down leans on the page a little
+		press = 0.5 - 0.5 * cos(u * float(w["letters"]) * TAU + 1.0)
+		press *= smoothstep(0.0, 0.1, u)
+		_line.append(tip if u < 1.0 else null)
+	if u > 1.0 and not _line.is_empty() and _line[-1] != null:
+		_line.append(null)
+	var pen := _writes(anchor)
+	var hand: Transform3D = hands.call("wrist_for", "pen", "r", pen)
+	var heel := hand * Vector3(-0.034, 0.030, 0.012)
+	var along := Vector3(anchor.x - heel.x, 0, anchor.z - heel.z)
+	var d := tip - anchor
+	var side := Vector3.UP.cross(along.normalized())
+	var yaw := clampf(d.dot(side) / along.length(), -0.25, 0.25)
+	var over := along.normalized().cross(Vector3.UP)      # about this (+) the point goes up
+	var tilt := Basis(over.normalized(), (up - heel_up) / along.length() - press * 0.010) * Basis(Vector3.UP, yaw)
+	pen = Transform3D(tilt * pen.basis, heel + tilt * (pen.origin - heel))
+	pen.origin = tip + Vector3(0, up, 0)
+	hands.call("carry", "r", pen, 0.001, 0.0)
+	# his back and his head do what a man's did who wrote on something in his hand
+	var c := 2.5 + 1.7 * (0.5 - 0.5 * cos(t * 0.45))
+	(hands.get("_s") as Dictionary)["r"]["plays"] = {"take": "device", "from": c, "rate": 0.0, "flip": false, "slow": true}
+	_draw_line()
+
+
+func _draw_line() -> void:
+	var m := _ink.mesh as ImmediateMesh
+	m.clear_surfaces()
+	if _line.size() < 3:
+		return
+	m.surface_begin(Mesh.PRIMITIVE_TRIANGLES)
+	m.surface_set_normal(Vector3.UP)
+	var some := false
+	for i in range(1, _line.size()):
+		if _line[i] == null or _line[i - 1] == null:
+			continue
+		var a: Vector3 = _line[i - 1]
+		var b: Vector3 = _line[i]
+		if a.distance_to(b) < 0.00003:
+			continue
+		some = true
+		var s := (b - a).cross(Vector3.UP).normalized() * 0.00042
+		var y := Vector3(0, TOP + 0.0021 - a.y, 0)
+		for p: Vector3 in [a - s, a + s, b + s, a - s, b + s, b - s]:
+			m.surface_add_vertex(p + y)
+	if not some:
+		for k in 3:
+			m.surface_add_vertex(Vector3.ZERO)
+	m.surface_end()
 
 
 func _m_plate() -> void:
 	_stand()
-	_long = 9.5
+	_long = 10.5
 	var n := _put("plate", Vector3(-0.2, 1.0, 0.3))
-	var near := _round_to("plate", "r", Vector3(-0.10, 1.06, 0.40), Vector3(0.35, 0.05, 0.93))
-	var out := Transform3D(near.basis, Vector3(-0.06, 1.09, 0.565))
+	var near := _round_to("plate", "r", Vector3(-0.16, 1.06, 0.40), Vector3(0.35, 0.05, 0.93))
+	var out := Transform3D(near.basis, Vector3(-0.06, 1.11, 0.60))
 	_do(0.0, func() -> void:
 		hands.call("go", "r", {"to": "plate", "at": near, "takes": 0.01})
 		((hands.get("_s") as Dictionary)["r"] as Dictionary)["held"] = {"thing": "plate", "node": n})
-	_do(1.6, func() -> void: hands.call("carry", "r", out, 1.15, 0.02))
-	_do(1.5, func() -> void: _look = out.origin)
-	_do(2.9, func() -> void: _look = null)
-	_do(4.6, func() -> void: hands.call("carry", "r", near, 1.2, 0.01))
+	_do(1.6, func() -> void: hands.call("carry", "r", out, 1.6, 0.0, null, ["glass", 3.6, 4.62], 0.10))
+	_do(1.4, func() -> void: _look = out.origin)
+	_do(3.0, func() -> void: _look = Vector3(0.0, 1.55, 2.0))
+	_do(5.0, func() -> void: hands.call("carry", "r", near, 1.6, 0.0, null, ["glass", 4.93, 5.5], 0.10))
+	_do(5.4, func() -> void: _look = null)
 
 
 func _m_door() -> void:
@@ -733,8 +858,8 @@ func _m_door() -> void:
 	_fill.visible = true
 	_long = 9.5
 	_do(0.3, func() -> void: _look = _lever.global_position)
-	_do(0.7, func() -> void: hands.call("go", "r", {"to": "lever", "on": _palm, "fixed": true, "takes": 1.15, "arc": 0.03, "from_side": Vector3(0, 0.02, 0.055)}))
-	_do(2.1, func() -> void: _pull = {"t": 0.0, "takes": 0.45, "lever": [0.0, 0.62], "leaf": [0.0, 0.0]})
+	_do(0.55, func() -> void: hands.call("go", "r", {"to": "lever", "on": _palm, "fixed": true, "takes": 1.3, "arc": 0.02, "from_side": Vector3(0, 0.02, 0.055)}))
+	_do(2.15, func() -> void: _pull = {"t": 0.0, "takes": 0.45, "lever": [0.0, 0.62], "leaf": [0.0, 0.0]})
 	_do(2.5, func() -> void: _pull = {"t": 0.0, "takes": 1.4, "lever": [0.62, 0.62], "leaf": [0.0, 0.26]})
 	_do(2.9, func() -> void: _look = Vector3(0.1, 1.5, 2.5))
 	_do(4.3, func() -> void: _pull = {"t": 0.0, "takes": 1.3, "lever": [0.62, 0.62], "leaf": [0.26, 0.0]})
@@ -759,28 +884,17 @@ func _pull_on(delta: float) -> void:
 
 func _m_talk() -> void:
 	_sit()
-	_long = 13.0
-	var say := func(when: float, s: String, p: Vector3, f: Vector3, palm: Vector3, pose: String, takes: float, arc := 0.03) -> void:
-		var x := 1.0 if s == "l" else -1.0
-		_do(when, func() -> void: hands.call("go", s, {"hand": Transform3D(HandPlay.facing(Vector3(f.x * x, f.y, f.z), Vector3(palm.x * x, palm.y, palm.z)), Vector3(p.x * x, p.y, p.z)), "pose": pose, "takes": takes, "arc": arc, "apart": 0.24}))
-	var rest_r := func() -> Transform3D: return hands.call("wrist_for", "table", "r", Transform3D(Basis(Vector3.UP, -0.55), Vector3(-0.13, TOP, 0.44)))
-	var rest_l := func() -> Transform3D: return hands.call("wrist_for", "table", "l", Transform3D(Basis(Vector3.UP, 0.55), Vector3(0.13, TOP, 0.44)))
-	_do(0.0, func() -> void: hands.call("go", "r", {"hand": rest_r.call(), "pose": "table", "takes": 0.05}))
-	_do(0.0, func() -> void: hands.call("go", "l", {"hand": rest_l.call(), "pose": "table", "takes": 0.05}))
-	# an offer with one hand, a small beat; both hands hold the size of it; one counts it off; down again
-	say.call(1.2, "r", Vector3(0.20, 0.98, 0.40), Vector3(-0.35, 0.30, 0.9), Vector3(-0.86, 0.45, 0.05), "talk", 0.9)
-	say.call(2.15, "r", Vector3(0.215, 0.955, 0.42), Vector3(-0.28, 0.16, 0.95), Vector3(-0.82, 0.52, 0.05), "talk", 0.32, 0.0)
-	say.call(2.6, "r", Vector3(0.19, 0.985, 0.40), Vector3(-0.38, 0.30, 0.9), Vector3(-0.88, 0.42, 0.05), "talk", 0.5, 0.0)
-	say.call(3.5, "l", Vector3(0.17, 1.02, 0.38), Vector3(-0.28, 0.42, 0.86), Vector3(-0.95, 0.05, -0.05), "easy", 0.8)
-	say.call(3.55, "r", Vector3(0.17, 1.02, 0.38), Vector3(-0.28, 0.42, 0.86), Vector3(-0.95, 0.05, -0.05), "easy", 0.72)
-	say.call(4.55, "l", Vector3(0.20, 0.985, 0.40), Vector3(-0.24, 0.32, 0.92), Vector3(-0.95, 0.12, -0.05), "easy", 0.34, 0.0)
-	say.call(4.53, "r", Vector3(0.20, 0.985, 0.40), Vector3(-0.24, 0.32, 0.92), Vector3(-0.95, 0.12, -0.05), "easy", 0.34, 0.0)
-	_do(5.5, func() -> void: hands.call("go", "l", {"hand": rest_l.call(), "pose": "table", "takes": 1.0, "arc": 0.02}))
-	say.call(5.45, "r", Vector3(0.16, 1.05, 0.36), Vector3(-0.30, 0.72, 0.62), Vector3(-0.62, -0.25, 0.60), "pinch", 0.75)
-	say.call(6.35, "r", Vector3(0.155, 1.015, 0.39), Vector3(-0.30, 0.55, 0.78), Vector3(-0.62, -0.38, 0.60), "pinch", 0.26, 0.0)
-	say.call(6.7, "r", Vector3(0.16, 1.045, 0.37), Vector3(-0.30, 0.70, 0.65), Vector3(-0.62, -0.25, 0.60), "pinch", 0.42, 0.0)
-	say.call(7.6, "r", Vector3(0.24, 0.96, 0.38), Vector3(0.10, 0.25, 0.95), Vector3(-0.45, 0.86, 0.05), "open", 0.8)
-	_do(9.2, func() -> void: hands.call("go", "r", {"hand": rest_r.call(), "pose": "table", "takes": 1.05, "arc": 0.02}))
+	_long = 15.5
+	var ends := func() -> Dictionary: return {"r": hands.call("wrist_for", "table_easy", "r", Transform3D(Basis(Vector3.UP, 0.50), Vector3(-0.125, TOP, 0.55))), "l": hands.call("wrist_for", "table_easy", "l", Transform3D(Basis(Vector3.UP, -0.62), Vector3(0.135, TOP, 0.515)))}
+	_do(0.0, func() -> void: _rests("r", Vector3(-0.125, TOP, 0.55), 0.50, 0.05, null, "table_easy"))
+	_do(0.0, func() -> void: _rests("l", Vector3(0.135, TOP, 0.515), -0.62, 0.05, null, "table_easy"))
+	# what somebody's hands did while they told something, a little smaller; the fingers have a life of their own
+	_do(0.8, func() -> void: hands.call("along", "chat", 0.0, 4.4, 5.8, 0.52, ends.call(), {"l": "table_easy", "r": "table_easy"}))
+	_do(7.6, func() -> void: hands.call("along", "chat", 10.3, 13.0, 4.1, 0.55, ends.call(), {"l": "table_easy", "r": "table_easy"}))
+	for w: Array in [[0.9, "r", "talk", 0.8], [1.0, "l", "loose", 0.8], [2.2, "r", "open", 0.5], [2.9, "r", "loose", 0.6], [3.2, "l", "talk", 0.7], [3.7, "r", "pinch", 0.5], [4.6, "r", "talk", 0.6], [5.4, "r", "table_easy", 0.9], [5.3, "l", "table_easy", 0.9], [7.7, "l", "talk", 0.7], [7.75, "r", "talk", 0.7], [8.7, "r", "open", 0.5], [8.6, "l", "open", 0.5], [9.5, "r", "loose", 0.6], [9.6, "l", "loose", 0.6], [10.5, "r", "table_easy", 0.9], [10.6, "l", "table_easy", 0.9]]:
+		_do(w[0], func() -> void: hands.call("shape", w[1], w[2], w[3], 0.25))
+	_do(0.6, func() -> void: _look = Vector3(0.25, 1.25, 2.2))
+	_do(12.2, func() -> void: _look = null)
 
 
 # ── every frame ──
@@ -812,6 +926,14 @@ func _go_on(delta: float) -> void:
 	_portrait.set_process(false)
 	_portrait.call("_process", delta)
 	hands.call("carry_on")
+	if not _slid.is_empty():
+		var now_: Transform3D = hands.call("now", "r")
+		var was: Transform3D = _slid[1]
+		var tip := Vector3(0, 0.17, 0.02)
+		var c: Transform3D = _slid[0]
+		var turned := now_.basis.get_euler(EULER_ORDER_YXZ).y - was.basis.get_euler(EULER_ORDER_YXZ).y
+		var by := now_ * tip - was * tip
+		(_things["card"] as Node3D).transform = Transform3D(Basis(Vector3.UP, turned) * c.basis, Vector3(c.origin.x + by.x, c.origin.y, c.origin.z + by.z))
 	for w: Array in _wet:
 		(w[1] as ShaderMaterial).set_shader_parameter("level", ((w[0] as Node3D).global_transform * Vector3(0, w[2], 0)).y)
 
@@ -859,6 +981,8 @@ func _follow(d: float, at_once := false) -> void:
 		"r", "l": to = _mid(focus)
 		"both": to = (_mid("l") + _mid("r")) * 0.5 + Vector3(0, 0.08, 0)
 		"body": to = Vector3(0, 0.97 if float(body.get("seat")) < 0.0 else 0.80, 0.05)
+	if _table.visible:                         # a hand in his lap is under the table: look at where it will come up
+		to.y = maxf(to.y, TOP + 0.10)
 	_focus_at = to if at_once or _focus_at.distance_to(to) > 1.2 else _focus_at.lerp(to, 1.0 - exp(-3.2 * d))
 	_far_now = lerpf(_far_now, far, 1.0 if at_once else 1.0 - exp(-9.0 * d))
 	var b := Basis.from_euler(Vector3(pitch, yaw, 0))
