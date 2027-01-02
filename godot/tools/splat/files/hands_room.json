@@ -53,10 +53,10 @@
    "parts": 3
   },
   "assets/3d/characters/heroes/hands/gloria_reyes_live.glb": {
-   "size": 13190764,
-   "md5": "aaa4c83e537450b9c3d902369120777b",
+   "size": 13225064,
+   "md5": "25fb48e4e7f393617705758b25f143ed",
    "parts": 2,
-   "v": 3
+   "v": 4
   },
   "assets/3d/characters/heroes/hands/guest_karras_live.glb": {
    "size": 13637296,
@@ -86,10 +86,10 @@
    "v": 2
   },
   "assets/3d/characters/heroes/hands/john_frank_live.glb": {
-   "size": 12739592,
-   "md5": "2787dee6de1b702423b7e9c44143644c",
+   "size": 12953596,
+   "md5": "3c121513bd3a975e91b525e1184a0691",
    "parts": 2,
-   "v": 2
+   "v": 3
   },
   "assets/3d/characters/heroes/hands/mackenzie_live.glb": {
    "size": 12486688,

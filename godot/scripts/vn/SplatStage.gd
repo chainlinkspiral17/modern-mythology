@@ -2282,7 +2282,7 @@ func _hands(id: String, delta := -1.0) -> void:
 	var told := []
 	# any hand can be told exactly where to be: {"r": {"at": [x,y,z], "fingers": …, "palm": …, "curl": …, "elbow": …, "jig": [x,y,z,beats a second]}}
 	for h: String in ["l", "r"]:
-		if a.has(h) and ((a[h] as Dictionary).has("at") or (a[h] as Dictionary).has("page")):
+		if a.has(h) and ((a[h] as Dictionary).has("at") or (a[h] as Dictionary).has("page") or (a[h] as Dictionary).has("keeps")):
 			var o: Dictionary = a[h]
 			var at := _v(o.get("at", [0, 0, 0]))
 			if o.has("of"):                                  # on somebody: {"of": ["john", "arm_r"], "at": so far from that joint, in the room's directions}
@@ -2303,6 +2303,9 @@ func _hands(id: String, delta := -1.0) -> void:
 				part = (whole.get("_parts") as Dictionary).get(String(o["on"][1]), whole)
 				at = (w["node"] as Node3D).global_transform.affine_inverse() * (part.global_transform * _v(o["on"][2]))
 			var order := {}
+			var kept := {}
+			if o.has("keeps") and _props.has(String(o["keeps"][0])):      # a hand that holds on to a thing that lies there: {"keeps": ["page", "page_l"]}: the thing, and how it is held
+				kept = _hold(id, String(o["keeps"][1]), h)
 			for k: String in ["fingers", "palm", "elbow"]:
 				if o.has(k):
 					order[k] = _v(o[k])
@@ -2327,18 +2330,36 @@ func _hands(id: String, delta := -1.0) -> void:
 			for k: String in ["pose", "through", "steady"]:
 				if o.has(k):
 					order[k] = o[k]
+			if kept.has("real"):
+				var size := float(b.get("size"))
+				var lies_ := (w["node"] as Node3D).global_transform.affine_inverse() * (_props[String(o["keeps"][0])] as Node3D).global_transform
+				var now := Transform3D(lies_.basis.orthonormalized(), lies_.origin / size) * (kept["at"] as Transform3D).affine_inverse()
+				var has: Dictionary = (_props[String(o["keeps"][0])] as Node3D).get_meta("held", {})
+				if String(has.get("by", "")) == id and String(has.get("side", "r")) == h:      # it has it already: the hand stays where it took it
+					now = w.get("kept_" + h, now)
+				w["kept_" + h] = now
+				order["at"] = now.origin * size + Vector3(0, float(o.get("lift", 0.0)), 0)      # "lift": and takes it up so far
+				order["fingers"] = now.basis.y
+				order["palm"] = now.basis.z
+				order["pose"] = kept["pose"]
+				at = order["at"]
 			if o.has("taps"):                                # a thumb that writes on the phone it holds: {"taps": [one way it points, the other], "beat": how many in a second}
 				order["pose"] = Fingers.tapping(o["pose"], o["taps"], _clock * float(o.get("beat", 3.0)))
 			# a palm that lies on a table stays on it, whatever the chest does: moved along with the chest, a fist sank into the tablecloth
 			var lies := not o.has("puts") and not o.has("take") and (order.get("palm", Vector3.ZERO) as Vector3).normalized().y < -0.8 and at.y > 0.68 and at.y < 1.16
-			order["with"] = float(o.get("with", 0.0 if lies or o.has("lips") or o.has("page") or o.has("on") or o.has("jig") or o.has("of") or bool(o.get("world", false)) else 0.9))
+			order["with"] = float(o.get("with", 0.0 if lies or o.has("lips") or o.has("page") or o.has("on") or o.has("keeps") or o.has("jig") or o.has("of") or bool(o.get("world", false)) else 0.9))
 			for k: String in ["curl", "ease", "thumb", "takes"]:
 				if o.has(k):
 					order[k] = float(o[k])
 			if o.has("takes"):
 				order["id"] = o.hash()
-			_regrip(id, h, o, order)
-			if not (o.has("puts") or o.has("of") or o.has("on") or o.has("page") or o.has("writes") or o.has("lips")) and order.has("fingers"):
+			if bool(o.get("own", false)):            # the line was staged for these hands: the hand goes just where it is told, and what it holds goes with it
+				var has := _in_hand(id, h)
+				if has != "" and _hold(id, has, h).has("real"):
+					order["pose"] = _hold(id, has, h)["pose"]
+			elif kept.is_empty():
+				_regrip(id, h, o, order)
+			if not (o.has("keeps") or o.has("puts") or o.has("of") or o.has("on") or o.has("page") or o.has("writes") or o.has("lips")) and order.has("fingers"):
 				order["at"] = _beside_things(id, order)
 			if arms == null:
 				b.call("hand", h, order)
@@ -2346,7 +2367,7 @@ func _hands(id: String, delta := -1.0) -> void:
 			told.append(h)
 			var d: Array = b.call("moved_with", order["at"], order.get("fingers", Vector3(0, -1, 0.16)), order.get("palm", Vector3(-1.0 if h == "l" else 1.0, 0, -0.15)), order["with"])
 			var goal := Transform3D(HandPlay.facing(d[1], d[2]), d[0])
-			var does := {"goal": goal, "pose": order.get("pose", "easy" if not order.has("curl") else ("flat" if float(order["curl"]) < 0.12 else "easy" if float(order["curl"]) < 0.45 else "fist")), "takes": float(order.get("takes", -1.0)), "at_once": delta < 0.0 or int(w.get("settle", 0)) > 0, "busy": o.has("taps"), "lies": o.has("puts") or o.has("page") or o.has("writes") or o.has("on")}
+			var does := {"goal": goal, "pose": order.get("pose", "easy" if not order.has("curl") else ("flat" if float(order["curl"]) < 0.12 else "easy" if float(order["curl"]) < 0.45 else "fist")), "takes": float(order.get("takes", -1.0)), "at_once": delta < 0.0 or int(w.get("settle", 0)) > 0, "busy": o.has("taps"), "lies": o.has("keeps") or o.has("puts") or o.has("page") or o.has("writes") or o.has("on")}
 			for k: String in ["elbow", "steady"]:
 				if order.has(k):
 					does[k] = order[k]

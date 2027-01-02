@@ -462,8 +462,8 @@ func _build() -> void:
 				_soft(Vector3(0.030, 0.030, 0.006), Vector3(0.033, 0.142, 0), Color(0.93, 0.47, 0.07), Vector3(0, 1.57, 0))
 		"eggs_plate":                               # two eggs Florentine, the hollandaise still whole
 			_ground(0.20, 0.20, 0.5)
-			_lathe([[0.0, 0.003], [0.070, 0.003], [0.078, 0.005], [0.126, 0.018], [0.128, 0.020], [0.126, 0.021], [0.078, 0.008], [0.0, 0.006]], null, Color(0.90, 0.88, 0.84), false, 0.6)
-			_lathe([[0.1180, 0.0188], [0.1215, 0.0196]], null, Color(0.52, 0.36, 0.15), false, 0.6)
+			_lathe([[0.0, 0.003], [0.070, 0.003], [0.078, 0.005], [0.126, 0.018], [0.128, 0.020], [0.126, 0.021], [0.078, 0.008], [0.0, 0.006]], null, Color(0.90, 0.88, 0.84), true, 0.6)
+			_lathe([[0.1180, 0.0188], [0.1215, 0.0196]], null, Color(0.52, 0.36, 0.15), true, 0.6)
 			for s: float in [-1.0, 1.0]:
 				_oval(Vector3(0.084, 0.018, 0.084), Vector3(0.036 * s, 0.014, -0.012 * s), Color(0.74, 0.52, 0.27))
 				_oval(Vector3(0.092, 0.016, 0.086), Vector3(0.036 * s, 0.024, -0.012 * s), Color(0.095, 0.17, 0.055), Vector3(0, 0.6 * s, 0.05))
@@ -479,18 +479,20 @@ func _build() -> void:
 		"black_coffee", "coffee_cup", "coffee_saucer":                             # white cup on its saucer, nothing in it but coffee; the ear to +x
 			if kind != "coffee_cup":
 				_ground(0.15, 0.15, 0.5)
-				_lathe([[0.0, 0.002], [0.045, 0.002], [0.072, 0.013], [0.073, 0.0145], [0.045, 0.006], [0.0, 0.005]], null, Color(0.90, 0.88, 0.84), false, 0.6)
+				_lathe([[0.0, 0.002], [0.045, 0.002], [0.072, 0.013], [0.073, 0.0145], [0.045, 0.006], [0.0, 0.005]], null, Color(0.90, 0.88, 0.84), true, 0.6)
 			if kind == "coffee_saucer":
 				return
 			var cup := Node3D.new()
 			cup.name = "cup"
 			add_child(cup)
-			_lathe([[0.0, 0.006], [0.022, 0.006], [0.030, 0.020], [0.038, 0.045], [0.0405, 0.066], [0.0390, 0.066], [0.036, 0.045]], null, Color(0.91, 0.89, 0.85), false, 0.6)
+			var china := _lathe([[0.0, 0.0040], [0.0165, 0.0040], [0.0200, 0.0047], [0.0234, 0.0070], [0.0268, 0.0112], [0.0300, 0.0168], [0.0326, 0.0230], [0.0350, 0.0300], [0.0370, 0.0390], [0.0385, 0.0500], [0.0397, 0.0600], [0.0406, 0.0655], [0.0408, 0.0668], [0.0404, 0.0676], [0.0396, 0.0674], [0.0389, 0.0655], [0.0379, 0.0600], [0.0367, 0.0500], [0.0345, 0.0350], [0.0290, 0.0200], [0.0, 0.0140]], null, Color(0.91, 0.89, 0.85), true, 0.6, 96)      # drawn from the foot up, so `inside` is what turns it outward: the other way one looks through the near wall at the far one
+			(china.material_override as StandardMaterial3D).roughness = 0.62      # a soft glaze: a hard one mirrored the tablecloth in a jagged patch
+			(china.material_override as StandardMaterial3D).metallic_specular = 0.30
 			var black := _mat(Color(0.050, 0.022, 0.011), null, 0.35, 0.25)
 			black.metallic_specular = 0.12
 			var top := CylinderMesh.new()            # flat, so that it is lit from above and stays black
-			top.top_radius = 0.0378
-			top.bottom_radius = 0.0378
+			top.top_radius = 0.0366
+			top.bottom_radius = 0.0366
 			top.height = 0.001
 			top.radial_segments = 48
 			var full := MeshInstance3D.new()
@@ -498,7 +500,7 @@ func _build() -> void:
 			full.material_override = black
 			full.position.y = 0.0562
 			cup.add_child(full)
-			_tube([Vector3(0.037, 0.055, 0), Vector3(0.058, 0.056, 0), Vector3(0.062, 0.038, 0), Vector3(0.050, 0.026, 0), Vector3(0.033, 0.026, 0)], 0.0036, 0.0036, Color(0.91, 0.89, 0.85))
+			_tube([Vector3(0.0375, 0.0560, 0), Vector3(0.0475, 0.0598, 0), Vector3(0.0585, 0.0580, 0), Vector3(0.0652, 0.0500, 0), Vector3(0.0648, 0.0400, 0), Vector3(0.0578, 0.0308, 0), Vector3(0.0470, 0.0250, 0), Vector3(0.0335, 0.0270, 0)], 0.0036, 0.0032, Color(0.91, 0.89, 0.85))
 		"bourbon":
 			_bourbon(false)
 		"bourbon_shut":

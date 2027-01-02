@@ -117,6 +117,7 @@ func _sheet(size: Vector2, at: Vector3, color: Color, tex: Texture2D = null, to:
 
 
 ## turned on a wheel: [[radius, height], …], u once round, v from the first ring to the last
+## rings drawn from the top down face outward; from the foot up they need `inside`, or one looks through the near wall at the far one (tools/figure/hands/inward.gd finds those)
 func _lathe(rings: Array, tex: Texture2D, color: Color, inside := false, gloss := 0.5, sides := 56) -> MeshInstance3D:
 	var st := SurfaceTool.new()
 	st.begin(Mesh.PRIMITIVE_TRIANGLES)

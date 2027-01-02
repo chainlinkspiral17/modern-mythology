@@ -17,13 +17,13 @@ if '--write' in sys.argv:      # only the cues of these shots are written anew; 
     p=R+'/resources/stages/%s.json'%sc; s=open(p).read(); n=0
     for id_ in ids:
         at=0
-        while (i:=s.find('"id": "%s"'%id_,at))>=0:
+        while (i:=min([j for j in(s.find('"id": "%s"'%id_,at),s.find('"id":"%s"'%id_,at)) if j>=0],default=-1))>=0:
             at=i+5; a=s.find('"cues":',i); b=s.find('[',a)
             if a<0 or '"id":' in s[i+5:a]: continue
             q,end=json.JSONDecoder().raw_decode(s[b:]); d={'id':id_,'cues':q}; m=apply(d); n+=m
             if m:
                 line=s[s.rfind('\n',0,a)+1:a]; ind=' '*(len(line)-len(line.lstrip())); flat='\n' not in s[b:b+end]
-                t=json.dumps(q,ensure_ascii=False) if flat else json.dumps(q,indent=1,ensure_ascii=False).replace('\n','\n'+ind); s=s[:b]+t+s[b+end:]
+                t=json.dumps(q,ensure_ascii=False,separators=(',',':') if s[i+4]==':' and s[i+5]=='"' else None) if flat else json.dumps(q,indent=1,ensure_ascii=False).replace('\n','\n'+ind); s=s[:b]+t+s[b+end:]
     json.loads(s); open(p,'w').write(s); print('changed',n); sys.exit()
 for act,spec,shots in sp.acts(R,sc):
     sh=[copy.deepcopy(s) for n,s in shots if s.get('id') in ids]

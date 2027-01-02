@@ -149,7 +149,7 @@ def noskin(im,st,say=print):
     m=(bad==0).astype('f'); w=np.pad(im.astype('f'),((0,0),(60,60),(0,0)),mode='wrap'); q=np.pad(m,((0,0),(60,60)),mode='wrap'); out=np.zeros_like(w); wt=np.zeros_like(q)
     for sg in(6,14,40,120): a_=cv2.GaussianBlur(q,(0,0),sg); b_=cv2.GaussianBlur(w*q[...,None],(0,0),sg); f=(wt<1)&(a_>.03); out[f]=b_[f]/a_[f][:,None]; wt[f]=1
     fill=out[:,60:-60]; fine=im.astype('f')-cv2.GaussianBlur(im.astype('f'),(0,0),4); good_=bad==0; h=im.shape[0]; ys,xs=np.where(bad>0); r=np.random.default_rng(1); gy,gx=np.where(good_); tex=np.zeros_like(fill); sh=int(.25*im.shape[1]); roll=np.roll(fine*good_[...,None],sh,1); k_=cv2.GaussianBlur(bad.astype('f'),(0,0),2)[...,None]; return np.clip(im*(1-k_)+(fill+roll)*k_,0,255).astype('u1')
-def bare(b,side,m,hem,mh,good,tone,say=print,roof=None):
+def bare(b,side,m,hem,mh,good,tone,say=print,roof=None,fresh=None):
     """the arm below a sleeve that ends early: its own shape and paint, running out under the new hand. mh(y)(angle): the new arm's outline at a height of the hand's own space"""
     g=b.g; x_=1. if side=='_l' else -1.; k=b.tall/1.9; P,F=b.P,b.F; S=g.at[g.id['arm'+side]]; E=g.at[g.id['fore'+side]]; d=m['d']; up=unit(E-S); LU=np.linalg.norm(E-S); X=np.array([x_,0,0]); Zf=np.array([0,0,1.]); w=m['w']; aw=b.W[:,m['own']].sum(1); skin=good(m['lab']); armF=F[(aw[F]>.5).all(1)&skin[F].all(1)]
     t0=LU+hem-.055*k; ts=np.arange(t0,LU+w-.018,.0062*k); O=[];fr=[]
@@ -175,6 +175,8 @@ def bare(b,side,m,hem,mh,good,tone,say=print,roof=None):
     if ((nr*(PP[f_[:,0]]-cen)).sum(1)).sum()<0: f_=f_[:,::-1]; nr=-nr
     Nv=np.zeros_like(PP); [np.add.at(Nv,f_[:,i_],nr) for i_ in range(3)]; Nv=Nv.reshape(n_,NP+1,3); Nv[:,0]+=Nv[:,-1]; Nv[:,-1]=Nv[:,0]; Nv=unit(Nv)
     im,v=bake(b,Gd,Nv,(aw[F]>.4).all(1),good,.0006*k,say); H,Wd=im.shape[:2]
+    if fresh:      # the first of the arm under the sleeve is the arm further down once more: the old sleeve's rim was painted there
+        t_=np.interp(np.linspace(0,1,H),v,hy); r_=int(np.abs(t_-(hem-w+fresh*k)).argmin()); src=np.clip(2*r_-np.arange(H),0,H-1).astype(float); I_=im.astype('f'); two=np.clip((np.arange(H)-(r_-8))/16,0,1)[:,None,None]; im=(I_[src.astype(int)]*(1-two)+I_*two); im=np.where(np.arange(H)[:,None,None]<r_+8,im,I_).astype('u1')
     # the paint runs into the new hand's own over the last hand's breadth
     hyp=np.interp(np.linspace(0,1,H),v,hy); f=sm(-.125*k,-.066*k,hyp)[:,None,None]; im=np.clip(im*(1-f)+np.asarray(tone)[None,None]*f,0,255).astype('u1')
     say(side,'bare arm: %d points from %.3f to %.3f'%(len(PP),hem,w)); return dict(P=PP,N=Nv.reshape(-1,3),W=WW,F=f_,uv=np.c_[np.tile(np.arange(NP+1)/NP,n_),np.repeat(v,NP+1)],im=im)

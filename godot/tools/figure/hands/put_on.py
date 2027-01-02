@@ -8,7 +8,7 @@ WHO={'elicia':who(.236,(.155,1.396),(36,-1,-9),(65,14,17),stain=[(lambda c:(np.a
 'nicola':who(.212,(.138,1.392),(19,37,3),(76,15,15),fore=.1240,tip=(93,1,1),hole={'_l':(0,.040,.198),'_r':(0,.02,.19)},joint=.055,pad=0,**WOMAN),
 'dante_dambrosio':who(.050,(.188,1.385),WHITE,(53,14,11),bare=.243,side=(8,0,2),vest=.018,joint=.060,pad=0,age=.85,muscle=.55,weight=.45,thick=.2),
 'sammy':who(-.028,(.166,1.374),(96,0,0),(61,18,16),bare=.243,side=(8,0,0),vest=.018,joint=.060,pad=0,age=.9,muscle=.45,weight=.45,thick=.15),
-'gloria_reyes':who(.018,(.150,1.392),(90,-1,5),(64,15,20),bare=.232,joint=.058,pad=0,hole={'_l':(.185,.01,.268),'_r':(.0,0,.238)},knit=((.0,1.09,-.30),(.24,1.42,.02)),swap=('_l','_r',(.169,1.392),(0,0,-.026)),**{**WOMAN,'muscle':.5}),
+'gloria_reyes':who(.018,(.150,1.392),(90,-1,5),(64,15,20),bare=.232,joint=.058,pad=0,hole={'_l':(.185,.01,.268),'_r':(.0,0,.238)},knit=((.0,1.09,-.30),(.24,1.42,.02)),swap=('_l','_r',(.169,1.392),(0,0,-.026)),fresh=.034,strap=[dict(path=[(0.175, 1.137, -0.021), (0.183, 1.138, -0.059), (0.18, 1.138, -0.104), (0.14, 1.14, -0.167), (0.077, 1.146, -0.191), (0.014, 1.151, -0.205)],wide=.040,colour=(212,221,223),off=.0025,grain=.03,stitch=.88),dict(path=[(-0.171, 1.137, -0.021), (-0.177, 1.138, -0.057), (-0.169, 1.138, -0.097), (-0.125, 1.14, -0.149), (-0.073, 1.146, -0.199), (-0.015, 1.151, -0.217)],wide=.040,colour=(212,221,223),off=.0025,grain=.03,stitch=.88)],**{**WOMAN,'muscle':.5}),
 'van_man_b':who(-.055,(.150,1.440),(18,2,-11),(63,16,19),bare=.262,bias=-28,collar=dict(front=(.024,1.547),back=(-.136,1.603),half=.070,open=.20,colour=(18,2,-11),skincolour=(63,18,24)),joint=.058,pad=0,muscle=.6,weight=.55,thick=.25),
 'hector':who(.121,(.188,1.375),[(88,0,4),(74,3,9),(62,4,11)],(50,20,15),side=[(88,0,4),(76,2,8)],bare=.250,joint=.060,pad=0,muscle=.6,weight=.55,thick=.2),
 'antonio':who(.246,(.185,1.360),(91,0,5),(49,16,15),side=(88,0,5),elbow=.290,joint=.062,pad=0,muscle=.55,weight=.6,thick=.25,age=.7),
@@ -17,7 +17,7 @@ WHO={'elicia':who(.236,(.155,1.396),(36,-1,-9),(65,14,17),stain=[(lambda c:(np.a
 'guest_karras':who(.245,(.200,1.400),(59,26,-25),(54,15,13),front=[dict(at=(.135,1.42),r=.12),dict(at=(.150,.050),r=.085,top=True,arm=.45,like=(59,26,-25))],swapside=('_l',.13,.55,1.36),hole={'_l':(0,0,.19,1),'_r':(0,0,.19,1)},stain=[(lambda c:(c[:,0]>.085)&(c[:,1]>1.12)&(c[:,1]<1.50)&(c[:,2]>-.03),(59,26,-25),-17),(lambda c:(c[:,0]>.07)&(c[:,1]>1.45)&(c[:,1]<1.62),(59,26,-25),-17)],recloth=[(lambda c:(c[:,0]>.072)&(c[:,1]>1.10)&(c[:,1]<1.60)&(c[:,0]<.30),(57,26,-25))],swap=('_l','_r',(.200,1.400)),joint=.060,pad=0,**{**WOMAN,'age':.6}),
 'guest_phone':who(.262,(.185,1.400),(13,2,-14),(68,14,15),strap=dict(loose=[((-.26,1.05,-.27),(-.15,1.14,.02))],drop=[((-.24,1.12,-.25),(-.150,1.290,-.196))],path=[(-.178,1.300,-.212),(-.190,1.22,-.19),(-.212,1.14,-.13),(-.222,1.075,-.10)],wide=.036,colour=(34,22,20)),unbend=('_l','_r'),joint=.066,close=.6,folds=.7,shirt=True,linen=(222,190,160),age=.65,muscle=.5,weight=.5,thick=.25),
 'guest_suit':who(.262,(.148,1.402),(40,0,0),(71,14,18),close=.6,folds=.7,**{**WOMAN,'age':.6}),
-'john_frank':who(.212,(.165,1.388),(95,0,1),(62,18,15),bias=-40,recloth=[(lambda c:(c[:,1]>.80)&(c[:,1]<1.103)&(c[:,2]<-.02)&(np.abs(c[:,0])<.19),(7,0,0))],joint=.062,pad=0,age=.4,muscle=.5,weight=.4,thick=.2),
+'john_frank':who(.212,(.165,1.388),(95,0,1),(62,18,15),bias=-40,recloth=[(lambda c:(c[:,1]>.80)&(c[:,1]<1.103)&(c[:,2]<-.02)&(np.abs(c[:,0])<.19),(7,0,0))],deepen=[(lambda c:(c[:,1]>1.10)&(c[:,1]<1.50),0.)],creases=[(lambda c:(c[:,1]>1.06)&(c[:,1]<1.56),26.)],shirt='own',linen=(238,241,243),close=.7,folds=.8,joint=.062,pad=0,age=.4,muscle=.5,weight=.4,thick=.2),
 'maya_daigle_age7':who(-.118,(.120,1.360),(93,0,2),(55,20,24),bare=.240,joint=.055,pad=0,puff=(.024,.12),bias=-40,**{**WOMAN,'age':.1}),
 'dickens_dean':who(.232,(.182,1.398),(15,0,0),(62,16,18),front=[dict(at=(.036,1.195),r=.135,edge=[(-.018,1.275),(-.017,1.20),(-.015,1.09)],button=(-.030,1.215))],close=.85,folds=1.,shirt=True,age=.8,muscle=.5,weight=.6,thick=.3),
 'philip':who(.055,(.215,1.385),(42,-3,3),(29,12,16),hole={'_l':(.01,0,.255),'_r':(.01,0,.255)},bare=.245,joint=.062,pad=0,age=.5,muscle=.65,weight=.5,thick=.3),
@@ -82,6 +82,8 @@ def go(path,spec,out,say=print):
     if spec.get('stain'):                      # blotches another thing's paint left on a coat: (what of it, its colour, how far off counts)
         for f_,col_,far_ in spec['stain']: c_=b.P[b.F].mean(1)/K_(b); tidy.specks(b,f_(c_),np.array(col_),say,far_)
     for f_,col_ in spec.get('recloth',[]): tidy.recloth(b,f_(b.P[b.F].mean(1)/K_(b)),col_,say)
+    for f_,g_ in spec.get('deepen',[]): tidy.deepen(b,f_(b.P[b.F].mean(1)/K_(b)),g_,say=say)
+    for f_,g_ in spec.get('creases',[]): tidy.creases(b,f_(b.P[b.F].mean(1)/K_(b)),g_,say=say)
     if spec.get('neck'): import crisp; crisp.neck(b,spec['neck'],say)
     L_=lab(b.col)
     for side in sides:
@@ -173,7 +175,9 @@ def go(path,spec,out,say=print):
     if spec.get('front'):
         import front
         for q_ in spec['front']: V,F,x_=front.go(b,V,F,q_,L_,say); fl+=[x_] if x_ else []
-    if spec.get('strap'): import front; V,F,x_=front.ribbon(b,V,F,spec['strap'],say); fl.append(x_)
+    if spec.get('strap'):
+        import front
+        for q_ in(spec['strap'] if isinstance(spec['strap'],list) else [spec['strap']]): V,F,x_=front.ribbon(b,V,F,q_,say); fl.append(x_)
     if st: V,F=flank.plug(V,F,lambda P:(P[:,1]>.80*K)&(P[:,1]<1.46*K)&(np.abs(P[:,0])<.26*K),say=say)
     if spec.get('lined'):        # behind a rag in the cloth there is cloth, never the room: this stretch gets an inner side
         lo_,hi_=[np.array(q_)*K for q_ in spec['lined']]; c_=V[F][:,:,:3].mean(1); q_=((c_>lo_)&(c_<hi_)).all(1); u_,g_=np.unique(F[q_],return_inverse=True); n_=V[u_].copy(); n_[:,:3]-=n_[:,3:6]*.004; F=np.r_[F,g_.reshape(-1,3)[:,::-1]+len(V)]; V=np.vstack([V,n_]); say('lined:',int(q_.sum()),'pieces')
@@ -182,7 +186,7 @@ def go(path,spec,out,say=print):
         import sleeve; b0=b.W; b.W=np.pad(b.W,((0,0),(0,n_bones-b.W.shape[1]))); hemt=min(s_['hem'] for s_ in rep.values()) if not st else st['hem']*b.tall/1.9; ya=np.abs(HV[:,1]+.012)<.007; wr_=ring(np.arctan2(HV[ya,2],HV[ya,0]),np.hypot(HV[ya,0],HV[ya,2]))
         for side in sides:
             s=rep[side]; m=s['m']; m.update(A=s['A'],w=w); x_=1 if side=='_l' else -1; s['hem']=hemt; z=sleeve.go(b,side,m,hemt,wr_,pit_(side),say,st=dict(st,good=(lambda L,X,f=nearer(st['cloth'],st['skin'],st.get('bias',0)),f2=nearer(st['tip'],st['skin'],8) if st.get('tip') else None,e_=m['e'],d_=m['d']:f(L)|(f2(L)&((X-e_)@d_>hemt-st['tipfrom']*K)) if f2 else f(L))) if st else None); sleeves.append(z)
-            if st and st.get('bare'): m['lab']=L_; bares.append(sleeve.bare(b,side,m,hemt,lambda y:wristring(y),lambda L,X=None:(~nearer(st['cloth'],st['skin'])(L))&(np.linalg.norm(L-np.array(st['skin'],float),axis=1)<30),tone*np.array([.97,.985,1.]),say,roof=z['rings'][min(25,len(z['rings'])-8):]))
+            if st and st.get('bare'): m['lab']=L_; bares.append(sleeve.bare(b,side,m,hemt,lambda y:wristring(y),lambda L,X=None:(~nearer(st['cloth'],st['skin'])(L))&(np.linalg.norm(L-np.array(st['skin'],float),axis=1)<spec.get('reach',30)),tone*np.array([.97,.985,1.]),say,roof=z['rings'][min(25,len(z['rings'])-8):],fresh=spec.get('fresh')))
             a_=V[:,8:][:,m['own']].sum(1); P_=V[:,:3]; py=pit_(side)[1]; low_=(a_>.5)&(P_[:,1]<py+.03*b.tall/1.9); F=F[~low_[F].any(1)]; d_=(V[:,:3]-z['o0'])@z['n0']; cap=(V[:,0]*x_>.10)&(V[:,1]>py-.005); V,F,_=cut_plane(V,F,cap[F].all(1),d_)
             d_=(V[:,:3]-z['o0'])@z['n0']; a_=V[:,8:][:,m['own']].sum(1); left=(d_>.0005)&(V[:,0]*x_>.10)&(a_>.05)&(V[:,1]>.9); F=F[~left[F].all(1)]; V,F=flank.skirt(V,F,(np.abs(d_)<3e-4)&(V[:,0]*x_>.10)&(V[:,1]>py-.005),.006); rl=z['hemring']-m['e']; rl-=np.outer(rl@m['d'],m['d']); s['R']=ring(np.arctan2(rl@s['A'][:,2],rl@s['A'][:,0]),np.linalg.norm(rl,axis=1))
         b.W=b0; WW=V[:,8:]
@@ -236,11 +240,21 @@ def go(path,spec,out,say=print):
     am=np.linspace(-np.pi,np.pi,64,endpoint=False)
     if spec['shirt']:
         for side in sides:
-            s=rep[side]; A=s['A']; e,d=s['m']['e'],s['m']['d']; R=s['R'](am); w_=s['wrist']; end=min(s['hem']+.0135,w_-.006); wr=wristring(-.012)(am)*1.0; out_=np.minimum(R-.0035,wr+.0075); P_=lambda rr,t_: e+d*t_+np.outer(rr*np.cos(am),A[:,0])+np.outer(rr*np.sin(am),A[:,2]); inn=np.maximum(R-.0055,out_)
+            s=rep[side]; A=s['A']; e,d=s['m']['e'],s['m']['d']; R=s['R'](am); w_=s['wrist']; own=spec['shirt']=='own'; end=w_-.019 if own else min(s['hem']+.0135,w_-.006); wr=wristring(-.012)(am)*1.0; out_=np.minimum(R-.0035,wr+.0075); P_=lambda rr,t_: e+d*t_+np.outer(rr*np.cos(am),A[:,0])+np.outer(rr*np.sin(am),A[:,2]); inn=np.maximum(R-.0055,out_)
             h_=s['hem']; rows=[P_(out_-.0005,h_-.024),P_(out_+.0004,h_-.016),P_(out_+.0002,h_+.004),P_(out_,end-.0012),P_(out_-.0006,end),P_(out_-.0016,end),P_(out_-.0022,end-.0014),P_(out_-.0026,h_-.016),P_(out_-.0045,h_-.024)]
+            if own:      # the shirt's own cuff: long, a stitched edge, a button
+                o2=np.maximum(out_,wr+.0088); rows=[P_(out_-.0005,h_-.024),P_(out_+.0006,h_-.014),P_(out_+.0008,h_+.004),P_(o2+.0006,end-.0068),P_(o2-.0003,end-.0062),P_(o2+.0006,end-.0056),P_(o2+.0005,end-.0010),P_(o2-.0001,end),P_(o2-.0014,end)]
+                inn_=[P_(o2-.0014,end),P_(o2-.0026,end-.0016),P_(out_-.0030,h_+.020),P_(out_-.0030,h_-.010),P_(out_-.0045,h_-.024)]
             X,f_=tube(rows,None,None,side=='_l'); n_=smooth_normals(X,f_); rr=X-e; rr-=np.outer(rr@d,d); 
             if (n_[:192]*rr[:192]).sum()<0: f_=f_[:,::-1]
-            ww=np.zeros((len(X),n_bones)); ww[:,g.id['twista'+side]]=1; extra(X,f_,np.tile([[.05,.05]],(len(X),1))+np.c_[.1*(np.tile(am,9)/np.pi*.5+.5),.1*np.repeat(np.linspace(0,1,9),64)],ww); s['cuff_end']=end
+            ww=np.zeros((len(X),n_bones)); ww[:,g.id['twista'+side]]=1; extra(X,f_,np.tile([[.05,.05]],(len(X),1))+np.c_[.1*(np.tile(am,len(rows))/np.pi*.5+.5),.1*np.repeat(np.linspace(0,1,len(rows)),64)],ww); s['cuff_end']=end
+            if own:      # its inside lies in shadow
+                X,f_=tube(inn_,None,None,side=='_l'); n_=smooth_normals(X,f_); rr=X-e; rr-=np.outer(rr@d,d)
+                if (n_*rr).sum()>0: f_=f_[:,::-1]
+                ww=np.zeros((len(X),n_bones)); ww[:,g.id['twista'+side]]=1; extra(X,f_,np.repeat([[.77,.80],[.77,.95],[.77,.95],[.77,.95],[.77,.95]],64,0),ww)
+                i_=int(np.abs(am-(-2.55)).argmin()); c=rows[3][i_]-d*.014; nz=c-(e+d*((c-e)@d)); nz/=np.linalg.norm(nz); ax_v=np.cross(nz,d); q=np.linspace(0,2*np.pi,20,endpoint=False); ci=lambda r_,up:c+nz*up+r_*(np.outer(np.cos(q),d)+np.outer(np.sin(q),ax_v)); X,f_=tube([ci(.0050,-.0010),ci(.0054,.0008),ci(.0050,.0018),ci(.0041,.0020),ci(.0035,.0013),ci(.0001,.0012)],None,None,False); n_=smooth_normals(X,f_)
+                if (n_[20:40]*(X[20:40]-c)).sum()<0: f_=f_[:,::-1]
+                ww=np.zeros((len(X),n_bones)); ww[:,g.id['twista'+side]]=1; extra(X,f_,np.tile([[.12,.12]],(len(X),1)),ww)
     for side,z in zip(sides,sleeves if not st else []):            # three buttons at the back of each sleeve's end
         Y=z['rings']; s=rep[side]; d=s['m']['d']; j_=int(round(.80*sleeve.NP))
         for up_ in (.016,.032,.048):
@@ -320,6 +334,7 @@ def save(b,V,F,hp,ex,tone,spec,out,say,fl=(),sleeves=(),bares=()):
 def small(spec):
     """the little picture for cuffs and a watch: linen, strap, metal, dial"""
     r=np.random.default_rng(2); im=np.zeros((256,256,3),'f'); im[:]=spec.get('linen',(226,230,232)); im+=cv2.GaussianBlur(r.normal(0,14,(256,256,1)).astype('f'),(0,0),2)[...,None]*1.; im[0:128,136:]=(28,40,62); im[:128,136:]+=cv2.GaussianBlur(r.normal(0,30,(128,120)).astype('f'),(0,0),1.5)[...,None]; im[128:140,136:]=(38,34,34); im[140:,136:]=(92,150,196); c=(64,int(.72*256)); cv2.circle(im,c,64,(92,150,196),-1); cv2.circle(im,c,58,(196,214,224),-1,cv2.LINE_AA)
+    if spec.get('shirt')=='own': im[140:,136:]=np.array(spec['linen'],'f')*np.interp(np.arange(140,256),[200,246],[.62,.26])[:,None,None]
     for i in range(12): a=i*np.pi/6; cv2.line(im,(int(c[0]+50*np.cos(a)),int(c[1]+50*np.sin(a))),(int(c[0]+56*np.cos(a)),int(c[1]+56*np.sin(a))),(40,50,60),2,cv2.LINE_AA)
     cv2.line(im,c,(c[0]-24,c[1]-18),(30,34,40),4,cv2.LINE_AA); cv2.line(im,c,(c[0]+8,c[1]-46),(30,34,40),3,cv2.LINE_AA); return np.clip(im,0,255).astype('u1')
 if __name__=='__main__':
