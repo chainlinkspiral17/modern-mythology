@@ -13,12 +13,13 @@ def fix(c,yaw,tag):
         return
     for h in 'lr':
         o=c.get(h)
-        if isinstance(o,dict) and o.get('world') and 'fingers' in o:
+        if isinstance(o,dict) and o.get('world') and 'fingers' in o and 'puts' not in o:      # what is put somewhere by a spot of its own was staged for these hands
             if SKIP and tag.startswith(SKIP): continue
             v=o['fingers']; L=math.sqrt(sum(a*a for a in v)); room=(v[0]*math.sin(yaw)+v[2]*math.cos(yaw))/L; body=v[2]/L
             if room>body+.25 and body<.85:
                 for k in('fingers','palm','elbow'):
                     if k in o: o[k]=turn(o[k],yaw)
+                if o.get('pose')=='glass' and abs(o['palm'][0])>.5 and o['palm'][0]*(1 if h=='r' else -1)<0: o['palm']=[-o['palm'][0],o['palm'][1],-o['palm'][2]]      # a hand takes a glass from its own side, or the glass hangs upside down
                 n+=1; print('  turned',tag,c.get('who'),h,'yaw %.2f'%yaw,v,'->',o['fingers'],o.get('palm'),o.get('elbow'))
 def shots(L,tag):
     for i,s_ in enumerate(L):

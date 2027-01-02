@@ -6,12 +6,12 @@ def picture(g,i):
     J=g.J; im=J['textures'][i]['source']; v=J['bufferViews'][J['images'][im]['bufferView']]; o=v.get('byteOffset',0); return im,cv2.imdecode(np.frombuffer(bytes(g.B[o:o+v['byteLength']]),'u1'),1)
 def put_back(g,im,I,q=95):
     J=g.J; d=cv2.imencode('.jpg',I,[cv2.IMWRITE_JPEG_QUALITY,q])[1].tobytes(); g.B.extend(b'\0'*(-len(g.B)%4)); J['bufferViews'].append(dict(buffer=0,byteOffset=len(g.B),byteLength=len(d))); g.B.extend(d); J['images'][im].update(bufferView=len(J['bufferViews'])-1,mimeType='image/jpeg')
-def over(b,bad,src,step,say=print,grow=5):
+def over(b,bad,src,step,say=print,grow=5,fine=6):
     """bad: triangles to paint over; src: triangles to take from; step(P)->(n,3): where the cloth for a spot is looked for"""
     g=b.g; mat=g.J['materials'][b.q['material']]; im,I=picture(g,mat['pbrMetallicRoughness']['baseColorTexture']['index']); h,w=I.shape[:2]; uv=np.mod(b.U,1.0)*[w,h]
     def spots(F,n):
         A,B,C=b.P[F[:,0]],b.P[F[:,1]],b.P[F[:,2]]; a,c,e=uv[F[:,0]],uv[F[:,1]],uv[F[:,2]]; ok=(np.abs(a-c)<w/4).all(1)&(np.abs(a-e)<w/4).all(1); A,B,C,a,c,e=[x[ok] for x in(A,B,C,a,c,e)]; r=np.random.default_rng(1).random((n,len(A),2)); m=r.sum(2)>1; r[m]=1-r[m]; s,t=r[...,:1],r[...,1:]; return (A+(B-A)*s+(C-A)*t).reshape(-1,3),(a+(c-a)*s+(e-a)*t).reshape(-1,2)
-    Ps,Us=spots(b.F[src],6); tree=cKDTree(Ps); mask=np.zeros((h,w),'u1'); pos=np.zeros((h,w,3),'f'); got=np.zeros((h,w),bool)
+    Ps,Us=spots(b.F[src],fine); tree=cKDTree(Ps); mask=np.zeros((h,w),'u1'); pos=np.zeros((h,w,3),'f'); got=np.zeros((h,w),bool)
     for f in b.F[bad]:
         q=uv[f]; lo=np.floor(q.min(0)).astype(int)-1; hi=np.ceil(q.max(0)).astype(int)+1
         if (hi-lo).max()>w//4: continue

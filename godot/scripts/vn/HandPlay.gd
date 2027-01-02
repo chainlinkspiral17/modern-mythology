@@ -455,7 +455,7 @@ func _moment(m: Dictionary) -> Array:
 
 ## a hand that is still on its way when it is told something else doesn't stop first: the old way melts into the new one
 func _melt(n: Dictionary, m: Dictionary) -> void:
-	if not m.is_empty() and float(m.get("t", 9.0)) < float(m.get("takes", 0.0)) - 0.02 and float(n["takes"]) > 0.12:
+	if not m.is_empty() and not m.has("slip") and float(m.get("t", 9.0)) < float(m.get("takes", 0.0)) - 0.02 and float(n["takes"]) > 0.12:      # (one that was just led to another place sets off from where it is)
 		var was := m.duplicate()
 		was.erase("under")
 		n["under"] = was

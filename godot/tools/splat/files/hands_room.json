@@ -127,10 +127,104 @@
    "v": 2
   },
   "assets/3d/characters/heroes/hands/van_man_b_live.glb": {
-   "size": 14753536,
-   "md5": "52b2a9b25caf62c5d489b51ee4af00dd",
-   "parts": 3,
-   "v": 2
+   "size": 17192724,
+   "md5": "8291cf30d3b3dd3a8bbaa652e3918f80",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/hands/claire_moyer_live.glb": {
+   "size": 12511060,
+   "md5": "1897ba573f7ac47432d077a60b7d2674",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/bianca_miller_live.glb": {
+   "size": 14713952,
+   "md5": "c0e8d75ba3e52c6067a2264c647a6ea9",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/hands/ben_kowalski_live.glb": {
+   "size": 13791248,
+   "md5": "d6447fad43808199a5d57b75fd89580b",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/linda_caldwell_live.glb": {
+   "size": 14620504,
+   "md5": "53835eab76642494416429da845d97cb",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/hands/jesse_henderson_live.glb": {
+   "size": 13474320,
+   "md5": "5200b377315e10900a3b77b39351cddd",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/sam_miller_night_live.glb": {
+   "size": 14361352,
+   "md5": "b81f275da4c2828b07e8ee64145efce1",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/hands/sam_miller_work_live.glb": {
+   "size": 13916684,
+   "md5": "e51c66a3710ba048497445347d313f1b",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/hands/rick_comics_live.glb": {
+   "size": 15918956,
+   "md5": "fe93b4eeda66af70f58a1df66ebad540",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/hands/jen_kwik_live.glb": {
+   "size": 11339416,
+   "md5": "e162b92a1b22d895c409ae284567da75",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/hal_bindery_live.glb": {
+   "size": 16949984,
+   "md5": "69d8ab2fb3f21739a8fa95383523c85f",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/hands/chief_miller_live.glb": {
+   "size": 10777244,
+   "md5": "d787da4f7dadc92764e2e895c4848dd7",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/graciela_ramos_live.glb": {
+   "size": 12533692,
+   "md5": "ab86b6826e0b9f09574eddcfa696af83",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/skip_donnelly_live.glb": {
+   "size": 7818584,
+   "md5": "3d5d066a3a7a16223fa77eb5f634b12c",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/thomas_ackerly_live.glb": {
+   "size": 14063360,
+   "md5": "c344483cb0b74fe613b99915cab719ae",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/hands/floral_woman_live.glb": {
+   "size": 10911832,
+   "md5": "e87066f70f413d5224f1afae28738bb4",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/van_man_a_live.glb": {
+   "size": 15664284,
+   "md5": "7cd37a35e7573cb4f78abc8499299daa",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/hands/kwik_customer_live.glb": {
+   "size": 7012588,
+   "md5": "cdb0bed90747574f68e0d3d60db9bb71",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/maya_daigle_live.glb": {
+   "size": 28190436,
+   "md5": "db7c25fac8ccf2c065c698c5db1af3b1",
+   "parts": 5
+  },
+  "assets/3d/characters/heroes/hands/jim_henderson_live.glb": {
+   "size": 12716296,
+   "md5": "8413c2ff76f441d5f89ee71316b3c81c",
+   "parts": 2
   }
  }
 }

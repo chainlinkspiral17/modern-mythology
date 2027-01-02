@@ -17,6 +17,11 @@ def go(b,V,F,c,nb,say=print):
     N=np.zeros_like(P); [np.add.at(N,f[:,a],nr) for a in range(3)]; N=unit(N)
     X=V[:,:3]; ce=X[F].mean(1); kd=b.kind; skin=np.zeros(len(V),bool); skin[:len(kd)]=kd==c['skin']; sf=skin[F].sum(1)>=2; h=plane(ce); near=np.abs(ce[:,0])<.135*k
     off=(~sf)&near&(h>.0015)&(ce[:,1]<1.66*k)&(np.hypot(ce[:,0]/k/(hw+.10),(ce[:,2]/k-zc)/(hd+.06))<1); r=np.hypot(ce[:,0]/k/(hw-.003),(ce[:,2]/k-zc-.004)/(hd-.002)); rr_=np.hypot(ce[:,0]/k/.0625,(ce[:,2]/k+.040)/.0635); off|=sf&(ce[:,1]>(yf-.02)*k)&(ce[:,1]<1.612*k)&(rr_>1)&(ce[:,2]<.022*k); off|=(~sf)&near&(ce[:,1]>1.585*k)&(ce[:,1]<1.70*k)&(h>.0015)
+    # hair that hangs over the collar stays; what lay behind the old collar (the nape in shards, slivers of hair and lining) goes, and the new neck shows there instead
+    if c.get('hair') is not None:
+        ha=np.zeros(len(V),bool); ha[:len(kd)]=kd==c['hair']; hf=ha[F].sum(1)>=2; e_=np.linalg.norm(X[F]-X[np.roll(F,1,1)],axis=2).max(1)/k; back=(ce[:,2]<-.050*k)&(ce[:,1]>1.50*k)&(np.abs(ce[:,0])<.10*k)
+        off&=~(hf&(e_<.014)); off|=back&hf&(e_>=.014)&(ce[:,1]<1.625*k); off|=(ce[:,2]<-.030*k)&(ce[:,1]>1.50*k)&(np.abs(ce[:,0])<.10*k)&(e_>=.040)&(ce[:,1]<1.650*k)&(np.hypot(ce[:,0]/k,ce[:,2]/k+.040)>.050); off|=back&~hf&(ce[:,1]>(yb-.005)*k)&(ce[:,1]<1.634*k)&(np.hypot(ce[:,0]/k,ce[:,2]/k+.040)>.050)
+        say('hair kept over the collar:',int((hf&(ce[:,1]<1.66*k)&near).sum()),'nape shards off:',int((back&off&~hf).sum()))
     say('collar: shreds taken off',int((off&~sf).sum()),'cloth',int((off&sf).sum()),'skin'); W=np.zeros((len(P),nb)); W[:,g.id['chest']]=.78; W[:,g.id['neck']]=.22
     rng=np.random.default_rng(5); base_=np.array(c['colour'],'f'); im=np.zeros((96,512,3),'f')+cv2.cvtColor(base_.reshape(1,1,3),cv2.COLOR_LAB2BGR)*255; im*=1+.06*cv2.GaussianBlur(rng.normal(0,1,(96,512)).astype('f'),(0,0),1.1)[...,None]; im[60:66]*=.86      # a rib near its edge
     # the neck inside it, whole from the collar up to under the jaw

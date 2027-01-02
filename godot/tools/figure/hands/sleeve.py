@@ -47,7 +47,7 @@ def swap_side(b,bad,x0,y0,y1,say=print):
     n0=len(b.P); b.P=np.r_[b.P,b.P*[-1,1,1]]; b.N=np.r_[b.N,b.N*[-1,1,1]]; b.U=np.r_[b.U,b.U]; b.W=np.r_[b.W,b.W[:,sw]]; b.col=np.r_[b.col,b.col]; b.kind=np.r_[b.kind,b.kind]; F=np.r_[b.F[~off],b.F[on][:,::-1]+n0]; use,inv=np.unique(F,return_inverse=True); b.F=inv.reshape(-1,3)
     for n_ in('P','N','U','W','col','kind'): setattr(b,n_,getattr(b,n_)[use])
     say('coat side',bad,'mirrored: off',int(off.sum()),'on',int(on.sum()))
-def swap_arm(b,bad,good,pit,shift=(0,0,0),say=print):
+def swap_arm(b,bad,good,pit,shift=(0,0,0),half=None,say=print):
     """an arm that came out of the sculpting spoilt is taken off, and the other one put there, mirrored, with its bones"""
     import solid_body as sb; g=b.g; k=b.tall/1.9; x_=1. if bad=='_l' else -1.; sh=np.array(shift,float)*k; mir=lambda p:np.asarray(p)*[-1,1,1]+sh
     N_=g.J['nodes']; par={N_[c]['name']:n_['name'] for n_ in N_ for c in n_.get('children',[])}; own=sb.arm_bones(g,good); names=[n for n in g.names if n.endswith(good) and g.id[n] in own]; mv={n[:-2]+bad:mir(g.at[g.id[n]]) for n in names if n[:-2]+bad in g.id}
@@ -57,12 +57,27 @@ def swap_arm(b,bad,good,pit,shift=(0,0,0),say=print):
     take=(aw[b.F]>.5).any(1); off=(ab[b.F]>.5).any(1)|((cf[:,0]*x_>pit[0]*k+.012*k)&(cf[:,1]<pit[1]*k+.02*k)&(cf[:,1]>E[1]-.06*k)); g.bones({n:(par[n],p) for n,p in order})
     # and what is now missing round that shoulder comes from the good one too
     cm=mir(cf); have=cKDTree(np.r_[cf[~off],cm[take]]); more=~take&(cf[:,0]*-x_>.105*k)&(cf[:,1]>E[1]-.10*k)&(cf[:,1]<1.56*k)&(aw[b.F]<=.5).all(1); z_=np.where(more)[0]; d_=have.query(cm[z_])[0]; add=z_[d_>.0045*k]; take[add]=True; say('and of that shoulder',len(add))
+    if half:      # and the whole half of the shirt with it, from so far out and between these heights: nothing of the spoilt one stays behind
+        y_=(cf[:,1]>half[1]*k)&(cf[:,1]<half[2]*k); hr=b.kind[b.F]; no=(hr==sb.HAIR).any(1); hx=half[0]+.03*((cf[:,1]>1.535*k)&((cf[:,2]>-.135*k)|(cf[:,1]>1.56*k))); off|=y_&~no&(cf[:,0]*x_>hx*k); take|=y_&~no&(cf[:,0]*-x_>(hx-np.where(cf[:,2]>0,.012,.040))*k)
     sw=np.arange(b.W.shape[1])
     for n,i in g.id.items():
         m=n[:-2]+('_r' if n.endswith('_l') else '_l'); sw[i]=g.id[m] if n[-2:] in('_l','_r') and m in g.id and i<len(sw) else i
     n0=len(b.P); b.P=np.r_[b.P,mir(b.P)]; b.N=np.r_[b.N,b.N*[-1,1,1]]; b.U=np.r_[b.U,b.U]; b.W=np.r_[b.W,b.W[:,sw]]; b.col=np.r_[b.col,b.col]; b.kind=np.r_[b.kind,b.kind]; F=np.r_[b.F[~off],b.F[take][:,::-1]+n0]; use,inv=np.unique(F,return_inverse=True); b.F=inv.reshape(-1,3)
     for n_ in('P','N','U','W','col','kind'): setattr(b,n_,getattr(b,n_)[use])
     say('arm',bad,'taken from',good,': off',int(off.sum()),'on',int(take.sum()))
+    if half:      # where the two halves meet they must move as one: the same bones for both, by where a point is and not by which half it belongs to
+        new=(use>=n0); cl=(b.kind!=sb.HAIR); un,iv=np.unique(np.round(b.P,6),axis=0,return_inverse=True); iv=iv.ravel(); f_=iv[b.F]; e_=np.sort(np.r_[f_[:,[0,1]],f_[:,[1,2]],f_[:,[2,0]]],1); eu,ec=np.unique(e_,axis=0,return_counts=True); rim=np.zeros(len(un),bool); rim[eu[ec==1].ravel()]=True; rim=rim[iv]; yy=(b.P[:,1]>(half[1]-.02)*k)&(b.P[:,1]<(half[2]+.02)*k); xx=np.abs(b.P[:,0]*x_-half[0]*k)<.022*k
+        # the halves of a sculpted back are never quite alike: the new one goes four centimetres under the other, and is led to where that lies
+        fr=b.P[:,0]*x_/k-half[0]; ov=np.where(new&cl&yy&(fr>-.045)&(fr<.004))[0]; o_=np.where(~new&cl&yy&(fr>-.075))[0]; fo=np.c_[b.P[o_]*[.6,1,1],b.N[o_]*.05*k]; h_,j_=cKDTree(fo).query(np.c_[b.P[ov]*[.6,1,1],b.N[ov]*.05*k],k=6); w_=1/(h_+.002*k); w_/=w_.sum(1)[:,None]
+        no_=b.N[o_]; go=((b.P[o_[j_]]-b.P[ov][:,None])*no_[j_]).sum(2)[...,None]*no_[j_]; go=(go*w_[...,None]).sum(1); ok=h_[:,0]<.08*k; say('the seam:',int(ok.sum()),'points, apart by',np.percentile(np.linalg.norm(go[ok],axis=1)/k,(50,90,100)).round(3)); ov,go=ov[ok],go[ok]
+        v_=np.where(new&cl)[0]; q_=cKDTree(b.P[ov]).query(b.P[v_],k=40); w_=np.exp(-(q_[0]/(.010*k+q_[0][:,:1]*.5))**2)+1e-12; mv_=(go[q_[1]]*w_[...,None]).sum(1)/w_.sum(1)[:,None]; u_=np.clip(1-np.maximum(q_[0][:,0]-.01*k,0)/(.10*k),0,1); dn=np.clip((-fr[v_]+.004)/.02,0,1)*np.where(b.P[v_][:,2]>0,.006,.0022)*k; b.P[v_]+=mv_*(u_*u_*(3-2*u_))[:,None]-b.N[v_]*dn[:,None]*yy[v_][:,None]
+        if len(half)>3:      # what is printed on one side only: on the new side plain cloth from a little way off
+            cn=b.P[b.F].mean(1); nf=new[b.F].all(1); z_=np.where(nf&half[3](cn/k))[0]; so=np.where(nf&~half[3](cn/k)&cl[b.F].all(1))[0]; t_=cKDTree(cn[so]).query(half[4](cn[z_]/k)*k if callable(half[4]) else cn[z_]+np.array(half[4])*k)[1]; m0=len(b.P); uu=b.U[b.F[so[t_]]].reshape(-1,2); fv=b.F[z_].ravel()
+            for n_ in('P','N','W','col','kind'): setattr(b,n_,np.concatenate([getattr(b,n_),getattr(b,n_)[fv]]))
+            b.U=np.r_[b.U,uu]; b.F=b.F.copy(); b.F[z_]=np.arange(m0,m0+len(fv)).reshape(-1,3); new=np.r_[new,new[fv]]; say('printed on one side only:',len(z_))
+        cl=(b.kind!=sb.HAIR); A=cKDTree(b.P[~new&cl]); B=cKDTree(b.P[new&cl]); d_=np.where(new,A.query(b.P)[0],B.query(b.P)[0])/k; near=cl&(d_<.055)&(b.P[:,1]>(half[1]-.05)*k)&(b.P[:,1]<(half[2]+.05)*k)
+        c_=np.where(cl&(d_<.09))[0]; q=cKDTree(b.P[c_]).query(b.P[near],k=90); w_=np.exp(-(q[0]/(.018*k))**2)+1e-9; mean=(b.W[c_][q[1]]*w_[...,None]).sum(1)/w_.sum(1)[:,None]; u_=np.clip(1-(d_[near]-.012)/.043,0,1); u_=(u_*u_*(3-2*u_))[:,None]; b.W[near]=b.W[near]*(1-u_)+mean*u_
+        say('the halves move as one:',int(near.sum()),'points')
 def pits(b,y,say=print):
     """how far out each armpit is: where sleeve and side part, a little below it (a sculpted figure is seldom the same left and right)"""
     import sys,solid_body as sb; k=b.tall/1.9; out={}
@@ -141,7 +156,7 @@ def bake(b,G,N,keep,good,px,say=print):
     im,far=paint_from(b,Q,Nq,keep,good,H,W,px); say('baked %dx%d, %.1f %% with nothing near'%(W,H,100*far.mean())); return np.clip(im,0,255).astype('u1'),v/v[-1]
 def noskin(im,st,say=print):
     """what of the arm's own colour came along into the sleeve's picture goes: filled from the cloth round it"""
-    if 'cloth' not in st: return im
+    if 'cloth' not in st or st.get('plaid'): return im      # a check has lines the colour of skin
     Lb=cv2.cvtColor(im.astype('f')/255,cv2.COLOR_BGR2LAB); Lb=cv2.GaussianBlur(Lb,(0,0),1.2); C=[c for c in np.atleast_2d(np.array(st['cloth'],float))]+([np.array(st['tip'],float)] if st.get('tip') else []); s_=np.array(st['skin'],float); ds=np.hypot(Lb[...,1]-s_[1],Lb[...,2]-s_[2]); dc=np.min([np.hypot(Lb[...,1]-c[1],Lb[...,2]-c[2]) for c in C],0); gap=min(np.hypot(c[1]-s_[1],c[2]-s_[2]) for c in C)
     if gap<9: return im      # a cloth the colour of skin can't be told from it
     bad=(ds<dc*1.15).astype('u1'); bad=cv2.morphologyEx(bad,cv2.MORPH_OPEN,np.ones((3,3),'u1')); bad=cv2.dilate(bad,np.ones((11,11),'u1')); part=bad.mean(); say('skin in the sleeve taken out: %.1f %%'%(100*part))

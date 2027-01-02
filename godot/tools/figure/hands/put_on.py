@@ -9,7 +9,7 @@ WHO={'elicia':who(.236,(.155,1.396),(36,-1,-9),(65,14,17),stain=[(lambda c:(np.a
 'dante_dambrosio':who(.050,(.188,1.385),WHITE,(53,14,11),bare=.243,side=(8,0,2),vest=.018,joint=.060,pad=0,age=.85,muscle=.55,weight=.45,thick=.2),
 'sammy':who(-.028,(.166,1.374),(96,0,0),(61,18,16),bare=.243,side=(8,0,0),vest=.018,joint=.060,pad=0,age=.9,muscle=.45,weight=.45,thick=.15),
 'gloria_reyes':who(.018,(.150,1.392),(90,-1,5),(64,15,20),bare=.232,joint=.058,pad=0,hole={'_l':(.185,.01,.268),'_r':(.0,0,.238)},knit=((.0,1.09,-.30),(.24,1.42,.02)),swap=('_l','_r',(.169,1.392),(0,0,-.026)),fresh=.034,strap=[dict(path=[(.118,1.425,.020),(.136,1.397,.004),(.158,1.370,-.001),(.168,1.345,-.002),(.169,1.320,-.001),(.165,1.295,.000),(.162,1.270,.001),(.160,1.245,.001),(.159,1.220,.001),(.161,1.195,.001),(.160,1.165,.001),(.161,1.135,.001),(.163,1.112,.002)],wide=.038,colour=(166,184,192),off=.0050,grain=.05,stitch=.86,drop=[((.150,1.148,-.016),(.195,1.192,.017)),((.110,1.092,-.170),(.21,1.145,.03),30),((-.21,1.092,-.170),(-.110,1.145,.03),30)]),dict(path=[(.163,1.137,.006),(0.175, 1.137, -0.021), (0.183, 1.138, -0.059), (0.18, 1.138, -0.104), (0.14, 1.14, -0.167), (0.077, 1.146, -0.191), (0.014, 1.151, -0.205)],wide=.040,colour=(212,221,223),off=.0025,grain=.03,stitch=.88),dict(path=[(-0.171, 1.137, -0.021), (-0.177, 1.138, -0.057), (-0.169, 1.138, -0.097), (-0.125, 1.14, -0.149), (-0.073, 1.146, -0.199), (-0.015, 1.151, -0.217)],wide=.040,colour=(212,221,223),off=.0025,grain=.03,stitch=.88)],**{**WOMAN,'muscle':.5}),
-'van_man_b':who(-.055,(.150,1.440),(18,2,-11),(63,16,19),bare=.262,bias=-28,collar=dict(front=(.024,1.547),back=(-.136,1.603),half=.070,open=.20,colour=(18,2,-11),skincolour=(63,18,24)),joint=.058,pad=0,muscle=.6,weight=.55,thick=.25),
+'van_man_b':who(-.055,(.150,1.440),(18,2,-11),(63,16,19),patch=[(lambda c:(np.abs(c[:,0])>.11)&(c[:,1]>1.19)&(c[:,1]<1.29)&(c[:,2]<-.07),(0,.085,0))],glue=lambda p:(np.abs(p[:,0])>.09)&(np.abs(p[:,0])<.23)&(p[:,1]>1.10)&(p[:,1]<1.29)&(p[:,2]<-.07),bare=.262,bias=-28,collar=dict(front=(.024,1.547),back=(-.136,1.603),half=.070,open=.20,colour=(18,2,-11),skincolour=(63,18,24)),odd=True,joint=.058,pad=0,muscle=.6,weight=.55,thick=.25),
 'hector':who(.121,(.188,1.375),[(88,0,4),(74,3,9),(62,4,11)],(50,20,15),side=[(88,0,4),(76,2,8)],bare=.250,joint=.060,pad=0,muscle=.6,weight=.55,thick=.2),
 'antonio':who(.246,(.185,1.360),(91,0,5),(49,16,15),side=(88,0,5),elbow=.290,joint=.062,pad=0,muscle=.55,weight=.6,thick=.25,age=.7),
 'jimmy_daigle':who(-.025,(.215,1.385),(85,1,-15),(70,24,22),swap=('_r','_l',(.215,1.385)),bare=.250,joint=.058,pad=0,muscle=.6,weight=.6,thick=.25),
@@ -24,21 +24,23 @@ WHO={'elicia':who(.236,(.155,1.396),(36,-1,-9),(65,14,17),stain=[(lambda c:(np.a
 'mackenzie':who(.222,(.165,1.392),(30,5,-10),(77,17,21),fore=.1230,tip=(46,-15,7),tipfrom=.125,bracelet='l',joint=.056,pad=0,**{**WOMAN,'muscle':.45}),
 'claire_moyer':who(.196,(.166,1.385),(46,-12,18),(70,18,24),fore=.1230,joint=.056,unbend=('_l','_r'),pad=0,folds=.5,**{**WOMAN,'muscle':.45}),
 'bianca_miller':who(.226,(.184,1.358),(26,-15,13),(68,15,19),tone=(70,16,20),fore=.1230,joint=.056,pad=0,folds=.5,**{**WOMAN,'age':.5}),
-'thomas_ackerly':who(.262,(.185,1.420),(19,1,-11),(63,20,20),joint=.060,close=.6,folds=.7,age=.5,muscle=.55,weight=.5,thick=.2),
-'jim_henderson':who(-.085,(.172,1.398),(95,1,1),(65,20,19),bare=.245,joint=.058,pad=0,age=.7,muscle=.5,weight=.45,thick=.2),
-'kwik_customer':who(-.055,(.150,1.445),(75,-7,-16),(63,16,19),bare=.262,bias=-28,joint=.058,pad=0,age=.9,muscle=.5,weight=.55,thick=.2),
-'van_man_a':who(-.055,(.150,1.445),(18,2,-11),(63,16,19),bare=.262,bias=-28,collar=dict(front=(.024,1.547),back=(-.136,1.603),half=.070,open=.20,colour=(18,2,-11),skincolour=(63,18,24)),joint=.058,pad=0,muscle=.6,weight=.55,thick=.25),
+'thomas_ackerly':who(.262,(.185,1.420),(19,1,-11),(63,20,20),legs=(.74,.86,.078,.080),joint=.060,close=.6,folds=.7,age=.5,muscle=.55,weight=.5,thick=.2),
+'jim_henderson':who(-.085,(.172,1.398),(95,1,1),(65,20,19),press=(1,.78,.965,.085,-.005),patchz=(-.035,.045),patchy=(.862,.962),crumbs=True,trim=lambda c:((c[:,0]>.2005)&(c[:,1]>.945)&(c[:,1]<1.045)&(np.abs(c[:,2])<.065))|((c[:,0]>.193)&(c[:,1]>.822)&(c[:,1]<.862)&(c[:,2]>.035)),bare=.245,joint=.058,pad=0,age=.7,muscle=.5,weight=.45,thick=.2),
+'kwik_customer':who(-.055,(.150,1.445),(75,-7,-16),(63,16,19),patch=[(lambda c:(np.abs(c[:,0])>.11)&(c[:,1]>1.19)&(c[:,1]<1.29)&(c[:,2]<-.07),(0,.085,0))],bare=.262,bias=-28,odd=True,joint=.058,pad=0,age=.9,muscle=.5,weight=.55,thick=.2),
+'van_man_a':who(-.055,(.150,1.445),(18,2,-11),(63,16,19),nape=1.650,patch=[(lambda c:(np.abs(c[:,0])>.11)&(c[:,1]>1.19)&(c[:,1]<1.29)&(c[:,2]<-.07),(0,.085,0))],glue=lambda p:(np.abs(p[:,0])>.09)&(np.abs(p[:,0])<.23)&(p[:,1]>1.10)&(p[:,1]<1.29)&(p[:,2]<-.07),bare=.262,bias=-28,collar=dict(front=(.024,1.547),back=(-.136,1.603),half=.070,open=.20,colour=(18,2,-11),skincolour=(63,18,24)),odd=True,joint=.058,pad=0,muscle=.6,weight=.55,thick=.25),
 'rick_comics':who(.236,(.190,1.392),(34,-5,-6),(62,20,20),joint=.060,close=.5,folds=.6,age=.8,muscle=.55,weight=.5,thick=.25),
 'ben_kowalski':who(.263,(.196,1.415),(26,0,4),(67,18,21),joint=.060,close=.5,folds=.6,age=.3,muscle=.6,weight=.5,thick=.25),
-'chief_miller':who(-.060,(.222,1.400),(35,3,-3),(60,20,20),tone=(62,19,20),bare=.245,bias=-35,joint=.060,pad=0,age=.7,muscle=.65,weight=.65,thick=.4),
-'skip_donnelly':who(-.080,(.165,1.400),(36,49,20),(78,16,23),bare=.240,swap=('_r','_l',(.165,1.400)),joint=.058,pad=0,age=.4,muscle=.5,weight=.45,thick=.2),
+'chief_miller':who(-.060,(.222,1.400),[(35,3,-3),(22,2,-18),(52,0,-14),(74,3,3),(56,8,14)],(60,20,20),side=[(35,3,-3),(22,2,-18),(52,0,-14),(74,3,3),(56,8,14)],plaid=True,hole={'_l':(0,0,.190,1),'_r':(0,0,.190,1)},tone=(62,19,20),bare=.245,bias=-35,joint=.060,pad=0,age=.7,muscle=.65,weight=.65,thick=.4),
+'skip_donnelly':who(-.080,(.165,1.400),(36,49,20),(78,16,23),side=(61,-3,1),half=(.075,1.065,1.66,lambda c:(c[:,0]<-.01)&(c[:,0]>-.14)&(c[:,1]>1.440)&(c[:,1]<1.545)&(c[:,2]>0),lambda q:np.c_[-.045+(q[:,0]+.07)*.3,q[:,1]-.16,q[:,2]]),hole={'_l':(0,0,.20,1),'_r':(0,0,.20,1)},even=(lambda p:np.clip((p[:,1]-1.15)/.06,0,1)*np.clip((.135-np.abs(p[:,0]))/.03,0,1)*np.clip((-.03-p[:,2])/.03,0,1),.045),bare=.240,swap=('_r','_l',(.165,1.400)),joint=.058,pad=0,age=.4,muscle=.5,weight=.45,thick=.2),
 'jen_kwik':who(-.155,(.190,1.380),(41,63,37),(77,17,23),bare=.235,fresh=.060,joint=.055,pad=0,**{**WOMAN,'muscle':.45,'weight':.5}),
 'linda_caldwell':who(.245,(.190,1.368),(28,23,9),(68,24,21),fore=.1230,joint=.055,close=.4,folds=.6,**{**WOMAN,'age':.85}),
 'jesse_henderson':who(-.118,(.165,1.362),(42,49,15),(64,16,13),bare=.240,joint=.056,pad=0,age=.1,muscle=.4,weight=.35,thick=.1),
-'maya_daigle':who(.108,(.152,1.376),(6,0,0),(72,18,22),bare=.235,fresh=.060,joint=.055,pad=0,**{**WOMAN,'age':.15}),
-'sam_miller_work':who(-.170,(.150,1.376),(62,-1,-9),(73,19,25),bare=.235,fresh=.060,joint=.055,pad=0,**{**WOMAN,'age':.15}),
+'maya_daigle':who(.108,(.152,1.376),(6,0,0),(72,18,22),swap=('_l','_r',(.152,1.376)),soft=(.90,1.16,.05),stump=(1.09,1.22,.13),bare=.235,fresh=.060,odd=True,joint=.055,pad=0,**{**WOMAN,'age':.15}),
+'sam_miller_work':who(-.170,(.150,1.376),[(62,19,-12),(64,25,-12),(55,-6,-27),(56,-8,-33),(50,-4,-28)],(73,19,25),bare=.235,fresh=.060,joint=.055,pad=0,**{**WOMAN,'age':.15}),
 'sam_miller_night':who(-.150,(.145,1.366),(74,0,5),(73,19,25),bare=.235,joint=.055,pad=0,**{**WOMAN,'age':.15}),
-'graciela_ramos':dict(arm=.262,bracelet='r',joint=.055,pad=0,**{**WOMAN,'age':.9,'weight':.55}),
+'hal_bindery':who(-.105,(.235,1.385),[(33,-2,-22),(48,-10,10),(80,4,26),(58,40,36),(25,0,-16),(62,8,20)],(62,19,22),recloth=[(lambda c:(c[:,2]>.10)&(((np.abs(np.abs(c[:,0])-.097)<.032)&(np.abs(c[:,1]-.987)<.009))|((np.abs(np.abs(c[:,0])-.058)<.007)&(c[:,1]>.880)&(c[:,1]<1.035))),(8,0,-2))],plaid=13,patch=[(lambda c:(c[:,0]>.17)&(c[:,1]>.892)&(c[:,1]<1.085)&(c[:,2]>-.20)&(c[:,2]<.065),(lambda Q:np.c_[np.sign(Q[:,0])*np.clip(.055+(Q[:,2]+.20)*.85,.02,.30),Q[:,1],np.full(len(Q),-.36)])),(lambda c:(c[:,0]<-.17)&(c[:,1]>.892)&(c[:,1]<1.115)&(c[:,2]>-.235)&(c[:,2]<.065),(lambda Q:np.c_[np.sign(Q[:,0])*np.clip(.055+(Q[:,2]+.20)*.85,.02,.30),Q[:,1],np.full(len(Q),-.36)]))],side=[(33,-2,-22),(48,-10,10),(80,4,26),(58,40,36),(25,0,-16)],hole={'_l':(0,0,.190,1),'_r':(0,0,.190,1)},bare=.236,joint=.060,pad=0,age=.85,muscle=.5,weight=.8,thick=.5),
+'floral_woman':who(.216,(.165,1.420),(33,-4,8),(79,13,20),fore=.1300,tip=(86,3,12),tipfrom=.046,watch='l',hole={'_l':(0,0,.27),'_r':(0,0,.19)},joint=.055,pad=0,close=.3,folds=.5,**{**WOMAN,'age':.95},trim=lambda c:(c[:,0]<-.178)&(c[:,0]>-.27)&(c[:,1]>1.160)&(c[:,1]<1.248)&(c[:,2]<.04)),
+'graciela_ramos':dict(flank=False,arms=dict(hem=.0,skin=(66,13,20)),stain=[(lambda c:(np.abs(c[:,0])>.17)&(c[:,1]>1.06)&(c[:,1]<1.19)&(c[:,2]>.045),(84,2,14),-13)],arm=.262,bracelet='r',joint=.055,pad=0,**{**WOMAN,'age':.9,'weight':.55}),
 'quentin_paul':dict(joint=.068,neck=(.115,1.47,1.69),sleeve=dict(pit=(.174,1.386)),sex=1,age=.55,muscle=.55,weight=.55,thick=.3,shirt=True,watch='l')}
 def ring(ph,r,n=48):
     """a smooth outline from scattered points: the outermost in each direction, then only its slow part"""
@@ -61,14 +63,37 @@ def go(path,spec,out,say=print):
     if spec.get('unbend'): import sleeve; sleeve.unbend(b,spec['unbend'],say=say)
     if spec.get('elbow'): import sleeve; sleeve.elbows(b,spec['elbow'],say=say)
     if spec.get('swapside'): import sleeve; sleeve.swap_side(b,*spec['swapside'],say=say)
-    if spec.get('swap'): import sleeve; sleeve.swap_arm(b,*spec['swap'],say=say)
+    if spec.get('swap'): import sleeve; sleeve.swap_arm(b,*spec['swap'],half=spec.get('half'),say=say)
+    from scipy.spatial import cKDTree
+    if spec.get('glue'):      # cloth on the hip that a hanging hand had taken for its own: it stays with the hip
+        ar_=sb.arm_bones(b.g,'_l')+sb.arm_bones(b.g,'_r'); w_=b.W[:,ar_].sum(1); r_=spec['glue'](b.P/K_(b))&(b.kind!=sb.HAIR); m_=np.where(r_&(w_>.001)&(w_<.6))[0]; o_=np.where(r_&(w_<=.001))[0]
+        if len(m_) and len(o_): q_=cKDTree(b.P[o_]).query(b.P[m_],k=12); v_=1/(q_[0]+.002); b.W[m_]=(b.W[o_][q_[1]]*v_[...,None]).sum(1)/v_.sum(1)[:,None]
+        say('glued to the hip:',len(m_),'points')
+    if spec.get('legs'):      # below the crotch a trouser leg is the leg's alone: what still hangs on the hips stays behind as a strand when it bends
+        y_=b.P[:,1]/K_(b); lg=[i for n_,i in b.g.id.items() if i<b.W.shape[1] and (n_.startswith(('thigh','shin','kne')))]; h_=[b.g.id[n_] for n_ in('hips','spine','root') if n_ in b.g.id]; on=b.W[:,lg].sum(1)>.5; keep_=np.clip((y_-spec['legs'][0])/(spec['legs'][1]-spec['legs'][0]),0,1); keep_=np.where(on,keep_*keep_*(3-2*keep_),1.)
+        if len(spec['legs'])>2:      # one foot before the other: where the legs part is not the middle of the body (so far out at the floor, so much less a metre up)
+            md=spec['legs'][2]-spec['legs'][3]*y_; x_=b.P[:,0]/K_(b); nx=0
+            for s1,s2,z_ in(('_r','_l',x_>md),('_l','_r',x_<md)):
+                for n_,i in list(b.g.id.items()):
+                    if i<b.W.shape[1] and n_.startswith(('thigh','shin','kne','foot','toe','ball')) and n_.endswith(s1) and n_[:-2]+s2 in b.g.id: j=b.g.id[n_[:-2]+s2]; t_=np.where(z_&(on|(y_<.3))&(y_<.84),b.W[:,i],0.)*np.clip((.84-y_)/.10,0,1); nx+=int((t_>.5).sum()); b.W[:,j]+=t_; b.W[:,i]-=t_
+            say('given back to the other leg:',nx)
+        b.W[:,h_]*=keep_[:,None]; L_s=[i for i in lg if [n_ for n_,j_ in b.g.id.items() if j_==i][0].endswith('_l')]; R_s=[i for i in lg if i not in L_s]; l_,rr=b.W[:,L_s].sum(1),b.W[:,R_s].sum(1)
+        for S_,o__ in((L_s,l_<rr),(R_s,rr<=l_)): z_=on&o__; b.W[np.ix_(z_,S_)]*=keep_[z_][:,None]
+        b.W/=np.maximum(b.W.sum(1,keepdims=True),1e-9); say('legs of their own:',int((on&(keep_<1)).sum()),'points')
+    if spec.get('soft'):      # where the hips hand over to the thigh within a finger's breadth, a loose hem springs out as a scrap when the leg bends: the hand-over is spread (from, to, how wide)
+        y_=b.P[:,1]/K_(b); y0,y1,r_=spec['soft']; tb=[i for n_,i in b.g.id.items() if i<b.W.shape[1] and n_.startswith(('thigh','hips','spine'))]; z_=np.where((y_>y0-.08)&(y_<y1+.08)&(b.W[:,tb].sum(1)>.98))[0]; Q_=b.P[z_]/K_(b); W_=b.W[np.ix_(z_,tb)]
+        u_,iv=np.unique(np.round(Q_,2),axis=0,return_inverse=True); iv=np.ravel(iv); ct=np.bincount(iv)[:,None]; C_=np.stack([np.bincount(iv,Q_[:,j]) for j in range(3)],1)/ct; M_=np.stack([np.bincount(iv,W_[:,j]) for j in range(W_.shape[1])],1)/ct
+        q_=cKDTree(C_).query(Q_,k=60); v_=np.exp(-(q_[0]/r_)**2); new=(M_[q_[1]]*v_[...,None]).sum(1)/v_.sum(1)[:,None]; f_=np.clip(np.minimum(y_[z_]-y0,y1-y_[z_])/.04,0,1)[:,None]; b.W[np.ix_(z_,tb)]=W_*(1-f_)+new*f_; b.W/=np.maximum(b.W.sum(1,keepdims=True),1e-9); say('thigh and hips spread:',len(z_),'points')
+    if spec.get('even'):      # the two halves of a back share one set of pulls: where, how wide, how far the edge of it fades
+        fn_,r_=spec['even']; Q_=b.P/K_(b); f_=np.asarray(fn_(Q_),float); z_=np.where((f_>0)&(b.kind!=sb.HAIR)&(b.kind!=sb.SKIN))[0]; u_,iv=np.unique(np.round(Q_[z_],2),axis=0,return_inverse=True); iv=np.ravel(iv); ct=np.bincount(iv)[:,None]; C_=np.stack([np.bincount(iv,Q_[z_][:,j]) for j in range(3)],1)/ct; M_=np.stack([np.bincount(iv,b.W[z_,j]) for j in range(b.W.shape[1])],1)/ct
+        q_=cKDTree(C_).query(Q_[z_],k=min(80,len(C_))); v_=np.exp(-(q_[0]/r_)**2); new=(M_[q_[1]]*v_[...,None]).sum(1)/v_.sum(1)[:,None]; b.W[z_]=b.W[z_]*(1-f_[z_][:,None])+new*f_[z_][:,None]; b.W/=np.maximum(b.W.sum(1,keepdims=True),1e-9); say('back pulled evenly:',len(z_),'points')
     nb=[]; parts=[]; rep={}
     sides=spec.get('sides',['_l','_r']); skins=[]
     # ── where the arm turns: a real shoulder joint is some 5 cm under the bone on top, 7 with a coat's padding. Lower than that, an arm that goes out to the side hangs from the armpit ──
     if spec.get('joint'):
         N_=g.J['nodes']; par={N_[c]['name']:n_['name'] for n_ in N_ for c in n_.get('children',[])}
         for side in sides:
-            S_=g.at[g.id['arm'+side]].copy(); q_=next(z for z in((np.abs(b.P[:,0]-S_[0])<r_)&(np.abs(b.P[:,2]-S_[2])<4*r_)&(b.P[:,1]>S_[1])&(b.kind!=sb.HAIR)&(b.P[:,1]<S_[1]+.16*b.tall/1.9) for r_ in(.008,.015,.03,.06)) if z.sum()>3); up_=b.P[q_][:,1].max()-S_[1]-spec['joint']*b.tall/1.9; up_=max(up_,0); at_=S_+[0,up_,0]; mv=[n_+side for n_ in('arm','delt','deltb','arma','armb') if n_+side in g.id]
+            S_=g.at[g.id['arm'+side]].copy(); q_=next((z for z in((np.abs(b.P[:,0]-S_[0])<r_)&(np.abs(b.P[:,2]-S_[2])<4*r_)&(b.P[:,1]>S_[1])&(b.kind!=sb.HAIR)&(b.P[:,1]<S_[1]+.16*b.tall/1.9) for r_ in(.008,.015,.03,.06)) if z.sum()>3),None) ; low_=q_ is None; q_=(np.abs(b.P[:,0]-S_[0])<.015)&(np.abs(b.P[:,2]-S_[2])<.05)&(b.kind!=sb.HAIR)&(b.P[:,1]>S_[1]-.10)&(b.P[:,1]<S_[1]+.01) if low_ else q_; up_=b.P[q_][:,1].max()-S_[1]-spec['joint']*b.tall/1.9; up_=up_ if low_ else max(up_,0); at_=S_+[0,up_,0]; mv=[n_+side for n_ in('arm','delt','deltb','arma','armb') if n_+side in g.id]
             old={k_:g.at[g.id[k_]].copy() for k_ in par if par[k_] in mv and k_ not in mv}; g.bones({**{k_:(par[k_],at_) for k_ in mv},**{k_:(par[k_],v_) for k_,v_ in old.items()}}); say(side,'shoulder joint %.0f mm higher'%(up_*1e3))
     joints={}
     # ── the top of the shoulder gives evenly from the neck to the sleeve, the same left and right: a pad that hinges at one line makes a ledge ──
@@ -81,6 +106,8 @@ def go(path,spec,out,say=print):
             t_=np.clip((x_-.145)/.085,0,1.15); on_=sm_(1.47,1.565,y_)*(has>.3); pd=.021*spec.get('pad',1); b.P[:,1]-=pd*k_*t_**2*on_; b.N[:,0]+=(1 if side=='_l' else -1)*(pd/.085*2*t_*on_)*b.N[:,1]; b.N/=np.maximum(np.linalg.norm(b.N,axis=1,keepdims=True),1e-9)
     if spec.get('stain'):                      # blotches another thing's paint left on a coat: (what of it, its colour, how far off counts)
         for f_,col_,far_ in spec['stain']: c_=b.P[b.F].mean(1)/K_(b); tidy.specks(b,f_(c_),np.array(col_),say,far_)
+    for f_,v_ in spec.get('patch',[]):      # what a hand that lay on the clothes left in their paint: the same cloth from a little way off
+        c_=b.P[b.F].mean(1)/K_(b); a_=b.W[:,sb.arm_bones(b.g,'_l')+sb.arm_bones(b.g,'_r')].sum(1)[b.F].max(1)<.5; f1=f_(c_)&a_; tidy.over(b,f1,a_&~f1&(c_[:,1]>.6),lambda Q,v_=v_:v_(Q/K_(b))*K_(b) if callable(v_) else Q+np.array(v_)*K_(b),say,fine=40)
     for f_,col_ in spec.get('recloth',[]): tidy.recloth(b,f_(b.P[b.F].mean(1)/K_(b)),col_,say)
     for f_,g_ in spec.get('deepen',[]): tidy.deepen(b,f_(b.P[b.F].mean(1)/K_(b)),g_,say=say)
     for f_,g_ in spec.get('creases',[]): tidy.creases(b,f_(b.P[b.F].mean(1)/K_(b)),g_,say=say)
@@ -142,7 +169,11 @@ def go(path,spec,out,say=print):
     n_bones=len(g.names); W=np.zeros((len(b.P),n_bones)); W[:,:b.W.shape[1]]=b.W; V=np.hstack([b.P,b.N,b.U,W]); F=b.F; nv0=len(V)
     dead=np.zeros(len(V),bool); pad=lambda a,n,v=0:np.r_[a,np.full(n-len(a),v,a.dtype)]
     hb=[g.id[n+sd] for sd in sides for n in('hand','fing1','fing2','thumb')]; stray=0
-    for side in ([] if spec.get('sleeve') else sides):
+    if spec.get('arms'):        # bare arms under a shawl: made new from `hem` (past the elbow, under the cloth) down, as below a short sleeve
+        for side in sides:
+            s=rep[side]; m=s['m']; e,d=m['e'],m['d']; h_=spec['arms']['hem']*K; sk=np.array(spec['arms']['skin'],float); fl_=lambda:(lambda t,o:(t,o,np.linalg.norm(V[:,:3]-e-np.outer(t,d),axis=1)))((V[:,:3]-e)@d,V[:,8:][:,m['own']].sum(1)>.3); t,on,rr=fl_(); hue=np.linalg.norm(pad(L_[:,1],len(V),sk[1])[:,None]-sk[1],axis=1)<12; is_=on&(rr<.075*K)&hue&(pad(L_[:,2],len(V),sk[2])>11); V,F,_=cut_plane(V,F,is_[F].all(1),t-h_)
+            t,on,rr=fl_(); red=pad(np.hypot(L_[:,1]-sk[1],L_[:,2]-sk[2]),len(V),0.)<14; gone=(t>h_+.0008)&on&((red&(rr<.075*K))|(rr<.06*K)&(t>.10*K)); edge=(t>h_-.0008)&on&(rr<.075*K); n0_=len(F); F=F[~((gone|edge)[F].all(1)&gone[F].any(1))]; say(side,'old arm taken off below its hem:',n0_-len(F))
+    for side in ([] if spec.get('sleeve') or spec.get('arms') else sides):
         s=rep[side]; m=s['m']; e,d,A=m['e'],m['d'],s['A']; rel=V[:,:3]-e; t=rel@d; x,z=rel@A[:,0],rel@A[:,2]; r=np.hypot(x,z); ph=np.arctan2(z,x); on=V[:,8:][:,m['own']].sum(1)>.5; cut=s['hem']-.0025; nearhem=on&(t>s['hem']-.03)&(t<s['hem'])&(np.linalg.norm(pad(np.linalg.norm(L_-s['cloth'],axis=1),len(V),0.)[:,None],axis=1)<25); R=ring(ph[nearhem],r[nearhem]); s['R']=R
         arm=on[F].any(1); V,F,_=cut_plane(V,F,arm,t-cut)
         rel=V[:,:3]-e; t=rel@d; x,z=rel@A[:,0],rel@A[:,2]; r=np.hypot(x,z); ph=np.arctan2(z,x); on=V[:,8:][:,m['own']].sum(1)>.5
@@ -182,10 +213,14 @@ def go(path,spec,out,say=print):
     if spec.get('lined'):        # behind a rag in the cloth there is cloth, never the room: this stretch gets an inner side
         lo_,hi_=[np.array(q_)*K for q_ in spec['lined']]; c_=V[F][:,:,:3].mean(1); q_=((c_>lo_)&(c_<hi_)).all(1); u_,g_=np.unique(F[q_],return_inverse=True); n_=V[u_].copy(); n_[:,:3]-=n_[:,3:6]*.004; F=np.r_[F,g_.reshape(-1,3)[:,::-1]+len(V)]; V=np.vstack([V,n_]); say('lined:',int(q_.sum()),'pieces')
     sleeves=[]; bares=[]
+    if spec.get('arms'):
+        import sleeve; b0=b.W; b.W=np.pad(b.W,((0,0),(0,n_bones-b.W.shape[1])))
+        for side in sides: s=rep[side]; m=s['m']; m.update(A=s['A'],w=w,lab=L_); sk=np.array(spec['arms']['skin'],float); bares.append(sleeve.bare(b,side,m,spec['arms']['hem']*K,lambda y:wristring(y),lambda L,X=None,sk=sk:np.hypot(L[...,1]-sk[1],L[...,2]-sk[2])<spec['arms'].get('reach',13),tone*np.array([.97,.985,1.]),say,roof=None,fresh=spec.get('fresh'))); s.pop('R',None)
+        b.W=b0
     if spec.get('sleeve'):
         import sleeve; b0=b.W; b.W=np.pad(b.W,((0,0),(0,n_bones-b.W.shape[1]))); hemt=min(s_['hem'] for s_ in rep.values()) if not st else st['hem']*b.tall/1.9; ya=np.abs(HV[:,1]+.012)<.007; wr_=ring(np.arctan2(HV[ya,2],HV[ya,0]),np.hypot(HV[ya,0],HV[ya,2]))
         for side in sides:
-            s=rep[side]; m=s['m']; m.update(A=s['A'],w=w); x_=1 if side=='_l' else -1; s['hem']=hemt; z=sleeve.go(b,side,m,hemt,wr_,pit_(side),say,st=dict(st,good=(lambda L,X,f=nearer(st['cloth'],st['skin'],st.get('bias',0)),f2=nearer(st['tip'],st['skin'],8) if st.get('tip') else None,e_=m['e'],d_=m['d']:f(L)|(f2(L)&((X-e_)@d_>hemt-st['tipfrom']*K)) if f2 else f(L))) if st else None); sleeves.append(z)
+            s=rep[side]; m=s['m']; m.update(A=s['A'],w=w); x_=1 if side=='_l' else -1; s['hem']=hemt; z=sleeve.go(b,side,m,hemt,wr_,pit_(side),say,st=dict(st,plaid=spec.get('plaid'),good=(lambda L,X,sk_=np.array(st['skin'],float) if st else 0,f_=0 if spec.get('plaid') is True else spec.get('plaid') or 0:np.linalg.norm(L-sk_,axis=1)>f_) if spec.get('plaid') else (lambda L,X,f=nearer(st['cloth'],st['skin'],st.get('bias',0)),f2=nearer(st['tip'],st['skin'],8) if st.get('tip') else None,e_=m['e'],d_=m['d']:f(L)|(f2(L)&((X-e_)@d_>hemt-st['tipfrom']*K)) if f2 else f(L))) if st else None); sleeves.append(z)
             if st and st.get('bare'): m['lab']=L_; bares.append(sleeve.bare(b,side,m,hemt,lambda y:wristring(y),lambda L,X=None:(~nearer(st['cloth'],st['skin'])(L))&(np.linalg.norm(L-np.array(st['skin'],float),axis=1)<spec.get('reach',30)),tone*np.array([.97,.985,1.]),say,roof=z['rings'][min(25,len(z['rings'])-8):],fresh=spec.get('fresh')))
             a_=V[:,8:][:,m['own']].sum(1); P_=V[:,:3]; py=pit_(side)[1]; low_=(a_>.5)&(P_[:,1]<py+.03*b.tall/1.9); F=F[~low_[F].any(1)]; d_=(V[:,:3]-z['o0'])@z['n0']; cap=(V[:,0]*x_>.10)&(V[:,1]>py-.005); V,F,_=cut_plane(V,F,cap[F].all(1),d_)
             d_=(V[:,:3]-z['o0'])@z['n0']; a_=V[:,8:][:,m['own']].sum(1); left=(d_>.0005)&(V[:,0]*x_>.10)&(a_>.05)&(V[:,1]>.9); F=F[~left[F].all(1)]; V,F=flank.skirt(V,F,(np.abs(d_)<3e-4)&(V[:,0]*x_>.10)&(V[:,1]>py-.005),.006); rl=z['hemring']-m['e']; rl-=np.outer(rl@m['d'],m['d']); s['R']=ring(np.arctan2(rl@s['A'][:,2],rl@s['A'][:,0]),np.linalg.norm(rl,axis=1))
@@ -194,7 +229,7 @@ def go(path,spec,out,say=print):
     WW/=np.maximum(WW.sum(1,keepdims=True),1e-9); say('points that were tied to a hand:',stray)
     # ── the open end of each sleeve: its own edge, turned in ──
     add=[]; n=len(V)
-    for side in ([] if spec.get('sleeve') else sides):
+    for side in ([] if spec.get('sleeve') or spec.get('arms') else sides):
         s=rep[side]; m=s['m']; e,d,A=m['e'],m['d'],s['A']; rel=V[:,:3]-e; t=rel@d; E={}
         for f in F:
             for a in range(3):
@@ -279,7 +314,7 @@ def go(path,spec,out,say=print):
             if (n_[:64]*rr).sum()<0: f_=f_[:,::-1]
             ww=np.zeros((len(X),n_bones)); ww[:,g.id['twista'+side]]=.5; ww[:,g.id['wri'+side]]=.5; extra(X,f_,np.tile([[.05,.05]],(len(X),1)),ww)
     # ── the hands ──
-    hp=dict(P=[],N=[],U=[],W=[],F=[]); o_=0; lo=-.032 if spec['shirt'] else -.064 if st and st.get('bare') else -.072 if spec.get('arm') else -.085; tri=lambda q:np.vstack([q[:,[0,1,2]],q[:,[0,2,3]]])
+    hp=dict(P=[],N=[],U=[],W=[],F=[]); o_=0; lo=-.032 if spec['shirt'] else -.064 if st and st.get('bare') else -.064 if spec.get('arms') else -.072 if spec.get('arm') else -.085; tri=lambda q:np.vstack([q[:,[0,1,2]],q[:,[0,2,3]]])
     for side in sides:
         s=rep[side]; A=s['A']; lo_=max(lo,s['hem']-s['wrist']-.026) if st and not st.get('bare') and 'hem' in s and 'wrist' in s else lo; say(side,'the hand goes up %.3f, hem %.3f'%(lo_,s.get('hem',0)-s.get('wrist',0))); keep=HV[:,1]>lo_; fq=keep[hm.F1].all(1); Fq,Ft=hm.F1[fq],hm.FT1[fq]; pairs=np.stack([Fq.ravel(),Ft.ravel()],1); u_,inv=np.unique(pairs,axis=0,return_inverse=True); fi=inv.reshape(-1,4); X=HV[u_[:,0]]; w_=HW[u_[:,0]]; P_=s['o']+X@A.T
         if 'R' in s and not (st and st.get('bare')):      # what the sleeve hides keeps clear of its wall, or a turned wrist comes through it
@@ -297,11 +332,49 @@ def go(path,spec,out,say=print):
         for n_ in('hand','me_ring','me_pinky'): ww[:,g.id[n_+side]]+=sc*(tot*w_[:,rig.I[n_]]/t_)
         for bn in rig.BONES[4:]: ww[:,g.id[bn+side]]+=w_[:,rig.I[bn]]
         hp['P'].append(P_); hp['N'].append(N_); hp['U'].append(T[u_[:,1]]); hp['W'].append(ww); hp['F'].append(f_+o_); o_+=len(X)
-    if spec.get('collar'): import collar; V,F,nk_,z_=collar.go(b,V,F,dict(spec['collar'],skin=sb.SKIN),n_bones,say); sleeves=sleeves+[z_]; bares=bares+[nk_]
+    if spec.get('collar'): import collar; V,F,nk_,z_=collar.go(b,V,F,dict(spec['collar'],skin=sb.SKIN,hair=sb.HAIR),n_bones,say); sleeves=sleeves+[z_]; bares=bares+[nk_]
     save(b,V,F,hp,ex if ex['P'] else None,tone,spec,out,say,fl,sleeves,bares); return rep
 def four(W):
     j=np.argsort(-W,1)[:,:4]; w=np.take_along_axis(W,j,1); lost=1-w.sum(1)/np.maximum(W.sum(1),1e-9); w/=w.sum(1,keepdims=True); j[w<1e-4]=0; return j.astype('B' if W.shape[1]<256 else 'H'),w.astype('f'),lost
 def save(b,V,F,hp,ex,tone,spec,out,say,fl=(),sleeves=(),bares=()):
+    if spec.get('odd'):      # points on the trunk that follow other bones than the cloth round them spring out as a scrap when somebody sits: they do as their neighbours do
+        from scipy.spatial import cKDTree; k_=float(b.tall)/1.9; P_=V[:,:3]/k_; ar_=[i for n_,i in b.g.id.items() if i<V.shape[1]-8 and n_.startswith(('fore','hand','fing','thumb','twist','elb'))]; hair_=np.zeros(len(V),bool); hair_[:len(b.kind)]=b.kind==sb.HAIR; z_=np.where((P_[:,1]>1.02)&(P_[:,1]<1.40)&(np.abs(P_[:,0])<.26)&~hair_&(V[:,8:][:,ar_].sum(1)<.3))[0]; no=0
+        for _ in range(2):
+            if len(z_)<100: break
+            w_=V[z_,8:]; i_=cKDTree(P_[z_]).query(P_[z_],k=40)[1]; m_=np.median(w_[i_],1); m_/=np.maximum(m_.sum(1,keepdims=True),1e-9); o_=np.abs(w_-m_).sum(1)>.25; no=max(no,int(o_.sum())); V[z_[o_],8:]=m_[o_]
+        say('odd points on the trunk led back:',no)
+        al_=[i for n_,i in b.g.id.items() if i<V.shape[1]-8 and n_.startswith(('arm','fore','hand','fing','thumb','twist','elb','delt'))]; c_=P_[F].mean(1); rag=(V[:,8:][:,al_].sum(1)[F].max(1)>.3)&(c_[:,1]<(lambda q:min(z[1] for z in q.values()) if isinstance(q,dict) else q[1])(spec['sleeve']['pit'])-.06)&(c_[:,1]>.5); F=F[~rag]; say('rags of the old arm below the armpit taken off:',int(rag.sum()))
+        # and what is left there follows no arm at all, not even a little: a tenth of an arm's way is four centimetres
+        lo=(P_[:,1]<(lambda q:min(z[1] for z in q.values()) if isinstance(q,dict) else q[1])(spec['sleeve']['pit'])-.05)&(P_[:,1]>.5); aw_=V[:,8:][:,al_].sum(1); z_=np.where(lo&(aw_>.002))[0]; ok_=np.where(lo&(aw_<=.002))[0]
+        if len(z_) and len(ok_): q_=cKDTree(P_[ok_]).query(P_[z_],k=8); v_=1/(q_[0]+.002); V[z_,8:]=(V[ok_,8:][q_[1]]*v_[...,None]).sum(1)/v_.sum(1)[:,None]
+        say('points below the armpit freed of the arm:',len(z_))
+        # the stump of the old rolled sleeve: a loose ring of cloth at the waist, or a lump that stands out from it
+        from lump import comps,out as out_; l_=comps(P_,F); off_=np.zeros(len(F),bool)
+        for i_ in np.unique(l_):
+            q_=P_[l_==i_]
+            if 20<len(q_)<1500 and q_[:,1].min()>1.12 and q_[:,1].max()<1.34 and np.abs(q_[:,0]).min()>.11 and np.ptp(q_,0).max()<.12: off_|=l_[F[:,0]]==i_
+        if spec.get('stump'):
+            y0_,y1_,x_=spec['stump']; e_=out_(P_,(V[:,8:][:,al_].sum(1)<.02)&(np.abs(P_[:,0])<.3))[0]; c_=P_[F].mean(1); off_|=(e_[F].max(1)>.010)&(c_[:,1]>y0_)&(c_[:,1]<y1_)&(c_[:,0]*np.sign(x_)>abs(x_))
+        F=F[~off_]; say('stump of the old sleeve taken off:',int(off_.sum()))
+    if spec.get('trim'):      # a lump of the old elbow or hand that stayed on the side: the cloth goes on under it
+        ar_=[i for n_,i in b.g.id.items() if i<V.shape[1]-8 and n_.startswith(('arm','fore','hand','fing','thumb','twist','elb','delt','me_','clav'))]; aw_=V[:,8:][:,ar_].sum(1); k_=float(b.tall)/1.9; cut_=spec['trim'](V[:,:3][F].mean(1)/k_)&(aw_[F].max(1)<.05); F=F[~cut_]; say('trimmed off the side:',int(cut_.sum()))
+    if spec.get('nape'):      # a head whose old neck hangs in shards over the new one: what lies on the new neck goes, and where the new neck glints through the hair it takes the hair's colour
+        from scipy.spatial import cKDTree; from lump import comps; k_=float(b.tall)/1.9; P_=V[:,:3]/k_; n0_=len(b.kind); h_=np.zeros(len(V),bool); h_[:n0_]=b.kind==sb.HAIR; c_=P_[F].mean(1); hf_=h_[F].sum(1)>=2; y_=spec['nape']; l_=comps(P_,F); u_=[q_ for q_ in np.unique(l_) if (l_==q_).sum()>200 and P_[l_==q_,1].min()>1.50 and P_[l_==q_,1].max()<1.72 and np.abs(P_[l_==q_,0]).max()<.09]; say('new neck',len(u_)); nk_=l_[F[:,0]]==u_[0]; Q_=P_[l_==u_[0]]
+        ys_=np.linspace(Q_[:,1].min(),Q_[:,1].max(),8); ax_=np.array([Q_[np.argsort(np.abs(Q_[:,1]-g_))[:60]].mean(0) for g_ in ys_]); cx_=np.interp(c_[:,1],ys_,ax_[:,0]); cz_=np.interp(c_[:,1],ys_,ax_[:,2])
+        def rad(X,cx,cz): return np.arctan2(X[:,0]-cx,X[:,2]-cz),np.hypot(X[:,0]-cx,X[:,2]-cz)
+        aq_,rq_=rad(Q_,np.interp(Q_[:,1],ys_,ax_[:,0]),np.interp(Q_[:,1],ys_,ax_[:,2])); a_,r_=rad(c_,cx_,cz_); T_=cKDTree(np.c_[np.sin(aq_)*.05,np.cos(aq_)*.05,Q_[:,1]]); R_=rq_[T_.query(np.c_[np.sin(a_)*.05,np.cos(a_)*.05,c_[:,1]])[1]]
+        hd_=l_[F[:,0]]==np.bincount(l_[h_]).argmax(); e_=np.linalg.norm(P_[F]-P_[np.roll(F,1,1)],axis=2).max(1); go_=~nk_&~hf_&(c_[:,1]>Q_[:,1].min()-.01)&(c_[:,1]<y_+.03)&(r_<R_+np.where(c_[:,2]>cz_+.02,.006,np.where(hd_&(c_[:,2]<cz_),.05,.016))); go_|=~nk_&(c_[:,2]<cz_)&(c_[:,1]>1.57)&(c_[:,1]<y_+.02)&(r_<R_+.06)&(e_>.022); F=F[~go_]; c_=c_[~go_]; nk_=nk_[~go_]; t_=np.where(nk_&(c_[:,1]>y_)&(c_[:,2]<-.035))[0]
+        i_=np.where(h_)[0]; j_=i_[cKDTree(P_[i_]).query(c_[t_])[1]]; N_=V[F[t_]].reshape(-1,V.shape[1]).copy(); N_[:,6:8]=np.repeat(V[j_,6:8],3,0); F=F.copy(); F[t_]=len(V)+np.arange(3*len(t_)).reshape(-1,3); V=np.r_[V,N_]; say('shards of the old neck off:',int(go_.sum()),'of the new neck painted like hair:',len(t_))
+    if spec.get('press'):      # cloth on the side of a leg that faces inwards but lies outside of it (the trouser wrapped round the old hand) goes, and the hole that was under the hand is shut
+        sg_,y0_,y1_,x0_,z0_=spec['press']; k_=float(b.tall)/1.9; P_=V[:,:3]/k_; c_=P_[F].mean(1); n_=np.cross(P_[F[:,1]]-P_[F[:,0]],P_[F[:,2]]-P_[F[:,0]]); n_/=np.maximum(np.linalg.norm(n_,axis=1,keepdims=True),1e-12); o_=np.c_[c_[:,0]-sg_*x0_,c_[:,1]*0,c_[:,2]-z0_]; o_/=np.maximum(np.linalg.norm(o_,axis=1,keepdims=True),1e-9)
+        in_=(c_[:,0]*sg_>.13)&(c_[:,1]>y0_)&(c_[:,1]<y1_); go_=in_&((n_*o_).sum(1)<-.05); F=F[~go_]; say('cloth inside out on the leg taken off:',int(go_.sum()))
+        # a piece of cloth goes under it, two millimetres in, bent like the leg round it
+        from scipy.interpolate import RBFInterpolator; from scipy.spatial import cKDTree; gz_,gy_=np.meshgrid(np.linspace(*spec['patchz'],16),np.linspace(*spec['patchy'],20)); m_=np.array([gz_.mean(),gy_.mean()]); us_=np.unique(F); nx_=V[us_,3]*sg_/np.maximum(np.linalg.norm(V[us_,3:6],axis=1),1e-9); t_=us_[(P_[us_,0]*sg_>.13)&(nx_>.55)&(np.hypot(P_[us_,2]-m_[0],(P_[us_,1]-m_[1])*.8)<.085)]
+        for _ in range(3): f_=RBFInterpolator(P_[t_][:,[2,1]],P_[t_,0]*sg_,smoothing=2e-3,kernel='thin_plate_spline',neighbors=min(len(t_),120)); d_=P_[t_,0]*sg_-f_(P_[t_][:,[2,1]]); t_=t_[np.abs(d_)<.006]
+        q_=np.c_[gz_.ravel(),gy_.ravel()]; x_=f_(q_)-.002; e_=.002; n_=np.c_[np.ones(len(q_)),-(f_(q_+[0,e_])-f_(q_))/e_,-(f_(q_+[e_,0])-f_(q_))/e_]; n_/=np.linalg.norm(n_,axis=1,keepdims=True); N_=V[t_[cKDTree(P_[t_]).query(np.c_[x_*sg_,q_[:,1],q_[:,0]])[1]]].copy(); N_[:,:3]=np.c_[x_*sg_,q_[:,1],q_[:,0]]*k_; N_[:,3:6]=n_*[sg_,1,1]; N_[:,6:8]=V[t_[np.argmin(np.hypot(P_[t_,2]-m_[0],P_[t_,1]-m_[1]))],6:8]
+        h_,v_=gz_.shape[1],gz_.shape[0]; a_=(np.arange(v_-1)[:,None]*h_+np.arange(h_-1)).ravel(); T_=np.r_[np.c_[a_,a_+h_,a_+1],np.c_[a_+1,a_+h_,a_+h_+1]]; T_=T_ if sg_>0 else T_[:,::-1]; F=np.r_[F,len(V)+T_]; V=np.r_[V,N_]; say('cloth put under the hole on the leg: bent from',len(t_),'points')
+    if spec.get('crumbs'):      # coins of cloth loose in the air beside the legs
+        from crumbs import crumbs; z_,l_=crumbs(V[:,:3]/(float(b.tall)/1.9),F); z_&=V[:,1][F].mean(1)/(float(b.tall)/1.9)<.98; F=F[~z_]; say('crumbs beside the legs taken off:',int(z_.sum()))
     g=b.g; J=g.J; q=b.q; use,inv=np.unique(F,return_inverse=True); F=inv.reshape(-1,3); V=V[use]
     def prim(P,N,U,W,F,mat):
         j,w,lost=four(W); say('points',len(P),'triangles',len(F),'lost to four bones: most %.3f'%lost.max()); a=dict(POSITION=g.put(P.astype('f'),'VEC3',34962),NORMAL=g.put((N/np.maximum(np.linalg.norm(N,axis=1,keepdims=True),1e-9)).astype('f'),'VEC3',34962),TEXCOORD_0=g.put(U.astype('f'),'VEC2',34962),JOINTS_0=g.put(j,'VEC4',34962),WEIGHTS_0=g.put(w,'VEC4',34962)); J['accessors'][a['POSITION']].update(min=P.min(0).tolist(),max=P.max(0).tolist())
@@ -310,7 +383,7 @@ def save(b,V,F,hp,ex,tone,spec,out,say,fl=(),sleeves=(),bares=()):
         g.B.extend(b'\0'*(-len(g.B)%4)); J['bufferViews'].append(dict(buffer=0,byteOffset=len(g.B),byteLength=len(data))); g.B.extend(data); J['images'].append(dict(name=name,mimeType=mime,bufferView=len(J['bufferViews'])-1)); J['textures'].append(dict(source=len(J['images'])-1,**({'sampler':0} if J.get('samplers') else {}))); return len(J['textures'])-1
     jpg=lambda im,q=93:cv2.imencode('.jpg',im,[cv2.IMWRITE_JPEG_QUALITY,q])[1].tobytes()
     M=np.load(WORK+'/M.npz')['M'].astype(float)[::-1]; g_=M.mean(2,keepdims=True); M=(g_+(M-g_)*.45)*np.array([.985,1.02,.99]); M=1+(M-1)*1.25 if False else M; im=np.clip(M[:,:,::-1]*tone,0,255).astype('u1')
-    mesh=[m for m in J['meshes'] if m.get('name')=='Body'][0]; old=dict(q); body=prim(V[:,:3],V[:,3:6],V[:,6:8],V[:,8:],F,q['material']); q.clear(); q.update({k:v for k,v in old.items() if k not in('attributes','indices')}); q.update(body)
+    mesh=[m for m in J['meshes'] if m.get('name')=='Body'][0]; old_=[z for z in mesh['primitives'] if J['materials'][z['material']].get('name')=='hero_hands']; mesh['primitives']=[z for z in mesh['primitives'] if z not in old_]; say('a second pair of old hands taken off:',len(old_)) if old_ else None; old=dict(q); body=prim(V[:,:3],V[:,3:6],V[:,6:8],V[:,8:],F,q['material']); q.clear(); q.update({k:v for k,v in old.items() if k not in('attributes','indices')}); q.update(body)
     J['materials'].append(dict(name='hand',pbrMetallicRoughness=dict(baseColorTexture=dict(index=picture('hand',jpg(im))),metallicFactor=0,roughnessFactor=.8),normalTexture=dict(index=picture('hand_normal',open(WORK+'/hand_normal.jpg','rb').read()))))
     mesh['primitives'].append(prim(*[np.concatenate(hp[k]) for k in('P','N','U','W','F')],len(J['materials'])-1))
     if ex:

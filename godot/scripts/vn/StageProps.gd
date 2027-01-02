@@ -300,9 +300,9 @@ static func make(id: String) -> Node3D:
 			_turned(n, [Vector2(0.0745, 0.022), Vector2(0.0785, 0.030), Vector2(0.0785, 0.038), Vector2(0.077, 0.042)], Color(0.42, 0.40, 0.38))
 			_turned(n, [Vector2(0.056, 0.114), Vector2(0.061, 0.120), Vector2(0.061, 0.136), Vector2(0.052, 0.142), Vector2(0, 0.144)], Color(0.04, 0.04, 0.045))
 			_box(n, Vector3(0.020, 0.008, 0.026), Vector3(-0.064, 0.126, 0), Color(0.04, 0.04, 0.045))      # its lip
-			for i in 9:
-				var a_ := lerpf(-1.2, 1.35, (i + 0.5) / 9.0)
-				_round(n, 0.0085, 0.0085, 0.019, Vector3(0.062 + cos(a_) * 0.046, 0.078 + sin(a_) * 0.052, 0), Color(0.04, 0.04, 0.045), Vector3(0, 0, a_))
+			for i in 16:      # the handle, both ends of it inside the pot
+				var a_ := lerpf(-1.4, 1.85, (i + 0.5) / 16.0)
+				_round(n, 0.0085, 0.0085, 0.0135, Vector3(0.062 + cos(a_) * 0.046, 0.078 + sin(a_) * 0.052, 0), Color(0.04, 0.04, 0.045), Vector3(0, 0, a_))
 		"work_phone":                     # Ackerly's: black, flat, somebody's messages on it, too small to read
 			_box(n, Vector3(0.066, 0.150, 0.0085), Vector3.ZERO, Color(0.035, 0.036, 0.04))
 			_box(n, Vector3(0.074, 0.142, 0.0085), Vector3.ZERO, Color(0.035, 0.036, 0.04))
