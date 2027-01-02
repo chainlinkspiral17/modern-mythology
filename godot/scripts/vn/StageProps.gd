@@ -698,9 +698,13 @@ static func make(id: String) -> Node3D:
 			for i in 5:                        # its keys, one of them down
 				_box(n, Vector3(0.0195, 0.009 if i != 3 else 0.005, 0.021), Vector3(-0.0460 + 0.0225 * i, 0.0420 if i != 3 else 0.0395, 0.092), Color(0.60, 0.16, 0.12) if i == 0 else Color(0.62, 0.61, 0.58))
 			_lamp(n, Vector3(0.052, 0.0405, -0.066), Color(1.0, 0.16, 0.10), 2)
-		"bills":
-			_box(n, Vector3(0.155, 0.002, 0.066), Vector3.ZERO, Color(0.36, 0.42, 0.30), Vector3(0, 0.3, 0))
-			_box(n, Vector3(0.155, 0.002, 0.066), Vector3(0.02, 0.002, 0.012), Color(0.40, 0.46, 0.33), Vector3(0, 0.05, 0))
+		"bills":                                         # his two hundreds, one pushed half under the other, each with its own curl
+			for b: Array in [[Vector3(0, 0, 0), 0.34], [Vector3(0.026, 0.0035, 0.016), 0.10]]:
+				var bill := Node3D.new()
+				bill.position = b[0]
+				bill.rotation.y = b[1]
+				n.add_child(bill)
+				_bill(bill)
 	return n
 
 

@@ -334,11 +334,15 @@ void fragment() {
 		vec3 drawn = pow(texture(mirror_soft, s).rgb, vec3(2.2)) * 14.0;
 		float brk = n2(p * vec2(1.7, 2.6)) * 0.30 + n2(p * vec2(5.3, 8.1) + 9.0) * 0.34 + mix(n2(p * 23.0), 0.5, smoothstep(0.012, 0.035, foot)) * 0.36;      // the grain breaks the streaks
 		drawn *= mix(0.22, 1.7, mix(smoothstep(0.34, 0.66, brk), 0.55, smoothstep(26.0, 60.0, d)));
-		vec3 seen = mix(drawn, clear_, mix(0.12, 0.85, pool));
-		seen *= 1.25 + 1.9 * smoothstep(0.22, 0.8, dot(seen, vec3(0.33)));
+		drawn *= mix(0.30, 1.0, smoothstep(0.12, 0.75, max(drawn.r, max(drawn.g, drawn.b))));      // lamps draw streaks in wet stone; the sky only dims it
+		clear_ *= 0.80 + 0.20 * smoothstep(0.35, 0.65, n2(p * 1.3 + 3.0));
+		vec3 seen = mix(drawn, clear_, mix(0.12, 0.985, pool));
+		seen *= mix(1.25, 0.95, pool) + 1.9 * smoothstep(0.22, 0.8, dot(seen, vec3(0.33)));
 		seen /= 1.0 + 0.7 * max(max(seen.r, seen.g), seen.b);
-		float f = 0.06 + 0.86 * pow(1.0 - clamp(to.y, 0.0, 1.0), 4.0) + 0.14 * pool;
-		r = mix(r * mix(1.0, 0.45, pool), seen, clamp(f, 0.0, 1.0) * soaked * (polish.y < 0.06 ? 1.0 : min(length(texture(paint, uv, 2.0).rgb) * 24.0, 1.0)));     // a joint or a hole shines with nothing; standing water always does, black as it is
+		float f = 0.06 + 0.86 * pow(1.0 - clamp(to.y, 0.0, 1.0), 4.0) + 0.05 * pool;
+		f = mix(f, 0.30 + 0.66 * pow(1.0 - clamp(to.y, 0.0, 1.0), 2.5), pool);                 // standing water shows what is over it, plainly
+		vec3 dark_ = pow(r, vec3(2.2)) * mix(1.0, 0.45, pool);                       // light is added to light, not to what the screen makes of it
+		r = pow(mix(dark_, seen, clamp(f, 0.0, 1.0) * soaked * (polish.y < 0.06 ? 1.0 : min(length(texture(paint, uv, 2.0).rgb) * 24.0, 1.0))), vec3(1.0 / 2.2));     // a joint or a hole shines with nothing; standing water always does, black as it is
 	}
 	if (leaves > 0) {
 		vec3 face_ = abs(normalize(cross(dFdx(at), dFdy(at))));

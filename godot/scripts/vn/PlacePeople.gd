@@ -14,6 +14,11 @@ extends Node
 ##   "holds": ["r", 0.05]                                                                         a small gear of that radius, between the fingers
 ## "every": seconds after which their ways begin again.
 
+## In a place that is built (RealPlace) they stand in its rooms themselves, no picture of them: "folk": [
+##   {"who": "…", "tall": 1.78, "at": [x, floor, z], "looks": degrees as a yaw, "stand": […]},            in one spot
+##   {"who": "…", "ways": [[44.4, [x, floor, z], [x, floor, z], 1.1]]}]                                    from 44.4 s on, from there to there, metres a second
+## stand_in(life, world) puts them there; tick() moves them like the others.
+
 const BodyPlay := preload("res://scripts/vn/BodyPlay.gd")
 const WHO := "res://assets/3d/characters/heroes/%s.glb"
 const FINE := 84.0                       # points a metre in their picture
@@ -21,6 +26,7 @@ const FINE := 84.0                       # points a metre in their picture
 var covers := Vector4.ZERO               # which part of the wall the picture shows: from z, from y, how wide, how high
 var exact := false                       # for a film taken in pieces: everybody walks from the very beginning, step by step
 var _view: SubViewport
+var _root: Node3D                       # a built place, whose rooms they stand in
 var _all: Array = []
 var _every := 1.0e9
 var _at := -1.0
@@ -67,15 +73,35 @@ func raise(life: Dictionary) -> bool:
 	return not _all.is_empty()
 
 
+## the same people in the rooms of a built place
+func stand_in(life: Dictionary, world: Node3D) -> bool:
+	_every = float(life.get("every", 1.0e9))
+	var m := ShaderMaterial.new()
+	m.shader = load("res://assets/shaders/life_folk.gdshader")
+	for k: String in ["dark", "lamp"]:
+		if (life.get("folk_look", {}) as Dictionary).has(k):
+			var c: Array = life["folk_look"][k]
+			m.set_shader_parameter(k, Color(c[0], c[1], c[2]))
+	_root = world
+	var folk: Array = life.get("folk", [])
+	for i in folk.size():
+		_come(folk[i], 0.0, m, i)
+	return not _all.is_empty()
+
+
 func picture() -> Texture2D:
 	return _view.get_texture()
 
 
 func _come(p: Dictionary, ground: float, black: Material, i: int) -> void:
 	var fig: Node3D
-	var path: String = WHO % ("solid/" + String(p["who"]))      # the newer body from the Drive, where there is one (SplatStage.figure)
+	var path: String = WHO % ("hands/" + String(p["who"]))      # the newest body from the Drive, where there is one (SplatStage.figure)
+	if _root == null or not (ResourceLoader.exists(path) or FileAccess.file_exists(path)):
+		path = WHO % ("solid/" + String(p["who"]))
 	if not ResourceLoader.exists(path):
 		path = WHO % p["who"]
+	if _root != null and not (ResourceLoader.exists(path) or FileAccess.file_exists(path)):
+		return                                   # not on this machine yet: the room has one person less
 	if ResourceLoader.exists(path):
 		fig = (load(path) as PackedScene).instantiate()
 	else:
@@ -84,7 +110,7 @@ func _come(p: Dictionary, ground: float, black: Material, i: int) -> void:
 		doc.append_from_file(ProjectSettings.globalize_path(path), st)
 		fig = doc.generate_scene(st)
 	var holder := Node3D.new()
-	_view.add_child(holder)
+	(_root if _root != null else _view).add_child(holder)
 	holder.add_child(fig)
 	var high := 0.0
 	for m: MeshInstance3D in fig.find_children("*", "MeshInstance3D", true, false):
@@ -111,7 +137,7 @@ func _come(p: Dictionary, ground: float, black: Material, i: int) -> void:
 		w["gear"] = _gear(float(p["holds"][1]) * fig.scale.x, black)
 		w["hand"] = hand
 		w["tips"] = (bones[0] as Skeleton3D).find_bone("fing2_" + String(p["holds"][0]))
-		_view.add_child(w["gear"])
+		(_root if _root != null else _view).add_child(w["gear"])
 	_all.append(w)
 
 
@@ -185,6 +211,7 @@ func _step(w: Dictionary, at: float, d: float) -> void:
 	var t := fposmod(at, _every)
 	var yaw := deg_to_rad(float(p.get("looks", -90.0)))
 	var z := float(p.get("stands", 0.0))
+	var at3 := _v3(p["at"]) if p.has("at") else Vector3.ZERO
 	var pace := 0.0
 	if p.has("ways"):
 		var ways: Array = p["ways"]
@@ -192,10 +219,14 @@ func _step(w: Dictionary, at: float, d: float) -> void:
 		while k < ways.size() - 1 and t >= float(ways[k + 1][0]):
 			k += 1
 		var g: Array = ways[k]
-		var long := absf(float(g[2]) - float(g[1]))
+		var real := g[1] is Array
+		var from := _v3(g[1]) if real else Vector3(0, 0, float(g[1]))
+		var to := _v3(g[2]) if real else Vector3(0, 0, float(g[2]))
+		var long := from.distance_to(to)
 		var gone := clampf((t - float(g[0])) * float(g[3]), 0.0, long)
-		z = move_toward(float(g[1]), float(g[2]), gone)
-		yaw = 0.0 if float(g[2]) > float(g[1]) else PI
+		at3 = from.move_toward(to, gone)
+		z = at3.z
+		yaw = atan2(to.x - from.x, to.z - from.z)
 		pace = float(g[3]) if gone > 0.0 and gone < long else 0.0
 		if k != int(w["way"]):               # a new way starts behind a wall, on the first step of the walk
 			w["way"] = k
@@ -204,7 +235,10 @@ func _step(w: Dictionary, at: float, d: float) -> void:
 		node.visible = pace > 0.0            # behind the wall between two ways: nobody to draw, nothing to work out
 		if pace <= 0.0:
 			return
-	node.position.z = z
+	if _root != null:
+		node.position = at3
+	else:
+		node.position.z = z
 	node.rotation.y = yaw
 	var sk: Skeleton3D = w["bones"]
 	var by := node.global_transform.affine_inverse() * sk.global_transform
@@ -217,3 +251,7 @@ func _step(w: Dictionary, at: float, d: float) -> void:
 		var palm := sk.global_transform * sk.get_bone_global_pose(w["hand"]).origin
 		var tips := sk.global_transform * sk.get_bone_global_pose(w["tips"]).origin
 		(w["gear"] as Node3D).transform = Transform3D(Basis.from_euler(Vector3(at * 0.35, 0.9 * sin(at * 0.8), 0)), tips + (tips - palm).normalized() * float(p["holds"][1]) * node.get_child(0).scale.x * 1.1)
+
+
+static func _v3(a: Array) -> Vector3:
+	return Vector3(a[0], a[1], a[2])

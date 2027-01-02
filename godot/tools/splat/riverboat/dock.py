@@ -12,7 +12,7 @@ def pile(x,z,top,r=.165,rope=False,cap=True):
     R.tag='pile'; h=top+4.2; y=np.linspace(h,0,9); R.lathe([(0,h+.03),(r*.8,h+.025),(r*.97,h-.01)]+[(r*(1+.02*np.sin(i*2.1+x))*(1.+.06*(1-q/h)),q) for i,q in enumerate(y)],(x,-4.2,z),v_(CREOX,.15),n=16)
     if cap: R.lathe([(r*1.03,.0),(r*1.05,-.01),(r*1.05,-.06),(r*1.02,-.065)],(x,top-.05,z),IRON,n=16)
     if rope:
-        a=np.linspace(0,2*pi*5,110); R.tube([(x+(r+.022)*np.cos(q),top-.34+.034*q/(2*pi),z+(r+.022)*np.sin(q)) for q in a],.020,V(S('hide',.11,(1.2,1.,.70),res=420,gloss=2.,dull=.34)),n=7)
+        a=np.linspace(0,2*pi*5,110); R.tube([(x+(r+.022)*np.cos(q),top-.34+.034*q/(2*pi),z+(r+.022)*np.sin(q)) for q in a],.020,V(S('n_board',.10,(.62,1.04,1.45),res=420,gloss=2.,dull=.34)),n=7)
 for z in (-DZ,-DZ/3,DZ/3,DZ):
     for x in (-15.,-11.3): pile(x,z,DOCK-.14,cap=False)
 for z,rp in ((-DZ,1),(-4.1,1),(4.1,1),(DZ,1)): pile(X1+.12,z,DOCK+.62,.175,rp)
@@ -70,9 +70,9 @@ def crate(x,z,s=(1.0,.78,.78),yaw=0.,y=DOCK,cross=True,sp=None):
 def bollard(x,z,h=.52,r=.17,rope=None):
     R.tag='goods'; R.lathe([(0,h),(r*1.12,h),(r*1.22,h-.02),(r*1.22,h-.09),(r*.98,h-.11),(r*.92,h-.25),(r,.04),(r*1.25,.02),(r*1.25,0)],(x,DOCK,z),v_(CREOX,.1),n=18)
     if rope is not None:
-        a=np.linspace(0,2*pi*3,70); HEMP=S('hide',.12,(1.2,1.,.70),res=420,gloss=2.,dull=.34); R.tube([(x+(r+.016)*np.cos(q),DOCK+h-.30+.030*q/(2*pi),z+(r+.016)*np.sin(q)) for q in a],.018,HEMP,n=7); p=np.array((x+r,DOCK+h-.22,z)); q=np.array(rope,float); t=np.linspace(0,1,20); R.tube([p+(q-p)*u-np.array([0,.30*4*u*(1-u),0]) for u in t],.018,HEMP,n=7)
+        a=np.linspace(0,2*pi*3,70); HEMP=S('n_board',.11,(.62,1.04,1.45),res=420,gloss=2.,dull=.34); R.tube([(x+(r+.016)*np.cos(q),DOCK+h-.30+.030*q/(2*pi),z+(r+.016)*np.sin(q)) for q in a],.018,HEMP,n=7); p=np.array((x+r,DOCK+h-.22,z)); q=np.array(rope,float); t=np.linspace(0,1,20); R.tube([p+(q-p)*u-np.array([0,.30*4*u*(1-u),0]) for u in t],.018,HEMP,n=7)
 def coil_(x,z,r=.34):
-    R.tag='goods'; a=np.linspace(0,2*pi*7,200); R.tube([(x+(r-.028*(q/(2*pi)%3.5))*np.cos(q)+.004*np.sin(q*5),DOCK+.022+.036*int(q/(2*pi)/3.5)+.004*np.sin(q*3),z+(r-.028*(q/(2*pi)%3.5))*np.sin(q)) for q in a],.019,S('hide',.11,(1.2,1.,.70),res=420,gloss=2.,dull=.34),n=7)
+    R.tag='goods'; a=np.linspace(0,2*pi*7,200); R.tube([(x+(r-.028*(q/(2*pi)%3.5))*np.cos(q)+.004*np.sin(q*5),DOCK+.022+.036*int(q/(2*pi)/3.5)+.004*np.sin(q*3),z+(r-.028*(q/(2*pi)%3.5))*np.sin(q)) for q in a],.019,S('n_board',.10,(.62,1.04,1.45),res=420,gloss=2.,dull=.34),n=7)
 crate(-10.9,-5.6,(1.15,.85,.85),.06); crate(-10.95,-5.6,(1.05,.72,.80),-.05,DOCK+.88); crate(-12.15,-5.75,(.95,.80,.82),-.12); crate(-12.1,-5.7,(.80,.60,.70),.14,DOCK+.83)
 crate(-15.9,5.35,(.92,.52,.62),.03) if 0 else None; crate(-13.4,5.9,(.95,.50,.70),.04); crate(-12.3,5.95,(.95,.50,.70),-.03); crate(-11.2,5.9,(.95,.50,.70),.02)
 barrel(-13.7,3.2); barrel(-12.95,3.55); barrel(-13.35,4.25,tint=(1.15,.80,.72)); barrel(-9.0,5.5); barrel(-8.95,4.75,.80,.30); barrel(-16.9,-5.9); barrel(-16.1,-6.1,.80,.30,tint=(1.15,.80,.72))

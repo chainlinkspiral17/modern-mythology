@@ -13,6 +13,7 @@ uniform vec4 haze = vec4(0.040, 0.034, 0.038, 0.0016);
 uniform float exposure = 1.0;
 uniform float clock = 0.0;
 uniform float clay = 0.0;
+uniform float rust = 0.0;                                  // over 0: this place's iron is old sheet: streaks that run down it, blooms of rust
 uniform int lamps_ = 0;                                    // the lanterns that lie in the wet pavement near by
 uniform vec3 lamp_at[16];
 uniform sampler2D mirror : filter_linear, repeat_disable;
@@ -113,6 +114,13 @@ void fragment() {
 		c *= 0.8 + 0.4 * n2(at.xz * 3.0);
 	} else if (kind > 2.5 && kind < 3.5) {
 		c *= 0.55 + 0.9 * n2(at.xz * 2.3 + at.y * 1.7);
+	} else if (kind > 3.5 && kind < 4.5 && rust > 0.0) {
+		float side = abs(n.x) > abs(n.z) ? at.z : at.x;
+		float near_ = smoothstep(120.0, 20.0, d);
+		float run = n2(vec2(side * 7.0, at.y * 0.45)) * 0.6 + n2(vec2(side * 23.0 + 5.0, at.y * 0.9)) * 0.4;
+		float bloom = n2(vec2(side * 1.3 + 3.0, at.y * 1.1 + at.x * 0.3)) * 0.55 + n2(at.xz * 3.7 + at.y * 4.1) * 0.45;
+		c *= mix(1.0, (0.62 + 0.76 * run) * (0.80 + 0.40 * n2(at.xz * 11.0 + at.y * 17.0)), rust * mix(0.5, 1.0, near_));
+		c = mix(c, vec3(0.115, 0.046, 0.020) * (0.5 + run), rust * 0.75 * smoothstep(0.52, 0.72, bloom));
 	} else if (kind > 5.5 && kind < 6.5) {
 		glow = vec3(1.0, 0.72, 0.36) * 0.9 * night;
 	}

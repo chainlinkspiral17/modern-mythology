@@ -1,189 +1,184 @@
 {
- "_note": "Chapter 1's way in, second cut: Frasier's warehouse and the works round it, under nodes 2 to 5 of vol5_ch1_magician (it plays before node 6). Planned again after Andy on the riverboat's first cut, 2026-12-24: 'too many similar shots, not dynamic enough, doesn't feel alive'. No rain here: humid twilight. PlaceOpening.gd plays it; path: x, y, z, pitch, yaw, lens.",
- "place": "v5_cathedral_exterior",
- "life": "vol5_life_warehouse",
- "room": 5.0, "title_at": 1.5, "title_s": 5.0,
+ "_note": "Chapter 1's way in, third cut: the same seven shots, lines and sounds, in a place that is all built (tools/splat/real/works_yard round tools/splat/warehouse_yard), so the camera travels through it. Under nodes 2 to 5 of vol5_ch1_magician (it plays before node 6). Andy, 2027-01-02: 'chapters 0/1 exteriors still very 2D, not 3D enough.' And on the riverboat's first cut, 2026-12-24: 'too many similar shots, not dynamic enough, doesn't feel alive'. No rain here: humid twilight over a wet yard. PlaceOpening.gd plays it; path: x, y, z, pitch, yaw, lens; mirror: how high the wet lies.",
+ "place": "v5_works_yard",
+ "room": 5.0,
+ "title_at": 1.5,
+ "title_s": 5.0,
  "dissolve": 1.2,
  "fade_in": 2.6,
  "fade_out": 1.6,
- "air": {
-  "haze": [
-   0.4,
-   0.225,
-   0.115,
-   0.0022
-  ],
-  "cold": 0.25,
-  "breath": 1.0
- },
- "much": {
-  "splash": 0
- },
- "dusk": [[17, 0.0], [57, 0.85]],
  "shots": [
   {
    "name": "the works and the water towers across the road, under the wires",
-   "set": "works",
+   "set": "yard",
    "t": 8,
    "path": [
     [
-     299.0,
-     2.95,
-     -347.6,
+     10.0,
+     1.55,
+     11.4,
      0.06,
      2.42,
      38.0
     ],
     [
-     300.0667,
-     3.1333,
-     -346.7,
+     11.067,
+     1.733,
+     12.3,
      0.0567,
      2.39,
      38.6667
     ],
     [
-     301.1333,
-     3.3167,
-     -345.8,
+     12.133,
+     1.917,
+     13.2,
      0.0533,
      2.36,
      39.3333
     ],
     [
-     302.2,
-     3.5,
-     -344.9,
+     13.2,
+     2.1,
+     14.1,
      0.05,
      2.33,
      40.0
     ]
-   ]
+   ],
+   "real": true,
+   "mirror": 0.0
   },
   {
    "name": "up out of the yard at the great front, past its lamp post",
-   "set": "front",
+   "set": "yard",
    "t": 9,
    "path": [
     [
-     287.4,
-     2.5,
-     -342.0,
+     -1.6,
+     1.1,
+     17.0,
      0.12,
      -0.44,
      57.0
     ],
     [
-     288.1333,
-     2.9667,
-     -343.4667,
+     -0.867,
+     1.567,
+     15.533,
      0.1217,
      -0.47,
      56.3333
     ],
     [
-     288.8667,
-     3.4333,
-     -344.9333,
+     -0.133,
+     2.033,
+     14.067,
      0.1233,
      -0.5,
      55.6667
     ],
     [
-     289.6,
-     3.9,
-     -346.4,
+     0.6,
+     2.5,
+     12.6,
      0.125,
      -0.53,
      55.0
     ]
-   ]
+   ],
+   "real": true,
+   "mirror": 0.0
   },
   {
    "name": "close by the trucks to the big window, somebody in its light",
-   "set": "glow",
+   "set": "yard",
    "t": 7,
    "path": [
     [
-     266.7,
-     2.7,
-     -354.4,
+     -22.3,
+     1.3,
+     4.6,
      0.03,
      -1.19,
      34.0
     ],
     [
-     267.6,
-     2.8333,
-     -355.2667,
+     -21.4,
+     1.433,
+     3.733,
      0.035,
      -1.17,
      33.3333
     ],
     [
-     268.5,
-     2.9667,
-     -356.1333,
+     -20.5,
+     1.567,
+     2.867,
      0.04,
      -1.15,
      32.6667
     ],
     [
-     269.4,
-     3.1,
-     -357.0,
+     -19.6,
+     1.7,
+     2.0,
      0.045,
      -1.13,
      32.0
     ]
-   ]
+   ],
+   "real": true,
+   "mirror": 0.0
   },
   {
    "name": "up out of the grass: the warehouse, the road, the works behind",
-   "set": "rise",
+   "set": "yard",
    "t": 11,
    "path": [
     [
-     250.3,
-     6.3,
-     -318.1,
+     -38.7,
+     4.9,
+     40.9,
      0.045,
      -0.76,
      49.0
     ],
     [
-     250.725,
-     7.925,
-     -318.575,
+     -38.275,
+     6.525,
+     40.425,
      0.0087,
      -0.7562,
      51.75
     ],
     [
-     251.15,
-     9.55,
-     -319.05,
+     -37.85,
+     8.15,
+     39.95,
      -0.0275,
      -0.7525,
      54.5
     ],
     [
-     251.575,
-     11.175,
-     -319.525,
+     -37.425,
+     9.775,
+     39.475,
      -0.0638,
      -0.7488,
      57.25
     ],
     [
-     252.0,
-     12.8,
-     -320.0,
+     -37.0,
+     11.4,
+     39.0,
      -0.1,
      -0.745,
      60.0
     ]
-   ]
+   ],
+   "real": true,
+   "mirror": 0.0
   },
   {
    "name": "low along the wet yard to the refinery's fires",
@@ -191,124 +186,131 @@
    "t": 8.5,
    "path": [
     [
-     274.7,
-     2.4,
-     -346.2,
+     -14.3,
+     1.0,
+     12.8,
      0.075,
      -1.57,
      52.0
     ],
     [
-     276.1333,
-     2.5333,
-     -346.3333,
+     -12.867,
+     1.133,
+     12.667,
      0.0683,
      -1.5833,
      50.6667
     ],
     [
-     277.5667,
-     2.6667,
-     -346.4667,
+     -11.433,
+     1.267,
+     12.533,
      0.0617,
      -1.5967,
      49.3333
     ],
     [
-     279.0,
-     2.8,
-     -346.6,
+     -10.0,
+     1.4,
+     12.4,
      0.055,
      -1.61,
      48.0
     ]
-   ]
+   ],
+   "real": true,
+   "mirror": 0.0
   },
   {
    "name": "the kudzu fence, leaves passing close",
-   "set": "fence2",
+   "set": "yard",
    "t": 9,
    "path": [
     [
-     266.5,
-     3.0,
-     -342.8,
+     -22.5,
+     1.6,
+     16.2,
      0.04,
      -0.085,
      43.0
     ],
     [
-     266.1,
-     2.85,
-     -344.2,
+     -22.9,
+     1.45,
+     14.8,
      0.0433,
      -0.0717,
      42.6667
     ],
     [
-     265.7,
-     2.7,
-     -345.6,
+     -23.3,
+     1.3,
+     13.4,
      0.0467,
      -0.0583,
      42.3333
     ],
     [
-     265.3,
-     2.55,
-     -347.0,
+     -23.7,
+     1.15,
+     12.0,
      0.05,
      -0.045,
      42.0
     ]
-   ]
+   ],
+   "real": true,
+   "mirror": 0.0
   },
   {
    "name": "in to the shutter under its lamp",
-   "set": "door",
-   "air": {"built": [0.346, 0.39, 0.4105, 0.3797]},
+   "set": "yard",
+   "air": {
+    "built": [
+     0.346,
+     0.39,
+     0.4105,
+     0.3797
+    ]
+   },
    "t": 7.5,
    "path": [
     [
-     300.7,
-     2.45,
-     -347.2,
+     11.7,
+     1.05,
+     11.8,
      0.1,
      0.53,
      50.0
     ],
     [
-     299.9333,
-     2.5833,
-     -348.2,
+     10.933,
+     1.183,
+     10.8,
      0.13,
      0.45,
      49.0
     ],
     [
-     299.1667,
-     2.7167,
-     -349.2,
+     10.167,
+     1.317,
+     9.8,
      0.16,
      0.37,
      48.0
     ],
     [
-     298.4,
-     2.85,
-     -350.2,
+     9.4,
+     1.45,
+     8.8,
      0.19,
      0.29,
      47.0
     ]
-   ]
+   ],
+   "real": true,
+   "mirror": 0.0
   }
- ],
- "neon": [
-  [
-   0,
-   1
-  ]
  ],
  "lines": [
   {
@@ -498,5 +500,56 @@
     ]
    ]
   }
- ]
+ ],
+ "lives": {
+  "v5_works_yard": "vol5_life_works_yard"
+ },
+ "within": {
+  "v5_works_yard": [
+   {
+    "splat": "res://assets/3d/splats/v5_warehouse_yard.set.bin",
+    "wet": [
+     [
+      -0.04,
+      0.06
+     ]
+    ]
+   }
+  ]
+ },
+ "look": {
+  "street_much": 0.22,
+  "street_light": [
+   1.0,
+   0.46,
+   0.15
+  ],
+  "sky_light": [
+   0.15,
+   0.084,
+   0.046
+  ],
+  "sun_way": [
+   -0.6,
+   0.2,
+   0.76
+  ],
+  "sun_light": [
+   0.3,
+   0.118,
+   0.036
+  ],
+  "by_night": [
+   0.03,
+   0.016,
+   0.008
+  ],
+  "tint_": [
+   1.2,
+   0.9,
+   0.62
+  ],
+  "mirrored": 1,
+  "rust": 1.0
+ }
 }

@@ -31,4 +31,5 @@ exec(open('boat.py').read())
 if os.environ.get('ONLY','')!='boat':
     for p in ('top.py','dock.py','lot.py'):
         if os.path.exists(p): exec(open(p).read())
+    exec(open('extra.py').read())
 exec(open(BUNG+'/tail.py').read())
