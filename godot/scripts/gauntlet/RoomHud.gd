@@ -324,27 +324,8 @@ func _offer_row(o: Dictionary, at: Vector2, on: bool, a: float) -> void:
 
 ## the clock, the breaths, and what a door waits for
 func _draw_corner(a: float) -> void:
-	var c := Vector2(86, size.y - 92)
-	var full := float(night.get("d")["inertia_full"])
 	_shade(Rect2(-60, size.y - 148, 480, 148), 0.50 * a)
-	draw_circle(c, 47, Color(INK, 0.55 * a))
-	draw_arc(c, 40, 0, TAU, 64, Color(PALE, 0.22 * a), 6.0, true)
-	var u := clampf(heat / full, 0.0, 1.0)
-	var hot := GOLD.lerp(EMBER, smoothstep(0.35, 0.85, u))
-	if u > 0.004:
-		draw_arc(c, 40, -PI / 2, -PI / 2 + TAU * u, 64, Color(hot, a), 6.0, true)
-	for i in int(full):
-		var d := Vector2.from_angle(-PI / 2 + TAU * i / full)
-		draw_line(c + d * 35.5, c + d * 44.5, Color(INK, 0.9 * a), 2.0)
-	if float(flash.get("inertia", 0.0)) > 0.0:
-		draw_arc(c, 40 + 14 * (1.0 - float(flash["inertia"])), 0, TAU, 64, Color(hot, a * float(flash["inertia"])), 3.0, true)
-	var shake := sin(t * 9.0) * 0.02 * smoothstep(0.6, 1.0, u)
-	var h := Vector2.from_angle(-PI / 2 + TAU * ((3.0 + 47.0 / 60.0) / 12.0) + shake)      # it says what it always says
-	var m := Vector2.from_angle(-PI / 2 + TAU * 47.0 / 60.0 + shake)
-	draw_line(c - h * 4, c + h * 16, Color(PALE, a), 3.4, true)
-	draw_line(c - m * 5, c + m * 26, Color(PALE, a), 2.2, true)
-	draw_circle(c, 3.0, Color(PALE, a))
-	_txt(plain, "INERTIA", c + Vector2(0, 68), 16, Color(PALE, 0.85 * a), 1)
+	_draw_clock(a)
 	var x := 158.0
 	var y := size.y - 108.0
 	var base := int(night.get("d")["breaths"])
@@ -406,6 +387,29 @@ func _draw_corner(a: float) -> void:
 		var wide := fell.get_string_size(s, HORIZONTAL_ALIGNMENT_LEFT, -1, 26).x
 		_shade(Rect2(0, size.y - up - 40, 40 + wide + 120, 48), 0.6 * lit)
 		_txt(fell, s, Vector2(40, size.y - up - 8), 26, Color(PALE, lit))
+
+
+func _draw_clock(a: float) -> void:
+	var c := Vector2(86, size.y - 92)
+	var full := float(night.get("d")["inertia_full"])
+	draw_circle(c, 47, Color(INK, 0.55 * a))
+	draw_arc(c, 40, 0, TAU, 64, Color(PALE, 0.22 * a), 6.0, true)
+	var u := clampf(heat / full, 0.0, 1.0)
+	var hot := GOLD.lerp(EMBER, smoothstep(0.35, 0.85, u))
+	if u > 0.004:
+		draw_arc(c, 40, -PI / 2, -PI / 2 + TAU * u, 64, Color(hot, a), 6.0, true)
+	for i in int(full):
+		var d := Vector2.from_angle(-PI / 2 + TAU * i / full)
+		draw_line(c + d * 35.5, c + d * 44.5, Color(INK, 0.9 * a), 2.0)
+	if float(flash.get("inertia", 0.0)) > 0.0:
+		draw_arc(c, 40 + 14 * (1.0 - float(flash["inertia"])), 0, TAU, 64, Color(hot, a * float(flash["inertia"])), 3.0, true)
+	var shake := sin(t * 9.0) * 0.02 * smoothstep(0.6, 1.0, u)
+	var h := Vector2.from_angle(-PI / 2 + TAU * ((3.0 + 47.0 / 60.0) / 12.0) + shake)      # it says what it always says
+	var m := Vector2.from_angle(-PI / 2 + TAU * 47.0 / 60.0 + shake)
+	draw_line(c - h * 4, c + h * 16, Color(PALE, a), 3.4, true)
+	draw_line(c - m * 5, c + m * 26, Color(PALE, a), 2.2, true)
+	draw_circle(c, 3.0, Color(PALE, a))
+	_txt(plain, "INERTIA", c + Vector2(0, 68), 16, Color(PALE, 0.85 * a), 1)
 
 
 func _mark(what: String, p: Vector2, c: Color, on: bool) -> void:

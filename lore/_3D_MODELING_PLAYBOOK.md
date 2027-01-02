@@ -4680,6 +4680,32 @@ Andy, after playing chapters 0 to 5: "The interiors are all super rough and unre
   handwriting, spines with titles. Each one usable and where somebody would leave it.
 - **After moving furniture** run `in_furniture.py` on both halves, then look at each walk.
 
+**D'Ambrosio's and Dante's, to the same bar: joinery, brass and a river with a city on it** (2027-01-02)
+- **Wood reads by its mouldings, not by its picture.** `joinery.py` has the profiles (crown, chair rail, base, bolection,
+  bead) and runs them round a room with mitred corners. `panel()` is a raised and fielded panel. One fine mahogany sheet
+  (`fine.py`) serves every board, because what the eye counts are the edges that catch a lamp.
+- **Brass, silver and glass need a room to mirror.** `cyc.py around X,Y,Z SPP` takes the whole room from one place;
+  `comp.py` packs it, `set_around.gdshaderinc` bends it to the walls so a lamp stays where it hangs. Metal without it is
+  mustard. Put `AROUND` and its box in the room's `build.py`.
+- **A lathe's line runs from the top down and from the middle out.** Plates drawn from the rim in faced down, baked black
+  and looked like slate. `light` at zero over a thing one can see means its front is its back.
+- **Cloth falls by itself** (`fall.py`, Blender's own cloth, kept in `SET_WORK/falls`). Square linen on a round table hangs
+  in four points; drawn by eye it is a bell.
+- **Look at the room with sixteen samples before the forty-eight.** Colour and gloss can be packed again in two minutes
+  with the light that is there. Only a moved thing wants new light.
+- **A far city is built, not painted**: `real/river_city/far.py` (houses, towers, quays, a bridge, cars) and
+  `real_city.gdshader` (each window its own). 130,000 triangles, 2.5 MB. Lamps are sprites never smaller than a dot of the
+  screen, and the river's mirror has its own of them, drawn out long, which the waves cut into dashes. The cars ride on the
+  deck: their bodies and their lights take their place from one line of numbers.
+- **Nothing that shines may be drawn after the people's mark** (`render_priority` 1 at most), or the ink line goes round it.
+- A wing with windows has its own `"outside"` in the set file, at the wing's own place.
+- **Lamplight in waxed wood lies in strokes along the grain** (`painted_set.gdshader`, `streak`). A smooth spot floats in
+  front of the board like a small ghost. Andy's nine paintings of the office have it in strokes everywhere.
+- **Every narrow piece is cut along the grain**: `kit.py pack()` turns it that way by itself. Grain across a moulding looks
+  like rope.
+- **After a change of shape or stuff, `relight.py` before `comp.py`.** The patches sort themselves by size, so one leg made
+  of other wood moves all of them and the light lies on the wrong things. `relight.py` lays each patch's light where it is now.
+
 **Hands and arms, second round: what made them stop looking like a machine** (2027-01-02)
 - Andy, on the first round: "Still robotic, not very fluid." Every number was clean. **Eased formulas look robotic however
   smooth they are.** Now a reach, a lift or a gesture takes its pace, its swing, its elbow and the lean of the back from a

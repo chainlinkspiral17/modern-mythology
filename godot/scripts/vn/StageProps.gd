@@ -562,7 +562,8 @@ static func make(id: String) -> Node3D:
 		"stopper":
 			_glass(n, [[0.010, -0.017], [0.0155, -0.011], [0.018, 0.015], [0.017, 0.017]], -1.0, 6.0, 12)
 		"glass_upturned":                                # its fellows on the tray, mouth down until somebody comes to drink
-			_glass(n, [[0.0385, 0.0], [0.0350, 0.052], [0.0335, 0.097], [0.0310, 0.100]], -1.0, 9.0, 40)
+			_glass(n, [[0.0385, 0.0], [0.0350, 0.052], [0.0335, 0.097], [0.0310, 0.100], [0.0, 0.1002]], -1.0, 9.0, 40)
+			_glass(n, [[0.0320, 0.0885], [0.0, 0.0880]], -1.0, 9.0, 40)      # its foot is thick, and closed
 			_stands(n, 0.0, 0.036, Color(0, 0, 0, 0))
 		"brass_tray":                                    # what the decanter stands on: a floor, a rim turned up, two ears
 			const BRASS := Color(0.50, 0.335, 0.125)
@@ -936,6 +937,8 @@ static func _glass(to: Node3D, rings: Array, level: float, cuts: float, sides: i
 	m.set_shader_parameter("low", float(rings[0][1]))
 	m.set_shader_parameter("high", float(rings[-1][1]))
 	m.set_shader_parameter("cuts", cuts)
+	m.set_shader_parameter("wide", float(rings[1][0]))
+	m.set_shader_parameter("brim", float(rings[-2][1]) if sides == 4 else float(rings[-1][1]))
 	m.render_priority = 7
 	mi.material_override = m
 	to.add_child(mi)

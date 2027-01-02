@@ -6,7 +6,8 @@
 set -e
 H="$(cd "$(dirname "$0")" && pwd)"; export GODOT_DIR="$(cd "$H/../../.." && pwd)"; export SET_WORK="${SET_WORK:-$HOME/set_work}"
 mkdir -p "$SET_WORK/bung/out" "$SET_WORK/din/out" "$SET_WORK/off/out"; cp "$H"/*.{py,json} "$SET_WORK/bung/"; cp "$H"/../dambrosios/*.{py,json} "$SET_WORK/din/"; cp "$H"/../dante_office/*.{py,json} "$SET_WORK/off/"
-case "$1" in bung) N=v5_bungalow; L=. ;; din) N=v5_dambrosios; L=../bung ;; off) N=v5_dante_office; L=../bung ;; day) N=v5_dambrosios_day; L=../bung; (cd "$SET_WORK/din" && python3 day_river.py && python3 day.py); (cd "$SET_WORK/day" && python3 build.py) ;; *) sed -n 2,4p "$0"; exit 1 ;; esac
+case "$1" in bung) N=v5_bungalow; L=. ;; din) N=v5_dambrosios; L=../bung ;; off) N=v5_dante_office; L=../bung ;; day) N=v5_dambrosios_day; L=../bung; (cd "$SET_WORK/din" && python3 day.py); (cd "$SET_WORK/day" && python3 build.py) ;; *) sed -n 2,4p "$0"; exit 1 ;; esac
 cd "$SET_WORK/$1"
+case "$1" in din|day) python3 $L/cyc.py around -12.1,1.55,3.3 64 > out/around.log 2>&1 ;; esac      # the room as its brass and glass mirror it
 { python3 $L/cyc.py bake "${2:-128}" && python3 "$([ "$1" = day ] && echo ../bung/den.py || echo den.py)" && { [ "$1" != day ] || python3 ../din/table_tops.py; } && python3 $L/comp.py out/new.set.bin; } > out/bake.log 2>&1
 cp out/new.set.bin "$GODOT_DIR/assets/3d/splats/$N.set.bin"

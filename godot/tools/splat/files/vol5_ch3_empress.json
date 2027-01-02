@@ -2,10 +2,19 @@
  "title": "Chapter 3, The Empress",
  "files": {
   "assets/3d/splats/v5_dante_office.set.bin": {
-   "size": 36915881,
-   "md5": "0ebe1b458c27974117d0eb21c4642ac4",
-   "parts": 6,
-   "v": 2
+   "size": 25766218,
+   "md5": "affb7ba561840535c236f89d5feb7d12",
+   "parts": 4,
+   "v": 4
+  },
+  "assets/3d/splats/v5_river_wharf.real.bin": {
+   "size": 17181780,
+   "md5": "542ca9a14b41dcdaad8629946ca1bd90",
+   "parts": 3
+  },
+  "assets/3d/splats/v5_river_wharf.sky.png": {
+   "size": 1200135,
+   "md5": "36fb8ed8a530cbb55e5ed0dab612712e"
   }
  }
 }

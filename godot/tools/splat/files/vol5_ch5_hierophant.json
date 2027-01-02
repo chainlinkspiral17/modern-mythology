@@ -35,9 +35,10 @@
    "md5": "1086bce19ad38440e3247aaf0c58829f"
   },
   "assets/3d/splats/v5_dambrosios_day.set.bin": {
-   "size": 39917537,
-   "md5": "a6b02c572044e543161a83075a3c2292",
-   "parts": 6
+   "size": 34742964,
+   "md5": "028d2e8aa1019ea9030b3c9f2b882719",
+   "parts": 6,
+   "v": 2
   },
   "assets/3d/splats/v5_new_orleans_office.set.bin": {
    "size": 49096246,

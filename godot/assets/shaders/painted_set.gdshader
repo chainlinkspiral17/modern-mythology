@@ -64,6 +64,7 @@ uniform vec4 shine_at[12];               // where, how much
 uniform vec3 shine_colour[12];
 uniform bool woven = false;              // a set that says what each thing is like close up (tools/splat/bungalow/weave.py, SplatScene "weave")
 uniform sampler2DArray weave : filter_linear_mipmap_anisotropic, repeat_enable;
+#include "res://assets/shaders/set_around.gdshaderinc"
 const float WIDE[8] = {1.0, 0.30, 0.062, 0.21, 0.42, 0.11, 0.105, 0.085};      // how many metres a square of it is: none, wood, cloth, board, plaster, paper, rug, leather
 const float TELLS[8] = {0.0, 0.70, 0.70, 0.55, 0.65, 1.0, 0.85, 0.8};            // how much its light and dark shows
 const float LEANS[8] = {0.0, 0.34, 0.36, 0.16, 0.20, 0.40, 0.55, 0.45};        // how much its slopes do
@@ -127,7 +128,16 @@ void fragment() {
 	vec2 uv = UV;
 	float tooth = 0.0;
 	int stuff = woven ? int(woof.x + 0.01) : 0;
-	if (close > 0.01 && stuff == 0) {
+	int metal_ = stuff > 7 ? stuff - 7 : 0;                                  // 1 brass, 2 silver, 3 gilt and bronze (weave.py's list ends before them)
+	float fine_ = 1.0;                                                       // 11: cloth, but fine linen
+	if (stuff == 11) {
+		metal_ = 0;
+		stuff = 2;
+		fine_ = 0.42;
+	} else if (stuff > 7) {
+		stuff = 0;
+	}
+	if (close > 0.01 && stuff == 0 && metal_ == 0) {
 		vec3 up = abs(normalize(cross(dFdx(at), dFdy(at))));
 		vec2 p = up.y > max(up.x, up.z) ? at.xz : up.x > up.z ? at.zy : at.xy;
 		float wide = max(length(dFdx(p)), length(dFdy(p)));                  // a pixel, in metres: nothing finer than that
@@ -144,13 +154,25 @@ void fragment() {
 	r *= 1.0 + 0.20 * tooth;
 	r *= r;
 	vec3 leans = vec3(0.0);                                                  // how the thing's own grain turns its face here
+	float streak = 1.0;                                                      // old varnish over wood: a lamp lies in it in strokes along the grain, as in his paintings, not as a smooth spot
+	bool waxed = rounded && stuff == 1;
+	if (waxed && polish.x > 0.004) {
+		vec2 m = UV * grid / woof.y;
+		m = fract(woof.x) > 0.25 ? m.yx : m;
+		vec2 wide = fwidth(m);
+		float a_ = n2(m * vec2(46.0, 2.2) + 3.1);
+		float b_ = n2(m * vec2(170.0, 6.0) + 17.0);
+		float c_ = n2(m * vec2(520.0, 17.0) + 41.0);
+		streak += (a_ - 0.5) * 0.7 * smoothstep(0.020, 0.008, wide.x) + (b_ - 0.5) * 1.1 * smoothstep(0.0055, 0.0022, wide.x) + (c_ - 0.5) * 0.8 * smoothstep(0.0018, 0.0007, wide.x);
+		streak = max(streak, 0.06);
+	}
 	if (stuff > 0) {
 		float in_ = smoothstep(1.5, 0.55, per);
 		if (in_ > 0.01) {
 			vec2 m = UV * grid / woof.y;
 			bool across = fract(woof.x) > 0.25;
-			vec3 t = texture(weave, vec3((across ? m.yx : m) / WIDE[stuff], float(stuff - 1))).rgb * 2.0 - 1.0;
-			r *= max(1.0 + TELLS[stuff] * in_ * t.r, 0.12);
+			vec3 t = texture(weave, vec3((across ? m.yx : m) / (WIDE[stuff] * fine_), float(stuff - 1))).rgb * 2.0 - 1.0;
+			r *= max(1.0 + TELLS[stuff] * in_ * mix(0.35, 1.0, step(1.0, fine_)) * t.r, 0.12);
 			vec2 s = (across ? t.bg : t.gb) * LEANS[stuff] * in_;
 			vec3 px = dFdx(at);
 			vec3 py = dFdy(at);
@@ -216,7 +238,7 @@ void fragment() {
 			if (wall) {
 				float up_ = dot(h, along);
 				float side_ = dot(h, cross(n, along));
-				d = nh * nh * soft + up_ * up_ * 0.30 + side_ * side_ * 2.6;
+				d = nh * nh * soft + up_ * up_ * (waxed ? 0.15 : 0.30) + side_ * side_ * (waxed ? 1.5 : 2.6);
 			}
 			lit += shine_colour[k] * shine_at[k].w * soft / (d * d) * clamp(dot(n, l), 0.0, 1.0) / (0.35 + d2);
 			if (metal > 0.0) {
@@ -227,9 +249,28 @@ void fragment() {
 		vec3 gleam = lit * mix(worn, 1.0, metal) * polish.x * polish.x * 16.0 * edge * 1.6 + round_ * metal * vec3(1.0, 0.80, 0.52) * 0.55;
 		if (woven) {                                            // varnish takes the lamp up softly, it is no mirror; and an edge that turns within a pixel or two would show it as a row of dots
 			gleam /= 1.0 + 30.0 * dot(bent, bent) * (1.0 - metal);
-			gleam /= 1.0 + dot(gleam, vec3(0.3, 0.6, 0.1)) * mix(3.4, 1.2, metal);
+			gleam /= 1.0 + dot(gleam, vec3(0.3, 0.6, 0.1)) * mix(waxed ? 5.0 : 3.4, 1.2, metal);
+			gleam *= mix(streak, 1.0, metal);
 		}
 		r += gleam;
+	}
+	if (rounded && polish.x > 0.10) {                          // the room itself in what is polished: wholly in metal, along the edge in varnish and china
+		vec3 here = from + turned * (at - from);
+		vec3 n = normalize(turned * (faces + leans * (metal_ > 0 ? 0.0 : 0.25)));
+		vec3 v = normalize((INV_VIEW_MATRIX[3].xyz) - (MODEL_MATRIX * vec4(at - from, 1.0)).xyz);
+		n *= dot(n, v) < 0.0 ? -1.0 : 1.0;
+		vec3 back = reflect(-v, n);
+		vec3 turns = fwidth(back);
+		float lod = max(polish.y * 9.0 * (1.0 - 0.35 * polish.y), log2(max(length(turns) * 1024.0 / 6.2832, 1.0)));       // dull: a wide patch of it; small and round: the whole room in a dot
+		vec3 c = room_at(here, back, lod);
+		float nv = clamp(dot(n, v), 0.0, 1.0);
+		if (metal_ > 0) {
+			vec3 tint = metal_ == 1 ? vec3(1.0, 0.84, 0.50) : (metal_ == 2 ? vec3(0.90, 0.87, 0.82) : vec3(0.80, 0.62, 0.34));
+			vec3 body = r;
+			r = mix(tint, vec3(1.0), pow(1.0 - nv, 5.0) * 0.7) * c * 1.15 + body * (metal_ == 3 ? 0.55 : 0.28 + 0.22 * smoothstep(0.30, 1.20, dot(body, vec3(0.3, 0.6, 0.1))));      // right under a lamp it glows
+		} else {
+			r += c * (0.045 + 0.75 * pow(1.0 - nv, 5.0)) * smoothstep(0.10, 0.40, polish.x);
+		}
 	}
 	if (leaves > 0) {
 		vec3 face_ = abs(normalize(cross(dFdx(at), dFdy(at))));
