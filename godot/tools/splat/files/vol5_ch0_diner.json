@@ -2,9 +2,10 @@
  "title": "Chapter 0, D'Ambrosio's diner",
  "files": {
   "assets/3d/splats/v5_diner.set.bin": {
-   "size": 87139670,
-   "md5": "167525b92b3bddd239544886632f7ad7",
-   "parts": 13
+   "size": 90425406,
+   "md5": "e6ed20a5ea5edd8d533d9c255719c955",
+   "parts": 14,
+   "v": 2
   }
  }
 }

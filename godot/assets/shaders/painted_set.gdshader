@@ -336,7 +336,7 @@ void fragment() {
 		seen *= 1.25 + 1.9 * smoothstep(0.22, 0.8, dot(seen, vec3(0.33)));
 		seen /= 1.0 + 0.7 * max(max(seen.r, seen.g), seen.b);
 		float f = 0.06 + 0.86 * pow(1.0 - clamp(to.y, 0.0, 1.0), 4.0) + 0.14 * pool;
-		r = mix(r * mix(1.0, 0.45, pool), seen, clamp(f, 0.0, 1.0) * soaked * min(length(texture(paint, uv, 2.0).rgb) * 9.0, 1.0));
+		r = mix(r * mix(1.0, 0.45, pool), seen, clamp(f, 0.0, 1.0) * soaked * (polish.y < 0.06 ? 1.0 : min(length(texture(paint, uv, 2.0).rgb) * 24.0, 1.0)));     // a joint or a hole shines with nothing; standing water always does, black as it is
 	}
 	if (leaves > 0) {
 		vec3 face_ = abs(normalize(cross(dFdx(at), dFdy(at))));

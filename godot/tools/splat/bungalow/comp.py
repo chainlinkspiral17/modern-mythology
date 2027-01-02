@@ -15,7 +15,7 @@ def one(i):
     if q['spec']['kind']=='glass': return i,np.zeros((h,w,3),np.uint8)
     if q['spec']['kind'] in ('glow','stain'): c=np.clip(a*np.array(globals().get('GLOW',.9),'f'),0,None); c=c/(1+np.maximum(c-.6,0)*.6)
     else:
-        x,y=q['x']//4,q['y']//4; l=np.pad(Lt[y:y+h//4,x:x+w//4],((1,1),(1,1),(0,0)),mode='edge'); X,Y=np.meshgrid((np.arange(w)+.5)/4+.5,(np.arange(h)+.5)/4+.5); l=cv2.remap(l,X.astype('f'),Y.astype('f'),cv2.INTER_LINEAR); c=tone(a*np.maximum(l,globals().get('FLOOR',0.)))
+        x,y=q['x']//4,q['y']//4; l=np.pad(Lt[y:y+h//4,x:x+w//4],((1,1),(1,1),(0,0)),mode='edge'); X,Y=np.meshgrid((np.arange(w)+.5)/4+.5,(np.arange(h)+.5)/4+.5); l=cv2.remap(l,X.astype('f'),Y.astype('f'),cv2.INTER_LINEAR); l=np.maximum(l,globals().get('FLOOR',0.)); u=globals().get('LIFT',(0.,1.)); l=l*(1+u[0]*np.exp(-l.max(-1,keepdims=True)/u[1])) if u[0] else l; c=tone(a*l)
     c=np.clip(c,0,1)**(1/4.4)*255; n=np.random.default_rng(i).random(c.shape[:2],'f')[...,None]-.5; return i,np.clip(c+n+.5,0,255).astype(np.uint8)
 def weave(sp):
     """what a thing is like close up (weave.py): which of the seven, one more than its place, 0 for none; and whether its grain lies across"""
