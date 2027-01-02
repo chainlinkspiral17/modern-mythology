@@ -1790,16 +1790,26 @@ func _matte_materials(root: Node3D) -> void:
 			if bool(sh.get("wrap", true)):
 				m.diffuse_mode = BaseMaterial3D.DIFFUSE_LAMBERT_WRAP
 			if bool(sh.get("skin_shader", true)) and m.albedo_texture != null:
-				mi.set_surface_override_material(si, _skin_material(m, sh))
+				mi.set_surface_override_material(si, _skin_material(m, sh, String(mi.name).begins_with("Body")))
 				continue
 			mi.set_surface_override_material(si, m)
 
 
+static var _lined: Shader = null
+## the same material for a body: clothes have an inside. Where a collar gapes or trousers fold over, one sees the cloth's other side and
+## never the room behind. Not for a face: behind the lids lies what belongs to the eyes.
+static func _inside() -> Shader:
+	if _lined == null:
+		_lined = Shader.new()
+		_lined.code = SKIN_SHADER.code.replace("cull_back;", "cull_disabled;")
+	return _lined
+
+
 ## The portrait skin material (portrait_skin.gdshader) from the GLB's own
 ## textures and this character's shading values.
-func _skin_material(src: BaseMaterial3D, sh: Dictionary) -> ShaderMaterial:
+func _skin_material(src: BaseMaterial3D, sh: Dictionary, clothes := false) -> ShaderMaterial:
 	var sm := ShaderMaterial.new()
-	sm.shader = SKIN_SHADER
+	sm.shader = _inside() if clothes else SKIN_SHADER
 	sm.set_shader_parameter("albedo_tex", src.albedo_texture)
 	var has_n: bool = src.normal_enabled and src.normal_texture != null
 	sm.set_shader_parameter("has_normal", has_n)
