@@ -4,6 +4,7 @@
   {"id": "the_leap", "title": "The Leap", "when": "3:47 AM", "level": "easy", "guide": true, "about": "D'Ambrosio's, three forty-seven in the morning. You have been wiping this spot for eleven years. Get out."},
   {"id": "full_house", "title": "Full House", "when": "8:42 PM", "level": "medium", "guide": false, "about": "Evening service, and nobody else came in. Six people want something. Be seen by five of them, and get out."},
   {"id": "split_shift", "title": "The Split Shift", "when": "1:12 AM", "level": "medium", "guide": false, "about": "Three people need a word with each other, and none of them will cross the floor. You will. Carry what they say, and get out."},
-  {"id": "the_rush", "title": "The Rush", "when": "11:50 PM", "level": "hard", "guide": false, "about": "The late boat is in, and everybody is hungry at once. Take their orders, get them there hot, and get out."}
+  {"id": "the_rush", "title": "The Rush", "when": "11:50 PM", "level": "hard", "guide": false, "about": "The late boat is in, and everybody is hungry at once. Take their orders, get them there hot, and get out."},
+  {"id": "the_blackout", "title": "The Blackout", "won": "You have won it", "when": "9:10 PM", "level": "medium", "guide": true, "about": "Hector is on the grill and the room is full. Later the lights go out, and somebody here did it. Feed them, light them, listen to them, and decide what to say."}
  ]
 }

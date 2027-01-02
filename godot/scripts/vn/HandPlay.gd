@@ -169,13 +169,15 @@ func carry(s: String, where_: Variant, takes: float, arc := 0.05, elbow: Variant
 
 
 ## let go of it where it is: the fingers open first, then the hand backs off the way it came
-func let_go(s: String, takes := 0.5, back := Vector3(0, -0.06, -0.03), open_: Variant = null) -> void:
+func let_go(s: String, takes := 0.5, back := Vector3(0, -0.06, -0.03), open_: Variant = null, with_it := false) -> void:
 	var m: Dictionary = _s[s]
 	if m.has("held"):
 		_put_down(m["held"], s, m["hand"])
 	var h: Transform3D = m["hand"]
 	var on_: Variant = _goes_on(m)
-	_s[s] = {"from": h, "hand": h, "goal": Transform3D(h.basis, h.origin + h.basis * (back if s == "r" else back * Vector3(-1, 1, 1))), "shape_from": m["shape"], "shape": m["shape"], "pose": Fingers.opened(m["shape"], 1.15) if open_ == null else Fingers.shape(open_), "t": 0.0, "takes": takes, "bow": Vector3.ZERO, "elbow": m.get("elbow"), "apart": 0.1, "opens_first": true}
+	_s[s] = {"from": h, "hand": h, "goal": Transform3D(h.basis, h.origin + h.basis * (back if s == "r" else back * Vector3(-1, 1, 1))), "shape_from": m["shape"], "shape": m["shape"], "pose": Fingers.opened(m["shape"], 1.15) if open_ == null else Fingers.shape(open_), "t": 0.0, "takes": takes, "bow": Vector3.ZERO, "elbow": m.get("elbow"), "apart": 0.1, "opens_first": not with_it}
+	if with_it:                                # out of a handle: it opens while it draws back, as it closed while it came
+		_s[s]["backs_out"] = true
 	if on_ != null:                            # its back stays where it was meanwhile
 		_s[s]["plays"] = on_
 
@@ -394,8 +396,9 @@ func _shape_now(s: String) -> Dictionary:
 
 ## from under a table to on top of it, or back, a hand goes round the edge
 static var BACK := 0.36
-static var RISE := 0.155
+static var RISE := 0.168
 static var HANG := 0.80
+static var OUT := Vector3(0.10, 0.62, 2.0)
 
 func _round_the_edge(n: Dictionary) -> void:
 	if not tops.is_valid() or float(n["takes"]) < 0.1:      # it lies there from the start
@@ -444,11 +447,15 @@ func _hand_at(m: Dictionary, s: String, u: float) -> Transform3D:
 	var e := reach_(u) if rec.is_empty() else _read(rec["way"], u)
 	if bool(m.get("opens_first", false)):
 		e = ease_((u - 0.38) / 0.62)
+	elif bool(m.get("backs_out", false)):
+		e = smoothstep(OUT.x, OUT.y, u)
 	var at := from.origin.lerp(goal.origin, e)
 	if m.has("via"):                           # by way of a place it has to go round: an arc through it
 		at = from.origin.bezier_interpolate(m["via"][0], m["via"][1], goal.origin, e)
 		if float(m["tips_up"]) < 1.0:            # off his leg first
-			at.y += 0.062 * sin(PI * clampf(e / 0.40, 0.0, 1.0))
+			at.y += 0.066 * sin(PI * pow(clampf(e / 0.40, 0.0, 1.0), 0.72))
+		else:                                    # and down onto it from above
+			at.y += 0.060 * sin(PI * pow(clampf((1.0 - e) / 0.40, 0.0, 1.0), 0.72))
 	at += (m["bow"] as Vector3) * 16.0 * e * e * (1.0 - e) * (1.0 - e)
 	if m.has("side"):                          # it comes at the thing from the side it opens to, and goes the last of the way straight on
 		var side: Vector3 = (m["side"] as Vector3) * (Vector3.ONE if s == "r" else Vector3(-1, 1, 1))
@@ -539,7 +546,7 @@ func step(delta: float) -> void:
 		elif m.has("pre"):                     # open on the way, closed on it
 			m["shape"] = Fingers.roll(m["shape_from"], m["pre"], clampf(u / 0.58, 0.0, 1.0), 0.12) if u < 0.62 else Fingers.roll(m["pre"], m["pose"], clampf((u - 0.62) / 0.38, 0.0, 1.0), m["apart"])
 		else:
-			m["shape"] = Fingers.roll(m["shape_from"], m["pose"], clampf(u * (2.0 if bool(m.get("opens_first", false)) else 1.12), 0.0, 1.0), m["apart"])
+			m["shape"] = Fingers.roll(m["shape_from"], m["pose"], clampf(u * (2.0 if bool(m.get("opens_first", false)) else OUT.z if m.has("backs_out") else 1.12), 0.0, 1.0), m["apart"])
 		if m.has("sh"):
 			var sh: Dictionary = m["sh"]
 			sh["t"] = float(sh["t"]) + delta
@@ -631,11 +638,11 @@ func _clear_of_it(s: String, hand: Transform3D, pole: Vector3) -> Vector3:
 			var p := e.lerp(hand.origin, u)
 			var top := float(tops.call(p))
 			if top > 0.0 and p.y > top - 0.20:
-				deep = maxf(deep, top - p.y + lerpf(0.060, 0.042, u))
+				deep = maxf(deep, top - p.y + lerpf(0.066, 0.047, u))
 		if deep < least - 0.001:
 			least = deep
 			need = by
-		if deep <= 0.010:
+		if deep <= 0.004:
 			break
 	_raised[s] = lerpf(_raised[s], need, 1.0 - exp(-9.0 * maxf(_dt, 0.001)))
 	return Basis(to, out_ * float(_raised[s])) * pole

@@ -93,7 +93,7 @@ def go(b,side,m,hem,wr,pit,say=print):
     edge=(aw<.75)&nearby&(np.abs((P-first.mean(0))@n0)<.022*k)&(P[:,1]>pit[1]+.02*k); ed=np.where(edge)[0]; tr=cKDTree(P[ed]); dd,i=tr.query(Y[2],6); w=1/(dd+.003*k); w/=w.sum(1,keepdims=True); Wr=(b.W[ed[i]]*w[...,None]).sum(1); low=sm(pit[1]+.065*k,pit[1]+.02*k,Y[2][:,1])[:,None]; C=np.zeros(nb); C[ids['chest']]=.62; C[ids['clav'+side]]=.20; C[ids['delt'+side]]=.18; Wr=Wr*(1-low)+C*low; Wr=(Wr+np.roll(Wr,1,0)+np.roll(Wr,-1,0))/3
     say(side,'armhole led by',{n_:round(float(Wr[:,i_].mean()),2) for n_,i_ in ids.items() if Wr[:,i_].mean()>.03})
     along=np.full((M,NP),0.); along[2:]=np.maximum(0,(Y[2:]-S)@up); s_=np.maximum(seam,0)
-    B=['delt','deltb','arma','armb']; W=np.zeros((M,NP,nb)); reach=(.085+.045*(1-top[:,0]))*k        # on the underside the cloth gives over a longer way
+    B=['delt','deltb','arma','armb']; W=np.zeros((M,NP,nb)); reach=(.105+.025*(1-top[:,0]))*k        # on the underside the cloth gives over a longer way
     f=np.clip(s_/reach,0,1)*3.2; ramp=lambda c:np.clip(1-np.abs(f-c),0,1)
     h=sm(0,.55,s_/reach)[...,None]; Wa=np.zeros((M,NP,nb)); tU=np.clip((along-.12*k)/(.11*k),0,1); s3=np.clip(f-2,0,1)
     Wa[...,ids['delt'+side]]=ramp(0)+ramp(.6)*0; Wa[...,ids['deltb'+side]]=ramp(1); Wa[...,ids['arma'+side]]=np.clip(f-1,0,1)*(1-tU); Wa[...,ids['armb'+side]]=np.clip(f-1,0,1)*tU*.999
