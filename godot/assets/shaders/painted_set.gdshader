@@ -93,6 +93,9 @@ float run(float along, float line, float t) {
 
 // The lines that begin with //@city are places where scripts/vn/CityLights.gd puts a few lines of its own, for Frasier's model city.
 // Leave each where it is: the end of vertex(), the start of fragment(), after in_, before ALBEDO. tools/CityCheck.tscn says when one is gone.
+uniform float neon = 1.0;                 // a sign that flickers: what glows red in this box
+uniform vec3 neon_low = vec3(1.0);
+uniform vec3 neon_high = vec3(0.0);
 uniform int wets = 0;                    // planks and asphalt under rain, out of doors: [from this height, to this height] of each level. The river's own mirror (RealPlace.gd) lies in them too
 uniform vec2 wet_at[4];
 uniform sampler2D mirror : filter_linear, repeat_disable;
@@ -169,6 +172,7 @@ void fragment() {
 		tooth = ((s1 - 0.5) * smoothstep(1.0 / 500.0, 1.0 / 1300.0, wide) + (s2 - 0.5) * 0.8 * smoothstep(1.0 / 700.0, 1.0 / 2000.0, wide)) * close;
 	}
 	vec3 r = texture(paint, uv, -sharp).rgb;
+	tooth *= 1.0 - smoothstep(0.90, 0.985, max(r.r, max(r.g, r.b)));       // a lamp has no grain
 	if (eve > 0.0) {                                             // the same things in the evening's light
 		r = mix(r, texture(paint_eve, uv, -sharp).rgb, eve);
 	}
@@ -311,6 +315,7 @@ void fragment() {
 			r += c * (0.045 + 0.75 * pow(1.0 - nv, 5.0)) * smoothstep(0.10, 0.40, polish.x);
 		}
 	}
+	if (all(greaterThan(at, neon_low)) && all(lessThan(at, neon_high))) { r *= mix(1.0, neon, smoothstep(0.55, 0.85, 1.0 - r.g / max(r.r, 1e-3))); }
 	if (soaked > 0.01) {
 		vec3 to = normalize(INV_VIEW_MATRIX[3].xyz - world);
 		float d = length(INV_VIEW_MATRIX[3].xyz - world);
