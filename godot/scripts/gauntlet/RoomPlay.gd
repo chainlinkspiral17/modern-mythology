@@ -870,7 +870,28 @@ func _leaves(e: Dictionary) -> void:
 	_gone_after(who, float(_seat(who)["go_for"]))
 	if not how in ["met", "taken"] and String(e["line"]) != "":
 		_tell([e["line"]], false, true)
-	await _wait(1.6 if how == "paid" else 2.4)
+	# nobody is just gone: you watch them to the door, and then see what they left
+	var was := way
+	await _wait(0.45)
+	await _watch(who, 2.8)
+	if run != _run:
+		return
+	if _set.has("cash#" + who) and String(night.get("spot")) == String(d["people"][who]["at"]):
+		_aim = _v(_table(who)["slip"])
+		await _wait(1.1)
+	elif run == _run:
+		_aim = at - Basis.from_euler(Vector3(was.x, was.y, 0)).z * 4.0
+		await _wait(0.4)
+
+
+## the eye goes along with somebody who walks
+func _watch(who: String, seconds: float) -> void:
+	var run := _run
+	var t := 0.0
+	while t < seconds and run == _run:
+		_aim = stage.call("face_of", who)
+		await get_tree().process_frame
+		t += get_process_delta_time()
 
 
 ## all of it, at once
