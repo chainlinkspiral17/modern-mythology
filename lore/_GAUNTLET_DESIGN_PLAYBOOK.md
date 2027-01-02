@@ -206,8 +206,30 @@ What holds:
   dock, looking back at the lit boat with Faith at one's side. Only the view back at the boat is painted: keep the eye on it.
 - **Nothing is faked**: every mark sits on a thing of the real set; the props and the dog are models.
 
-Next (draft 2): Andy's notes from playing; John's own hands; a face that speaks for the patron; the Rush and the other diner
-nights on the same rules; then another room.
+- **A step of the guide stays until it is done**, says what to do and with which button, and an arrow points at it, up and down
+  too (Andy, after playing: "tutorial zipping by, it should remain visible for players", "all the controls should be available
+  with a mouse or joystick"). Nothing needs a key.
+
+**The front page** (`RoomFront.gd`, `FrontTable.gd`, `Deck.gd`, `nights.json`): the 22 major arcana lie on the diner's counter, one
+collected by winning any game of that card. `Deck.gd` is the one place a card's face comes from: a painted picture in
+`assets/tarot/deck/ID.png` replaces the drawn one in every game at once. A new night is one line in `nights.json`.
+
+**The second night, Full House** (`full_house.json`, `gauntlet_full_house.json`): twice as long, and the length is people, not turns.
+Six come and go at their own hours, five have to have seen you, and there is not enough of you. What it adds to the first night,
+each switched on by a word in the scenario and each shown by the room:
+
+- some want a plate, not a coffee, and plates come from the other end of the room; one can carry one of each;
+- whoever has seen you puts right what the room does at their own table, as long as they stay: so the order you see people in
+  is the order the room gets easier in;
+- from turn three the room does two things at once, in two places;
+- somebody who leaves without having seen you costs one inertia;
+- what you carry out is a choice of three, two of which only exist once their owner has seen you.
+
+Aim for a medium night: careful nine in ten, plain about half, random never, nine turns or so. What both nights say is said in one
+script (`"also"`), so nothing is recorded twice. The same person can have another seat on another night (`"place"`), and people who are
+not in the novel's diner are fetched only on a night that has them (`"guests"` in the room).
+
+Next: Andy's notes from playing; John's own hands; a face that speaks for the patron; the nights after this one; then another room.
 
 
 ### 2026-12-23 (later) · the rooms and faces come from the visual novel

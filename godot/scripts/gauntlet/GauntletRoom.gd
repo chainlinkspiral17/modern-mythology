@@ -17,6 +17,7 @@ extends Control
 ##   keys     as extras: A D, Space, C, R, Tab, Esc
 
 signal game_ended(outcome: String, summary: Dictionary)
+signal older_wanted(scenario: Dictionary)          ## one of the older gauntlet's scenarios was picked on the front page
 
 const StageView := preload("res://scripts/vn/StageView.gd")
 const LipSync := preload("res://scripts/vn/LipSync.gd")
@@ -24,11 +25,15 @@ const Night := preload("res://scripts/gauntlet/RoomNight.gd")
 const Hud := preload("res://scripts/gauntlet/RoomHud.gd")
 const Signs := preload("res://scripts/gauntlet/RoomSigns.gd")
 const Dog := preload("res://scripts/gauntlet/FaithDog.gd")
+const Front := preload("res://scripts/gauntlet/RoomFront.gd")
+const Table := preload("res://scripts/gauntlet/FrontTable.gd")
+const Deck := preload("res://scripts/gauntlet/Deck.gd")
 const KEPT := "user://gauntlet_room.json"
 const HERE := "res://resources/games/gauntlet_room/"
 const SONG := "res://assets/audio/bgm/vol5_cicadas_dusk.ogg"
-const OPENING := Vector3(-2.55, 1.42, 1.15)      # the title looks at John from the room
-const NAMES := {"till": "The register", "coffee": "Coffee", "rag": "The counter", "faith": "Faith", "penny": "A scratched penny"}
+const NAMES := {"till": "The register", "coffee": "Coffee", "rag": "The counter", "faith": "Faith", "penny": "A scratched penny", "pass": "Order up"}
+
+const KITCHEN: Array[String] = ["frasier", "nicola"]         ## who comes and goes by the kitchen door
 
 var scenario_id := "the_leap"
 var room_id := "diner"
@@ -41,9 +46,12 @@ var stage: Node3D
 var hud: Control
 var signs: Node3D
 var dog: Node3D
-var mode := "title"                      ## title, play, rest (paused), end
+var front: Control                       ## the front page: all the cards, and what each has
+var table: Node3D
+var card := "fool"                       ## whose night this is: the card a win collects, and the one the front page opens on
+var mode := "front"                      ## front, play, rest (paused), end
 var busy := false                        ## something is happening that the player waits for
-var at := OPENING
+var at := Vector3(0, 1.5, 0)
 var way := Vector3.ZERO                  ## tip, turn
 var lens := 50.0
 var _aim: Variant = null                 ## where the eye is being turned to, in the room
@@ -65,6 +73,9 @@ var _run := 0                            ## this night: whatever was still going
 var _tune := ""                         ## what played before the room, to go back to
 var _forced := {}                        ## tests: {"guide": bool, "seed": int}
 var kept := {}
+var _plate_there := false
+var _plates := 0                         ## how many were taken tonight: the line is said once
+var _new_card := ""                      ## collected tonight, and not seen on the front page yet
 var _pads := {}                          ## every gamepad that was touched: Steam can hand over a second, virtual one
 var _wanted: Variant = null              ## where the thing that is wanted next stands: the guide's, or what puts the room right
 var _wanted_on := ""
@@ -98,6 +109,20 @@ static func there(id := "diner") -> bool:
 	return true
 
 
+## true where this machine has everybody a night brings
+static func there_for(id: String, where := "diner") -> bool:
+	if not there(where):
+		return false
+	var night_: Variant = JSON.parse_string(FileAccess.get_file_as_string(HERE + id + ".json"))
+	var guests: Dictionary = (JSON.parse_string(FileAccess.get_file_as_string(HERE + "room_%s.json" % where)) as Dictionary).get("guests", {})
+	if not night_ is Dictionary:
+		return false
+	for who: String in night_["people"]:
+		if guests.has(who) and not ResourceLoader.exists(StageView.SplatStage.figure(String(guests[who]["model"]))):
+			return false
+	return true
+
+
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	mouse_filter = Control.MOUSE_FILTER_STOP
@@ -106,12 +131,9 @@ func _ready() -> void:
 	var screen := get_node_or_null("/root/ScreenMgr")
 	if screen != null:
 		screen.call("request_wide", self)
-	d = JSON.parse_string(FileAccess.get_file_as_string(HERE + scenario_id + ".json"))
+	_scenario(scenario_id)
 	room_id = String(d["set"])
 	room = JSON.parse_string(FileAccess.get_file_as_string(HERE + "room_%s.json" % room_id))
-	var script: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://resources/scenes/gauntlet/%s.json" % d["script"]))
-	for n: Dictionary in script["nodes"]:
-		lines[String(n["key"])] = n
 	if FileAccess.file_exists(KEPT):
 		var k: Variant = JSON.parse_string(FileAccess.get_file_as_string(KEPT))
 		kept = k if k is Dictionary else {}
@@ -130,6 +152,15 @@ func _ready() -> void:
 	hud = Hud.new()
 	hud.room = self
 	layer.add_child(hud)
+	front = Front.new()
+	front.set("room", self)
+	front.visible = false
+	layer.add_child(front)
+	front.connect("play", _play)
+	front.connect("older", func(s: Dictionary) -> void:
+		_run += 1
+		older_wanted.emit(s))
+	front.connect("left", _leave)
 	visibility_changed.connect(func() -> void: layer.visible = visible)
 	_tune = String(AudioMgr.get("_current_src"))
 	AudioMgr.call("stop_bgm")
@@ -142,6 +173,44 @@ func _exit_tree() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 
 
+func _scenario(id: String) -> void:
+	scenario_id = id
+	d = JSON.parse_string(FileAccess.get_file_as_string(HERE + id + ".json"))
+	lines = {}
+	for f: String in [String(d.get("also", "")), String(d["script"])]:      # what both nights say is said once
+		if f == "":
+			continue
+		var script: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://resources/scenes/gauntlet/%s.json" % f))
+		for n: Dictionary in script["nodes"]:
+			lines[String(n["key"])] = n
+
+
+## how somebody comes, sits and goes tonight: the same person can have another seat on another night
+func _seat(who: String) -> Dictionary:
+	return room["people"][_seat_id(who)]
+
+
+func _seat_id(who: String) -> String:
+	return String((d["people"][who] as Dictionary).get("place", who))
+
+
+## the light that goes with somebody, as much of it as their seat needs: under the counter's own lamps less than in a booth
+func _lamp(who: String, much: float) -> void:
+	for l: OmniLight3D in (stage.get("_who")[who]["node"] as Node3D).find_children("*", "OmniLight3D", false, false):
+		if not l.has_meta("full"):
+			l.set_meta("full", l.light_energy)
+		l.light_energy = float(l.get_meta("full")) * much
+
+
+## whoever is only here on some nights is fetched the first time they are wanted
+func _fetch() -> void:
+	var guests: Dictionary = room.get("guests", {})
+	for who: String in d["people"]:
+		if guests.has(who) and not (stage.get("_who") as Dictionary).has(who):
+			stage.call("_bring", who, guests[who])
+			stage.call("here", who, false)
+
+
 static func _v(a: Array) -> Vector3:
 	return Vector3(a[0], a[1], a[2])
 
@@ -149,6 +218,10 @@ static func _v(a: Array) -> Vector3:
 # ── the room ──
 
 func _raise() -> void:
+	if not there(room_id):                       # the front page still opens, with the cards on black: the older scenarios play anywhere
+		front.set("here", false)
+		_front()
+		return
 	var spec: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://resources/stages/sets/%s.json" % room_id))
 	(spec["cast"] as Dictionary).merge((room.get("cast", {}) as Dictionary).duplicate(), true)
 	(spec["cast"] as Dictionary).erase("_note")
@@ -161,7 +234,10 @@ func _raise() -> void:
 	move_child(view, 1)
 	if not bool(view.call("raise", spec, true)):
 		push_warning("[GauntletRoom] no such room on this machine: %s" % room_id)
-		game_ended.emit("none", {})
+		view.queue_free()
+		view = null
+		front.set("here", false)
+		_front()
 		return
 	stage = view.stage
 	stage.set("talk_room", 0.0)
@@ -175,9 +251,13 @@ func _raise() -> void:
 	dog = Dog.new()
 	stage.add_child(dog)
 	dog.call("wake")
+	table = Table.new()
+	stage.add_child(table)
+	table.call("lay", room["table"], Deck.ORDER)
+	front.set("table", table)
 	_fit()
 	get_viewport().size_changed.connect(_fit)
-	_title()
+	_front()
 
 
 ## the room is drawn at the screen's own pixels: a view inside a scaled canvas would be 720 lines blown up
@@ -203,16 +283,20 @@ func cue(list: Array) -> void:
 ## everybody as they are when a night begins
 func _set_out() -> void:
 	signs.call("all_quiet")
-	for p: String in ["bills", "paperback", "mandala_notebook", "cup#stranger", "cup#frasier", "cup#patron", "cup#mine", "rag", "coffee_pot"]:
+	for p: String in ["bills", "paperback", "mandala_notebook", "cup#mine", "rag", "coffee_pot", "plate#up"]:
 		cue([{"prop": p, "gone": true}])
-	for who: String in room["people"]:
-		stage.call("here", who, false)
+	for who: String in stage.get("_who"):
+		cue([{"prop": "cup#" + who, "gone": true}, {"prop": "plate#" + who, "gone": true}])
+		if who != "john":
+			stage.call("here", who, false)
 	_sitting = {}
-	for t: String in d["things"]:
-		signs.call("thing", t, true)
+	signs.call("only", (d["things"] as Dictionary).keys().filter(func(t: String) -> bool: return not (d["things"][t] as Dictionary).has("gift")))
 	cue([{"prop": "coffee_pot", "at": [0.10, 1.108, 3.76], "yaw": 115}, {"prop": "rag", "at": [-0.72, 1.112, 3.70], "yaw": 18}])
-	cue(room["people"]["stranger"]["start"])
-	_sitting["stranger"] = true
+	for who: String in d["people"]:
+		_lamp(who, float(_seat(who).get("lamp", 1.0)))
+		if int(d["people"][who]["comes"]) <= 1:
+			cue(_seat(who)["start" if _seat(who).has("start") else "sit"])
+			_sitting[who] = true
 	var s: Dictionary = room["spots"]["counter"]
 	dog.call("put", _v(s["dog"]), deg_to_rad(float(s["dog_yaw"])), "lie")
 	dog.set("look", null)
@@ -220,28 +304,44 @@ func _set_out() -> void:
 	_dog_at = "counter"
 
 
-func _title() -> void:
-	mode = "title"
+## the front page, seen from a seat at the counter. `won` is a card that was just collected: it turns over there
+func _front(won := "") -> void:
+	mode = "front"
 	_run += 1
+	busy = false
 	_hush()
 	night = null
 	hud.night = null
-	_inside()
-	_set_out()
-	cue([{"who": "john", "here": true, "at": [-0.85, 0.15, 4.13], "yaw": 3.1416, "do": "wipe", "look": [-1.2, 1.1, 3.2], "now": true}, {"prop": "rag", "grip": ["john", "r", 0.75], "off": [0, -0.03, 0.0], "yaw": 18}])
-	at = OPENING
-	_range = []
-	way = _toward(Vector3(-0.35, 1.30, 4.0))
-	_aim = null
-	var been := bool((kept.get("guided", {}) as Dictionary).get(scenario_id, false))
-	hud.menu_head = ["TAROT GAUNTLET  ·  0", "The Leap", "D'Ambrosio's, three forty-seven in the morning. You have been wiping this spot for eleven years. Get out."]
-	hud.menu_card = "fool"
-	if been:
-		hud.menu = [{"id": "begin", "label": "Begin"}, {"id": "guide", "label": "Begin with the guide", "note": "the first turns, shown"}, {"id": "leave", "label": "Leave"}]
-	else:
-		hud.menu = [{"id": "guide", "label": "Begin", "note": "the first turns are shown to you"}, {"id": "begin", "label": "Begin without the guide"}, {"id": "leave", "label": "Leave"}]
-	hud.pick = 0
+	hud.menu = []
+	hud.menu_card = ""
+	hud.guide = {}
+	hud.talk = []
+	if view != null:
+		_inside()
+		_set_out()
+		cue([{"prop": "rag", "gone": true}, {"prop": "coffee_pot", "gone": true}])
+		table.visible = true
+		for who: String in stage.get("_who"):          # nobody's elbows on the cards
+			stage.call("here", who, false)
+		dog.visible = false
+		_range = []
+		_aim = null
+	front.call("open", card, won)
 	_mouse(false)
+
+
+func _play(n: Dictionary, guided: bool) -> void:
+	if String(n["id"]) != scenario_id:
+		_scenario(String(n["id"]))
+	card = String(front.get("card"))
+	begin(guided)
+
+
+func _leave() -> void:
+	_run += 1
+	_hush()
+	_mouse(false)
+	game_ended.emit("none", {"scenario": scenario_id})
 
 
 func begin(guided: bool) -> void:
@@ -249,12 +349,13 @@ func begin(guided: bool) -> void:
 	var run := _run
 	mode = "play"
 	busy = true
+	front.visible = false
 	hud.menu = []
 	hud.menu_card = ""
 	hud.talk = []
 	hud.hand_open = false
 	hud.guide = {}
-	hud.omen_line = ["", ""]
+	hud.omens = []
 	hud.point = {}
 	hud.big = ["", 0.0]
 	_hush()
@@ -268,15 +369,21 @@ func begin(guided: bool) -> void:
 	var ev: Array = night.call("begin", d, int(_forced.get("seed", randi())), guided)
 	signs.call("dip", func() -> void:
 		_inside()
+		_fetch()
+		table.visible = false
+		dog.visible = true
 		stage.call("here", "john", false)
 		_set_out()
+		_plates = 0
+		_plate_there = false
+		_plate_up()
 		hud.night = night
 		hud.heat = 0.0
 		_stand(String(d["start"])))
 	await _wait(1.0)
 	if run != _run:
 		return
-	_tell(["open_1", "open_2"] if not guided else ["open_2"])
+	_tell(d.get("open", ["open_1", "open_2"]) if not guided else ["open_2"])
 	await _wait(0.6)
 	if run != _run:
 		return
@@ -352,10 +459,14 @@ func _eye(delta: float) -> void:
 	# somebody breathing, not a tripod
 	eye.at = at + Vector3(sin(_clock * 0.43) * 0.004, sin(_clock * 1.25) * 0.0045, 0)
 	eye.way = way + Vector3(sin(_clock * 0.61) * 0.0016, sin(_clock * 0.37) * 0.0020, 0)
-	if mode == "title":
-		eye.at = at + Vector3(sin(_clock * 0.11) * 0.22, sin(_clock * 0.17) * 0.03, 0)
-		eye.way = _toward_from(eye.at, Vector3(-0.35, 1.30, 4.0))
-	eye.lens = lens if mode != "title" else 40.0
+	eye.lens = lens
+	if mode == "front" and table.visible:
+		var f: Array = table.call("frame", float(room["table"].get("tip", -60)), float(room["table"].get("lens", 30)), view.size.aspect(), front.call("box"))
+		at = f[0]
+		way = f[1]
+		eye.at = at + Vector3(sin(_clock * 0.23) * 0.006, sin(_clock * 0.41) * 0.004, 0)
+		eye.way = way
+		eye.lens = f[2]
 
 
 func _toward_from(from: Vector3, p: Vector3) -> Vector3:
@@ -371,7 +482,6 @@ func marks() -> Array:
 	if night == null or String(night.get("over")) != "":
 		return out
 	var spot: String = night.get("spot")
-	var om: Dictionary = night.get("omen")
 	var got := {}
 	for o: Dictionary in night.call("offers", spot):
 		var on: String = o["on"]
@@ -379,12 +489,13 @@ func marks() -> Array:
 			continue
 		got[on] = true
 		if on == "omen":
+			var om: Dictionary = (night.call("open_omens", spot) as Array)[0]
 			out.append({"on": on, "at": _places["omen:" + String(om["id"])], "kind": "omen", "name": String(om["name"]), "tag": ""})
 		elif (d["people"] as Dictionary).has(on):
 			var p: Dictionary = night.get("people")[on]
 			if not _sitting.has(on):
 				continue
-			out.append({"on": on, "at": _places[on], "kind": "person", "name": String(d["people"][on]["name"]), "tag": "Wants a coffee" if p["talked"] and not p["coffee"] else ("Has a coffee. Hasn't seen you." if p["coffee"] and not p["talked"] else "Hasn't seen you")})
+			out.append({"on": on, "at": _places[_seat_id(on)], "kind": "person", "name": String(d["people"][on]["name"]), "tag": _person_says(on, p)})
 		elif on.begins_with("exit:"):
 			out.append({"on": on, "at": _places[on], "kind": "exit", "name": String(d["doors"][on.get_slice(":", 1)]["name"]), "tag": "It wants " + ", ".join(night.call("wants")) if not bool(night.call("ready_to_leap")) else "Everything it wants, you have"})
 		elif _places.has(on):
@@ -394,15 +505,37 @@ func marks() -> Array:
 			continue
 		var tag := ""
 		var hot := false
-		if not om.is_empty() and not bool(om["ok"]) and String(om["at"]) == s:
-			tag = String(om["name"])
+		var oms: Array = night.call("open_omens", s)
+		if not oms.is_empty() and String(night.call("minder", s)) == "":
+			tag = String(oms[0]["name"])
 			hot = true
-		out.append({"on": "spot:" + s, "at": _v(room["spots"][s]["sign"]), "kind": "spot", "name": String(room["spots"][s]["name"]), "tag": tag, "hot": hot})
+		var there_ := PackedStringArray()
+		if bool(d.get("minds", false)):                # a full room: who is waiting over there, and for what
+			for w: String in night.call("waiting", s):
+				there_.append(_wants_short(w))
+			if s == String(d.get("plates", "")) and not bool(night.get("plate")):
+				there_.append("A plate is up")
+		out.append({"on": "spot:" + s, "at": _v(room["spots"][s]["sign"]), "kind": "spot", "name": String(room["spots"][s]["name"]), "tag": tag, "more": ", ".join(there_), "hot": hot})
 	if String(night.call("want")) == "look:clock":
 		out.append({"on": "clock", "at": _places["clock"], "kind": "thing", "name": "The clock", "tag": "3:47. It said that before."})
 	if String(night.call("want")) != "":           # while the guide asks for one thing, that is the only thing marked
 		out = out.filter(func(m: Dictionary) -> bool: return String(m["on"]) == _guide_on())
 	return out
+
+
+func _person_says(who: String, p: Dictionary) -> String:
+	var wish: String = night.call("wish", who)
+	if not bool(d.get("minds", false)):
+		return "Wants a coffee" if p["talked"] and not p["coffee"] else ("Has a coffee. Hasn't seen you." if p["coffee"] and not p["talked"] else "Hasn't seen you")
+	var out := "Has a %s. Hasn't talked to you" % wish
+	if not p["coffee"]:
+		out = "Wants a %s" % wish + (", and then you're seen" if p["talked"] else "")
+	return out + (". Leaves after this turn" if int(p["goes"]) <= int(night.get("turn")) else "")
+
+
+func _wants_short(who: String) -> String:
+	var p: Dictionary = night.get("people")[who]
+	return "%s (%s%s)" % [d["people"][who]["name"], night.call("wish", who) if not p["coffee"] else "talk", ", leaving" if int(p["goes"]) <= int(night.get("turn")) else ""]
 
 
 ## the guide's step as the scenario has it, and what in the room it is about
@@ -418,8 +551,10 @@ func _guide_on() -> String:
 
 func _thing_says(on: String) -> String:
 	match on:
-		"till", "cassette", "penny":
-			return "Something small: one of three"
+		"till", "cassette", "penny", "page", "tape":
+			return "Something small: one of three" if not bool(d.get("minds", false)) else "One small thing to carry. The choice is yours."
+		"pass":
+			return "Somebody will want this"
 		"stick":
 			return "Something to carry it on"
 		"cloth":
@@ -448,7 +583,18 @@ func _omen_says(om: Dictionary) -> String:
 	if h.has("inertia"):
 		out.append("raises inertia by %s" % ["", "one", "two", "three"][int(h["inertia"])])
 	var where := String(om.get("where", ""))
+	var by: String = night.call("minder", String(om["at"]))
+	if by != "":                                     # somebody at that table has seen you
+		return "%s: %s will see to it" % [where.left(1).to_upper() + where.substr(1), String(d["people"][by]["name"]).replace("The ", "the ")]
 	return "%s: %s, or it %s" % [where.left(1).to_upper() + where.substr(1), String(om["fix"]).left(1).to_lower() + String(om["fix"]).substr(1), " and ".join(out)]
+
+
+## there is always one more plate up, until your hands are full of it
+func _plate_up() -> void:
+	var yes: bool = d.has("plates") and not bool(night.get("plate"))
+	if yes != _plate_there:
+		_plate_there = yes
+		cue([{"prop": "plate#up", "at": room["pass"], "yaw": 20} if yes else {"prop": "plate#up", "gone": true}])
 
 
 func _process(delta: float) -> void:
@@ -480,7 +626,7 @@ func _process(delta: float) -> void:
 		m["wanted"] = hunted
 		list.append(m)
 		var pull := near + (0.06 if m["on"] == hud.focus else 0.0) - (0.10 if m["kind"] == "spot" else 0.0)
-		if m["kind"] == "spot" and int(night.get("breaths")) <= 0 and not bool(night.get("free_walk")):
+		if m["kind"] == "spot" and int(night.get("breaths")) <= 0 and not bool(night.get("free_walk")) and not bool(night.get("roam")):
 			continue                                # nowhere to go without a breath: the room's turn is the next thing
 		if seen and near > 0.25 and pull > near_best:
 			near_best = pull
@@ -528,10 +674,13 @@ func _process(delta: float) -> void:
 func _find_wanted() -> void:
 	_wanted = null
 	_wanted_on = ""
-	var om: Dictionary = night.get("omen")
+	var om := {}
+	for o: Dictionary in night.call("open_omens"):            # here first, and not what somebody else will see to
+		if String(night.call("minder", String(o["at"]))) == "" and (om.is_empty() or String(o["at"]) == String(night.get("spot"))):
+			om = o
 	if String(night.call("want")) != "":
 		_wanted_on = _guide_on()
-	elif not om.is_empty() and not bool(om["ok"]) and hud.omen_line[0] != "":
+	elif not om.is_empty() and not hud.omens.is_empty():
 		_wanted_on = "omen" if String(om["at"]) == String(night.get("spot")) else "spot:" + String(om["at"])
 	if _wanted_on == "omen":
 		_wanted = _places["omen:" + String(om["id"])] if not om.is_empty() else null
@@ -561,10 +710,16 @@ func _mouse(look: bool) -> void:
 
 
 func _input(event: InputEvent) -> void:
-	if not is_visible_in_tree() or view == null:
+	if not is_visible_in_tree():
 		return
 	if event is InputEventJoypadButton or event is InputEventJoypadMotion:
 		_pads[event.device] = true
+	if mode == "front":
+		front.call("take", event)
+		hud.using = front.get("using")
+		return
+	if view == null:
+		return
 	if not hud.visible and event.is_pressed() and not event is InputEventMouseMotion and not (event is InputEventKey and (event as InputEventKey).keycode == KEY_F4) \
 			and not (event is InputEventJoypadButton and (event as InputEventJoypadButton).button_index == JOY_BUTTON_BACK):
 		hud.visible = true                          # hidden for a picture: the next thing touched brings it back
@@ -823,9 +978,13 @@ func _rest() -> void:
 	mode = "rest"
 	hud.menu_head = ["TURN %d" % int(night.get("turn")), "A moment", "The clock doesn't mind."]
 	hud.menu_card = ""
-	hud.menu = [{"id": "on", "label": "Go on"}, {"id": "begin", "label": "Start the night again"}, {"id": "guide", "label": "Start again with the guide", "note": "the first turns, shown"}, {"id": "leave", "label": "Leave the diner", "note": "this night isn't kept"}]
+	hud.menu = [{"id": "on", "label": "Go on"}, {"id": "begin", "label": "Start the night again"}] + _guide_row("Start again with the guide", "the first turns, shown") + [{"id": "leave", "label": "Leave the diner", "note": "this night isn't kept"}]
 	hud.pick = 0
 	_mouse(false)
+
+
+func _guide_row(label: String, note := "") -> Array:
+	return [] if (d["guide"] as Array).is_empty() else [{"id": "guide", "label": label, "note": note}]
 
 
 func _choose(id: String) -> void:
@@ -840,10 +999,9 @@ func _choose(id: String) -> void:
 			mode = "play"
 			_mouse(true)
 		"leave":
-			_run += 1
-			_hush()
-			_mouse(false)
-			game_ended.emit(String(night.get("over")) if night != null else "none", {"scenario": scenario_id})
+			var new := _new_card
+			_new_card = ""
+			_front(new)
 
 
 # ── doing it, and showing what came of it ──
@@ -868,6 +1026,7 @@ func _do(id: String) -> void:
 	if run == _run:
 		busy = false
 		_hurry = 1.0
+		_plate_up()
 
 
 func _show(ev: Array) -> void:
@@ -907,21 +1066,31 @@ func _one(e: Dictionary) -> void:
 			await _wait(1.5)
 			cue([{"prop": "cup#mine", "gone": true}])
 		"give":
-			var w: Dictionary = room["people"][e["who"]]
-			var c: Array = w["cup"]
-			_aim = (_v(c) + _places[e["who"]]) * 0.5
+			var w := _seat(e["who"])
+			var what: String = {"plate": "plate"}.get(String(e.get("what", "")), "cup")
+			var c: Array = w[what]
+			_aim = (_v(c) + _places[_seat_id(e["who"])]) * 0.5
 			await _wait(0.35)
-			cue([{"prop": "cup#" + String(e["who"]), "at": c, "yaw": float(w.get("cup_yaw", 0.0))}])
+			cue([{"prop": what + "#" + String(e["who"]), "at": c, "yaw": float(w.get("cup_yaw", 0.0))}])
 			SFXBank.play("vn_cup_down", 0.5)
 			cue([{"who": e["who"], "look": c}])
 			_tell([line])
 			await _wait(1.5)
 			_settle(String(e["who"]))
+		"plate":
+			_aim = _places["pass"]
+			await _wait(0.35)
+			cue([{"prop": "plate#up", "gone": true}])
+			SFXBank.play("vn_cup_down", 0.4)
+			_tell([line], false, _plates > 0)
+			_plates += 1
+			await _wait(1.2)
 		"talk":
 			_talked_to = e["who"]
 			_look_at(_talked_to, true)
 			_aim = _face(_talked_to)
 			await _wait(0.6)
+			_aim = _face(_talked_to)                     # they may only just have sat down
 			await _tell([line], true)
 			if run != _run:
 				return
@@ -937,11 +1106,16 @@ func _one(e: Dictionary) -> void:
 			if run != _run:
 				return
 			await _tell([e["back"]], true)
+			if run != _run:
+				return
 			_settle(_talked_to)
 		"seen":
 			SFXBank.play("lore_token_reveal", 0.5)
 			hud.flash["eye%d" % (int(night.call("seen")) - 1)] = 1.0
 			stage.call("act", e["who"], {"mood": "happy"})
+			for g: String in d["things"]:                    # and leaves something for you
+				if String((d["things"][g] as Dictionary).get("gift", "")) == String(e["who"]):
+					signs.call("thing", g, true)
 			await _wait(0.5)
 		"dealt":
 			SFXBank.play("card_flip", 0.6)
@@ -954,6 +1128,8 @@ func _one(e: Dictionary) -> void:
 			await _wait(0.35)
 			SFXBank.play("vn_paper" if what in ["cloth", "till"] else "card_place", 0.5)
 			signs.call("thing", what, false)
+			if String(e.get("back", "")) != "":
+				signs.call("thing", e["back"], true)
 			hud.flash[String(d["things"][what]["one_of"])] = 1.0
 			_tell([line])
 			await _wait(1.2)
@@ -991,7 +1167,7 @@ func _one(e: Dictionary) -> void:
 			await _wait(0.45)
 			signs.call("sign_", e["omen"], false, true)
 			SFXBank.play("vn_light_switch" if e["omen"] == "tube" else "button_click", 0.4)
-			hud.omen_line = ["", ""]
+			_omens_now()
 			_tell([line])
 			await _wait(1.3)
 		"card":
@@ -1004,7 +1180,7 @@ func _one(e: Dictionary) -> void:
 			if line != "":
 				_tell([line], false, true)
 		"room":
-			hud.omen_line = ["", ""]
+			hud.omens = []
 			hud.guide = {}
 			await _wait(0.25)
 		"landed":
@@ -1012,6 +1188,14 @@ func _one(e: Dictionary) -> void:
 			SFXBank.play("vn_door_close", 0.25)
 			if line != "":
 				await _tell([line], true)
+		"minded":
+			signs.call("sign_", e["omen"], false, true)
+			if _close(String(e["who"])):
+				_aim = _places["omen:" + String(e["omen"])]
+			if line != "":
+				await _tell([line], true)
+		"two":
+			_tell([line], false, true)
 		"cold":
 			pass
 		"goes":
@@ -1023,23 +1207,22 @@ func _one(e: Dictionary) -> void:
 				await _tell([e["says"]], true)
 				if run != _run:
 					return
-			signs.call("dip", func() -> void: cue(room["people"][who]["go"]))
-			SFXBank.play("vn_shop_bell" if who != "frasier" else "vn_door_close", 0.18)
+			signs.call("dip", func() -> void: cue(_seat(who)["go"]))
+			SFXBank.play("vn_shop_bell" if not who in KITCHEN else "vn_door_close", 0.18)
 			if line != "":
 				_tell([line], false, true)
-			_gone_after(who, float(room["people"][who]["go_for"]))
+			_gone_after(who, float(_seat(who)["go_for"]))
 			await _wait(1.2)
 		"comes":
 			var who := String(e["who"])
-			SFXBank.play("vn_shop_bell", 0.5 if who != "frasier" else 0.35)
-			cue(room["people"][who]["come"])
-			_seat_after(who, float(room["people"][who]["come_for"]))
+			SFXBank.play("vn_shop_bell", 0.5 if not who in KITCHEN else 0.35)
+			cue(_seat(who)["come"])
+			_seat_after(who, float(_seat(who)["come_for"]))
 			if line != "":
 				await _tell([line], true)
 		"omen":
-			var om: Dictionary = night.get("omen")
 			signs.call("sign_", e["omen"], true)
-			hud.omen_line = [String(om["name"]), _omen_says(om)]
+			_omens_now()
 			hud.flash["breath"] = 1.0
 			_tell([line], false, true)
 			await _wait(0.4)
@@ -1047,6 +1230,11 @@ func _one(e: Dictionary) -> void:
 			await _leap(e)
 		"lost":
 			await _lost(e)
+
+
+## what the room is about to do, as it is now
+func _omens_now() -> void:
+	hud.omens = (night.call("open_omens") as Array).map(func(o: Dictionary) -> Array: return [String(o["name"]), _omen_says(o), String(night.call("minder", String(o["at"]))) != ""])
 
 
 static func _and(list: PackedStringArray) -> String:
@@ -1064,7 +1252,7 @@ func _face(who: String) -> Vector3:
 
 
 func _look_at(who: String, yes: bool) -> void:
-	stage.call("act", who, {"look": [at.x, at.y - 0.04, at.z] if yes else (room["people"][who]["cup"])})
+	stage.call("act", who, {"look": [at.x, at.y - 0.04, at.z] if yes else _seat(who).get("cup", _seat(who).get("plate"))})
 
 
 ## back to what they were doing: once they have seen you, they look up at you
@@ -1093,7 +1281,7 @@ func _seat_after(who: String, seconds: float) -> void:
 
 func _sit(who: String) -> void:
 	_sitting[who] = true
-	signs.call("dip", func() -> void: cue(room["people"][who]["sit"]))
+	signs.call("dip", func() -> void: cue(_seat(who)["sit"]))
 
 
 ## seconds of the room's own time: a skip doesn't hurry people along
@@ -1150,10 +1338,12 @@ func _walk(from: String, to: String) -> void:
 	var u := 0.0
 	var way0 := way
 	var steps := 0.0
-	var om: Dictionary = night.get("omen")
+	var oms: Array = night.call("open_omens", to)
 	var look := Vector3(deg_to_rad(float(s["look"][1])), deg_to_rad(float(s["look"][0])), 0)
-	if not om.is_empty() and not bool(om["ok"]) and String(om["at"]) == to and to != "booth":
-		look = _toward_from(end, _places["omen:" + String(om["id"])])
+	if not oms.is_empty() and to != "booth" and String(night.call("minder", to)) == "":
+		look = _toward_from(end, _places["omen:" + String(oms[0]["id"])])
+	elif String(d.get("plates", "")) == to and not bool(night.get("plate")):
+		look = _toward_from(end, _places["pass"])
 	var foot := 0
 	while u < 1.0 and run == _run and is_inside_tree():
 		await get_tree().process_frame
@@ -1359,7 +1549,7 @@ func _hush() -> void:
 func _leap(e: Dictionary) -> void:
 	var run := _run
 	var by := String(e["by"])
-	hud.omen_line = ["", ""]
+	hud.omens = []
 	hud.guide = {}
 	SFXBank.play("threshold_cross", 0.6)
 	var pts: Array = [at]
@@ -1396,12 +1586,18 @@ func _leap(e: Dictionary) -> void:
 		return
 	SFXBank.play("win_chord", 0.5)
 	kept["wins"] = int(kept.get("wins", 0)) + 1
-	var ends: Dictionary = kept.get("ends", {})
+	var key := "ends" if scenario_id == "the_leap" else "ends_" + scenario_id
+	var ends: Dictionary = kept.get(key, {})
 	ends[by + ":" + String(e["end"])] = true
-	kept["ends"] = ends
+	kept[key] = ends
+	var out: Dictionary = kept.get("won", {})
+	out[scenario_id] = true
+	kept["won"] = out
 	_keep()
+	if GauntletState.collect_card(card):
+		_new_card = card
 	_end("THE FOOL, UPRIGHT", "You leapt", ends, String(e["end"]))
-	_tell([e["end"], "end_last"])
+	_tell([e["end"]] + d.get("end_then", ["end_last"]))
 
 
 ## down the steps, in the rain, looking back at it once: the same boat chapter 0 sees the stranger leave. Where this machine hasn't got it
@@ -1439,7 +1635,7 @@ func _outside(by: String, run: int) -> void:
 
 func _lost(e: Dictionary) -> void:
 	var run := _run
-	hud.omen_line = ["", ""]
+	hud.omens = []
 	hud.guide = {}
 	signs.call("all_quiet")
 	SFXBank.play("loss_thud", 0.6)
@@ -1453,7 +1649,7 @@ func _lost(e: Dictionary) -> void:
 	if run != _run:
 		return
 	_wipe_for_ever(run)
-	await _tell([e["line"], "lose_last"], true)
+	await _tell([e["line"], String(d.get("lose_last", "lose_last"))], true)
 	if run != _run:
 		return
 	kept["losses"] = int(kept.get("losses", 0)) + 1
@@ -1477,11 +1673,13 @@ func _end(small: String, large: String, ends: Dictionary, how: String) -> void:
 		"inertia":
 			said = "Inertia filled the clock on turn %d. Next time, put right what the room is doing before your breaths run out." % int(night.get("turn"))
 		"empty":
-			said = "There was nobody left who could have seen you. Two of them have to, before they go."
+			said = "There weren't enough people left who could have seen you. %s of them have to, before they go." % ["", "One", "Two", "Three", "Four", "Five", "Six"][int(d["need_seen"])]
 		_:
 			said = "Out on turn %d, by %s. %s" % [int(night.get("turn")), "the front door" if String(night.get("left_by")) == "door" else "the river side", "There are %d other ways to leave." % (6 - ends.size()) if ends.size() < 6 else "That is every way there is to leave."]
+			if _new_card != "":
+				said += " %s is yours to keep." % Deck.title(_new_card)
 	hud.menu_head = [small, large, said]
 	hud.menu_card = "fool"
-	hud.menu = [{"id": "begin", "label": "Another night"}, {"id": "guide", "label": "Another night, with the guide"}, {"id": "leave", "label": "Leave"}]
+	hud.menu = [{"id": "begin", "label": "Another night"}] + _guide_row("Another night, with the guide") + [{"id": "leave", "label": "To the cards"}]
 	hud.pick = 0
 	_mouse(false)

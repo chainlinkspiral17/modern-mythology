@@ -1,0 +1,249 @@
+{
+ "_note": "The Bindery and the street in front of it, from Andy's fourteen paintings. Metres are the 3D set's: the front windows south (z 0), the counter east, the long wall of books west, Borges back left.",
+ "splat": "res://assets/3d/splats/v6_bindery.walk.bin",
+ "light": {
+  "ambient": [
+   0.8,
+   0.68,
+   0.52
+  ],
+  "ambient_energy": 0.75,
+  "lamps": [
+   {
+    "at": [
+     0.2,
+     2.4,
+     -2.2
+    ],
+    "color": [
+     1,
+     0.84,
+     0.6
+    ],
+    "energy": 0.8,
+    "range": 3.6
+   },
+   {
+    "at": [
+     -0.35,
+     2.4,
+     -4.6
+    ],
+    "color": [
+     1,
+     0.82,
+     0.58
+    ],
+    "energy": 0.7,
+    "range": 3.6
+   },
+   {
+    "at": [
+     -0.35,
+     2.4,
+     -9.4
+    ],
+    "color": [
+     1,
+     0.82,
+     0.58
+    ],
+    "energy": 0.7,
+    "range": 3.8
+   },
+   {
+    "at": [
+     0.5,
+     1.6,
+     0.5
+    ],
+    "color": [
+     1,
+     0.9,
+     0.74
+    ],
+    "energy": 1.1,
+    "range": 4.5
+   }
+  ]
+ },
+ "cast": {
+  "maya": {
+   "model": "maya_daigle_live",
+   "mood": "neutral",
+   "at": [
+    0.35,
+    0,
+    -1.9
+   ],
+   "yaw": 1.5708
+  },
+  "hal": {
+   "model": "hal_bindery_live",
+   "mood": "neutral",
+   "at": [
+    1.58,
+    0,
+    -2.32
+   ],
+   "yaw": -1.2
+  },
+  "floral": {
+   "model": "floral_woman_live",
+   "mood": "neutral",
+   "at": [
+    0.9,
+    0,
+    -9.8
+   ],
+   "yaw": 1.5708,
+   "face": false,
+   "lift": 0.16
+  }
+ },
+ "wings": {
+  "lot": {
+   "real": "bindery_lot",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "both": true,
+   "look": {
+    "dawn": 2.3,
+    "calmer": 0.38,
+    "exposure": 1.15,
+    "sun": 3.2
+   },
+   "light": {
+    "ambient": [
+     0.86,
+     0.9,
+     0.96
+    ],
+    "ambient_energy": 0.85,
+    "lamps": [
+     {
+      "at": [
+       -2,
+       3.4,
+       5
+      ],
+      "color": [
+       1,
+       0.95,
+       0.84
+      ],
+      "energy": 1.5,
+      "range": 14
+     }
+    ]
+   }
+  },
+  "in": {
+   "real": "bindery_lot",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "both": true,
+   "look": {
+    "dawn": 2.3,
+    "calmer": 0.38,
+    "exposure": 1.15,
+    "sun": 3.2
+   },
+   "light": {
+    "ambient": [
+     0.8,
+     0.68,
+     0.52
+    ],
+    "ambient_energy": 0.75,
+    "lamps": [
+     {
+      "at": [
+       0.2,
+       2.4,
+       -2.2
+      ],
+      "color": [
+       1,
+       0.84,
+       0.6
+      ],
+      "energy": 0.8,
+      "range": 3.6
+     },
+     {
+      "at": [
+       -0.35,
+       2.4,
+       -4.6
+      ],
+      "color": [
+       1,
+       0.82,
+       0.58
+      ],
+      "energy": 0.7,
+      "range": 3.6
+     },
+     {
+      "at": [
+       -0.35,
+       2.4,
+       -9.4
+      ],
+      "color": [
+       1,
+       0.82,
+       0.58
+      ],
+      "energy": 0.7,
+      "range": 3.8
+     },
+     {
+      "at": [
+       0.5,
+       1.6,
+       0.5
+      ],
+      "color": [
+       1,
+       0.9,
+       0.74
+      ],
+      "energy": 1.1,
+      "range": 4.5
+     }
+    ]
+   }
+  },
+  "ride": {
+   "real": "meadowlark_afternoon",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "look": {
+    "dawn": 2.3,
+    "calmer": 0.38,
+    "exposure": 1.15,
+    "sun": 3.2
+   },
+   "light": {
+    "ambient": [
+     0.86,
+     0.9,
+     0.96
+    ],
+    "ambient_energy": 0.85,
+    "lamps": []
+   }
+  }
+ }
+}

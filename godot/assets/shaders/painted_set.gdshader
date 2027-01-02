@@ -32,6 +32,18 @@ uniform float in_sat = 1.0;
 uniform vec3 out_gain = vec3(1.0);
 uniform float out_sat = 1.0;
 uniform vec3 out_lift = vec3(0.0);
+uniform bool evened = false;             // a room painted by day, in the evening (a set's "evening"): outdoors goes dark, and the sun is off its floor
+uniform vec3 home_low;                   // the room itself: whatever lies out of this box is outdoors
+uniform vec3 home_high;
+uniform vec3 dusk = vec3(0.1, 0.13, 0.28);
+uniform float floor_top = 0.05;          // below this it is floor
+uniform float sun_cap = 0.12;            // no spot of it is brighter than this
+uniform vec3 floor_tone = vec3(1.0, 0.62, 0.42);
+uniform bool all_over = false;           // the sun lies on the walls too: every spot of the room is held under the cap
+uniform int lamps_on = 0;                     // and its lamps light the paint again: place and reach, tone (times how far it is turned up)
+uniform vec4 lamp_at[6];
+uniform vec3 lamp_tone[6];
+uniform vec3 gloom = vec3(1.0);          // what is left without a lamp
 uniform float fan = 0.0;                 // how dark the shadow of a ceiling fan is on the ceiling (StageLife "spin", its "shade")
 uniform sampler2D fan_cast : filter_linear, repeat_disable;      // the whole of it, blades, arms, housing and rod, thrown up from below (StageLife draws it each frame)
 uniform vec4 fan_over;                   // where on the ceiling that picture lies: middle x and z, half its width, how high the ceiling is
@@ -201,6 +213,31 @@ void fragment() {
 				dark += texture(fan_cast, q * 0.5 + 0.5).r;
 			}
 			r *= 1.0 - fan * dark / 28.0;
+		}
+	}
+	if (evened) {
+		float lum = dot(r, vec3(0.30, 0.59, 0.11));
+		if (any(lessThan(at, home_low)) || any(greaterThan(at, home_high))) {
+			r = mix(vec3(lum), r, 0.6) * dusk;
+		} else {
+			float cap = sun_cap * (at.y < floor_top ? 1.0 : all_over ? 1.35 : 1000.0);
+			if (cap < 100.0) {
+				float keep = cap * (1.0 - exp(-lum / cap));
+				vec3 wood = at.y < floor_top ? floor_tone / dot(floor_tone, vec3(0.30, 0.59, 0.11)) * keep : vec3(keep);
+				r = mix(r * keep / max(lum, 1e-4), wood, at.y < floor_top ? smoothstep(0.35, 1.3, lum / cap) * 0.75 : smoothstep(0.9, 2.4, lum / cap) * 0.30);
+			}
+			if (lamps_on > 0) {
+				vec3 face = normalize(cross(dFdx(at), dFdy(at)));
+				face *= sign(dot(face, (INV_VIEW_MATRIX[3].xyz - at)));
+				vec3 sum = gloom;
+				for (int k = 0; k < lamps_on; k++) {
+					vec3 to = lamp_at[k].xyz - at;
+					float far2 = dot(to, to) / (lamp_at[k].w * lamp_at[k].w);
+					float turn_ = 0.35 + 0.65 * max(dot(face, to) * inversesqrt(max(dot(to, to), 1e-4)), 0.0);
+					sum += lamp_tone[k] * turn_ / (0.06 + far2 * 4.0) * exp(-far2 * 1.2);
+				}
+				r *= sum;
+			}
 		}
 	}
 	if (dayed > 0.5) {

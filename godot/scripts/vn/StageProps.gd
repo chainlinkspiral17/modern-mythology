@@ -8,6 +8,7 @@ extends RefCounted
 const BungalowThings := preload("res://scripts/vn/BungalowThings.gd")
 const EmpressThings := preload("res://scripts/vn/EmpressThings.gd")
 const Ch1Things := preload("res://scripts/vn/Ch1Things.gd")
+const Ch2Things := preload("res://scripts/vn/Ch2Things.gd")
 const HierophantThings := preload("res://scripts/vn/HierophantThings.gd")
 const CITY := preload("res://assets/shaders/model_city.gdshader")
 
@@ -173,6 +174,8 @@ static func make(id: String) -> Node3D:
 		return BungalowThings.make(id)
 	if EmpressThings.knows(id):                # chapter 3
 		return EmpressThings.make(id)
+	if Ch2Things.knows(id):                    # Planned Community, chapter 2
+		return Ch2Things.make(id)
 	if Ch1Things.knows(id):                    # Planned Community, chapter 1
 		return Ch1Things.make(id)
 	if HierophantThings.knows(id):             # Major Arcana, chapter 5
@@ -456,6 +459,22 @@ static func make(id: String) -> Node3D:
 			_round(n, 0.0375, 0.0375, 0.002, Vector3(0, 0.0895, 0), Color(0.09, 0.045, 0.025))
 			_ring(n, 0.013, 0.021, Vector3(0.050, 0.051, 0), Color(0.86, 0.81, 0.72))
 			_steam(n, Vector3(0, 0.205, 0), Vector2(0.13, 0.24))
+		"plate":                          # two eggs and toast, on the thick white china a diner buys once
+			_turned(n, [Vector2(0.0, 0.006), Vector2(0.060, 0.006), Vector2(0.064, 0.0), Vector2(0.070, 0.0), Vector2(0.074, 0.007), Vector2(0.098, 0.016), Vector2(0.113, 0.022), Vector2(0.115, 0.025), Vector2(0.112, 0.027), Vector2(0.096, 0.021), Vector2(0.076, 0.013), Vector2(0.0, 0.012)], Color(0.70, 0.66, 0.59))
+			for e: Array in [[Vector3(-0.030, 0.0125, 0.026), 0.0], [Vector3(-0.022, 0.0125, -0.034), 1.9]]:
+				var egg := Node3D.new()
+				egg.position = e[0]
+				egg.rotation.y = e[1]
+				egg.scale = Vector3(1.0, 1.0, 0.82)
+				n.add_child(egg)
+				_turned(egg, [Vector2(0.041, 0.0), Vector2(0.040, 0.003), Vector2(0.034, 0.0048), Vector2(0.020, 0.0062), Vector2(0.0, 0.0064)], Color(0.80, 0.77, 0.69))
+				_turned(egg, [Vector2(0.0155, 0.0055), Vector2(0.0150, 0.0095), Vector2(0.0115, 0.0130), Vector2(0.006, 0.0148), Vector2(0.0, 0.0153)], Color(0.86, 0.46, 0.08))
+			for i in 2:
+				var turn := Vector3(0.10 - 0.05 * i, 0.35 + 0.5 * i, -0.10)
+				var at := Vector3(0.052 + 0.006 * i, 0.021 + 0.012 * i, 0.004 - 0.016 * i)
+				_box(n, Vector3(0.080, 0.011, 0.082), at, Color(0.36, 0.19, 0.08), turn)
+				_box(n, Vector3(0.070, 0.0122, 0.072), at, Color(0.66, 0.43, 0.20), turn)
+			_steam(n, Vector3(0, 0.13, 0), Vector2(0.16, 0.20), 0.8)
 		"rag":                            # a bar towel, pressed flat under the hand and gathered round it
 			var st := SurfaceTool.new()
 			st.begin(Mesh.PRIMITIVE_TRIANGLES)

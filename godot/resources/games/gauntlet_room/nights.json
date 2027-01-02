@@ -1,0 +1,7 @@
+{
+ "_note": "Which nights each card of the gauntlet has that are played from inside the room (GauntletRoom.gd). Each is a scenario here, ID.json. Winning any of them collects the card; a card without one still has its older scenarios (Deck.gd, older).",
+ "fool": [
+  {"id": "the_leap", "title": "The Leap", "when": "3:47 AM", "level": "easy", "guide": true, "about": "D'Ambrosio's, three forty-seven in the morning. You have been wiping this spot for eleven years. Get out."},
+  {"id": "full_house", "title": "Full House", "when": "8:42 PM", "level": "medium", "guide": false, "about": "Evening service, and nobody else came in. Six people want something. Be seen by five of them, and get out."}
+ ]
+}

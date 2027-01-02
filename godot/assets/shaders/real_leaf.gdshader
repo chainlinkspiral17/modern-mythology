@@ -40,6 +40,7 @@ void vertex() {
 	lit += sun_light * vec3(0.80, 1.0, 0.62) * sun * (risen > 0.5 ? 0.085 : 1.0) * high * open_ * (0.42 * max(dot(n, sun_way), 0.0) * step(0.30, e.b) + 0.55 * through * step(0.45, e.b) + 0.09 * step(0.86, e.b)) * 0.8;
 	lit += vec3(0.30, 0.24, 0.30) * dawn * open_ * (0.22 * step(0.72, e.b) + 0.05) * edge;
 	lit += vec3(1.0, 0.55, 0.18) * e.g * e.g * lamps * smoothstep(0.55, 0.9, e.b) * 1.5;
+	if (bulbs > 0) { lit += bulbs_on(p, n) * vec3(0.075, 0.120, 0.045) * mix(0.6, 1.6, e.b); }
 	if (petal) {                                                       // a petal keeps its own color, by daylight and by lamplight; it does not shine through or turn green
 		vec3 hue = c.rgb * c.rgb / max(dot(c.rgb * c.rgb, vec3(0.3, 0.6, 0.1)), 1e-4);
 		vec3 own = c.rgb * c.rgb * 0.6;
