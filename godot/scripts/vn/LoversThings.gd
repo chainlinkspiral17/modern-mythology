@@ -11,6 +11,28 @@ const NAMES := ["pipe_wrench", "drip", "drip_fast", "weaver_mug", "weaver_mug_fu
 const WAGONS := ["roberts_wagon", "roberts_wagon_opens", "roberts_wagon_open", "roberts_wagon_shuts"]
 const PIC := "res://assets/3d/splats/%s.webp"
 const SCRIPT_ := "res://resources/fonts/Caveat-Variable.ttf"
+## kitchen foil: creased into hundreds of little mirrors, and each one shows a piece of the porch: the dark roof, the bright yard, the boards
+const FOIL := """shader_type spatial; render_mode cull_disabled, depth_draw_always, blend_mix;
+varying vec3 at;
+void vertex() { at = VERTEX; }
+vec3 h3(vec2 p) { return fract(sin(vec3(dot(p, vec2(127.1, 311.7)), dot(p, vec2(269.5, 183.3)), dot(p, vec2(419.2, 371.9)))) * 43758.5453); }
+vec3 facet(vec2 p) { vec2 i = floor(p), f = fract(p); float a = 9.0, b = 9.0; vec3 w = vec3(0.0); for (int y = -1; y <= 1; y++) for (int x = -1; x <= 1; x++) { vec2 g = vec2(float(x), float(y)); vec3 h = h3(i + g); float d = length(g + h.xy - f); if (d < a) { b = a; a = d; w = h; } else if (d < b) { b = d; } } return vec3(w.xy * 2.0 - 1.0 + (w.z - 0.5) * 0.4, b - a); }
+void fragment() {
+	vec2 p = at.xz + vec2(at.y * 0.7, at.y * 0.5);
+	vec3 big = facet(p * 26.0); vec3 small = facet(p * 71.0 + 4.0);
+	vec3 n = normalize((INV_VIEW_MATRIX * vec4(NORMAL, 0.0)).xyz + vec3(big.x * 0.20 + small.x * 0.11, 0.0, big.y * 0.20 + small.y * 0.11));
+	vec3 v = normalize((INV_VIEW_MATRIX * vec4(-VIEW, 0.0)).xyz);
+	vec3 r = reflect(v, n);
+	float yard = smoothstep(0.05, 0.40, r.z) * smoothstep(0.80, 0.30, r.y);
+	vec3 c = mix(vec3(0.33, 0.30, 0.27), vec3(0.50, 0.475, 0.445), smoothstep(0.3, 1.0, r.y + big.x * 0.2));
+	c = mix(c, vec3(0.82, 0.83, 0.82), yard * (0.55 + 0.45 * smoothstep(-0.5, 0.6, small.x)));
+	c = mix(c, vec3(0.40, 0.28, 0.20), 0.7 * smoothstep(0.02, -0.25, r.y));
+	c += vec3(1.0, 0.93, 0.80) * pow(max(dot(r, normalize(vec3(0.66, 0.46, 0.60))), 0.0), 60.0) * 0.9;
+	c *= 0.86 + 0.14 * smoothstep(0.0, 0.10, big.z);
+	ALBEDO = vec3(0.0); SPECULAR = 0.0; ROUGHNESS = 1.0;
+	EMISSION = c;
+	ALPHA = 1.0;
+}"""
 const DOOR_S := 0.85
 const DROP_S := 2.3
 const SHUT_AT := 0.0
@@ -266,8 +288,10 @@ func _foil() -> void:
 			y -= t * 0.026 + 0.003 * sin((q.x - q.y) * 260.0) * t
 			q = q * (1.0 - 0.055 * t)
 		return Vector3(q.x, y, q.y)
-	var m := _mat(Color(0.74, 0.735, 0.71), null, 0.24, 0.95)
-	m.metallic = 0.35
+	var m := ShaderMaterial.new()
+	m.shader = Shader.new()
+	m.shader.code = FOIL
+	m.render_priority = 3
 	_surface(150, 110, skin, m)
 
 

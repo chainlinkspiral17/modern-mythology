@@ -70,6 +70,21 @@ if HOME:                                                # the colours he painted
     q_=K==4; paint(q_,(.66,.61,.54),.03); K[q_]=3; gone|=st('Road_Lines'); q_=st('Gravel'); C[q_]*=np.array([1.12,1.04,.92]); q_=st('Town_(Walks|Kerbs|Drives)'); C[q_]*=np.array([1.02,.95,.84])
     C[K==6]*=np.array([.86,.80,.72])
     q_=st('^Out_Car_1_Body')&(K==13)&(top-low_<.20); paint(q_,(.36,.50,.50),.0)              # the neighbour's sedan is a faded green, or it is the grandmother's wagon over again
+    # the kindling by the door: split and round logs with bark and pale ends, eight corners are a stack of pipes
+    q_=st('^Porch_Things$')&(mid[:,0]>1.24)&(mid[:,0]<1.92)&(mid[:,1]<.33)&(mid[:,2]>.33)&(mid[:,2]<.79); gone|=q_; bark=int(np.bincount(K[st('^Out_Oak_\\d+_Wood$')]).argmax()); lt,lc,lk=[],[],[]
+    for row in range(3):
+        for j_ in range(6-row%2):
+            o=np.array([1.305+.113*j_+.056*(row%2)+rr_.normal()*.004,.060+.098*row,.56+rr_.normal()*.02]); ln=.205+rr_.normal()*.012; n_=22; a_=np.linspace(0,2*np.pi,n_,endpoint=False); split=rr_.random()<.45; cut=rr_.uniform(0,6.28)
+            r_=.053*(1+.05*np.sin(a_*3+rr_.uniform(0,6))+.03*np.sin(a_*7+rr_.uniform(0,6))); c_=np.cos(a_-cut); r_=np.where(split&(c_>.25),r_*.25/np.maximum(c_,.25),r_); flat=split&(c_>.25)
+            zz=np.linspace(-ln,ln,5); ring=np.stack([np.stack([o[0]+r_*(1+.02*np.sin(a_*5+z_*30))*np.cos(a_),o[1]+r_*np.sin(a_),np.full(n_,o[2]+z_)],1) for z_ in zz]); wood_=np.array([.66,.47,.29])*rr_.uniform(.88,1.08); skin=np.array([.34,.25,.18])*rr_.uniform(.85,1.15)
+            for m_ in range(4):
+                for i_ in range(n_):
+                    b_=(i_+1)%n_; A_,B__,C_,D__=ring[m_,i_],ring[m_,b_],ring[m_+1,b_],ring[m_+1,i_]; f_=bool(flat[i_]&flat[b_]); lt+=[[A_,B__,C_],[A_,C_,D__]]; lc+=[wood_*.92 if f_ else skin]*2; lk+=[20 if f_ else bark]*2
+            for e_,m_ in ((-1,0),(1,4)):
+                c0=np.array([o[0],o[1],o[2]+zz[m_]+e_*.001]); h_=c0+(ring[m_]-c0)*.55; h_[:,2]=c0[2]
+                for i_ in range(n_):
+                    b_=(i_+1)%n_; for_=[[c0,h_[i_],h_[b_]],[h_[i_],ring[m_,i_],ring[m_,b_]],[h_[i_],ring[m_,b_],h_[b_]]]; lt+=[t_[::e_] if e_<0 else t_ for t_ in for_]; lc+=[wood_*1.12,wood_,wood_]; lk+=[20]*3
+    lt,lc,lk=np.array(lt,float),srgb_to(np.clip(np.array(lc),0,1)),np.array(lk); MORE.append((lt,lc,'Nothing_Lit',lk))
     def round_(t,I,a=.75):                              # a trunk he can walk up to is round and knotted
         v,j=np.unique(np.round(t.reshape(-1,3),3),axis=0,return_inverse=True); j=j.reshape(-1,3); n=np.cross(t[:,1]-t[:,0],t[:,2]-t[:,0]); vn=np.zeros_like(v); [np.add.at(vn,j[:,i],n) for i in range(3)]; vn/=np.maximum(np.linalg.norm(vn,axis=1,keepdims=True),1e-12); vt=vn[j]
         for _ in range(3):
