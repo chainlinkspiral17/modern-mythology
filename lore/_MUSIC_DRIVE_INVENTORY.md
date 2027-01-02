@@ -1751,6 +1751,8 @@ Left out: Natural Snow Buildings and *Inner World 11* (no derivatives), Pier Sol
 | `vol5_pd_tight_smiles` | Tight Smiles and Too Much Hairspray | Smiling Eyes — Softspace | CC BY 2.5 | none |
 | `vol5_pd_hollandaise` | Its Own Special Circle of Hell | Asia — Marilyn Roxie | CC BY 3.0 | none |
 | `vol5_pd_two_speeds` | Gone and About to Be Gone | Footage (feat. Deserved) — Chump Change | CC BY 3.0 | none |
+| `vol5_pd_wildcard` | The Wildcard | Run — Kai Engel | CC BY 3.0 | none |
+| `vol5_pd_witness_tired` | Witness-Tired | A Quiet Kind of Sadness — Felted Classics | CC BY 3.0 | none |
 | `vol5_pd_straight_enough` | It's Straight Enough | track 16933748.6 — Mystified | CC BY-SA 4.0 | license_check |
 | `vol5_pd_option_four` | Option Four | track 14681419.12 — Mystified | CC BY-SA 4.0 | license_check |
 | `vol5_pd_operated` | I Am the Operated | track 40531585.9 — Mystified | CC BY-SA 4.0 | license_check |

@@ -9564,6 +9564,60 @@
      "lupe"
     ]
    }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_witness_tired.mp3",
+   "catalog_id": "vol5_pd_witness_tired",
+   "catalog_title": "Witness-Tired",
+   "drive_path": "public domain and creative commons tunes/jamendo-638820/05-2327296-Felted Classics-A Quiet Kind of Sadness.mp3",
+   "file_id": "1fahwE2HHCzF2arIU4EB97w2xyFulX0tH",
+   "ext": "mp3",
+   "title": "A Quiet Kind of Sadness",
+   "artist": "Felted Classics",
+   "license": "CC BY 3.0",
+   "source_url": "https://archive.org/details/jamendo-638820",
+   "credit": "A Quiet Kind of Sadness — Felted Classics — CC BY 3.0 — Waiting for a Message (2026), CC BY 3.0 on its Internet Archive page and in the file's own tags",
+   "flag": "none",
+   "why": "Andy's pick (2027-01-01) for John in Elicia's thoughts: felt piano, and no lead on top of her voice.",
+   "art": [],
+   "catalog_new": {
+    "vol": 5,
+    "title": "Witness-Tired",
+    "desc": "Elicia, about John Frank across the dining room at D'Ambrosio's. 'He had looked tired in the specific way she recognized — not sleep-tired. Witness-tired.' 'He had not seen her.'",
+    "chapters": [
+     "vol5_ch2_priestess_b"
+    ],
+    "share": true
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_wildcard.mp3",
+   "catalog_id": "vol5_pd_wildcard",
+   "catalog_title": "The Wildcard",
+   "drive_path": "public domain and creative commons tunes/auboutdufil-archives/494/KaiEngel-TheRun-02Run.mp3",
+   "file_id": "18o_XXpDHJPyJhzStpNykR0LhVCVIsofL",
+   "ext": "mp3",
+   "title": "Run",
+   "artist": "Kai Engel",
+   "license": "CC BY 3.0",
+   "source_url": "",
+   "credit": "Run — Kai Engel — CC BY 3.0 — The Run, CC BY 3.0 on its Internet Archive page and on auboutdufil.com",
+   "flag": "none",
+   "why": "Andy's pick (2027-01-01) for Antonio's call with Mr. Paul: a low pulse that keeps building under it.",
+   "art": [
+    "art/hero/new_orleans_room_window.png",
+    "cg/panel_vol5_q_paul.jpg",
+    "art/hero/new_orleans_apartment_window_1.png"
+   ],
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Wildcard",
+    "desc": "Antonio, on the phone with Quentin Paul. 'Antonio was the wildcard. The artistic temperament.'",
+    "chapters": [
+     "vol5_ch5_hierophant"
+    ],
+    "share": true
+   }
   }
  ],
  "unassigned_targets": [
@@ -12424,13 +12478,6 @@
   {
    "drive_path": "public domain and creative commons tunes/auboutdufil-archives/493/Guaz-Guaz-01Guaz.mp3",
    "file_id": "1vL1nYDFbotUm6cbo-Irz7SwXcR9deQj2",
-   "license": "CC (variant unverified)",
-   "flag": "license_check",
-   "why": "CC (variant unverified): a mirror of the au bout du fil blog's Creative Commons picks; each track's CC variant (BY / BY-SA / BY-NC …) lives on its release page, not in the Drive. Spare — no remaining catalog gap it fits better than the placed files"
-  },
-  {
-   "drive_path": "public domain and creative commons tunes/auboutdufil-archives/494/KaiEngel-TheRun-02Run.mp3",
-   "file_id": "18o_XXpDHJPyJhzStpNykR0LhVCVIsofL",
    "license": "CC (variant unverified)",
    "flag": "license_check",
    "why": "CC (variant unverified): a mirror of the au bout du fil blog's Creative Commons picks; each track's CC variant (BY / BY-SA / BY-NC …) lives on its release page, not in the Drive. Spare — no remaining catalog gap it fits better than the placed files"
