@@ -7,4 +7,4 @@ Draft 1, 2027-01-02. The room is the real 3D set; Andy's 19 paintings of it give
 4. `python3 tools/splat/paint_set.py --set …/v5_roberts_kitchen/shape --views … --painted RB/orig --fixes RB/fix.json --plates RB/plates.json --things RB/things.npz --hold RB/held.npz --fine 520`
 
 Settings as used: `../fixes/v5_roberts_kitchen.json`, `../fixes/v5_roberts_kitchen.plates.json`. The street: `../real/old_town/run.sh roberts_street`.
-Checks: `ways.py` (who walks through whom), `cams.py` (what stands right before the glass), `hands.py` (how far each palm is from its thing); `../../figure/in_furniture.py` (bodies in furniture).
+Checks: `ways.py` (who walks through whom), `cams.py` (what stands right before the glass), `hands.py` (how far each palm is from its thing), `look.py` (heads the picture's edge cuts off, elbows inside their own body, where a sleeve tears); `../../figure/in_furniture.py` (bodies in furniture).

@@ -27,6 +27,7 @@ f['wear']=[
  dict(of=['Plants','Fridge_Plant','Cabinet_Top_Things','Living_Big_Plant','Spare_Sill_Plant'],blur=.05,light=.8,vary=.14,leaf=True),
  dict(of=['Dining_Curtains','Living_Curtains'],same=True,col=[206,180,138],blur=.05,light=.8,vary=.02),
  dict(of=['Sink_Squares'],same=True,col=[222,190,140],blur=.06,light=.6,dark=.7,lit=1.45,vary=.03,long=[0,.3]),
+ dict(of=['Work_Boots'],col=[104,70,44],blur=.03,light=.9,vary=.05),
  dict(of=['Hung_Garment'],bands=.05,blur=.03,light=.9,vary=.02),
 ]
 [f['drop'].append(x) for x in ('Foyer_Hung_Garment','Back_Hung_Garment') if x not in f['drop']]
