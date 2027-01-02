@@ -1,6 +1,6 @@
 extends Node3D
-## CityLights — the places of the Arcana on Frasier's model city (draft 1,
-## 2026-12-25). Andy: "I want the map to feel alive and always have something
+## CityLights — the places of the Arcana on Frasier's model city (draft 2,
+## 2027-01-01; draft 1 2026-12-25). Andy: "I want the map to feel alive and always have something
 ## interesting to look at and discover."
 ## It builds them (off the main thread, one shows a frame later than the
 ## last), clears the painted blocks each one stands on, and now and then lets
@@ -24,9 +24,10 @@ extends Node3D
 ## or before the face it looks at, sits a shot out. looks() are the places for the reader's look
 ## (J, pad Y), and whoever stays with one a moment sees what it hides. MM_NO_CITY=1: none of it.
 ##
-## Draft 2 targets: measured on the Steam Machine (all of it is 620,000 triangles in 40 draws; a
-## coarser one for the far shots if that is too much), sounds of their own, and what a place hides
-## remembered, so that a second reading finds the ones it missed.
+## Draft 2: they stand on piles of his salvage, higher the farther back, and nothing is before any of them at any stop of the look.
+## tools/CityCheck.tscn measures that in the picture: run it after every change here, in MapStack.gd, MapSpot.gd, painted_set.gdshader or the set.
+## Draft 3 targets: measured on the Steam Machine (724,000 triangles in 67 draws with all of it up); a coarser one for the far shots if that is
+## too much; sounds of their own; what a place hides remembered, so that a second reading finds the ones it missed.
 
 const V := 0.0084
 const HOME := "res://scripts/vn/spots/"
@@ -60,8 +61,12 @@ const CORNERS := {"a": [1.66, -1.18], "b": [1.72, -0.42], "c": [1.52, 0.34], "d"
 const FEWEST := 8                         # at least so many are awake, somewhere on the table
 const MOST := 18
 const STREET := 0.702
+## how high each stands over the street, in cells, on a pile of Frasier's salvage (MapStack.gd): low in front, higher the farther back, a small
+## place a little more, so that from the room every one of them shows over the roofs. (The boat has the river under her, and a brass stand.)
+const LIFT: Dictionary[String, int] = {"0": 0, "IX": 5, "XV": 8, "XVII": 9, "XIII": 9, "XX": 18, "X": 12, "VII": 15, "VI": 16, "II": 17, "XII": 20, "XIX": 20, "XIV": 24, "XVIII": 26, "V": 20, "XXI": 31, "XI": 28, "VIII": 32, "I": 31, "XVI": 24}
 const LOW := Vector2(-2.6, -2.2)           # the table, and a little more
 const HIGH := Vector2(2.4, 0.8)
+const MARKS := ["head", "vertex", "fragment", "energy", "paint"]      # the lines painted_set.gdshader keeps free for this
 const TEXELS := 256.0                      # to a metre
 const CLEAR := 0.17                        # so near to the lens nothing of it stands
 
@@ -88,6 +93,7 @@ var _life := {}                            # card or corner -> how it is with it
 var _gap := 0.0
 var _woke := ""
 var _near: Image
+var _blocks_are: Array = []                # the painted city's own: [where it stands, how high it is]
 var _moored := true                        # the riverboat is over its landing; false: the river is empty
 var _face := false                         # the shot is of somebody
 var _at_once := false                      # nobody was looking: whatever is wanted is already so
@@ -107,6 +113,8 @@ func open(set_: MeshInstance3D, only: Array = [], at_once := false) -> void:
 	for id: String in PLACES:
 		if (only.is_empty() or id in only) and ResourceLoader.exists(HOME + String(PLACES[id][0]) + ".gd"):
 			var s: Node3D = load(HOME + String(PLACES[id][0]) + ".gd").new()
+			s.set("lift", LIFT[id])
+			s.set("from_y", STREET)
 			_new[id] = s
 			_order.append(id)
 	for id: String in _order + CORNERS.keys():      # each its own temper: one naps, another is hardly ever still
@@ -170,7 +178,8 @@ func _plan(arrays: Array) -> Image:
 	var im := Image.create(int((HIGH.x - LOW.x) * TEXELS), int((HIGH.y - LOW.y) * TEXELS), false, Image.FORMAT_RGB8)
 	im.fill(Color8(0, 0, 255))
 	var marks: Array = []
-	for b: Array in _blocks(arrays):
+	_blocks_are = _blocks(arrays)
+	for b: Array in _blocks_are:
 		var r: Rect2 = b[0]
 		var most := 1.0
 		var who := -1
@@ -193,7 +202,7 @@ func _plan(arrays: Array) -> Image:
 				var wide := absf(c.cross(to))
 				var along := c.dot(to) - half - r.size.length() * 0.35
 				if along > -half and c.dot(to) > half * 0.7 and wide < half * 1.10 + r.size.x * 0.45:
-					may = clampf((0.050 + maxf(along, 0.0) * minf(0.445, 0.85 / far)) / float(b[1]), 0.0, 1.0)
+					may = clampf((maxf(0.050, LIFT[id] * V * 0.62) + maxf(along, 0.0) * minf(0.445, 0.85 / far)) / float(b[1]), 0.0, 1.0)
 			if may < most:
 				most = may
 				who = i
@@ -259,40 +268,42 @@ func _hot() -> PackedVector2Array:
 ## more, for as long as this is here.
 func _clear(m: ShaderMaterial, im: Image) -> void:
 	var code := m.shader.code
-	for needed in ["void vertex()", "void fragment()", "varying", "min(e.x, e.y)) * energy;", "	ALBEDO = max(r, vec3(0.0));"]:
-		if not code.contains(needed):
-			push_warning("CityLights: painted_set.gdshader no longer has \"%s\": the painted blocks stay where they are" % needed)
+	for needed: String in MARKS:
+		if code.count("//@city " + needed + "\n") != 1:
+			push_error("CityLights: painted_set.gdshader has no line //@city %s any more: the painted blocks stay where they are, in front of the places" % needed)
 			return
 	_mat = m
 	_was = m.shader
 	var sh := Shader.new()
-	var v := code.find("void vertex()")
-	var v1 := code.find("}", v)
-	code = code.substr(0, v) + """uniform sampler2D ground_plan : filter_nearest, repeat_disable;
+	code = code.replace("//@city head\n", """uniform sampler2D ground_plan : filter_nearest, repeat_disable;
 uniform vec4 plan_at;
 uniform float risen[24];
+uniform sampler2D look_plan : filter_nearest, repeat_disable;      // and what comes down for as long as the reader looks at one thing
+uniform float looking = 0.0;
 uniform sampler2D near_plan : filter_nearest, repeat_disable;
 uniform vec2 hot_at[32];
 uniform vec2 hot[32];                    // how far awake it is, and for how long
-varying float gone;
-""" + code.substr(v, v1 - v) + """
+""")
+	code = code.replace("//@city vertex\n", """
 	vec2 on_plan = (at.xz - plan_at.xy) * plan_at.zw;
+	float sits = 0.0;
+	if (at.x > -0.402 && at.x < -0.318 && at.z > -0.318 && at.z < -0.282 && at.y > 0.855 && at.y < 0.865) { sits = 0.026; }      // the painted riverboat's two stacks were modelled an inch over her deck: now they stand on it
+	VERTEX.y -= sits;
 	if (at.y > 0.7015 && at.y < 1.40 && all(greaterThan(on_plan, vec2(0.0))) && all(lessThan(on_plan, vec2(1.0)))) {
 		vec3 q = textureLod(ground_plan, on_plan, 0.0).rgb;
 		int whose = int(q.r * 255.0 + 0.5);
-		if (whose > 0) { VERTEX.y -= (at.y - 0.7005) * (1.0 - q.b) * risen[whose - 1]; }
+		float stays = whose > 0 ? 1.0 - (1.0 - q.b) * risen[whose - 1] : 1.0;
+		stays = min(stays, mix(1.0, textureLod(look_plan, on_plan, 0.0).r, looking));
+		VERTEX.y -= (at.y - sits - 0.7005) * (1.0 - stays);
 	}
-""" + code.substr(v1)
-	var f := code.find("{", code.find("void fragment()")) + 1
-	code = code.substr(0, f) + """
+""")
+	# and the light and the current of the city go by the places too: where one wakes it runs to it down the streets, and round one that dozes it sinks
+	code = code.replace("//@city fragment\n", """
 	vec2 on_plan = (at.xz - plan_at.xy) * plan_at.zw;
 	if (at.y > 0.703 && at.y < 1.40 && all(greaterThan(on_plan, vec2(0.0))) && all(lessThan(on_plan, vec2(1.0)))) {
 		int whose = int(texture(ground_plan, on_plan).g * 255.0 + 0.5);
 		if (whose > 0 && risen[whose - 1] > 0.92) { discard; }
 	}
-""" + code.substr(f)
-	# the light and the current of the city go by the places too: where one wakes it runs to it down the streets, and round one that dozes it sinks
-	code = code.insert(f, """
 	float stir = 0.0;
 	float rush = 0.0;
 	float covered = 0.0;
@@ -306,12 +317,14 @@ varying float gone;
 		stir = m.x * exp(-da * da * 20.0) * w;
 		rush = exp(-pow((da - mix(0.52, 0.02, clamp(m.y / 1.6, 0.0, 1.0))) * 24.0, 2.0)) * step(m.y, 1.6) * w;
 	}
-""".replace("on_plan", "((at.xz - plan_at.xy) * plan_at.zw)"))
-	code = code.replace("min(e.x, e.y)) * energy;", "min(e.x, e.y)) * energy * (mix(1.0, 0.34, covered) + 1.15 * stir + 0.9 * rush);")
-	code = code.replace("	ALBEDO = max(r, vec3(0.0));", "	r += r * smoothstep(0.02, 0.26, dot(r, vec3(0.3, 0.6, 0.1))) * (0.42 * stir + 0.75 * rush);\n	ALBEDO = max(r, vec3(0.0));")
-	sh.code = code.replace("varying float gone;\n", "")
+""")
+	code = code.replace("//@city energy\n", "in_ *= mix(1.0, 0.34, covered) + 1.15 * stir + 0.9 * rush;\n")
+	sh.code = code.replace("//@city paint\n", "r += r * smoothstep(0.02, 0.26, dot(r, vec3(0.3, 0.6, 0.1))) * (0.42 * stir + 0.75 * rush);\n")
 	m.shader = sh
 	m.set_shader_parameter("ground_plan", ImageTexture.create_from_image(im))
+	var flat_ := Image.create(4, 4, false, Image.FORMAT_L8)
+	flat_.fill(Color.WHITE)
+	m.set_shader_parameter("look_plan", ImageTexture.create_from_image(flat_))
 	m.set_shader_parameter("near_plan", ImageTexture.create_from_image(_near))
 	var where_ := _hot()
 	where_.resize(32)
@@ -411,6 +424,19 @@ var _aside := {}                           # those that sit this shot out
 var _was_like: Array = []
 var _looking := false                      # the reader looks at one thing: what steps aside leaves its ground free
 
+## a shot that was only passed through, on the way to a save or over a skip: what it changed for good
+func passed(c: Dictionary) -> void:
+	_at_once = true
+	if c.has("up"):
+		come(bool(c["up"]))
+	if c.has("boat"):
+		_moor(bool(c["boat"]))
+	for id: String in spots:
+		var on := _wanted(id, true)
+		spots[id].set("going", not on)
+		spots[id].set("here", 1.0 if on else 0.0)
+
+
 ## what a shot asks of the city. late: it is only passed through (a save, a skip)
 func heed(shot: Dictionary, late: bool, from: Vector3, to: Vector3, look: Vector3, face: bool) -> void:
 	var c: Dictionary = shot.get("city", {})
@@ -445,6 +471,11 @@ func _moor(yes: bool) -> void:
 
 const NAMES := {"0": "D'Ambrosio's, very small", "I": "this warehouse, smaller still", "II": "Elicia's Curio & Archive", "V": "St. Jude's", "VI": "the roadside chapel", "VII": "Lacombe Service Garage", "VIII": "the carnival lot", "IX": "the bayou lighthouse", "X": "Boll Parish and its casino", "XI": "the parish courthouse", "XII": "Simon's apartment", "XIII": "the parish hospital", "XIV": "The Mixing Glass", "XV": "Daigle's", "XVI": "the WGUR mast", "XVII": "Christian Ice Co.", "XVIII": "the Static Drive-In", "XIX": "the Solenade garden", "XX": "the parish cemetery", "XXI": "Frog Knows Best"}
 
+## From where a place is looked at: so far round from its own front, and from how high up. It was worked out for each of them so that no other place and no painted
+## block is in between, and tools/CityCheck.tscn measures it in the picture itself: run that after anything here, or the city, was moved.
+const ROUND := {"0": [-0.50, 0.38], "II": [0.10, 0.38], "VIII": [-0.30, 0.56], "XI": [0.58, 0.38], "XIV": [0.40, 0.38], "XIX": [-0.10, 0.46]}      # all others: [-0.30, 0.38]
+const LOOK_FOV := 28.0
+
 ## the places there are to look at, for the reader's look (StageView.gd)
 func looks() -> Array:
 	var out: Array = []
@@ -452,25 +483,78 @@ func looks() -> Array:
 		if float(spots[id].get("here")) < 1.0 or spots[id].get("going"):
 			continue
 		var d: Array = PLACES[id]
-		var high := (float(d[5]) if id != "0" else 31.0) * V * 2.0
-		var wide := (float(d[4]) if id != "0" else 34.0) * V * 2.0
-		var it := Vector3(d[1], STREET + high * 0.52, d[2])
-		var far := maxf(high * 1.62, wide * 0.92) / (2.0 * tan(deg_to_rad(14.0)))
-		var round_ := float(d[3]) - (0.26 if id != "0" else 0.75)
-		var way := Vector3(sin(round_), 0.42, cos(round_)).normalized()
-		out.append({"name": NAMES[id], "spot": id, "from": it + way * far, "look": it, "fov": 28.0})
+		var from_: Array = ROUND.get(id, [-0.30, 0.38])
+		var round_: float = float(d[3]) + float(from_[0])
+		var up_by: float = from_[1]
+		var way := Vector3(sin(round_) * cos(up_by), sin(up_by), cos(round_) * cos(up_by))
+		var side := (-way).cross(Vector3.UP).normalized()
+		var up_ := side.cross(-way)
+		var high: float = (float(spots[id].get("_tall")) if id != "0" else 62.0) * V
+		var half: float = (float(d[4]) if id != "0" else 25.0) * V
+		var low := -3.0 * V                     # a little of what it stands on
+		var it := Vector3(d[1], STREET + LIFT[id] * V + (low + high) * 0.5, d[2])
+		var t := tan(deg_to_rad(LOOK_FOV * 0.5))
+		var far := 0.0
+		for x in [-1.0, 1.0]:                   # all of it is in the picture, also when the camera has come as near as it will
+			for z in [-1.0, 1.0]:
+				for y: float in [low, high]:
+					var wide := half if y < 0.0 else half * 0.45
+					var q := Vector3(x * wide, y - (low + high) * 0.5, z * wide).rotated(Vector3.UP, float(d[3]))
+					far = maxf(far, maxf(absf(q.dot(up_)) / (0.95 * t), absf(q.dot(side)) / (1.6 * t)) + q.dot(way))
+		out.append({"name": NAMES[id], "spot": id, "from": it + way * far / 0.90, "look": it, "fov": LOOK_FOV})
 	return out
+
+
+## What of the painted city comes down for one look: whatever would stand between the lens and the place, and whatever is so near to the lens
+## that it would only be a wall. {block: how much of its height is left}
+func _in_the_way(from: Vector3, at: Vector3, spot: String) -> Image:
+	var im := Image.create(int((HIGH.x - LOW.x) * TEXELS), int((HIGH.y - LOW.y) * TEXELS), false, Image.FORMAT_L8)
+	im.fill(Color.WHITE)
+	var flat_ := Vector2(at.x - from.x, at.z - from.z)
+	var far := flat_.length()
+	if far < 0.05:
+		return im
+	var ahead := flat_ / far
+	var steep := (from.y - at.y) / far
+	var foot := (STREET + LIFT[spot] * V - 0.03) if spot != "" else at.y
+	var half := (float(PLACES[spot][4]) if spot != "0" else 32.0) * V * 1.15 if spot != "" else 0.0
+	var marks: Array = []
+	for b: Array in _blocks_are:
+		var r: Rect2 = b[0]
+		var left := 1.0
+		for c: Vector2 in [r.get_center(), r.position, r.end, Vector2(r.position.x, r.end.y), Vector2(r.end.x, r.position.y)]:
+			var q := c - Vector2(from.x, from.z)
+			var along := q.dot(ahead)
+			var off := absf(q.cross(ahead))
+			if along < -0.05 or along > far * 0.94 or off > maxf(along, 0.05) * 0.66 + 0.05:
+				continue
+			var y := 9.0
+			if along < far * 0.50:              # so near: it may just show along the lower edge
+				y = from.y - maxf(along, 0.03) * (steep + 0.17)
+			if spot != "" and off < half * along / far + 0.03:
+				y = minf(y, lerpf(from.y, foot, along / far) - 0.02)
+			left = minf(left, clampf((y - 0.70) / float(b[1]), 0.03, 1.0))
+		marks.append([r, left])
+	for wider in [0.007, 0.0]:
+		for m: Array in marks:
+			var q: Rect2 = (m[0] as Rect2).grow(wider)
+			if m[1] < 1.0 or wider == 0.0:
+				im.fill_rect(Rect2i(Vector2i((q.position - LOW) * TEXELS), Vector2i(q.size * TEXELS) + Vector2i.ONE), Color(m[1], m[1], m[1]))
+	return im
 
 
 ## the reader looks at one thing: a place notices, and in a moment shows what it hides
 func looked_at(at: Vector3, from: Vector3, spot := "") -> void:
 	_make_room(from, from.lerp(at, 0.16), at, false, [])
+	if _mat != null:
+		_mat.set_shader_parameter("look_plan", ImageTexture.create_from_image(_in_the_way(from, at, spot)))
+		_mat.set_shader_parameter("looking", 1.0)
 	if spot != "":
 		_aside.erase(spot)
 		for id: String in spots:               # what stands before it steps aside for a moment
 			var mid := _mid(id)
 			var half := float(PLACES[id][4]) * V
-			var high := float(PLACES[id][5]) * V * 2.0
+			var high: float = (float(PLACES[id][5]) * 2.0 + LIFT[id]) * V
 			var box := AABB(Vector3(mid.x - half, STREET, mid.y - half), Vector3(half * 2.0, high, half * 2.0))
 			if id != spot and _mid(id).distance_to(Vector2(from.x, from.z)) < _mid(spot).distance_to(Vector2(from.x, from.z)) and box.intersects_segment(from, at) != null:
 				_aside[id] = true
@@ -486,6 +570,8 @@ func looked_at(at: Vector3, from: Vector3, spot := "") -> void:
 
 func looked_away() -> void:
 	_looking = false
+	if _mat != null:
+		_mat.set_shader_parameter("looking", 0.0)
 	_moor(_moored)
 	if not _was_like.is_empty():
 		level = _was_like[0]
@@ -501,7 +587,7 @@ func _make_room(from: Vector3, to: Vector3, look: Vector3, face: bool, away: Arr
 	for id: String in PLACES:
 		var d: Array = PLACES[id]
 		var half := (float(d[4]) if id != "0" else 19.0) * V
-		var high := float(d[5]) * V
+		var high: float = (float(d[5]) + LIFT[id] * 0.5) * V
 		var mid := Vector3(d[1], STREET + high, d[2])
 		var out: bool = id in away
 		for i in 9:

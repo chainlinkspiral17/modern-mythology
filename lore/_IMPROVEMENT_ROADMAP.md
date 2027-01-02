@@ -117,8 +117,21 @@ in and out of animation cycle over time at different irregular intervals will he
 - **LOOK** goes to each of them, and each hides something for whoever stays a moment.
 - **Without them:** `MM_NO_CITY=1`, or take `"city"` out of `resources/stages/sets/cathedral.json`.
 
-Draft 2 targets: measured on the Steam Machine; a coarser one for the far shots if it is too much; sounds of their own; what was
-found remembered between readings.
+**Draft 2 (2027-01-01).** Andy, with a picture of Frog Knows Best behind a building: "Map nodes can be more vertical to actually show up
+on the map, not positioned behind buildings in the view option, obstructed."
+
+- **Taller:** 19 places stand on a pile of Frasier's salvage (`scripts/vn/MapStack.gd`: servers, heat sinks, a transformer, an old receiver, all
+  real boxes, lights that blink and a light that runs up the pile as the place wakes). Low in front, higher toward the back (`LIFT`), so each one
+  shows over the roofs from the room. D'Ambrosio's rides on a brass stand that goes down into the river bed; nothing hangs in the air.
+- **Nothing before them:** the painted blocks give way again (they had stopped on Dec 31, see `_SHADER_VISUALS_PLAYBOOK.md`), every LOOK stop has
+  a direction of its own that is free (`ROUND`), and while the reader looks, whatever painted stands in that line or close to the lens comes down.
+  `tools/CityCheck.tscn` measures all 25 stops; run it after any change here.
+- The tiny painted riverboat's two stacks were modelled 2.6 cm over her deck (`stages.py` `model_city`); CityLights seats them in the shader. When
+  the set is next built new, start them at 0.835 in `stages.py` and take that line out.
+- A save loaded after node 9 has them up again (`SplatStage.leap` tells the city what each passed shot changed for good).
+
+Draft 3 targets: measured on the Steam Machine (724,000 triangles in 67 draws with the city up, 70,000 without); a coarser one for the far shots
+if it is too much; sounds of their own; what was found remembered between readings; the east side of the table, where his map has few places.
 
 ## Volume 6's prologue, nine sets built deep (2026-12-25)
 

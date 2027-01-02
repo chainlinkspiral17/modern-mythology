@@ -1151,6 +1151,8 @@ func leap(all: Array) -> void:
 	for s: Dictionary in shots:
 		for c: Dictionary in s.get("cues", []):
 			_do(c, true)
+		if city != null and s.has("city"):       # what was up on the model city by then is up
+			city.call("passed", s["city"])
 	_late = false
 	if _day != null:
 		for s: Dictionary in shots:
