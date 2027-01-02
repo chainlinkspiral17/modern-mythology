@@ -2,6 +2,18 @@
  "_note": "The Robertses' house on a Saturday morning, for chapter 6 of Major Arcana, from Andy's 25 paintings: 19 laid on the rooms, six for the colours of the porch, the yard and the street, which stand there in the round. Metres: the front door's sill is z 0, north is -z, the sink x -2, z -6.7.",
  "light_bodies": true,
  "brush_most": 0.75,
+ "shine": [
+  {"at": [-2.0, 1.78, -7.15], "colour": [1, 0.9, 0.74], "much": 1.5},
+  {"at": [-1.5, 1.78, -7.15], "colour": [1, 0.9, 0.74], "much": 1.1},
+  {"at": [5.45, 1.7, -3.4], "colour": [1, 0.8, 0.52], "much": 2.4},
+  {"at": [5.45, 1.6, -5.9], "colour": [1, 0.82, 0.58], "much": 1.2},
+  {"at": [3.4, 1.6, 0.0], "colour": [1, 0.84, 0.6], "much": 2.0},
+  {"at": [-3.4, 1.6, 0.0], "colour": [1, 0.84, 0.6], "much": 2.0},
+  {"at": [0.8, 1.6, -0.25], "colour": [1, 0.88, 0.66], "much": 1.0},
+  {"at": [-5.45, 1.6, -4.8], "colour": [1, 0.86, 0.66], "much": 1.2},
+  {"at": [-0.2, 1.86, -4.81], "colour": [1, 0.72, 0.4], "much": 0.25},
+  {"at": [3.28, 1.66, -2.16], "colour": [1, 0.72, 0.4], "much": 0.25}
+ ],
  "splat": "res://assets/3d/splats/v5_roberts_kitchen.walk.bin",
  "brush": false,
  "light": {

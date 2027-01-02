@@ -4709,6 +4709,8 @@ Andy, after playing chapters 0 to 5: "The interiors are all super rough and unre
 - **Lived in** is a list, not a mood: kettle, mail, slippers, a cushion with a dent, tins, mugs, logs, tape, labels in
   handwriting, spines with titles. Each one usable and where somebody would leave it.
 - **After moving furniture** run `in_furniture.py` on both halves, then look at each walk.
+- **A room that wears paintings can have what Elicia's room has** (Andy on hers: "Yes, that's the bar"). `tools/splat/touch.py` gives each thing of it its own grain up close (wood, cloth, plaster, paper, rug, leather) and its own shine (glaze, wax, enamel, chrome), by the *names* of the set's shapes, in three seconds and with no new bake. Put a `"touch"` table in the room's fixes and a `"shine"` list (its windows and lamps) in the set's file. Bare wood takes the full grain; painted wood and glazed tile take 16 more on their number, or the grain stands on them like zebra stripes and the tile like sandpaper. First used on the Roberts house (`tools/splat/fixes/v5_roberts_kitchen.json`).
+- **What is poured out has to leave by the lowest side of the brim.** A mug tipped in a hand leans whichever way the wrist took it. `LoversThings._empty` looks for that side every frame, waits until the mug leans 50 degrees, and stops when half a cup is out. And film it from the side of the palm: from behind the hand nobody sees it.
 
 **Hands and arms, second round: what made them stop looking like a machine** (2027-01-02)
 - Andy, on the first round: "Still robotic, not very fluid." Every number was clean. **Eased formulas look robotic however

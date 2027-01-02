@@ -343,7 +343,7 @@ def main():
     P = set_fix.moved(P, J, obj, fix); part = np.full(len(P), -1)
     for i, g in enumerate(fix.get('swing', [])): part[obj < len(J)] = np.where(set_fix.named(J, obj[obj < len(J)], g['of']), i, part[obj < len(J)])
     if a.show: cv2.imwrite(a.show, cv2.resize(img, (W // 4, H // 4), interpolation=cv2.INTER_AREA)[..., ::-1]); np.save(a.show + '.sure.npy', sure[cell][::50])
-    save(a, P, at, img, W, H, part, fix.get('swing', [])); say('%.1f MB' % (os.path.getsize(a.out) / 1e6))
+    save(a, P, at, img, W, H, part, fix.get('swing', []), obj, [j['name'] for j in J], fix.get('touch')); say('%.1f MB' % (os.path.getsize(a.out) / 1e6))
 
 
 def fill(a, rgb, sure, cell, place, own, chart, nn, W, near_by, eyes=None):
@@ -543,7 +543,7 @@ def ground(img, a, P, own, place, cell, nn, home, W, H):
 FINEST = .0003      # metres: the coarsest step a corner may be rounded to
 
 
-def save(a, P, at, img, W, H, part, swing):
+def save(a, P, at, img, W, H, part, swing, obj=None, names=(), feels=None):
     root = np.sqrt(img.astype('f') / 255) * 255; mips = []; m = root; 
     while True:
         h, w = m.shape[:2]; p = np.pad(m, ((0, -h % 4), (0, -w % 4), (0, 0)), 'edge'); mips.append(bc1(p))
@@ -555,8 +555,11 @@ def save(a, P, at, img, W, H, part, swing):
     exact = bool(span.max() / 65535 > FINEST); key = np.concatenate([P.reshape(-1, 3).astype('<f4').view('u1').reshape(-1, 12), w5.view('u1').reshape(-1, 4)], 1) if exact else np.concatenate([q, w5], 1).view('u1').reshape(-1, 10); key = np.ascontiguousarray(key)
     _, first, idx = np.unique(key.view('V%d' % key.shape[1]).ravel(), return_index=True, return_inverse=True); v = q[first]; corners = P.reshape(-1, 3)[first].astype('<f4').tobytes() + (w5[first] / 65535).astype('<f4').tobytes() if exact else key[first].tobytes(); tri = idx.reshape(-1, 3).astype('<u4')
     # neighbours together, so that it packs small; what hangs loose at the end, each on its own
-    ok = (tri[:, 0] != tri[:, 1]) & (tri[:, 1] != tri[:, 2]) & (tri[:, 0] != tri[:, 2]); tri, part = tri[ok], part[ok]
-    o = np.lexsort((v[tri[:, 0], 1] >> 11, v[tri[:, 0], 2] >> 10, v[tri[:, 0], 0] >> 10, part)); tri, part = tri[o], part[o]; loose = [dict(name=g['name'], top=g['top'], start=int((part < i).sum()), tris=int((part == i).sum())) for i, g in enumerate(swing)]; body = corners + tri.tobytes() + b''.join(mips); head = dict(points=len(v), tris=len(tri), low=lo.tolist(), span=span.tolist(), wide=int(W), tall=int(H), mips=len(mips), raw=len(body)); head.update(dict(exact=True) if exact else {}); head.update(dict(loose=loose, still=int((part < 0).sum())) if loose else {}); j = json.dumps(head).encode()
+    ok = (tri[:, 0] != tri[:, 1]) & (tri[:, 1] != tri[:, 2]) & (tri[:, 0] != tri[:, 2]); tri, part = tri[ok], part[ok]; who = None if obj is None else np.asarray(obj)[ok]
+    o = np.lexsort((v[tri[:, 0], 1] >> 11, v[tri[:, 0], 2] >> 10, v[tri[:, 0], 0] >> 10, part)); tri, part = tri[o], part[o]; who = None if who is None else who[o]; loose = [dict(name=g['name'], top=g['top'], start=int((part < i).sum()), tris=int((part == i).sum())) for i, g in enumerate(swing)]; body = corners + tri.tobytes() + b''.join(mips); head = dict(points=len(v), tris=len(tri), low=lo.tolist(), span=span.tolist(), wide=int(W), tall=int(H), mips=len(mips), raw=len(body)); head.update(dict(exact=True) if exact else {}); head.update(dict(loose=loose, still=int((part < 0).sum())) if loose else {})
+    if a.hold and who is not None: np.savez_compressed(os.path.join(os.path.dirname(a.hold), 'who.npz'), who=who, names=np.array(names))
+    if feels and who is not None: import touch; head, body = touch.onto(head, body, who, names, feels)      # what each thing is like close up, and how it shines
+    j = json.dumps(head).encode()
     open(a.out, 'wb').write(b'MMP1' + struct.pack('<I', len(j)) + j + gzip.compress(body, 6))
 
 

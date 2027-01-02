@@ -127,6 +127,8 @@ void fragment() {
 	vec2 uv = UV;
 	float tooth = 0.0;
 	int stuff = woven ? int(woof.x + 0.01) : 0;
+	float bare = stuff > 15 ? 0.24 : 1.0;                                      // painted over, glazed: the wood or the clay under it only hints (tools/splat/touch.py adds 16)
+	stuff = stuff % 16;
 	if (close > 0.01 && stuff == 0) {
 		vec3 up = abs(normalize(cross(dFdx(at), dFdy(at))));
 		vec2 p = up.y > max(up.x, up.z) ? at.xz : up.x > up.z ? at.zy : at.xy;
@@ -145,7 +147,7 @@ void fragment() {
 	r *= r;
 	vec3 leans = vec3(0.0);                                                  // how the thing's own grain turns its face here
 	if (stuff > 0) {
-		float in_ = smoothstep(1.5, 0.55, per);
+		float in_ = smoothstep(1.5, 0.55, per) * bare;
 		if (in_ > 0.01) {
 			vec2 m = UV * grid / woof.y;
 			bool across = fract(woof.x) > 0.25;
