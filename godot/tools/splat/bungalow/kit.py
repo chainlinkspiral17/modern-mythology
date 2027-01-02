@@ -1,7 +1,7 @@
 """kit.py: a room out of real shapes. Every surface is a grid of points with its own rectangle in one picture; what it is made of is cut from the author's paintings (mats.py)."""
 import os,sys; sys.path.insert(0,os.path.dirname(os.path.abspath(sys.argv[0]))); from where import *
 import json,os,numpy as np,cv2
-T=BUNG+'/tex/'; M=json.load(open(T+'meta.json')); IM={}
+T=BUNG+'/tex/'; M=json.load(open(T+'meta.json')); IM={}; SOFT={}
 def mat(n):
     if n not in IM:
         if n[0]=='/': IM[n]=((cv2.imread(n)[...,::-1]/255.).astype('f')**2.2,0)
@@ -17,6 +17,12 @@ class Room:
         w=w or max(d(P).max(),.004); h=h or max(d(P.transpose(1,0,2)).max(),.004); n,m=P.shape[:2]
         off=spec['off'] if spec['off'] is not None else tuple(s.r.uniform(0,9,2))
         s.L.append(dict(P=P,w=w,h=h,spec=dict(spec,off=off),U=np.linspace(0,1,m) if U is None else np.asarray(U),W=np.linspace(0,1,n) if W is None else np.asarray(W),cut=cut,smooth=smooth,tag=s.tag,seed=int(s.r.integers(1<<30)))); return s.L[-1]
+    def soup(s,P,uv,F,spec,w,h,N=None,smooth=True):
+        """any shape at all: places (n,3), where each lies in its picture (metres from the upper left, w by h of it), corners counter clockwise seen from in front"""
+        P=np.asarray(P,float); off=spec['off'] if spec['off'] is not None else tuple(s.r.uniform(0,9,2)); uv=np.clip(np.asarray(uv,float)/[w,h],0,1); F=np.asarray(F,int)
+        if N is None:
+            n=np.cross(P[F[:,1]]-P[F[:,0]],P[F[:,2]]-P[F[:,0]]); N=np.zeros_like(P); [np.add.at(N,F[:,i],n) for i in range(3)]; N/=np.linalg.norm(N,axis=1,keepdims=True)+1e-12
+        s.L.append(dict(P=P[None],N=N,uv=uv,F=F,w=w,h=h,spec=dict(spec,off=off),U=None,W=None,cut=None,smooth=smooth,tag=s.tag,seed=int(s.r.integers(1<<30)))); return s.L[-1]
     def flat(s,o,right,down,spec,n=1,m=1,**k):
         o,r,d=map(lambda a:np.array(a,float),(o,right,down)); u=np.linspace(0,1,n+1)[None,:,None]; v=np.linspace(0,1,m+1)[:,None,None]; return s.add(o+r*u+d*v,spec,np.linalg.norm(r),np.linalg.norm(d),smooth=False,**k)
     def wall(s,a,b,y0,y1,spec,holes=()):
@@ -61,7 +67,8 @@ class Room:
         else:
             U,W_=np.meshgrid(u*q['w'],v*q['h']); U,W_=(W_,U) if sp['rot'] else (U,W_); X=(U/sp['zoom']+sp['off'][0])*sc; Y=(W_/sp['zoom']+sp['off'][1])*sc; X=np.abs((X+W)%(2*W)-W); Y=np.abs((Y+H)%(2*H)-H); X=np.clip(X,.5,W-1.5); Y=np.clip(Y,.5,H-1.5)
         fx=max(W*(x1-x0)/w,H*(y1-y0)/h) if sp['fit'] else sc/sp['zoom']/(w/q['w'])
-        if fx>1.5: im=cv2.GaussianBlur(im,(0,0),fx*.45)
+        if fx>1.5:                                           # the same picture is made smaller the same way again and again: once will do
+            g=2**(round(np.log2(fx)*6)/6); k_=(sp['m'],round(g,3)); im=SOFT[k_] if k_ in SOFT else SOFT.setdefault(k_,cv2.GaussianBlur(im,(0,0),g*.45))
         a=cv2.remap(im,X.astype('f'),Y.astype('f'),cv2.INTER_CUBIC if fx<1.5 else cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE); a=np.maximum(a,.002)
         if sp['soft']!=1: a=a**sp['soft']
         a=a*sp['base']*sp['tint']
@@ -72,7 +79,7 @@ class Room:
     def pack(s,W=8192,res=1.,g=8):
         for q in s.L:
             a,b=q['w'],q['h']
-            if q['spec']['m']=='mahog' and q['spec']['fn'] is None and min(a,b)<.25 and max(a,b)>2*min(a,b): q['spec']=dict(q['spec'],rot=int(a>b))      # a narrow piece is cut along the grain
+            if q['spec']['m'] in ('mahog','n_oak','n_desk','n_green') and q['spec']['fn'] is None and min(a,b)<.25 and max(a,b)>2*min(a,b): q['spec']=dict(q['spec'],rot=int(a>b))      # a narrow piece is cut along the grain
             k=q['spec']['res']*res; q['tw'],q['th']=[int(np.clip(np.ceil(q[a]*k/4)*4,8,W-2*g)) for a in 'wh']; q['turn']=False
         o=sorted(range(len(s.L)),key=lambda i:-s.L[i]['th']); x=y=row=0
         for i in o:
@@ -85,6 +92,7 @@ class Room:
         out=[]
         for q in s.L:
             P=q['P']; du,dv=np.gradient(P,axis=1) if P.shape[1]>1 else P*0,np.gradient(P,axis=0) if P.shape[0]>1 else P*0; n=np.cross(dv,du); l=np.linalg.norm(n,axis=2,keepdims=True); bad=l[...,0]<1e-12; n=n/np.maximum(l,1e-12)
+            if q.get('N') is not None: n=q['N'][None].copy(); bad=np.zeros(n.shape[:2],bool)
             if bad.any() and not bad.all():
                 m=n[~bad].mean(0); m/=np.linalg.norm(m)+1e-9
                 for i in np.argwhere(bad): r=n[min(i[0]+1,P.shape[0]-1),i[1]]; r2=n[max(i[0]-1,0),i[1]]; n[tuple(i)]=r if np.linalg.norm(r)>.5 else r2 if np.linalg.norm(r2)>.5 else m
@@ -93,6 +101,7 @@ class Room:
     def mesh(s,W,H):
         Ps,Us,Fs,Ks,Ns=[],[],[],[],[]; n=0
         for i,q in enumerate(s.L):
+            if q.get('F') is not None: uv=q['uv']; Ps.append(q['P'][0]); Us.append(np.stack([(q['x']+uv[:,0]*q['tw'])/W,(q['y']+uv[:,1]*q['th'])/H],1)); Fs.append(q['F']+n); Ks.append(np.full(len(q['F']),i)); n+=len(q['P'][0]); continue
             P=q['P']; a,b=P.shape[:2]; U,W_=np.meshgrid(q['U'],q['W']); uv=np.stack([(q['x']+U*q['tw'])/W,(q['y']+W_*q['th'])/H],2); I=np.arange(a*b).reshape(a,b)+n
             f=np.stack([np.stack([I[1:,:-1],I[1:,1:],I[:-1,1:]],2),np.stack([I[1:,:-1],I[:-1,1:],I[:-1,:-1]],2)],2)
             if q['cut'] is not None: f=f[~q['cut']]

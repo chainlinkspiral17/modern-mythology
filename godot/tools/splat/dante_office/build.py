@@ -117,7 +117,7 @@ R.box((0,T-.024,-.87),(2.16,.048,1.16),V(DZ,edge=.9,gloss=5.),r=.014,n=2); [J.ru
 def tooled(a,u,v,r):
     du,dv=np.minimum(u,u[-1]-u)[None]+0*v[:,None],np.minimum(v,v[-1]-v)[:,None]+0*u[None]; d=np.minimum(du,dv); s=np.where(du<dv,v[:,None]+0*u[None],u[None]+0*v[:,None]); q=((s/.024)%1)*.024-.012; e=d-.034      # two fine lines, and a row of little leaves between them, pressed in gold
     f=((np.abs(d-.0235)<.0008)|(np.abs(d-.0455)<.0008)|(np.abs(d-.0480)<.0004)|(np.abs(np.hypot(q/1.0,e/.62)-.0092)<.0009)|(np.hypot(q,e)<.0017)|(np.hypot(np.abs(q)-.0118,e)<.0013)|((np.abs(np.abs(e)-np.abs(q)*.55-.0015)<.0006)&(np.abs(q)<.0055)))[...,None]; w=r.uniform(.55,1.,(len(v)//40+2,len(u)//40+2)).astype('f'); w=cv2.resize(w,(len(u),len(v)),interpolation=cv2.INTER_CUBIC)[...,None]; return a*(1-.8*f*w)+f*w*np.array([.36,.225,.075])*.8
-R.flat((-.95,T+.0012,-1.32),(1.90,0,0),(0,0,.90),S('deskhide',.028,(1.05,.93,.84),res=1250,gloss=2.6,dull=.24,weave=7,fn=tooled))
+R.flat((-.95,T+.0012,-1.32),(1.90,0,0),(0,0,.90),S('deskhide',.028,(1.05,.93,.84),res=1250,gloss=1.5,dull=.44,weave=7,fn=tooled))
 for s in (-1,1):
     x0,x1=(-1.0,-.44) if s<0 else (.44,1.0); R.box(((x0+x1)/2,(T-.07)/2,-.87),(x1-x0,T-.07,1.0),DW,r=.008,sides='xXzZ'); R.box(((x0+x1)/2,.05,-.87),(x1-x0+.05,.10,1.05),DZ,r=.010); R.box(((x0+x1)/2,.11,-.87),(x1-x0+.03,.02,1.03),DZ,r=.006)
     for i,(y0,y1) in enumerate(((.14,.36),(.375,.555),(.57,.725))): R.box(((x0+x1)/2,(y0+y1)/2,-.363),(x1-x0-.06,y1-y0,.022),DZ,r=.005); cock(x0+.036,x1-.036,y0+.006,y1-.006,-.352); handle((x0+x1)/2,(y0+y1)/2+.012,-.348)
