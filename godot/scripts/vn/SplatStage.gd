@@ -840,11 +840,13 @@ static func _checks() -> Image:
 	return im
 
 
-## where a figure lies: heroes/solid/ first. John, Frasier and the stranger have their first bodies in git,
+## where a figure lies: heroes/hands/ first, then heroes/solid/. John, Frasier and the stranger have their first bodies in git,
 ## and a pull trips over a changed tracked file, so their newer ones come from the Drive to a folder beside it.
 static func figure(model: String) -> String:
-	var newer := HEROES + "solid/" + model + ".glb"
-	return newer if ResourceLoader.exists(newer) else HEROES + model + ".glb"
+	for dir: String in ["hands/", "solid/"]:      # hands/: with the real hands, whole sleeves and a shoulder in its place (tools/figure/hands/put_on.py)
+		if ResourceLoader.exists(HEROES + dir + model + ".glb"):
+			return HEROES + dir + model + ".glb"
+	return HEROES + model + ".glb"
 
 
 func _bring(id: String, c: Dictionary) -> void:
@@ -1909,13 +1911,62 @@ func _drive(p: Node3D, delta: float) -> void:
 				k.visible = pace < 0.05 or smoothstep(0.0, 1.0, u) > 0.8 and slope.call(i + 1) == Vector3.ZERO
 
 
+## how this person holds that: closed round its own skin by hands that are whole (real_hands.json), as it always was by the others
+func _hold(id: String, thing: String, side: String) -> Dictionary:
+	var sk: Skeleton3D = _who[id]["bones"]
+	if Fingers.real(sk):
+		var h := Fingers.real_hold(thing + "_held", side)
+		if not h.is_empty():
+			return {"pose": h["pose"], "at": Transform3D(h["basis"] as Basis, (h["at"] as Vector3) * Fingers.span(sk, side)), "real": true}
+	return Fingers.hold(thing, side)
+
+
+## what somebody has in that hand, by the name of how it is held
+func _in_hand(id: String, side: String) -> String:
+	for p: Node3D in _props.values():
+		if p.has_meta("held") and p.visible:
+			var h: Dictionary = p.get_meta("held")
+			if String(h["by"]) == id and String(h.get("side", "r")) == side and h.has("as"):
+				return String(h["as"])
+	return ""
+
+
+static var _tell_grips := OS.has_environment("GRIPLOG")      # tools/figure/hands/holds.py asks where things are held
+
+## a line was staged for where the old hand had a thing. The thing stays there, and a whole hand goes where it holds it best
+func _regrip(id: String, side: String, o: Dictionary, order: Dictionary) -> void:
+	if not order.has("fingers") or not order.has("palm") or not Fingers.real(_who[id]["bones"]):
+		return
+	var thing := _in_hand(id, side)
+	if thing == "" and o.has("puts"):
+		thing = String(o["puts"][0])
+	if thing == "" and o.has("writes"):
+		thing = String(o["writes"])
+	if thing == "":
+		return
+	var new := _hold(id, thing, side)
+	var old := Fingers.hold(thing, side)
+	if not new.has("real") or old.is_empty():
+		return
+	var b: RefCounted = _who[id]["body"]
+	var size := float(b.get("size"))
+	if _tell_grips:
+		print("GRIP ", JSON.stringify([thing, side, id, var_to_str(Transform3D(Basis(b.call("_facing", order["fingers"], order["palm"]) as Quaternion), (order["at"] as Vector3) / size) * (old["at"] as Transform3D)), var_to_str(b.call("where", "arm_" + side)), var_to_str(b.call("where", "fore_" + side)), var_to_str(b.call("where", "hand_" + side)), 0]))
+	var was := Transform3D(Basis(b.call("_facing", order["fingers"], order["palm"]) as Quaternion), (order["at"] as Vector3) / size)
+	var now := was * (old["at"] as Transform3D) * (new["at"] as Transform3D).affine_inverse()
+	order["at"] = now.origin * size
+	order["fingers"] = now.basis.y
+	order["palm"] = now.basis.z
+	order["pose"] = Fingers.tapping(new["pose"], o["taps"], _clock * float(o.get("beat", 3.0))) if o.has("taps") else new["pose"]
+
+
 ## what is held goes with the hand
 func _carry(p: Node3D) -> void:
 	if p.has_meta("held"):                     # {"by": who, "side", "along", "out", "aside", "turn"}: lies in that hand and turns with it, its face out of the palm
 		var h: Dictionary = p.get_meta("held")
 		var g: Transform3D = _who[String(h["by"])]["body"].call("grip", String(h.get("side", "r")))
 		if h.has("as"):                        # {"by", "side", "as": "cup"}: the way that thing is held (resources/figures/hands.json)
-			var how: Dictionary = Fingers.hold(String(h["as"]), String(h.get("side", "r")))
+			var how := _hold(String(h["by"]), String(h["as"]), String(h.get("side", "r")))
 			if not how.is_empty():
 				p.transform = _bones_to(String(h["by"])) * g * (how["at"] as Transform3D)
 				if p.has_meta("joins"):          # picked up: from where it lay into the hold, in so many seconds
@@ -2012,7 +2063,7 @@ func _hands(id: String) -> void:
 				at -= b.call("reach_of", h, order["fingers"], order["palm"], Fingers.point(String(o["writes"]), h, Vector3(0, -0.139 if String(o["writes"]) == "iron" else -0.0675, 0))) as Vector3
 				order["through"] = true
 				if o.has("page"):                            # a wrist doesn't turn as far as it is told: what the point is off by then, the hand makes good
-					var real := _bones_to(id) * ((b.call("grip", h) as Transform3D) * Fingers.point(String(o["writes"]), h, Vector3(0, -0.0675, 0)))
+					var real := _bones_to(id) * ((b.call("grip", h) as Transform3D) * ((_hold(id, String(o["writes"]), h)["at"] as Transform3D) * Vector3(0, -0.0675, 0)))
 					w["pen_off"] = ((w.get("pen_off", Vector3.ZERO) as Vector3) + (point - real) * 0.12).limit_length(0.06)
 					at += w["pen_off"]
 			order["at"] = at
@@ -2027,6 +2078,7 @@ func _hands(id: String) -> void:
 					order[k] = float(o[k])
 			if o.has("takes"):
 				order["id"] = o.hash()
+			_regrip(id, h, o, order)
 			b.call("hand", h, order)
 	if a.has("bow"):
 		b.set("nod", float(a["bow"]))

@@ -1,5 +1,5 @@
 """real hands for a figure: the sculpted ones are cut away at the cuff (or the wrist) and the shared pair is put on"""
-from where import *; import sys
+import sys; from where import *
 import numpy as np, cv2, hm, rig, paint, solid_body as sb
 from hm import ALL,LONG,jid,B
 ARMB=['fore','forea','twist','twista']
@@ -23,7 +23,7 @@ class Body:
     def __init__(s,path):
         s.g=g=sb.Glb(path); s.sh=sb.Shell(g); s.m=sb.marks(s.sh,{}); kind=sb.kinds(s.sh,s.m)
         for n,q,o,c in s.sh.parts:
-            if n=='Body': s.q=q; s.kind=kind[s.sh.inv[o:o+c]]; s.col=s.sh.C[s.sh.inv[o:o+c]]
+            if n=='Body' and c>getattr(s,'most',0): s.most=c; s.q=q; s.kind=kind[s.sh.inv[o:o+c]]; s.col=s.sh.C[s.sh.inv[o:o+c]]
         A=s.q['attributes']; s.P=g.get(A['POSITION']).astype(float); s.N=g.get(A['NORMAL']).astype(float); s.U=g.get(A['TEXCOORD_0']).astype(float); s.W=g.full(s.q).astype(float); s.F=g.get(s.q['indices']).reshape(-1,3).astype(int); s.tall=s.P[:,1].max()
 def measure(b,side,say=print):
     """the arm's line and where its sleeve ends"""

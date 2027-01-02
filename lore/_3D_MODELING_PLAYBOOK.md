@@ -4709,3 +4709,22 @@ Andy, after playing chapters 0 to 5: "The interiors are all super rough and unre
 - **A painted line is mended on the body, not in the picture** (`crisp.py`): each spot goes by what lies within 4 mm of it in space. Look first
   for triangles that borrow their picture from another place; painting there paints both. They get a clean spot of their own.
 
+
+**The same hands and sleeves for everyone** (2027-01-02)
+- Andy: "Fix one character first then apply it to others. Don't keep solving the same problem over and over." One tool
+  (`put_on.py NAME`), one line of settings a person. When somebody shows a new fault the tool is mended, and everybody is built
+  again with it. A fault mended by hand on one body comes back on the next.
+- **Shape a sleeve after the arm that is there**: cut the arm into rings, take the outline's hull (a sleeve has no dents), fill
+  what is torn from the rings beside it, paint it from the nearest old paint. Find the armpit on each side by itself.
+- **A trunk is round.** Work on its side is done as if it were rolled out flat and rolled up again after. A new side piece never
+  sinks in between its front and its back edge, and it is led by the outermost cloth only: linings and old rags lie deeper.
+- **A spoilt arm takes the good one, mirrored.** Quicker and truer than any mending.
+- **The first colour check lies near skin**: tell cloth from skin in Lab, by hue, not by brightness; hair over a shoulder is no shoulder.
+- **The bright-colour tests find in a minute what eyes miss for a day.** `HoleFilm.tscn` plays any scene with every insides in magenta
+  (`--stills DIR`); `SocketCheck.gd` puts every face before magenta from nine sides. Background beside the eyes on a dozen people came
+  from a gap between lid and ball; `Sockets.gd` puts a dark bowl of flesh behind every ball, for everybody at once.
+- **What people hold keeps its place, the hand moves to it.** Lines were staged with a thing where it looked right. `hands/holds.py`
+  fits the whole hand to each thing's own surface (`PropDump.gd` writes the shapes down), and of all the ways to hold it takes the one
+  the wrist finds easiest in the lines it is used in. `SplatStage._regrip` turns the old order into the new one.
+- **Look at every hand that holds something, from three sides** (`HandFilm.tscn`). A whole chapter is one sheet.
+- **A hand told in the room's directions points backward on whoever faces the other way.** `fingers` and `palm` are always the body's own.

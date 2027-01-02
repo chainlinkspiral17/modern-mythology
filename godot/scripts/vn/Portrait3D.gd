@@ -773,6 +773,9 @@ func load_character(glb_path: String, expression: String = "") -> bool:
 		_eyes_measured = float(memo["eyes"])
 		_eyes_profile = float(memo["profile"])
 		_eyes_shades = bool(memo["shades"])
+	var behind := Sockets.behind(_current_character)       # no room seen through a face beside its eyes
+	if behind != null:
+		_matte_materials(behind)
 	_albedo_cache.clear()
 	# Per-character lighting palette (e.g. Sam under sodium-buzz
 	# Kwik Stop fluorescents). Rewrites the resting key/fill/back
@@ -906,6 +909,7 @@ var _face_now: Dictionary = {}     # morph name -> weight on screen
 var _play: FacePlay = null         # what the face does by itself (draft 2)
 var _bones: Skeleton3D = null
 const Lashes := preload("res://scripts/vn/Lashes.gd")
+const Sockets := preload("res://scripts/vn/Sockets.gd")
 var _lashes: Node3D = null         ## what a shut eye shows (Lashes.gd)
 var _bone: Dictionary = {}         # neck / head / eye_l / eye_r -> index
 var aim := Vector2.ZERO            ## where the head is turned on top of its own play: pitch down, yaw left (SplatStage.gd)

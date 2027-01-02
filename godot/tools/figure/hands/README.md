@@ -23,6 +23,15 @@ size, build and skin.
 | `Film.gd` | a whole move, picture by picture, as the room shows it. Nothing is ready before this was looked at |
 | `MoveCheck.gd` | every move of the hands room at 60 pictures a second: hand off its target, fingers inside the table, the quickest turns |
 | `MoveTest.gd` | pictures of a move at given moments from given sides |
+| `collar.py` | a polo's collar and the neck in it, made new |
+| `parts.py FILE OUT y0 y1 AZ…` | a body's pieces each in its own colour, its insides in magenta: where magenta shows it is open |
+| `PropDump.gd` | writes down the shape of everything anyone holds in the staged scenes (WORK/things/NAME.json) |
+| `holds.py NAMES`, `putholds.py`, `hsee.py NAMES OUT` | the hand closed round each of them, in the way the wrist finds easiest in the lines it is used in; into `real_hands.json` as `NAME_held`; pictures of it |
+| `st.py SCENE OUT LINES\|all [--holes] [--hands] [--dry]` | a staged scene with its people and things and no room: stills, or everybody in flat colours with magenta insides, or every holding hand from three sides. With GRIPLOG=1 it writes where things are held, for `holds.py` |
+| `turnhands.py STAGE [--write]` | hands whose directions were written the room's way, turned into their owner's |
+| `SocketCheck.gd`, `sockv.py` | every face before magenta from nine sides, and how much of it shows beside the eyes |
+
+**Somebody new:** a line in `WHO` (`put_on.py`), `put_on.py NAME`, then `parts.py` and the scenes they are in with `--holes` and `--hands`.
 
 In the game: `scripts/vn/Fingers.gd` (shapes), `scripts/vn/HandPlay.gd` (reach, carry, let go), `scripts/vn/HandsRoom.gd`
 (the room, `play.sh hands` or THE HANDS ROOM in the menu). `where.py` says where the big files lie.
