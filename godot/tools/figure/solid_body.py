@@ -31,6 +31,7 @@ The other places that broke, in the same one step and just as measured:
           (bare_skin, bare_face), and a plain neck sits just under the skin, so
           a gap at a collar shows a neck and not through him (core)
   points  that lie on one another are held by the same bones, or a seam opens (same)
+  glasses go with the skull alone, arms and glints too, and there is one pair (mend_glasses.py)
 What a hand was sculpted holding stays put: BodyPlay.gd's HOLDS says whose.
 hard_poses.py is the proof: 23 poses, in check_character.py.
 
@@ -52,6 +53,7 @@ from scipy.spatial.transform import Rotation as Ro
 from scipy.ndimage import map_coordinates
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from rig_body import read
+from mend_glasses import one_pair
 TY = {5126: 'f', 5125: 'I', 5123: 'H', 5121: 'B'}; NC = {'SCALAR': 1, 'VEC2': 2, 'VEC3': 3, 'VEC4': 4, 'MAT4': 16}
 SKIN, HAIR, CLOTH = 0, 1, 2
 NEW = ['nk1', 'nk2', 'nk3', 'nk4']
@@ -1039,7 +1041,7 @@ def solid(g, spec={}, picture=None):
         V[:, down + neck] = 0; V[:, down] = (share * D[:, 0])[:, None] * rest; V[:, new] += share[:, None] * D[:, 1:]; W[k] = V
         far = max(far, keep_four(g, q, W))
     m['arm'] = shoulders(sh); m['eased'] = crook(g); same(g)
-    m['bared'] = bare_face(sh, m, s) + bare_skin(sh, m, kind, s) if spec.get('bare', True) else 0; m['core'] = core(sh, m, kind, s) if fresh else 0; m['ledges'] = ledges(g, m, np.median(sh.lab[kind == HAIR], 0) if (kind == HAIR).sum() > 50 else np.array([-300., 0, 0])) if fresh else 0; g.freed = cut; m['prints'] = handprint(g); return m, kind, s, far
+    m['bared'] = bare_face(sh, m, s) + bare_skin(sh, m, kind, s) if spec.get('bare', True) else 0; m['core'] = core(sh, m, kind, s) if fresh else 0; m['ledges'] = ledges(g, m, np.median(sh.lab[kind == HAIR], 0) if (kind == HAIR).sum() > 50 else np.array([-300., 0, 0])) if fresh else 0; g.freed = cut; m['prints'] = handprint(g); m['glasses'] = one_pair(g); return m, kind, s, far      # glasses last: they go with the skull, whatever the steps above took them for
 
 
 # cloth in front of or behind an arm, further off it than its sleeve is wide: no number says whether that is a loose sleeve or the coat's breast. hard_poses.py finds it ("sheet"),

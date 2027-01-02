@@ -138,9 +138,10 @@
    "parts": 2
   },
   "assets/3d/characters/heroes/solid/frasier_temple_live.glb": {
-   "size": 14278764,
-   "md5": "60df3535cab4ff9361208154db688bb1",
-   "parts": 3
+   "size": 14276712,
+   "md5": "0e65791e0c1ddd906c3b1d5fdc9056eb",
+   "parts": 3,
+   "v": 2
   },
   "assets/3d/characters/heroes/solid/john_frank_live.glb": {
    "size": 12111836,

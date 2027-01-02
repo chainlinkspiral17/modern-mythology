@@ -19,7 +19,8 @@ reaching, gripping. What it finds, solid_body.py mends.
 import argparse, glob, json, os, shutil, subprocess, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); GODOT = os.path.normpath(os.path.join(HERE, '..', '..')); sys.path.insert(0, HERE)
-import joints as jt, hard_poses as hp
+import joints as jt, hard_poses as hp, mend_glasses
+from solid_body import Glb
 from rig_body import read
 NEED = ['v_aa', 'v_eh', 'v_ee', 'v_oh', 'v_oo', 'v_mm', 'v_ff', 'v_ll', 'v_ss']; LINE = 'vol5_ch0_frasier/012'; ME = 'frasier'          # one line for everybody; the track says who speaks it
 
@@ -62,6 +63,8 @@ def main():
 
     miss = [v for v in NEED if v not in s['shapes']]; say('mouth', not miss, 'nine speech shapes, matched to the voice' if not miss else 'it cannot speak: no %s. wrap_hero.py gives it a mouth' % ', '.join(miss))
     for what, ok, words in hp.tell(hp.judge(a.skin or glb, hard, [x['name'] for x in hp.shots(tall)])[0]): say(what, ok, words)
+    g = Glb(a.skin or glb); w = mend_glasses.worn(g); loose, older = sum(mend_glasses.off_the_head(g, q) for q in w), sum(int(b.sum()) for _, _, b in mend_glasses.crumbs(g))
+    say('glasses', not loose and not older, ('one pair, and it goes with the head' if w else 'none of ours: if the sculpt wears a pair, look at it in the pictures with the head turned') if not loose and not older else '%d points hang on the neck and are pulled into a second arm when the head turns, %d triangles left of an older pair: mend_glasses.py' % (loose, older))
     say('head and hood', True, 'yours to judge: look at the back of the head in the pictures, for frayed hair or half a hood, and at the four of the hair: no scrap of skin in it, no lock left on the shoulder, no slit under the jaw')
     say('hands', True, '%d finger bones a hand%s' % (s['fingers'] // 2, '' if s['fingers'] > 8 else ': the fingers move together'))
     thin, far = {}, {}

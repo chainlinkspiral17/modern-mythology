@@ -474,7 +474,10 @@ func start(vol: int, scene_id: String = "", slot: int = -1, start_node: int = 0)
 		await _play_volume_movie(vol, "opening")
 	_load_scene(scene_id, start_node)
 	var sc := SceneDataDB.get_scene(scene_id)
-	if start_node == 0 and String(sc.get("title", "")).strip_edges() != "":
+	var titled: bool = start_node == 0 and String(sc.get("title", "")).strip_edges() != ""
+	if start_node == 0 and _staged_now():
+		_open_on_picture(sc, titled)
+	elif titled:
 		_present_chapter_card(sc)
 	else:
 		_reveal_when_ready(0.6)
@@ -1005,6 +1008,10 @@ func _fast_forward_to(target: int) -> void:
 # Tell AudioMgr which catalog tracks belong to the current chapter.
 func _on_track_unlocked(_src: String, title: String) -> void:
 	if _toast != null and not test_run:
+		while _transition_lock or _breathing or _opening_quiet or (_title_over != null and is_instance_valid(_title_over)):
+			await get_tree().process_frame            # nothing pops up over a chapter's opening
+			if not is_inside_tree():
+				return
 		_toast.call("show_toast", {
 			"title":    "Music unlocked",
 			"subtitle": title,
@@ -1204,7 +1211,7 @@ func _stage_tick(idx: int, opening: bool = false) -> void:
 		_chars.call("hide_all")
 		_chars.visible = false
 	if not opening:
-		_stage_view.call("on_node", idx)
+		_stage_view.call("on_node", idx, _beat_waits)
 	_dlg.call("set_scene_slots", _stage_view.call("slots"))
 
 
@@ -1286,12 +1293,24 @@ func _dispatch(n: Dictionary) -> void:
 		await _opening_due(_node_idx - 1)
 		if way_in != _opening or not is_inside_tree():
 			return
+	# a place's name waits for the picture it belongs to: that picture is put
+	# up, held at its first moment while the name comes, and the line follows
+	var named: bool = not _caption.is_empty() and String(n.get("t", "")) in CAPTION_STOPS
+	_beat_waits = named
 	_stage_tick(_node_idx - 1)
+	_beat_waits = false
 	if way_in == null and _opening != null:    # it has just begun
 		way_in = _opening
 		await _opening_due(_node_idx - 1)
 		if way_in != _opening or not is_inside_tree():
 			return
+	if named:
+		var here_: String = _scene_id
+		await _caption_breath(String(n.get("t", "")) in ["end", "jump"])
+		if here_ != _scene_id or not is_inside_tree():
+			return
+	elif String(n.get("t", "")) in CAPTION_STOPS:
+		_caption_read()
 	if test_talk_only and String(n.get("t", "")) in ["narrate", "think"]:
 		_run_next()
 		return
@@ -2942,7 +2961,7 @@ func _do_sfx(n: Dictionary) -> void:
 
 func _do_flag(n: Dictionary) -> void:
 	_flags[n.get("key", "")] = n.get("val", true)
-	if not test_run and bool(n.get("val", true)):
+	if not test_run and n.get("val", true):               # a choice can carry a word ("A"), not only yes
 		SceneDataDB.note_read(String(n.get("key", "")))
 
 
@@ -2985,6 +3004,9 @@ func _do_interlude(n: Dictionary) -> void:
 	# "keep": this card says something the title page did not
 	if _plate_opened and not bool(n.get("keep", false)):
 		_run_next()
+		return
+	if _staged_now():
+		_name_the_place(n)
 		return
 	_dlg.visible = false
 	AudioMgr.unduck()
@@ -3621,11 +3643,20 @@ func _input(event: InputEvent) -> void:
 		_open_backlog()
 		get_viewport().set_input_as_handled()
 		return
+	# a title or a place's name stands over the picture (2027-01-01): a press
+	# before it has been read brings it in at once, and then the story goes on
+	if _breathing and (event.is_action_pressed("advance") or event.is_action_pressed("menu_back")):
+		_breath_press()
+		get_viewport().set_input_as_handled()
+		return
 	# Scene transition in flight — the veil or a chapter card owns the
 	# screen. The ChapterCard handles its own advance input; nothing
 	# may reach the story underneath.
 	if _opening_quiet and (event.is_action_pressed("advance") or event.is_action_pressed("menu_back")):
-		_opening.call("hurry")
+		if _title_over != null and is_instance_valid(_title_over):
+			_hurry_way_in()                # never past a title nobody has seen
+		else:
+			_opening.call("hurry")
 		get_viewport().set_input_as_handled()
 		return
 	if _transition_lock:
@@ -4452,7 +4483,9 @@ func _change_scene(next: String) -> void:
 	if not next_between and (next_vol != prev_vol or SceneDataDB.is_between_volumes(_scene_data)):
 		await _play_volume_movie(next_vol, "opening")
 	_load_scene(next)
-	if chapter_break and titled:
+	if _staged_now():
+		_open_on_picture(next_scene, chapter_break and titled)
+	elif chapter_break and titled:
 		_present_chapter_card(next_scene)
 	else:
 		_reveal_when_ready(0.45)
@@ -4526,6 +4559,327 @@ func _fade_veil_out(dur: float) -> void:
 		_transition_lock = false
 		if _producer != null:
 			_producer.call("curtain_up"))
+
+
+# ── The title over the opening (2027-01-01) ──────────────────────
+# Andy: "let's lose the title cards, put the title text over the opening. some
+# chapters need more room to breathe at the begining, like high priestess."
+# A staged scene opens out of black onto its own picture. Its title is lettered
+# over it (scripts/vn/TitleOver.gd), the picture has the screen to itself for a
+# while, and only then does anybody speak. A place's name inside the scene
+# (an "interlude" node) comes the same way, smaller, and stays through the
+# first line under it.
+#
+# What a stage file may say (the file, or its first act), all of it optional:
+#   "open": {
+#     "shots": [shot, …]     shots of its own before the first line, each with "t"
+#     "t": 7.0               how long the picture has before the first line; with "shots": their sum
+#     "fade": 1.8            seconds out of the black
+#     "title_at": 1.2, "title_s": 7.0, "side": "left" | "center" | "right"
+#     "high": 0.4            where the middle of the words is, from the top: off a sign, a face, into the sky
+#     "title": "…", "sub": "…", "place": "…"      instead of what is read from the scene
+#   }
+# With no "open" a beat under the scene's head (before its first line) is the opening,
+# and where there is none the first line's own first shot is held for BREATH_S. A way in
+# (PlaceOpening) keeps its own time: "title_at", "title_s", "side" and "high" stand in
+# its file, and its first line should come after title_at + title_s.
+const TITLE_OVER := preload("res://scripts/vn/TitleOver.gd")
+const BREATH_S := 8.0
+const TITLE_MIN_S := 1.5                  # a title is never gone before it has stood this long
+const CAPTION_S := 2.6
+const CAPTION_STOPS: Array[String] = ["narrate", "say", "think", "choice", "cg", "videoscene", "end", "jump"]
+var _title_over: Control = null
+var _caption_over: Control = null
+var _caption: Dictionary = {}             # a place's name on its way to its picture
+var _caption_lines: int = 0               # the lines it still stays for
+var _breathing: bool = false
+var _breath_hurried: bool = false
+var _beat_waits: bool = false
+var _veiled: bool = false                 # the next place is being laid under the black
+
+
+func _staged_now() -> bool:
+	return _stage_on() or (_opening != null and is_instance_valid(_opening))
+
+
+func _first_line_index() -> int:
+	var nodes: Array = _scene_data.get("nodes", [])
+	for i in nodes.size():
+		if nodes[i] is Dictionary and _s(nodes[i], "t") in ["narrate", "say", "think", "choice"]:
+			return i
+	return -1
+
+
+## "Ch 1 — The Man at the Cooler" under "PLANNED COMMUNITY · CHAPTER 1" says it
+## twice, so the number goes; the chapter's second name ("Exit Through the Gift
+## Shop") and the place and hour come from the cards at the head of the scene.
+func _title_words(scene: Dictionary, open: Dictionary) -> Dictionary:
+	var vol_name: String = String(preload("res://scenes/menu/GalleryOverlay.gd").VOLUME_TITLES.get(_vol, "Volume %d" % _vol)).to_upper()
+	var title: String = String(scene.get("title", "")).strip_edges()
+	var ch: String = SceneDataDB.chapter_label(scene.get("chapter", ""), "CHAPTER").to_upper()
+	var rx := RegEx.create_from_string("^(Ch(?:apter)?\\s+[0-9IVXL]+|Prelude|Prologue)\\s+[—–-]\\s+(.+)$")
+	var m := rx.search(title)
+	if m != null:
+		title = m.get_string(2)
+		if m.get_string(1).begins_with("Pr"):
+			ch = m.get_string(1).to_upper()
+	var sub: String = ""
+	var place: String = ""
+	var names := RegEx.create_from_string("^(Chapter\\b|[IVXL]+\\s+[—–-])")
+	for nv: Variant in scene.get("nodes", []):
+		if not (nv is Dictionary):
+			continue
+		var t: String = _s(nv, "t")
+		if t in ["narrate", "say", "think", "choice"]:
+			break
+		if t != "interlude" or bool((nv as Dictionary).get("keep", false)):
+			continue
+		var words: String = _directive_rx.sub(_s(nv, "text"), "", true).strip_edges()
+		var under: String = _s(nv, "sub").strip_edges()
+		if names.search(words) != null or words == title:
+			sub = under if under != title else sub
+		else:
+			place = words + ("   ·   " + under if under != "" else "")
+	return {
+		"kicker": String(open.get("kicker", vol_name + ("   ·   " + ch if ch != "" else ""))),
+		"title": String(open.get("title", title)),
+		"sub": String(open.get("sub", sub)),
+		"place": String(open.get("place", place)),
+	}
+
+
+func _raise_title(words: Dictionary, how: Dictionary, after: float) -> void:
+	if _title_over != null and is_instance_valid(_title_over):
+		_title_over.queue_free()
+	_title_over = TITLE_OVER.new()
+	_title_over.z_index = UI_Z + 45           # over the veil, so it can come while the black still goes
+	add_child(_title_over)
+	_title_over.call("big", words, String(how.get("side", "center")), float(how.get("high", 0.40)))
+	_title_over.call("come", after)
+	print("[GameEngine] TITLE over the picture · %s · %s" % [words["kicker"], words["title"]])
+
+
+func _title_goes(over: float = 0.9) -> void:
+	if _hud != null:
+		_hud.set("hush", false)
+	if _title_over != null and is_instance_valid(_title_over):
+		_title_over.call("leave", over)
+	_title_over = null
+
+
+func _open_on_picture(scene: Dictionary, titled: bool) -> void:
+	var here_: String = _scene_id
+	_caption_gone()
+	if _hud != null and titled:
+		_hud.set("hush", true)
+	var first: int = _first_line_index()
+	if _opening != null and is_instance_valid(_opening):      # a way in: it runs by its own clock from the first node on
+		var plan: Dictionary = _opening.get("plan")
+		_plate_opened = titled
+		for i in 2:
+			await _frame_drawn()
+		if here_ != _scene_id:
+			return
+		_veil.color.a = 0.0
+		_transition_lock = false
+		if _producer != null:
+			_producer.call("reveal_begin")
+			_producer.call("curtain_up")
+		if titled:
+			_raise_title(_title_words(scene, plan.get("open", {})), plan, float(plan.get("title_at", float(plan.get("fade_in", 2.0)) + 0.6)))
+			_way_in_title(float(plan.get("title_s", 6.0)))
+		return
+	var open: Dictionary = _stage_plan.get("open", {})
+	var shots: Array = open.get("shots", [])
+	var words: Dictionary = _title_words(scene, open)
+	_dlg.visible = false
+	var head: int = int(_stage_view.call("head", first)) if shots.is_empty() and (titled or words["place"] != "") else -1
+	if head >= 0:                             # staged for the card that stood here: long enough now to carry the title
+		shots = ((_stage_view.get("beats") as Dictionary)[str(head)] as Array).duplicate(true)
+		var last_: Dictionary = shots.back()
+		var others: float = 0.0
+		for s: Dictionary in shots.slice(0, -1):
+			others += float(s.get("t", s.get("over", 6.0)))
+		last_["t"] = maxf(float(open.get("t", BREATH_S if titled else 4.5)) - others, float(last_.get("t", last_.get("over", 3.0))))
+		last_["over"] = maxf(float(last_.get("over", 6.0)), float(last_["t"]) + 1.0)
+	if not shots.is_empty():
+		_stage_view.call("open_on", shots, head)
+	elif first >= 0:
+		_stage_view.call("on_node", first, true)
+	if not titled and shots.is_empty():       # the same chapter goes on in another place: its name, if it has one, comes by its own card
+		_reveal_when_ready(0.6)
+		return
+	_plate_opened = true                      # the cards at its head are in the title
+	_transition_lock = true
+	await _xf_wait_ready()
+	if here_ != _scene_id:
+		return
+	if not shots.is_empty():
+		_stage_view.call("let_go")
+	if _producer != null:
+		_producer.call("reveal_begin")
+	var fade: float = float(open.get("fade", 1.8))
+	create_tween().tween_property(_veil, "color:a", 0.0, fade).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+	var long: float = float(open.get("t", 0.0))
+	if long <= 0.0:
+		for s: Dictionary in shots:
+			long += float(s.get("t", s.get("over", 6.0)))
+	if long <= 0.0:
+		long = BREATH_S
+	if titled:
+		_raise_title(words, open, float(open.get("title_at", fade * 0.6)))
+	elif words["place"] != "":
+		var at: PackedStringArray = String(words["place"]).split("   ·   ", true, 1)
+		_raise_caption(at[0], at[1] if at.size() > 1 else "", fade * 0.6)
+	await _breathe(long, float(open.get("title_s", 7.0)))
+	if here_ != _scene_id or not is_inside_tree():
+		return
+	_veil.color.a = 0.0
+	_transition_lock = false
+	if _producer != null:
+		_producer.call("curtain_up")
+
+
+## the picture alone for `long` seconds; the title stands `title_s` of them. A
+## press ends it once the title has been seen.
+func _breathe(long: float, title_s: float) -> void:
+	_breathing = true
+	_breath_hurried = false
+	var here_: String = _scene_id
+	var left: float = long
+	while is_inside_tree() and here_ == _scene_id:
+		var t: Control = _title_over if _title_over != null and is_instance_valid(_title_over) else null
+		var c: Control = _caption_over if _caption_over != null and is_instance_valid(_caption_over) else null
+		var unread: Control = t if t != null else c
+		var read_: bool = unread == null or float(unread.call("seen")) >= TITLE_MIN_S
+		if (left <= 0.0 or _breath_hurried) and read_:
+			break
+		if t != null and (float(t.call("seen")) >= title_s or left <= 1.1) and read_:
+			_title_goes(1.0)
+		await get_tree().process_frame
+		if not _paused:
+			left -= minf(get_process_delta_time(), 0.1)
+	_breathing = false
+	if _title_over != null and is_instance_valid(_title_over):
+		_title_goes(0.5)
+		await get_tree().create_timer(0.35).timeout
+
+
+func _breath_press() -> void:
+	_breath_hurried = true
+	for t: Control in [_title_over, _caption_over]:
+		if t != null and is_instance_valid(t) and float(t.call("seen")) <= 0.0:
+			t.call("hurry")
+
+
+## over a way in the title comes and goes by itself, and is gone before the first line
+func _way_in_title(title_s: float) -> void:
+	var t: Control = _title_over
+	while is_instance_valid(t) and t == _title_over and is_inside_tree():
+		if float(t.call("seen")) >= title_s:
+			_title_goes(1.0)
+			return
+		await get_tree().process_frame
+
+
+func _hurry_way_in() -> void:
+	var t: Control = _title_over
+	var o: Control = _opening
+	if float(t.call("seen")) <= 0.0:
+		t.call("hurry")
+	while is_instance_valid(t) and is_inside_tree() and float(t.call("seen")) < TITLE_MIN_S:
+		await get_tree().process_frame
+	if t != _title_over or o != _opening:
+		return
+	_title_goes(0.5)
+	if o != null and is_instance_valid(o):
+		o.call("hurry")
+
+
+# ── A place's name over its picture ──────────────────────────────
+
+func _raise_caption(text: String, sub: String, after: float = 0.0) -> void:
+	_caption_gone(0.3)
+	_caption_over = TITLE_OVER.new()
+	_caption_over.z_index = UI_Z + 45
+	add_child(_caption_over)
+	_caption_over.call("small", text, sub)
+	_caption_over.call("come", after)
+	_caption_lines = 1
+	print("[GameEngine] PLACE over the picture · %s" % text)
+
+
+func _caption_gone(over: float = 0.9) -> void:
+	if _caption_over != null and is_instance_valid(_caption_over):
+		_caption_over.call("leave", over)
+	_caption_over = null
+	_caption_lines = 0
+
+
+## another line comes: the name stays for the first one under it and goes with the page
+func _caption_read() -> void:
+	if _caption_over == null:
+		return
+	if _caption_lines > 0:
+		_caption_lines -= 1
+	else:
+		_caption_gone()
+
+
+func _name_the_place(n: Dictionary) -> void:
+	_caption = {"text": _s(n, "text"), "sub": _s(n, "sub"), "s": clampf(float(n.get("duration", 0)) / 1000.0, CAPTION_S, 6.0)}
+	_dlg.visible = false
+	AudioMgr.unduck()
+	var nodes: Array = _scene_data.get("nodes", [])
+	# still on the way in, and the next line is too: the name comes now, and the picture goes on
+	if _opening != null and is_instance_valid(_opening) and bool(_opening.get("running")) and _act_of(_node_idx) == _stage_act:
+		_raise_caption(String(_caption["text"]), String(_caption["sub"]))
+		_caption = {}
+		_run_next()
+		return
+	# the next lines are somewhere else: that place is laid under the black
+	var nxt: int = _next_bg_index(_node_idx)
+	if nxt >= 0:
+		var nd: Dictionary = nodes[nxt]
+		var src: String = resolve_bg(_s(nd, "src"), _scene_id) if _s(nd, "t") == "bg" else "3d:" + _inline_view(nd).split(" ", false)[0]
+		if _act_of(nxt) != _stage_act or src != _xf_src:
+			var here_: String = _scene_id
+			await _fade_veil_in(0.5)
+			if here_ != _scene_id:
+				return
+			await _lay_next_room_under_card(null)
+			if here_ != _scene_id:
+				return
+			_veiled = true
+	_run_next()
+
+
+func _act_of(idx: int) -> int:
+	var k: int = -1
+	for i in _stage_acts.size():
+		if idx >= int(_stage_acts[i]["from"]):
+			k = i
+	return k
+
+
+func _caption_breath(last: bool) -> void:
+	var c: Dictionary = _caption
+	_caption = {}
+	_dlg.visible = false
+	_transition_lock = true
+	if _veiled:
+		_veiled = false
+		await _xf_wait_ready()
+		_fade_veil_out(0.9)
+	_raise_caption(String(c["text"]), String(c["sub"]), 0.15)
+	await _breathe(float(c["s"]) + 0.9, 99.0)
+	_caption_lines = 0
+	if last:                                  # "end of chapter": nothing comes after it to be read
+		_caption_gone(0.6)
+		await get_tree().create_timer(0.5).timeout
+	_transition_lock = false
+	if _stage_on():
+		_stage_view.call("let_go")
 
 
 func _present_chapter_card(scene: Dictionary) -> void:

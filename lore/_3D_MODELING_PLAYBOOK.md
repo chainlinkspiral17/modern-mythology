@@ -399,6 +399,23 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2027-01-01 · Frasier's second pair of glasses was a glint pulled out to his neck
+
+Andy, playing chapter 0: "Double glasses on Frasier."
+
+- **One pair in the file, two in the game: turn the head before you judge a model.** At rest every view was right. With his head turned, a second arm
+  ran from the right lens to below the ear. Play the shot he saw, then hide the figure's surfaces one by one (`set_surface_override_material` with a
+  shader that only says `discard`): the one that takes the fault with it is the cause. Six pictures, no guessing.
+- **Small hard things on a head belong to the head by name, not by measuring.** `solid_body.py` tells skin, hair and cloth apart by colour and place. The
+  sliver of light on his lens is white and lies in front of a face, so 7 of its 24 points were dealt to the neck (`nk1`, `nk2`). Frames and glints are
+  put back on `head` last of all now, for every figure (`mend_glasses.py`, called by `solid_body.py`), and `check_character.py` has a line for it.
+- **The thread check never saw it.** 7 points are too few for "drawn out into threads". Ask for what must never bend by itself, however small it is.
+- **Floating crumbs of the old sculpt.** Cutting a sculpted pair off a face leaves the hinges that stood out from it, 14 triangles a side. They hang on
+  nothing and the brush gives each an outline. The same step takes them away.
+- **A light line gets a dark outline from the brush.** A glint in the middle of a lens reads as a scratch across the eye in a three-quarter view. It sits
+  up by the rim now.
+- Everybody else's glasses (Maya, Rick, Mr. Henderson, the man with the phone) are part of the sculpt and go with the skull: measured, no point off it.
+
 ### 2027-01-01 · Planned Community chapter 2: nine scenes, five new people, three rooms that have no painting yet
 
 - **A room without a painting can still be a real room.** Andy's Blender set of it (`tools/blender/locales/build_NAME.py`, or the .glb) gives
