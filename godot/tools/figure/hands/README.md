@@ -60,7 +60,7 @@ size, build and skin.
 | `rags.py NAME ..` | cloth below the armpit that still follows an arm |
 | `nape=y` in `put_on.py` | skin that glints through the hair above y at the back of the head takes the hair's colour, slivers of the old nape go |
 | `SKIP=wing inroom.py ..` | films a scene without a wing that is not on this machine (otherwise every picture is the same empty one) |
-| `listbody.py NAME VERSION ..` | puts a body into `tools/splat/files/hands_room.json` |
+| `send_body.py NAME ..` | sends a body up: takes the next version name that was never used on the Drive (`on_the_drive.txt`), cuts the pieces; `--sent` lists it. It refuses a name that is there: with two of one name play.sh can get the old one |
 
 **Somebody new:** a line in `WHO` (`put_on.py`), `put_on.py NAME`, then `parts.py` and the scenes they are in with `--holes` and `--hands`.
 

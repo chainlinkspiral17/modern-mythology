@@ -129,7 +129,8 @@
   "assets/3d/characters/heroes/hands/van_man_b_live.glb": {
    "size": 17192724,
    "md5": "8291cf30d3b3dd3a8bbaa652e3918f80",
-   "parts": 3
+   "parts": 3,
+   "v": 3
   },
   "assets/3d/characters/heroes/hands/claire_moyer_live.glb": {
    "size": 12511060,
