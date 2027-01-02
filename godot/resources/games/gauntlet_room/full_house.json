@@ -1,0 +1,74 @@
+{
+ "_note": "FULL HOUSE, the second night in the diner: longer, more people than one can get to. For RoomNight.gd (the rules) and GauntletRoom.gd (the room). Lines are keys into resources/scenes/gauntlet/gauntlet_full_house.json, and into gauntlet_the_leap.json for what both nights say. Numbers are tuned with tools/gauntlet/night_bot.gd: run it after changing one.",
+ "id": "full_house",
+ "script": "gauntlet_full_house",
+ "also": "gauntlet_the_leap",
+ "set": "diner",
+ "breaths": 3,
+ "inertia_full": 11,
+ "need_seen": 5,
+ "far_from": 8,
+ "start": "counter",
+ "plates": "kitchen",
+ "minds": true,
+ "two_from": 3,
+ "stays": 4,
+ "left": 1,
+ "swap": true,
+ "levels": {"4": "in_4", "7": "in_7", "8": "in_8", "10": "in_9"},
+ "things": {
+  "till": {"one_of": "small", "name": "What the till owes you", "at": "counter", "line": "take_till", "end": "end_till"},
+  "page": {"one_of": "small", "name": "A page out of his notebook", "at": "counter", "gift": "frasier", "line": "fh_take_page", "end": "fh_end_page"},
+  "tape": {"one_of": "small", "name": "The tape she left for you", "at": "window", "gift": "elicia", "line": "fh_take_tape", "end": "fh_end_tape"}
+ },
+ "people": {
+  "stranger": {"name": "The stranger", "at": "booth", "comes": 1, "goes": 6, "wants": "coffee", "give": "st_give", "go": "fh_st_gone", "says": "st_go", "minds": "fh_st_minds", "hello": "fh_st_hello", "replies": [
+    {"say": "fh_st_r1", "back": "fh_st_a1", "card": "hermit"},
+    {"say": "fh_st_r2", "back": "fh_st_a2", "card": "moon"},
+    {"say": "st_hide", "back": "st_hidden", "hides": true}]},
+  "patron": {"name": "The patron", "at": "counter", "comes": 1, "goes": 5, "wants": "coffee", "give": "pa_give", "go": "pa_gone", "minds": "fh_su_minds", "hello": "fh_su_hello", "place": "patron_stool", "replies": [
+    {"say": "fh_su_r1", "back": "fh_su_a1", "card": "justice"},
+    {"say": "fh_su_r2", "back": "fh_su_a2", "card": "chariot"},
+    {"say": "pa_hide", "back": "pa_hidden", "hides": true}]},
+  "frasier": {"name": "Frasier", "at": "counter", "comes": 2, "goes": 8, "wants": "plate", "come": "fr_in", "give": "fh_fr_give", "says": "fh_fr_go", "minds": "fh_fr_minds", "hello": "fh_fr_hello", "replies": [
+    {"say": "fh_fr_r1", "back": "fh_fr_a1", "card": "magician"},
+    {"say": "fh_fr_r2", "back": "fh_fr_a2", "card": "star"},
+    {"say": "fh_fr_hide", "back": "fr_hidden", "hides": true}]},
+  "caller": {"name": "The man on the phone", "at": "door", "comes": 5, "goes": 10, "wants": "plate", "come": "fh_ca_in", "give": "fh_ca_give", "go": "fh_ca_gone", "minds": "fh_ca_minds", "hello": "fh_ca_hello", "replies": [
+    {"say": "fh_ca_r1", "back": "fh_ca_a1", "card": "sun"},
+    {"say": "fh_ca_r2", "back": "fh_ca_a2", "card": "chariot"},
+    {"say": "fh_ca_hide", "back": "fh_ca_hidden", "hides": true}]},
+  "nicola": {"name": "Nicola", "at": "window", "comes": 6, "goes": 12, "wants": "plate", "come": "fh_ni_in", "give": "fh_ni_give", "says": "fh_ni_go", "minds": "fh_ni_minds", "hello": "fh_ni_hello", "replies": [
+    {"say": "fh_ni_r1", "back": "fh_ni_a1", "card": "empress"},
+    {"say": "fh_ni_r2", "back": "fh_ni_a2", "card": "star"},
+    {"say": "fh_ni_hide", "back": "fh_ni_hidden", "hides": true}]},
+  "elicia": {"name": "Elicia", "at": "window", "comes": 7, "goes": 13, "wants": "coffee", "come": "fh_el_in", "give": "fh_el_give", "says": "fh_el_go", "minds": "fh_el_minds", "hello": "fh_el_hello", "replies": [
+    {"say": "fh_el_r1", "back": "fh_el_a1", "card": "priestess"},
+    {"say": "fh_el_r2", "back": "fh_el_a2", "card": "moon"},
+    {"say": "fh_el_hide", "back": "fh_el_hidden", "hides": true}]}
+ },
+ "omens": [{"id": "tube", "where": "over booth six", "at": "booth", "name": "The tube is ticking", "fix": "Put a hand to it", "hit": {"breath": -1}}, {"id": "grill", "where": "behind the counter", "at": "counter", "name": "The grill is smoking", "fix": "Turn the gas down", "hit": {"inertia": 2}}, {"id": "river", "where": "on the end window", "at": "window", "name": "The wrong river", "fix": "Write in the fog", "hit": {"inertia": 2}}, {"id": "song", "where": "by booth six", "at": "booth", "name": "The song you've been humming", "fix": "Lean on the jukebox", "hit": {"inertia": 1, "cold": true}}, {"id": "bell", "where": "over the kitchen door", "at": "kitchen", "name": "The back bell", "fix": "Hold it still", "hit": {"inertia": 1, "sooner": 1}}, {"id": "lights", "where": "at the front door", "at": "door", "name": "Headlights in the lot", "fix": "Stand in the doorway", "hit": {"dog": true}}, {"id": "wipe", "where": "on the counter", "at": "counter", "name": "A ring on the counter", "fix": "Leave it there", "hit": {"inertia": 1, "back": "counter"}}],
+ "cards": {
+  "magician": {"name": "The Magician", "num": "I", "does": "Two more breaths"},
+  "hermit": {"name": "The Hermit", "num": "IX", "does": "Settle what the room is doing, from here"},
+  "moon": {"name": "The Moon", "num": "XVIII", "does": "This turn, inertia doesn't rise"},
+  "star": {"name": "The Star", "num": "XVII", "does": "Inertia down by two"},
+  "justice": {"name": "Justice", "num": "XI", "does": "A breath back, and inertia down by one"},
+  "strength": {"name": "Strength", "num": "VIII", "does": "Your next walk takes no breath"},
+  "chariot": {"name": "The Chariot", "num": "VII", "does": "This turn, walking takes no breath"},
+  "priestess": {"name": "The High Priestess", "num": "II", "does": "The next one you talk to needs nothing brought"},
+  "empress": {"name": "The Empress", "num": "III", "does": "A coffee and a plate, already in your hands"},
+  "sun": {"name": "The Sun", "num": "XIX", "does": "Everybody who hasn't seen you stays two turns longer"}
+ },
+ "doors": {
+  "door": {"name": "The front door", "line": "fh_leap_front"},
+  "booth": {"name": "The river side", "line": "fh_leap_river"}
+ },
+ "guide": [],
+ "open": ["fh_open_1", "fh_open_2", "fh_open_3"],
+ "two": "fh_two",
+ "plate_line": "fh_plate",
+ "lose_empty": "fh_lose_empty",
+ "lose_last": "fh_lose_last",
+ "end_then": ["fh_end_card", "end_last"]
+}

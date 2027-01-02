@@ -46,12 +46,13 @@ func _pick(id: String) -> void:
 	var won: Dictionary = (room.get("kept") as Dictionary).get("won", {})
 	for n: Dictionary in Deck.nights(id):
 		var note := "%s, %s" % [n["when"], n["level"]] + (". You got out" if won.has(n["id"]) else "")
-		if not here:
-			note = "its room isn't on this machine yet"
+		var can: bool = here and bool(room.call("there_for", String(n["id"])))
+		if not can:
+			note = "its room isn't on this machine yet" if not here else "its people aren't on this machine yet"
 		var first: bool = bool(n.get("guide", false)) and not guided.has(n["id"]) and not won.has(n["id"])
 		if first and here:
 			note += ", guided"
-		rows.append({"kind": "night", "label": String(n["title"]), "note": note, "night": n, "guided": first, "off": not here, "about": String(n.get("about", ""))})
+		rows.append({"kind": "night", "label": String(n["title"]), "note": note, "night": n, "guided": first, "off": not can, "about": String(n.get("about", ""))})
 		if bool(n.get("guide", false)) and here:
 			rows.append({"kind": "night", "label": "Without the guide" if first else "With the guide", "note": "straight in" if first else "the first turns, shown", "night": n, "guided": not first, "small": true, "about": String(n.get("about", ""))})
 	rows.append({"kind": "head", "label": "THE OLDER VERSION" if not rows.is_empty() else "THE OLDER VERSION, UNTIL ITS NIGHT IS REBUILT"})
@@ -263,6 +264,8 @@ func _draw() -> void:
 				if kind == "leave":
 					y += 14
 				var big := kind == "night" and not r.has("small")
+				if big and i > 0:
+					y += 12                                    # one night, then the next
 				var f: Font = fell if kind != "older" else caps
 				var px := 33 if big else (27 if kind == "night" else (17 if kind == "older" else 22))
 				var c := Color(GOLD, a) if on else Color(PALE, (0.92 if big else 0.74) * a)

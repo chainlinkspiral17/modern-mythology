@@ -8,6 +8,13 @@ extends RefCounted
 ## Win: stick, cloth and a small thing, two people who have seen you (their coffee and a true word), the dog at your heel, and a door.
 ## Lose: inertia full, or nobody left who could see you.
 ##
+## A longer night (full_house.json) is the same sentence with more in the room, each switched on by a word in its scenario:
+##   wants     somebody wants a plate, not a coffee; plates come from "plates" and one can carry one of each
+##   minds     whoever has seen you puts right what the room does at their own table, as long as they stay
+##   two_from  from that turn on the room does two things at once, never in the same place
+##   stays     how much longer somebody stays once they have seen you · left: what it costs when one goes who hasn't
+##   gift      a small thing that is there only once its owner has seen you · swap: what one carries can be changed for another
+##
 ##   var n := RoomNight.new(); n.begin(scenario, seed, guided)
 ##   n.offers("booth")  -> [{id, label, cost, on, why}]   what can be done there; "on" is the thing it belongs to
 ##   n.act("pour")      -> [event, …]                     what came of it, in order; [] when it can't be done
@@ -19,14 +26,23 @@ var breaths := 3
 var inertia := 0
 var spot := "counter"
 var coffee := false
+var plate := false
 var held := {}                          ## stick | cloth | small -> which thing
 var people := {}                        ## id -> {here, came, gone, coffee, talked, seen, goes}
 var faith := 0                          ## 0 under the counter, 1 listening, 2 at heel
 var cards: Array[String] = []
-var omen := {}                          ## the room's next move: an entry of "omens", and "ok" once it is put right
+var omens: Array = []                   ## the room's next moves: entries of "omens", and "ok" once one is put right
+var omen: Dictionary:                   ## the first of them that is still to come
+	get:
+		for o: Dictionary in omens:
+			if not bool(o["ok"]):
+				return o
+		return omens[0] if not omens.is_empty() else {}
 var talking := ""
 var still := false                      ## the Moon is out: inertia doesn't rise this turn
 var free_walk := false
+var roam := false                       ## the Chariot is out: walking costs nothing this turn
+var known := false                      ## the High Priestess is out: the next one you talk to needs nothing brought
 var wiped := 0
 var over := ""
 var left_by := ""
@@ -54,7 +70,28 @@ func begin(scenario: Dictionary, seed_: int, guide: bool) -> Array:
 # ── what can be done ──
 
 func bundle() -> bool:
-	return held.has("stick") and held.has("cloth") and held.has("small")
+	return held.size() >= kinds().size()
+
+
+## what has to be carried out of here
+func kinds() -> Array[String]:
+	var out: Array[String] = []
+	for t: Dictionary in (d["things"] as Dictionary).values():
+		if not String(t["one_of"]) in out:
+			out.append(String(t["one_of"]))
+	return out
+
+
+func open_omens(at := "") -> Array:
+	return omens.filter(func(o: Dictionary) -> bool: return not bool(o["ok"]) and (at == "" or String(o["at"]) == at))
+
+
+func wish(who: String) -> String:
+	return String(d["people"][who].get("wants", "coffee"))
+
+
+func has_for(who: String) -> bool:
+	return plate if wish(who) == "plate" else coffee
 
 
 func seen() -> int:
@@ -76,11 +113,11 @@ func leap_cost() -> int:
 func wants() -> PackedStringArray:
 	var out := PackedStringArray()
 	if not bundle():
-		var k := 3 - held.size()
-		out.append(["", "one more thing to carry", "two more things to carry", "three things to carry"][k])
+		var k := kinds().size() - held.size()
+		out.append(["", "one more thing to carry" if not held.is_empty() else "one thing to carry", "two more things to carry", "three things to carry"][k])
 	var s := int(d["need_seen"]) - seen()
 	if s > 0:
-		out.append("someone to have seen you" if s == 1 else "two people to have seen you")
+		out.append("someone to have seen you" if s == 1 else "%s people to have seen you" % ["", "", "two", "three", "four", "five", "six"][s])
 	if faith < 2:
 		out.append("the dog")
 	return out
@@ -98,27 +135,29 @@ func offers(at: String = spot) -> Array:
 			i += 1
 		return out
 	if not here:
-		return [_offer("walk:" + at, "Walk there", 0 if free_walk else 1, "spot:" + at)]
-	if not omen.is_empty() and not bool(omen["ok"]) and String(omen["at"]) == at:
-		out.append(_offer("settle", String(omen["fix"]), 1, "omen"))
+		return [_offer("walk:" + at, "Walk there", 0 if free_walk or roam else 1, "spot:" + at)]
+	for o: Dictionary in open_omens(at):
+		out.append(_offer("settle", String(o["fix"]), 1, "omen"))
 	for id: String in people:
 		var p: Dictionary = people[id]
 		if String(d["people"][id]["at"]) != at or not p["here"]:
 			continue
-		if coffee and not p["coffee"]:
-			out.append(_offer("give:" + id, "Set the coffee down", 1, id))
+		if has_for(id) and not p["coffee"]:
+			out.append(_offer("give:" + id, "Set the %s down" % wish(id), 1, id))
 		if not p["talked"]:
 			out.append(_offer("talk:" + id, "Talk", 1, id))
 	for t: String in d["things"]:
 		var th: Dictionary = d["things"][t]
-		if String(th["at"]) != at or held.has(th["one_of"]):
+		if String(th["at"]) != at or held.get(th["one_of"], "") == t or (held.has(th["one_of"]) and not bool(d.get("swap", false))) or (th.has("gift") and not people[th["gift"]]["seen"]):
 			continue
-		var o := _offer("take:" + t, "Take it", 1, t)
+		var o := _offer("take:" + t, "Take it" if not held.has(th["one_of"]) else "Take it instead", 1, t)
 		if th.has("after"):
 			var p: Dictionary = people[th["after"]]
 			if p["here"] and not p["seen"]:
 				o["why"] = "His elbow is on it"
 		out.append(o)
+	if at == String(d.get("plates", "")) and not plate:
+		out.append(_offer("plate", "Take the plate", 1, "pass"))
 	if at == String(d["start"]):
 		if not coffee:
 			out.append(_offer("pour", "Pour a coffee", 1, "coffee"))
@@ -155,7 +194,7 @@ func can() -> Array[String]:
 	if talking != "":
 		return out
 	for s: String in spots():
-		if s != spot and (free_walk or breaths > 0) and allowed("walk:" + s):
+		if s != spot and (free_walk or roam or breaths > 0) and allowed("walk:" + s):
 			out.append("walk:" + s)
 	for c: String in cards:
 		if allowed("card:" + c) and card_helps(c):
@@ -172,14 +211,31 @@ func spots() -> Array[String]:
 func card_helps(c: String) -> bool:
 	match c:
 		"hermit":
-			return not omen.is_empty() and not bool(omen["ok"])
+			return not open_omens().is_empty()
 		"star":
 			return inertia > 0
 		"moon":
 			return not still
 		"strength":
-			return not free_walk
+			return not free_walk and not roam
+		"chariot":
+			return not roam
+		"priestess":
+			return not known
+		"empress":
+			return not coffee or not plate
+		"sun":
+			return not waiting().is_empty()
 	return true
+
+
+## who is here and hasn't seen you yet
+func waiting(at := "") -> Array[String]:
+	var out: Array[String] = []
+	for id: String in people:
+		if people[id]["here"] and not people[id]["seen"] and (at == "" or String(d["people"][id]["at"]) == at):
+			out.append(id)
+	return out
 
 
 # ── the guide ──
@@ -236,9 +292,9 @@ func act(id: String) -> Array:
 		"look":
 			pass
 		"walk":
-			if free_walk:
+			if free_walk and not roam:
 				free_walk = false
-			else:
+			elif not roam:
 				breaths -= 1
 			ev.append({"ev": "walk", "from": spot, "to": which})
 			spot = which
@@ -246,11 +302,18 @@ func act(id: String) -> Array:
 			breaths -= 1
 			coffee = true
 			ev.append({"ev": "pour", "line": "pour"})
+		"plate":
+			breaths -= 1
+			plate = true
+			ev.append({"ev": "plate", "line": String(d.get("plate_line", ""))})
 		"give":
 			breaths -= 1
-			coffee = false
+			if wish(which) == "plate":
+				plate = false
+			else:
+				coffee = false
 			people[which]["coffee"] = true
-			ev.append({"ev": "give", "who": which, "line": String(d["people"][which]["give"])})
+			ev.append({"ev": "give", "who": which, "what": wish(which), "line": String(d["people"][which]["give"])})
 			_see(which, ev)
 		"talk":
 			breaths -= 1
@@ -267,12 +330,16 @@ func act(id: String) -> Array:
 			else:
 				people[who]["talked"] = true
 				people[who]["card"] = String(r["card"])
+				if known and not people[who]["coffee"]:
+					known = false
+					people[who]["coffee"] = true
 				_see(who, ev)
 		"take":
 			breaths -= 1
-			held[String(d["things"][which]["one_of"])] = which
-			ev.append({"ev": "take", "what": which, "line": String(d["things"][which]["line"])})
-			if bundle():
+			var kind := String(d["things"][which]["one_of"])
+			ev.append({"ev": "take", "what": which, "line": String(d["things"][which]["line"]), "back": String(held.get(kind, ""))})
+			held[kind] = which
+			if bundle() and kinds().size() > 1:
 				ev.append({"ev": "bundle", "line": "bundle"})
 		"faith":
 			breaths -= 1
@@ -289,7 +356,7 @@ func act(id: String) -> Array:
 			_gain(1, ev)
 		"settle":
 			breaths -= 1
-			_settle(ev)
+			_settle(open_omens(spot)[0], ev)
 		"card":
 			cards.erase(which)
 			ev.append({"ev": "card", "card": which})
@@ -297,7 +364,8 @@ func act(id: String) -> Array:
 				"magician":
 					breaths += 2
 				"hermit":
-					_settle(ev)
+					for o: Dictionary in open_omens():
+						_settle(o, ev)
 				"moon":
 					still = true
 				"star":
@@ -307,11 +375,21 @@ func act(id: String) -> Array:
 					_gain(-1, ev)
 				"strength":
 					free_walk = true
+				"chariot":
+					roam = true
+				"priestess":
+					known = true
+				"empress":
+					coffee = true
+					plate = true
+				"sun":
+					for w: String in waiting():
+						people[w]["goes"] = int(people[w]["goes"]) + 2
 		"leap":
 			breaths -= leap_cost()
 			over = "leap"
 			left_by = which
-			ev.append({"ev": "leap", "by": which, "line": String(d["doors"][which]["line"]), "end": String(d["things"][held["small"]]["end"])})
+			ev.append({"ev": "leap", "by": which, "line": String(d["doors"][which]["line"]), "end": String(d["things"][held["small"]].get("end", ""))})
 			return ev
 		"wait":
 			_room_moves(ev)
@@ -326,6 +404,7 @@ func _see(who: String, ev: Array) -> void:
 	var p: Dictionary = people[who]
 	if p["coffee"] and p["talked"] and not p["seen"]:
 		p["seen"] = true
+		p["goes"] = int(p["goes"]) + int(d.get("stays", 0))
 		ev.append({"ev": "seen", "who": who})
 		_gain(-1, ev)
 		_deal(String(p["card"]), ev)
@@ -351,20 +430,36 @@ func _gain(by: int, ev: Array) -> void:
 		ev.append({"ev": "lost", "why": "inertia", "line": "lose_wipe"})
 
 
-func _settle(ev: Array) -> void:
-	omen["ok"] = true
-	ev.append({"ev": "settled", "omen": omen["id"], "line": "om_%s_ok" % omen["id"]})
+func _settle(o: Dictionary, ev: Array) -> void:
+	o["ok"] = true
+	ev.append({"ev": "settled", "omen": o["id"], "line": "om_%s_ok" % o["id"]})
+
+
+## somebody at that table who has seen you, and so sees to it
+func minder(at: String) -> String:
+	if bool(d.get("minds", false)):
+		for id: String in people:
+			if people[id]["here"] and people[id]["seen"] and String(d["people"][id]["at"]) == at:
+				return id
+	return ""
 
 
 func _room_moves(ev: Array) -> void:
 	var next := int(d["breaths"])
 	ev.append({"ev": "room"})
-	if not omen.is_empty() and not bool(omen["ok"]):
-		var hit: Dictionary = omen["hit"]
-		var line := "om_%s_hit" % omen["id"]
+	for om: Dictionary in open_omens():
+		if over != "":
+			break
+		var by := minder(String(om["at"]))
+		if by != "":
+			om["ok"] = true
+			ev.append({"ev": "minded", "omen": om["id"], "who": by, "line": String(d["people"][by].get("minds", ""))})
+			continue
+		var hit: Dictionary = om["hit"]
+		var line := "om_%s_hit" % om["id"]
 		if hit.has("dog"):
 			line = "faith_back" if faith == 2 else ""
-		ev.append({"ev": "landed", "omen": omen["id"], "line": line})
+		ev.append({"ev": "landed", "omen": om["id"], "line": line})
 		next += int(hit.get("breath", 0))
 		if bool(hit.get("cold", false)) and coffee:
 			coffee = false
@@ -389,20 +484,25 @@ func _room_moves(ev: Array) -> void:
 	if over != "":
 		return
 	still = false
+	roam = false
 	wiped = 0
-	omen = {}
+	omens = []
 	for id: String in people:
 		var p: Dictionary = people[id]
 		if p["here"] and turn >= int(p["goes"]):
 			p["here"] = false
 			p["gone"] = true
 			ev.append({"ev": "goes", "who": id, "says": String(d["people"][id].get("says", "")), "line": String(d["people"][id].get("go", ""))})
+			if not p["seen"] and int(d.get("left", 0)) > 0:
+				_gain(int(d["left"]), ev)
+				if over != "":
+					return
 	var could := 0
 	for p: Dictionary in people.values():
 		could += 1 if p["seen"] or not p["gone"] else 0
 	if could < int(d["need_seen"]):
 		over = "empty"
-		ev.append({"ev": "lost", "why": "empty", "line": "lose_empty"})
+		ev.append({"ev": "lost", "why": "empty", "line": String(d.get("lose_empty", "lose_empty"))})
 		return
 	turn += 1
 	breaths = maxi(next, 1)
@@ -412,6 +512,8 @@ func _room_moves(ev: Array) -> void:
 		if not p["here"] and not p["gone"] and int(d["people"][id]["comes"]) <= turn:
 			p["here"] = true
 			ev.append({"ev": "comes", "who": id, "line": String(d["people"][id].get("come", ""))})
+	if turn == int(d.get("two_from", 999)):
+		ev.append({"ev": "two", "line": String(d.get("two", ""))})
 	_next_omen(ev)
 
 
@@ -423,6 +525,20 @@ func _next_omen(ev: Array) -> void:
 			if (d["guide"][i] as Dictionary).has("omen"):
 				pick = String(d["guide"][i]["omen"])
 				break
+	for k in 2 if turn >= int(d.get("two_from", 999)) else 1:
+		if pick == "":
+			pick = _draw_omen()
+		_deck.erase(pick)
+		for o: Dictionary in d["omens"]:
+			if String(o["id"]) == pick:
+				var mine := o.duplicate(true)
+				mine["ok"] = false
+				omens.append(mine)
+		ev.append({"ev": "omen", "omen": pick, "line": "om_" + pick})
+		pick = ""
+
+
+func _draw_omen() -> String:
 	if _deck.is_empty():
 		_deck = (d["omens"] as Array).map(func(o: Dictionary) -> String: return o["id"])
 		for i in range(_deck.size() - 1, 0, -1):
@@ -430,12 +546,9 @@ func _next_omen(ev: Array) -> void:
 			var a: String = _deck[i]
 			_deck[i] = _deck[j]
 			_deck[j] = a
-	if pick == "":
-		pick = _deck.pop_back()
-	else:
-		_deck.erase(pick)
-	for o: Dictionary in d["omens"]:
-		if String(o["id"]) == pick:
-			omen = o.duplicate(true)
-	omen["ok"] = false
-	ev.append({"ev": "omen", "omen": pick, "line": "om_" + pick})
+	for i in range(_deck.size() - 1, -1, -1):           # not where the room is busy already
+		for o: Dictionary in d["omens"]:
+			if String(o["id"]) == _deck[i] and open_omens(String(o["at"])).is_empty():
+				return _deck[i]
+	_deck.clear()
+	return _draw_omen()

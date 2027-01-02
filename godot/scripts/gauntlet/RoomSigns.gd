@@ -204,6 +204,13 @@ func _make_things() -> void:
 		Props._box(tape, Vector3(0.060 - 0.012 * i, 0.0022, 0.0006), Vector3(-0.008, 0.006 - 0.008 * i, 0.0098), Color(0.16, 0.14, 0.18))
 	Props._box(tape, Vector3(0.109, 0.014, 0.017), Vector3(0, -0.0285, 0.0002), Color(0.88, 0.84, 0.74))
 	_place("cassette", tape, Vector3(-7.31, 1.336, -4.52), Vector3(0, 0.78, 0))
+	_place("tape", tape.duplicate() as Node3D, Vector3(-7.57, 0.772, -0.52), Vector3(-PI / 2, 0, -1.2))
+	var page := Node3D.new()                             # torn out of a notebook: the room from above, in pencil
+	Props._box(page, Vector3(0.148, 0.0012, 0.210), Vector3.ZERO, Color(0.86, 0.81, 0.69))
+	for l: Array in [[0.0, -0.085, 0.120, 0.0012], [0.0, 0.085, 0.120, 0.0012], [-0.060, 0.0, 0.0012, 0.170], [0.060, 0.0, 0.0012, 0.170], [0.008, 0.050, 0.086, 0.0012], [0.008, 0.062, 0.086, 0.0012],
+			[-0.045, -0.060, 0.024, 0.014], [-0.045, -0.034, 0.024, 0.014], [-0.045, -0.008, 0.024, 0.014], [-0.045, 0.018, 0.024, 0.014], [0.028, -0.046, 0.018, 0.018]]:
+		Props._box(page, Vector3(l[2], 0.0006, l[3]), Vector3(l[0], 0.0008, l[1]), Color(0.26, 0.24, 0.26) if minf(l[2], l[3]) < 0.002 else Color(0.60, 0.56, 0.50))
+	_place("page", page, Vector3(-1.28, 1.110, 3.44), Vector3(0, 0.45, 0))
 	var penny := Node3D.new()
 	Props._round(penny, 0.0095, 0.0095, 0.0016, Vector3.ZERO, Color(0.60, 0.30, 0.15))
 	_place("penny", penny, Vector3(2.52, 0.7615, -3.16), Vector3.ZERO)
@@ -223,6 +230,12 @@ func _place(id: String, n: Node3D, at: Vector3, turned: Vector3) -> void:
 func thing(id: String, there: bool) -> void:
 	if _things.has(id):
 		(_things[id] as Node3D).visible = there
+
+
+## these, and nothing of what other nights leave about
+func only(ids: Array) -> void:
+	for id: String in _things:
+		(_things[id] as Node3D).visible = id in ids
 
 
 ## the sign comes ("much" 1) or goes; `fixed` when it was put right, so a pane clears from where it was written on
