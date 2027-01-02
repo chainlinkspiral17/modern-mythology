@@ -27,8 +27,8 @@ for o in (0.,W_R):                                          # the quays: cut sto
     m=44; [B3(p+(q-p)*(i+.5)/m+[0,TY+.010,0],p+(q-p)*(i+.5)/m+[0,TY+.0305,0],.0008,BRASS,4) for i in range(m)]
 # ---- the houses
 OLD=[(a,b) for n,a,b in json.load(open(WAR+'/old.json')) if abs(a[1]-.70)<.006 and b[1]>.745 and a[0]>-2.3 and b[0]<2.1 and a[2]>-2.05 and b[2]<.65 and .05<b[0]-a[0]<.25 and .05<b[2]-a[2]<.25]; print('houses',len(OLD))
-HS=[V(RUST,res=900,edge_w=.002),V(GREEN,res=900,edge_w=.002),V(TIN,res=900,base=.085),V(OAK,res=900,base=.10,edge_w=.002),V(STEEL,res=900,base=.075,edge_w=.002),V(CARD,res=900,base=.17),V(WALL,res=900,base=.15),S('boxred',.075,(1.,1.,.9),res=900,gloss=.6,dull=.4,weave=0),S('boxgrey',.10,(1.02,1.,.92),res=900,gloss=.6,dull=.4,weave=0)]
-LITS=[BULB(.55,(1.,.60,.22)),BULB(.85,(1.,.66,.28)),BULB(.36,(1.,.52,.16)),BULB(.60,(1.,.74,.42))]; DIM=S('plain',.012,(.7,.95,1.2),res=300,gloss=10.,dull=.06,weave=0); FRM=S('plain',.045,(1.1,1.,.85),res=300,gloss=.6,dull=.4,weave=0)
+HS=[V(RUST,res=900,edge_w=.002),V(GREEN,res=900,edge_w=.002,tint=np.array((1.25,1.,.86),'f'),soft=.5),V(TIN,res=900,base=.085),V(OAK,res=900,base=.075,edge_w=.002,tint=np.array((.62,1.,1.55),'f'),soft=.6),V(STEEL,res=900,base=.075,edge_w=.002),V(CARD,res=900,base=.17),V(WALL,res=900,base=.15),S('boxred',.060,(.62,1.05,1.35),soft=.6,res=900,gloss=.6,dull=.4,weave=0),S('boxgrey',.10,(1.02,1.,.92),res=900,gloss=.6,dull=.4,weave=0)]
+LITS=[BULB(.50,(1.,.41,.075)),BULB(.80,(1.,.47,.10)),BULB(.30,(1.,.34,.05)),BULB(.48,(1.,.53,.16))]; DIM=S('plain',.012,(.7,.95,1.2),res=300,gloss=10.,dull=.06,weave=0); FRM=S('plain',.045,(1.1,1.,.85),res=300,gloss=.6,dull=.4,weave=0)
 def quads(Q,sp,sc=1.):
     """many small four-cornered bits (n,4,3), each with its own little piece of the stuff"""
     if len(Q)==0: return
@@ -51,7 +51,7 @@ def face(o,e,n_,L,H,sp,fl,lit,g,far=False,shop=True):
     W=np.array(wall); P=W.reshape(-1,3); r_=P-o; uv=np.stack([r_@e,H-r_[:,1]],1); i=np.arange(len(W))[:,None]*4; R.soup(P,uv,np.concatenate([i+[0,1,2],i+[0,2,3]],1).reshape(-1,3),sp,L,H,smooth=False)
     quads(rev,V(sp,base=sp['base']*.75)); quads(sil,FRM); quads(pan[4],DIM); [quads(pan[k],LITS[k]) for k in range(4)]
 def house(a,b,i):
-    g=np.random.default_rng(900+i); x0,_,z0=a; x1,h1,z1=b; H=h1-TY; cx,cz=(x0+x1)/2,(z0+z1)/2; sp=HS[int(g.integers(len(HS)))]; sp=V(sp,base=sp['base']*g.uniform(.75,1.3),tint=sp['tint']*np.array([g.uniform(.95,1.12),1.,g.uniform(.85,1.05)],'f')); fl=g.uniform(.026,.034); lit=g.uniform(.25,.8); y0=TY+.003
+    g=np.random.default_rng(900+i); x0,_,z0=a; x1,h1,z1=b; H=h1-TY; cx,cz=(x0+x1)/2,(z0+z1)/2; sp=HS[int(g.integers(len(HS)))]; sp=V(sp,base=sp['base']*g.uniform(.50,.92),tint=sp['tint']*np.array([g.uniform(.95,1.12),1.,g.uniform(.85,1.05)],'f')); fl=g.uniform(.026,.034); lit=g.uniform(.25,.8); y0=TY+.003
     R.box((cx,TY+.0012,cz),(x1-x0+.022,.0036,z1-z0+.022),V(WALL,base=.10,res=700),r=.001,sides='YxXzZ')      # the pavement it stands on
     for o,e,n_,L in (((x0,z1),(1,0),(0,1),x1-x0),((x1,z1),(0,-1),(1,0),z1-z0),((x1,z0),(-1,0),(0,-1),x1-x0),((x0,z0),(0,1),(-1,0),z1-z0)): face(np.array([o[0],y0,o[1]]),np.array([e[0],0,e[1]],float),np.array([n_[0],0,n_[1]],float),L,H-.003,sp,fl,lit,g,far=n_[1]<0)
     c=.0045; rs=V(sp,base=sp['base']*.9); [R.box((cx+dx,h1+.0012,cz+dz),(sx,.0075,sz),rs,r=.0012,sides='YxXzZ') for dx,dz,sx,sz in ((0,(z1-z0)/2-c/2+.002,x1-x0+.006,c),(0,-(z1-z0)/2+c/2-.002,x1-x0+.006,c),((x1-x0)/2-c/2+.002,0,c,z1-z0),(-(x1-x0)/2+c/2-.002,0,c,z1-z0))]

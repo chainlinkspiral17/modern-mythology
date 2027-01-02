@@ -217,6 +217,8 @@ func open(spec: Dictionary) -> bool:
 	relight()
 	if spec.has("city") and _place.get("_set") != null and OS.get_environment("MM_NO_CITY") != "1":
 		city = CityLights.new()
+		for b: Array in (spec["city"] as Dictionary).get("blocks", []) if spec.get("city") is Dictionary else []:
+			city.given.append([Rect2(b[0], b[1], float(b[2]) - float(b[0]), float(b[3]) - float(b[1])), float(b[4])])
 		add_child(city)
 		city.call("open", _place.get("_set"))
 	_env = env.environment
