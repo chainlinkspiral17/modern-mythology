@@ -2284,11 +2284,33 @@ func _hands(id: String, delta := -1.0) -> void:
 	for h: String in ["l", "r"]:
 		if a.has(h) and ((a[h] as Dictionary).has("at") or (a[h] as Dictionary).has("page")):
 			var o: Dictionary = a[h]
+			var told_ := o.hash()
 			var at := _v(o.get("at", [0, 0, 0]))
 			if o.has("of"):                                  # on somebody: {"of": ["john", "arm_r"], "at": so far from that joint, in the room's directions}
 				at += (_who[String(o["of"][0])]["bones"] as Skeleton3D).global_transform * ((_who[String(o["of"][0])]["body"] as RefCounted).call("where", String(o["of"][1])) as Vector3)
 			if bool(o.get("world", false)) or o.has("of"):
 				at = (w["node"] as Node3D).global_transform.affine_inverse() * at
+			if o.has("holds") and _props.has(String(o["holds"][0])):      # takes hold of a thing where it lies, or where the other hand has it: {"holds": ["polaroid", "photo_side"]}
+				var p_: Node3D = _props[String(o["holds"][0])]
+				var how := _hold(id, String(o["holds"][1]), h)
+				if not how.is_empty():
+					o = o.duplicate()
+					_carry(p_)
+					var size_ := float(b.get("size"))
+					var lies_ := (w["node"] as Node3D).global_transform.affine_inverse() * p_.global_transform.orthonormalized()
+					var now_ := Transform3D(lies_.basis.orthonormalized(), lies_.origin / size_) * (how["at"] as Transform3D).affine_inverse()
+					at = now_.origin * size_
+					var off_: Dictionary = w.get_or_add("hold_off", {})      # a wrist doesn't turn as far as it is told: once it is there, the hand makes good what the grip is off by
+					var miss_ := lies_.origin - (_bones_to(id) * ((b.call("grip", h) as Transform3D) * (how["at"] as Transform3D))).origin
+					if off_.get(h + "_of") != told_:
+						off_[h + "_of"] = told_
+						off_[h] = Vector3.ZERO
+					if miss_.length() < 0.02 and delta > 0.0:      # nearly there, and not on its way
+						off_[h] = ((off_[h] as Vector3) + miss_ * minf(delta * 2.5, 0.1)).limit_length(0.025)
+					at += off_[h] as Vector3
+					o["fingers"] = [now_.basis.y.x, now_.basis.y.y, now_.basis.y.z]
+					o["palm"] = [now_.basis.z.x, now_.basis.z.y, now_.basis.z.z]
+					o["pose"] = how["pose"]
 			if o.has("page") and _props.has(String(o["page"])):      # the pen goes where the writing on that page has got to (StagePage.gd)
 				at = (w["node"] as Node3D).global_transform.affine_inverse() * (_props[String(o["page"])].call("pen") as Vector3)
 			if o.has("jig"):
@@ -2336,9 +2358,9 @@ func _hands(id: String, delta := -1.0) -> void:
 				if o.has(k):
 					order[k] = float(o[k])
 			if o.has("takes"):
-				order["id"] = o.hash()
+				order["id"] = told_
 			_regrip(id, h, o, order)
-			if not (o.has("puts") or o.has("of") or o.has("on") or o.has("page") or o.has("writes") or o.has("lips")) and order.has("fingers"):
+			if not (o.has("puts") or o.has("holds") or o.has("of") or o.has("on") or o.has("page") or o.has("writes") or o.has("lips")) and order.has("fingers"):
 				order["at"] = _beside_things(id, order)
 			if arms == null:
 				b.call("hand", h, order)
@@ -2350,7 +2372,7 @@ func _hands(id: String, delta := -1.0) -> void:
 			for k: String in ["elbow", "steady"]:
 				if order.has(k):
 					does[k] = order[k]
-			arms.call("tell", h, o.hash(), does)
+			arms.call("tell", h, told_, does)
 	if arms != null:
 		for h: String in ["l", "r"]:
 			if not h in told and not ((arms.get("_s") as Dictionary)[h] as Dictionary).is_empty() and not bool(((arms.get("_s") as Dictionary)[h] as Dictionary).get("home", false)):
