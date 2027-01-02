@@ -18,6 +18,16 @@ Scripts: `tools/splat/roberts/` (README there). What was learned: `_3D_MODELING_
 Draft 2 targets: the shared hands, clothes and paths for its people (every hand and what it should touch is listed); Andy's own boy and Mrs. Theriot;
 angles 4 and 13 of the house if Andy repaints them; recordings for the lines that have none; Andy's notes from playing.
 
+## MAJOR ARCANA CHAPTER 6, THE LOVERS, draft 1 (2027-01-02)
+
+Andy: "Keep chapter 6 going". The Roberts house in the round with his 19 indoor paintings on it, the porch and the street solid from every side, all 117 pages
+staged with a moving camera, the title over a slow opening. Philip and Mackenzie with the new hands; the boy and Mrs. Theriot are stand-ins (Alex from Volume 4, the
+pharmacy's old woman from Volume 1) until Andy makes them in the Hero Tool. Stage: `resources/stages/vol5_ch6_lovers.json`; things: `scripts/vn/LoversThings.gd`;
+how the paint was laid: `tools/splat/roberts/README.md`.
+
+Draft 2 targets: Andy's notes from playing; his own boy and Mrs. Theriot; recordings for pages 27, 91 and 110; the dark fold in the paint under Mackenzie's arm (her shared
+body); the foot of the wagon's front pillar close up.
+
 ## HANDS AND ARMS, draft 1 (2027-01-01)
 
 Andy: "starting nailing basic hand and arm movement. get this right. it's never been fixed and never looked right."

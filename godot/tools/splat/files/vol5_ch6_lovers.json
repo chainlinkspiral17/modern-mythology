@@ -1,0 +1,53 @@
+{
+ "title": "Chapter 6, The Lovers",
+ "files": {
+  "assets/3d/characters/heroes/boy_live.glb": {
+   "size": 26927740,
+   "md5": "388d8dc70eadfa450c55aef131f10b97",
+   "parts": 4
+  },
+  "assets/3d/characters/heroes/theriot_live.glb": {
+   "size": 14851424,
+   "md5": "b735ebbb55368434e87126519734ddda",
+   "parts": 3
+  },
+  "assets/3d/splats/v5_polaroid.webp": {
+   "size": 326640,
+   "md5": "fc8d74bb46a720df147440082dec59d2"
+  },
+  "assets/3d/splats/v5_polaroid_back.webp": {
+   "size": 38788,
+   "md5": "940c44ff102dc186560ddb5724e1ee02"
+  },
+  "assets/3d/splats/v5_polaroid_waves.webp": {
+   "size": 326906,
+   "md5": "46cf0de74e3d6171967b2f090119371e"
+  },
+  "assets/3d/splats/v5_roberts_kitchen.set.bin": {
+   "size": 28108433,
+   "md5": "6ed07eb9c70dbdfbe8009f9520f06d1d",
+   "parts": 5
+  },
+  "assets/3d/splats/v5_roberts_street.real.bin": {
+   "size": 73139339,
+   "md5": "1787f96d62f3eda146d6bedfb6ea24e7",
+   "parts": 11
+  },
+  "assets/3d/splats/v5_roberts_street.sky.png": {
+   "size": 1226896,
+   "md5": "85719ce77cf5b590fb6bdae2229843e0"
+  },
+  "assets/3d/splats/v5_weaver_mug.webp": {
+   "size": 56252,
+   "md5": "39d2a4f9c06b9ca77402e7aacf1cd001"
+  },
+  "assets/3d/splats/wagon.car.bin": {
+   "size": 1190542,
+   "md5": "787c51ca3a990b7dcf4d256aa64b4699"
+  },
+  "assets/3d/splats/wagon_door.car.bin": {
+   "size": 65838,
+   "md5": "cb02160280a2bfd4f579eaa989264a3e"
+  }
+ }
+}
