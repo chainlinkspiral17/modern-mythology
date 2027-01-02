@@ -4831,3 +4831,10 @@ Andy, after playing chapters 0 to 5: "The interiors are all super rough and unre
 - A turned thing (cup, plate, bell) drawn from the foot up needs `inside` in `_lathe`, or it is inside out: the near wall vanishes, the far one shows, and light falls on it backwards. `inward.gd` finds them. Two cups, four plates and a bell were.
 - A cup is held by its ear with the fingers pointing up, the hand below and beside it; told any other way the wrist gives up and the cup tips.
 - A flat thing needs an edge, a thickness and a back: the check folder is two padded boards with a spine, stitching and brass corners.
+- **Hands that reach round somebody don't ride on the chest** (`"with": 0`). The chest leans toward what the hand reaches for; a target that
+  moves with the chest moves away with it, and the head goes through the other's head a second later. In an embrace one stands a head's width
+  to the side, so cheek lies by cheek, and the camera is where both faces show.
+- **A card that turns over is cut on its edge.** A wrist can bring it edge on, not past that; the other side is a new shot with its own grip.
+- **A flat thing needs the thumb in front and all four fingers behind**, and its real thickness, or an index fingertip comes through the paper
+  (`hands/edges.py`). Try several starts and keep the best; the one start a hand-held mug gives a good ear for is another mug.
+- **Make a fitted grip from the nearest one that works**, not from an open hand: the weaver's mug only closed once it began as the chief's.

@@ -30764,6 +30764,11 @@
       "yaw": -90
      },
      {
+      "sfx": "vn_car_door",
+      "level": 0.4,
+      "at_s": 2.9
+     },
+     {
       "who": "philip",
       "do": "stand",
       "at_s": 0,
@@ -31602,6 +31607,11 @@
        0.115
       ],
       "yaw": 180
+     },
+     {
+      "sfx": "vn_screen_door",
+      "level": 0.35,
+      "at_s": 4.2
      },
      {
       "prop": "door_light",
