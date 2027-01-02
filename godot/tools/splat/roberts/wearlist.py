@@ -27,6 +27,11 @@ f['wear']=[
  dict(of=['Plants','Fridge_Plant','Cabinet_Top_Things','Living_Big_Plant','Spare_Sill_Plant'],blur=.05,light=.8,vary=.14,leaf=True),
  dict(of=['Dining_Curtains','Living_Curtains'],same=True,col=[206,180,138],blur=.05,light=.8,vary=.02),
  dict(of=['Sink_Squares'],same=True,col=[222,190,140],blur=.06,light=.6,dark=.7,lit=1.45,vary=.03,long=[0,.3]),
+ dict(of=['Island_Things'],box=[-0.24, 0.963, -4.877, -0.178, 1.041, -4.803],same=True,col=[206, 118, 44],blur=.05,light=.7,vary=.03),
+ dict(of=['Island_Things'],box=[-0.177, 0.963, -4.938, -0.102, 1.041, -4.866],same=True,col=[214, 166, 62],blur=.05,light=.7,vary=.03),
+ dict(of=['Island_Things'],box=[-0.177, 0.963, -4.815, -0.104, 1.041, -4.741],same=True,col=[150, 58, 38],blur=.05,light=.7,vary=.03),
+ dict(of=['Island_Things'],box=[-0.116, 0.963, -4.877, -0.04, 1.041, -4.804],same=True,col=[204, 112, 42],blur=.05,light=.7,vary=.03),
+ dict(of=['Island_Things'],box=[-0.178, 1.042, -4.877, -0.102, 1.084, -4.803],same=True,col=[210, 124, 46],blur=.05,light=.7,vary=.03),
  dict(of=['Work_Boots'],col=[104,70,44],blur=.03,light=.9,vary=.05),
  dict(of=['Hung_Garment'],bands=.05,blur=.03,light=.9,vary=.02),
 ]
