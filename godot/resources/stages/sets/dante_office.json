@@ -153,6 +153,7 @@
    }
   ]
  },
+ "light_bodies": true,
  "cast": {
   "dante": {
    "model": "dante_dambrosio_live",
@@ -241,6 +242,10 @@
    "here": false,
    "give": 0.12
   },
+  "violet": {"model": "extra_plum_coat_live", "face": false, "tint": [0.84, 0.78, 0.76], "lift": 0.1, "at": [0, 0, 1], "yaw": 0, "here": false, "give": 0.12},
+  "tan": {"model": "extra_tan_jacket_live", "face": false, "tint": [0.84, 0.77, 0.72], "lift": 0.1, "at": [0, 0, 1], "yaw": 0, "here": false, "give": 0.12},
+  "wine": {"model": "extra_wine_polo_live", "face": false, "tint": [0.84, 0.76, 0.72], "lift": 0.1, "at": [0, 0, 1], "yaw": 0, "here": false, "give": 0.12},
+  "rose": {"model": "extra_rose_shirt_live", "face": false, "tint": [0.78, 0.74, 0.72], "lift": 0.1, "at": [0, 0, 1], "yaw": 0, "here": false, "give": 0.12},
   "terry": {
    "model": "guest_suit_live",
    "face": false,

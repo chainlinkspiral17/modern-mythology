@@ -22,6 +22,22 @@ WHO={'elicia':who(.236,(.155,1.396),(36,-1,-9),(65,14,17),stain=[(lambda c:(np.a
 'dickens_dean':who(.232,(.182,1.398),(15,0,0),(62,16,18),front=[dict(at=(.036,1.195),r=.135,edge=[(-.018,1.275),(-.017,1.20),(-.015,1.09)],button=(-.030,1.215))],close=.85,folds=1.,shirt=True,age=.8,muscle=.5,weight=.6,thick=.3),
 'philip':who(.055,(.215,1.385),(42,-3,3),(29,12,16),hole={'_l':(.01,0,.255),'_r':(.01,0,.255)},bare=.245,joint=.062,pad=0,age=.5,muscle=.65,weight=.5,thick=.3),
 'mackenzie':who(.222,(.165,1.392),(30,5,-10),(77,17,21),fore=.1230,tip=(46,-15,7),tipfrom=.125,bracelet='l',joint=.056,pad=0,**{**WOMAN,'muscle':.45}),
+'claire_moyer':who(.196,(.166,1.385),(46,-12,18),(70,18,24),fore=.1230,joint=.056,unbend=('_l','_r'),pad=0,folds=.5,**{**WOMAN,'muscle':.45}),
+'bianca_miller':who(.226,(.184,1.358),(26,-15,13),(68,15,19),tone=(70,16,20),fore=.1230,joint=.056,pad=0,folds=.5,**{**WOMAN,'age':.5}),
+'thomas_ackerly':who(.262,(.185,1.420),(19,1,-11),(63,20,20),joint=.060,close=.6,folds=.7,age=.5,muscle=.55,weight=.5,thick=.2),
+'jim_henderson':who(-.085,(.172,1.398),(95,1,1),(65,20,19),bare=.245,joint=.058,pad=0,age=.7,muscle=.5,weight=.45,thick=.2),
+'kwik_customer':who(-.055,(.150,1.445),(75,-7,-16),(63,16,19),bare=.262,bias=-28,joint=.058,pad=0,age=.9,muscle=.5,weight=.55,thick=.2),
+'van_man_a':who(-.055,(.150,1.445),(18,2,-11),(63,16,19),bare=.262,bias=-28,collar=dict(front=(.024,1.547),back=(-.136,1.603),half=.070,open=.20,colour=(18,2,-11),skincolour=(63,18,24)),joint=.058,pad=0,muscle=.6,weight=.55,thick=.25),
+'rick_comics':who(.236,(.190,1.392),(34,-5,-6),(62,20,20),joint=.060,close=.5,folds=.6,age=.8,muscle=.55,weight=.5,thick=.25),
+'ben_kowalski':who(.263,(.196,1.415),(26,0,4),(67,18,21),joint=.060,close=.5,folds=.6,age=.3,muscle=.6,weight=.5,thick=.25),
+'chief_miller':who(-.060,(.222,1.400),(35,3,-3),(60,20,20),bare=.245,bias=-35,joint=.060,pad=0,age=.7,muscle=.65,weight=.65,thick=.4),
+'skip_donnelly':who(-.080,(.165,1.400),(36,49,20),(78,16,23),bare=.240,swap=('_r','_l',(.165,1.400)),joint=.058,pad=0,age=.4,muscle=.5,weight=.45,thick=.2),
+'jen_kwik':who(-.155,(.190,1.380),(41,63,37),(77,17,23),bare=.235,joint=.055,pad=0,**{**WOMAN,'muscle':.45,'weight':.5}),
+'linda_caldwell':who(.245,(.190,1.368),(28,23,9),(68,24,21),fore=.1230,joint=.055,close=.4,folds=.6,**{**WOMAN,'age':.85}),
+'jesse_henderson':who(-.118,(.165,1.362),(42,49,15),(64,16,13),bare=.240,joint=.056,pad=0,age=.1,muscle=.4,weight=.35,thick=.1),
+'maya_daigle':who(.108,(.152,1.376),(6,0,0),(72,18,22),bare=.235,joint=.055,pad=0,**{**WOMAN,'age':.15}),
+'sam_miller_work':who(-.170,(.150,1.376),(62,-1,-9),(73,19,25),bare=.235,joint=.055,pad=0,**{**WOMAN,'age':.15}),
+'sam_miller_night':who(-.150,(.145,1.366),(74,0,5),(73,19,25),bare=.235,joint=.055,pad=0,**{**WOMAN,'age':.15}),
 'quentin_paul':dict(joint=.068,neck=(.115,1.47,1.69),sleeve=dict(pit=(.174,1.386)),sex=1,age=.55,muscle=.55,weight=.55,thick=.3,shirt=True,watch='l')}
 def ring(ph,r,n=48):
     """a smooth outline from scattered points: the outermost in each direction, then only its slow part"""
@@ -73,7 +89,9 @@ def go(path,spec,out,say=print):
         cl=np.median(L_[m['on']&(t>.5*m['L'])&(t<.72*m['L'])],0); s['cloth']=cl
         like=np.linalg.norm(L_-cl,axis=1)<20; out_=m['on']&like&(t>.6*m['L'])&(t<1.3*m['L']); R0=np.percentile(r[out_],80); hemk=out_&(r>.7*R0)
         te=np.array([np.percentile(t[hemk&(np.abs(np.angle(np.exp(1j*(ph-a))))<.4)],97) for a in np.linspace(-np.pi,np.pi,12,endpoint=False) if (hemk&(np.abs(np.angle(np.exp(1j*(ph-a))))<.4)).sum()>3]); s['hem']=float(np.percentile(te,30)); say(side,'sleeve ends at %.3f'%s['hem'],te.round(3),'skin',ref.round(0),'cloth',cl.round(0))
-    tone=np.percentile(np.concatenate(skins),62,axis=0); say('skin',tone[::-1].round(0))
+    tone=np.percentile(np.concatenate(skins),62,axis=0)
+    if spec.get('tone'): tone=sb.lab2bgr(spec['tone']) if hasattr(sb,'lab2bgr') else cv2.cvtColor(np.array([[spec['tone']]],'f'),cv2.COLOR_LAB2BGR)[0,0]*255.
+    say('skin',tone[::-1].round(0))
     hl=spec['length']*b.tall; names=list(g.names)
     # ── what the old hands left on the clothes ──
     st=(spec.get('sleeve') or {}).get('style'); K=b.tall/1.9

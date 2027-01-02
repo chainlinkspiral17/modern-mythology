@@ -521,7 +521,7 @@
    "lift": 0.1
   },
   "hurst": {
-   "model": "guest_phone_live",
+   "model": "extra_green_polo_live",
    "at": [
     0,
     0,
@@ -539,7 +539,7 @@
    "lift": 0.1
   },
   "vb": {
-   "model": "van_man_b_live",
+   "model": "extra_wine_polo_live",
    "at": [
     0,
     0,
@@ -557,7 +557,7 @@
    "lift": 0.1
   },
   "lady": {
-   "model": "aunt_terry_live",
+   "model": "guest_phone_live",
    "at": [
     0,
     0,

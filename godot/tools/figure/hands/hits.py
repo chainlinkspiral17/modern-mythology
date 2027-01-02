@@ -1,4 +1,5 @@
 """hits.py DIR..: free hands that lie in a cup, a plate or a lamp (from StageMoves' tracks). What a hand takes in the same shot is left out"""
+from where import *
 import json,sys,glob,collections,numpy as np
 for D in sys.argv[1:]:
     for idx in sorted(glob.glob(D+'/index_*.txt')):

@@ -1,12 +1,6 @@
 {
  "title": "Everyone's hands",
  "files": {
-  "assets/3d/characters/heroes/hands/quentin_paul_live.glb": {
-   "size": 12441264,
-   "md5": "57ecd00c7e932b1f05882c35f9ef7800",
-   "parts": 2,
-   "v": 5
-  },
   "assets/3d/characters/heroes/hands/antonio_live.glb": {
    "size": 11828348,
    "md5": "659669a2e5b94d69e7d87bc7f1eae892",
@@ -32,6 +26,31 @@
    "size": 12918268,
    "md5": "48fe865034b21160837c39bee038a56f",
    "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/extra_green_polo_live.glb": {
+   "size": 7055656,
+   "md5": "cd58cac9efbf5e0d36d54e33897bc376",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/extra_plum_coat_live.glb": {
+   "size": 11964224,
+   "md5": "4198e75d873bac9c6b010f38e1aeb9d8",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/extra_rose_shirt_live.glb": {
+   "size": 13949752,
+   "md5": "d1d91f7891d67cb00a19e68809c49a5e",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/hands/extra_tan_jacket_live.glb": {
+   "size": 13710060,
+   "md5": "6e6b3b6f8d94049c5b4e1c64cc93b1b3",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/extra_wine_polo_live.glb": {
+   "size": 14709080,
+   "md5": "721a19b918fe972851825af44e8d47f5",
+   "parts": 3
   },
   "assets/3d/characters/heroes/hands/gloria_reyes_live.glb": {
    "size": 14131852,
@@ -92,6 +111,12 @@
    "md5": "bc542c9f51f0c707c4444d27ffa26fb5",
    "parts": 2,
    "v": 2
+  },
+  "assets/3d/characters/heroes/hands/quentin_paul_live.glb": {
+   "size": 12441264,
+   "md5": "57ecd00c7e932b1f05882c35f9ef7800",
+   "parts": 2,
+   "v": 5
   },
   "assets/3d/characters/heroes/hands/sammy_live.glb": {
    "size": 12485456,

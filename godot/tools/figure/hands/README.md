@@ -33,6 +33,8 @@ size, build and skin.
 | `stagejolt.py OUT` | what jerks in those tracks, the worst first |
 | `through.py OUT` | who stands in, or walks through, whom, and whose arm goes into whose trunk |
 | `hits.py OUT` | whose free hand lies in, or goes through, a thing on the table (needs `StageMoves.gd`, which also writes down where the things are) |
+| `recolor.py NAME` | another person out of one we have: other clothes, other hair (`recolor.json`); the folds stay, hands and eyes are left alone |
+| `guests.py --write` | seats more guests in D'Ambrosio's in every shot where the room is full, out of the camera's way |
 | `cues.py`, `arms.py`, `trk.py` | what somebody is told in a shot; what each hand is at, frame by frame; one joint's place and pace |
 | `sheet.py OUT FILES` | the close pictures of `--hands` on one sheet |
 | `SocketCheck.gd`, `sockv.py` | every face before magenta from nine sides, and how much of it shows beside the eyes |

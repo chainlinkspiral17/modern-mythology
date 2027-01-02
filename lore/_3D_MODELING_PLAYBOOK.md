@@ -4773,5 +4773,8 @@ Andy, after playing chapters 0 to 5: "The interiors are all super rough and unre
 - **Who walks through whom** is measured from the same tracks: `hands/through.py DIR`.
 - **A resting hand lies beside the cups and plates**, never in them (`SplatStage._beside_things`; `hands/hits.py DIR` lists whoever still
   goes through one). How wide a thing stands is measured from its own points above the saucer.
+- **A palm on a table stays on the table** when the chest turns or leans; moved along with the chest, a fist sank into the tablecloth.
+- **Nobody twice in a scene, and not the same few in every chapter.** Look at the cast list's models, not its names: `suit`, `lady` and
+  `terry` were one woman. Another coat, shirt and hair colour (`hands/recolor.py`) make a new guest out of somebody from another volume.
 - **What is turned in at a hem follows the sleeve's bend.** Carried straight on, the inner edge of a rolled sleeve came out behind the
   elbow as a patch of skin. Look at every elbow from behind, in the real room and its light, not only in front of bright pink.

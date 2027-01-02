@@ -2299,7 +2299,9 @@ func _hands(id: String, delta := -1.0) -> void:
 					order[k] = o[k]
 			if o.has("taps"):                                # a thumb that writes on the phone it holds: {"taps": [one way it points, the other], "beat": how many in a second}
 				order["pose"] = Fingers.tapping(o["pose"], o["taps"], _clock * float(o.get("beat", 3.0)))
-			order["with"] = float(o.get("with", 0.0 if o.has("lips") or o.has("page") or o.has("on") or o.has("jig") or o.has("of") or bool(o.get("world", false)) else 0.9))
+			# a palm that lies on a table stays on it, whatever the chest does: moved along with the chest, a fist sank into the tablecloth
+			var lies := not o.has("puts") and not o.has("take") and (order.get("palm", Vector3.ZERO) as Vector3).normalized().y < -0.8 and at.y > 0.68 and at.y < 1.16
+			order["with"] = float(o.get("with", 0.0 if lies or o.has("lips") or o.has("page") or o.has("on") or o.has("jig") or o.has("of") or bool(o.get("world", false)) else 0.9))
 			for k: String in ["curl", "ease", "thumb", "takes"]:
 				if o.has(k):
 					order[k] = float(o[k])

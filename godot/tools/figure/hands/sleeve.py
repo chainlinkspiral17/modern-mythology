@@ -186,9 +186,9 @@ def go(b,side,m,hem,wr,pit,say=print,st=None):
     if st is not None:                          # whoever lies outside the armpit's line, above the elbow, is arm, whatever it was tied to
         cf=P[F].mean(1); beyond=nearby[F].all(1)&(cf[:,0]*x_>pit[0]*x_+.008*k)&(cf[:,1]>E[1]-.02*k)&(cf[:,1]<pit[1]+.03*k); armF=F[(aw[F]>.5).all(1)|beyond]; own_=F[nearby[F].all(1)&((aw[F]>.5).all(1)|beyond|(P[F][:,:,1].min(1)>pit[1]+.025*k))]
     frames=[]                                   # origin, outward, forward, pinned?, how far along (underside)
-    J=17
+    J=17; drop_=max(.022*k,min(.085*k,np.linalg.norm(E-S)+hem-(pit-S)@up-.016*k))      # a short sleeve has less way to come round in
     for j in range(J+1):
-        f=j/J; al=f**1.0; n=unit(n0*(1-sm(0,1,al))+up*sm(0,1,al)+0*X); drop=.085*k*f**1.5; pv=pit+up*drop+X*0; p=unit(np.cross(n,Zf)*x_*1.0); p=p if p@(X+np.array([0,.6,0]))>0 else -p; q=Zf-n*(Zf@n)-p*(Zf@p); q=unit(q); frames.append([pv,p,q,True,n])
+        f=j/J; al=f**1.0; n=unit(n0*(1-sm(0,1,al))+up*sm(0,1,al)+0*X); drop=drop_*f**1.5; pv=pit+up*drop+X*0; p=unit(np.cross(n,Zf)*x_*1.0); p=p if p@(X+np.array([0,.6,0]))>0 else -p; q=Zf-n*(Zf@n)-p*(Zf@p); q=unit(q); frames.append([pv,p,q,True,n])
     t0=((frames[-1][0]-S)@up); LU=np.linalg.norm(E-S); ts=[]; t=t0
     while t<LU+hem-.0045*k: t+=(.0052 if abs(t-LU)<.06*k else .0078)*k; ts.append(t)
     ts=np.array(ts); ts=t0+(ts-t0)*(LU+hem-t0)/(ts[-1]-t0)
