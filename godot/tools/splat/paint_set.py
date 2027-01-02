@@ -193,7 +193,10 @@ def main():
     area = np.linalg.norm(np.cross(P[:, 1] - P[:, 0], P[:, 2] - P[:, 0]), axis=1) / 2; fix = json.load(open(a.fixes)) if a.fixes and os.path.exists(a.fixes) else {}; fix.update({'first': a.first} if a.first >= 0 else {}); marked(a, fix); gone = np.array([any(w in j['name'] for w in fix.get('drop', [])) for j in J]); keep = solid[obj] & (area > 1e-8) & (np.linalg.norm(P - home, axis=-1).max(1) < a_far)
     keep[keep] = set_fix.once(J, P[keep], obj[keep]); keep &= ~gone[obj]
     for b in fix.get('drop_box', []): keep &= ~((P > b[:3]) & (P < b[3:])).all((1, 2))
-    P, obj = P[keep], obj[keep]; prop = set_fix.boxes(fix.get('support', [])); P = np.concatenate([P, prop]); obj = np.r_[obj, np.full(len(prop), len(J))]; J.append(dict(name='Support', tris=len(prop), kind='solid', both=False)); both = np.r_[both, False]; say(len(prop) // 12, 'supports')
+    P, obj = P[keep], obj[keep]
+    for b in fix.get('nudge', []):           # two faces in one plane flicker: what lies whole in the box steps a few millimetres aside (roberts/fight.py finds them)
+        q = set_fix.named(J, obj, [b['of']]) & ((P > b['box'][:3]) & (P < b['box'][3:])).all((1, 2)); P = P.copy(); P[q] += np.array(b['by'], P.dtype); say('nudged %d corners of %s' % (q.sum() * 3, b['of']))
+    prop = set_fix.boxes(fix.get('support', [])); P = np.concatenate([P, prop]); obj = np.r_[obj, np.full(len(prop), len(J))]; J.append(dict(name='Support', tris=len(prop), kind='solid', both=False)); both = np.r_[both, False]; say(len(prop) // 12, 'supports')
     sky = a_far > 120 or any((View(a.views, v, (256, 144)).z > .98 * reach_of(a.views)).mean() > .001 for v in json.load(open(a.views + '/views.json')))
     if sky and not fix.get('no_sky') and not any('Sky_Dome' in j['name'] for j in J):          # outdoors, and a room whose window shows the sky: the painted sky, on a dome past everything
         R = 1.05 * a_far; el = np.radians(np.r_[-6, -2, np.linspace(1, 88, 15)]); az = np.linspace(0, 2 * np.pi, 49); g = home + R * np.stack([np.cos(el)[:, None] * np.sin(az), np.repeat(np.sin(el)[:, None], 49, 1), np.cos(el)[:, None] * np.cos(az)], -1)

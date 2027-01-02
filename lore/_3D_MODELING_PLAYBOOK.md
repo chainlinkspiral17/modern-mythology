@@ -4677,3 +4677,8 @@ and strange furniture at that. A fence in the house?" The paintings had carried 
 - **A thing with several states (a mug full, half, empty; a door shut, opening, open) is several props.** When the next one comes in late in a shot, send the
   last one away at the same second, or both stand there: the wagon drove off with one door open and one shut, and no still taken early in the shot showed
   it. Have the step that saves the stage file do it for whole families of names; look at the END of every shot where something changes.
+- **Flicker is two faces in one plane, and it can be found without drawing anything.** `splat/roberts/fight.py SHAPE` goes over a whole set in a second and lists which two
+  things share a plane, where, and how much; `"nudge"` in the set's fixes moves one of them a few millimetres. In this house it was the trim over the sink window, in the very first view.
+- **What the story handles must read as its material in a close-up.** A towel made of three soft lumps and a casserole with cream for foil passed every check but the eye. Cloth: gather it where
+  it is held and let the ends fall. Foil: flat little mirrors that each show a piece of the place (`FOIL` in `LoversThings.gd`), never a grey with shine.
+- **Read the words box against the hands.** `"words": "left"` or `"right"` in a shot keeps the box off what the line is about.
