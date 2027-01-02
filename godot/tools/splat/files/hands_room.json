@@ -1,11 +1,134 @@
 {
- "title": "The hands room",
+ "title": "Everyone's hands",
  "files": {
-  "assets/3d/characters/heroes/hands/quentin_paul_live.glb": {
-   "size": 12441200,
-   "md5": "ff4ea987d46d0b749fe42a1be02c694b",
+  "assets/3d/characters/heroes/hands/antonio_live.glb": {
+   "size": 11828348,
+   "md5": "659669a2e5b94d69e7d87bc7f1eae892",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/aunt_terry_live.glb": {
+   "size": 19661136,
+   "md5": "10e55fb6a60398cc9ba2640f659f045c",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/hands/dante_dambrosio_live.glb": {
+   "size": 12195480,
+   "md5": "da20951a70c26e9acbfc35ffb9879f83",
    "parts": 2,
-   "v": 4
+   "v": 2
+  },
+  "assets/3d/characters/heroes/hands/dickens_dean_live.glb": {
+   "size": 11920652,
+   "md5": "352a0e518c44b385a8f19237d13fe137",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/elicia_live.glb": {
+   "size": 12918268,
+   "md5": "48fe865034b21160837c39bee038a56f",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/extra_green_polo_live.glb": {
+   "size": 7055656,
+   "md5": "cd58cac9efbf5e0d36d54e33897bc376",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/extra_plum_coat_live.glb": {
+   "size": 11964224,
+   "md5": "4198e75d873bac9c6b010f38e1aeb9d8",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/extra_rose_shirt_live.glb": {
+   "size": 13949752,
+   "md5": "d1d91f7891d67cb00a19e68809c49a5e",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/hands/extra_tan_jacket_live.glb": {
+   "size": 13710060,
+   "md5": "6e6b3b6f8d94049c5b4e1c64cc93b1b3",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/extra_wine_polo_live.glb": {
+   "size": 14709080,
+   "md5": "721a19b918fe972851825af44e8d47f5",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/hands/gloria_reyes_live.glb": {
+   "size": 13190764,
+   "md5": "aaa4c83e537450b9c3d902369120777b",
+   "parts": 2,
+   "v": 3
+  },
+  "assets/3d/characters/heroes/hands/guest_karras_live.glb": {
+   "size": 13637296,
+   "md5": "0ad79b2efd1d8e9ddf57f99d80d5e80b",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/guest_phone_live.glb": {
+   "size": 11201688,
+   "md5": "78dea4c5c0d95c7f787cd50de964c5d1",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/guest_suit_live.glb": {
+   "size": 13958960,
+   "md5": "2e7e70c2220a9d29d7430df0711a5d46",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/hands/hector_live.glb": {
+   "size": 12942164,
+   "md5": "074c2698ecb3d7bffef0c4cbfb275828",
+   "parts": 2,
+   "v": 2
+  },
+  "assets/3d/characters/heroes/hands/jimmy_daigle_live.glb": {
+   "size": 13403520,
+   "md5": "9f5a30b319ca7c7df7b884c15eee5eac",
+   "parts": 2,
+   "v": 2
+  },
+  "assets/3d/characters/heroes/hands/john_frank_live.glb": {
+   "size": 12404156,
+   "md5": "12e68b9dd1f55093ab246d869b7805d6",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/mackenzie_live.glb": {
+   "size": 12486688,
+   "md5": "92320459343f1710c9aa2328f56e3a4b",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/maya_daigle_age7_live.glb": {
+   "size": 23425148,
+   "md5": "662f2a8c25155056cb9f373342416784",
+   "parts": 4,
+   "v": 2
+  },
+  "assets/3d/characters/heroes/hands/nicola_live.glb": {
+   "size": 12706888,
+   "md5": "91699b1c2ad0b8f65b27b431ec732163",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/philip_live.glb": {
+   "size": 12388008,
+   "md5": "bc542c9f51f0c707c4444d27ffa26fb5",
+   "parts": 2,
+   "v": 2
+  },
+  "assets/3d/characters/heroes/hands/quentin_paul_live.glb": {
+   "size": 12441264,
+   "md5": "57ecd00c7e932b1f05882c35f9ef7800",
+   "parts": 2,
+   "v": 5
+  },
+  "assets/3d/characters/heroes/hands/sammy_live.glb": {
+   "size": 12485456,
+   "md5": "844461ff171f64729403b78f83d65b0d",
+   "parts": 2,
+   "v": 2
+  },
+  "assets/3d/characters/heroes/hands/van_man_b_live.glb": {
+   "size": 14753536,
+   "md5": "52b2a9b25caf62c5d489b51ee4af00dd",
+   "parts": 3,
+   "v": 2
   }
  }
 }

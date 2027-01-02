@@ -34,11 +34,14 @@ void fragment() {
 	c = mix(lifted, c, smoothstep(lift_knee * 0.5, lift_knee + 0.25, lum));
 	float l2 = dot(c, vec3(0.299, 0.587, 0.114));
 	c = mix(vec3(l2), c, sat);
+	if (!FRONT_FACING) {
+		c *= 0.90;      // only on a body (Portrait3D._inside): no darker than that, or a fold that turns over shows as a hole
+	}
 	ALBEDO = c * tint.rgb;
 	ROUGHNESS = 1.0;
 	METALLIC = 0.0;
 	SPECULAR = specular_amt;
-	if (has_normal) {
+	if (has_normal && FRONT_FACING) {
 		NORMAL_MAP = texture(normal_tex, UV).rgb;
 		NORMAL_MAP_DEPTH = normal_depth;
 	}

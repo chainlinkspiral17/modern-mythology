@@ -14,7 +14,7 @@ func _ready() -> void:
 	_go.call_deferred()
 func _go() -> void:
 	var vp := get_viewport()
-	var out := _arg("--out", "/home/claude/w/g/")
+	var out := _arg("--out", "user://hands/")
 	var q := 0
 	for i in 40:                              # it is settled before the clock starts
 		_measure()

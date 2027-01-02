@@ -48,6 +48,7 @@ var cross := 0.0                 ## the legs crossed under them, on a bed or a f
 var bed := -1.0                  ## the height of the mattress it lies on, or below 0: it is up. Its hips are over the figure's middle, its feet toward +z
 var sat_up := 0.0                ## in bed: 0 on its back, 1 sitting up with its legs before it. It goes there head first, then the chest, then the hips
 var prop_up := 0.0               ## in bed: how much the pillows lift the shoulders, radians
+var calmly := true               ## whether its arms swing less when it is made to walk faster than the recording did
 var pace := 0.0                  ## walking, metres a second; whoever moves the figure says how fast
 var nod := 0.0                   ## the head bent to the work, radians
 var place := Transform3D.IDENTITY     ## where the skeleton stands in the world, its size included
@@ -130,6 +131,7 @@ func wear(skeleton: Skeleton3D, seed_: float = 0.0, who: String = "") -> bool:
 				_shape[s_] = Fingers.shape("easy")
 	_open()
 	ways.merge(WAYS.get(who, {}), true)
+	calmly = who != "dante_dambrosio"        # "I like his weird walk": it stays as it is
 	for i in _sk.get_bone_count():
 		var n := _sk.get_bone_name(i)
 		_id[n] = i
@@ -299,6 +301,22 @@ func _layer(kind: String, delta: float, rate: float = 1.0) -> Array:
 	return now
 
 
+## where the arms are in the middle of a recorded walk's swing
+static var _hangs := {}
+func _hang_of(name: String) -> Array:
+	if not _hangs.has(name):
+		var n := int(_takes[name]["n"])
+		var mid_ := []
+		mid_.resize(13)
+		for i in n:
+			var g: Array = _frame_of(name, i / 30.0)[0]
+			for j in range(5, 13):
+				var q := (g[0] as Quaternion).inverse() * (g[j] as Quaternion)
+				mid_[j] = q if i == 0 else (mid_[j] as Quaternion).slerp(q, 1.0 / (i + 1))
+		_hangs[name] = mid_
+	return _hangs[name]
+
+
 ## tell a hand where to be. Keys: at (the wrist), fingers (where they point),
 ## palm (where it looks), curl 0..1 or pose (a shape of resources/figures/hands.json), elbow (which way it points), {} gives it back to the recording
 func hand(side: String, order: Dictionary) -> void:
@@ -306,6 +324,16 @@ func hand(side: String, order: Dictionary) -> void:
 		order = order.duplicate()
 		order["at"] = ((order["at"] as Vector3) - off) / size
 	_want[side] = order
+
+
+## what is held before the chest goes where the chest goes: a place and two directions, so much of them ("with"), in the space of whoever tells it
+func moved_with(at: Vector3, f: Vector3, p: Vector3, goes: float) -> Array:
+	if goes <= 0.0 or _calm_chest == null or not _rot.has("chest"):
+		return [at, f, p]
+	var by := (_rot["chest"] as Basis) * (_calm_chest as Basis).inverse()
+	var was := (at - off) / size
+	var half := Basis(Quaternion.IDENTITY.slerp(by.get_rotation_quaternion(), goes))
+	return [was.lerp((_pos["chest"] as Vector3) + by * (was - _calm_at), goes) * size + off, half * f, half * p]
 
 
 func where(bone: String) -> Vector3:
@@ -452,8 +480,10 @@ func step(delta: float) -> void:
 	var walk := smoothstep(0.03, 0.7, _go) * (1.0 - _sit)
 	# the recording underneath: standing, walking or sitting
 	var pose := _layer("stand", delta, 0.55)
+	var quick := 1.0
 	if walk > 0.001:
-		var step_ := _layer("walk", delta, _go / size / (float(_takes[String(ways["walk"])]["speed"]) * _legs) / maxf(walk, 0.45))
+		quick = _go / size / (float(_takes[String(ways["walk"])]["speed"]) * _legs) / maxf(walk, 0.45)
+		var step_ := _layer("walk", delta, quick)
 		pose = _mix(pose, step_, walk)
 	if _sit > 0.001:
 		pose = _mix(pose, _layer("sit", delta, 0.4), _sit)
@@ -462,6 +492,12 @@ func step(delta: float) -> void:
 	var up: Array[Quaternion] = []                # everything above the hips, as it lies on them
 	for j in 13:
 		up.append(hips_q.inverse() * (g[j] as Quaternion))
+	if walk > 0.001 and calmly:                   # a recorded walk played faster than it was walked throws its arms about: they swing less the more it is hurried
+		var less := walk * (1.0 - clampf(1.0 / maxf(quick, 0.1), 0.55, 1.0))
+		if less > 0.001:
+			var hang_: Array = _hang_of(String(ways["walk"]))
+			for j in range(5, 13):
+				up[j] = up[j].slerp(hang_[j], less)
 	if _speaks > 0.003:                           # a voice takes the upper body over
 		var say := _layer("sit_talk" if _sit > 0.5 else "talk", delta)
 		var sg: Array = say[0]
@@ -736,6 +772,7 @@ func _arm(s: String, delta: float, breath: float, over: Basis, hips_q: Quaternio
 		_own_to[s] = own
 		_let_go[s] = {}
 	_own[s] = own
+	var begins := sure and not bool(_was_sure[s])
 	# the shoulder gives a little toward a hand that reaches
 	var chest: Basis = _rot["chest"]
 	var clav := (over * Basis(hips_q * up[j0])).get_rotation_quaternion()
@@ -758,10 +795,22 @@ func _arm(s: String, delta: float, breath: float, over: Basis, hips_q: Quaternio
 		var la := ra.length()
 		var lb := rb.length()
 		var d := clampf(to.length(), absf(la - lb) + 0.02, (la + lb) * 0.997)
+		if sure:                               # nobody locks an elbow to reach: an arm that is stretched right out snaps when it comes back
+			var far_ := to.length() / (la + lb)
+			if far_ > 0.93:
+				d = (la + lb) * (0.93 + 0.055 * (1.0 - exp(-(far_ - 0.93) / 0.055)))
 		to = to.normalized()
 		var ca := clampf((la * la + d * d - lb * lb) / (2.0 * la * d), -1.0, 1.0)
 		if give > 0.0 and sure:
-			_bent[s] = acos(ca)
+			var is_bent := acos(ca)
+			if begins and float(_bent[s]) >= 0.0:      # how it was bent when this began goes over into how it has to be
+				_bent_more[s] = clampf(float(_bent[s]) - is_bent, -0.5, 0.5)
+			_bent_more[s] = float(_bent_more[s]) * exp(-7.0 * delta)
+			_bent[s] = is_bent + float(_bent_more[s])
+			if absf(float(_bent_more[s])) > 0.002:
+				ca = cos(_bent[s])
+				if la * sin(_bent[s]) < lb:
+					d = la * ca + sqrt(lb * lb - pow(la * sin(_bent[s]), 2.0))
 		elif give > 0.0:                         # an arm stretched out straight bends a lot for the first inch the hand comes back: the elbow takes a moment over it, and the hand goes with it
 			var bent_ := acos(ca)
 			_bent[s] = bent_ if float(_bent[s]) < 0.0 else lerpf(_bent[s], bent_, 1.0 - exp(-delta / give))
@@ -771,6 +820,17 @@ func _arm(s: String, delta: float, breath: float, over: Basis, hips_q: Quaternio
 				d = la * ca + sqrt(lb * lb - off * off)
 		var pole: Vector3 = (n["elbow"] as Vector3)
 		pole = (pole - to * pole.dot(to)).normalized()
+		if sure:                                # a hand close up to its own shoulder leaves the elbow free to spin round: it has weight, so it takes its time over it
+			var held_: Vector3 = _pole[s]
+			if begins or held_ == Vector3.ZERO or delta <= 0.0:
+				_pole_v[s] = 0.0
+			else:
+				held_ = (held_ - to * held_.dot(to)).normalized()
+				var by_r := held_.signed_angle_to(pole, to)
+				var wants_v := clampf(by_r / delta, -minf(sqrt(2.0 * 32.0 * absf(by_r)), 9.0), minf(sqrt(2.0 * 32.0 * absf(by_r)), 9.0))
+				_pole_v[s] = move_toward(float(_pole_v[s]), wants_v, 32.0 * delta)
+				pole = held_.rotated(to, float(_pole_v[s]) * delta)
+			_pole[s] = pole
 		var a := (to * ca + pole * sqrt(1.0 - ca * ca)).normalized()
 		var b2 := (to * d - a * la).normalized()
 		var hinge := pole.cross(to).normalized()              # the elbow is a hinge: both halves turn about the same line
@@ -801,6 +861,7 @@ func _arm(s: String, delta: float, breath: float, over: Basis, hips_q: Quaternio
 		f_hand = f_hand.slerp(wants, own)
 		curl = lerpf(curl, n["curl"], own)
 		_thumb[s] = lerpf(_thumb[s], float(order.get("thumb", 0.0)) * own, 1.0 - exp(-6.0 * delta) if not bool(order.get("at_once", false)) else 1.0)
+	_was_sure[s] = sure
 	_rot[arm] = Basis(f_arm)
 	_high[s] = (chest.inverse() * (Basis(f_arm) * ((_rest[fore] as Vector3) - (_rest[arm] as Vector3)))).normalized().angle_to(Vector3.DOWN)
 	_put(fore, Basis(f_fore))
@@ -884,6 +945,10 @@ static func _about(q: Quaternion, ax: Vector3) -> float:
 	return wrapf(2.0 * atan2(Vector3(q.x, q.y, q.z).dot(ax), q.w), -PI, PI)
 
 
+var _was_sure := {"l": false, "r": false}
+var _bent_more := {"l": 0.0, "r": 0.0}
+var _pole := {"l": Vector3.ZERO, "r": Vector3.ZERO}      # which way the elbow points, and how fast it is going round
+var _pole_v := {"l": 0.0, "r": 0.0}
 const LIFTS := 0.26               ## of how far an arm is up, the shoulder's part
 var _high := {"l": 0.0, "r": 0.0}
 var _lifts := {"l": 0.0, "r": 0.0}

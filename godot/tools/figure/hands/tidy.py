@@ -31,5 +31,16 @@ def specks(b,keep,base,say=print,far=50):
     """single bright dots on a dark coat, where its picture had something else beside it: filled with what lies round them. keep: triangles to look at"""
     g=b.g; mat=g.J['materials'][b.q['material']]; im,I=picture(g,mat['pbrMetallicRoughness']['baseColorTexture']['index']); h,w=I.shape[:2]; uv=np.mod(b.U,1.0)*[w,h]; F=b.F[keep]; a,c,e=uv[F[:,0]],uv[F[:,1]],uv[F[:,2]]; ok=(np.abs(a-c)<w/8).all(1)&(np.abs(a-e)<w/8).all(1); on=np.zeros((h,w),'u1')
     for t in np.stack([a,c,e],1)[ok]: cv2.fillConvexPoly(on,np.round(t).astype(np.int32),1)
-    on=cv2.dilate(on,np.ones((3,3),'u1')); bad=((np.abs(I.astype(int)-np.asarray(base).astype(int)).max(2)>far)&(on>0)).astype('u1'); bad=cv2.dilate(bad,np.ones((5,5),'u1'))*1
+    on=cv2.dilate(on,np.ones((3,3),'u1')); 
+    if base.ndim==0 or base.dtype==object:      # no colour given: what is lighter or redder than this cloth mostly is
+        Lb=cv2.cvtColor(I.astype('f')/255,cv2.COLOR_BGR2LAB); mid=np.median(Lb[on>0],0); bad=(((Lb[...,1]>mid[1]+4.5)|((Lb[...,2]>mid[2]+9)&(Lb[...,0]>mid[0]+6))|(Lb[...,0]>mid[0]+24))&(on>0)).astype('u1'); bad=cv2.dilate(bad,np.ones((5,5),'u1'))
+    elif np.ndim(base)==1 and far<0:             # what is far less coloured than this cloth (Lab): paper, skin, whatever lay on it
+        Lb=cv2.cvtColor(I.astype('f')/255,cv2.COLOR_BGR2LAB); bad=((np.hypot(Lb[...,1]-base[1],Lb[...,2]-base[2])>-far)&(on>0)).astype('u1'); bad=cv2.dilate(bad,np.ones((9,9),'u1'))
+    else: bad=((np.abs(I.astype(int)-np.asarray(base).astype(int)).max(2)>far)&(on>0)).astype('u1'); bad=cv2.dilate(bad,np.ones((5,5),'u1'))*1
     I=cv2.inpaint(I,bad,4,cv2.INPAINT_TELEA); put_back(g,im,I); say('bright dots filled on the coat:',int(bad.sum()),'of',int(on.sum()))
+def recloth(b,keep,base,say=print,near=7.,light=9.):
+    """where a coat's picture has gone to another thing's colour (skin on a shoulder): that cloth's own colour again, the folds and the weave kept"""
+    g=b.g; mat=g.J['materials'][b.q['material']]; im,I=picture(g,mat['pbrMetallicRoughness']['baseColorTexture']['index']); h,w=I.shape[:2]; uv=np.mod(b.U,1.0)*[w,h]; F=b.F[keep]; t=uv[F]; ok=(np.ptp(t,axis=1)<w/8).all(1); on=np.zeros((h,w),'u1')
+    for q in t[ok]: cv2.fillConvexPoly(on,np.round(q).astype(np.int32),1)
+    on=cv2.dilate(on,np.ones((3,3),'u1')); Lb=cv2.cvtColor(I.astype('f')/255,cv2.COLOR_BGR2LAB); m=on.astype('f'); B=lambda v,s:cv2.GaussianBlur(v*m,(0,0),s)/np.maximum(cv2.GaussianBlur(m,(0,0),s),1e-4); lo=[B(Lb[...,i],6) for i in range(3)]
+    off=np.maximum(np.hypot(lo[1]-base[1],lo[2]-base[2])/near,np.maximum(0,lo[0]-base[0])/light); k=np.clip((off-.6)/.6,0,1)*m*np.clip((lo[0]-base[0]*.6)/5,0,1); k=cv2.GaussianBlur(k,(0,0),3)*m; new=np.stack([base[0]+(Lb[...,0]-lo[0])*.8,np.full((h,w),base[1],'f'),np.full((h,w),base[2],'f')],-1).astype('f'); Lb=Lb*(1-k[...,None])+new*k[...,None]; O=np.clip(cv2.cvtColor(Lb.astype('f'),cv2.COLOR_LAB2BGR)*255,0,255).astype('u1'); I=np.where(m[...,None]>0,O,I); put_back(g,im,I); say('cloth given its colour back:',int((k>.5).sum()),'of',int(on.sum()))

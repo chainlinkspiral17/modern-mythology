@@ -26,6 +26,7 @@ const LipSync := preload("res://scripts/vn/LipSync.gd")
 const FacePlay := preload("res://scripts/vn/FacePlay.gd")
 const BodyPlay := preload("res://scripts/vn/BodyPlay.gd")
 const PORTRAIT := preload("res://scenes/vn/Portrait3D.tscn")
+const HandPlay := preload("res://scripts/vn/HandPlay.gd")
 const Fingers := preload("res://scripts/vn/Fingers.gd")
 const StageProps := preload("res://scripts/vn/StageProps.gd")
 const StageOutlook := preload("res://scripts/vn/StageOutlook.gd")
@@ -876,11 +877,13 @@ static func _checks() -> Image:
 	return im
 
 
-## where a figure lies: heroes/solid/ first. John, Frasier and the stranger have their first bodies in git,
+## where a figure lies: heroes/hands/ first, then heroes/solid/. John, Frasier and the stranger have their first bodies in git,
 ## and a pull trips over a changed tracked file, so their newer ones come from the Drive to a folder beside it.
 static func figure(model: String) -> String:
-	var newer := HEROES + "solid/" + model + ".glb"
-	return newer if ResourceLoader.exists(newer) else HEROES + model + ".glb"
+	for dir: String in ["hands/", "solid/"]:      # hands/: with the real hands, whole sleeves and a shoulder in its place (tools/figure/hands/put_on.py)
+		if ResourceLoader.exists(HEROES + dir + model + ".glb"):
+			return HEROES + dir + model + ".glb"
+	return HEROES + model + ".glb"
 
 
 func _bring(id: String, c: Dictionary) -> void:
@@ -994,6 +997,12 @@ func _bring(id: String, c: Dictionary) -> void:
 		l.omni_range = 1.7
 		l.position = Vector3(0, float(k[4]), float(k[5]))
 		holder.add_child(l)
+	if w["bones"] != null and Fingers.real(w["bones"]) and not OS.has_environment("MM_OLD_ARMS"):
+		_measure_of(w)
+		var arms := HandPlay.new(w["body"], w["bones"], holder)      # whole hands move the way a recorded person's did
+		if not _tops.is_empty():
+			arms.tops = func(p: Vector3) -> float: return top_at(holder.global_transform * p) - holder.global_position.y if top_at(holder.global_transform * p) > 0.0 else -9.0
+		w["arms"] = arms
 	w["own"] = 0
 	w["layer"] = 1 << (_who.size() + (1 if _who.size() < 2 else 2))      # its own layer, so the lamps can be dealt out person by person; the fourth is RealPlace.MIRROR_LAYER's, which the camera doesn't see
 	for each: Node in holder.find_children("*", "GeometryInstance3D", true, false):
@@ -1088,6 +1097,10 @@ func act(id: String, a: Dictionary) -> void:
 		here(id, bool(a["here"]))
 	if not a.has("do"):
 		return
+	var was_on: Vector3 = w.get("went", Vector3.ZERO) if w["to"] != null and not a.has("at") and not bool(a.get("now", false)) else Vector3.ZERO
+	var was_to: Variant = w["to"]
+	w["went"] = Vector3.ZERO
+	w.erase("coast")
 	w["act"] = a
 	b.set("seat", -1.0)
 	b.set("pedals", -1.0)
@@ -1100,14 +1113,18 @@ func act(id: String, a: Dictionary) -> void:
 	b.set("turn", 0.0)
 	b.set("nod", 0.0)
 	for h: String in ["l", "r"]:              # a hand that is told where to go next goes there from where it is; only a free one lets go
-		if not a.has(h):
+		if not a.has(h) and (not w.has("arms") or ((w["arms"] as RefCounted).get("_s") as Dictionary)[h].is_empty()):
 			b.call("hand", h, {})
 	w["to"] = null
 	match String(a["do"]):
 		"walk":
 			w["to"] = _v(a["to"])
 			w["speed"] = float(a.get("speed", 1.05))
-			if bool(a.get("eases", false)):       # from standing: the first step is a slow one
+			if was_on.length() > 0.05:            # told to go somewhere else while under way: nobody changes pace from one moment to the next
+				w["from_way"] = was_on
+				w["bend"] = 0.0
+				b.set("pace", was_on.length())
+			elif bool(a.get("eases", false)):       # from standing: the first step is a slow one
 				w["from_way"] = Vector3.ZERO
 				w["bend"] = 0.0
 		"sit":
@@ -1128,6 +1145,12 @@ func act(id: String, a: Dictionary) -> void:
 			b.set("lean", Vector2(float(a.get("side", 0.0)), float(a.get("lean", 0.0))))
 			b.set("turn", float(a.get("turn", 0.0)))
 			b.set("nod", float(a.get("nod", 0.0)))
+	if w["to"] == null and was_on.length() > 0.3 and was_to is Vector3:      # stopped in the middle of a step: that step is finished first
+		var left_ := (was_to as Vector3) - (w["node"] as Node3D).position
+		left_.y = 0.0
+		var over_ := clampf(left_.length(), was_on.length() * 0.12, was_on.length() * 0.28)
+		w["coast"] = {"v": was_on, "t": 0.0, "over": 2.0 * over_ / was_on.length()}
+		b.set("pace", was_on.length())
 	if bool(a.get("now", false)) or a.has("at"):      # put there, so already so when the shot begins
 		_measure(id)
 		if w["to"] != null:                     # already on the way: in the middle of a step
@@ -1752,8 +1775,65 @@ func _process(real: float) -> void:
 
 ## A figure is drawn at its own height (Portrait3D brings each one to it), so its bones are a little smaller than the metres it
 ## is told things in. Draft 3 forgot that: hands and what they held were up to six centimetres apart, and John's hands lay that far inside the counter.
+## how long before a corner somebody begins to turn it: nobody stops dead on a spot only to set off again
+func _corner(w: Dictionary) -> float:
+	var a: Dictionary = w["act"]
+	if a.has("round") or not a.has("then") or String((a["then"] as Dictionary).get("do", "")) != "walk" or not (a["then"] as Dictionary).has("to"):
+		return float(a.get("round", 0.0))
+	var on := _v(a["then"]["to"]) - (w["to"] as Vector3)
+	return minf(0.32, Vector2(on.x, on.z).length() * 0.35)
+
+
+const ROOM := 0.62                       # from the middle of one to the middle of the other: two people who pass without touching
+## nobody walks through anybody: whoever stands in the way is gone round, on the side that is nearer, and two who meet each give way to their right.
+## Somebody one is on the way to (the spot is beside them) is not in the way.
+func _round_people(w: Dictionary, goes: Vector3, delta: float) -> Vector3:
+	var v := goes.length()
+	var aside := 0.0
+	var slow := 1.0
+	if v > 0.05 and not w.has("rides"):
+		var node: Node3D = w["node"]
+		var on := goes / v
+		var out := Vector3(on.z, 0, -on.x)           # to one's left
+		var left_ := (w["to"] as Vector3) - node.position
+		left_.y = 0.0
+		for o: Dictionary in _who.values():
+			if is_same(o, w) or not (o["node"] as Node3D).visible or o.has("rides") or String((o["act"] as Dictionary).get("do", "")) == "lie":
+				continue
+			var at := (o["node"] as Node3D).position - node.position
+			if absf(at.y) > 0.6:
+				continue
+			at.y = 0.0
+			var his: Vector3 = o.get("went", Vector3.ZERO) if o["to"] != null else Vector3.ZERO
+			his.y = 0.0
+			if his == Vector3.ZERO and (left_.distance_to(at) < ROOM * 1.15 or left_.length() < at.dot(on)):      # one is on the way to him, or stops before him
+				continue
+			var nears := his - on * maxf(v, 0.4)
+			var when := clampf(-at.dot(nears) / maxf(nears.length_squared(), 0.01), 0.0, 2.2)      # how soon they are nearest, and how near
+			var then_ := at + nears * when
+			if when <= 0.0 or then_.length() >= ROOM or his.length() > 0.05 and nears.length() < 0.35:      # apart already, or side by side
+				continue
+			var way_ := his.normalized().dot(on) if his.length() > 0.05 else 0.0
+			if his.length() > 0.05 and way_ > -0.6 and way_ < 0.8:      # their ways cross: whoever has the other on the right lets them by
+				if at.dot(out) < 0.0:
+					slow = minf(slow, 0.25)
+				continue
+			var beside := then_.dot(out)
+			var side_ := -1.0 if way_ <= -0.6 or beside >= 0.0 else 1.0      # two who meet each give way to their right
+			aside += side_ * (ROOM - (-side_ * beside)) * (0.6 if way_ <= -0.6 else 1.0) / maxf(when, 0.45)
+	w["aside"] = lerpf(float(w.get("aside", 0.0)), clampf(aside, -v * 0.8, v * 0.8), 1.0 - exp(-5.0 * delta))
+	w["lets"] = lerpf(float(w.get("lets", 1.0)), slow, 1.0 - exp(-4.0 * delta))
+	if absf(float(w["aside"])) < 0.01 and float(w["lets"]) > 0.995:
+		return goes
+	var way := goes + Vector3(goes.z, 0, -goes.x) / maxf(v, 0.001) * float(w["aside"])
+	return way.normalized() * v * float(w["lets"])
+
+
 func _measure(id: String) -> void:
-	var w: Dictionary = _who[id]
+	_measure_of(_who[id])
+
+
+func _measure_of(w: Dictionary) -> void:
 	var sk: Skeleton3D = w["bones"]
 	var b: RefCounted = w["body"]
 	var by := (w["node"] as Node3D).global_transform.affine_inverse() * sk.global_transform
@@ -1790,11 +1870,22 @@ func _people(delta: float) -> void:
 			node.position = w["at"]
 			if k >= 1.0:
 				w.erase("back")
+		if w.has("coast"):
+			var c: Dictionary = w["coast"]
+			c["t"] = float(c["t"]) + delta
+			var still := (c["v"] as Vector3) * maxf(0.0, 1.0 - float(c["t"]) / float(c["over"]))
+			node.position += still * delta
+			if not _heights.is_empty():
+				node.position.y = ground_at(node.position)
+			b.set("pace", still.length())
+			w["at"] = node.position
+			if still == Vector3.ZERO:
+				w.erase("coast")
 		if w["to"] != null:
 			var way: Vector3 = (w["to"] as Vector3) - node.position
 			way.y = 0.0
 			var far := way.length()
-			var bends := float((w["act"] as Dictionary).get("round", 0.0))      # the next leg begins this far before the corner, and the way there is a curve
+			var bends := _corner(w)      # the next leg begins this far before the corner, and the way there is a curve
 			if bends > 0.0 and far < bends:
 				var was: Vector3 = w.get("went", Vector3.ZERO)
 				act(id, w["act"]["then"])
@@ -1808,7 +1899,11 @@ func _people(delta: float) -> void:
 				w["to"] = null
 				b.set("pace", 0.0)
 				if (w["act"] as Dictionary).has("then"):
-					act(id, w["act"]["then"])
+					var after: Dictionary = w["act"]["then"]
+					if String(after.get("do", "")) == "walk" and not after.has("eases"):      # from standing the first step is a slow one
+						after = after.duplicate()
+						after["eases"] = true
+					act(id, after)
 			else:
 				var off := absf(wrapf(atan2(way.x, way.z) - node.rotation.y, -PI, PI))      # first round, then off
 				var v := minf(float(w["speed"]), far * 1.7 + 0.12 if bends == 0.0 else 9.0) * (clampf(cos(off), 0.12, 1.0) if float(w.get("bend", 9.0)) > 1.0 or (w["from_way"] as Vector3).length() < 0.05 else 1.0)
@@ -1816,6 +1911,7 @@ func _people(delta: float) -> void:
 				if float(w.get("bend", 9.0)) < 0.9:
 					w["bend"] = float(w["bend"]) + delta
 					goes = (w["from_way"] as Vector3).lerp(goes, smoothstep(0.0, 0.9, float(w["bend"])))
+				goes = _round_people(w, goes, delta)
 				b.set("pace", goes.length())
 				node.position += goes * delta
 				w["went"] = goes
@@ -1830,7 +1926,7 @@ func _people(delta: float) -> void:
 		node.rotation.y += float(w["spin"]) * delta
 		_measure(id)
 		b.set("spin", w["spin"])
-		_hands(id)
+		_hands(id, delta)
 		var talks := on and id.begins_with(_speaker) and _speaker != ""
 		# the head goes where it is told to look, as far as a neck goes; the eyes play on top
 		var want := Vector2.ZERO
@@ -1840,6 +1936,9 @@ func _people(delta: float) -> void:
 			var from := face_of(id)
 			var d := ((node.global_transform.basis.orthonormalized() * (b.call("ahead") as Basis)).inverse() * (there - from)).normalized()
 			want = Vector2(clampf(-asin(clampf(d.y, -1, 1)), -0.5, 0.6), clampf(atan2(d.x, d.z), -1.15, 1.15))
+			for h: String in ["l", "r"]:            # with a telephone at that ear nobody turns their face toward their own shoulder: the hand would be behind it
+				if (w["act"] as Dictionary).has(h) and (w["act"][h] as Dictionary).has("lips") and Fingers.real(w["bones"]) and _in_hand(id, h).ends_with("_ear"):
+					want.y = minf(want.y, 0.25) if h == "l" else maxf(want.y, -0.25)
 		w["aim_to"] = (w.get("aim_to", w["aim_now"]) as Vector2).lerp(want, 1.0 if snap else 1.0 - exp(-8.0 * delta))      # by way of a second one: a head starts slowly
 		w["aim_now"] = (w["aim_now"] as Vector2).lerp(w["aim_to"], 1.0 if snap else 1.0 - exp(-8.0 * delta))
 		b.set("gaze", want)
@@ -1969,13 +2068,155 @@ func _drive(p: Node3D, delta: float) -> void:
 				k.visible = pace < 0.05 or smoothstep(0.0, 1.0, u) > 0.8 and slope.call(i + 1) == Vector3.ZERO
 
 
+## how this person holds that: closed round its own skin by hands that are whole (real_hands.json), as it always was by the others
+func _hold(id: String, thing: String, side: String) -> Dictionary:
+	var sk: Skeleton3D = _who[id]["bones"]
+	if Fingers.real(sk):
+		var h := Fingers.real_hold(thing + "_held", side)
+		if not h.is_empty():
+			return {"pose": h["pose"], "at": Transform3D(h["basis"] as Basis, (h["at"] as Vector3) * Fingers.span(sk, side)), "real": true}
+	return Fingers.hold(thing, side)
+
+
+## what somebody has in that hand, by the name of how it is held
+func _in_hand(id: String, side: String) -> String:
+	for p: Node3D in _props.values():
+		if p.has_meta("held") and p.visible:
+			var h: Dictionary = p.get_meta("held")
+			if String(h["by"]) == id and String(h.get("side", "r")) == side and h.has("as"):
+				return String(h["as"])
+	return ""
+
+
+static var _tell_grips := OS.has_environment("GRIPLOG")      # tools/figure/hands/holds.py asks where things are held
+
+## a line was staged for where the old hand had a thing. The thing stays there, and a whole hand goes where it holds it best
+func _regrip(id: String, side: String, o: Dictionary, order: Dictionary) -> void:
+	if not order.has("fingers") or not order.has("palm") or not Fingers.real(_who[id]["bones"]):
+		return
+	var thing := _in_hand(id, side)
+	if thing == "" and o.has("puts"):
+		thing = String(o["puts"][0])
+	if thing == "" and o.has("writes"):
+		thing = String(o["writes"])
+	if thing == "":
+		return
+	var new := _hold(id, thing, side)
+	var old := Fingers.hold(thing, side)
+	if not new.has("real") or old.is_empty():
+		return
+	var b: RefCounted = _who[id]["body"]
+	var size := float(b.get("size"))
+	if _tell_grips:
+		print("GRIP ", JSON.stringify([thing, side, id, var_to_str(Transform3D(Basis(b.call("_facing", order["fingers"], order["palm"]) as Quaternion), (order["at"] as Vector3) / size) * (old["at"] as Transform3D)), var_to_str(b.call("where", "arm_" + side)), var_to_str(b.call("where", "fore_" + side)), var_to_str(b.call("where", "hand_" + side)), 0]))
+	var was := Transform3D(Basis(b.call("_facing", order["fingers"], order["palm"]) as Quaternion), (order["at"] as Vector3) / size)
+	var lies := was * (old["at"] as Transform3D)
+	if thing.ends_with("_ear") and o.has("lips"):
+		lies = _at_ear(id, side, lies, order)
+	var now := lies * (new["at"] as Transform3D).affine_inverse()
+	var at_: Vector3 = order["at"]
+	if order["palm"].y > -0.5 and absf(at_.x) >= 0.2 and at_.y < 0.97 and absf(at_.z) < 0.2 and not o.has("puts") and not o.has("world") and String((_who[id]["act"] as Dictionary).get("do", "")) != "sit":
+		# what hangs beside a leg: the hand stays there, its back outward as it was told, and the thing is turned to suit it
+		for r: Basis in [Basis(Vector3.RIGHT, PI), Basis(Vector3.UP, PI), Basis(Vector3.BACK, PI)]:
+			var b_ := (lies * Transform3D(r, Vector3.ZERO) * (new["at"] as Transform3D).affine_inverse()).basis
+			if b_.get_rotation_quaternion().angle_to(was.basis.get_rotation_quaternion()) < now.basis.get_rotation_quaternion().angle_to(was.basis.get_rotation_quaternion()):
+				now.basis = b_
+		now.origin = (at_ + Vector3(signf(at_.x) * 0.10, 0, 0)) / size
+	order["at"] = now.origin * size
+	order["fingers"] = now.basis.y
+	order["palm"] = now.basis.z
+	order["pose"] = Fingers.tapping(new["pose"], o["taps"], _clock * float(o.get("beat", 3.0))) if o.has("taps") else new["pose"]
+
+
+## a hand that only rests on a table rests beside the cup that stands there, not in it
+func _beside_things(id: String, order: Dictionary) -> Vector3:
+	var at: Vector3 = order["at"]
+	if order.get("pose", "easy") is String and String(order.get("pose", "easy")) in ["glass", "bottle", "grip", "pinch", "mug", "fist"] or not order.get("pose", "easy") is String:
+		return at
+	var node: Node3D = _who[id]["node"]
+	var to := node.global_transform.affine_inverse()
+	var f: Vector3 = (order["fingers"] as Vector3).normalized()
+	for turn_ in 2:                              # out of the way of one it may come to lie in the next
+		for name_: String in _props:
+			var p: Node3D = _props[name_]
+			if not p.visible or p.has_meta("held") or p.has_meta("drive"):
+				continue
+			var t := to * p.global_position
+			if Vector2(t.x - at.x, t.z - at.z).length() > 0.34 or absf(t.y - at.y) > 0.4:
+				continue
+			var foot := _foot_of(p)
+			if foot.x <= 0.0 or foot.x > 0.15 or foot.y < 0.02 or at.y > t.y + foot.y + 0.085 or at.y < t.y - 0.05 or _takes(id, name_):
+				continue
+			var worst := 0.0
+			var push := Vector3.ZERO
+			for along: float in [-0.10, -0.04, 0.03, 0.09, 0.15]:      # from the cuff to the fingertips
+				var q := at + f * along
+				var off := Vector3(q.x - t.x, 0, q.z - t.z)
+				var lacks := foot.x + (0.055 if along < 0.1 else 0.032) - off.length()
+				if lacks > worst:
+					worst = lacks
+					var across := Vector3(f.z, 0, -f.x).normalized()      # it gives way sideways, and never back into its own sleeve
+					push = across * signf(across.dot(off) if absf(across.dot(off)) > 0.004 else -at.x) * (sqrt(maxf(pow(off.length() + lacks, 2.0) - pow(off.dot(f), 2.0), 0.0)) - absf(across.dot(off)))
+			at += push
+	return at
+
+
+## how wide a thing stands (half of it) and how high
+func _foot_of(p: Node3D) -> Vector2:
+	if p.has_meta("foot"):
+		return p.get_meta("foot")
+	var wide := PackedFloat32Array()
+	var high := PackedFloat32Array()
+	var back := p.global_transform.affine_inverse()
+	for m: MeshInstance3D in p.find_children("*", "MeshInstance3D", true, false) + ([p] if p is MeshInstance3D else []):
+		if m.mesh == null or not m.is_visible_in_tree():
+			continue
+		var by := back * m.global_transform
+		for v: Vector3 in m.mesh.get_faces():
+			var q := by * v
+			if q.y > 0.018 and q.y < 0.4:            # a saucer's rim is no hindrance, the cup on it is
+				wide.append(Vector2(q.x, q.z).length())
+				high.append(q.y)
+	wide.sort()
+	high.sort()
+	var out := Vector2.ZERO if wide.size() < 12 else Vector2(wide[int(wide.size() * 0.9)], high[int(high.size() * 0.95)])
+	p.set_meta("foot", out)
+	return out
+
+
+## whether somebody has, takes or puts down that thing in this shot
+func _takes(id: String, thing: String) -> bool:
+	for c: Dictionary in _shot.get("cues", []):
+		if c.get("prop", "") == thing and (c.get("held", {}) as Dictionary).get("by", "") == id:
+			return true
+	return false
+
+
+## a telephone at the ear: its top stays there and its other end swings forward toward the mouth, so that the wrist is in front of the shoulder and
+## not on top of it, and the elbow hangs down in front
+func _at_ear(id: String, side: String, lies: Transform3D, order: Dictionary) -> Transform3D:
+	var x := 1.0 if side == "l" else -1.0
+	var face := _lips(id).basis
+	var size := float((_who[id]["body"] as RefCounted).get("size"))
+	var long := face.inverse() * lies.basis.y.normalized()
+	var ear := lies * Vector3(0, 0.045, 0)
+	var ask := OS.get_environment("EAR").split_floats(",") if OS.has_environment("EAR") else PackedFloat64Array([0.90, 0.9, 0.2, 0.1, 0.01, 0.03, -0.01])
+	lies = Transform3D(Basis(face.x.normalized(), atan2(-long.z, long.y) - ask[0]), ear) * Transform3D(Basis.IDENTITY, -ear) * lies
+	lies.origin += face * Vector3(x * ask[4], ask[6], ask[5]) / size
+	order["elbow"] = Vector3(x * ask[1], -1.0, ask[2])
+	order["steady"] = ask[3]
+	if OS.has_environment("EAR"):
+		print("EAR long ", long, " -> ", face.inverse() * lies.basis.y, " ear from lips ", _lips(id).affine_inverse() * (ear * size))
+	return lies
+
+
 ## what is held goes with the hand
 func _carry(p: Node3D) -> void:
 	if p.has_meta("held"):                     # {"by": who, "side", "along", "out", "aside", "turn"}: lies in that hand and turns with it, its face out of the palm
 		var h: Dictionary = p.get_meta("held")
 		var g: Transform3D = _who[String(h["by"])]["body"].call("grip", String(h.get("side", "r")))
 		if h.has("as"):                        # {"by", "side", "as": "cup"}: the way that thing is held (resources/figures/hands.json)
-			var how: Dictionary = Fingers.hold(String(h["as"]), String(h.get("side", "r")))
+			var how := _hold(String(h["by"]), String(h["as"]), String(h.get("side", "r")))
 			if not how.is_empty():
 				p.transform = _bones_to(String(h["by"])) * g * (how["at"] as Transform3D)
 				if p.has_meta("joins"):          # picked up: from where it lay into the hold, in so many seconds
@@ -2015,8 +2256,8 @@ func _settle() -> void:
 
 
 
-# hands and weight for what the figure is doing, every frame
-func _hands(id: String) -> void:
+# hands and weight for what the figure is doing, every frame. delta < 0: they were just put there, and so are their hands
+func _hands(id: String, delta := -1.0) -> void:
 	var w: Dictionary = _who[id]
 	var a: Dictionary = w["act"]
 	var b: RefCounted = w["body"]
@@ -2032,6 +2273,8 @@ func _hands(id: String) -> void:
 		"sit":
 			if a.get("arm") != null:                     # a forearm along the counter
 				b.call("lay", String(a["arm"]), _v(a.get("arm_at", [-0.16, top, 0.36])), _v(a.get("arm_to", [0.9, 0, 0.4])), 0.25)
+	var arms: RefCounted = w.get("arms")
+	var told := []
 	# any hand can be told exactly where to be: {"r": {"at": [x,y,z], "fingers": …, "palm": …, "curl": …, "elbow": …, "jig": [x,y,z,beats a second]}}
 	for h: String in ["l", "r"]:
 		if a.has(h) and ((a[h] as Dictionary).has("at") or (a[h] as Dictionary).has("page")):
@@ -2072,7 +2315,7 @@ func _hands(id: String) -> void:
 				at -= b.call("reach_of", h, order["fingers"], order["palm"], Fingers.point(String(o["writes"]), h, Vector3(0, -0.139 if String(o["writes"]) == "iron" else -0.0675, 0))) as Vector3
 				order["through"] = true
 				if o.has("page"):                            # a wrist doesn't turn as far as it is told: what the point is off by then, the hand makes good
-					var real := _bones_to(id) * ((b.call("grip", h) as Transform3D) * Fingers.point(String(o["writes"]), h, Vector3(0, -0.0675, 0)))
+					var real := _bones_to(id) * ((b.call("grip", h) as Transform3D) * ((_hold(id, String(o["writes"]), h)["at"] as Transform3D) * Vector3(0, -0.0675, 0)))
 					w["pen_off"] = ((w.get("pen_off", Vector3.ZERO) as Vector3) + (point - real) * 0.12).limit_length(0.06)
 					at += w["pen_off"]
 			order["at"] = at
@@ -2081,13 +2324,40 @@ func _hands(id: String) -> void:
 					order[k] = o[k]
 			if o.has("taps"):                                # a thumb that writes on the phone it holds: {"taps": [one way it points, the other], "beat": how many in a second}
 				order["pose"] = Fingers.tapping(o["pose"], o["taps"], _clock * float(o.get("beat", 3.0)))
-			order["with"] = float(o.get("with", 0.0 if o.has("page") or o.has("on") or o.has("jig") or o.has("of") or bool(o.get("world", false)) else 0.9))
+			# a palm that lies on a table stays on it, whatever the chest does: moved along with the chest, a fist sank into the tablecloth
+			var lies := not o.has("puts") and not o.has("take") and (order.get("palm", Vector3.ZERO) as Vector3).normalized().y < -0.8 and at.y > 0.68 and at.y < 1.16
+			order["with"] = float(o.get("with", 0.0 if lies or o.has("lips") or o.has("page") or o.has("on") or o.has("jig") or o.has("of") or bool(o.get("world", false)) else 0.9))
 			for k: String in ["curl", "ease", "thumb", "takes"]:
 				if o.has(k):
 					order[k] = float(o[k])
 			if o.has("takes"):
 				order["id"] = o.hash()
-			b.call("hand", h, order)
+			_regrip(id, h, o, order)
+			if not (o.has("puts") or o.has("of") or o.has("on") or o.has("page") or o.has("writes") or o.has("lips")) and order.has("fingers"):
+				order["at"] = _beside_things(id, order)
+			if arms == null:
+				b.call("hand", h, order)
+				continue
+			told.append(h)
+			var d: Array = b.call("moved_with", order["at"], order.get("fingers", Vector3(0, -1, 0.16)), order.get("palm", Vector3(-1.0 if h == "l" else 1.0, 0, -0.15)), order["with"])
+			var goal := Transform3D(HandPlay.facing(d[1], d[2]), d[0])
+			var does := {"goal": goal, "pose": order.get("pose", "easy" if not order.has("curl") else ("flat" if float(order["curl"]) < 0.12 else "easy" if float(order["curl"]) < 0.45 else "fist")), "takes": float(order.get("takes", -1.0)), "at_once": delta < 0.0 or int(w.get("settle", 0)) > 0, "busy": o.has("taps"), "lies": o.has("puts") or o.has("page") or o.has("writes") or o.has("on")}
+			for k: String in ["elbow", "steady"]:
+				if order.has(k):
+					does[k] = order[k]
+			arms.call("tell", h, o.hash(), does)
+	if arms != null:
+		for h: String in ["l", "r"]:
+			if not h in told and not ((arms.get("_s") as Dictionary)[h] as Dictionary).is_empty() and not bool(((arms.get("_s") as Dictionary)[h] as Dictionary).get("home", false)):
+				var mine: Dictionary = (b.get("_want") as Dictionary)[h]
+				if not mine.is_empty() and not bool(mine.get("sure", false)):      # wiping and leaning are the body's own
+					(arms.get("_s") as Dictionary)[h] = {}
+				elif delta < 0.0:
+					arms.call("drop", h)
+				else:
+					arms.call("leave", h)
+		arms.set("back", 0.0 if w["to"] != null else 0.9)
+		arms.call("step", maxf(delta, 0.0) if delta >= 0.0 else 0.125)
 	if a.has("bow"):
 		b.set("nod", float(a["bow"]))
 

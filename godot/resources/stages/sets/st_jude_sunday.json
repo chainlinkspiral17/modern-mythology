@@ -114,7 +114,7 @@
    "lift": 0.1
   },
   "suit": {
-   "model": "guest_suit_live",
+   "model": "extra_rose_shirt_live",
    "at": [
     0,
     0,
@@ -132,7 +132,7 @@
    "lift": 0.1
   },
   "karras": {
-   "model": "guest_karras_live",
+   "model": "extra_plum_coat_live",
    "at": [
     0,
     0,
@@ -150,7 +150,7 @@
    "lift": 0.1
   },
   "hurst": {
-   "model": "guest_phone_live",
+   "model": "extra_tan_jacket_live",
    "at": [
     0,
     0,

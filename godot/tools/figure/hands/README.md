@@ -15,6 +15,7 @@ size, build and skin.
 | `tidy.py` | paints over what the old hands left on the clothes |
 | `sleeve.py` | one sound jacket sleeve: even rings from the armhole to the hem, shaped after the old sleeve, sewn in with a seam, in the coat's own two colours. Used where `WHO` in `put_on.py` gives a figure's armpit (`sleeve=dict(pit=(x, y))`) |
 | `flank.py` | the coat's side under the arm, cut clean and made anew (an older step left it in rags) |
+| `knit.py` | the torn rim of the old cloth laid down on that new side, so it does not stand off in teeth (`knit=(lo,hi)` in `put_on.py`: the box it works in) |
 | `grips.py "names"` | fits the fingers round a thing by its real surface, thumb against them, nothing inside anything; writes `grips.json` |
 | `one.py NAME`, `keep.py NAMES` | one grip solved alone; and, once it looks right, put into `grips.json` |
 | `export.py` | `grips.json` and the shapes set by hand to `resources/figures/real_hands.json`, which the game reads |
@@ -23,6 +24,25 @@ size, build and skin.
 | `Film.gd` | a whole move, picture by picture, as the room shows it. Nothing is ready before this was looked at |
 | `MoveCheck.gd` | every move of the hands room at 60 pictures a second: hand off its target, fingers inside the table, the quickest turns |
 | `MoveTest.gd` | pictures of a move at given moments from given sides |
+| `collar.py` | a polo's collar and the neck in it, made new |
+| `parts.py FILE OUT y0 y1 AZ…` | a body's pieces each in its own colour, its insides in magenta: where magenta shows it is open |
+| `PropDump.gd` | writes down the shape of everything anyone holds in the staged scenes (WORK/things/NAME.json) |
+| `holds.py NAMES`, `putholds.py`, `hsee.py NAMES OUT` | the hand closed round each of them, in the way the wrist finds easiest in the lines it is used in; into `real_hands.json` as `NAME_held`; pictures of it |
+| `st.py SCENE OUT LINES\|all [--holes] [--hands] [--dry]` | a staged scene with its people and things and no room: stills, or everybody in flat colours with magenta insides, or every holding hand from three sides. With GRIPLOG=1 it writes where things are held, for `holds.py` |
+| `turnhands.py STAGE [--write]` | hands whose directions were written the room's way, turned into their owner's |
+| `st.py SCENE OUT all --moves` | no pictures: every joint of everybody, 30 times a second, a chapter a minute (`StageMoves.tscn`) |
+| `stagejolt.py OUT` | what jerks in those tracks, the worst first |
+| `through.py OUT` | who stands in, or walks through, whom, and whose arm goes into whose trunk |
+| `hits.py OUT` | whose free hand lies in, or goes through, a thing on the table (needs `StageMoves.gd`, which also writes down where the things are) |
+| `pink.py DIR OUT` | the places where most of an inside shows, out of a `st.py … --holes` run |
+| `ab.py DIR1 DIR2 OUT` | the same shots from before and after a change; where they differ most, side by side |
+| `recolor.py NAME` | another person out of one we have: other clothes, other hair (`recolor.json`); the folds stay, hands and eyes are left alone |
+| `guests.py --write` | seats more guests in D'Ambrosio's in every shot where the room is full, out of the camera's way |
+| `cues.py`, `arms.py`, `trk.py` | what somebody is told in a shot; what each hand is at, frame by frame; one joint's place and pace |
+| `sheet.py OUT FILES` | the close pictures of `--hands` on one sheet |
+| `SocketCheck.gd`, `sockv.py` | every face before magenta from nine sides, and how much of it shows beside the eyes |
+
+**Somebody new:** a line in `WHO` (`put_on.py`), `put_on.py NAME`, then `parts.py` and the scenes they are in with `--holes` and `--hands`.
 
 In the game: `scripts/vn/Fingers.gd` (shapes), `scripts/vn/HandPlay.gd` (reach, carry, let go), `scripts/vn/HandsRoom.gd`
 (the room, `play.sh hands` or THE HANDS ROOM in the menu). `where.py` says where the big files lie.

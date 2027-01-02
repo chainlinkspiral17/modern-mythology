@@ -4735,3 +4735,55 @@ Andy, after playing chapters 0 to 5: "The interiors are all super rough and unre
 - **A painted line is mended on the body, not in the picture** (`crisp.py`): each spot goes by what lies within 4 mm of it in space. Look first
   for triangles that borrow their picture from another place; painting there paints both. They get a clean spot of their own.
 
+
+**The same hands and sleeves for everyone** (2027-01-02)
+- Andy: "Fix one character first then apply it to others. Don't keep solving the same problem over and over." One tool
+  (`put_on.py NAME`), one line of settings a person. When somebody shows a new fault the tool is mended, and everybody is built
+  again with it. A fault mended by hand on one body comes back on the next.
+- **Shape a sleeve after the arm that is there**: cut the arm into rings, take the outline's hull (a sleeve has no dents), fill
+  what is torn from the rings beside it, paint it from the nearest old paint. Find the armpit on each side by itself.
+- **A trunk is round.** Work on its side is done as if it were rolled out flat and rolled up again after. A new side piece never
+  sinks in between its front and its back edge, and it is led by the outermost cloth only: linings and old rags lie deeper.
+- **A spoilt arm takes the good one, mirrored.** Quicker and truer than any mending.
+- **The first colour check lies near skin**: tell cloth from skin in Lab, by hue, not by brightness; hair over a shoulder is no shoulder.
+- **The bright-colour tests find in a minute what eyes miss for a day.** `HoleFilm.tscn` plays any scene with every insides in magenta
+  (`--stills DIR`); `SocketCheck.gd` puts every face before magenta from nine sides. Background beside the eyes on a dozen people came
+  from a gap between lid and ball; `Sockets.gd` puts a dark bowl of flesh behind every ball, for everybody at once.
+- **What people hold keeps its place, the hand moves to it.** Lines were staged with a thing where it looked right. `hands/holds.py`
+  fits the whole hand to each thing's own surface (`PropDump.gd` writes the shapes down), and of all the ways to hold it takes the one
+  the wrist finds easiest in the lines it is used in. `SplatStage._regrip` turns the old order into the new one.
+- **Look at every hand that holds something, from three sides** (`HandFilm.tscn`). A whole chapter is one sheet.
+- **A hand told in the room's directions points backward on whoever faces the other way.** `fingers` and `palm` are always the body's own.
+
+**Movement with weight, in every scene** (2027-01-02)
+- Andy: "Animation very rough and robotic." What reads as robotic is nearly always one of six things, and each can be measured:
+  a hand that starts or stops at full speed, an elbow that flips, an arm locked out straight, somebody who changes pace from one frame
+  to the next, a goal that jumps, and a recording played faster than it was made.
+- **Measure before looking.** `StageMoves.tscn` plays a chapter without pictures and writes where everybody's joints are, 30 times a
+  second; `hands/stagejolt.py` lists what is pulled harder than 15 m/s2. A minute a chapter. Under 25 with a top speed under 2 m/s is a
+  brisk gesture; over 40 is always a fault. `hands/arms.py` prints what a hand is at, frame by frame, `hands/cues.py` what it was told.
+- **Told hands move the recorded way** (`HandPlay.tell`): the stage only says where and how. A goal that moves with a turning body is
+  followed; a goal that jumps is reached in its own half second; a take the stage made too short is stretched to what an arm can do.
+- **An elbow has weight** (`BodyPlay._pole`): it swings round at a limited pull. With the wrist close to its own shoulder the
+  arithmetic leaves the elbow free, and without this it spins.
+- **A telephone at the ear**: the top at the ear, the other end toward the mouth, the wrist before the shoulder and the elbow hanging in
+  front (`SplatStage._at_ear`). Nobody turns the face toward the shoulder on the telephone's side.
+- **Nobody stops dead.** A new order in the middle of a step finishes that step; a new way takes over the old pace; corners are rounded.
+- **A walk played quicker than it was recorded swings its arms less**, or they fly about. Dante's walk is left alone: Andy likes it.
+- **Who walks through whom** is measured from the same tracks: `hands/through.py DIR`.
+- **A resting hand lies beside the cups and plates**, never in them (`SplatStage._beside_things`; `hands/hits.py DIR` lists whoever still
+  goes through one). How wide a thing stands is measured from its own points above the saucer.
+- **Clothes have an inside** (`Portrait3D._inside`, bodies only). Where a coat or a collar gapes one sees the cloth's other side, in the
+  cloth's own colour, and never the room. Drawn darker than the outside it was worse: sculpts are full of folds that turn over, and each
+  became a dark hole. Faces keep one side: what lies behind the lids belongs to the eyes. Compare a whole chapter before and after
+  (`hands/ab.py`), never one picture.
+- **A patch under a tear is half the cure: lay the torn rim down on it** (`tools/figure/hands/knit.py`). A piece a centimetre or two behind a ragged
+  edge still reads as a tear, because every tooth throws its own shade. Move the old cloth's points within 4 cm of the rim onto the new
+  piece, fading out, and take off what is folded back there. Giving the cloth a second side (`lined`) made it worse: two skins flicker.
+- **A scene that comes out black on a test machine may only lack the shared pictures** (`real_surf`, `real_slope`, `real_panes`, `real_tones`,
+  `real_band`): every real place outdoors needs them, and a place without them simply never opens.
+- **A palm on a table stays on the table** when the chest turns or leans; moved along with the chest, a fist sank into the tablecloth.
+- **Nobody twice in a scene, and not the same few in every chapter.** Look at the cast list's models, not its names: `suit`, `lady` and
+  `terry` were one woman. Another coat, shirt and hair colour (`hands/recolor.py`) make a new guest out of somebody from another volume.
+- **What is turned in at a hem follows the sleeve's bend.** Carried straight on, the inner edge of a rolled sleeve came out behind the
+  elbow as a patch of skin. Look at every elbow from behind, in the real room and its light, not only in front of bright pink.
