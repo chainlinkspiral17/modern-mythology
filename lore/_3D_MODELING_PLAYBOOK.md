@@ -4610,3 +4610,21 @@ and strange furniture at that. A fence in the house?" The paintings had carried 
   everything a shot doesn't show as gone; do it for every act.
 - Coffee, tea and ink are flat discs with little shine: a turned surface took the window's light and went white.
 - A full page of writing is drawn with a pen (`things/john_page.py`), never as a row of dashes.
+
+**Major Arcana chapter 6: what the next chapter should know** (2027-01-02)
+- **A close face that looks torn is often only drawn with too coarse a brush.** At 3440 x 1440 a close face is 900 pixels
+  tall and `StageView.gd` let the brush grow to 2.2: ragged hair, bites out of glasses, wobbly door frames behind. Give the
+  set `"brush_most": 0.75` and look again at full size before repairing a model or a wall. Small stills never show it.
+- **Things in a painted room smear because the painting was made for one place.** Keep from it only the slow light and let
+  every piece wear clean stuff cut from Andy's own paintings, laid along its own length (`tools/splat/wear.py`, key `wear`
+  in the fixes). Small things (jars, books, pots) get one clean colour each. A whole house took one evening; the recipe and
+  settings are in `tools/splat/roberts/`.
+- **Whatever a chapter keeps coming back to is built, not painted.** The dripping tap has eight close-ups: it is a turned,
+  round thing in `LoversThings.gd` now, and the painted one is dropped from the bake (`drop`).
+- **Measure, then look.** `ways.py`, `cams.py`, `hands.py` and `figure/in_furniture.py` go over all 117 lines in under two
+  minutes each: who walks through whom, what stands right before the glass, which palm is how far from its thing. Most of
+  what is wrong in a first layout is in those four lists.
+- **Leaf shadows on boards need corners as close as their edges** (8 cm on a porch wall seen from two steps off), or they
+  melt into brown smears. Old paint comes off in flecks along the boards (`"air": {"old_paint": 1}`), a little of it: at
+  three times as much it was camouflage.
+- **Two cars of one colour are the same car to anybody watching.** Repaint the one that isn't in the story.

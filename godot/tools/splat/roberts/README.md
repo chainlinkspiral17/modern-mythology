@@ -1,0 +1,10 @@
+# The Roberts house (Major Arcana 6): how its paint was laid on
+Draft 1, 2027-01-02. The room is the real 3D set; Andy's 19 paintings of it give every colour and all of its light. Nothing here makes a picture of a wall: each script writes a flat sheet of *material* or a list of settings for `paint_set.py`.
+
+1. `floor.py`, `rug.py`, `wall.py`: clean sheets for the tile floor, the braided rug, two plaster walls and the posts, from his tiles, his braid, his plaster; the light on them is his.
+2. `cloths.py`: eight "cloths" (wood, oak, cream, chips, enamel, bronze, butcher, plaster) cut out of his paintings.
+3. `wearlist.py`: which piece wears which cloth (`wear` in fix.json; `../wear.py` does it).
+4. `python3 tools/splat/paint_set.py --set …/v5_roberts_kitchen/shape --views … --painted RB/orig --fixes RB/fix.json --plates RB/plates.json --things RB/things.npz --hold RB/held.npz --fine 520`
+
+Settings as used: `../fixes/v5_roberts_kitchen.json`, `../fixes/v5_roberts_kitchen.plates.json`. The street: `../real/old_town/run.sh roberts_street`.
+Checks: `ways.py` (who walks through whom), `cams.py` (what stands right before the glass), `hands.py` (how far each palm is from its thing); `../../figure/in_furniture.py` (bodies in furniture).

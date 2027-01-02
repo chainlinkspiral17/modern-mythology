@@ -1,6 +1,7 @@
 {
  "_note": "The Robertses' house on a Saturday morning, for chapter 6 of Major Arcana, from Andy's 25 paintings: 19 laid on the rooms, six for the colours of the porch, the yard and the street, which stand there in the round. Metres: the front door's sill is z 0, north is -z, the sink x -2, z -6.7.",
  "light_bodies": true,
+ "brush_most": 0.75,
  "splat": "res://assets/3d/splats/v5_roberts_kitchen.walk.bin",
  "brush": false,
  "light": {

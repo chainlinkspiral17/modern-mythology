@@ -11,7 +11,7 @@ L_=dict(st_jude=dict(glb='st_jude_sunday',shift=(200.,-.02,176.),drop='Long_Blac
  armory_park=dict(glb='armory_park',shift=(-230.,-2.92,-336.),drop='Street_Car_0_|Park_Leaves',way=[.74,.36,.58],light=[1.,.60,.28],strength=4.2,
   path=[[-5,14],[-1,10],[2,6],[4,0],[2,-4],[3,-9],[8,-9.5],[13,-9],[12,-15],[5,-17],[-4,-13],[-8,-2],[-6,6],[-5,14]],air=dict(haze=[.90,.54,.28,.0016],wet=0.,along_z=False,bright=[.5,.50,.40],calmer=.08,dawn=1.5,lamps=1.3,exposure=1.05)),
  roberts_street=dict(glb='roberts_kitchen',shift=(0.,0.,0.),drop=r'(?!Out_|Garden_|Porch|Gravel|Mailbox|Philips|Clothes|Cedar|Back_Step)|Garden_Boots|Garden_Gloves|Porch_Chair|Out_Car_0',way=[.66,.46,.60],light=[1.,.84,.60],strength=3.9,
-  path=[[46,13],[20,12],[12,12],[6,8],[3,5],[1,2],[-1,2],[-2,6],[-4,12],[-10,12],[-9,4],[-7.5,-4],[-5,-9],[0,-10],[3,-9.5]],air=dict(haze=[.95,.84,.62,.0012],wet=0.,along_z=False,bright=[.45,.50,.45],calmer=.06,dawn=1.75,lamps=.0,exposure=1.28)))[LOT]
+  path=[[46,13],[20,12],[12,12],[6,8],[3,5],[1,2],[-1,2],[-2,6],[-4,12],[-10,12],[-9,4],[-7.5,-4],[-5,-9],[0,-10],[3,-9.5]],air=dict(haze=[.95,.84,.62,.0012],wet=0.,along_z=False,bright=[.45,.50,.45],calmer=.06,dawn=1.75,lamps=.0,exposure=1.28,old_paint=1.)))[LOT]
 T,C,W,N=S.glb(os.environ.get('LOCALES',G+'assets/3d/locales/')+'%s.glb'%L_['glb']); C=C[:,:3].copy(); T=T.astype(float)+np.array(L_['shift']); FINE=(); UNDER=('Town_Asphalt','Park_Leaves','Out_Town_Asphalt')      # (the asphalt runs on under the lawns)
 SUN=dict(way=L_['way'],light=L_['light'],strength=L_['strength']); AIR=L_['air']; TOWER=[0.,0.,0.,0.]; DRY=not JUDE
 P0=np.array(N,object); mid=T.mean(1); far=np.abs(mid[:,[0,2]]).max(1)
@@ -69,6 +69,7 @@ if HOME:                                                # the colours he painted
     q_=st('^Out_(Across|Home|West)_')&np.isin(K,(2,))&(low_>.74); C[q_]*=np.array([.96,.84,.66]); q_=st('^Out_(Across|Home|West)_')&(K==1); C[q_]*=np.array([1.25,1.12,.98])
     q_=K==4; paint(q_,(.66,.61,.54),.03); K[q_]=3; gone|=st('Road_Lines'); q_=st('Gravel'); C[q_]*=np.array([1.12,1.04,.92]); q_=st('Town_(Walks|Kerbs|Drives)'); C[q_]*=np.array([1.02,.95,.84])
     C[K==6]*=np.array([.86,.80,.72])
+    q_=st('^Out_Car_1_Body')&(K==13)&(top-low_<.20); paint(q_,(.36,.50,.50),.0)              # the neighbour's sedan is a faded green, or it is the grandmother's wagon over again
     def round_(t,I,a=.75):                              # a trunk he can walk up to is round and knotted
         v,j=np.unique(np.round(t.reshape(-1,3),3),axis=0,return_inverse=True); j=j.reshape(-1,3); n=np.cross(t[:,1]-t[:,0],t[:,2]-t[:,0]); vn=np.zeros_like(v); [np.add.at(vn,j[:,i],n) for i in range(3)]; vn/=np.maximum(np.linalg.norm(vn,axis=1,keepdims=True),1e-12); vt=vn[j]
         for _ in range(3):
@@ -93,7 +94,8 @@ q_=np.isin(K,(17,))|((K==8)&np.array([bool(re.search('Lines',n)) for n in N])[W]
 def solids():
     ix=np.where(keepT&(ar>1e-9))[0]; print(len(ix),'triangles of the set')
     def limit(m,I):
-        d=off(m[:,[0,2]]); k=K[I]; ground=np.isin(k,(3,4,12,17,7)); wall=np.isin(k,(0,1,2,5,13,20,22)); return np.where(ground,np.where(d<6,.22,np.where(d<14,.45,np.where(d<30,1.2,np.where(d<60,3.5,30.)))),np.where(wall,np.where(d<8,.34,np.where(d<20,.8,np.where(d<45,3.,30.))),np.where(d<24,1.2,30.)))
-    P,I=refine(T[ix],ix,limit,1500000); k=K[I]; n=np.cross(P[:,1]-P[:,0],P[:,2]-P[:,0]); a=np.linalg.norm(n,axis=1); q=a>1e-12; P,I,k,n,a=P[q],I[q],k[q],n[q],a[q]; n/=a[:,None]; u,v=frame(n); UV=np.stack([(P*u[:,None]).sum(-1),(P*v[:,None]).sum(-1)],-1)
+        d=off(m[:,[0,2]]); k=K[I]; ground=np.isin(k,(3,4,12,17,7)); wall=np.isin(k,(0,1,2,5,13,20,22)); front=HOME&wall&(m[:,2]>-.05)&(m[:,2]<3.9)&(np.abs(m[:,0])<5.9)&(m[:,1]<3.)      # the porch is looked at from two steps off: the leaves' shadows on its boards are as fine as on the ground
+        return np.where(front,.085,np.where(ground,np.where(d<6,.22,np.where(d<14,.45,np.where(d<30,1.2,np.where(d<60,3.5,30.)))),np.where(wall,np.where(d<8,.34,np.where(d<20,.8,np.where(d<45,3.,30.))),np.where(d<24,1.2,30.))))
+    P,I=refine(T[ix],ix,limit,1500000 if not HOME else 2000000); k=K[I]; n=np.cross(P[:,1]-P[:,0],P[:,2]-P[:,0]); a=np.linalg.norm(n,axis=1); q=a>1e-12; P,I,k,n,a=P[q],I[q],k[q],n[q],a[q]; n/=a[:,None]; u,v=frame(n); UV=np.stack([(P*u[:,None]).sum(-1),(P*v[:,None]).sum(-1)],-1)
     p,nn,uv,kk,col,own,f=weld(P,n,a,k,C[I],UV,W[I]); np.savez('solid.npz',P=p.astype(np.float32),N=nn.astype(np.float32),UV=uv.astype(np.float32),K=kk.astype(np.uint8),C=col.astype(np.float32),F=f.astype(np.int32),I=own,FN=W[I]); print('solid',len(p),'corners',len(f),'triangles',{int(q):int((kk==q).sum()) for q in np.unique(kk)})
 if __name__=='__main__': solids()

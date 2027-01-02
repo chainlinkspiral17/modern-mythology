@@ -6,8 +6,8 @@ extends "res://scripts/vn/Ch1Things.gd"
 ##
 ## The photograph is one card: "polaroid" has the brother's hands in his pockets, "polaroid_waves" has him waving, and both say "He waved." on the back.
 
-const NAMES := ["pipe_wrench", "drip", "drip_fast", "weaver_mug", "weaver_mug_full", "weaver_mug_half", "percolator", "percolator_pours", "casserole", "driftwood", "towel", "door_light", "hall_coats", "back_coats",
-	"envelope_bunched", "envelope_hers", "envelope_open", "polaroid", "polaroid_waves", "roberts_screen", "roberts_screen_opens", "roberts_screen_open", "roberts_screen_shuts", "brown_bird", "toolbox_red", "curb_shade"]
+const NAMES := ["pipe_wrench", "drip", "drip_fast", "weaver_mug", "weaver_mug_full", "weaver_mug_half", "percolator", "percolator_pours", "casserole", "driftwood", "towel", "old_tap", "door_light", "hall_coats", "back_coats",
+	"envelope_bunched", "envelope_hers", "envelope_open", "polaroid", "polaroid_waves", "roberts_screen", "roberts_screen_opens", "roberts_screen_open", "roberts_screen_shuts", "brown_bird"]
 const WAGONS := ["roberts_wagon", "roberts_wagon_opens", "roberts_wagon_open", "roberts_wagon_shuts"]
 const PIC := "res://assets/3d/splats/%s.webp"
 const SCRIPT_ := "res://resources/fonts/Caveat-Variable.ttf"
@@ -21,7 +21,7 @@ static func knows(id: String) -> bool:
 
 
 ## what never moves by itself is made once and then only set down again: a coat is thirty thousand corners
-const STILL := ["pipe_wrench", "casserole", "driftwood", "towel", "hall_coats", "back_coats", "envelope_hers", "envelope_open", "envelope_bunched", "polaroid", "polaroid_waves"]
+const STILL := ["pipe_wrench", "old_tap", "casserole", "driftwood", "towel", "hall_coats", "back_coats", "envelope_hers", "envelope_open", "envelope_bunched", "polaroid", "polaroid_waves"]
 static var _once := {}
 
 static func make(id: String) -> Node3D:
@@ -74,6 +74,8 @@ func _build() -> void:
 			for i in 10:
 				var a := TAU * i / 10.0
 				_box(Vector3(0.0022, 0.014, 0.0022), Vector3(-0.010 + cos(a) * 0.0125, 0.112, sin(a) * 0.0125), steel.darkened(0.4))
+		"old_tap":                             # the kitchen tap of 1973: 0 is the sink's back ledge under its spout, the spout comes out to +z, the drop leaves it at [0, .159, .185]
+			_old_tap()
 		"hall_coats":                          # what hangs by the front door: 0 is on the wall under the middle hook, they face -x
 			for c: Array in [[-0.44, "olive", 0.80, 0.95, 1], [0.02, "plaid", 0.70, 0.90, 2], [0.45, "oat", 0.66, 0.84, 3]]:
 				_garment(Vector3(-0.075, 0.0, c[0]), -PI * 0.5, c[1], c[2], c[3], c[4])
@@ -272,6 +274,100 @@ func _foil() -> void:
 
 
 ## cloth in the hand: its threads, its checks, and a little wear
+## old bronze: brown where hands never go, bright on the edges, a little green in the joints
+func _bronze(much := 1.0) -> StandardMaterial3D:
+	var rough := FastNoiseLite.new()
+	rough.seed = 73
+	rough.frequency = 0.021
+	rough.fractal_octaves = 4
+	var spots := FastNoiseLite.new()
+	spots.seed = 11
+	spots.frequency = 0.045
+	var im := Image.create(192, 192, true, Image.FORMAT_RGB8)
+	for y in 192:
+		for x in 192:
+			var a := rough.get_noise_2d(x, y) * 0.5 + 0.5
+			var g := smoothstep(0.30, 0.52, spots.get_noise_2d(x * 0.7, y * 0.7))
+			var c := Color(0.145, 0.088, 0.055).lerp(Color(0.34, 0.205, 0.11), smoothstep(0.36, 0.80, a))
+			im.set_pixel(x, y, c.lerp(Color(0.27, 0.33, 0.25), g * 0.40))
+	im.generate_mipmaps()
+	var m := _mat(Color(much, much, much), ImageTexture.create_from_image(im), 0.40, 0.55)
+	m.metallic = 0.25
+	m.uv1_triplanar = true
+	m.uv1_scale = Vector3.ONE * 9.0
+	return m
+
+
+func _old_tap() -> void:
+	_ground(0.30, 0.09, 0.45)
+	var old := _bronze(1.25)
+	var bright := _mat(Color(0.56, 0.36, 0.19), old.albedo_texture, 0.30, 0.7)      # where the wrench has been
+	bright.uv1_triplanar = true
+	bright.uv1_scale = Vector3.ONE * 5.0
+	bright.albedo_color = Color(2.3, 2.0, 1.7)
+	var tape := _mat(Color(0.86, 0.83, 0.76), null, 0.7, 0.2)
+	var turned := func(rings: Array, at: Vector3, m: Material, sides := 48) -> void:
+		var one := _lathe(rings, null, Color.WHITE, false, 0.5, sides)
+		one.material_override = m
+		one.position = at
+	for side: float in [-1.0, 1.0]:
+		var at := Vector3(0.10 * side, 0.0, 0.0)
+		turned.call([[0.0305, 0.0], [0.0315, 0.0025], [0.0305, 0.0055], [0.0250, 0.0095], [0.0205, 0.0125], [0.0185, 0.0170], [0.0150, 0.0230], [0.0135, 0.0420], [0.0138, 0.0680], [0.0165, 0.0740], [0.0172, 0.0790], [0.0190, 0.0850], [0.0200, 0.0960], [0.0192, 0.1080], [0.0165, 0.1140], [0.0158, 0.1165]], at, old)
+		turned.call([[0.0, 0.1160], [0.0185, 0.1160], [0.0195, 0.1175], [0.0195, 0.1270], [0.0183, 0.1290], [0.0, 0.1290]], at, bright if side < 0.0 else old, 6)
+		turned.call([[0.0125, 0.1290], [0.0120, 0.1330], [0.0085, 0.1370], [0.0072, 0.1400], [0.0072, 0.1500], [0.0098, 0.1530], [0.0112, 0.1580], [0.0108, 0.1660], [0.0092, 0.1700], [0.0070, 0.1715], [0.0, 0.1720]], at, old)
+		if side < 0.0:                         # plumber's tape, coming out from under the nut
+			turned.call([[0.0172, 0.1120], [0.0181, 0.1130], [0.0183, 0.1152], [0.0178, 0.1168]], at, tape)
+			_surface(10, 2, func(u: float, v: float) -> Vector3:
+				var a := 0.5 + u * 0.9
+				return Vector3(sin(a) * (0.0186 + 0.004 * u * u), 0.1160 - 0.006 * v - 0.007 * u * u, cos(a) * (0.0186 + 0.004 * u * u)), tape, false, at)
+		var lean := 0.35 if side < 0.0 else -0.22       # no two taps stop at the same place
+		for k in 4:
+			var a := lean + TAU * k / 4.0
+			var d := Vector3(cos(a), 0, sin(a))
+			var arm := _surface(20, 18, func(u: float, v: float) -> Vector3:
+				var r := 0.0042 + 0.0010 * u + 0.0026 * exp(-pow((u - 0.90) / 0.075, 2.0))
+				r *= sqrt(maxf(1.0 - pow(maxf(u - 0.93, 0.0) / 0.07, 2.0), 0.0))
+				var up := Vector3.UP
+				return d * (0.008 + 0.030 * u) + (up * cos(v * TAU) + d.cross(up) * sin(v * TAU)) * r, old, false, at + Vector3(0, 0.1620, 0))
+			(arm.material_override as StandardMaterial3D).cull_mode = BaseMaterial3D.CULL_DISABLED
+		turned.call([[0.0064, 0.1712], [0.0064, 0.1735], [0.0054, 0.1748], [0.0, 0.1752]], at, _mat(Color(0.83, 0.77, 0.66), null, 0.25, 0.6))
+	# the bridge, with a ring at each end and the body in the middle
+	_surface(60, 24, func(u: float, v: float) -> Vector3:
+		var x := lerpf(-0.088, 0.088, u)
+		var q := absf(x)
+		var r := 0.0098 + 0.0030 * smoothstep(0.070, 0.074, q) + 0.0022 * smoothstep(0.030, 0.026, q)
+		return Vector3(x, 0.0960 + cos(v * TAU) * r, sin(v * TAU) * r), old)
+	turned.call([[0.0, 0.0720], [0.0070, 0.0725], [0.0100, 0.0760], [0.0135, 0.0800], [0.0195, 0.0850], [0.0212, 0.0960], [0.0198, 0.1080], [0.0165, 0.1140], [0.0150, 0.1180]], Vector3.ZERO, old)
+	turned.call([[0.0150, 0.1175], [0.0162, 0.1185], [0.0163, 0.1206], [0.0158, 0.1215]], Vector3.ZERO, tape)
+	turned.call([[0.0, 0.1210], [0.0172, 0.1210], [0.0182, 0.1225], [0.0182, 0.1325], [0.0170, 0.1345], [0.0, 0.1345]], Vector3.ZERO, bright, 6)
+	turned.call([[0.0138, 0.1345], [0.0132, 0.1385], [0.0112, 0.1410]], Vector3.ZERO, old)
+	# the spout: up, over and down to the lip
+	var high := 0.290
+	var lip := Vector3(0, 0.1590, 0.185)
+	var big := 0.0925
+	_surface(110, 28, func(u: float, v: float) -> Vector3:
+		var up := high - 0.138
+		var over := PI * big
+		var down := high - lip.y
+		var s := u * (up + over + down)
+		var c: Vector3
+		var t: Vector3
+		if s < up:
+			c = Vector3(0, 0.138 + s, 0)
+			t = Vector3.UP
+		elif s < up + over:
+			var a := (s - up) / big
+			c = Vector3(0, high + sin(a) * big, big - cos(a) * big)
+			t = Vector3(0, cos(a), sin(a))
+		else:
+			c = Vector3(0, high - (s - up - over), 2.0 * big)
+			t = Vector3.DOWN
+		var left := up + over + down - s
+		var r := 0.0106 + 0.0016 * smoothstep(0.040, 0.037, left) + 0.0016 * smoothstep(0.009, 0.006, left) - 0.0020 * smoothstep(0.002, 0.0, left) + 0.0016 * exp(-pow((s - 0.02) / 0.004, 2.0))
+		return c + (Vector3.RIGHT * cos(v * TAU) + Vector3.RIGHT.cross(t) * sin(v * TAU)) * r, old)
+	turned.call([[0.0, 0.0030], [0.0085, 0.0028], [0.0112, 0.0004], [0.0118, 0.0030]], lip, _mat(Color(0.66, 0.68, 0.60), null, 0.9, 0.1))      # fifty years of hard water round the lip
+
+
 static var _bolts := {}
 func _bolt(name_: String) -> StandardMaterial3D:
 	if not _bolts.has(name_):
