@@ -2,8 +2,8 @@
 import numpy as np,re,build as B
 from leaf import norm
 R=np.random.default_rng(9); T,NM,S,NO=B.CROWN,B.CNM,B.CCOL,B.CN; c=T.mean(1); ar=np.linalg.norm(np.cross(T[:,1]-T[:,0],T[:,2]-T[:,0]),axis=1)/2; is_=lambda rx: np.array([bool(re.search(rx,n)) for n in NM]); d=B.off(c[:,[0,2]]); LEAF=[]; COL=[]
-moss=is_('_Moss'); low=is_('_Beds|_Yard$|Bushes'); vine=is_('Vine'); weeds=is_('Weeds'); wood_far=is_('Far_Wood|^Woods$|Far_Oak|Levee_Oak'); r,g,b=S.T; flower=low&((S.min(1)>.72)|(r>g*1.25)); stem=(low|vine|weeds)&~flower&(r>g*1.02)
-JUDE=B.JUDE; GREEN=np.array([.105,.108,.030]) if JUDE else np.array([.095,.082,.026]); MOSS=np.array([.36,.29,.16]) if JUDE else np.array([.30,.20,.10])
+moss=is_('_Moss'); low=is_('_Beds|_Yard$|Bushes|Seedlings'); vine=is_('Vine'); weeds=is_('Weeds'); wood_far=is_('Far_Wood|Rim_Wood$|^Woods$|Far_Oak|Levee_Oak'); r,g,b=S.T; flower=low&((S.min(1)>.72)|(r>g*1.25)); stem=(low|vine|weeds)&~flower&(r>g*1.02)
+JUDE=B.JUDE; GREEN=np.array([.105,.108,.030]) if JUDE else np.array([.095,.082,.026]); MOSS=np.array([.30,.29,.21]) if B.HOME else np.array([.36,.29,.16]) if JUDE else np.array([.30,.20,.10])
 def scatter(m,per,size,kind,thick,colour,shag=.5,most=300000,hang=0.,vary=.28):
     ix=np.where(m)[0]
     if len(ix)==0: return
