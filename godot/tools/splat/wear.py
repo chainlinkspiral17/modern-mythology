@@ -4,8 +4,8 @@
 Nineteen paintings of one kitchen agree about its walls and not about the third rung of a stool: laid on small things they leave shreds. Here a thing keeps what the paintings agree on, how light it is
 where (slowly, over a hand's breadth) and its colour, and the rest is one clean piece of the same painter's wood, enamel or paint, laid along the grain of each board by itself.
 
-fix.json "wear": [{"of": [names], "but": [names], "box": only in here, "cloth": "wood" (plates/cloth_wood.png, a flat clean piece; none: each piece of the thing keeps one colour, its own), "px": its texels a metre, "long": [low, high] only pieces this long,
-  "light": 0 to 1 how much of the painted light stays, "blur": metres it is taken over, "gain": [r, g, b] or one number, "col": [r, g, b] the colour itself, "vary": how much one board differs from the next, "form": how much a side turned away from the windows is darker, "mix": 1 all of it .. 0 none}]"""
+fix.json "wear": [{"of": [names], "but": [names], "box": only in here, "cloth": "wood" (plates/cloth_wood.png, a flat clean piece; none: each piece of the thing keeps one colour, its own), "px": its texels a metre, "long": [low, high] only pieces this long, "high": [low, high] only pieces this tall,
+  "light": 0 to 1 how much of the painted light stays, "blur": metres it is taken over, "gain": [r, g, b] or one number, "col": [r, g, b] the colour itself, "vary": how much one board differs from the next, "rim": only this far in from the edges of each thing (a picture's frame), "form": how much a side turned away from the windows is darker, "same": true, every piece "col", "mix": 1 all of it .. 0 none}]"""
 import os, numpy as np, cv2
 
 
@@ -32,19 +32,24 @@ def wear(rgb, b, place, cell, nn, P, folder, say=print):
     names = [x for x in np.unique(place.name) if any(w in x for w in b['of']) and not any(w in x for w in b.get('but', []))]; tri = np.isin(place.name, names)
     if 'box' in b: lo, hi = np.array(b['box'][:3], float), np.array(b['box'][3:], float); tri &= ((place.hi > lo) & (place.lo < hi)).all(1)
     if not tri.any(): say('wear: nothing of', b['of']); return
-    ix = np.where(tri)[0]; T = P[ix]; k, l = pieces(T); cen = np.zeros((k, 3)); E = np.zeros((k, 3, 3)); long = np.zeros(k)
+    ix = np.where(tri)[0]; T = P[ix]; k, l = pieces(T); cen = np.zeros((k, 3)); E = np.zeros((k, 3, 3)); long, slim, rise = np.zeros(k), np.zeros(k), np.zeros(k)
     o = np.argsort(l, kind='stable'); cut = np.r_[0, np.where(np.diff(l[o]))[0] + 1, len(o)]
     for q in range(len(cut) - 1):
         j = o[cut[q]:cut[q + 1]]; v = T[j].reshape(-1, 3); c = l[j[0]]; cen[c] = (v.min(0) + v.max(0)) / 2; size = np.ptp(v, 0); a = np.eye(3)
         if size.min() > .25 * size.max() or True:                # boards that stand askew: their own axes, where they are clearer than the room's
             x = v - v.mean(0); w_, e_ = np.linalg.eigh(x.T @ x); e_ = e_[:, ::-1].T; own_ = np.ptp(v @ e_.T, 0)
             if np.prod(own_ + 1e-3) < .8 * np.prod(size + 1e-3): a = e_; size = own_
-        r = np.argsort(-size); E[c] = a[r]; long[c] = size[r[0]]
+        r = np.argsort(-size); E[c] = a[r]; long[c] = size[r[0]]; slim[c] = size[r[2]]; rise[c] = np.ptp(v[:, 1])
     if 'long' in b: good = (long >= b['long'][0]) & (long <= b['long'][1]); keep = good[l]; tri[ix[~keep]] = False
+    if 'high' in b: good = (rise >= b['high'][0]) & (rise <= b['high'][1]); tri[ix[~good[l]]] = False
     of = np.full(len(P), -1); of[ix] = l; cc = cell[tri[place.of[cell]]]
     if not len(cc): return
     Q, t = place(cc)
     if 'box' in b: m = ((Q > lo) & (Q < hi)).all(1); cc, Q, t = cc[m], Q[m], t[m]
+    if 'rim' in b:                                           # only the frame round a picture, each thing by its own edges
+        m = np.zeros(len(Q), bool)
+        for x in names: w = place.name[t] == x; a, z = P[place.name == x].reshape(-1, 3).min(0), P[place.name == x].reshape(-1, 3).max(0); thin = np.argmin(z - a); d = np.minimum(Q[w] - a, z - Q[w]); d[:, thin] = 9; m[w] = d.min(1) < b['rim']
+        cc, Q, t = cc[m], Q[m], t[m]
     n = nn[t]; p_ = of[t]; old = rgb[cc].astype('f'); lum = old @ np.array([.3, .59, .11], 'f'); rng = np.random.default_rng(len(names) + k)
     L = slow_light(Q, n, np.sqrt(lum), b.get('blur', .09)) ** 2; mid = np.median(L); rel = np.clip(L / max(mid, 1), b.get('dark', .38), b.get('lit', 1.9)) ** b.get('light', .8)
     sun = np.array(b.get('sun', [.45, .75, .48]), float); sun /= np.linalg.norm(sun); rel *= 1 - b.get('form', .22) * (.5 - .5 * (n @ sun)); rel *= (1 + b.get('vary', .07) * rng.standard_normal(k))[p_].clip(.7, 1.3)
@@ -64,10 +69,12 @@ def wear(rgb, b, place, cell, nn, P, folder, say=print):
             if b.get('rich'): y_ = (s_.max(1) - s_.min(1)) / (s_.max(1) + 20); s_ = s_[y_ >= np.percentile(y_, 100 * (1 - b['rich']))]      # glass: the side that was painted, not the one that took the wall
             else: s_ = s_[(y_ >= np.percentile(y_, 25)) & (y_ <= np.percentile(y_, 85))]
             c = np.median(s_, 0)
-            if b.get('leaf') and long[p_[j[0]]] < .17 and c[1] < 1.03 * c[0]: c = np.array([88, 104, 46.]) * (.75 + .5 * rng.random())      # a leaf that took the wall behind it is green all the same
+            if b.get('leaf') and long[p_[j[0]]] < .24 and slim[p_[j[0]]] < .045 and c[1] < 1.03 * c[0]: c = np.array([88, 104, 46.]) * (.75 + .5 * rng.random())      # a leaf that took the wall behind it is green all the same
+            elif b.get('leaf') and slim[p_[j[0]]] >= .045 and long[p_[j[0]]] < .3 and c[1] > .82 * c[0]: c = np.array([158, 84, 44.]) * (.85 + .3 * rng.random())      # and its pot is clay
             new[j] = c
         rel /= max(np.median(rel), .2); rel = rel.clip(.5, 1.5)
-    if 'col' in b: new = new / np.maximum(np.median(new.reshape(-1, 3), 0), 1) * np.array(b['col'], 'f')
+    if b.get('same'): new[:] = np.array(b['col'], 'f'); new *= 1 + b.get('vary', .03) * rng.standard_normal((k, 3)).astype('f')[p_] * .6      # all of one batch: a tile is no browner for the board that leans on it
+    elif 'col' in b: new = new / np.maximum(np.median(new.reshape(-1, 3), 0), 1) * np.array(b['col'], 'f')
     warm = np.clip((rel / np.median(rel) - 1.08) * 2.2, 0, 1)[:, None] * b.get('sunny', .6)       # where the sun lies it is yellower, not only lighter
     new = new * rel[:, None] * (1 + warm * np.array([.05, -.01, -.14])) * np.array(b.get('gain', 1), 'f'); m = b.get('mix', 1.); rgb[cc] = np.clip(old * (1 - m) + new * m + rng.random((len(cc), 1)), 0, 255).astype(np.uint8)
     say('%s: %d pieces, %d spots in %s' % (','.join(b['of'])[:60], k, len(cc), b.get('cloth', 'one colour each')))

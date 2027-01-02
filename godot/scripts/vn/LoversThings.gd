@@ -20,10 +20,29 @@ static func knows(id: String) -> bool:
 	return id in NAMES or (id in WAGONS and FileAccess.file_exists("res://assets/3d/splats/wagon.car.bin"))
 
 
+## what never moves by itself is made once and then only set down again: a coat is thirty thousand corners
+const STILL := ["pipe_wrench", "casserole", "driftwood", "towel", "hall_coats", "back_coats", "envelope_hers", "envelope_open", "envelope_bunched", "polaroid", "polaroid_waves"]
+static var _once := {}
+
 static func make(id: String) -> Node3D:
+	if _once.has(id):
+		return (_once[id] as PackedScene).instantiate() as Node3D
 	var n: Node3D = load("res://scripts/vn/LoversThings.gd").new()
 	n.set("kind", id)
 	n.call("_build")
+	if id in STILL:
+		var plain := Node3D.new()
+		for c: Node in n.get_children():
+			n.remove_child(c)
+			plain.add_child(c)
+		n.free()
+		var all := plain.find_children("*", "", true, false)
+		for c: Node in all:
+			c.owner = plain
+		var kept := PackedScene.new()
+		if kept.pack(plain) == OK:
+			_once[id] = kept
+		return plain
 	return n
 
 
