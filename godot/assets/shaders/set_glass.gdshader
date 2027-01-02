@@ -63,7 +63,8 @@ void fragment() {
 		vec3 back = reflect(-v, n);
 		float lod = log2(max(length(fwidth(back)) * 1024.0 / 6.2832, 1.0)) + polish.y * 3.0;
 		float nv = clamp(dot(n, v), 0.0, 1.0);
-		vec3 c = room_at(at, back, lod) * (0.045 + 0.95 * pow(1.0 - nv, 5.0));
+		float pane = 1.0 - smoothstep(0.55, 0.75, polish.x);                       // old window glass keeps only the warmth of the lamps: a sharp chandelier out in the night sky is a flying saucer
+		vec3 c = room_at(at, back, max(lod, 4.6 * pane)) * (0.045 + 0.95 * pow(1.0 - nv, 5.0)) * mix(1.0, 0.6, pane);
 		vec3 in_ = refract(-v, n, 0.66);
 		c += room_at(at, normalize(in_ + 0.25 * (in_ - v)), lod + 1.0) * 0.16 * smoothstep(0.95, 0.35, nv) * smoothstep(0.62, 0.80, polish.x);      // (a pane has nothing of this, a cut glass has)
 		r = r * 0.45 * smoothstep(0.58, 0.72, polish.x) + c;                                   // a pane has the room itself in it and needs no lamp drawn on it
