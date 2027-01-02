@@ -11,7 +11,7 @@ def board(a,u,v,r):
         p=np.array([r.uniform(0,w),r.uniform(0,h)]); t=r.uniform(0,pi); l=r.uniform(.02,.12)*w/u[-1]; q=p+l*np.array([np.cos(t),np.sin(t)]); mid=(p+q)/2+r.normal(0,l*.06,2); cv2.polylines(ln,[np.stack([p,mid,q]).astype(np.int32)],False,float(r.choice([-1,1,1])*r.uniform(.3,1)),1,cv2.LINE_AA)
     ln=cv2.GaussianBlur(ln,(0,0),1.1)-.5*cv2.GaussianBlur(np.roll(ln,2,0),(0,0),1.6); return a*(k+.30*ln)[...,None]
 def gummed(a,u,v,r): h,w=a.shape[:2]; b=cv2.resize(r.random((6,14)).astype('f'),(w,h),interpolation=cv2.INTER_CUBIC); s=np.exp(-((b-.72)/.09)**2); return a*(1+.55*s+.12*(b-.5))[...,None]
-CARD=S('card',.25,(1.0,.90,.80),edge=.45,edge_w=.006,res=640,fn=board); TAPE=S('tape',.27,(1.0,.93,.82),res=640,fn=gummed,soft=.5,gloss=.6,dull=.38); PAPER=S('plain',.50,(1.05,.97,.80),res=520,kind='paper'); BROC=S('brocade',.085,res=640,zoom=1.25); PAGES=None
+CARD=S('card',.25,(1.0,.90,.80),edge=.45,edge_w=.006,res=640,fn=board); TAPE=S('tape',.27,(1.0,.93,.82),res=640,fn=gummed,soft=.5,gloss=.6,dull=.38); PAPER=S('plain',.50,(1.05,.97,.80),res=520,kind='paper'); BROC=S('brocade',.10,res=1000); PAGES=None
 def pages(a,u,v,r):
     k=r.normal(1,.10,len(v)*2)[:len(v)]; a=a*k[:,None,None]; return a
 PAGE=S('plain',.42,(1.05,.93,.70),res=620,fn=pages)
@@ -27,10 +27,11 @@ def gilt(a,u,v,r):
     if x1-x0>3 and r.random()<.7: a[y0:y1,x0:x1]=a[y0:y1,x0:x1]*.5+np.array([.22,.14,.05])*.5
     return a
 def frame2(yaw): c,s=np.cos(yaw),np.sin(yaw); return np.array([[c,0,s],[0,1,0],[-s,0,c]])
+SPINE=[gilt]                                      # lived.py puts one here whose titles can be read
 def book(R,at,w=.15,d=.21,h=.03,yaw=0.,up=False,lean=0.,col=None,spec=None):
     """lying: w across (the back is at -x), d deep, h thick, at the middle of its underside; up: standing, the back toward +z of its own"""
     c=spec or cover(R,col); B=len(R.L); t=.0025
-    R.box((0,t/2,0),(w,t,d),c,r=.001); R.box((0,h-t/2,0),(w,t,d),V(c),r=.001); R.box((.003,h/2,0),(w-.012,h-2*t,d-.010),PAGE,r=.001,sides='XzZ'); R.lathe([(h*.52,d/2),(h*.52,-d/2)],(-w/2+.002,h/2,0),V(c,fn=gilt),n=12,arc=(.5,1.0),axis='z')
+    R.box((0,t/2,0),(w,t,d),c,r=.001); R.box((0,h-t/2,0),(w,t,d),V(c),r=.001); R.box((.003,h/2,0),(w-.012,h-2*t,d-.010),PAGE,r=.001,sides='XzZ'); R.lathe([(h*.52,d/2),(h*.52,-d/2)],(-w/2+.002,h/2,0),V(c,fn=SPINE[0] if c['fn'] is cloth else gilt,res=1100 if c['fn'] is cloth else c['res']),n=12,arc=(.5,1.0),axis='z')
     Q=frame2(yaw); 
     for q in R.L[B:]:
         P=q['P']
@@ -189,12 +190,12 @@ def armchair(R,at,yaw):
     for i in range(n):
         z,y=np.interp(t[i],L,[p[0] for p in prof]),np.interp(t[i],L,[p[1] for p in prof]); f=max(0,min(1,(t[i]/L[-1]-.45)/.55))
         for j in range(m): u=j/(m-1)*2-1; fold=.013*np.sin(u*13+1.3+i*.05)*(.35+f)+.008*np.sin(u*29+i*.1); P[i,j]=[u*(.335+.02*f)-.02-.025*f,y-.05*max(0,abs(u)-.75)*2-.012*f*np.sin(u*5+.6),z+fold+.012*(1-abs(u)**4)+.010]
-    R.add(P,S('rug2',.115,(1.35,.80,.66),crop=(.22,.0,.78,1.),res=900,soft=.9)); e=P[-1]; fringe_along(R,e,.085,.0085,down=(0,-1,.12))
+    R.add(P,S('throw',.15,(1.12,1.,.86),crop=(.0,.0,.64,1.),res=1100)); e=P[-1]; fringe_along(R,e,.085,.0085,down=(0,-1,.12))
     # and its other corner over the arm
     n,m=16,14; Q=np.zeros((n,m,3)); an=np.linspace(-1.75,1.75,n)
     for i in range(n):
         for j in range(m): u=j/(m-1); r=.103+.004*np.sin(u*17+i*.6); Q[i,j]=[-.385-np.sin(an[i])*r*(1 if an[i]<0 else 1.0)*-1*-1,.60+np.cos(an[i])*r-.10*max(0,abs(an[i])-1.2),-.30+u*.34+.01*np.sin(i*.8)]
-    R.add(Q,S('rug2',.115,(1.35,.80,.66),crop=(.0,.0,.3,.34),res=800,soft=.9)); fringe_along(R,Q[-1],.075,.009); 
+    R.add(Q,S('throw',.15,(1.12,1.,.86),crop=(.64,.1,.96,.40),res=1000)); fringe_along(R,Q[-1],.075,.009); 
     turn(R,B,yaw,(at[0],0,at[1]))
 def roll(R,x,z,r,h,m,base=.17,tint=(1,1,1),lean=(0,0)):
     B=len(R.L); R.lathe([(0,h),(r*.55,h+.004),(r*.93,h),(r,h-.015),(r*1.02,h*.7),(r*1.0,h*.35),(r*1.03,.02),(r,0)],(0,0,0),S(m,base,tint,res=560,fit=True),n=26)
@@ -226,13 +227,13 @@ def chair(R,at,yaw):
     for i in range(n):
         t=i/(n-1)*(len(prof)-1)
         for j in range(m): u=j/(m-1); P[i,j]=[-.17+u*.20+.006*np.sin(i*.5),np.interp(t,range(8),[p[1] for p in prof]),np.interp(t,range(8),[p[0] for p in prof])+.006*np.sin(u*14+i*.15)]
-    R.add(P,S('rug3',.12,(1.5,.70,.55),crop=(.3,.0,.5,.75),res=800,soft=.9)); fringe_along(R,P[-1],.06,.009,tint=(1.4,.7,.5),base=.2); turn(R,B,yaw,(at[0],0,at[1]))
+    R.add(P,S('kilim',.15,(1.1,1.,.88),crop=(.1,.0,.30,.95),res=1100)); fringe_along(R,P[-1],.06,.009,tint=(1.4,.7,.5),base=.2); turn(R,B,yaw,(at[0],0,at[1]))
 def mic(R,x,z,h,head,arm):
     """a microphone on a boom: arm (dx,dz) from the pole to the head at height head"""
     R.lathe([(.013,h),(.013,1.0)],(x,0,z),V(BLACK,base=.03),n=12); R.lathe([(.017,1.02),(.017,.12),(.03,.09),(.045,.05),(.15,.022),(.165,.008),(.165,0)],(x,0,z),BLACK,n=26); R.lathe([(.026,1.06),(.028,1.0),(.024,.97)],(x,0,z),IRON,n=12)
     a=np.array([x-arm[0]*.35,h-.05,z-arm[1]*.35]); b=np.array([x+arm[0],head+.10,z+arm[1]]); R.tube([a,b],.0085,BLACK,n=10); R.box((x,h-.01,z),(.04,.05,.04),IRON,r=.01); R.lathe([(.022,.03),(.026,0),(.022,-.05)],tuple(a),IRON,n=10)
     p=(b[0],0,b[2]); R.lathe([(.006,head+.10),(.018,head+.095),(.03,head+.08),(.03,head+.02),(.031,head+.012)],p,S('plain',.16,(1.1,.9,.7),res=700),n=20); R.lathe([(.031,head+.012),(.030,head-.06),(.020,head-.085),(0,head-.09)],p,S('plain',.10,(1.2,.9,.6),res=700,fn=mesh_),n=20)
-    e=np.array(arm)/np.hypot(*arm); q=np.array([b[0]-e[1]*.0,head-.03,b[2]+.095]); R.lathe([(.062,.004),(.066,0),(.062,-.004)],q,IRON,n=26,axis='z'); R.add(np.stack([np.stack([q+np.array([.062*r*np.sin(t),.062*r*np.cos(t),0]) for t in np.linspace(0,2*pi,25)]) for r in (0,1)]),S('plain',.03,res=300,kind='paper')); R.tube([q+[0,-.062,0],q+[0,-.09,-.03],(b[0],head+.03,b[2]+.02)],.0035,BLACK,n=6)
+    e=np.array(arm)/np.hypot(*arm); q=np.array([b[0]-e[1]*.0,head-.03,b[2]+.095]); R.lathe([(.062,.004),(.066,0),(.062,-.004)],q,IRON,n=26,axis='z'); [R.tube([q+[k,-np.sqrt(.0615**2-k*k),0],q+[k,np.sqrt(.0615**2-k*k),0]],.00042,BLACK,n=3) for k in np.linspace(-.058,.058,38)]; [R.tube([q+[-np.sqrt(.0615**2-k*k),k,.0006],q+[np.sqrt(.0615**2-k*k),k,.0006]],.00042,BLACK,n=3) for k in np.linspace(-.058,.058,38)]; R.tube([q+[0,-.062,0],q+[0,-.09,-.03],(b[0],head+.03,b[2]+.02)],.0035,BLACK,n=6)
     n=26; t=np.linspace(0,1,n); c=np.stack([b[0]+(x-b[0])*t,head+.09-(np.sin(t*pi)*.16)+t*(h-.75-head),b[2]+(z-b[2])*t+.02],1); R.tube(np.concatenate([c,[[x+.02,.7,z+.02],[x+.02,.2,z+.02],[x+.06,.02,z+.1],[x+.25,.008,z+.22]]]),.0035,BLACK,n=6)
 def mesh_(a,u,v,r):
     g=(np.sin(u*2*pi/.0022)[None]*np.sin(v*2*pi/.0022)[:,None]); return a*(1+.5*g)[...,None]

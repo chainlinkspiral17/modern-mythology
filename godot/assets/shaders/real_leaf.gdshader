@@ -18,16 +18,18 @@ void vertex() {
 	int sort = int(e.a * 255.0 + 0.5);                                 // 3: fallen leaves; 8 and more: petals
 	bool fallen = sort == 3;
 	bool petal = sort > 7;
+	bool strand = sort == 4;                                           // moss, reeds: long and narrow
 	if (fallen) { size *= 0.66; }
 	float turn = e.r * TAU;
 	float gust = sin(clock * 0.9 + p.x * 0.35 + p.z * 0.22) * 0.5 + sin(clock * 2.1 + p.x * 1.1 - p.y * 0.8) * 0.3;
 	p += vec3(0.030, 0.008, 0.018) * gust * breeze * smoothstep(1.5, 5.0, p.y);
+	if (strand) { p += vec3(0.05, 0.0, 0.03) * sin(clock * 0.7 + p.x * 1.3 + p.z * 0.9 + p.y * 0.35) * breeze; }
 	turn += sin(clock * (2.0 + 3.0 * e.b) + e.b * 40.0) * 0.16 * breeze;
 	vec3 s = normalize(cross(n, abs(n.y) > 0.95 ? vec3(1.0, 0.0, 0.0) : vec3(0.0, 1.0, 0.0)));
 	vec3 l = cross(n, s);
 	vec3 along = s * cos(turn) + l * sin(turn);
 	vec3 across = cross(n, along);
-	vec3 w = p + (along * VERTEX.x + across * VERTEX.y + n * VERTEX.z) * size;
+	vec3 w = p + (along * VERTEX.x + across * VERTEX.y * (strand ? 0.30 : 1.0) + n * VERTEX.z) * size;
 	float d = distance(w, CAMERA_POSITION_WORLD);
 	vec3 sky_ = calm(c.rgb * c.rgb * 0.6);
 	vec3 to = normalize(CAMERA_POSITION_WORLD - w);
