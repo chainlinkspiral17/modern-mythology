@@ -4681,6 +4681,10 @@ and strange furniture at that. A fence in the house?" The paintings had carried 
   things share a plane, where, and how much; `"nudge"` in the set's fixes moves one of them a few millimetres. In this house it was the trim over the sink window, in the very first view.
 - **What the story handles must read as its material in a close-up.** A towel made of three soft lumps and a casserole with cream for foil passed every check but the eye. Cloth: gather it where
   it is held and let the ends fall. Foil: flat little mirrors that each show a piece of the place (`FOIL` in `LoversThings.gd`), never a grey with shine.
+- **A hand told a place in the room is still told its directions in the body's own.** `"world": true` turns only `"at"`; `"fingers"`, `"palm"` and `"elbow"` are +z ahead of the person, +x their
+  left. Written in the room's directions, everybody who faces north reaches with fingers pointing back at themselves, the elbow goes into the ribs and the shirt tears. Turn them by the body's yaw when
+  the stage file is saved, and prove it on something held: print the thing's own axes and compare.
+- **A tool sits on what it works on.** Work out where the grip has to be from the nut, not the other way round, then measure the jaw while it turns (here 1 mm). The same for a spout and a mug (`Pour.gd`).
 - **Read the words box against the hands.** `"words": "left"` or `"right"` in a shot keeps the box off what the line is about.
 
 **Elicia's bungalow, finished all the way: what every next room needs** (2027-01-01)

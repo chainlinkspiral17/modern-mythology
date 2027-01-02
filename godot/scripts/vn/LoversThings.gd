@@ -6,6 +6,7 @@ extends "res://scripts/vn/Ch1Things.gd"
 ##
 ## The photograph is one card: "polaroid" has the brother's hands in his pockets, "polaroid_waves" has him waving, and both say "He waved." on the back.
 
+const HER_MUG := Vector3(0.60, 1.020, -6.58)      ## where the coffee in it stands, by the stove
 const NAMES := ["pipe_wrench", "drip", "drip_fast", "weaver_mug", "weaver_mug_full", "weaver_mug_half", "percolator", "percolator_pours", "casserole", "driftwood", "towel", "old_tap", "door_light", "hall_coats", "back_coats",
 	"envelope_bunched", "envelope_hers", "envelope_open", "polaroid", "polaroid_waves", "roberts_screen", "roberts_screen_opens", "roberts_screen_open", "roberts_screen_shuts", "brown_bird"]
 const WAGONS := ["roberts_wagon", "roberts_wagon_opens", "roberts_wagon_open", "roberts_wagon_shuts"]
@@ -145,7 +146,7 @@ func _build() -> void:
 				var a := u * TAU
 				var r := 0.0420 + 0.0010 * (1.0 - v) - 0.0035 * pow(v, 6.0)
 				return Vector3(-cos(a) * r, 0.1005 * (1.0 - v), sin(a) * r), skin)
-			_lathe([[0.0430, 0.1005], [0.0418, 0.1025], [0.0398, 0.1005], [0.0385, 0.050], [0.0370, 0.006], [0.0, 0.006]], null, Color(0.80, 0.76, 0.68), false, 0.5)
+			_lathe([[0.0430, 0.1005], [0.0418, 0.1025], [0.0398, 0.1005], [0.0385, 0.050], [0.0370, 0.006], [0.0, 0.006]], null, Color(0.80, 0.76, 0.68), true, 0.5)
 			_tube([Vector3(0.0405, 0.083, 0), Vector3(0.060, 0.084, 0), Vector3(0.073, 0.068, 0), Vector3(0.073, 0.046, 0), Vector3(0.061, 0.028, 0), Vector3(0.0405, 0.024, 0)], 0.0062, 0.0055, Color(0.82, 0.78, 0.70), 0.5)
 			if kind != "weaver_mug":
 				var up := 0.090 if kind == "weaver_mug_full" else 0.055
@@ -160,6 +161,19 @@ func _build() -> void:
 			_soft(Vector3(0.020, 0.022, 0.020), Vector3(0, 0.214, 0), Color(0.05, 0.04, 0.035))
 			_tube([Vector3(-0.053, 0.060, 0), Vector3(-0.078, 0.082, 0), Vector3(-0.088, 0.120, 0), Vector3(-0.104, 0.158, 0)], 0.0125, 0.0070, tin, 0.9)
 			_tube([Vector3(0.050, 0.160, 0), Vector3(0.080, 0.168, 0), Vector3(0.100, 0.150, 0), Vector3(0.102, 0.096, 0), Vector3(0.094, 0.052, 0)], 0.0095, 0.0080, Color(0.055, 0.045, 0.04), 0.35)
+			if kind == "percolator_pours":         # into her mug by the stove, wherever the hand has the pot
+				var lip := Node3D.new()
+				lip.position = Vector3(-0.106, 0.162, 0)
+				add_child(lip)
+				var p := preload("res://scripts/vn/Pour.gd").new()
+				p.mouth = lip
+				p.into = HER_MUG
+				p.rim = 0.034
+				p.thick = 0.0040
+				p.tone = Color(0.20, 0.095, 0.045)
+				p.body = 0.86
+				p.soaks = false
+				add_child(p)
 		"casserole":                           # foil over it, pressed back down by somebody's fingers
 			_ground(0.34, 0.25, 0.7)
 			_lathe_box(0.160, 0.112, 0.072, Color(0.40, 0.235, 0.165))
