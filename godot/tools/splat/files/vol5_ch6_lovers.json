@@ -24,9 +24,10 @@
    "md5": "46cf0de74e3d6171967b2f090119371e"
   },
   "assets/3d/splats/v5_roberts_kitchen.set.bin": {
-   "size": 28108433,
-   "md5": "6ed07eb9c70dbdfbe8009f9520f06d1d",
-   "parts": 5
+   "size": 28108079,
+   "md5": "237247f6b94aa24dd2801ca7ac3567aa",
+   "parts": 5,
+   "v": 2
   },
   "assets/3d/splats/v5_roberts_street.real.bin": {
    "size": 73139339,
