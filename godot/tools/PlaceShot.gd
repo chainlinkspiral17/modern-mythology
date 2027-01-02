@@ -1,6 +1,6 @@
 extends Node3D
 ## PlaceShot — pictures of a real place outside (RealPlace.gd) from anywhere, full size, without a scene round it (draft 1, 2027-01-02).
-##   … --resolution 3440x1440 res://tools/PlaceShot.tscn -- --place v5_bayou --out DIR --cams "x,y,z,lx,ly,lz,fov;…" [--clay 1|2] [--set v5_bungalow: the room it is seen from] [--clock 3]
+##   … --resolution 3440x1440 res://tools/PlaceShot.tscn -- --place v5_bayou --out DIR --cams "x,y,z,lx,ly,lz,fov;…" [--clay 1|2] [--set v5_bungalow: the room it is seen from] [--clock 3] [--dress FILE.json]
 func _ready() -> void:
 	var a := {}
 	var u := OS.get_cmdline_user_args()
@@ -22,6 +22,13 @@ func _ready() -> void:
 	if not p.call("load_place", String(a["place"])):
 		get_tree().quit(1)
 		return
+	if a.has("dress"):                          # as a set's "outside" has it: {"night": {"sky": …}, "look": {…}}
+		var d: Dictionary = JSON.parse_string(FileAccess.get_file_as_string(a["dress"]))
+		if d.has("night"):
+			p.call("night", d["night"])
+		for k: String in d.get("look", {}):
+			var w: Variant = d["look"][k]
+			p.call("set_all", k, (Vector3(w[0], w[1], w[2]) if w.size() == 3 else Vector4(w[0], w[1], w[2], w[3])) if w is Array else float(w))
 	p.set("near", float(a.get("near", "1")))
 	p.call("lighter", int(a.get("lighter", "0")))
 	p.call("show_as", int(a.get("clay", "0")))

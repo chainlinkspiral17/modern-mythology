@@ -532,6 +532,7 @@
  },
  "wings": {
   "dine": {
+   "outside": {"_note": "the river, the far bank, the bridge and its cars (tools/splat/real/river_city)", "real": "v5_river_city", "mirror": 0.9, "panes": [[-15.1, 0.9, 1.38, -14.9, 3.02, 5.98], [-10.5, 0.98, -0.68, -10.3, 2.4, 0.28]]},
    "splat": "res://assets/3d/splats/v5_dambrosios.walk.bin",
    "at": [
     0,

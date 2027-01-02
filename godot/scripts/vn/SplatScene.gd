@@ -219,6 +219,21 @@ func load_set(path: String) -> bool:
 		gm.set_shader_parameter("whole", whole)
 		_glass.material_override = gm
 		_set.add_child(_glass)
+	if h.has("around"):                          # the room seen all round from one place, for what is polished to have in it (set_around.gdshaderinc)
+		var o: Dictionary = h["around"]
+		var round_ := Image.new()
+		if round_.load_png_from_buffer(raw.slice(int(o["from"]), int(o["from"]) + int(o["bytes"]))) == OK:
+			round_.generate_mipmaps()
+			var tex := ImageTexture.create_from_image(round_)
+			for m: ShaderMaterial in [mat, _glass.material_override if _glass != null else null]:
+				if m != null:
+					m.set_shader_parameter("rounded", true)
+					m.set_shader_parameter("around", tex)
+					m.set_shader_parameter("around_at", Vector3(o["at"][0], o["at"][1], o["at"][2]))
+					var k: Array = o.get("much", [1.0, 1.0, 1.0])
+					m.set_shader_parameter("around_much", Vector3(k[0], k[1], k[2]))
+					m.set_shader_parameter("around_low", Vector3(o["low"][0], o["low"][1], o["low"][2]))
+					m.set_shader_parameter("around_high", Vector3(o["high"][0], o["high"][1], o["high"][2]))
 	add_child(_set)
 	var things := preload("res://scripts/vn/RealThings.gd").beside(path)      # what stands about in it, as things
 	if things != null:

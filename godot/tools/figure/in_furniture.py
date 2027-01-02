@@ -15,7 +15,7 @@ import numpy as np
 from scipy.ndimage import distance_transform_edt
 
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[1] / "splat"))
-from set_read import corners
+from set_read import corners, head
 
 CELL = 0.02
 THICK = (("toe", .02), ("foot", .035), ("thigh", .075), ("shin", .05), ("hips", .10), ("chest", .10), ("fore", .035), ("neck", .05),
@@ -79,6 +79,8 @@ def main():
             bodies.append((r["node"], r["shot"], r["t"], who, names, np.array([b[n][:3] for n in names]) @ turn + at))
     every = np.concatenate([b[5] for b in bodies])
     low, high = every.min(0) - .3, every.max(0) + .3
+    h = head(args[1])                     # never more than the set itself: who waits far off for a cue, or stands in another place, would make the grid huge
+    low, high = np.maximum(low, np.array(h["low"]) - .1), np.minimum(high, np.array(h["low"]) + np.array(h["span"]) + .1)
     low[1] = 0.0
     far = room(args[1], low, high)
     worst = {}

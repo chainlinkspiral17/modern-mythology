@@ -71,6 +71,8 @@ class Room:
         return np.clip(a,.001,.95 if sp['kind']!='glow' else 9)
     def pack(s,W=8192,res=1.,g=8):
         for q in s.L:
+            a,b=q['w'],q['h']
+            if q['spec']['m']=='mahog' and q['spec']['fn'] is None and min(a,b)<.25 and max(a,b)>2*min(a,b): q['spec']=dict(q['spec'],rot=int(a>b))      # a narrow piece is cut along the grain
             k=q['spec']['res']*res; q['tw'],q['th']=[int(np.clip(np.ceil(q[a]*k/4)*4,8,W-2*g)) for a in 'wh']; q['turn']=False
         o=sorted(range(len(s.L)),key=lambda i:-s.L[i]['th']); x=y=row=0
         for i in o:

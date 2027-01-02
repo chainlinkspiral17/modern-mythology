@@ -1,4 +1,4 @@
-"""cyc.py look OUT CAM.. | bake SPP: the room in Cycles"""
+"""cyc.py look OUT CAM.. | bake SPP | around X,Y,Z SPP: the room in Cycles. around: what brass, glass and varnish have in them (painted_set.gdshader "around"), all round from one place, root of the light over 4"""
 import os,sys; sys.path.insert(0,os.path.dirname(os.path.abspath(sys.argv[0]))); from where import *
 import sys,json,bpy,numpy as np,time; sys.path.insert(0,CH2)
 from mathutils import Vector,Matrix
@@ -56,6 +56,9 @@ if sys.argv[1]=='look':
             for j in range(3): M[i][j]=RR[i,j]
             M[i][3]=(A@e)[i]
         co.matrix_world=M; ca.angle_y=fov; sc.render.filepath=sys.argv[2]+n+'.png'; bpy.ops.render.render(write_still=True); print(n,round(time.time()-t0),flush=True)
+elif sys.argv[1]=='around':
+    v=list(map(float,sys.argv[2].split(','))); c.samples=int(sys.argv[3]); c.use_denoising=True; sc.render.resolution_x,sc.render.resolution_y=1024,512; sc.view_settings.view_transform='Raw'; ca=bpy.data.cameras.new('c'); co=bpy.data.objects.new('c',ca); sc.collection.objects.link(co); sc.camera=co; ca.type='PANO'; ca.panorama_type='EQUIRECTANGULAR' if hasattr(ca,'panorama_type') else ca.cycles.panorama_type; co.location=(v[0],-v[2],v[1]); co.rotation_euler=(np.pi/2,0,0)      # its middle looks to -z, x goes to the right
+    sc.render.image_settings.file_format='OPEN_EXR'; sc.render.image_settings.color_depth='32'; sc.render.filepath=os.getcwd()+'/out/around.exr'; bpy.ops.render.render(write_still=True); r=bpy.data.images.load(sc.render.filepath); r.colorspace_settings.name='Non-Color'; W_,H_=r.size; q=np.empty(W_*H_*r.channels,'f'); r.pixels.foreach_get(q); q=q.reshape(H_,W_,-1)[::-1,:,:3]; import cv2; cv2.imwrite('out/around.png',np.clip(np.sqrt(np.maximum(q,0)/4)*255+.5,0,255).astype(np.uint8)[...,::-1]); print('around',q.mean(),np.percentile(q,99.5),q.max(),round(time.time()-t0))
 else:
     c.samples=int(sys.argv[2]); c.use_denoising=False; ob.select_set(True); bpy.context.view_layer.objects.active=ob; sc.render.bake.margin=2; sc.render.bake.margin_type='EXTEND'; sc.render.bake.use_clear=True
     bpy.ops.object.bake(type='DIFFUSE',pass_filter={'DIRECT','INDIRECT'}); b=np.empty(H*W*4,'f'); T.pixels.foreach_get(b); np.save('out/light.npy',b.reshape(H,W,4)[::-1,:,:3].astype('f2')); print('baked',round(time.time()-t0))
