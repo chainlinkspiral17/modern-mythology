@@ -85,6 +85,7 @@ func _car(path: String) -> void:
 		mat.set_shader_parameter("pane", part[1])
 		if FileAccess.file_exists("res://assets/3d/splats/%s.sky.png" % sky_):
 			mat.set_shader_parameter("sky", ImageTexture.create_from_image(RealPlace._picture("res://assets/3d/splats/%s.sky.png" % sky_)))
+		_coat.append(mat)
 		var mi := MeshInstance3D.new()
 		mi.mesh = m
 		mi.material_override = mat
@@ -92,6 +93,28 @@ func _car(path: String) -> void:
 		mi.extra_cull_margin = 2.0
 		add_child(mi)
 	_under(float(h["long"]), float(h["wide"]))
+
+
+var _coat: Array[ShaderMaterial] = []
+var _air_now := "day"
+## the air of the place it stands in, late: {"look": {…}, "night": {…}} as the set's wing says them (SplatStage.gd); {} by day
+func air(d: Dictionary) -> void:
+	var is_ := JSON.stringify(d) if not d.is_empty() else "day"
+	if _coat.is_empty() or is_ == _air_now:
+		return
+	_air_now = is_
+	var n: Dictionary = d.get("night", {})
+	var say := SUN_IS.duplicate()
+	for k: String in d.get("look", {}):
+		var v: Variant = d["look"][k]
+		say[k] = (Vector3(v[0], v[1], v[2]) if v.size() == 3 else Vector4(v[0], v[1], v[2], v[3])) if v is Array else float(v)
+	say.merge(RealPlace.bulbs_of(n), true)
+	var sky := RealPlace.WHERE + String(n.get("sky", "kwik_stop_lot")) + ".sky.png"
+	if FileAccess.file_exists(sky):
+		say["sky"] = ImageTexture.create_from_image(RealPlace._picture(sky))
+	for m in _coat:
+		for k: String in say:
+			m.set_shader_parameter(k, say[k])
 
 
 ## its shadow: the dark under it, and what the high sun throws beside it
@@ -158,9 +181,11 @@ func _sams(lines: Array, typed := "", awake := true, heart := "") -> void:
 	var z := -0.047
 	for l: Array in lines:
 		var t := String(l[0])
-		var rows := ceili(t.length() / 24.0)
 		var w := minf(0.050, 0.010 + 0.00195 * t.length())
-		var hgt := 0.0042 + 0.0058 * rows
+		var type_: Font = load(SANS)
+		var one: float = type_.get_height(64)
+		var rows := maxi(roundi(type_.get_multiline_string_size(t, HORIZONTAL_ALIGNMENT_LEFT, (w - 0.003) / (0.0045 / 64.0), 64).y / one), 1)      # as many rows as the words really take
+		var hgt := 0.0036 + one * (0.0045 / 64.0) * rows
 		var mine := bool(l[1])
 		_sheet(Vector2(w, hgt), Vector3((0.031 - w * 0.5) * (1.0 if mine else -1.0), 0.0003, z + hgt * 0.5), Color(0.16, 0.45, 0.90) if mine else Color(0.82, 0.83, 0.86), null, up, true)
 		_words(t, Vector3((0.031 - w) if mine else -0.031, 0.0006, z + 0.0016) + Vector3(0.0025, 0, 0), 0.0045, Color(1, 1, 1) if mine else Color(0.08, 0.08, 0.1), SANS, w - 0.003, up, false, false)
@@ -170,7 +195,12 @@ func _sams(lines: Array, typed := "", awake := true, heart := "") -> void:
 			z += 0.0062
 	_sheet(Vector2(0.060, 0.0095), Vector3(0, 0.0003, 0.0605), Color(1, 1, 1), null, up, true)
 	if typed != "":
-		_words(typed, Vector3(-0.027, 0.0006, 0.0575), 0.0048, Color(0.08, 0.08, 0.1), SANS, 0.0, up, false, false)
+		var said := typed
+		if typed.length() > 21 and " " in typed.substr(0, 21):          # what does not fit goes to a line of its own
+			var cut := typed.rfind(" ", 21)
+			_words(typed.substr(0, cut), Vector3(-0.027, 0.0006, 0.0515), 0.0048, Color(0.08, 0.08, 0.1), SANS, 0.0, up, false, false)
+			said = typed.substr(cut + 1)
+		_words(said, Vector3(-0.027, 0.0006, 0.0575), 0.0048, Color(0.08, 0.08, 0.1), SANS, 0.0, up, false, false)
 	if heart == "on":
 		_heart(Vector3(-0.0245, 0.0006, 0.0608), 0.0040, up)
 	_light(Vector3(0, 0, 0.12), Color(0.84, 0.90, 1.0), 0.16, 0.8)

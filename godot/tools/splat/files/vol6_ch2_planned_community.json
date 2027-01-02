@@ -1,0 +1,136 @@
+{
+ "title": "Planned Community, chapter 2",
+ "files": {
+  "assets/3d/characters/heroes/bianca_miller_live.glb": {
+   "size": 16143188,
+   "md5": "4b8a973bf0781c44bf6b21743ecab4ab",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/claire_moyer_live.glb": {
+   "size": 12335784,
+   "md5": "d7485dd1b9bdcf6a3b70cd387a1c0c1b",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/floral_woman_live.glb": {
+   "size": 12667272,
+   "md5": "3067e74b0dfa8f4b63f895d94f779d77",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hal_bindery_live.glb": {
+   "size": 16844860,
+   "md5": "8e02ae1792da41e068b92f0490d3dd0a",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/jesse_henderson_live.glb": {
+   "size": 12969040,
+   "md5": "dec5c4bbca20fe65ff7fc812087105fc",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/linda_caldwell_live.glb": {
+   "size": 13612640,
+   "md5": "84d1769db397e3145e52e2ca7a68b6f5",
+   "parts": 2
+  },
+  "assets/3d/splats/ben_truck.car.bin": {
+   "size": 1047696,
+   "md5": "b581bde66d1d2c01e298265009d6d7fd"
+  },
+  "assets/3d/splats/bindery_lot.real.bin": {
+   "size": 28904707,
+   "md5": "616f7aeb46b7f1349f48f0895493e46e",
+   "parts": 5
+  },
+  "assets/3d/splats/bindery_lot.sky.png": {
+   "size": 604769,
+   "md5": "c8fd7090e6823889afb50a2a6b8cb35d"
+  },
+  "assets/3d/splats/pit_stop_lot.real.bin": {
+   "size": 22019026,
+   "md5": "2161b4e5086a21c3f611f7a322b794aa",
+   "parts": 4
+  },
+  "assets/3d/splats/pit_stop_lot.sky.png": {
+   "size": 604769,
+   "md5": "c8fd7090e6823889afb50a2a6b8cb35d"
+  },
+  "assets/3d/splats/v6_bindery.set.bin": {
+   "size": 19243710,
+   "md5": "caf4b4e183235979102eb3e8461ae7f4",
+   "parts": 3
+  },
+  "assets/3d/splats/v6_bindery.things.bin": {
+   "size": 5467586,
+   "md5": "0b055b30d61d588cb7217b6d9ad0b78b"
+  },
+  "assets/3d/splats/v6_ch2_map.png": {
+   "size": 834709,
+   "md5": "66ba49734ec1b6b23ead6f9b75685adc"
+  },
+  "assets/3d/splats/v6_ch2_print_1.png": {
+   "size": 1851228,
+   "md5": "4c1cf013daef4ccbff3477d3cbace5ce"
+  },
+  "assets/3d/splats/v6_ch2_print_2.png": {
+   "size": 1972010,
+   "md5": "8b53f344e376641b92c9466c8e8563cc"
+  },
+  "assets/3d/splats/v6_ch2_print_3.png": {
+   "size": 1936606,
+   "md5": "b7cff8877199a267876df923e9ad097a"
+  },
+  "assets/3d/splats/v6_ch2_tv_news.png": {
+   "size": 79922,
+   "md5": "61f97668f99e7645856a0b73adc0b917"
+  },
+  "assets/3d/splats/v6_ch2_tv_storm.png": {
+   "size": 66745,
+   "md5": "fc7c6ec9c86db945ef14d1f44babaad3"
+  },
+  "assets/3d/splats/v6_cosmic_back.set.bin": {
+   "size": 329,
+   "md5": "31567b866b01b3f7b5aa44e17e218980"
+  },
+  "assets/3d/splats/v6_cosmic_back.things.bin": {
+   "size": 5436282,
+   "md5": "41bd8cd791926af7ec87c41144fb1143"
+  },
+  "assets/3d/splats/v6_jesse_bedroom.set.bin": {
+   "size": 329,
+   "md5": "31567b866b01b3f7b5aa44e17e218980"
+  },
+  "assets/3d/splats/v6_jesse_bedroom.things.bin": {
+   "size": 6441382,
+   "md5": "53fd5a6ca75a33aef55aa4d3a4ee33ad"
+  },
+  "assets/3d/splats/v6_miller_office.set.bin": {
+   "size": 329,
+   "md5": "31567b866b01b3f7b5aa44e17e218980"
+  },
+  "assets/3d/splats/v6_miller_office.things.bin": {
+   "size": 6393555,
+   "md5": "257b82e9db6943076b7ce16e925d1994"
+  },
+  "assets/3d/splats/v6_night.sky.png": {
+   "size": 6373492,
+   "md5": "feb451dd964faa94ace1299bfef6199d"
+  },
+  "assets/3d/splats/v6_pit_stop_kitchen.set.bin": {
+   "size": 24916053,
+   "md5": "1bda33fd9a0745ea2c397884d2f6dddc",
+   "parts": 4
+  },
+  "assets/3d/splats/v6_pit_stop_kitchen.things.bin": {
+   "size": 6542385,
+   "md5": "10f0bf8a7b388dcf5f65dbb8466c85c9"
+  },
+  "assets/3d/splats/v6_radio_room_night.set.bin": {
+   "size": 329,
+   "md5": "31567b866b01b3f7b5aa44e17e218980"
+  },
+  "assets/3d/splats/v6_radio_room_night.things.bin": {
+   "size": 8140511,
+   "md5": "e192991efa53e246130f033da8ea96b0",
+   "parts": 2
+  }
+ }
+}

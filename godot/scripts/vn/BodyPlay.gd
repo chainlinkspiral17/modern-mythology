@@ -42,6 +42,7 @@ var seat := -1.0                 ## the height of what it sits on, or below 0: i
 var knees := 0.10                ## how far apart, sitting (0.3 straddles a stool)
 var feet_out := 0.36             ## how far before the seat its feet stand
 var feet_up := 0.0               ## on a foot ring
+var pedals := -1.0               ## on a bicycle: how far round the left pedal is, radians, or below 0: none
 var cross := 0.0                 ## the legs crossed under them, on a bed or a floor (0..1)
 var bed := -1.0                  ## the height of the mattress it lies on, or below 0: it is up. Its hips are over the figure's middle, its feet toward +z
 var sat_up := 0.0                ## in bed: 0 on its back, 1 sitting up with its legs before it. It goes there head first, then the chest, then the hips
@@ -861,6 +862,11 @@ func _leg(s: String, delta: float, pose: Array, walk: float) -> void:
 		foot = foot.lerp(Vector3((0.10 + knees) * x, ground + feet_up, (_rest[ft] as Vector3).z + feet_out), _sit)
 		pole = pole.lerp(Vector3(knees * 1.6 * x, 0.75, 1.0), _sit)
 		sole = Basis(sole.get_rotation_quaternion().slerp(Quaternion.from_euler(Vector3(0, x * 0.12, 0)), _sit))
+		if pedals >= 0.0:                     # the cranks turn under the saddle, half a turn apart; the toe drops as the foot comes up
+			var turn_ := pedals + (0.0 if s == "l" else PI)
+			foot = foot.lerp(Vector3(0.105 * x, 0.385 + 0.165 * cos(turn_), 0.085 + 0.165 * sin(turn_)) / size, _sit)
+			pole = pole.lerp(Vector3(0.10 * x, 0.55, 1.0), _sit)
+			sole = Basis(Quaternion.from_euler(Vector3(0.10 - 0.22 * sin(turn_), 0, 0)))
 		if cross > 0.001:                     # each foot under the other shin, on its outer edge, the knees out and low
 			var c := cross * _sit
 			foot = foot.lerp(Vector3(-0.065 * x, _seat + 0.050, 0.270 if s == "l" else 0.195), c)

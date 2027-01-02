@@ -1177,6 +1177,7 @@ func _stage_tick(idx: int, opening: bool = false) -> void:
 			_dlg.call("set_scene_slots", null)
 		_opening_tick(idx, opening)
 		return
+	StageView.SplatStage.told = _flags        # some things are only there for a reader who did them
 	if _stage_view == null or not is_instance_valid(_stage_view):
 		_stage_view = StageView.new()
 		_bg.add_sibling(_stage_view)

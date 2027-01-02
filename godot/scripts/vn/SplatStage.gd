@@ -83,6 +83,8 @@ var fx_level := 1.0                # the player's dial over all of it
 var _tilt := 0.0
 var talk_room := 0.0               # how far the picture sits up to leave the words their place (a share of its height)
 var _lamps: Array[OmniLight3D] = []
+var _lit: Array = []              # the lamps of a room after dark (_turn_up): how far up, where to, how fast
+var _lit_mats: Array = []
 var quiet := false                 # cues make no sound (the game plays its own)
 
 
@@ -163,6 +165,7 @@ func open(spec: Dictionary) -> bool:
 		over.material_override = bm
 		over.extra_cull_margin = 16000.0
 		over.position.z = -1.0
+		over.layers = 1 << 19                    # only the lens itself has it: a mirror that looks at the room (Ch2Things.gd) does not
 		camera.add_child(over)
 	var mark := MeshInstance3D.new()             # from here on only people are drawn: the look goes over them and not the place
 	mark.mesh = QuadMesh.new()
@@ -209,6 +212,8 @@ func open(spec: Dictionary) -> bool:
 	_env = env.environment
 	for n: String in spec.get("wings", {}):
 		_open_wing(n, spec["wings"][n])
+	if spec.has("evening") and _place.has_method("set_material") and _place.call("set_material") != null:
+		_evening(spec["evening"])
 	if spec.has("day") and _place.has_method("set_material") and _place.call("set_material") != null:
 		var mats: Array = [_place.call("set_material")]
 		for piece: MeshInstance3D in (_place.get("loose") as Dictionary).values():
@@ -224,6 +229,57 @@ func open(spec: Dictionary) -> bool:
 		add_child(_day)
 		_day.call("open", spec["day"], mats, _env)
 	return true
+
+
+## a room that was painted by day, after dark: "evening": {"home": [low, high], "dusk": [r, g, b], "sun_cap", "floor_top", "floor_tone"}
+func _evening(how: Dictionary) -> void:
+	var mats: Array = [_place.call("set_material")]
+	for piece: MeshInstance3D in (_place.get("loose") as Dictionary).values():
+		mats.append(piece.material_override)
+	var v := func(a: Array) -> Vector3: return Vector3(a[0], a[1], a[2])
+	for m: ShaderMaterial in mats:
+		m.set_shader_parameter("evened", true)
+		m.set_shader_parameter("home_low", v.call(how["home"][0]))
+		m.set_shader_parameter("home_high", v.call(how["home"][1]))
+		for k: String in ["dusk", "floor_tone"]:
+			if how.has(k):
+				m.set_shader_parameter(k, v.call(how[k]))
+		for k: String in ["sun_cap", "floor_top"]:
+			if how.has(k):
+				m.set_shader_parameter(k, float(how[k]))
+		m.set_shader_parameter("all_over", bool(how.get("all_over", false)))
+		if how.has("lamps"):
+			m.set_shader_parameter("gloom", v.call(how["gloom"]))
+			m.set_shader_parameter("lamps_on", (how["lamps"] as Array).size())
+	if how.has("lamps"):
+		_lit_mats = mats
+		for l: Dictionary in how["lamps"]:
+			_lit.append([1.0, 1.0, 0.0])
+		_turn_up()
+
+
+## the lamps of such a room, each as far up as it is turned: on the paint and, through the set's own "lamps" with the same number, on the people
+func _turn_up() -> void:
+	var how: Array = _spec["evening"]["lamps"] if _spec.has("evening") else []
+	var at := PackedVector4Array()
+	var tone := PackedVector3Array()
+	for i in how.size():
+		var l: Dictionary = how[i]
+		at.append(Vector4(l["at"][0], l["at"][1], l["at"][2], float(l.get("reach", 2.0))))
+		tone.append(Vector3(l["tone"][0], l["tone"][1], l["tone"][2]) * float(_lit[i][0]))
+		if i < _lamps.size():
+			_lamps[i].light_energy = float(_spec["light"]["lamps"][i].get("energy", 1.0)) * float(_lit[i][0])
+	for m: ShaderMaterial in _lit_mats:
+		m.set_shader_parameter("lamp_at", at)
+		m.set_shader_parameter("lamp_tone", tone)
+	var things: Array = _spec["evening"].get("things", []) if _spec.has("evening") else []      # what stands about in it brings its own light: [which lamp, with it, without it]
+	var stand := _place.find_child("things", true, false) as MeshInstance3D if things.size() == 3 else null
+	if stand != null and int(things[0]) < _lit.size():
+		var k := float(_lit[int(things[0])][0])
+		var gain := Vector3.ZERO
+		for i in 3:
+			gain[i] = lerpf(float(things[2][i]), float(things[1][i]), k)
+		(stand.material_override as ShaderMaterial).set_shader_parameter("gain", gain)
 
 
 # ── another place the same scene goes to: the steps outside while the talk is
@@ -315,6 +371,8 @@ func _fetch(id: String) -> void:
 		for k: String in w["real"].get("look", {}):
 			var v: Variant = w["real"]["look"][k]
 			there_.set_all(k, (Vector3(v[0], v[1], v[2]) if v.size() == 3 else Vector4(v[0], v[1], v[2], v[3])) if v is Array else float(v))
+		if w["real"].has("night"):
+			there_.night(w["real"]["night"])
 		if w["real"].has("sky_of"):              # another place's sky over this one: the same street at another hour
 			there_.set_all("sky", ImageTexture.create_from_image(RealPlace._picture(RealPlace.WHERE + String(w["real"]["sky_of"]) + ".sky.png")))
 		there_.sprinklers(w["real"].get("sprinklers", {}), w["real"].get("cracked", {}))
@@ -953,6 +1011,7 @@ func act(id: String, a: Dictionary) -> void:
 		return
 	w["act"] = a
 	b.set("seat", -1.0)
+	b.set("pedals", -1.0)
 	b.set("heavy", float(a.get("heavy", 1.0)))
 	b.set("bed", -1.0)
 	b.set("pace", 0.0)
@@ -975,6 +1034,7 @@ func act(id: String, a: Dictionary) -> void:
 		"sit":
 			b.set("seat", float(a.get("seat", 0.77)))
 			b.set("cross", float(a.get("cross", 0.0)))
+			b.set("pedals", float(a.get("pedals", -1.0)))
 			for k: String in ["knees", "feet_out", "feet_up"]:
 				if a.has(k):
 					b.set(k, float(a[k]))
@@ -1092,7 +1152,12 @@ func _due() -> void:
 		_do(_cues.pop_front(), false)
 
 
+static var told := {}                         ## what the reader has chosen so far (the chapter's flags, GameEngine.gd)
+
+
 func _do(c: Dictionary, late: bool) -> void:
+	if c.has("if") and not bool(told.get(String(c["if"]), false)):      # {"if": flag, …}: only for a reader who did that
+		return
 	if c.has("who"):
 		act(String(c["who"]), c)
 		if late and c.has("to"):
@@ -1114,6 +1179,13 @@ func _do(c: Dictionary, late: bool) -> void:
 		return
 	if c.has("say"):
 		say(String(c["say"]))
+	if c.has("lamp"):                          # {"lamp": 0, "level": 0, "over": 0.1}: somebody turns it off
+		var i := int(c["lamp"])
+		if i < _lit.size():
+			var over := float(c.get("over", 0.0))
+			_lit[i] = [float(c["level"]) if over <= 0.0 else _lit[i][0], float(c["level"]), 0.0 if over <= 0.0 else absf(float(c["level"]) - float(_lit[i][0])) / over]
+			_turn_up()
+		return
 	if c.has("sfx"):                           # one of the game's own small sounds (SFXBank): {"sfx": "vn_car_door", "level": 0.5}
 		SFXBank.play(String(c["sfx"]), float(c.get("level", 0.6)))
 	if c.has("sound") and ResourceLoader.exists(String(c["sound"])):
@@ -1164,8 +1236,8 @@ func _prop(id: String, c: Dictionary) -> void:
 		_props[id] = by
 		by.call("open", c)
 		return
-	var p: Node3D = StagePage.new() if id == "page" else StagePrint.new() if id == "print_coming" else (StageProps.slab(c) if id.begins_with("slab") else StageProps.make(id.get_slice("#", 0)))
-	if id == "print_coming" and c.has("bath"):  # [wide, deep, x, y, z]: the liquid it lies in (StagePrint.gd)
+	var p: Node3D = StagePage.new() if id == "page" else StagePrint.new() if id.get_slice("#", 0) == "print_coming" else (StageProps.slab(c) if id.begins_with("slab") else StageProps.make(id.get_slice("#", 0)))
+	if id.get_slice("#", 0) == "print_coming" and c.has("bath"):  # [wide, deep, x, y, z]: the liquid it lies in (StagePrint.gd)
 		p.call("bath", Vector2(c["bath"][0], c["bath"][1]), Vector3(c["bath"][2], c["bath"][3], c["bath"][4]))
 	if id == "page":                           # somebody's notebook, the writing on it coming as they write
 		p.call("open", c)
@@ -1297,6 +1369,10 @@ func shot(s: Dictionary) -> void:
 	_shot = s
 	_shot_t = 0.0
 	_to_wing(String(s.get("wing", "")))
+	var late_: Dictionary = _wings[_wing]["real"] if _wing != "" and _wings.has(_wing) and _wings[_wing].has("real") and (_wings[_wing]["real"] as Dictionary).has("night") else {}
+	for q: Variant in _props.values():          # a car takes the air it stands in
+		if (q as Node).has_method("air"):
+			(q as Node).call("air", late_)
 	if (s.get("clear", []) as Array) != _aside:       # what is lifted out of this shot's way: a screen the camera looks through from behind
 		_aside = s.get("clear", [])
 		recut()
@@ -1448,6 +1524,10 @@ func _process(real: float) -> void:
 		_covers.call("follow", w["bones"], w["body"], String((w["act"] as Dictionary).get("do", "")) == "lie")
 	if _day != null:
 		_day.call("tick", delta)
+	for l: Array in _lit:
+		if l[0] != l[1]:
+			l[0] = move_toward(float(l[0]), float(l[1]), float(l[2]) * delta)
+			_turn_up()
 	for p: Node3D in _props.values():
 		if p.has_meta("joins"):
 			var j: Array = p.get_meta("joins")
@@ -1687,6 +1767,9 @@ func _go_along(w: Dictionary, car: Node3D) -> void:
 		r["seat"] = was.affine_inverse() * Transform3D(Basis(Vector3.UP, float(w["yaw"])), w["at"])
 		r["look"] = was.affine_inverse() * _v(w["aim"]) if w.get("aim") is Array else null
 	n.transform = Transform3D(car.transform.basis.orthonormalized(), car.position) * (r["seat"] as Transform3D)
+	if (w["act"] as Dictionary).has("pedals"):      # a bicycle: the feet go round as far as the wheels do
+		var b: RefCounted = w["body"]
+		b.set("pedals", fposmod(float(b.get("pedals")) + minf(n.position.distance_to(w["at"]), 0.5) / 0.33 / 2.4, TAU))
 	w["at"] = n.position
 	w["yaw"] = n.rotation.y
 	if r["look"] != null:
@@ -2128,7 +2211,12 @@ func _touches(id: String, d: float) -> void:
 func _point(p: Variant) -> Vector3:
 	if p is String:
 		return face_of(p)
-	if p is Array and (p as Array).size() == 4:          # ["john", dx, dy, dz]
+	if p is Array and (p as Array).size() == 4:          # ["john", dx, dy, dz], or a thing somebody holds: ["phone", dx, dy, dz]
+		if _props.has(String(p[0])):
+			var it: Vector3 = (_props[String(p[0])] as Node3D).global_position
+			if OS.has_environment("MM_WHERE"):
+				print("[where] %s %s" % [p[0], it])
+			return it + Vector3(p[1], p[2], p[3])
 		return face_of(String(p[0])) + Vector3(p[1], p[2], p[3])
 	return _v(p)
 

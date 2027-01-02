@@ -154,6 +154,8 @@ class by_thing:
         if A:
             A.append(np.full(len(V), .05)); b.append(np.zeros(3)); A += list(np.eye(len(V)) * .1); b += [np.zeros(3)] * len(V); g = np.linalg.lstsq(np.array(A), np.array(b), rcond=None)[0]
             for i, v in enumerate(V): self.gain[v.k] = np.exp(np.clip(g[i], -.5, .5)); 
+            for v in V:                                   # "gain": a painting whose own room is lit as it should be keeps its light
+                if str(v.k) in fix.get('gain', {}): self.gain[v.k] = np.full(3, float(fix['gain'][str(v.k)]))
             say('brightness against each other: ' + ' '.join('%d:%.2f' % (v.k, self.gain[v.k].mean()) for v in V))
 
     def even(self, v, im, low): im *= self.gain[v.k].astype('f'); low *= self.gain[v.k].astype('f')

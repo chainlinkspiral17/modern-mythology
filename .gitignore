@@ -199,3 +199,4 @@ godot/assets/3d/splats/*.webp
 # cloth the solver makes on each machine (tools/blender/_props/deep_ramos.py points)
 godot/tools/blender/_props/cloth_made/
 godot/assets/3d/splats/*.cover.png
+godot/assets/3d/splats/v6_ch2_*.png

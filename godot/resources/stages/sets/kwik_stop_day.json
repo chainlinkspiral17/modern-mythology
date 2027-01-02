@@ -85,6 +85,16 @@
     -32
    ],
    "yaw": 0
+  },
+  "reporter": {
+   "model": "claire_moyer_live",
+   "mood": "neutral",
+   "at": [
+    0,
+    0,
+    -34
+   ],
+   "yaw": 0
   }
  },
  "wings": {

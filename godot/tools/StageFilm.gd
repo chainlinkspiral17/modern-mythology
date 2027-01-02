@@ -50,6 +50,8 @@ func _ready() -> void:
 			reels.append([str(i), [spec["shots"][i]], float(spec["shots"][i]["t"]), "", {}])
 	if args.has("brush"):
 		spec["brush"] = args["brush"] == "1"
+	for f: String in String(args.get("flags", "")).split(",", false):      # --flags a,b: as for a reader who did that
+		StageView.SplatStage.told[f] = true
 	var view := StageView.new()
 	add_child(view)
 	view.soft = not args.has("stills")

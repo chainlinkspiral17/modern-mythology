@@ -1,0 +1,290 @@
+{
+ "_note": "Maya's bedroom at a quarter to eleven on a Monday night: the room of maya_bedroom with the sun off its walls, lit by the lamp on her desk, the one by her bed and the string of lights.",
+ "splat": "res://assets/3d/splats/v6_maya_bedroom.walk.bin",
+ "light": {
+  "ambient": [
+   0.34,
+   0.36,
+   0.62
+  ],
+  "ambient_energy": 0.5,
+  "lamps": [
+   {
+    "at": [
+     1.45,
+     1.35,
+     -1.62
+    ],
+    "color": [
+     1,
+     0.8,
+     0.55
+    ],
+    "energy": 0.9,
+    "range": 3.4
+   },
+   {
+    "at": [
+     0.95,
+     1.25,
+     -4.75
+    ],
+    "color": [
+     1,
+     0.72,
+     0.46
+    ],
+    "energy": 0.75,
+    "range": 2.6
+   },
+   {
+    "at": [
+     0,
+     2.3,
+     -2.6
+    ],
+    "color": [
+     1,
+     0.74,
+     0.5
+    ],
+    "energy": 0.35,
+    "range": 5
+   },
+   {
+    "at": [
+     1.5,
+     1.05,
+     -1.2
+    ],
+    "color": [
+     0.62,
+     0.76,
+     1
+    ],
+    "energy": 0.4,
+    "range": 1.3
+   }
+  ]
+ },
+ "locale": "maya_bedroom",
+ "preset": "maya_bedroom",
+ "cast": {
+  "maya": {
+   "model": "maya_daigle_live",
+   "mood": "still",
+   "lift": 0.02,
+   "at": [
+    0,
+    0,
+    -4.34
+   ],
+   "yaw": 0,
+   "shade": [
+    0,
+    0.668,
+    0.1,
+    1.0,
+    0.78
+   ]
+  }
+ },
+ "outlook": {
+  "picture": "res://assets/3d/splats/v6_maya_bedroom.out.png",
+  "eye": [
+   0.085,
+   1.42,
+   -5.22
+  ],
+  "panes": [
+   -0.9,
+   -0.6,
+   0.84,
+   1.45
+  ],
+  "ground": -3.6,
+  "far": 38,
+  "past": -5.72,
+  "gain": [
+   0.07,
+   0.09,
+   0.17
+  ],
+  "sat": 0.5,
+  "curve": 1.2
+ },
+ "life": {
+  "grain": 0.45
+ },
+ "evening": {
+  "home": [
+   [
+    -2.6,
+    -1,
+    -5.52
+   ],
+   [
+    2.6,
+    3.4,
+    0.4
+   ]
+  ],
+  "dusk": [
+   0.06,
+   0.08,
+   0.17
+  ],
+  "sun_cap": 0.45,
+  "all_over": true,
+  "floor_tone": [
+   1,
+   0.66,
+   0.5
+  ],
+  "gloom": [
+   0.6,
+   0.64,
+   0.96
+  ],
+  "lamps": [
+   {
+    "at": [
+     1.6,
+     1.15,
+     -1.66
+    ],
+    "reach": 2.6,
+    "tone": [
+     0.62,
+     0.46,
+     0.28
+    ]
+   },
+   {
+    "at": [
+     0.95,
+     1.15,
+     -4.95
+    ],
+    "reach": 2.4,
+    "tone": [
+     0.62,
+     0.42,
+     0.25
+    ]
+   },
+   {
+    "at": [
+     0,
+     2.25,
+     -2.7
+    ],
+    "reach": 5.5,
+    "tone": [
+     0.26,
+     0.19,
+     0.12
+    ]
+   },
+   {
+    "at": [
+     1.9,
+     1.0,
+     -1.35
+    ],
+    "reach": 0.9,
+    "tone": [
+     0.09,
+     0.13,
+     0.2
+    ]
+   }
+  ],
+  "things": [
+   1,
+   [
+    0.82,
+    0.8,
+    0.8
+   ],
+   [
+    0.27,
+    0.28,
+    0.44
+   ]
+  ]
+ },
+ "wings": {
+  "gran": {
+   "splat": "res://assets/3d/splats/v6_radio_room_night.walk.bin",
+   "at": [
+    40,
+    0,
+    0
+   ],
+   "light": {
+    "ambient": [
+     0.5,
+     0.6,
+     0.95
+    ],
+    "ambient_energy": 0.55,
+    "lamps": [
+     {
+      "at": [
+       -3.0,
+       1.9,
+       -1.6
+      ],
+      "color": [
+       1,
+       0.78,
+       0.5
+      ],
+      "energy": 1.5,
+      "range": 4.5
+     },
+     {
+      "at": [
+       1.5,
+       1.0,
+       -1.4
+      ],
+      "color": [
+       1,
+       0.66,
+       0.3
+      ],
+      "energy": 0.5,
+      "range": 2.2
+     },
+     {
+      "at": [
+       1.3,
+       1.9,
+       -0.6
+      ],
+      "color": [
+       0.55,
+       0.68,
+       1
+      ],
+      "energy": 0.8,
+      "range": 5.0
+     }
+    ]
+   },
+   "keep": true
+  }
+ },
+ "clear": [
+  [
+   1.7,
+   0.785,
+   -1.74,
+   2.14,
+   1.08,
+   -1.38
+  ]
+ ]
+}

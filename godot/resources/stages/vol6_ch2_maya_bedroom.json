@@ -1,0 +1,10684 @@
+{
+ "acts": [
+  {
+   "from": 0,
+   "set": "maya_bedroom_night",
+   "beats": {
+    "6": [
+     {
+      "id": "not_asleep",
+      "from": [
+       1.95,
+       2.02,
+       -0.55
+      ],
+      "to": [
+       1.35,
+       1.8,
+       -1.35
+      ],
+      "look": [
+       -0.1,
+       0.9,
+       -4.3
+      ],
+      "look_to": [
+       0,
+       0.85,
+       -4.5
+      ],
+      "fov": [
+       58,
+       46
+      ],
+      "over": 3.4,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         0,
+         2.6,
+         -4.9
+        ]
+       }
+      ]
+     }
+    ],
+    "7": [
+     {
+      "id": "gone_quiet",
+      "from": [
+       -1.75,
+       1.72,
+       -4.85
+      ],
+      "to": [
+       -1.35,
+       1.62,
+       -4.3
+      ],
+      "look": [
+       1.2,
+       1.0,
+       -1.6
+      ],
+      "look_to": [
+       0.9,
+       1.05,
+       -1.2
+      ],
+      "fov": [
+       56,
+       48
+      ],
+      "over": 6.29,
+      "t": 5.09,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         0,
+         2.6,
+         -4.9
+        ]
+       }
+      ]
+     },
+     {
+      "id": "refrigerator_thinking",
+      "from": [
+       -0.55,
+       1.25,
+       -1.75
+      ],
+      "to": [
+       -0.2,
+       1.18,
+       -1.3
+      ],
+      "look": [
+       0.02,
+       1.05,
+       -0.1
+      ],
+      "look_to": [
+       0.06,
+       1.0,
+       -0.1
+      ],
+      "fov": [
+       44,
+       37
+      ],
+      "over": 5.78,
+      "t": 4.58,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         0,
+         2.6,
+         -4.9
+        ]
+       }
+      ]
+     },
+     {
+      "id": "hasnt_opened_the_chat",
+      "from": [
+       1.5,
+       1.32,
+       -2.42
+      ],
+      "to": [
+       1.66,
+       1.2,
+       -2.1
+      ],
+      "look": [
+       1.92,
+       0.88,
+       -1.5
+      ],
+      "look_to": [
+       1.92,
+       0.89,
+       -1.46
+      ],
+      "fov": [
+       44,
+       35
+      ],
+      "over": 6.29,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         0,
+         2.6,
+         -4.9
+        ]
+       }
+      ]
+     }
+    ],
+    "8": [
+     {
+      "id": "staring_at_the_ceiling",
+      "from": [
+       0.05,
+       1.75,
+       -3.55
+      ],
+      "to": [
+       0,
+       2.12,
+       -4.1
+      ],
+      "look": [
+       0,
+       0.75,
+       -4.55
+      ],
+      "look_to": [
+       0,
+       0.72,
+       -4.72
+      ],
+      "fov": [
+       48,
+       42
+      ],
+      "over": 4.17,
+      "t": 2.97,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         0,
+         2.6,
+         -4.9
+        ]
+       }
+      ]
+     },
+     {
+      "id": "clothes_she_wore_all_day",
+      "from": [
+       -1.1,
+       1.02,
+       -4.15
+      ],
+      "to": [
+       -1.02,
+       1.06,
+       -4.55
+      ],
+      "look": [
+       0,
+       0.8,
+       -4.75
+      ],
+      "look_to": [
+       0,
+       0.82,
+       -4.9
+      ],
+      "fov": [
+       40,
+       33
+      ],
+      "over": 3.88,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         0,
+         2.6,
+         -4.9
+        ]
+       }
+      ]
+     }
+    ],
+    "9": [
+     {
+      "id": "sam_miller",
+      "from": [
+       0.62,
+       1.12,
+       -4.55
+      ],
+      "to": [
+       0.52,
+       1.15,
+       -4.7
+      ],
+      "look": [
+       0,
+       0.82,
+       -4.95
+      ],
+      "look_to": [
+       0,
+       0.83,
+       -4.97
+      ],
+      "fov": [
+       36,
+       30
+      ],
+      "over": 9.88,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         0,
+         2.6,
+         -4.9
+        ]
+       },
+       {
+        "who": "maya",
+        "look": [
+         -1.2,
+         1.9,
+         -4.2
+        ],
+        "at_s": 3.0
+       },
+       {
+        "who": "maya",
+        "look": [
+         0,
+         2.6,
+         -4.9
+        ],
+        "at_s": 5.0
+       }
+      ]
+     }
+    ],
+    "10": [
+     {
+      "id": "everybody_is_into_me_noticing",
+      "from": [
+       -0.35,
+       1.95,
+       -4.3
+      ],
+      "to": [
+       -0.22,
+       1.8,
+       -4.62
+      ],
+      "look": [
+       0,
+       0.8,
+       -4.95
+      ],
+      "look_to": [
+       0,
+       0.81,
+       -4.97
+      ],
+      "fov": [
+       36,
+       31
+      ],
+      "over": 10.69,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         0,
+         2.6,
+         -4.9
+        ]
+       }
+      ]
+     }
+    ],
+    "11": [
+     {
+      "id": "the_board",
+      "from": [
+       -1.05,
+       1.5,
+       -3.35
+      ],
+      "to": [
+       -1.15,
+       1.52,
+       -2.95
+      ],
+      "look": [
+       -2.25,
+       1.5,
+       -3.1
+      ],
+      "look_to": [
+       -2.25,
+       1.48,
+       -2.5
+      ],
+      "fov": [
+       46,
+       42
+      ],
+      "over": 6.94,
+      "t": 5.74,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         0,
+         2.6,
+         -4.9
+        ]
+       }
+      ]
+     },
+     {
+      "id": "parallel_thread",
+      "from": [
+       -0.8,
+       1.12,
+       -4.6
+      ],
+      "to": [
+       -0.72,
+       1.12,
+       -4.68
+      ],
+      "look": [
+       "maya",
+       0,
+       -0.02,
+       0
+      ],
+      "look_to": [
+       "maya",
+       0,
+       0,
+       0
+      ],
+      "fov": [
+       34,
+       29
+      ],
+      "over": 6.94,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         0,
+         2.6,
+         -4.9
+        ]
+       },
+       {
+        "who": "maya",
+        "look": [
+         -2.2,
+         1.6,
+         -3.2
+        ],
+        "at_s": 1.2
+       }
+      ]
+     }
+    ],
+    "12": [
+     {
+      "id": "coolest_thing_ever",
+      "from": [
+       -0.66,
+       1.02,
+       -4.72
+      ],
+      "to": [
+       -0.56,
+       1.02,
+       -4.82
+      ],
+      "look": [
+       0,
+       0.84,
+       -4.95
+      ],
+      "look_to": [
+       0,
+       0.85,
+       -4.97
+      ],
+      "fov": [
+       36,
+       30
+      ],
+      "over": 10.77,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         0,
+         2.6,
+         -4.9
+        ],
+        "mood": "happy"
+       }
+      ]
+     }
+    ],
+    "13": [
+     {
+      "id": "running_straight_at_me",
+      "from": [
+       0,
+       2.15,
+       -2.1
+      ],
+      "to": [
+       0,
+       2.28,
+       -3.2
+      ],
+      "look": [
+       0,
+       0.72,
+       -4.4
+      ],
+      "look_to": [
+       0,
+       0.7,
+       -4.55
+      ],
+      "fov": [
+       50,
+       44
+      ],
+      "over": 8.06,
+      "t": 6.86,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         0,
+         2.6,
+         -4.9
+        ]
+       }
+      ]
+     },
+     {
+      "id": "decided_im_part_of_it",
+      "from": [
+       0.46,
+       1.36,
+       -4.42
+      ],
+      "to": [
+       0.38,
+       1.3,
+       -4.56
+      ],
+      "look": [
+       "maya",
+       0,
+       -0.02,
+       0
+      ],
+      "look_to": [
+       "maya",
+       0,
+       0,
+       0
+      ],
+      "fov": [
+       32,
+       27
+      ],
+      "over": 8.06,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         0,
+         2.6,
+         -4.9
+        ],
+        "mood": "nervous"
+       }
+      ]
+     }
+    ],
+    "14": [
+     {
+      "id": "not_a_hero",
+      "from": [
+       1.05,
+       1.25,
+       -3.35
+      ],
+      "to": [
+       0.98,
+       1.12,
+       -3.75
+      ],
+      "look": [
+       0,
+       0.82,
+       -4.85
+      ],
+      "look_to": [
+       0,
+       0.84,
+       -4.95
+      ],
+      "fov": [
+       38,
+       31
+      ],
+      "over": 8.11,
+      "t": 6.91,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         0,
+         2.6,
+         -4.9
+        ],
+        "mood": "neutral"
+       },
+       {
+        "who": "maya",
+        "look": [
+         1.6,
+         1.9,
+         -4.4
+        ],
+        "at_s": 2.0
+       },
+       {
+        "who": "maya",
+        "look": [
+         0,
+         2.6,
+         -4.9
+        ],
+        "at_s": 4.2
+       }
+      ]
+     },
+     {
+      "id": "going_to_be_maya",
+      "from": [
+       -0.16,
+       1.62,
+       -4.5
+      ],
+      "to": [
+       -0.1,
+       1.5,
+       -4.66
+      ],
+      "look": [
+       "maya",
+       0,
+       -0.02,
+       0
+      ],
+      "look_to": [
+       "maya",
+       0,
+       0,
+       0
+      ],
+      "fov": [
+       32,
+       27
+      ],
+      "over": 6.73,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         0,
+         2.6,
+         -4.9
+        ],
+        "mood": "still"
+       }
+      ]
+     }
+    ],
+    "15": [
+     {
+      "id": "small_steady_clarity",
+      "from": [
+       -1.55,
+       1.2,
+       -2.6
+      ],
+      "to": [
+       -1.05,
+       1.1,
+       -2.95
+      ],
+      "look": [
+       0,
+       0.8,
+       -4.5
+      ],
+      "look_to": [
+       0,
+       0.84,
+       -4.75
+      ],
+      "fov": [
+       46,
+       38
+      ],
+      "over": 7.79,
+      "t": 6.59,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         0,
+         2.6,
+         -4.9
+        ]
+       }
+      ]
+     },
+     {
+      "id": "kind_of_okay",
+      "from": [
+       0.72,
+       1.14,
+       -4.62
+      ],
+      "to": [
+       0.64,
+       1.14,
+       -4.72
+      ],
+      "look": [
+       "maya",
+       0,
+       -0.02,
+       0
+      ],
+      "look_to": [
+       "maya",
+       0,
+       -0.01,
+       0
+      ],
+      "fov": [
+       31,
+       27
+      ],
+      "over": 7.13,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         0,
+         2.6,
+         -4.9
+        ],
+        "mood": "happy"
+       }
+      ]
+     }
+    ],
+    "16": [
+     {
+      "id": "it_dings",
+      "from": [
+       1.02,
+       1.24,
+       -4.05
+      ],
+      "to": [
+       1.16,
+       1.2,
+       -3.9
+      ],
+      "look": [
+       1.9,
+       0.9,
+       -1.5
+      ],
+      "look_to": [
+       1.9,
+       0.9,
+       -1.5
+      ],
+      "fov": [
+       36,
+       30
+      ],
+      "over": 3.18,
+      "t": 1.98,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "sfx": "vn_phone_buzz",
+        "level": 0.45,
+        "at_s": 0.5
+       },
+       {
+        "prop": "thinkpad_idle",
+        "gone": true,
+        "at_s": 0.55
+       },
+       {
+        "prop": "thinkpad_night",
+        "at_s": 0.55,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         0,
+         2.6,
+         -4.9
+        ]
+       },
+       {
+        "who": "maya",
+        "look": [
+         1.9,
+         0.9,
+         -1.5
+        ],
+        "at_s": 0.9
+       }
+      ]
+     },
+     {
+      "id": "she_turns_her_head",
+      "from": [
+       0.95,
+       1.05,
+       -3.85
+      ],
+      "to": [
+       0.9,
+       1.05,
+       -3.95
+      ],
+      "look": [
+       0,
+       0.84,
+       -4.9
+      ],
+      "look_to": [
+       0,
+       0.84,
+       -4.9
+      ],
+      "fov": [
+       36,
+       31
+      ],
+      "over": 2.78,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_idle",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         0,
+         2.6,
+         -4.9
+        ]
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0.25,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         1.9,
+         0.9,
+         -1.5
+        ],
+        "mood": "surprised"
+       }
+      ]
+     }
+    ],
+    "17": [
+     {
+      "id": "goes_to_the_desk",
+      "from": [
+       0.1,
+       1.5,
+       -1.25
+      ],
+      "to": [
+       0.35,
+       1.4,
+       -1.1
+      ],
+      "look": [
+       1.2,
+       1.0,
+       -2.9
+      ],
+      "look_to": [
+       1.7,
+       1.0,
+       -1.9
+      ],
+      "fov": [
+       50,
+       42
+      ],
+      "over": 4.45,
+      "t": 3.25,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_idle",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "walk",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0,
+         -3.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.5,
+        "to": [
+         1.66,
+         0,
+         -2.18
+        ],
+        "speed": 0.85,
+        "look": [
+         1.9,
+         0.9,
+         -1.5
+        ],
+        "then": {
+         "do": "stand",
+         "lean": 0.3,
+         "nod": 0.2,
+         "r": {
+          "at": [
+           1.5,
+           0.8,
+           -1.76
+          ],
+          "fingers": [
+           0.3,
+           -0.3,
+           0.9
+          ],
+          "palm": [
+           0,
+           -1,
+           0
+          ],
+          "pose": "flat",
+          "world": true
+         },
+         "l": {
+          "at": [
+           2.16,
+           0.8,
+           -1.76
+          ],
+          "fingers": [
+           -0.1,
+           -0.3,
+           0.9
+          ],
+          "palm": [
+           0,
+           -1,
+           0
+          ],
+          "pose": "flat",
+          "world": true
+         }
+        }
+       }
+      ]
+     },
+     {
+      "id": "sleep_kid",
+      "from": [
+       1.72,
+       1.17,
+       -2.02
+      ],
+      "to": [
+       1.78,
+       1.13,
+       -1.94
+      ],
+      "look": [
+       1.915,
+       0.905,
+       -1.45
+      ],
+      "look_to": [
+       1.92,
+       0.91,
+       -1.45
+      ],
+      "fov": [
+       36,
+       29
+      ],
+      "over": 6.48,
+      "t": 5.28,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_idle",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "here": false,
+        "at_s": 0
+       }
+      ]
+     },
+     {
+      "id": "holds_the_tempo",
+      "from": [
+       1.98,
+       1.06,
+       -0.92
+      ],
+      "to": [
+       1.94,
+       1.08,
+       -1.02
+      ],
+      "look": [
+       "maya",
+       0,
+       -0.1,
+       0
+      ],
+      "look_to": [
+       "maya",
+       0,
+       -0.07,
+       0
+      ],
+      "fov": [
+       40,
+       34
+      ],
+      "over": 5.26,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_idle",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "stand",
+        "at_s": 0,
+        "at": [
+         1.66,
+         0,
+         -2.18
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.12,
+        "look": [
+         1.92,
+         0.9,
+         -1.5
+        ],
+        "lean": 0.3,
+        "nod": 0.2,
+        "r": {
+         "at": [
+          1.5,
+          0.8,
+          -1.76
+         ],
+         "fingers": [
+          0.3,
+          -0.3,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "flat",
+         "world": true
+        },
+        "l": {
+         "at": [
+          2.16,
+          0.8,
+          -1.76
+         ],
+         "fingers": [
+          -0.1,
+          -0.3,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "flat",
+         "world": true
+        }
+       }
+      ]
+     }
+    ],
+    "18": [
+     {
+      "id": "she_has_known_for_a_week",
+      "from": [
+       1.76,
+       1.13,
+       -1.92
+      ],
+      "to": [
+       1.8,
+       1.08,
+       -1.84
+      ],
+      "look": [
+       1.92,
+       0.9,
+       -1.45
+      ],
+      "look_to": [
+       1.92,
+       0.895,
+       -1.45
+      ],
+      "fov": [
+       33,
+       26
+      ],
+      "over": 5.98,
+      "t": 4.78,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_idle",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "here": false,
+        "at_s": 0
+       },
+       {
+        "sfx": "vn_phone_buzz",
+        "level": 0.4,
+        "at_s": 0.05
+       }
+      ]
+     },
+     {
+      "id": "please_be_kind_to_her",
+      "from": [
+       1.36,
+       1.16,
+       -1.12
+      ],
+      "to": [
+       1.42,
+       1.15,
+       -1.2
+      ],
+      "look": [
+       "maya",
+       0,
+       -0.07,
+       0
+      ],
+      "look_to": [
+       "maya",
+       0,
+       -0.05,
+       0
+      ],
+      "fov": [
+       36,
+       30
+      ],
+      "over": 5.18,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_idle",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "stand",
+        "at_s": 0,
+        "at": [
+         1.66,
+         0,
+         -2.18
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.12,
+        "look": [
+         1.92,
+         0.9,
+         -1.5
+        ],
+        "lean": 0.3,
+        "nod": 0.2,
+        "r": {
+         "at": [
+          1.5,
+          0.8,
+          -1.76
+         ],
+         "fingers": [
+          0.3,
+          -0.3,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "flat",
+         "world": true
+        },
+        "l": {
+         "at": [
+          2.16,
+          0.8,
+          -1.76
+         ],
+         "fingers": [
+          -0.1,
+          -0.3,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "flat",
+         "world": true
+        },
+        "mood": "surprised"
+       },
+       {
+        "who": "maya",
+        "do": "stand",
+        "at_s": 2.6,
+        "yaw": 0.12,
+        "look": [
+         1.92,
+         0.9,
+         -1.5
+        ],
+        "lean": 0.3,
+        "nod": 0.2,
+        "r": {
+         "at": [
+          1.5,
+          0.8,
+          -1.76
+         ],
+         "fingers": [
+          0.3,
+          -0.3,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "flat",
+         "world": true
+        },
+        "l": {
+         "at": [
+          2.16,
+          0.8,
+          -1.76
+         ],
+         "fingers": [
+          -0.1,
+          -0.3,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "flat",
+         "world": true
+        },
+        "mood": "sad"
+       }
+      ]
+     }
+    ],
+    "19": [
+     {
+      "id": "ft",
+      "from": [
+       1.83,
+       1.05,
+       -1.79
+      ],
+      "to": [
+       1.85,
+       1.02,
+       -1.74
+      ],
+      "look": [
+       1.925,
+       0.875,
+       -1.45
+      ],
+      "look_to": [
+       1.925,
+       0.875,
+       -1.45
+      ],
+      "fov": [
+       26,
+       23
+      ],
+      "over": 2.36,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_idle",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "here": false,
+        "at_s": 0
+       }
+      ]
+     }
+    ],
+    "20": [
+     {
+      "id": "she_reads_it",
+      "from": [
+       1.52,
+       1.16,
+       -0.92
+      ],
+      "to": [
+       1.5,
+       1.17,
+       -1.02
+      ],
+      "look": [
+       "maya",
+       0,
+       -0.08,
+       0
+      ],
+      "look_to": [
+       "maya",
+       0,
+       -0.05,
+       0
+      ],
+      "fov": [
+       36,
+       31
+      ],
+      "over": 3.86,
+      "t": 2.66,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_idle",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "stand",
+        "at_s": 0,
+        "at": [
+         1.66,
+         0,
+         -2.18
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.12,
+        "look": [
+         1.92,
+         0.9,
+         -1.5
+        ],
+        "lean": 0.3,
+        "nod": 0.2,
+        "r": {
+         "at": [
+          1.5,
+          0.8,
+          -1.76
+         ],
+         "fingers": [
+          0.3,
+          -0.3,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "flat",
+         "world": true
+        },
+        "l": {
+         "at": [
+          2.16,
+          0.8,
+          -1.76
+         ],
+         "fingers": [
+          -0.1,
+          -0.3,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "flat",
+         "world": true
+        },
+        "mood": "sad"
+       },
+       {
+        "who": "maya",
+        "do": "stand",
+        "at_s": 1.9,
+        "yaw": 0.12,
+        "look": [
+         -0.2,
+         1.2,
+         -0.3
+        ],
+        "lean": 0.02,
+        "nod": 0,
+        "r": {
+         "at": [
+          -0.22,
+          0.8,
+          0.1
+         ],
+         "fingers": [
+          0,
+          -1,
+          0.1
+         ],
+         "palm": [
+          1,
+          0,
+          0
+         ],
+         "pose": "easy"
+        },
+        "l": {
+         "at": [
+          0.22,
+          0.8,
+          0.1
+         ],
+         "fingers": [
+          0,
+          -1,
+          0.1
+         ],
+         "palm": [
+          -1,
+          0,
+          0
+         ],
+         "pose": "easy"
+        }
+       }
+      ]
+     },
+     {
+      "id": "to_her_door",
+      "from": [
+       -1.1,
+       1.55,
+       -3.1
+      ],
+      "to": [
+       -0.8,
+       1.52,
+       -2.6
+      ],
+      "look": [
+       0.9,
+       1.05,
+       -1.4
+      ],
+      "look_to": [
+       0.1,
+       1.05,
+       -0.4
+      ],
+      "fov": [
+       48,
+       42
+      ],
+      "over": 4.53,
+      "t": 3.33,
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "thinkpad_idle",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "who": "maya",
+        "do": "walk",
+        "at_s": 0,
+        "at": [
+         1.35,
+         0,
+         -2.05
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -0.9,
+        "to": [
+         0.02,
+         0,
+         -0.66
+        ],
+        "speed": 0.85,
+        "look": [
+         0.1,
+         1.0,
+         0
+        ],
+        "then": {
+         "do": "stand",
+         "r": {
+          "at": [
+           0.26,
+           0.97,
+           -0.17
+          ],
+          "fingers": [
+           0,
+           0.1,
+           1
+          ],
+          "palm": [
+           0.2,
+           -0.95,
+           0
+          ],
+          "pose": "grip",
+          "world": true
+         }
+        }
+       }
+      ]
+     },
+     {
+      "id": "just_an_inch",
+      "from": [
+       -0.95,
+       1.36,
+       -3.25
+      ],
+      "to": [
+       -1.2,
+       1.34,
+       -2.9
+      ],
+      "look": [
+       -3.0,
+       1.15,
+       -1.75
+      ],
+      "look_to": [
+       -3.05,
+       1.2,
+       -1.85
+      ],
+      "fov": [
+       38,
+       30
+      ],
+      "over": 4.86,
+      "wing": "gran",
+      "cues": [
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 90
+       },
+       {
+        "who": "maya",
+        "here": false,
+        "at_s": 0
+       },
+       {
+        "sfx": "vn_door_open",
+        "level": 0.25,
+        "at_s": 0.7
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0.7,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 84,
+        "slide": 1.6
+       }
+      ]
+     }
+    ]
+   },
+   "phone_in_hand": "box"
+  },
+  {
+   "from": 21,
+   "beats": {
+    "24": [
+     {
+      "id": "awake_in_the_dark",
+      "from": [
+       -2.35,
+       1.45,
+       -2.0
+      ],
+      "to": [
+       -1.55,
+       1.35,
+       -2.45
+      ],
+      "look": [
+       0.9,
+       0.95,
+       -4.1
+      ],
+      "look_to": [
+       1.0,
+       0.95,
+       -4.2
+      ],
+      "fov": [
+       44,
+       36
+      ],
+      "over": 2.4,
+      "t": 1.2,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 84
+       },
+       {
+        "who": "maya",
+        "here": false,
+        "at_s": 0
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": [
+         -3.0,
+         1.4,
+         -1.7
+        ],
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          1.02,
+          0.66,
+          -3.62
+         ],
+         "fingers": [
+          0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.24,
+          0.67,
+          -3.6
+         ],
+         "fingers": [
+          -0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     },
+     {
+      "id": "a_line_of_light",
+      "from": [
+       1.55,
+       1.06,
+       -3.02
+      ],
+      "to": [
+       1.46,
+       1.07,
+       -3.16
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.06,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       36,
+       30
+      ],
+      "over": 2.28,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 84
+       },
+       {
+        "who": "maya",
+        "here": false,
+        "at_s": 0
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": [
+         -3.0,
+         1.4,
+         -1.7
+        ],
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          1.02,
+          0.66,
+          -3.62
+         ],
+         "fingers": [
+          0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.24,
+          0.67,
+          -3.6
+         ],
+         "fingers": [
+          -0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     }
+    ],
+    "25": [
+     {
+      "id": "waiting_for_this_knock",
+      "from": [
+       1.98,
+       1.2,
+       -4.3
+      ],
+      "to": [
+       1.94,
+       1.18,
+       -4.1
+      ],
+      "look": [
+       -2.2,
+       1.05,
+       -1.9
+      ],
+      "look_to": [
+       -2.5,
+       1.1,
+       -1.8
+      ],
+      "fov": [
+       46,
+       38
+      ],
+      "over": 6.32,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 84
+       },
+       {
+        "who": "maya",
+        "here": false,
+        "at_s": 0
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": [
+         -3.0,
+         1.4,
+         -1.7
+        ],
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          1.02,
+          0.66,
+          -3.62
+         ],
+         "fingers": [
+          0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.24,
+          0.67,
+          -3.6
+         ],
+         "fingers": [
+          -0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     }
+    ],
+    "26": [
+     {
+      "id": "maya_honey",
+      "from": [
+       0.55,
+       1.12,
+       -3.2
+      ],
+      "to": [
+       0.62,
+       1.11,
+       -3.3
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.04,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.04,
+       0
+      ],
+      "fov": [
+       31,
+       28
+      ],
+      "over": 2.75,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 84
+       },
+       {
+        "who": "maya",
+        "here": false,
+        "at_s": 0
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": [
+         -3.0,
+         1.4,
+         -1.7
+        ],
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "happy",
+        "r": {
+         "at": [
+          1.02,
+          0.66,
+          -3.62
+         ],
+         "fingers": [
+          0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.24,
+          0.67,
+          -3.6
+         ],
+         "fingers": [
+          -0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     }
+    ],
+    "27": [
+     {
+      "id": "youre_up",
+      "from": [
+       -1.25,
+       1.44,
+       -2.3
+      ],
+      "to": [
+       -1.42,
+       1.44,
+       -2.24
+      ],
+      "look": [
+       "maya",
+       0,
+       -0.1,
+       0
+      ],
+      "look_to": [
+       "maya",
+       0,
+       -0.07,
+       0
+      ],
+      "fov": [
+       36,
+       31
+      ],
+      "over": 3.72,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 72
+       },
+       {
+        "who": "maya",
+        "do": "stand",
+        "at_s": 0,
+        "at": [
+         -3.3,
+         0,
+         -1.62
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 1.75,
+        "look": "grandmother",
+        "l": {
+         "at": [
+          -3.05,
+          1.02,
+          -1.9
+         ],
+         "fingers": [
+          0.2,
+          0.9,
+          0.2
+         ],
+         "palm": [
+          1,
+          0,
+          0.2
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          1.02,
+          0.66,
+          -3.62
+         ],
+         "fingers": [
+          0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.24,
+          0.67,
+          -3.6
+         ],
+         "fingers": [
+          -0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0.3,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 40,
+        "slide": 1.2
+       }
+      ]
+     }
+    ],
+    "28": [
+     {
+      "id": "come_in_here",
+      "from": [
+       1.62,
+       1.08,
+       -3.1
+      ],
+      "to": [
+       1.56,
+       1.08,
+       -3.18
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.05,
+       0
+      ],
+      "fov": [
+       32,
+       29
+      ],
+      "over": 2.44,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "maya",
+        "do": "stand",
+        "at_s": 0,
+        "at": [
+         -2.7,
+         0,
+         -1.9
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 2.0,
+        "look": "grandmother"
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "happy",
+        "r": {
+         "at": [
+          0.72,
+          0.68,
+          -3.7
+         ],
+         "fingers": [
+          -0.7,
+          -0.1,
+          0.5
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true,
+         "takes": 0.8
+        },
+        "l": {
+         "at": [
+          1.24,
+          0.67,
+          -3.6
+         ],
+         "fingers": [
+          -0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     }
+    ],
+    "29": [
+     {
+      "id": "maya_goes_in",
+      "from": [
+       1.2,
+       1.72,
+       -1.25
+      ],
+      "to": [
+       1.05,
+       1.5,
+       -1.75
+      ],
+      "look": [
+       -1.4,
+       0.95,
+       -2.4
+      ],
+      "look_to": [
+       0.4,
+       0.85,
+       -3.4
+      ],
+      "fov": [
+       54,
+       44
+      ],
+      "over": 3.36,
+      "t": 2.16,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          1.02,
+          0.66,
+          -3.62
+         ],
+         "fingers": [
+          0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.24,
+          0.67,
+          -3.6
+         ],
+         "fingers": [
+          -0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "maya",
+        "do": "walk",
+        "at_s": 0,
+        "at": [
+         -2.35,
+         0,
+         -2.05
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 1.9,
+        "to": [
+         0.1,
+         0,
+         -3.36
+        ],
+        "speed": 0.95,
+        "look": "grandmother"
+       }
+      ]
+     },
+     {
+      "id": "the_edge_of_the_bed",
+      "from": [
+       -1.2,
+       1.12,
+       -4.35
+      ],
+      "to": [
+       -0.95,
+       1.08,
+       -4.3
+      ],
+      "look": [
+       0.75,
+       0.88,
+       -3.75
+      ],
+      "look_to": [
+       0.8,
+       0.9,
+       -3.8
+      ],
+      "fov": [
+       42,
+       36
+      ],
+      "over": 3.14,
+      "t": 1.94,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          1.02,
+          0.66,
+          -3.62
+         ],
+         "fingers": [
+          0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.24,
+          0.67,
+          -3.6
+         ],
+         "fingers": [
+          -0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "maya",
+        "do": "stand",
+        "at_s": 0,
+        "at": [
+         0.42,
+         0,
+         -3.44
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.3,
+        "look": "grandmother",
+        "rise": 1.4
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0.15,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        },
+        "rise": 1.4
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 1.5,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     },
+     {
+      "id": "takes_her_hand",
+      "from": [
+       0.36,
+       1.02,
+       -4.3
+      ],
+      "to": [
+       0.42,
+       0.96,
+       -4.22
+      ],
+      "look": [
+       0.92,
+       0.68,
+       -3.84
+      ],
+      "look_to": [
+       0.94,
+       0.68,
+       -3.84
+      ],
+      "fov": [
+       34,
+       27
+      ],
+      "over": 3.14,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          1.02,
+          0.66,
+          -3.62
+         ],
+         "fingers": [
+          0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.24,
+          0.67,
+          -3.6
+         ],
+         "fingers": [
+          -0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0.35,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true,
+         "takes": 1.1
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     }
+    ],
+    "30": [
+     {
+      "id": "waiting_to_tell_you",
+      "from": [
+       1.58,
+       1.08,
+       -3.06
+      ],
+      "to": [
+       1.46,
+       1.08,
+       -3.2
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       34,
+       29
+      ],
+      "over": 4.45,
+      "t": 3.25,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "sad",
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     },
+     {
+      "id": "two_of_them",
+      "from": [
+       -1.05,
+       1.28,
+       -4.45
+      ],
+      "to": [
+       -0.8,
+       1.24,
+       -4.52
+      ],
+      "look": [
+       0.88,
+       1.02,
+       -3.9
+      ],
+      "look_to": [
+       0.9,
+       1.03,
+       -3.9
+      ],
+      "fov": [
+       43,
+       38
+      ],
+      "over": 3.8,
+      "t": 2.6,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     },
+     {
+      "id": "sorry_it_took_so_long",
+      "from": [
+       1.3,
+       1.1,
+       -3.02
+      ],
+      "to": [
+       1.26,
+       1.1,
+       -3.14
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       31,
+       27
+      ],
+      "over": 3.8,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "sad",
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     }
+    ],
+    "31": [
+     {
+      "id": "its_okay",
+      "from": [
+       0.4,
+       1.24,
+       -4.66
+      ],
+      "to": [
+       0.46,
+       1.22,
+       -4.52
+      ],
+      "look": [
+       "maya",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "maya",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       34,
+       29
+      ],
+      "over": 5.0,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        },
+        "mood": "happy"
+       }
+      ]
+     }
+    ],
+    "32": [
+     {
+      "id": "its_not_honey",
+      "from": [
+       1.46,
+       1.08,
+       -3.2
+      ],
+      "to": [
+       1.4,
+       1.08,
+       -3.24
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       30,
+       27
+      ],
+      "over": 3.56,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "happy",
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     }
+    ],
+    "33": [
+     {
+      "id": "they_sit_in_the_dark",
+      "from": [
+       -2.3,
+       1.55,
+       -0.95
+      ],
+      "to": [
+       -1.75,
+       1.42,
+       -1.45
+      ],
+      "look": [
+       0.5,
+       0.85,
+       -3.8
+      ],
+      "look_to": [
+       0.6,
+       0.85,
+       -3.85
+      ],
+      "fov": [
+       50,
+       42
+      ],
+      "over": 3.5,
+      "t": 2.3,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       }
+      ]
+     },
+     {
+      "id": "her_hand_on_her_hand",
+      "from": [
+       0.3,
+       0.94,
+       -4.22
+      ],
+      "to": [
+       0.4,
+       0.9,
+       -4.14
+      ],
+      "look": [
+       0.93,
+       0.69,
+       -3.84
+      ],
+      "look_to": [
+       0.93,
+       0.69,
+       -3.84
+      ],
+      "fov": [
+       30,
+       25
+      ],
+      "over": 3.27,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": [
+         0.93,
+         0.665,
+         -3.84
+        ],
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": [
+         0.93,
+         0.665,
+         -3.84
+        ],
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       }
+      ]
+     }
+    ],
+    "34": [
+     {
+      "id": "men_in_this_house",
+      "from": [
+       1.66,
+       1.14,
+       -3.0
+      ],
+      "to": [
+       1.52,
+       1.12,
+       -3.14
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       36,
+       30
+      ],
+      "over": 7.5,
+      "t": 6.3,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "serious",
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     },
+     {
+      "id": "whose_purpose_is_good",
+      "from": [
+       1.92,
+       1.34,
+       -4.62
+      ],
+      "to": [
+       1.84,
+       1.3,
+       -4.56
+      ],
+      "look": [
+       "maya",
+       0,
+       -0.12,
+       0
+      ],
+      "look_to": [
+       "maya",
+       0,
+       -0.08,
+       0
+      ],
+      "fov": [
+       40,
+       33
+      ],
+      "over": 6.87,
+      "t": 5.67,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        },
+        "mood": "nervous"
+       }
+      ]
+     },
+     {
+      "id": "let_me_do_the_talking",
+      "from": [
+       0.2,
+       1.2,
+       -4.1
+      ],
+      "to": [
+       0.3,
+       1.19,
+       -4.12
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       32,
+       27
+      ],
+      "over": 7.5,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "serious",
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     }
+    ],
+    "35": [
+     {
+      "id": "okay_yes",
+      "from": [
+       0.52,
+       1.22,
+       -4.7
+      ],
+      "to": [
+       0.56,
+       1.21,
+       -4.6
+      ],
+      "look": [
+       "maya",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "maya",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       32,
+       28
+      ],
+      "over": 3.87,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        },
+        "mood": "nervous"
+       }
+      ]
+     }
+    ],
+    "36": [
+     {
+      "id": "good_girl",
+      "from": [
+       1.34,
+       1.09,
+       -3.1
+      ],
+      "to": [
+       1.3,
+       1.09,
+       -3.18
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       29,
+       27
+      ],
+      "over": 2.35,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "happy",
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     }
+    ],
+    "37": [
+     {
+      "id": "tuned_to_1776",
+      "from": [
+       0.55,
+       1.18,
+       -2.35
+      ],
+      "to": [
+       0.8,
+       1.12,
+       -2.05
+      ],
+      "look": [
+       1.85,
+       0.95,
+       -1.3
+      ],
+      "look_to": [
+       1.9,
+       0.93,
+       -1.2
+      ],
+      "fov": [
+       44,
+       35
+      ],
+      "over": 5.91,
+      "t": 4.71,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": [
+         1.85,
+         0.95,
+         -1.3
+        ],
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       }
+      ]
+     },
+     {
+      "id": "not_a_real_station",
+      "from": [
+       0.4,
+       1.24,
+       -4.66
+      ],
+      "to": [
+       0.44,
+       1.23,
+       -4.56
+      ],
+      "look": [
+       "maya",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "maya",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       34,
+       29
+      ],
+      "over": 5.91,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        },
+        "mood": "neutral"
+       }
+      ]
+     }
+    ],
+    "38": [
+     {
+      "id": "a_small_silence",
+      "from": [
+       1.44,
+       1.07,
+       -3.12
+      ],
+      "to": [
+       1.42,
+       1.07,
+       -3.16
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       29,
+       27
+      ],
+      "over": 2.59,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": [
+         1.85,
+         0.95,
+         -1.3
+        ],
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "sad",
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     }
+    ],
+    "39": [
+     {
+      "id": "your_grandfather_put_it_there",
+      "from": [
+       1.58,
+       1.08,
+       -3.06
+      ],
+      "to": [
+       1.5,
+       1.08,
+       -3.16
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       35,
+       30
+      ],
+      "over": 7.17,
+      "t": 5.97,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "neutral",
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     },
+     {
+      "id": "he_taught_me",
+      "from": [
+       1.15,
+       1.1,
+       -2.25
+      ],
+      "to": [
+       1.38,
+       1.05,
+       -1.95
+      ],
+      "look": [
+       1.84,
+       0.92,
+       -1.25
+      ],
+      "look_to": [
+       1.86,
+       0.91,
+       -1.22
+      ],
+      "fov": [
+       40,
+       31
+      ],
+      "over": 5.97,
+      "t": 4.77,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": [
+         1.85,
+         0.95,
+         -1.3
+        ],
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": [
+         1.85,
+         0.95,
+         -1.3
+        ],
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       }
+      ]
+     },
+     {
+      "id": "linda_one_day",
+      "from": [
+       -0.8,
+       1.24,
+       -4.1
+      ],
+      "to": [
+       -0.55,
+       1.2,
+       -4.16
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.1,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.06,
+       0
+      ],
+      "fov": [
+       40,
+       33
+      ],
+      "over": 6.57,
+      "t": 5.37,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": [
+         1.85,
+         1.0,
+         -1.3
+        ],
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "happy",
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 2.6,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       }
+      ]
+     },
+     {
+      "id": "know_what_to_do",
+      "from": [
+       0.2,
+       1.2,
+       -4.1
+      ],
+      "to": [
+       0.3,
+       1.19,
+       -4.12
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       31,
+       26
+      ],
+      "over": 6.57,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "happy",
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     }
+    ],
+    "40": [
+     {
+      "id": "my_grandfather",
+      "from": [
+       0.5,
+       1.21,
+       -4.62
+      ],
+      "to": [
+       0.5,
+       1.21,
+       -4.62
+      ],
+      "look": [
+       "maya",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "maya",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       30,
+       28
+      ],
+      "over": 2.52,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        },
+        "mood": "surprised"
+       }
+      ]
+     }
+    ],
+    "41": [
+     {
+      "id": "your_grandfather",
+      "from": [
+       1.38,
+       1.08,
+       -3.14
+      ],
+      "to": [
+       1.38,
+       1.08,
+       -3.14
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       29,
+       27
+      ],
+      "over": 2.52,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "neutral",
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     }
+    ],
+    "42": [
+     {
+      "id": "out_of",
+      "from": [
+       1.72,
+       1.22,
+       -4.4
+      ],
+      "to": [
+       1.66,
+       1.21,
+       -4.36
+      ],
+      "look": [
+       "maya",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "maya",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       33,
+       29
+      ],
+      "over": 5.0,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        },
+        "mood": "nervous"
+       }
+      ]
+     }
+    ],
+    "43": [
+     {
+      "id": "quiet_for_a_moment",
+      "from": [
+       1.5,
+       1.05,
+       -3.1
+      ],
+      "to": [
+       1.44,
+       1.06,
+       -3.18
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       30,
+       26
+      ],
+      "over": 3.56,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": [
+         0.95,
+         0.7,
+         -3.8
+        ],
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "sad",
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     }
+    ],
+    "44": [
+     {
+      "id": "a_photographer",
+      "from": [
+       1.44,
+       1.06,
+       -3.18
+      ],
+      "to": [
+       1.36,
+       1.07,
+       -3.28
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       29,
+       24
+      ],
+      "over": 6.02,
+      "t": 4.82,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "sad",
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     },
+     {
+      "id": "a_picture_he_should_not_have_taken",
+      "from": [
+       1.36,
+       1.42,
+       -3.3
+      ],
+      "to": [
+       1.4,
+       1.6,
+       -3.8
+      ],
+      "look": [
+       1.36,
+       1.52,
+       -4.86
+      ],
+      "look_to": [
+       1.4,
+       1.7,
+       -4.86
+      ],
+      "fov": [
+       42,
+       30
+      ],
+      "over": 5.54,
+      "t": 4.34,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "sad",
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       }
+      ]
+     },
+     {
+      "id": "fifteen_years",
+      "from": [
+       0.2,
+       1.2,
+       -4.1
+      ],
+      "to": [
+       0.3,
+       1.19,
+       -4.12
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       29,
+       24
+      ],
+      "over": 5.54,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "sad",
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     }
+    ],
+    "45": [
+     {
+      "id": "stares_at_her",
+      "from": [
+       0.46,
+       1.22,
+       -4.6
+      ],
+      "to": [
+       0.5,
+       1.215,
+       -4.52
+      ],
+      "look": [
+       "maya",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "maya",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       30,
+       26
+      ],
+      "over": 3.25,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        },
+        "mood": "surprised"
+       }
+      ]
+     }
+    ],
+    "46": [
+     {
+      "id": "go_to_sleep_honey",
+      "from": [
+       1.58,
+       1.08,
+       -3.06
+      ],
+      "to": [
+       1.46,
+       1.08,
+       -3.2
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       34,
+       30
+      ],
+      "over": 5.92,
+      "t": 4.72,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "happy",
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     },
+     {
+      "id": "a_lot_you_need_to_know",
+      "from": [
+       -1.15,
+       1.3,
+       -4.0
+      ],
+      "to": [
+       -0.92,
+       1.26,
+       -4.1
+      ],
+      "look": [
+       0.9,
+       1.03,
+       -3.9
+      ],
+      "look_to": [
+       0.92,
+       1.05,
+       -3.95
+      ],
+      "fov": [
+       41,
+       35
+      ],
+      "over": 5.45,
+      "t": 4.25,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       }
+      ]
+     },
+     {
+      "id": "i_am_still_afraid",
+      "from": [
+       0.2,
+       1.2,
+       -4.1
+      ],
+      "to": [
+       0.3,
+       1.19,
+       -4.12
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       30,
+       26
+      ],
+      "over": 5.45,
+      "t": 4.25,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "sad",
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     },
+     {
+      "id": "done_pretending",
+      "from": [
+       1.4,
+       1.08,
+       -3.14
+      ],
+      "to": [
+       1.34,
+       1.08,
+       -3.2
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       29,
+       26
+      ],
+      "over": 4.5,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "serious",
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     }
+    ],
+    "47": [
+     {
+      "id": "grandma",
+      "from": [
+       0.48,
+       1.22,
+       -4.62
+      ],
+      "to": [
+       0.48,
+       1.22,
+       -4.62
+      ],
+      "look": [
+       "maya",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "maya",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       31,
+       29
+      ],
+      "over": 2.75,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        },
+        "mood": "sad"
+       }
+      ]
+     }
+    ],
+    "48": [
+     {
+      "id": "yes_honey",
+      "from": [
+       1.36,
+       1.08,
+       -3.16
+      ],
+      "to": [
+       1.36,
+       1.08,
+       -3.16
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       29,
+       27
+      ],
+      "over": 2.59,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "happy",
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     }
+    ],
+    "49": [
+     {
+      "id": "i_love_you",
+      "from": [
+       0.52,
+       1.215,
+       -4.6
+      ],
+      "to": [
+       0.55,
+       1.21,
+       -4.54
+      ],
+      "look": [
+       "maya",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "maya",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       29,
+       26
+      ],
+      "over": 2.35,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        },
+        "mood": "happy"
+       }
+      ]
+     }
+    ],
+    "50": [
+     {
+      "id": "i_love_you_too",
+      "from": [
+       1.34,
+       1.08,
+       -3.18
+      ],
+      "to": [
+       1.3,
+       1.08,
+       -3.24
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       29,
+       26
+      ],
+      "over": 3.87,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.74,
+         0,
+         -3.56
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -2.5,
+        "look": "grandmother",
+        "seat": 0.6,
+        "feet_out": 0.2,
+        "r": {
+         "at": [
+          0.93,
+          0.665,
+          -3.84
+         ],
+         "fingers": [
+          0.72,
+          -0.05,
+          -0.6
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.13,
+          0.66,
+          0.36
+         ],
+         "fingers": [
+          -0.3,
+          -0.1,
+          0.9
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy"
+        }
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "happy",
+        "r": {
+         "at": [
+          0.96,
+          0.71,
+          -3.85
+         ],
+         "fingers": [
+          -0.75,
+          -0.08,
+          0.55
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.22,
+          0.67,
+          -3.66
+         ],
+         "fingers": [
+          -0.6,
+          -0.05,
+          0.7
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     }
+    ],
+    "51": [
+     {
+      "id": "on_the_forehead",
+      "from": [
+       1.1,
+       1.22,
+       -2.75
+      ],
+      "to": [
+       1.08,
+       1.2,
+       -2.95
+      ],
+      "look": [
+       0.9,
+       1.14,
+       -4.3
+      ],
+      "look_to": [
+       0.95,
+       1.14,
+       -4.3
+      ],
+      "fov": [
+       40,
+       34
+      ],
+      "over": 3.5,
+      "t": 2.3,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 28
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": [
+         0.3,
+         0.9,
+         -3.6
+        ],
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "happy",
+        "r": {
+         "at": [
+          1.02,
+          0.66,
+          -3.62
+         ],
+         "fingers": [
+          0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.24,
+          0.67,
+          -3.6
+         ],
+         "fingers": [
+          -0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "maya",
+        "do": "stand",
+        "at_s": 0,
+        "at": [
+         0.36,
+         0,
+         -4.06
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 1.85,
+        "look": "grandmother"
+       },
+       {
+        "who": "maya",
+        "do": "stand",
+        "at_s": 0.35,
+        "yaw": 1.85,
+        "look": "grandmother",
+        "lean": 0.62,
+        "r": {
+         "at": [
+          0.72,
+          0.66,
+          -3.92
+         ],
+         "fingers": [
+          0.6,
+          -0.2,
+          0.5
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "flat",
+         "world": true
+        },
+        "l": {
+         "at": [
+          0.66,
+          0.8,
+          -4.4
+         ],
+         "fingers": [
+          0.7,
+          0.0,
+          -0.4
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       }
+      ]
+     },
+     {
+      "id": "goes_back_to_her_room",
+      "from": [
+       1.55,
+       1.48,
+       -4.45
+      ],
+      "to": [
+       1.42,
+       1.44,
+       -4.25
+      ],
+      "look": [
+       -1.2,
+       1.0,
+       -2.5
+      ],
+      "look_to": [
+       -2.9,
+       1.0,
+       -1.7
+      ],
+      "fov": [
+       50,
+       40
+      ],
+      "over": 3.5,
+      "t": 2.3,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 20
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": "maya",
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "r": {
+         "at": [
+          1.02,
+          0.66,
+          -3.62
+         ],
+         "fingers": [
+          0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.24,
+          0.67,
+          -3.6
+         ],
+         "fingers": [
+          -0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "who": "maya",
+        "do": "walk",
+        "at_s": 0,
+        "at": [
+         -0.6,
+         0,
+         -3.0
+        ],
+        "now": true,
+        "here": true,
+        "yaw": -1.1,
+        "to": [
+         -2.55,
+         0,
+         -1.72
+        ],
+        "speed": 0.95,
+        "look": [
+         -3.0,
+         1.4,
+         -1.7
+        ],
+        "then": {
+         "do": "walk",
+         "to": [
+          -3.9,
+          0,
+          -1.55
+         ],
+         "speed": 0.9
+        }
+       }
+      ]
+     },
+     {
+      "id": "the_light_goes_thin",
+      "from": [
+       1.66,
+       1.12,
+       -3.02
+      ],
+      "to": [
+       1.52,
+       1.1,
+       -3.14
+      ],
+      "look": [
+       "grandmother",
+       0,
+       -0.05,
+       0
+      ],
+      "look_to": [
+       "grandmother",
+       0,
+       -0.03,
+       0
+      ],
+      "fov": [
+       36,
+       30
+      ],
+      "over": 3.04,
+      "cues": [
+       {
+        "prop": "caldwell_photos",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 40
+       },
+       {
+        "prop": "panel_door",
+        "at_s": 0.4,
+        "at": [
+         -3.0,
+         0,
+         -1.11
+        ],
+        "yaw": 86,
+        "slide": 1.8
+       },
+       {
+        "who": "maya",
+        "here": false,
+        "at_s": 0
+       },
+       {
+        "who": "grandmother",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         1.1,
+         0,
+         -3.98
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "look": [
+         -3.0,
+         1.4,
+         -1.7
+        ],
+        "top": 0.47,
+        "rise": 0.62,
+        "up": 0.14,
+        "mood": "happy",
+        "r": {
+         "at": [
+          1.02,
+          0.66,
+          -3.62
+         ],
+         "fingers": [
+          0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        },
+        "l": {
+         "at": [
+          1.24,
+          0.67,
+          -3.6
+         ],
+         "fingers": [
+          -0.5,
+          -0.05,
+          0.8
+         ],
+         "palm": [
+          0,
+          -1,
+          0
+         ],
+         "pose": "easy",
+         "world": true
+        }
+       },
+       {
+        "sfx": "vn_door_close",
+        "level": 0.2,
+        "at_s": 2.0
+       }
+      ]
+     }
+    ]
+   },
+   "set": "radio_room_night",
+   "phone_in_hand": "box"
+  },
+  {
+   "from": 53,
+   "beats": {
+    "53": [
+     {
+      "id": "not_in_the_notebook",
+      "from": [
+       1.1,
+       1.36,
+       -2.3
+      ],
+      "to": [
+       1.28,
+       1.26,
+       -2.08
+      ],
+      "look": [
+       1.62,
+       0.84,
+       -1.45
+      ],
+      "look_to": [
+       1.58,
+       0.84,
+       -1.42
+      ],
+      "fov": [
+       44,
+       37
+      ],
+      "over": 3.91,
+      "t": 2.71,
+      "cues": [
+       {
+        "lamp": 0,
+        "level": 0,
+        "at_s": 0
+       },
+       {
+        "lamp": 1,
+        "level": 1,
+        "at_s": 0
+       },
+       {
+        "lamp": 2,
+        "level": 0.45,
+        "at_s": 0
+       },
+       {
+        "lamp": 3,
+        "level": 0.0,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_shut",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.4,
+         0,
+         -4.6
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 1.5708,
+        "look": [
+         0.95,
+         0.8,
+         -5.0
+        ],
+        "seat": 0.66,
+        "feet_out": 0.2
+       }
+      ]
+     },
+     {
+      "id": "turns_off_the_lamp",
+      "from": [
+       1.8,
+       1.28,
+       -3.7
+      ],
+      "to": [
+       1.7,
+       1.24,
+       -3.82
+      ],
+      "look": [
+       0.62,
+       0.98,
+       -4.8
+      ],
+      "look_to": [
+       0.64,
+       0.98,
+       -4.8
+      ],
+      "fov": [
+       46,
+       41
+      ],
+      "over": 4.93,
+      "cues": [
+       {
+        "lamp": 0,
+        "level": 0,
+        "at_s": 0
+       },
+       {
+        "lamp": 1,
+        "level": 1,
+        "at_s": 0
+       },
+       {
+        "lamp": 2,
+        "level": 0.45,
+        "at_s": 0
+       },
+       {
+        "lamp": 3,
+        "level": 0.0,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_shut",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0,
+        "at": [
+         0.4,
+         0,
+         -4.6
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 1.5708,
+        "look": [
+         0.95,
+         0.8,
+         -5.0
+        ],
+        "seat": 0.66,
+        "feet_out": 0.2
+       },
+       {
+        "who": "maya",
+        "do": "sit",
+        "at_s": 0.3,
+        "yaw": 1.5708,
+        "look": [
+         0.95,
+         0.75,
+         -5.05
+        ],
+        "lean": 0.22,
+        "l": {
+         "at": [
+          0.89,
+          0.66,
+          -5.02
+         ],
+         "fingers": [
+          0.75,
+          -0.1,
+          -0.65
+         ],
+         "palm": [
+          0,
+          -0.3,
+          0.9
+         ],
+         "pose": "press",
+         "world": true,
+         "takes": 0.9
+        },
+        "seat": 0.66,
+        "feet_out": 0.2
+       },
+       {
+        "sfx": "vn_light_switch",
+        "level": 0.5,
+        "at_s": 1.45
+       },
+       {
+        "lamp": 1,
+        "level": 0.0,
+        "over": 0.12,
+        "at_s": 1.5
+       },
+       {
+        "lamp": 2,
+        "level": 0.0,
+        "over": 0.12,
+        "at_s": 1.5
+       },
+       {
+        "prop": "bed_lamp",
+        "gone": true,
+        "at_s": 1.5
+       },
+       {
+        "prop": "bed_lamp_off",
+        "at_s": 1.5,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       }
+      ]
+     }
+    ],
+    "54": [
+     {
+      "id": "i_have_a_grandfather",
+      "from": [
+       -0.95,
+       1.06,
+       -4.25
+      ],
+      "to": [
+       -0.82,
+       1.08,
+       -4.5
+      ],
+      "look": [
+       0,
+       0.82,
+       -4.85
+      ],
+      "look_to": [
+       0,
+       0.84,
+       -4.92
+      ],
+      "fov": [
+       38,
+       31
+      ],
+      "over": 5.89,
+      "t": 4.69,
+      "cues": [
+       {
+        "lamp": 0,
+        "level": 0,
+        "at_s": 0
+       },
+       {
+        "lamp": 1,
+        "level": 0,
+        "at_s": 0
+       },
+       {
+        "lamp": 2,
+        "level": 0,
+        "at_s": 0
+       },
+       {
+        "lamp": 3,
+        "level": 0.0,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_shut",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "gone": true
+       },
+       {
+        "prop": "bed_lamp_off",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         -0.3,
+         2.4,
+         -4.4
+        ]
+       }
+      ]
+     },
+     {
+      "id": "coming_for_pictures",
+      "from": [
+       1.45,
+       1.25,
+       -3.35
+      ],
+      "to": [
+       1.1,
+       1.55,
+       -3.0
+      ],
+      "look": [
+       -1.0,
+       1.6,
+       -5.0
+      ],
+      "look_to": [
+       -0.2,
+       1.35,
+       -5.1
+      ],
+      "fov": [
+       46,
+       42
+      ],
+      "over": 5.42,
+      "cues": [
+       {
+        "lamp": 0,
+        "level": 0,
+        "at_s": 0
+       },
+       {
+        "lamp": 1,
+        "level": 0,
+        "at_s": 0
+       },
+       {
+        "lamp": 2,
+        "level": 0,
+        "at_s": 0
+       },
+       {
+        "lamp": 3,
+        "level": 0.0,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_shut",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "gone": true
+       },
+       {
+        "prop": "bed_lamp_off",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         -0.3,
+         2.4,
+         -4.4
+        ]
+       }
+      ]
+     }
+    ],
+    "55": [
+     {
+      "id": "eventually_she_sleeps",
+      "from": [
+       -0.2,
+       1.72,
+       -3.9
+      ],
+      "to": [
+       0.35,
+       2.15,
+       -2.75
+      ],
+      "look": [
+       0,
+       0.8,
+       -4.8
+      ],
+      "look_to": [
+       0,
+       0.72,
+       -4.3
+      ],
+      "fov": [
+       38,
+       50
+      ],
+      "over": 3.4,
+      "cues": [
+       {
+        "lamp": 0,
+        "level": 0,
+        "at_s": 0
+       },
+       {
+        "lamp": 1,
+        "level": 0,
+        "at_s": 0
+       },
+       {
+        "lamp": 2,
+        "level": 0,
+        "at_s": 0
+       },
+       {
+        "lamp": 3,
+        "level": 0.0,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_idle",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_night_2",
+        "gone": true,
+        "at_s": 0
+       },
+       {
+        "prop": "thinkpad_shut",
+        "at_s": 0,
+        "at": [
+         1.93,
+         0.777,
+         -1.5
+        ],
+        "yaw": 205
+       },
+       {
+        "prop": "bed_lamp",
+        "at_s": 0,
+        "gone": true
+       },
+       {
+        "prop": "bed_lamp_off",
+        "at_s": 0,
+        "at": [
+         0.95,
+         0.558,
+         -5.1
+        ]
+       },
+       {
+        "who": "maya",
+        "do": "lie",
+        "at_s": 0,
+        "at": [
+         0,
+         0,
+         -4.45
+        ],
+        "now": true,
+        "here": true,
+        "yaw": 0.0,
+        "top": 0.66,
+        "up": 0.12,
+        "look": [
+         0,
+         2.4,
+         -4.8
+        ],
+        "mood": "asleep"
+       }
+      ]
+     }
+    ]
+   },
+   "set": "maya_bedroom_night",
+   "phone_in_hand": "box"
+  }
+ ]
+}

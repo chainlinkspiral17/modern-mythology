@@ -1,0 +1,132 @@
+{
+ "_note": "The Millers' kitchen at half past eight in the evening: dinner. The same room as before sunrise, its lamps lit.",
+ "splat": "res://assets/3d/splats/v6_miller_kitchen.walk.bin",
+ "light": {
+  "ambient": [
+   0.7,
+   0.6,
+   0.5
+  ],
+  "ambient_energy": 0.8,
+  "lamps": [
+   {
+    "at": [
+     2.65,
+     1.75,
+     -3.4
+    ],
+    "color": [
+     1,
+     0.82,
+     0.58
+    ],
+    "energy": 1.5,
+    "range": 3.2
+   },
+   {
+    "at": [
+     -2.2,
+     1.7,
+     -6.2
+    ],
+    "color": [
+     1,
+     0.84,
+     0.62
+    ],
+    "energy": 1.0,
+    "range": 2.6
+   },
+   {
+    "at": [
+     0.2,
+     1.9,
+     -4.6
+    ],
+    "color": [
+     1,
+     0.84,
+     0.62
+    ],
+    "energy": 0.8,
+    "range": 4.2
+   },
+   {
+    "at": [
+     1.4,
+     1.5,
+     -6.0
+    ],
+    "color": [
+     1,
+     0.86,
+     0.66
+    ],
+    "energy": 0.5,
+    "range": 2.2
+   }
+  ]
+ },
+ "locale": "miller_kitchen",
+ "cast": {
+  "chief": {
+   "model": "chief_miller_live",
+   "mood": "neutral",
+   "at": [
+    2.69,
+    0,
+    -2.42
+   ],
+   "yaw": 3.14159
+  },
+  "sam": {
+   "model": "sam_miller_work_live",
+   "mood": "neutral",
+   "at": [
+    1.4,
+    0,
+    -3.4
+   ],
+   "yaw": 1.5708
+  },
+  "mom": {
+   "model": "bianca_miller_live",
+   "mood": "neutral",
+   "at": [
+    -2.3,
+    0,
+    -5.72
+   ],
+   "yaw": 3.14159
+  }
+ },
+ "life": {
+  "grain": 0.45
+ },
+ "wings": {},
+ "evening": {
+  "home": [
+   [
+    -4.95,
+    -1,
+    -7.05
+   ],
+   [
+    4.66,
+    3.6,
+    9.0
+   ]
+  ],
+  "dusk": [
+   0.13,
+   0.17,
+   0.34
+  ],
+  "sun_cap": 0.23,
+  "floor_tone": [
+   1.0,
+   0.6,
+   0.38
+  ]
+ }
+}

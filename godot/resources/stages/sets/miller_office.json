@@ -1,0 +1,87 @@
+{
+ "_note": "Chief Miller's office, the dining room he made his own, a little after nine on a Monday: Andy's set of it in stuffs cut from his other rooms. The desk before the north window, the double door south.",
+ "splat": "res://assets/3d/splats/v6_miller_office.walk.bin",
+ "light": {
+  "sky": [
+   0.62,
+   0.74,
+   0.86
+  ],
+  "ambient": [
+   0.84,
+   0.88,
+   0.96
+  ],
+  "ambient_energy": 0.8,
+  "lamps": [
+   {
+    "at": [
+     0,
+     1.7,
+     -4.95
+    ],
+    "color": [
+     0.9,
+     0.95,
+     1
+    ],
+    "energy": 1.3,
+    "range": 4.0
+   },
+   {
+    "at": [
+     0.7,
+     1.2,
+     -3.9
+    ],
+    "color": [
+     1,
+     0.84,
+     0.6
+    ],
+    "energy": 0.5,
+    "range": 2.0
+   },
+   {
+    "at": [
+     -0.1,
+     1.1,
+     -3.7
+    ],
+    "color": [
+     0.7,
+     0.84,
+     1
+    ],
+    "energy": 0.4,
+    "range": 1.6
+   },
+   {
+    "at": [
+     0,
+     1.9,
+     -1.8
+    ],
+    "color": [
+     1,
+     0.95,
+     0.88
+    ],
+    "energy": 0.7,
+    "range": 4.0
+   }
+  ]
+ },
+ "cast": {
+  "chief": {
+   "model": "chief_miller_live",
+   "mood": "neutral",
+   "at": [
+    0,
+    0,
+    -4.5
+   ],
+   "yaw": 0
+  }
+ }
+}
