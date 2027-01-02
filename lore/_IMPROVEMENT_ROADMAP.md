@@ -22,7 +22,7 @@ angles 4 and 13 of the house if Andy repaints them; recordings for the lines tha
 
 Andy: "starting nailing basic hand and arm movement. get this right. it's never been fixed and never looked right."
 
-Quentin Paul with real hands and fourteen basic moves in THE HANDS ROOM (menu, or `play.sh hands`): mouse or gamepad to walk round him. The chapters
+Quentin Paul with real hands and fourteen basic moves in THE HANDS ROOM (menu, or `play.sh hands`): mouse or gamepad to walk round him. Second round (2027-01-02): all fourteen moves play recorded motion, plate and glass rebuilt, phone on the palm, writing with the heel on the page and ink, new jacket sleeves with a real elbow; waits for Andy's word before everyone gets it. The chapters
 still show his old body until Andy has judged this one. What was learned: `_3D_MODELING_PLAYBOOK.md`, 2027-01-01.
 
 Draft 2 targets: Andy's notes from the room; the coat's pocket flaps crumple when he sits; then the same hands for everyone, each chapter's own props

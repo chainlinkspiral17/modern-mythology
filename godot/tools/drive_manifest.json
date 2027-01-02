@@ -4750,6 +4750,96 @@
    "md5": "367875353d929730bf06091d46c14183",
    "size": 929
   },
+  "godot/assets/3d/characters/heroes/hands/quentin_paul_live.glb": {
+   "at": "2027-01-02T05:08:10+00:00",
+   "md5": "26da485113662ab49aad723370adc79a",
+   "size": 12228748
+  },
+  "godot/assets/3d/characters/heroes/hands/quentin_paul_live_coat.jpg": {
+   "at": "2027-01-02T04:24:37+00:00",
+   "md5": "a165c2ae0a03579a22c18af7ba103cd1",
+   "size": 60583
+  },
+  "godot/assets/3d/characters/heroes/hands/quentin_paul_live_cuff.jpg": {
+   "at": "2027-01-02T05:08:10+00:00",
+   "md5": "2d7d60c08c4e474f1118129c720ad535",
+   "size": 11828
+  },
+  "godot/assets/3d/characters/heroes/hands/quentin_paul_live_eyes.jpg": {
+   "at": "2027-01-02T04:24:37+00:00",
+   "md5": "d974816b30773cf8944a95b17aeddd7b",
+   "size": 42289
+  },
+  "godot/assets/3d/characters/heroes/hands/quentin_paul_live_hand.jpg": {
+   "at": "2027-01-02T04:24:37+00:00",
+   "md5": "c5aff1879fbe795cfa5e84d089c9172c",
+   "size": 50038
+  },
+  "godot/assets/3d/characters/heroes/hands/quentin_paul_live_hand_normal.jpg": {
+   "at": "2027-01-02T04:24:37+00:00",
+   "md5": "e43cb4193fcbbc9a29b0be3068c78a3b",
+   "size": 59964
+  },
+  "godot/assets/3d/characters/heroes/hands/quentin_paul_live_hero.jpg": {
+   "at": "2027-01-02T05:08:10+00:00",
+   "md5": "dcd63f0d6b0fab955cd90f07a811f81d",
+   "size": 1400857
+  },
+  "godot/assets/3d/characters/heroes/hands/quentin_paul_live_hero_mr.jpg": {
+   "at": "2027-01-02T04:24:37+00:00",
+   "md5": "dbb8391d0f026f6a774c4039942fa774",
+   "size": 159674
+  },
+  "godot/assets/3d/characters/heroes/hands/quentin_paul_live_hero_normal.jpg": {
+   "at": "2027-01-02T04:24:37+00:00",
+   "md5": "afe57bfdcd0ca4832e399bb70601af6e",
+   "size": 373609
+  },
+  "godot/assets/3d/characters/heroes/hands/quentin_paul_live_lashes.jpg": {
+   "at": "2027-01-02T04:24:37+00:00",
+   "md5": "19057cb6a1ef4bb6183eeb9c90087667",
+   "size": 631
+  },
+  "godot/assets/3d/characters/heroes/hands/quentin_paul_live_lid0.jpg": {
+   "at": "2027-01-02T04:24:37+00:00",
+   "md5": "d2f94535e5ea258f24ca16e973ac379c",
+   "size": 1520
+  },
+  "godot/assets/3d/characters/heroes/hands/quentin_paul_live_lid1.jpg": {
+   "at": "2027-01-02T04:24:37+00:00",
+   "md5": "68b177358a08b386c51a4a2544185f9b",
+   "size": 1503
+  },
+  "godot/assets/3d/characters/heroes/hands/quentin_paul_live_mouth.jpg": {
+   "at": "2027-01-02T04:24:37+00:00",
+   "md5": "8d64433070d2951963e64ad6bcab6190",
+   "size": 1138
+  },
+  "godot/assets/3d/characters/heroes/hands/quentin_paul_live_rim.jpg": {
+   "at": "2027-01-02T04:24:37+00:00",
+   "md5": "98854afd8d069972029aa1ffb9d4ef7d",
+   "size": 685
+  },
+  "godot/assets/3d/characters/heroes/hands/quentin_paul_live_sleeve.jpg": {
+   "at": "2027-01-02T05:08:10+00:00",
+   "md5": "ed507c56a2a93f622847fd523f463e41",
+   "size": 31254
+  },
+  "godot/assets/3d/characters/heroes/hands/quentin_paul_live_teeth0.jpg": {
+   "at": "2027-01-02T04:24:37+00:00",
+   "md5": "c1dcb6b7db366675ca343930081234fc",
+   "size": 7759
+  },
+  "godot/assets/3d/characters/heroes/hands/quentin_paul_live_teeth1.jpg": {
+   "at": "2027-01-02T04:24:37+00:00",
+   "md5": "044e61a8bff4594f4bf18dc988af5d68",
+   "size": 9170
+  },
+  "godot/assets/3d/characters/heroes/hands/quentin_paul_live_tongue.jpg": {
+   "at": "2027-01-02T04:24:37+00:00",
+   "md5": "367875353d929730bf06091d46c14183",
+   "size": 929
+  },
   "godot/assets/3d/characters/heroes/hannes.glb": {
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "6f8c31b66541b8ad0d39b98a7f1a271e",
@@ -136945,6 +137035,26 @@
    "md5": "c16b39a0fd2566fb574adecef7504a09",
    "size": 1066202
   },
+  "godot/assets/concept/scenes/angles/v5_roberts_kitchen/ask/before/v003-2.back.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "64405ee379249e7ab423e1d8d1c64772",
+   "size": 4238088
+  },
+  "godot/assets/concept/scenes/angles/v5_roberts_kitchen/ask/before/v003.back.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "49f67c973ecbf5887d4b9ecc8099ef18",
+   "size": 4060782
+  },
+  "godot/assets/concept/scenes/angles/v5_roberts_kitchen/ask/before/v012-2.back.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "0aa3412bc8bfa834d5e0f19bebafe24f",
+   "size": 4363871
+  },
+  "godot/assets/concept/scenes/angles/v5_roberts_kitchen/ask/before/v012.back.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "2a2d71e508311a49d7d4b7dd4242f3d0",
+   "size": 4446849
+  },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/ask/v000.back.png": {
    "at": "2027-01-01T22:56:58+00:00",
    "md5": "938d828dca0cc8122b29cf3b9a444253",
@@ -137011,9 +137121,9 @@
    "size": 4124570
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/ask/v003.back.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "49f67c973ecbf5887d4b9ecc8099ef18",
-   "size": 4060782
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "48c637355beffc317327795258cbd7bd",
+   "size": 4269133
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/ask/v003.open.png": {
    "at": "2027-01-01T14:20:38+00:00",
@@ -137021,14 +137131,19 @@
    "size": 4830
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/ask/v003.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "7aa668eee42ed2aae0a7945a47dc143f",
-   "size": 2521780
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "60e5c168e0ef49d9774680e8c56eab7c",
+   "size": 2548403
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/ask/v003.ref.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "5c6cad7100696e8bf7d7435bbba08d2f",
-   "size": 4548091
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "e05bc9613a2d2cb622fc1106f6e765f6",
+   "size": 4306028
+  },
+  "godot/assets/concept/scenes/angles/v5_roberts_kitchen/ask/v003.ref2.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "bf8f4d1f60b4d6449317dc0d381393ea",
+   "size": 4352954
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/ask/v004.back.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -137231,9 +137346,9 @@
    "size": 4548091
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/ask/v012.back.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "2a2d71e508311a49d7d4b7dd4242f3d0",
-   "size": 4446849
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "a3c73a741a8efab0e92abab7ac4e9b7a",
+   "size": 4465201
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/ask/v012.open.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -137241,14 +137356,14 @@
    "size": 4830
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/ask/v012.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "aaf722442f1ef009aba99b297ac7f0f0",
-   "size": 2774378
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "f89b4262f63680f8781b4399ae752424",
+   "size": 2772942
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/ask/v012.ref.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "b2e9afa1e65f4eea2002f0e555842277",
-   "size": 4283917
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "ad3d3a692f409a9a47f297dc5d73bf4f",
+   "size": 4398790
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/ask/v012.ref2.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -137781,9 +137896,9 @@
    "size": 4412219
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/fuse/v003.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "b2e9afa1e65f4eea2002f0e555842277",
-   "size": 4283917
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "ad3d3a692f409a9a47f297dc5d73bf4f",
+   "size": 4398790
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/fuse/v004.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -137826,9 +137941,9 @@
    "size": 4309725
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/fuse/v012.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "5bfd4874f6a0e5ceab4b33fd15fe9102",
-   "size": 4629069
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "e3524df54c88d75b4a359dc9bd33a433",
+   "size": 4370579
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/fuse/v013.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -138016,124 +138131,164 @@
    "size": 1030574
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look000.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "2464bfedff0c71bbca5d60117b5dfce2",
-   "size": 1334153
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "e08d8cc995eaf5e0743db6121e39a806",
+   "size": 1333811
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look001.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "6c2f94907f97977ac05da093ed8bcab5",
-   "size": 1329972
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "95e858614a552e42dad4c6b9a937b60c",
+   "size": 1329440
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look002.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "0e19880d59b45d60412b4e4584a75e51",
-   "size": 1339126
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "c24c9ae1dfd7e9b8319dddd0c0a82220",
+   "size": 1337927
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look003.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "bbad6c7b43ee57f1bdf57aab6edd7bd3",
-   "size": 1314525
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "ccbcfcfd6d9064e39c64cf1ca35f9d5d",
+   "size": 1312836
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look004.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "c4ce1afc17c92b37b9756eb5aae7fce2",
-   "size": 1305359
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "1cc96fe0b26f632c9cf6eac6b4a7c4bc",
+   "size": 1302197
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look005.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "3e985b0c298fd89953333b910c71bf7c",
-   "size": 1296189
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "e440787eea6797d2e456b9da40779927",
+   "size": 1292710
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look006.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "5f3285712bc12dc58396b110e464aaf8",
-   "size": 1292116
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "c35711bbd5ac49991a6e501504336954",
+   "size": 1288049
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look007.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "020cabb039fc5ece112522c905912fcf",
-   "size": 1290528
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "3b6373ddf274c48580d4d7ff46c6a457",
+   "size": 1285686
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look008.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "b459a4ddee03be5e98444843ff4aab1a",
-   "size": 1284067
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "870db1e9c0e82043a67d0f17f5f95d63",
+   "size": 1279383
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look009.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "0e5345868bdd739bcdb1f3366119cab2",
-   "size": 1264523
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "e0c4e8cfa2629afdfff67a086854d9bf",
+   "size": 1260648
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look010.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "55e3a1723e12d928bafbe012622a41f6",
-   "size": 1264954
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "b02b91864dc7d5792c1e39b8f6688191",
+   "size": 1261706
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look011.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "4f72c6054f284dc457bab089edac233e",
-   "size": 1257929
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "d78b75de8772f94ea544799094a83a00",
+   "size": 1254604
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look012.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "4ecada45298b013afbc0a77ece1e79c1",
-   "size": 1252236
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "24d1c38ba4cc3183bc92a235c13e1b58",
+   "size": 1249940
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look013.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "2ab6239a6ad81c39d4902e02ebae2cb6",
-   "size": 1247690
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "de53f05989b1db3695d929bf19ac89cd",
+   "size": 1246388
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look014.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "a92a9d0447f4fb5933d260a17318be7b",
-   "size": 1242157
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "9ccd5cd81897290a526927e2081e8003",
+   "size": 1242612
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look015.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "706a2d9016d092c5425fce0c2911dfb7",
-   "size": 1242607
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "a2d826b2db7e2cb6e5341c500fcda2a8",
+   "size": 1241199
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look016.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "fca0343c81cfc785aabf860e71cb21e6",
-   "size": 1304811
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "70604416f17861c6c63c914f0f8c76c8",
+   "size": 1302950
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look017.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "8bdf8cb3248784716ff48469850716eb",
-   "size": 1312324
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "a1226dc4de1b9b66286b982fa5e8e3ee",
+   "size": 1309183
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look018.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "d5308af1e4b4d20c506890cae22224c2",
-   "size": 1303030
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "5f625a5ca044de88f9554d67aaf8695d",
+   "size": 1299473
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look019.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "6705f510ad0a589d8a0f594fa00877c0",
-   "size": 1323512
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "cfcfd8fd1c355fb30d081e37797181d9",
+   "size": 1320656
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look020.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "48298e76402e22b5ff8c86ab13179233",
-   "size": 1255291
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "6eac166836999dcd643ccba280d9d658",
+   "size": 1253612
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look021.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "fc4183056223ff4289080909c4227771",
-   "size": 1290443
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "1bc44d96c72cca318556863d9e449ed5",
+   "size": 1284319
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look022.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "3bbec614132f4d9bdb96328d15026f52",
-   "size": 1323205
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "45c2bd048f68ada752cd1ae065619f75",
+   "size": 1320014
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/look023.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "aeb5dea5000a3e34d4574f7af1059bd0",
-   "size": 1346743
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "a30c218ee74110e685f8b85df59e5371",
+   "size": 1346104
+  },
+  "godot/assets/concept/scenes/angles/v5_roberts_kitchen/painted/before/v003-2.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "3e0a29e1be6aa1d7f4302f0b5b73cc70",
+   "size": 164285
+  },
+  "godot/assets/concept/scenes/angles/v5_roberts_kitchen/painted/before/v003-2.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "7bd4f92c2056bd16c7982e6a38bb30e6",
+   "size": 4405049
+  },
+  "godot/assets/concept/scenes/angles/v5_roberts_kitchen/painted/before/v003.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "9ed4e2102af631d9f828ea189aa64687",
+   "size": 179999
+  },
+  "godot/assets/concept/scenes/angles/v5_roberts_kitchen/painted/before/v003.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "b2e9afa1e65f4eea2002f0e555842277",
+   "size": 4283917
+  },
+  "godot/assets/concept/scenes/angles/v5_roberts_kitchen/painted/before/v012-2.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "a877aa1791265348089839afa17d929c",
+   "size": 212976
+  },
+  "godot/assets/concept/scenes/angles/v5_roberts_kitchen/painted/before/v012-2.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "c8f507dec16b8090a9b869a4170423d6",
+   "size": 4508080
+  },
+  "godot/assets/concept/scenes/angles/v5_roberts_kitchen/painted/before/v012.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "7872ee678785572c0955650f50f302e0",
+   "size": 233242
+  },
+  "godot/assets/concept/scenes/angles/v5_roberts_kitchen/painted/before/v012.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "5bfd4874f6a0e5ceab4b33fd15fe9102",
+   "size": 4629069
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/painted/v000.fits.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -138166,14 +138321,14 @@
    "size": 4477602
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/painted/v003.fits.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "9ed4e2102af631d9f828ea189aa64687",
-   "size": 179999
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "1f9322eeb011598ba81b45fed981d2a3",
+   "size": 189440
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/painted/v003.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "b2e9afa1e65f4eea2002f0e555842277",
-   "size": 4283917
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "ad3d3a692f409a9a47f297dc5d73bf4f",
+   "size": 4398790
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/painted/v004.fits.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -138256,14 +138411,14 @@
    "size": 4541637
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/painted/v012.fits.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "7872ee678785572c0955650f50f302e0",
-   "size": 233242
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "ceaa0860294b5e2e485d88fa9fe895c9",
+   "size": 237784
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/painted/v012.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "5bfd4874f6a0e5ceab4b33fd15fe9102",
-   "size": 4629069
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "be5ca18f9712fdabd487330ac47e99d6",
+   "size": 4603788
   },
   "godot/assets/concept/scenes/angles/v5_roberts_kitchen/painted/v013.fits.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -139625,6 +139780,16 @@
    "md5": "140fb80bf8667e48b4c8c9a38db17e37",
    "size": 4618041
   },
+  "godot/assets/concept/scenes/angles/v5_ruins/ask/before/v003.back.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "623e2eabee7e6207c817ad8b43cfec14",
+   "size": 5655080
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/ask/before/v012.back.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "85a8b66837f85fcc56dced8da6d6f716",
+   "size": 4563974
+  },
   "godot/assets/concept/scenes/angles/v5_ruins/ask/before/v013.back.png": {
    "at": "2027-01-01T22:56:58+00:00",
    "md5": "51cfbceaccf2415b09595dcf4a11e110",
@@ -139686,9 +139851,9 @@
    "size": 5345775
   },
   "godot/assets/concept/scenes/angles/v5_ruins/ask/v003.back.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "623e2eabee7e6207c817ad8b43cfec14",
-   "size": 5655080
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "774909d387966270d5bff4c50bbc10fd",
+   "size": 5703134
   },
   "godot/assets/concept/scenes/angles/v5_ruins/ask/v003.open.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -139696,14 +139861,14 @@
    "size": 4830
   },
   "godot/assets/concept/scenes/angles/v5_ruins/ask/v003.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "83b1859ca26309ea52c2236043582d07",
-   "size": 1963853
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "63e04ea44035cfa1ec8cf63b503df218",
+   "size": 1986154
   },
   "godot/assets/concept/scenes/angles/v5_ruins/ask/v003.ref.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "1c9d9a79a13c2ef39fde2093cfb829e7",
-   "size": 3397263
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "f942cca1152175a9f9d37c9496f9fb1f",
+   "size": 4511793
   },
   "godot/assets/concept/scenes/angles/v5_ruins/ask/v004.back.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -139866,9 +140031,9 @@
    "size": 2051269
   },
   "godot/assets/concept/scenes/angles/v5_ruins/ask/v012.back.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "85a8b66837f85fcc56dced8da6d6f716",
-   "size": 4563974
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "ee444c324618369ce5865f3e9537d1f9",
+   "size": 4652989
   },
   "godot/assets/concept/scenes/angles/v5_ruins/ask/v012.open.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -139876,14 +140041,14 @@
    "size": 4830
   },
   "godot/assets/concept/scenes/angles/v5_ruins/ask/v012.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "9d8584d241e41a5bd540e921beadb543",
-   "size": 1905767
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "d252472cb745c8227a9b8a4d12f4a2e2",
+   "size": 1908592
   },
   "godot/assets/concept/scenes/angles/v5_ruins/ask/v012.ref.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "83327109b40d77e0edc977a0c29211d3",
-   "size": 2326498
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "18c066b6c92a85d9b5ffcf07c503be0c",
+   "size": 2283745
   },
   "godot/assets/concept/scenes/angles/v5_ruins/ask/v013.back.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -140161,39 +140326,39 @@
    "size": 445310
   },
   "godot/assets/concept/scenes/angles/v5_ruins/fuse/v000.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "37da7ec724181e63af278ee7750ff9d9",
-   "size": 4291523
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "bdd1af931b70fc2699306c9b56a59c9b",
+   "size": 4165273
   },
   "godot/assets/concept/scenes/angles/v5_ruins/fuse/v001.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "29b6c4e9278d75a7e9fce2b6e6cc8367",
-   "size": 4607863
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "46dcc95ff4d8c2bb77d2715702b71191",
+   "size": 4610934
   },
   "godot/assets/concept/scenes/angles/v5_ruins/fuse/v002.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "e325326f5aa3b9e539545320f3f5647c",
-   "size": 4885462
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "2bc748d1a51ddb615db944a151da3ab9",
+   "size": 4880830
   },
   "godot/assets/concept/scenes/angles/v5_ruins/fuse/v003.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "9fbf5f4820658161848f0289e11ea2bf",
-   "size": 5345775
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "e78b19f0b209f4a89c7fac436cdace6f",
+   "size": 5355389
   },
   "godot/assets/concept/scenes/angles/v5_ruins/fuse/v004.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "1818cc1d8cb4d4cab777ee91ea4586df",
-   "size": 4753743
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "f942cca1152175a9f9d37c9496f9fb1f",
+   "size": 4511793
   },
   "godot/assets/concept/scenes/angles/v5_ruins/fuse/v005.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "3a60830ae4a7187d694e0e6632b777e0",
-   "size": 4730589
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "180e4466848181f142a69ae4e79420b2",
+   "size": 4442596
   },
   "godot/assets/concept/scenes/angles/v5_ruins/fuse/v006.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "434fae4f72e94345fd8b4790af52dc2a",
-   "size": 4844225
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "1b7a75663418c3b57b6519a6c3886a3b",
+   "size": 4514671
   },
   "godot/assets/concept/scenes/angles/v5_ruins/fuse/v007.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -140201,14 +140366,14 @@
    "size": 5394931
   },
   "godot/assets/concept/scenes/angles/v5_ruins/fuse/v008.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "fa8154d9cec230f29098154317b48013",
-   "size": 4335203
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "df5aacdb82f8afb4cc61ee5f15623478",
+   "size": 4338123
   },
   "godot/assets/concept/scenes/angles/v5_ruins/fuse/v009.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "2940bde5d345c8e70f5457bccbaeac86",
-   "size": 4913090
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "f91aa57cc5310a96ddb62686fdaf501c",
+   "size": 4919345
   },
   "godot/assets/concept/scenes/angles/v5_ruins/fuse/v010.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -140216,34 +140381,34 @@
    "size": 4904934
   },
   "godot/assets/concept/scenes/angles/v5_ruins/fuse/v011.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "0f2f9aebf3b622614c1c78bb57af713d",
-   "size": 4485338
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "de00c4cbeb9ae5bdd5d50cb39cd5e1b2",
+   "size": 4485975
   },
   "godot/assets/concept/scenes/angles/v5_ruins/fuse/v012.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "a6148522067c423871dee61b28db8467",
-   "size": 4395275
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "b657d83028083c87bb6a2f62a86af660",
+   "size": 4408563
   },
   "godot/assets/concept/scenes/angles/v5_ruins/fuse/v013.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "4cd7d6abfdf3d265a017655c843c9527",
-   "size": 4763925
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "9903cfe4c7645253850d505c185ee296",
+   "size": 4693416
   },
   "godot/assets/concept/scenes/angles/v5_ruins/fuse/v014.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "ba50cdcfa15d5a5a01fdb3d281380966",
-   "size": 4766878
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "48b911558428c39e33e74fa9d666bfad",
+   "size": 4766946
   },
   "godot/assets/concept/scenes/angles/v5_ruins/fuse/v015.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "5fa53b4d483b9a3683b3023792d39935",
-   "size": 4388423
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "9eeabb10307fab04693dc95fa2e709d4",
+   "size": 4388368
   },
   "godot/assets/concept/scenes/angles/v5_ruins/fuse/v016.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "0352ddca3fa58620551666932d72802c",
-   "size": 4950107
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "f4ece864c280d9330fc1f02a5cb59991",
+   "size": 4960723
   },
   "godot/assets/concept/scenes/angles/v5_ruins/fuse/v017.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -140341,124 +140506,124 @@
    "size": 445310
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look000.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "77b304b03592cc3a3d052a4e1880ed3e",
-   "size": 1601352
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "37e565f540426a84cc4efe332e0f883c",
+   "size": 1597900
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look001.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "e1d2fe0584694e75821d7b90d0e94ddd",
-   "size": 1601397
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "07c197ea27ab56424bc4b73064438836",
+   "size": 1597678
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look002.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "3ca7c0f554f8d298e558bf0399639beb",
-   "size": 1602763
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "1436aa3ab0f3fd480a431832e9549df3",
+   "size": 1599264
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look003.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "bb6fa723a19253ae4bd8af8fc18a7b51",
-   "size": 1606065
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "857f12453550c9d0825769a1fd821bf1",
+   "size": 1599245
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look004.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "550fa17b30f703f59f929d59668ac023",
-   "size": 1604940
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "ab07182a27b93c610e862135bcfe267a",
+   "size": 1597692
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look005.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "04053c487792fd58c27eaffc2493576f",
-   "size": 1607328
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "daff86bc1041b593bc27aeb4621bac76",
+   "size": 1598783
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look006.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "4b32cec9837d54bafd953e70f42b78a6",
-   "size": 1607713
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "22031c45d4803bb28deba9de412411f9",
+   "size": 1597922
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look007.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "71dc49c73caaa4594ac5b5603e93d3c5",
-   "size": 1606235
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "a738dd785fa9c67915664327345751f5",
+   "size": 1596701
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look008.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "519de69cf072b29a3c47883aac1fbe0b",
-   "size": 1603094
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "0b4e9d87a755a73d48cd79806ded700e",
+   "size": 1594319
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look009.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "cecacfe3a3ff0660cb34116c7d111757",
-   "size": 1600661
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "03df243746508ec66cf43cede2f7d2e4",
+   "size": 1593861
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look010.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "8f85ce8f9153f6ae8f0b4b2c9bcd7bdf",
-   "size": 1597720
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "7c43ec7d1fdbb6836c6eb15a331862c5",
+   "size": 1592786
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look011.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "6a337429ef40661d9ed19f1976376646",
-   "size": 1596770
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "83f0e7aca166577e1a11990669b26cb7",
+   "size": 1591697
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look012.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "bb7867e0110ae369f506fa08b9adaeff",
-   "size": 1596035
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "6ddf556bc5554e4e5574e56a7d2b7b3a",
+   "size": 1590843
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look013.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "f9c2bcb70525dff3d0ec2eeda96989d1",
-   "size": 1596294
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "210093f38b9ff2c867d9868ad1ef813b",
+   "size": 1591608
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look014.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "f48b334791b35e875357768e6d29ff8f",
-   "size": 1594481
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "9e80576fb0c571c8cc40d7eb84f644d7",
+   "size": 1591801
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look015.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "bad4309d99c9a6bd049cf424ea675b11",
-   "size": 1597068
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "172c901f3b291cb81f664533ad42ea01",
+   "size": 1595588
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look016.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "054087103742c7fcd2f43146661bdaf6",
-   "size": 1598087
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "0092e333149d18854ecc7cbdb1e7db74",
+   "size": 1598482
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look017.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "53da03c87b5d2a171fa281861e9d0b90",
-   "size": 1599758
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "216807c54454de6b7211d3f747e1d72e",
+   "size": 1602035
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look018.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "947107a4238b15fd2c2b33890795a979",
-   "size": 1602007
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "73e5a9e06164fe6da50c448520f15892",
+   "size": 1606867
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look019.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "c4268c85649a94e4e1fafb36c986ef3f",
-   "size": 1601012
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "b01cb72c552ebe769e3534dcdc340b3a",
+   "size": 1603686
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look020.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "b58400fd33a3f7c0947ec6b7b5ee2b38",
-   "size": 1599168
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "41174b1a5db63162832dfc7ff7f05e60",
+   "size": 1601467
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look021.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "4418cb008cc37ebf408c9973cd0bcb3b",
-   "size": 1600470
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "34d704eee4abf7bf1b61f595bf6fceb0",
+   "size": 1600622
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look022.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "d1ad7d326bb76a19c42d27f17122de1a",
-   "size": 1601801
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "bb8cea051dab254a9749d22093b5d044",
+   "size": 1598225
   },
   "godot/assets/concept/scenes/angles/v5_ruins/look023.jpg": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "c100166e7ecbcb5adc498afc8d44ea9c",
-   "size": 1601939
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "e7d4c8600b8e19ac6578a95257e2a347",
+   "size": 1597759
   },
   "godot/assets/concept/scenes/angles/v5_ruins/painted/before/v000.fits.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -140470,6 +140635,26 @@
    "md5": "1a0344792134ecc6d968cc2c80b4822b",
    "size": 4418181
   },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/before/v003.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "7e7989581eaf92c11fda7ff7e785e09f",
+   "size": 111120
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/before/v003.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "9fbf5f4820658161848f0289e11ea2bf",
+   "size": 5345775
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/before/v012.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "8921dc0bbd0157564cb127aba25d0b27",
+   "size": 214592
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/before/v012.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "07cc4ce57891db5b7327c577121957da",
+   "size": 4394610
+  },
   "godot/assets/concept/scenes/angles/v5_ruins/painted/before/v013.fits.png": {
    "at": "2027-01-01T22:56:58+00:00",
    "md5": "b0f54f7ee66e677897627f5a93d29319",
@@ -140480,75 +140665,435 @@
    "md5": "56a46c2f77a6a22850bff54191fcfaf0",
    "size": 4920716
   },
-  "godot/assets/concept/scenes/angles/v5_ruins/painted/v000.fits.png": {
-   "at": "2027-01-01T22:56:58+00:00",
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v000-2.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "e8b826d6f20073ee549559448461dd5f",
+   "size": 161433
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v000-2.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "bdd1af931b70fc2699306c9b56a59c9b",
+   "size": 4165273
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v000.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
    "md5": "2c93fbc62a1f60fd470e707feeee936e",
    "size": 136720
   },
-  "godot/assets/concept/scenes/angles/v5_ruins/painted/v000.png": {
-   "at": "2027-01-01T22:56:58+00:00",
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v000.png": {
+   "at": "2027-01-02T04:25:28+00:00",
    "md5": "37da7ec724181e63af278ee7750ff9d9",
    "size": 4291523
   },
-  "godot/assets/concept/scenes/angles/v5_ruins/painted/v001.fits.png": {
-   "at": "2027-01-01T22:56:58+00:00",
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v001-2.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "e621a8e1bdb507e0e6417d638204e94c",
+   "size": 182052
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v001-2.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "46dcc95ff4d8c2bb77d2715702b71191",
+   "size": 4610934
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v001.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
    "md5": "87a3d019585503e3a3bc554c2ca5bd5a",
    "size": 182223
   },
-  "godot/assets/concept/scenes/angles/v5_ruins/painted/v001.png": {
-   "at": "2027-01-01T22:56:58+00:00",
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v001.png": {
+   "at": "2027-01-02T04:25:28+00:00",
    "md5": "29b6c4e9278d75a7e9fce2b6e6cc8367",
    "size": 4607863
   },
-  "godot/assets/concept/scenes/angles/v5_ruins/painted/v002.fits.png": {
-   "at": "2027-01-01T22:56:58+00:00",
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v002-2.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "6a99032b9c4cfc80e4c3441c64cbd34d",
+   "size": 107161
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v002-2.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "2bc748d1a51ddb615db944a151da3ab9",
+   "size": 4880830
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v002.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
    "md5": "bb99fa76b663a9e53e9ea14792bd7d90",
    "size": 104937
   },
-  "godot/assets/concept/scenes/angles/v5_ruins/painted/v002.png": {
-   "at": "2027-01-01T22:56:58+00:00",
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v002.png": {
+   "at": "2027-01-02T04:25:28+00:00",
    "md5": "e325326f5aa3b9e539545320f3f5647c",
    "size": 4885462
   },
-  "godot/assets/concept/scenes/angles/v5_ruins/painted/v003.fits.png": {
-   "at": "2027-01-01T22:56:58+00:00",
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v003-2.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "518761c944dee54fe66b2b87dc670f53",
+   "size": 83041
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v003-2.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "e78b19f0b209f4a89c7fac436cdace6f",
+   "size": 5355389
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v003.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
    "md5": "7e7989581eaf92c11fda7ff7e785e09f",
    "size": 111120
   },
-  "godot/assets/concept/scenes/angles/v5_ruins/painted/v003.png": {
-   "at": "2027-01-01T22:56:58+00:00",
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v003.png": {
+   "at": "2027-01-02T04:25:28+00:00",
    "md5": "9fbf5f4820658161848f0289e11ea2bf",
    "size": 5345775
   },
-  "godot/assets/concept/scenes/angles/v5_ruins/painted/v004.fits.png": {
-   "at": "2027-01-01T22:56:58+00:00",
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v004-2.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "faaacf79b210edcf49dd7f988f506d33",
+   "size": 131127
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v004-2.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "f942cca1152175a9f9d37c9496f9fb1f",
+   "size": 4511793
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v004.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
    "md5": "dad8a046504cefb5bbb93f364d0fdced",
    "size": 134109
   },
-  "godot/assets/concept/scenes/angles/v5_ruins/painted/v004.png": {
-   "at": "2027-01-01T22:56:58+00:00",
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v004.png": {
+   "at": "2027-01-02T04:25:28+00:00",
    "md5": "1818cc1d8cb4d4cab777ee91ea4586df",
    "size": 4753743
   },
-  "godot/assets/concept/scenes/angles/v5_ruins/painted/v005.fits.png": {
-   "at": "2027-01-01T22:56:58+00:00",
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v005-2.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "d6b72958035d383476fc0da4ee2f0478",
+   "size": 133769
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v005-2.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "180e4466848181f142a69ae4e79420b2",
+   "size": 4442596
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v005.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
    "md5": "581459c31118331f2ffac712311aad43",
    "size": 92380
   },
-  "godot/assets/concept/scenes/angles/v5_ruins/painted/v005.png": {
-   "at": "2027-01-01T22:56:58+00:00",
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v005.png": {
+   "at": "2027-01-02T04:25:28+00:00",
    "md5": "3a60830ae4a7187d694e0e6632b777e0",
    "size": 4730589
   },
-  "godot/assets/concept/scenes/angles/v5_ruins/painted/v006.fits.png": {
-   "at": "2027-01-01T22:56:58+00:00",
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v006-2.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "a703f2a32d3a59cade5d9584f21782d1",
+   "size": 105480
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v006-2.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "1b7a75663418c3b57b6519a6c3886a3b",
+   "size": 4514671
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v006.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
    "md5": "2c7dec1e1f89bca2db171af2c6a27735",
    "size": 56101
   },
-  "godot/assets/concept/scenes/angles/v5_ruins/painted/v006.png": {
-   "at": "2027-01-01T22:56:58+00:00",
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v006.png": {
+   "at": "2027-01-02T04:25:28+00:00",
    "md5": "434fae4f72e94345fd8b4790af52dc2a",
    "size": 4844225
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v007-2.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "fcde0e526de56c3493a2747c6acf2978",
+   "size": 175597
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v007-2.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "770356b1909f821b4c154beac004fa6e",
+   "size": 5394931
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v007.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "fcde0e526de56c3493a2747c6acf2978",
+   "size": 175597
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v007.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "770356b1909f821b4c154beac004fa6e",
+   "size": 5394931
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v008-2.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "026ee0a09a311c3976d99f570eb6f60c",
+   "size": 212542
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v008-2.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "df5aacdb82f8afb4cc61ee5f15623478",
+   "size": 4338123
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v008.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "0e1674003814100987bca1fba13362fc",
+   "size": 213979
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v008.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "fa8154d9cec230f29098154317b48013",
+   "size": 4335203
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v009-2.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "ee382b7b2abd14dff720ec31f09fea6a",
+   "size": 245569
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v009-2.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "f91aa57cc5310a96ddb62686fdaf501c",
+   "size": 4919345
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v009.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "ee382b7b2abd14dff720ec31f09fea6a",
+   "size": 245569
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v009.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "2940bde5d345c8e70f5457bccbaeac86",
+   "size": 4913090
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v010-2.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "44fe466ec4e364d242d22a1226fa5b1f",
+   "size": 232669
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v010-2.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "067b3be516618c55e76018c0afe2b1c5",
+   "size": 4904934
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v010.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "44fe466ec4e364d242d22a1226fa5b1f",
+   "size": 232669
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v010.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "067b3be516618c55e76018c0afe2b1c5",
+   "size": 4904934
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v011-2.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "494cdca6c7e2bbc36e526763d0914364",
+   "size": 169654
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v011-2.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "de00c4cbeb9ae5bdd5d50cb39cd5e1b2",
+   "size": 4485975
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v011.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "54decffeae0d7d3b6eebff4b07ec95c9",
+   "size": 171831
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v011.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "0f2f9aebf3b622614c1c78bb57af713d",
+   "size": 4485338
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v012-2.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "d7712e65adb5b5049d8806b11d046bdc",
+   "size": 186258
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v012-2.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "b657d83028083c87bb6a2f62a86af660",
+   "size": 4408563
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v012.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "52070128aef21c2d2f9d119e5d495a3f",
+   "size": 210340
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v012.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "a6148522067c423871dee61b28db8467",
+   "size": 4395275
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v013-2.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "8b50e6b167f55b507522be6361a08f06",
+   "size": 181985
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v013-2.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "9903cfe4c7645253850d505c185ee296",
+   "size": 4693416
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v013.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "c0a1369adc87b3ae4373f04d529d321c",
+   "size": 141231
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v013.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "4cd7d6abfdf3d265a017655c843c9527",
+   "size": 4763925
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v014-2.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "6b2acdbed51c84d84753458f4bda2ea2",
+   "size": 168893
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v014-2.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "48b911558428c39e33e74fa9d666bfad",
+   "size": 4766946
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v014.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "6b2acdbed51c84d84753458f4bda2ea2",
+   "size": 168893
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v014.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "ba50cdcfa15d5a5a01fdb3d281380966",
+   "size": 4766878
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v015-2.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "9ba63452b7c03c842478a97d499aae3c",
+   "size": 195235
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v015-2.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "9eeabb10307fab04693dc95fa2e709d4",
+   "size": 4388368
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v015.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "9ba63452b7c03c842478a97d499aae3c",
+   "size": 195235
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v015.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "5fa53b4d483b9a3683b3023792d39935",
+   "size": 4388423
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v016-2.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "7b1b092280786bc21f0c5db225177bd8",
+   "size": 247301
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v016-2.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "f4ece864c280d9330fc1f02a5cb59991",
+   "size": 4960723
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v016.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "c5b11955bd98c119446b22edaecd9988",
+   "size": 257058
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v016.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "0352ddca3fa58620551666932d72802c",
+   "size": 4950107
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v017-2.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "6a39fd6616d01fc7ad1e9ac4d9a906f9",
+   "size": 238468
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v017-2.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "bc19868336f4b1b9fca9c5e67651bf40",
+   "size": 4611885
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v017.fits.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "6a39fd6616d01fc7ad1e9ac4d9a906f9",
+   "size": 238468
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/laid_over/v017.png": {
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "bc19868336f4b1b9fca9c5e67651bf40",
+   "size": 4611885
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/v000.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "7ae4e02aad121f5c1766ce2aaec16ae8",
+   "size": 172035
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/v000.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "acb20fc3963b7025c2662100fd28af45",
+   "size": 4045662
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/v001.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "f78a0b4496a83f9e3627b3c4b4328848",
+   "size": 179062
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/v001.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "d5a884f44289b1ab9650bbbd8e481bf0",
+   "size": 4583990
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/v002.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "817ef13b78479158da75c0dd135d97c0",
+   "size": 84047
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/v002.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "e8eda3aac96c7a6f3464b794d075b383",
+   "size": 4448949
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/v003.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "42a91996b8106f0948bd47cff2ea000a",
+   "size": 85431
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/v003.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "1e245e3937c5b8af264a9672527223d3",
+   "size": 5353879
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/v004.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "e979931b88cad8ec01387bde5b69df50",
+   "size": 131215
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/v004.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "c2230521788d52d9e19eaa6647c65340",
+   "size": 4512800
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/v005.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "75b3e12d33a0fcf46e3c0b5dfabbf25d",
+   "size": 134306
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/v005.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "316f36d4d8bcf73f88e2fd4d272f558c",
+   "size": 4441677
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/v006.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "45b1a2a26169fe08896ace02fb378712",
+   "size": 105797
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/v006.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "d538ae22f671c69df222d480f2a836c1",
+   "size": 4527112
   },
   "godot/assets/concept/scenes/angles/v5_ruins/painted/v007.fits.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -140561,14 +141106,14 @@
    "size": 5394931
   },
   "godot/assets/concept/scenes/angles/v5_ruins/painted/v008.fits.png": {
-   "at": "2027-01-01T22:56:58+00:00",
+   "at": "2027-01-02T05:10:02+00:00",
    "md5": "0e1674003814100987bca1fba13362fc",
    "size": 213979
   },
   "godot/assets/concept/scenes/angles/v5_ruins/painted/v008.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "fa8154d9cec230f29098154317b48013",
-   "size": 4335203
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "3777dbdddefd628313c0f70fc1e3fdc3",
+   "size": 4331463
   },
   "godot/assets/concept/scenes/angles/v5_ruins/painted/v009.fits.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -140576,9 +141121,9 @@
    "size": 245569
   },
   "godot/assets/concept/scenes/angles/v5_ruins/painted/v009.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "2940bde5d345c8e70f5457bccbaeac86",
-   "size": 4913090
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "701b6ebb573764aa3e2d0f1c1710594a",
+   "size": 4912935
   },
   "godot/assets/concept/scenes/angles/v5_ruins/painted/v010.fits.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -140586,49 +141131,49 @@
    "size": 232669
   },
   "godot/assets/concept/scenes/angles/v5_ruins/painted/v010.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "067b3be516618c55e76018c0afe2b1c5",
-   "size": 4904934
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "6820019e0bfec1e7d9647fbb9a470c34",
+   "size": 4904932
   },
   "godot/assets/concept/scenes/angles/v5_ruins/painted/v011.fits.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "54decffeae0d7d3b6eebff4b07ec95c9",
-   "size": 171831
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "50daa2adb65743b9b031a0fa5a17a4d6",
+   "size": 172572
   },
   "godot/assets/concept/scenes/angles/v5_ruins/painted/v011.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "0f2f9aebf3b622614c1c78bb57af713d",
-   "size": 4485338
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "5b1f1b6efd782936fb39230481a8f32c",
+   "size": 4486025
   },
   "godot/assets/concept/scenes/angles/v5_ruins/painted/v012.fits.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "52070128aef21c2d2f9d119e5d495a3f",
-   "size": 210340
+   "at": "2027-01-02T04:25:28+00:00",
+   "md5": "d7712e65adb5b5049d8806b11d046bdc",
+   "size": 186258
   },
   "godot/assets/concept/scenes/angles/v5_ruins/painted/v012.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "a6148522067c423871dee61b28db8467",
-   "size": 4395275
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "28b213e6b9126e83305eb82c6ff38e6f",
+   "size": 4406781
   },
   "godot/assets/concept/scenes/angles/v5_ruins/painted/v013.fits.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "c0a1369adc87b3ae4373f04d529d321c",
-   "size": 141231
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "b11597ebf45fe24fadd8c26bc28eca81",
+   "size": 168681
   },
   "godot/assets/concept/scenes/angles/v5_ruins/painted/v013.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "4cd7d6abfdf3d265a017655c843c9527",
-   "size": 4763925
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "493a8281673084ebfa52f14567be0e37",
+   "size": 4514513
   },
   "godot/assets/concept/scenes/angles/v5_ruins/painted/v014.fits.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "6b2acdbed51c84d84753458f4bda2ea2",
-   "size": 168893
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "626385273405300e021c0d240067f55c",
+   "size": 166344
   },
   "godot/assets/concept/scenes/angles/v5_ruins/painted/v014.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "ba50cdcfa15d5a5a01fdb3d281380966",
-   "size": 4766878
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "7df0c19ae64610fd79805d890dc2f8df",
+   "size": 4766976
   },
   "godot/assets/concept/scenes/angles/v5_ruins/painted/v015.fits.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -140636,29 +141181,1189 @@
    "size": 195235
   },
   "godot/assets/concept/scenes/angles/v5_ruins/painted/v015.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "5fa53b4d483b9a3683b3023792d39935",
-   "size": 4388423
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "289f54244127c75b31842e76479c7784",
+   "size": 4389009
   },
   "godot/assets/concept/scenes/angles/v5_ruins/painted/v016.fits.png": {
-   "at": "2027-01-01T22:56:58+00:00",
+   "at": "2027-01-02T05:10:02+00:00",
    "md5": "c5b11955bd98c119446b22edaecd9988",
    "size": 257058
   },
   "godot/assets/concept/scenes/angles/v5_ruins/painted/v016.png": {
-   "at": "2027-01-01T22:56:58+00:00",
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "3d03c9f4809506d52e72bb3b0093a92d",
+   "size": 4950262
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/v017.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "86fdb3060f6212236272bf57dc229edb",
+   "size": 237523
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/painted/v017.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "66173a109fc04bf80dbf5e63b4ff4a41",
+   "size": 4611569
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/before/v000.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "140fb80bf8667e48b4c8c9a38db17e37",
+   "size": 4618041
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/before/v003.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "623e2eabee7e6207c817ad8b43cfec14",
+   "size": 5655080
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/before/v012.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "85a8b66837f85fcc56dced8da6d6f716",
+   "size": 4563974
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/before/v013.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "51cfbceaccf2415b09595dcf4a11e110",
+   "size": 4857309
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v000.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "021374ac7bb23e3cf520f37578b460ad",
+   "size": 4479511
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v000.open.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v000.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "6dede6b8058a1656f55ea180273a4a78",
+   "size": 1895708
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v001.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "b0858ffca934193e65b935d3427dad9a",
+   "size": 4895521
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v001.open.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v001.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "19681efe65ac8242860cb1d888c0f9d4",
+   "size": 2051431
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v001.ref.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "83327109b40d77e0edc977a0c29211d3",
+   "size": 2326498
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v002.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "b92fdd45b4712e722863bbc6ce15e1a8",
+   "size": 5098144
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v002.open.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v002.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "fc3be0b89170cd8776c59db60d265b11",
+   "size": 1576042
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v002.ref.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "9fbf5f4820658161848f0289e11ea2bf",
+   "size": 5345775
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v003.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "774909d387966270d5bff4c50bbc10fd",
+   "size": 5703134
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v003.open.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v003.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "63e04ea44035cfa1ec8cf63b503df218",
+   "size": 1986154
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v003.ref.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "f942cca1152175a9f9d37c9496f9fb1f",
+   "size": 4511793
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v004.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "20cc96ed06d0bf2dc595c0c3e1a2d4d7",
+   "size": 5014300
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v004.open.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v004.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "71d0657f57710c98b3d5a0653ca9dd73",
+   "size": 1706134
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v004.ref.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "9fbf5f4820658161848f0289e11ea2bf",
+   "size": 5345775
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v005.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "41b53c6604948b1a70322c9da9bb1e0e",
+   "size": 4903448
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v005.open.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v005.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "c9f09512b73844440b69c28ab00c449c",
+   "size": 1508703
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v005.ref.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "9fbf5f4820658161848f0289e11ea2bf",
+   "size": 5345775
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v006.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "a4ae6e0410b0c3d2d97d91bbd098da09",
+   "size": 5015750
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v006.open.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v006.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "5207ecfca392a02e57e225d9189b7d71",
+   "size": 1536018
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v006.ref.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "9fbf5f4820658161848f0289e11ea2bf",
+   "size": 5345775
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v007.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "985b47dda62d95083de45c8091304012",
+   "size": 5675582
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v007.open.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v007.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "158d3e16a682d8f6963954d48ce0a85b",
+   "size": 2287484
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v007.ref.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "1c9d9a79a13c2ef39fde2093cfb829e7",
+   "size": 3397263
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v008.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "c1815d6347d88c53a5c973b728e3f6e3",
+   "size": 4575247
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v008.open.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v008.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "c39e881a6bb01921a04486404608d120",
+   "size": 1810642
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v008.ref.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "95db18f084dfab8932d13c658f26eff6",
+   "size": 1378058
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v009.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "a6d02a30966eac18fb6acbbbb8758d4b",
+   "size": 5064061
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v009.open.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v009.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "85398f7a973290bbbcdf798bfde2b9f6",
+   "size": 1753154
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v009.ref.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "e1e929e2c6af77fcc51609f7170e2925",
+   "size": 3357153
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v010.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "f087a74833d714b586603f0279d66eaf",
+   "size": 5025448
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v010.open.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v010.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "25ed0f878f3363e062a973bda07a04f2",
+   "size": 1806831
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v010.ref.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "9ea06a1174821c90435dd2f0e90d807f",
+   "size": 1617500
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v011.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "0c4a5149afc5b1e638ce3425eb1194d0",
+   "size": 4778357
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v011.open.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v011.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "1f681a4c7d5ba47a642769b322573d0e",
+   "size": 1780455
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v011.ref.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "ea629398a4ab9859be1cfc35400bd548",
+   "size": 2051269
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v012.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "ee444c324618369ce5865f3e9537d1f9",
+   "size": 4652989
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v012.open.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v012.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "d252472cb745c8227a9b8a4d12f4a2e2",
+   "size": 1908592
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v012.ref.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "18c066b6c92a85d9b5ffcf07c503be0c",
+   "size": 2283745
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v013.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "10c9bf27f3a069c72ba89e0600188826",
+   "size": 4662473
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v013.open.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v013.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "3cb0349fe31aa7ed7b7ba409573e4eef",
+   "size": 2438407
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v014.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "8f3eea5313b518709fd5b8b3be7f711c",
+   "size": 4986811
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v014.open.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v014.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "4deab4d043d8a4440b2e9945260deaf2",
+   "size": 1478864
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v014.ref.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "351189b86111c546c85bd33155fbd140",
+   "size": 1340953
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v015.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "01aff25dbcc4fd6d8bf718c10b9327b7",
+   "size": 4537928
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v015.open.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v015.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "a171f1fd3eed5d8a5a67a1c2eb91c83e",
+   "size": 1755813
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v015.ref.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "bc19868336f4b1b9fca9c5e67651bf40",
+   "size": 4611885
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v016.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "7e2b23546ebe3d9f31dafd3b24adb09f",
+   "size": 5087600
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v016.open.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v016.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "66d59f4bc7b95dbfcce5eae8cb42b503",
+   "size": 2254555
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v016.ref.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "9ea06a1174821c90435dd2f0e90d807f",
+   "size": 1617500
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v017.back.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "b953aa49d925e3d3df537287e484e49c",
+   "size": 4754654
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v017.open.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "aec8045000b8c6dd6f22fee91decb549",
+   "size": 4830
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v017.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "b51a7119b007376a852da7c1c74909e0",
+   "size": 1576544
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/ask/v017.ref.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "9bb5850b3d5b536b15c79d8b16ebcc38",
+   "size": 2284827
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/d000.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "ded9485db8fd755ba863183ee38758a3",
+   "size": 1236154
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/d001.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "25db00128de9e9cabb6b8ed333f120e5",
+   "size": 779155
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/d002.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "5f1c4c87e8e863ef21d74be6f7f8e645",
+   "size": 1556999
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/d003.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "055e52322dea8f45cbf60f7a0c3d4d05",
+   "size": 1512955
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/d004.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "743aa3c5a4c3bda082d885dd0e01d343",
+   "size": 1361521
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/d005.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "b24d2102648031ee1e5fb31161ac8944",
+   "size": 1434264
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/d006.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "79203f089fb6307d4ed0ba4b8a0c1d0c",
+   "size": 1653963
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/d007.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "c11be6161c855adac7f49ed03ce826aa",
+   "size": 1338151
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/d008.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "7920a143bbdc9b4e87dc71cfd19d5818",
+   "size": 621081
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/d009.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "d24bce2a9a1a4407b3be595cabe0aba9",
+   "size": 376776
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/d010.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "fe3acc1eb09d0a11612e89e43c99f33c",
+   "size": 432544
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/d011.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "192594b82527eaa41f1e3eb1e3f8cb0e",
+   "size": 736262
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/d012.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "b0961d7db1363fa6c99f595cdc3eb62a",
+   "size": 494533
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/d013.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "c37fc06b4f3c0668cf819c3bddf10ed1",
+   "size": 786521
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/d014.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "9d3d5c082db7ebbf5ccae1ac7741d1fe",
+   "size": 512294
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/d015.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "13ae9035f92826a25eeebf605ad3403a",
+   "size": 984972
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/d016.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "35de1e04fbc018b33a2b7ccf36ca2e9e",
+   "size": 573540
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/d017.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "5aca92d221a2950f6c6bddac58388dc0",
+   "size": 445310
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/g000.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "62d0c0d7ec110ce5bf9076fb322696f3",
+   "size": 1235437
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/g001.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "f624760573c2c8d2053b7de3c55d4819",
+   "size": 778190
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/g002.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "5f1c4c87e8e863ef21d74be6f7f8e645",
+   "size": 1556999
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/g003.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "055e52322dea8f45cbf60f7a0c3d4d05",
+   "size": 1512955
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/g004.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "743aa3c5a4c3bda082d885dd0e01d343",
+   "size": 1361521
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/g005.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "b24d2102648031ee1e5fb31161ac8944",
+   "size": 1434264
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/g006.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "79203f089fb6307d4ed0ba4b8a0c1d0c",
+   "size": 1653963
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/g007.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "c11be6161c855adac7f49ed03ce826aa",
+   "size": 1338151
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/g008.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "7920a143bbdc9b4e87dc71cfd19d5818",
+   "size": 621081
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/g009.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "d24bce2a9a1a4407b3be595cabe0aba9",
+   "size": 376776
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/g010.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "fe3acc1eb09d0a11612e89e43c99f33c",
+   "size": 432544
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/g011.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "df268d9ec0addd34000e93914d55c45a",
+   "size": 736147
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/g012.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "7a42e058e902b64017392f0a088e9a58",
+   "size": 493124
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/g013.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "9246a6fe62ad114438ef0f60e4e4e75f",
+   "size": 777947
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/g014.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "a730704d2359902e374991911cd50470",
+   "size": 512074
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/g015.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "13ae9035f92826a25eeebf605ad3403a",
+   "size": 984972
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/g016.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "35de1e04fbc018b33a2b7ccf36ca2e9e",
+   "size": 573540
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/g017.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "5aca92d221a2950f6c6bddac58388dc0",
+   "size": 445310
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look000.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "37e565f540426a84cc4efe332e0f883c",
+   "size": 1597900
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look001.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "07c197ea27ab56424bc4b73064438836",
+   "size": 1597678
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look002.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "1436aa3ab0f3fd480a431832e9549df3",
+   "size": 1599264
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look003.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "857f12453550c9d0825769a1fd821bf1",
+   "size": 1599245
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look004.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "ab07182a27b93c610e862135bcfe267a",
+   "size": 1597692
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look005.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "daff86bc1041b593bc27aeb4621bac76",
+   "size": 1598783
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look006.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "22031c45d4803bb28deba9de412411f9",
+   "size": 1597922
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look007.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "a738dd785fa9c67915664327345751f5",
+   "size": 1596701
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look008.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "0b4e9d87a755a73d48cd79806ded700e",
+   "size": 1594319
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look009.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "03df243746508ec66cf43cede2f7d2e4",
+   "size": 1593861
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look010.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "7c43ec7d1fdbb6836c6eb15a331862c5",
+   "size": 1592786
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look011.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "83f0e7aca166577e1a11990669b26cb7",
+   "size": 1591697
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look012.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "6ddf556bc5554e4e5574e56a7d2b7b3a",
+   "size": 1590843
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look013.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "210093f38b9ff2c867d9868ad1ef813b",
+   "size": 1591608
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look014.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "9e80576fb0c571c8cc40d7eb84f644d7",
+   "size": 1591801
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look015.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "172c901f3b291cb81f664533ad42ea01",
+   "size": 1595588
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look016.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "0092e333149d18854ecc7cbdb1e7db74",
+   "size": 1598482
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look017.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "216807c54454de6b7211d3f747e1d72e",
+   "size": 1602035
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look018.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "73e5a9e06164fe6da50c448520f15892",
+   "size": 1606867
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look019.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "b01cb72c552ebe769e3534dcdc340b3a",
+   "size": 1603686
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look020.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "41174b1a5db63162832dfc7ff7f05e60",
+   "size": 1601467
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look021.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "34d704eee4abf7bf1b61f595bf6fceb0",
+   "size": 1600622
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look022.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "bb8cea051dab254a9749d22093b5d044",
+   "size": 1598225
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/look023.jpg": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "e7d4c8600b8e19ac6578a95257e2a347",
+   "size": 1597759
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/before/v000.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "0871d5958402a445bc698ac8bdf48f4b",
+   "size": 186721
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/before/v000.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "1a0344792134ecc6d968cc2c80b4822b",
+   "size": 4418181
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/before/v003.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "7e7989581eaf92c11fda7ff7e785e09f",
+   "size": 111120
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/before/v003.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "9fbf5f4820658161848f0289e11ea2bf",
+   "size": 5345775
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/before/v012.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "8921dc0bbd0157564cb127aba25d0b27",
+   "size": 214592
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/before/v012.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "07cc4ce57891db5b7327c577121957da",
+   "size": 4394610
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/before/v013.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "b0f54f7ee66e677897627f5a93d29319",
+   "size": 173409
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/before/v013.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "56a46c2f77a6a22850bff54191fcfaf0",
+   "size": 4920716
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v000.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "2c93fbc62a1f60fd470e707feeee936e",
+   "size": 136720
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v000.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "37da7ec724181e63af278ee7750ff9d9",
+   "size": 4291523
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v001.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "87a3d019585503e3a3bc554c2ca5bd5a",
+   "size": 182223
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v001.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "29b6c4e9278d75a7e9fce2b6e6cc8367",
+   "size": 4607863
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v002.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "bb99fa76b663a9e53e9ea14792bd7d90",
+   "size": 104937
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v002.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "e325326f5aa3b9e539545320f3f5647c",
+   "size": 4885462
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v003.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "7e7989581eaf92c11fda7ff7e785e09f",
+   "size": 111120
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v003.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "9fbf5f4820658161848f0289e11ea2bf",
+   "size": 5345775
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v004.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "dad8a046504cefb5bbb93f364d0fdced",
+   "size": 134109
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v004.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "1818cc1d8cb4d4cab777ee91ea4586df",
+   "size": 4753743
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v005.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "581459c31118331f2ffac712311aad43",
+   "size": 92380
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v005.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "3a60830ae4a7187d694e0e6632b777e0",
+   "size": 4730589
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v006.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "2c7dec1e1f89bca2db171af2c6a27735",
+   "size": 56101
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v006.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "434fae4f72e94345fd8b4790af52dc2a",
+   "size": 4844225
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v007.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "fcde0e526de56c3493a2747c6acf2978",
+   "size": 175597
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v007.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "770356b1909f821b4c154beac004fa6e",
+   "size": 5394931
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v008.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "0e1674003814100987bca1fba13362fc",
+   "size": 213979
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v008.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "fa8154d9cec230f29098154317b48013",
+   "size": 4335203
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v009.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "ee382b7b2abd14dff720ec31f09fea6a",
+   "size": 245569
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v009.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "2940bde5d345c8e70f5457bccbaeac86",
+   "size": 4913090
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v010.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "44fe466ec4e364d242d22a1226fa5b1f",
+   "size": 232669
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v010.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "067b3be516618c55e76018c0afe2b1c5",
+   "size": 4904934
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v011.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "54decffeae0d7d3b6eebff4b07ec95c9",
+   "size": 171831
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v011.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "0f2f9aebf3b622614c1c78bb57af713d",
+   "size": 4485338
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v012.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "52070128aef21c2d2f9d119e5d495a3f",
+   "size": 210340
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v012.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "a6148522067c423871dee61b28db8467",
+   "size": 4395275
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v013.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "c0a1369adc87b3ae4373f04d529d321c",
+   "size": 141231
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v013.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "4cd7d6abfdf3d265a017655c843c9527",
+   "size": 4763925
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v014.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "6b2acdbed51c84d84753458f4bda2ea2",
+   "size": 168893
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v014.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "ba50cdcfa15d5a5a01fdb3d281380966",
+   "size": 4766878
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v015.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "9ba63452b7c03c842478a97d499aae3c",
+   "size": 195235
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v015.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "5fa53b4d483b9a3683b3023792d39935",
+   "size": 4388423
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v016.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "c5b11955bd98c119446b22edaecd9988",
+   "size": 257058
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v016.png": {
+   "at": "2027-01-02T05:10:02+00:00",
    "md5": "0352ddca3fa58620551666932d72802c",
    "size": 4950107
   },
-  "godot/assets/concept/scenes/angles/v5_ruins/painted/v017.fits.png": {
-   "at": "2027-01-01T22:56:58+00:00",
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v017.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
    "md5": "6a39fd6616d01fc7ad1e9ac4d9a906f9",
    "size": 238468
   },
-  "godot/assets/concept/scenes/angles/v5_ruins/painted/v017.png": {
-   "at": "2027-01-01T22:56:58+00:00",
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/laid_over/v017.png": {
+   "at": "2027-01-02T05:10:02+00:00",
    "md5": "bc19868336f4b1b9fca9c5e67651bf40",
    "size": 4611885
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v000.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "e8b826d6f20073ee549559448461dd5f",
+   "size": 161433
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v000.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "bdd1af931b70fc2699306c9b56a59c9b",
+   "size": 4165273
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v001.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "e621a8e1bdb507e0e6417d638204e94c",
+   "size": 182052
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v001.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "46dcc95ff4d8c2bb77d2715702b71191",
+   "size": 4610934
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v002.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "6a99032b9c4cfc80e4c3441c64cbd34d",
+   "size": 107161
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v002.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "2bc748d1a51ddb615db944a151da3ab9",
+   "size": 4880830
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v003.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "518761c944dee54fe66b2b87dc670f53",
+   "size": 83041
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v003.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "e78b19f0b209f4a89c7fac436cdace6f",
+   "size": 5355389
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v004.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "faaacf79b210edcf49dd7f988f506d33",
+   "size": 131127
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v004.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "f942cca1152175a9f9d37c9496f9fb1f",
+   "size": 4511793
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v005.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "d6b72958035d383476fc0da4ee2f0478",
+   "size": 133769
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v005.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "180e4466848181f142a69ae4e79420b2",
+   "size": 4442596
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v006.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "a703f2a32d3a59cade5d9584f21782d1",
+   "size": 105480
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v006.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "1b7a75663418c3b57b6519a6c3886a3b",
+   "size": 4514671
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v007.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "fcde0e526de56c3493a2747c6acf2978",
+   "size": 175597
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v007.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "770356b1909f821b4c154beac004fa6e",
+   "size": 5394931
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v008.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "026ee0a09a311c3976d99f570eb6f60c",
+   "size": 212542
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v008.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "df5aacdb82f8afb4cc61ee5f15623478",
+   "size": 4338123
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v009.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "ee382b7b2abd14dff720ec31f09fea6a",
+   "size": 245569
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v009.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "f91aa57cc5310a96ddb62686fdaf501c",
+   "size": 4919345
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v010.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "44fe466ec4e364d242d22a1226fa5b1f",
+   "size": 232669
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v010.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "067b3be516618c55e76018c0afe2b1c5",
+   "size": 4904934
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v011.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "494cdca6c7e2bbc36e526763d0914364",
+   "size": 169654
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v011.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "de00c4cbeb9ae5bdd5d50cb39cd5e1b2",
+   "size": 4485975
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v012.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "d7712e65adb5b5049d8806b11d046bdc",
+   "size": 186258
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v012.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "b657d83028083c87bb6a2f62a86af660",
+   "size": 4408563
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v013.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "8b50e6b167f55b507522be6361a08f06",
+   "size": 181985
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v013.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "9903cfe4c7645253850d505c185ee296",
+   "size": 4693416
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v014.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "6b2acdbed51c84d84753458f4bda2ea2",
+   "size": 168893
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v014.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "48b911558428c39e33e74fa9d666bfad",
+   "size": 4766946
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v015.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "9ba63452b7c03c842478a97d499aae3c",
+   "size": 195235
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v015.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "9eeabb10307fab04693dc95fa2e709d4",
+   "size": 4388368
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v016.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "7b1b092280786bc21f0c5db225177bd8",
+   "size": 247301
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v016.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "f4ece864c280d9330fc1f02a5cb59991",
+   "size": 4960723
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v017.fits.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "6a39fd6616d01fc7ad1e9ac4d9a906f9",
+   "size": 238468
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/painted/v017.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "bc19868336f4b1b9fca9c5e67651bf40",
+   "size": 4611885
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/v000.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "2141dac4d94a71fabb962e77a5b89eaa",
+   "size": 1639692
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/v001.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "32e376c3db2b33dd668edcf1b04816d3",
+   "size": 1637426
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/v002.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "39868cbdbc997344a65a03de68ef2b14",
+   "size": 1322906
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/v003.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "b7fca1ee41a9821c0dd8a7088d32c9c4",
+   "size": 1703735
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/v004.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "019dc3a489450e4284be583e461c1322",
+   "size": 1622476
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/v005.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "ecc8f869cede557d8db754012e7c2fcc",
+   "size": 1466759
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/v006.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "ecd7261379404a8cb0a0282b647bd6a5",
+   "size": 1235116
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/v007.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "e0500bf5d5152abf04d50b998b7f732a",
+   "size": 1803152
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/v008.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "5c22b71fd2bd85be6d5b5e8c6f63f504",
+   "size": 1863311
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/v009.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "2ae0d8bd23c8a28b54cb7d2a2e38b8c1",
+   "size": 1747563
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/v010.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "771bff8b55eb44bd4d5a33755da868df",
+   "size": 1446071
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/v011.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "b430ff09ce8654ba56440fd337746ab3",
+   "size": 1844366
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/v012.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "5a22ca0a6df51940262939cb30c7e456",
+   "size": 1790277
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/v013.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "efed74555f322aafcdd842241b5ff1f2",
+   "size": 1913679
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/v014.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "ca1d461aaf7c34c2cc59ca565d9df1a2",
+   "size": 1598292
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/v015.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "bd34afc87a942b9a8060baaf8af837f4",
+   "size": 1631428
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/v016.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "42442bb7901a088de88e8931a9fe0c5f",
+   "size": 1914448
+  },
+  "godot/assets/concept/scenes/angles/v5_ruins/sets/bfd0c3656632/v017.png": {
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "4e608e03881d36a04f0f21da1779fcac",
+   "size": 1451378
   },
   "godot/assets/concept/scenes/angles/v5_ruins/v000.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -140686,14 +142391,14 @@
    "size": 1622476
   },
   "godot/assets/concept/scenes/angles/v5_ruins/v005.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "ecc8f869cede557d8db754012e7c2fcc",
-   "size": 1466759
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "d100f60d2c4a271bf4fa7dfcd2e35871",
+   "size": 1466776
   },
   "godot/assets/concept/scenes/angles/v5_ruins/v006.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "ecd7261379404a8cb0a0282b647bd6a5",
-   "size": 1235116
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "c17d1d97b10f478a6fa2cbc3243a8cd6",
+   "size": 1235107
   },
   "godot/assets/concept/scenes/angles/v5_ruins/v007.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -140706,14 +142411,14 @@
    "size": 1863311
   },
   "godot/assets/concept/scenes/angles/v5_ruins/v009.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "2ae0d8bd23c8a28b54cb7d2a2e38b8c1",
-   "size": 1747563
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "0ba3631c581ff30bed0783eabca0b0ad",
+   "size": 1747578
   },
   "godot/assets/concept/scenes/angles/v5_ruins/v010.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "771bff8b55eb44bd4d5a33755da868df",
-   "size": 1446071
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "b456469b7c2f8b6ca0321cc4058bf4e2",
+   "size": 1446108
   },
   "godot/assets/concept/scenes/angles/v5_ruins/v011.png": {
    "at": "2027-01-01T22:56:58+00:00",
@@ -140726,29 +142431,29 @@
    "size": 1790277
   },
   "godot/assets/concept/scenes/angles/v5_ruins/v013.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "efed74555f322aafcdd842241b5ff1f2",
-   "size": 1913679
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "92091afc0f6e598a363bc132362c4ccc",
+   "size": 1913765
   },
   "godot/assets/concept/scenes/angles/v5_ruins/v014.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "ca1d461aaf7c34c2cc59ca565d9df1a2",
-   "size": 1598292
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "d49e4b7c4b0f75535c346cca752ba26f",
+   "size": 1598311
   },
   "godot/assets/concept/scenes/angles/v5_ruins/v015.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "bd34afc87a942b9a8060baaf8af837f4",
-   "size": 1631428
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "2dc7fd03b62374baedbb7cb486acb135",
+   "size": 1631375
   },
   "godot/assets/concept/scenes/angles/v5_ruins/v016.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "42442bb7901a088de88e8931a9fe0c5f",
-   "size": 1914448
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "44acf9467f1d217d8204bd4b1f06d4e9",
+   "size": 1914449
   },
   "godot/assets/concept/scenes/angles/v5_ruins/v017.png": {
-   "at": "2027-01-01T22:56:58+00:00",
-   "md5": "4e608e03881d36a04f0f21da1779fcac",
-   "size": 1451378
+   "at": "2027-01-02T05:10:02+00:00",
+   "md5": "a13f16bd1f0d82df0a2d7ca02d83a845",
+   "size": 1451674
   },
   "godot/assets/concept/scenes/angles/v5_shotgun_house/ask/v000.back.png": {
    "at": "2027-01-01T20:26:43+00:00",

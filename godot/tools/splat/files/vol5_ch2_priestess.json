@@ -1,10 +1,25 @@
 {
  "title": "Chapter 2, The High Priestess",
  "files": {
+  "assets/3d/splats/real_weave.png": {
+   "size": 17604811,
+   "md5": "dcd27a3a91e85ddbc3c86d9d55f0dbab",
+   "parts": 3
+  },
+  "assets/3d/splats/v5_bayou.real.bin": {
+   "size": 22167553,
+   "md5": "c0ba1a27a680bf419c8fcb2daa5ab833",
+   "parts": 4
+  },
+  "assets/3d/splats/v5_bayou.sky.png": {
+   "size": 2082002,
+   "md5": "20befb04895e8a84aa7833af4578c047"
+  },
   "assets/3d/splats/v5_bungalow.set.bin": {
-   "size": 37398074,
-   "md5": "fc89fe6b7ee0a01d0a07224475aea62c",
-   "parts": 6
+   "size": 33608044,
+   "md5": "81e738be407f0d59f96baa896ea2b1a1",
+   "parts": 5,
+   "v": 2
   },
   "assets/3d/splats/v5_dambrosios.set.bin": {
    "size": 36779712,

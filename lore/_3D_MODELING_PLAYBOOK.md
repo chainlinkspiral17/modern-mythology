@@ -4682,3 +4682,51 @@ and strange furniture at that. A fence in the house?" The paintings had carried 
 - **What the story handles must read as its material in a close-up.** A towel made of three soft lumps and a casserole with cream for foil passed every check but the eye. Cloth: gather it where
   it is held and let the ends fall. Foil: flat little mirrors that each show a piece of the place (`FOIL` in `LoversThings.gd`), never a grey with shine.
 - **Read the words box against the hands.** `"words": "left"` or `"right"` in a shot keeps the box off what the line is about.
+
+**Elicia's bungalow, finished all the way: what every next room needs** (2027-01-01)
+Andy, after playing chapters 0 to 5: "The interiors are all super rough and unrealized." This room is the bar.
+- **Look at every shot full size, camera moving, before building anything.** `StageFilm` at two moments a shot, twelve to
+  a sheet, then single frames at 3440. The old checks measured one still and passed a room whose boards were smears.
+- **Melted close up means the paint ran out.** His painting gives about 1 mm to 4 mm a dot on a wall. Nearer than a
+  metre the eye wants more. `weave.py` makes seven small repeating squares (wood, cloth, board, plaster, paper, rug,
+  leather); `comp.py` marks every surface with its kind and direction; `painted_set.gdshader` lays the grain over his
+  paint only when the camera is near, with slopes the room's own lamps light. His colours stay, the smear goes.
+- **No mirrored stain.** A plaster picture that runs past its edge and comes back mirrored shows the same crack as a star.
+  Keep every offset inside the picture, and take single loud marks out of anything that repeats.
+- **Corners are exact numbers, not 16-bit steps.** On a 7 m room the step was 1 to 3 mm, and two boards laid 1 mm apart
+  flickered. Any set packed before this wants packing again (diner counter, cathedral, dining room by day).
+- **A window is a hole with a place behind it.** `"outside"` in the set file names a real place (`v5_bayou`): deck, grass,
+  trees, a river that moves and mirrors. `RealPlace` draws only what a pane lets through, piece by piece, so a whole
+  yard costs .3 to 1.9 million triangles and nothing at all when no window is in the picture.
+- **Light comes from somewhere.** The sun is baked through the yard's own leaves, so their shadows lie on the floor.
+- **What is poured goes where it is meant.** `Pour.gd` takes a spout and a spot and solves the speed between them, and
+  refuses when they are too far apart. Set `POUR_SAY=1` and read how far off it lands. Use it for every pour, never a
+  stream drawn by eye ("Elicia watering the window sill, not the plant").
+- **Lived in** is a list, not a mood: kettle, mail, slippers, a cushion with a dent, tins, mugs, logs, tape, labels in
+  handwriting, spines with titles. Each one usable and where somebody would leave it.
+- **After moving furniture** run `in_furniture.py` on both halves, then look at each walk.
+
+**Hands and arms, second round: what made them stop looking like a machine** (2027-01-02)
+- Andy, on the first round: "Still robotic, not very fluid." Every number was clean. **Eased formulas look robotic however
+  smooth they are.** Now a reach, a lift or a gesture takes its pace, its swing, its elbow and the lean of the back from a
+  stretch of a recorded move (`tools/figure/moves.py`), and only where it starts and ends is the scene's own.
+- **Measure jerks, not only distances** (`tools/figure/hands/jolt.py`). People stay under about 15 m/s2 and 1.4 m/s. It
+  found a back that jumped when one recording took over from another, and hands twice as fast as anybody's. Ten seconds a run.
+- **A move that would have to be faster than a person takes longer.** `HandPlay._unhurried` works that out by itself.
+- **From lap to table the wrist comes up first and the fingers trail.** Fingers that lead read as somebody saying stop.
+- **Feel the real skin** (`feel.py`): fingertips against a thing's true surface all through the move, and touch asked for
+  as well as no cutting in. A thin thing (a plate, a phone) needs its two sides told apart, or the fingers settle inside it,
+  and then look at its other side: fingertips showed through the plate for an hour while the numbers said 3 mm.
+- **A glass stands on its table.** What is lifted goes straight up first and comes straight down; a recorded swing laid over
+  that pushed it through the wood.
+- **Don't patch a sleeve that was sculpted onto its body, make one** (`sleeve.py`): rings from the armhole to the hem shaped
+  after the old one, in the coat's own two colours, led by the trunk at the seam and by the arm a hand further on. The
+  coat's side under it is cut clean and closed. The elbow needs its point: one more bone that stands out as the arm bends.
+- **A coat is two-sided**, so that a hairline gap shows cloth and not the wall behind him.
+- **White things need shape**: a plate at 0.88 was a flat white disc in this light, at 0.60 it is china.
+- **Look where the shoulder turns.** Andy, on the second round: "Shoulders look broken/sunken on 14." His arm turned 10.6 cm
+  under the top of the coat; a real joint sits about 7 under it, padding and all. Hanging arms hide that, an arm out to the side
+  then hangs from the armpit. `put_on.py` puts the joint right (`joint=`), and `BodyPlay` lifts the shoulder with the arm (a quarter
+  of its rise, past 24 degrees) and fills out the top of the sleeve. Check every body with both arms out sideways, from the front
+  and from behind, before its hands.
+

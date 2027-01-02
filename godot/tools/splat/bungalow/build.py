@@ -2,7 +2,10 @@
 import os,sys; sys.path.insert(0,os.path.dirname(os.path.abspath(sys.argv[0]))); from where import *
 import sys,pickle,os
 from things import *
-RES={'walls':.88,'trim':.72,'nook':.6,'out':.5,'doors':.8}; RS=.88
+import things
+from lived import *
+things.SPINE[0]=spine
+RES={'walls':.88,'trim':.72,'nook':.6,'out':.5,'doors':.8}; RS=.88; GLOW=(1.75,1.42,1.05)
 R=Room(4); R.lights=[]; R.panes=[]
 # ---------------------------------------------------------------- floor, walls, ceiling
 def grime(a,u,v,r):
@@ -16,7 +19,7 @@ for x0,x1,z0,z1,o in ((-2.45,1.5,-2.95,-.1,0),(1.5,4.92,-2.95,-.1,3.3),(4.92,5.9
 for x0,x1,z0,z1,h in ((-2.45,1.5,-2.95,-.1,2.65),(1.5,4.92,-2.95,-.1,2.65),(4.9,5.95,-2.95,-1.96,2.38),(-4.3,-2.45,-2.95,-1.45,2.65)): R.flat((x0,h,z1),(x1-x0,0,0),(0,0,z0-z1),V(PL,base=.17,res=240,soft=.42,zoom=1.6))
 R.tag='walls'; H=2.65; o=lambda k:V(PL,off=(k,0.))
 W=[((-4.3,-2.95),(1.45,-2.95),[(3.30,3.86,0,2.25)]),((-4.3,-1.45),(-4.3,-2.95),[(.40,1.15,0,2.05)]),((-2.45,-1.45),(-4.3,-1.45),[]),((-2.45,-.1),(-2.45,-1.45),[]),((1.45,-.1),(-2.45,-.1),[(1.47,2.07,0,2.10),(2.40,3.45,.98,2.05)]),((1.45,-2.95),(1.45,-.1),[(.95,1.95,0,2.25)]),((1.55,-.1),(1.55,-2.95),[(.90,1.90,0,2.25)]),((1.55,-2.95),(4.9,-2.95),[]),((4.9,-.1),(1.55,-.1),[(1.30,2.23,1.0,2.02)]),((4.9,-2.95),(4.9,-.1),[(.025,.99,0,2.30),(1.19,1.67,1.25,2.03)])]
-for i,(a,b,h) in enumerate(W): R.wall(a,b,0,H,o(i*1.37),h)
+for i,(a,b,h) in enumerate(W): R.wall(a,b,0,H,o((i*1.37)%max(6.-np.hypot(b[0]-a[0],b[1]-a[1])/1.15,.01)),h)      # the plaster is 6 m wide: no wall may run past its end, where it would begin again as in a mirror
 R.wall((4.9,-2.95),(5.95,-2.95),0,2.38,o(.6)); R.wall((5.95,-2.95),(5.95,-1.96),0,2.38,o(2.6)); R.wall((5.95,-1.96),(4.9,-1.96),0,2.38,o(4.1))
 R.tag='trim'; TR=S('wood',.050,(1.05,.95,.82),edge=.8,edge_w=.008,res=560,gloss=.8,dull=.40); TH=V(TR,rot=1)
 def base(a,b,h=.15,d=.022,y=0.,sp=None):
@@ -37,8 +40,9 @@ def casing(a,b,u0,u1,y0,y1,w=.105,d=.028,sill=False,depth=.10,head=.13):
     def bx(u,y,sx,sy,sz,off,sp): c=a+e*u+n*off; R.box((c[0],y,c[1]),(sx,sy,sz),sp,yaw,r=.006)
     for u in (u0-w/2,u1+w/2): bx(u,(y0+y1)/2,w,y1-y0,d,d/2,TR)
     bx((u0+u1)/2,y1+head/2,u1-u0+2*w+.03,head,d+.008,d/2+.004,TH); bx((u0+u1)/2,y1+head+.012,u1-u0+2*w+.07,.026,d+.03,d/2+.012,TH)
-    for u in (u0+.008,u1-.008): bx(u,(y0+y1)/2,.018,y1-y0,depth+.004,-depth/2,TR)
-    bx((u0+u1)/2,y1-.008,u1-u0,.018,depth+.004,-depth/2,TH)
+    k=.008 if depth>.02 else .004      # where the other side's frame already lines the opening, this one stays behind it (two faces in one plane flicker)
+    for u in (u0+k,u1-k): bx(u,(y0+y1)/2,.018,y1-y0,depth+.004,-depth/2,TR)
+    bx((u0+u1)/2,y1-k,u1-u0,.018,depth+.004,-depth/2,TH)
     if y0>.01: bx((u0+u1)/2,y0+.006,u1-u0,.024,depth+.004,-depth/2,TH)
     if sill: bx((u0+u1)/2,y0-.012,u1-u0+2*w+.05,.036,sill,sill/2-.01,V(TH,base=.10)); bx((u0+u1)/2,y0-.075,u1-u0+2*w-.02,.09,.022,.011,TH)
 casing(*W[0][:2],3.30,3.86,0,2.25,w=.11); casing(*W[1][:2],.40,1.15,0,2.05); casing(*W[4][:2],1.47,2.07,0,2.10); casing(*W[4][:2],2.40,3.45,.98,2.05,sill=.20); casing(*W[5][:2],.95,1.95,0,2.25); casing(*W[6][:2],.90,1.90,0,2.25,depth=.005); casing(*W[8][:2],1.30,2.23,1.0,2.02,sill=.20); casing(*W[9][:2],.025,.99,0,2.30,w=.09); casing(*W[9][:2],1.19,1.67,1.25,2.03,w=.07,sill=.09)
@@ -72,7 +76,7 @@ R.box((-4.34,.008,-2.22),(.12,.024,.75),TR,r=.004)
 R.tag='cloth'
 def curtain(x0,x1,y0,y1,z,folds=5,amp=.028,spec=None,tie=None,ax=0,seed=0):
     """hangs along x (or z for ax 2) from y1 to y0; tie: where between it is drawn in, and to how much of its width, toward which side"""
-    n,m=26,int(folds*8)+1; P=np.zeros((n,m,3)); r=np.random.default_rng(seed); ph=r.uniform(0,6,4)
+    n,m=38,int(folds*12)+1; P=np.zeros((n,m,3)); r=np.random.default_rng(seed); ph=r.uniform(0,6,4)
     for i in range(n):
         v=i/(n-1); y=y1+(y0-y1)*v; f=1.
         if tie: k=np.exp(-((v-tie[0])/.16)**2) if v<tie[0] else np.exp(-((v-tie[0])/.5)**2); f=1-(1-tie[1])*k
@@ -89,7 +93,7 @@ LACE=S('plain',.66,(1.04,.97,.84),fn=lacy,kind='cloth',res=620); LINEN=S('plain'
 def rod(p,q): R.tube([p,q],.011,BLACK,n=10); [R.lathe([(0,.03),(.016,.022),(.019,0),(.012,-.02)],e,BLACK,n=10) for e in (p,q)]
 rod((-2.30,2.24,-.17),(-.80,2.24,-.17)); curtain(-2.28,-1.86,.35,2.235,-.165,5,seed=1,tie=(.62,.72,0.)); curtain(-1.16,-.80,.35,2.235,-.165,5,seed=2,tie=(.62,.74,1.))
 rod((2.42,2.20,-.17),(3.85,2.20,-.17)); curtain(2.46,2.86,.45,2.195,-.165,5,seed=3,tie=(.6,.70,0.)); curtain(3.42,3.82,.45,2.195,-.165,5,seed=4,tie=(.6,.72,1.))
-curtain(-.985,-.60,.83,2.10,-3.045,4,.010,LINEN,seed=5)                                 # the north door's linen, drawn half
+curtain(-.960,-.475,.83,2.10,-3.045,6,.009,LINEN,seed=5)                                 # the north door's linen, drawn half
 B0=len(R.L)
 for i in range(7): R.box((3.135,2.00-i*.030,-.118-.004*i%2),(.90,.030,.012),V(TH,base=.085),r=.004,tilt=(.35,0))       # the blind, up
 R.box((3.135,2.02,-.112),(.92,.045,.03),TH,r=.004)
@@ -101,20 +105,20 @@ def rug(n,x0,x1,z0,z1,y=.006,base=.13,seed=0):
 rug('rug1',-1.25,1.33,-2.15,-.52,seed=1); rug('rug2',2.02,3.62,-2.93,-1.84,seed=2); rug('rug3',3.70,5.28,-2.90,-1.99,y=.012,seed=3)
 # ---------------------------------------------------------------- packed boxes
 R.tag='boxes'
-carton(R,(-.21,-1.30),(.47,.40,.40),y=.5,label=True); carton(R,(.325,-1.30),(.50,.40,.40),yaw=.02,y=.5,label=True)
-carton(R,(-.475,-1.33),(.47,.495,.45),yaw=-.03,label=True); carton(R,(.02,-1.32),(.47,.497,.43),yaw=.02); carton(R,(.515,-1.34),(.46,.495,.44),yaw=-.02,label=True)
+packed(R,(-.21,-1.30),(.47,.40,.40),y=.5,kind=1,say='lenses',label=True,side='x'); packed(R,(.325,-1.30),(.50,.40,.40),yaw=.02,y=.5,kind=2,say='books + tapes',side='X')
+packed(R,(-.475,-1.33),(.47,.495,.45),yaw=-.03,kind=3,say='kitchen',side='x'); packed(R,(.02,-1.32),(.47,.497,.43),yaw=.02,kind=4); packed(R,(.515,-1.34),(.46,.495,.44),yaw=-.02,kind=2,say="mom's",label=True,side='X')
 y=.905
 for i,h in enumerate((.030,.024,.030,.023)): book(R,(.29+[0,.006,-.004,.003][i],y,-1.285),.205-.006*i,.150-.004*i,h,[.05,-.06,.03,-.04][i]+pi/2*0,col=i); y+=h
-openbox(R,(-.02,-2.62),(.50,.40,.42),yaw=.06,flaps=(.95,.35,.7,.8),fill='frames'); openbox(R,(.62,-2.60),(.52,.36,.44),yaw=-.05,flaps=(1.2,.3,.9,.6),fill='paper'); carton(R,(1.00,-2.70),(.42,.33,.36),yaw=.1,y=.0); 
-carton(R,(.93,-2.72),(.40,.32,.36),yaw=-.06,y=.33,label=True); stack(R,(.93,.655,-2.72),3,.17,.24,yaw=.3)
-openbox(R,(-1.42,-2.66),(.46,.38,.40),yaw=-.10,flaps=(.8,.3,.5,.9),fill='books'); carton(R,(-1.92,-2.66),(.44,.40,.42),yaw=.07,label=True); carton(R,(-1.90,-2.68),(.38,.30,.36),yaw=-.08,y=.41); stack(R,(-1.92,.715,-2.68),4,.17,.23,yaw=.2)
-openbox(R,(1.12,-.42),(.46,.40,.40),yaw=-.12,flaps=(.35,.9,.5,.8),fill='paper'); trunk(R,(.52,-.40),yaw=.06); R.box((.5,.41,-.40),(.30,.05,.24),S('rug3',.12,(1.4,.75,.6),crop=(.2,.2,.45,.6),res=800),r=.022,n=5,bulge=.01,rough=.004)
-carton(R,(-2.17,-.86),(.40,.46,.40),yaw=.05)
+openbox(R,(-.02,-2.62),(.50,.40,.42),yaw=.06,flaps=(.95,.35,.7,.8),fill='frames'); openbox(R,(.62,-2.60),(.52,.36,.44),yaw=-.05,flaps=(1.2,.3,.9,.6),fill='paper'); packed(R,(1.00,-2.70),(.42,.33,.36),yaw=.1,y=.0,kind=4,say='cables'); 
+packed(R,(.93,-2.72),(.40,.32,.36),yaw=-.06,y=.33,kind=1,say='film',label=True); stack(R,(.93,.655,-2.72),3,.17,.24,yaw=.3)
+openbox(R,(-1.42,-2.66),(.46,.38,.40),yaw=-.10,flaps=(.8,.3,.5,.9),fill='books'); packed(R,(-1.92,-2.66),(.44,.40,.42),yaw=.07,kind=2,say='winter',label=True); packed(R,(-1.90,-2.68),(.38,.30,.36),yaw=-.08,y=.41,kind=1,say='plates'); stack(R,(-1.92,.715,-2.68),4,.17,.23,yaw=.2)
+openbox(R,(1.12,-.42),(.46,.40,.40),yaw=-.12,flaps=(.35,.9,.5,.8),fill='paper'); trunk(R,(.52,-.40),yaw=.06); R.box((.5,.41,-.40),(.30,.05,.24),S('kilim',.15,(1.1,1.,.88),crop=(.3,.1,.58,.5),res=1000),r=.022,n=5,bulge=.01,rough=.004)
+packed(R,(-2.17,-.86),(.40,.46,.40),yaw=.05,kind=4,say='misc.')
 stack(R,(-.93,0,-.36),6,.17,.24,yaw=.2,wob=.22); stack(R,(-.70,0,-.40)if 0 else (-1.12,0,-.33),4,.18,.25,yaw=-.2,wob=.2); stack(R,(-1.05,0,-1.86)if 0 else (-2.12,.462,-.86),4,.17,.23,yaw=.5)
 # ---------------------------------------------------------------- the west end: armchair, lamps, rolls, stove, bookcase
 R.tag='west'
 armchair(R,(-1.70,-1.02),.95); flamp(R,-1.90,-.36,1.74,1.38,.175,.215,w=9.,power=1.25,pleat=.0); flamp(R,-2.17,-1.62,1.56,1.30,.10,.185,w=5.5,power=1.1,pleat=.10,fr=True,tint=(1.,.52,.16))
-roll(R,-2.33,-.27,.085,1.22,'rug3',base=.12,tint=(1.4,.75,.6),lean=(-.015,0)); roll(R,-2.30,-1.33 if 0 else -1.30,.13,1.32,'shag',base=.33,tint=(1.02,.95,.82),lean=(-.01,.0))
+roll(R,-2.33,-.27,.085,1.22,'rug3',base=.12,tint=(1.4,.75,.6),lean=(-.015,0)); roll(R,-2.30,-1.33 if 0 else -1.30,.13,1.32,'rug2',base=.13,tint=(1.05,.9,.8),lean=(-.01,.0))
 R.tag='nook'
 shelf(R,-3.30,-2.50,-2.94,-2.64,0,1.42,(.09,.42,.76,1.09,1.42),'z')
 for y in (.09,.42,.76): row(R,(-3.26,-2.79),(-2.75 if y>.4 else -2.55,-2.79),y,0.,(.17,.27))
@@ -125,7 +129,7 @@ for x,z,r in ((-3.62,-2.55,.075),(-3.95,-2.05,.06)): R.lathe([(r,2.64),(r,2.0),(
 R.lathe([(.075,.64),(.13,.63),(.22,.60),(.225,.57),(.205,.55),(.215,.34),(.205,.13),(.225,.11),(.225,.09),(0,.09)],(-3.62,0,-2.55),IRON,n=26); R.box((-3.62,.33,-2.335),(.17,.17,.03),IRON,r=.01); R.lathe([(0,.02),(.012,.015),(.012,0)],(-3.55,.33,-2.315),BRASS,n=10,axis='z')
 for a in (.8,2.4,3.9,5.5): R.tube([(-3.62+.17*np.sin(a),.11,-2.55+.17*np.cos(a)),(-3.62+.21*np.sin(a),0,-2.55+.21*np.cos(a))],.016,IRON,n=8)
 R.box((-3.62,.012,-2.55),(.75,.024,.75),S('plaster',.12,(1.1,.8,.7),edge=.5),r=.006)
-stack(R,(-2.70,0,-2.42)if 0 else (-3.0,0,-1.66),7,.18,.25,yaw=.1); carton(R,(-3.42,-1.70),(.44,.36,.38),yaw=.05,label=True); stack(R,(-3.42,.365,-1.70),3,.2,.26,yaw=-.2)
+stack(R,(-2.70,0,-2.42)if 0 else (-3.0,0,-1.66),7,.18,.25,yaw=.1); packed(R,(-3.42,-1.70),(.44,.36,.38),yaw=.05,kind=3,label=True); stack(R,(-3.42,.365,-1.70),3,.2,.26,yaw=-.2)
 # ---------------------------------------------------------------- the east bookcase
 R.tag='shelf'
 shelf(R,1.155,1.448,-2.935,-2.035,0,1.86,(.10,.42,.79,1.13,1.56,1.86),'x')
@@ -158,10 +162,9 @@ chair(R,(2.72,-1.38),pi/2); mic(R,2.75,-2.60,1.80,1.62,(.50,.18))
 shade(R,(2.60,0,-2.02),2.36,2.12,.095,.17,power=1.0,pleat=.08,fr=True,tint=(1.,.56,.19)); R.tube([(2.60,2.65,-2.02),(2.60,2.36,-2.02)],.004,BLACK,n=6); R.lights.append(dict(at=(2.60,2.24,-2.02),w=11.,c=(1,.50,.17),r=.05)); R.lathe([(0,2.65),(.05,2.645),(.045,2.62),(.01,2.61)],(2.60,0,-2.02),BRASS,n=16)
 # ring light on its stand, tall stool with the case
 RX,RZ=2.28,-.44; R.lathe([(.011,1.42),(.011,.9)],(RX,0,RZ),BLACK,n=10); R.lathe([(.015,.92),(.015,.10),(.04,.06),(.13,.02),(.14,0)],(RX,0,RZ),BLACK,n=20)
-B=len(R.L); a=np.linspace(0,2*pi,12,endpoint=False); 
-R.lathe([(.14,.035),(.205,.035),(.225,.02),(.225,-.03),(.205,-.04),(.14,-.035),(.125,-.02),(.125,.02),(.14,.035)],(0,0,0),S('plain',.11,(1.25,.9,.6),fn=cloth,res=560),n=12,axis='z'); R.lathe([(0,.0),(.13,.004)],(0,0,-.03),BLACK,n=20,axis='z'); turn(R,B,2.55,(RX,1.62,RZ))
+dish(R,(RX,1.60,RZ),2.55)
 table(1.68,2.06,-.62,-.24,.98,V(WOOD,base=.06),.035); stack(R,(1.87,.98,-.43),2,.22,.28,yaw=.3); trunk(R,(1.87,-.43),(.30,.15,.20),yaw=.35,y=1.055 if 0 else 1.05)
-openbox(R,(4.55,-.50),(.44,.42,.42),yaw=.1,flaps=(.6,1.0,.5,.9),fill='records'); openbox(R,(4.62,-1.20)if 0 else (4.60,-1.16),(.36,.34,.40),yaw=.05,flaps=(.5,.5,None,.9),fill='paper'); carton(R,(3.95,-.40),(.46,.38,.36),yaw=-.06,label=True); stack(R,(3.95,.385,-.40),3,.2,.26,yaw=.2)
+openbox(R,(4.55,-.50),(.44,.42,.42),yaw=.1,flaps=(.6,1.0,.5,.9),fill='records'); openbox(R,(4.62,-1.20)if 0 else (4.60,-1.16),(.36,.34,.40),yaw=.05,flaps=(.5,.5,None,.9),fill='paper'); packed(R,(3.95,-.40),(.46,.38,.36),yaw=-.06,kind=2,say='records',label=True); stack(R,(3.95,.385,-.40),3,.2,.26,yaw=.2)
 R.box((4.80,.50,-.62)if 0 else (4.30,.30,-.20),(.60,.60,.10),V(CARD,base=.16),r=.006,n=3,rough=.003); picture(R,(4.72,.002,-.20)if 0 else (3.62,.002,-.235),.46,.56,pi+.1,'gallery',lean=.17,stand=True)
 # plants on the sills: the basil she waters stands in the middle of the studio's window
 R.tag='sills'
@@ -189,8 +192,9 @@ R.box((5.665,1.345,-2.44),(.030,.405,.70),S('plain',.016,(1,.95,.92),edge=.6,res
 for z in (-2.06,-2.66): R.box((5.72,.855,z)if 0 else (5.78,.855,z+(.03 if z>-2.5 else 0)),(.13,.22,.14),S('plain',.020,(1,.95,.9),fn=cloth,edge=.7,res=560),r=.008); [R.lathe([(0,.010),(r*.3,.012),(r*.8,.004),(r,.012),(r*1.08,.008),(r*1.08,0)],(0,0,0),S('plain',.012,(1,.95,.9),res=560),n=18,axis='x') or turn(R,len(R.L)-1,pi,(5.713,y_,z+(.03 if z>-2.5 else 0))) for r,y_ in ((.045,.82),(.022,.915))]
 R.box((5.43,.752,-2.70),(.12,.014,.20)if 0 else (.16,.012,.22),V(PAPER,fn=scrawl),r=.001,sides='Y',yaw=.2); R.lathe([(.036,.845),(.040,.840),(.038,.80),(.034,.748),(0,.748)],(5.18,0,-2.08),S('plaster',.30,(1.2,.95,.75),res=600),n=18); R.lathe([(0,.825),(.036,.828)],(5.18,0,-2.08),S('plain',.02,(1.2,.8,.5),res=300),n=14)
 # the office chair is the set's own: she sits on it at (4.72, -2.40)
+def hide(a,u,v,r): n=cv2.resize(r.random((14,14)).astype('f'),a.shape[1::-1],interpolation=cv2.INTER_CUBIC); return a*(.88+.24*n)[...,None]
 def office(x,z,yaw,seat=.48):
-    B=len(R.L); L=S('plain',.020,(1.1,.95,.85),fn=cloth,edge=.7,res=520); R.box((0,seat-.045,.02),(.48,.085,.47),L,r=.038,n=5,bulge=.012); R.box((0,seat+.36,-.235),(.44,.56,.075),L,r=.034,n=5,bulge=.014,tilt=(-.10,0)); R.tube([(0,seat-.06,-.12),(0,seat-.04,-.27),(0,seat+.16,-.275)],.022,BLACK,n=8)
+    B=len(R.L); L=S('plain',.016,(1.1,.95,.85),fn=hide,weave=7,gloss=.5,dull=.45,edge=.7,res=520); R.box((0,seat-.045,.02),(.48,.085,.47),L,r=.038,n=5,bulge=.012); R.box((0,seat+.36,-.235),(.44,.56,.075),L,r=.034,n=5,bulge=.014,tilt=(-.10,0)); R.tube([(0,seat-.06,-.12),(0,seat-.04,-.27),(0,seat+.16,-.275)],.022,BLACK,n=8)
     for s in (-1,1): R.tube([(s*.20,seat-.07,0),(s*.285,seat-.06,0),(s*.29,seat+.17,.02)],.014,BLACK,n=8); R.box((s*.29,seat+.185,.05),(.055,.028,.26),L,r=.012)
     R.lathe([(.028,seat-.08),(.028,.26),(.045,.25),(.045,.10)],(0,0,0),BLACK,n=14)
     for i in range(5): a=i*2*pi/5+.3; R.tube([(0,.13,0),(.16*np.sin(a),.10,.16*np.cos(a)),(.29*np.sin(a),.075,.29*np.cos(a))],[.024,.019,.014],BLACK,n=8); R.lathe([(.0,.012),(.028,.012),(.030,0),(.028,-.012),(0,-.012)],(.29*np.sin(a),.030,.29*np.cos(a)),BLACK,n=14,axis='x')
@@ -216,25 +220,14 @@ for i,k in enumerate(np.linspace(.12,.90,8)):
     def bord(A_,u,v,r,f=sp['fn']):
         A_=f(A_,u,v,r) if f else A_; m=(np.minimum(u,u[-1]-u)[None]<.005)|(np.minimum(v,v[-1]-v)[:,None]<.006); A_[m]=(.45,.40,.30); return A_
     sp=V(sp,fn=bord,kind='paper',res=1100); R.flat(p-e*w/2+[0,.006,0],e*w,(R.r.normal(0,.006),-h,0),sp); R.box(p+[0,.002,0],(.008,.024,.007),V(WOOD2,base=.2),r=.002)
-# ---------------------------------------------------------------- outside the windows: a gallery post, near branches with moss, his river far off
-R.tag='out'
-def pano():
-    im=(cv2.imread(A+PIC['minstrals'])[...,::-1]/255.).astype('f')**2.2; W=3600; H=864; u=np.arange(W); tri=lambda x,n:np.abs((x+n)%(2*n)-n); y=np.arange(H)
-    X1=np.repeat(1333+tri(u*.93,200)[None],H,0); X2=np.repeat(965+tri(u*1.0+90,565)[None],H,0); Y=np.repeat(y[:,None],W,1); a=cv2.remap(im,X1.astype('f'),Y.astype('f'),1); b=cv2.remap(im,X2.astype('f'),Y.astype('f'),1); k=np.clip((345-Y)/60.,0,1)[...,None]; q=a*(1-k)+b*k
-    c=int(W*SUN_U); x=np.arange(1222,1392); m=np.clip(np.minimum(x-1222,1391-x)/45.,0,1)[None,:,None]*np.clip((y-250)/90.,0,1)[:,None,None]; q[:,c-82:c+88]=q[:,c-82:c+88]*(1-m)+im[:,1222:1392]*m; q[470:]=cv2.GaussianBlur(q[470:],(0,0),sigmaX=26,sigmaY=.6); return q
-AZ0,AZ1=-1.75,1.95; SUN_U=(np.arctan2(-.40,.915)-AZ0)/(AZ1-AZ0)       # azimuth from south, east plus
-PANO=pano(); cv2.imwrite(T+'pano.png',np.clip(PANO[...,::-1]**(1/2.2)*255,0,255)); az=np.linspace(AZ1,AZ0,61); rr=13.; cx,cz=1.4,-1.5
-R.add(np.array([[[cx+rr*np.sin(t),y_,cz+rr*np.cos(t)] for t in az] for y_ in (9.0,-3.2)]),S(T+'pano.png',1.,kind='glow',res=150,crop=(0,0,1,.985),flip=1,fn=lambda a,u,v,r:a*1.5))
-def tree(x,z,h=5.,r=.2,n=9,seed=0,moss=1.):
-    q=np.random.default_rng(seed); t=np.linspace(0,1,10); P=np.stack([x+.35*np.sin(t*2+seed),-1.6+t*(h+1.6),z+.2*np.sin(t*3+seed)],1); BK=S('plain',.05,(1.05,.9,.75),fn=cloth,res=140); R.tube(P,r*(1.5-1.1*t)+.25*r*np.exp(-t*9)*3,BK,n=10)
-    for i in range(n):
-        k=q.uniform(.42,.98); p=np.array([np.interp(k,t,P[:,j]) for j in range(3)]); a=q.uniform(0,2*pi); L=q.uniform(1.,2.4)*(1.1-.5*k); s=np.linspace(0,1,7); C=p+np.stack([np.cos(a)*L*s,.35*L*s-.55*L*s**2,np.sin(a)*L*s],1); R.tube(C,.05*(1.1-s),BK,n=6)
-        for m in range(int(16*moss)):
-            c=C[q.integers(1,7)]+q.normal(0,.05,3); big=q.uniform(.4,1.)
-            for w in range(5): l=big*q.uniform(.4,1.1); e=c+q.normal(0,.05,3)*[1,.3,1]; g=np.linspace(0,1,6); y=q.uniform(0,pi); d=np.array([np.cos(y),0,np.sin(y)]); W_=q.uniform(.008,.022)*np.array([.6,1,.9,.7,.5,.1]); R.add(np.array([[e+d*(W_[i_]*s_+.018*np.sin(g[i_]*7+w*2))+np.array([0,-l*g[i_],0]) for s_ in (-1,1)] for i_ in range(6)]),S('plain',.05,(1.0,.95,.62),kind='leaf',res=70))
-        for m in range(26): c=C[q.integers(2,7)]+q.normal(0,.16,3); leaf(R,c,q.normal(0,1,3),q.uniform(.10,.2),.06,kind='long')
-tree(-1.05,3.4,r=.15,seed=1); tree(.55,4.6,h=6,seed=2,r=.16,moss=1.3); tree(-3.6,4.2,seed=7,r=.16); tree(3.95,3.0,r=.14,seed=3); tree(1.7,6.2,h=5.5,seed=4,moss=1.2,r=.15); tree(8.3,-1.0,seed=5,r=.13); tree(9.6,-2.3,h=5.4,seed=6,r=.16)
-for x,z in ((-1.9,1.2),(-1.2,1.4),(-.4,1.1),(2.7,1.1),(3.3,1.3),(3.9,1.0),(7.1,-1.3)):
-    for i in range(46): p=np.array([x,.15,z])+R.r.normal(0,1,3)*[.28,.38,.22]; leaf(R,p,R.r.normal(0,1,3)+[0,.5,0],R.r.uniform(.09,.18),.05,kind='long')
-R.flat((-8,-.35,.05),(22,0,0),(0,0,9),S('plain',.018,(1,.95,.5),fn=cloth,res=40))
+# ---------------------------------------------------------------- what she leaves about (lived.py)
+R.tag='lived'
+kettle(R,(-3.62,.64,-2.55),yaw=-.9); logs(R,(-3.02,0,-2.02),yaw=.3); slippers(R,(-1.02,.004,-.74),yaw=2.3); cushion(R,(-1.80,.665,-1.085),(.36,.13,.34),yaw=.95,tilt=(-1.02,0))
+mug(R,(-2.13,.462+.115,-.80),(1.1,.95,.75),.30,yaw=.7) if 0 else None; wireless(R,(-2.17,.46,-.99),yaw=1.35) if 0 else None
+tin(R,(-2.95,1.42,-2.80),.045,.11,(1.2,.55,.3),.15,'chicory'); tin(R,(-3.20,1.42,-2.82),.055,.085,(.45,.8,.7),.13,'tea'); mug(R,(-2.98,1.09,-2.72),(.8,.9,1.05),.22,yaw=2.2,full=False)
+tripod(R,(4.56,0,-1.62),h=1.16,spread=.27,yaw=-2.1); reel(R,(4.10,.172,-1.30),.085,yaw=.3,lean=-.10); reel(R,(1.235,1.13,-2.52),.088,yaw=-pi/2,lean=.10)
+mug(R,(4.33,.745,-1.47),(1.15,.75,.5),.17,yaw=1.9); jar(R,(4.02,.745,-1.53)); tapes(R,(3.10,.745,-1.53),2); coil(R,(4.34,.004,-.86),.12,5,tail=(4.44,.006,-1.5)); coil(R,(2.02,.004,-.86),.11,4,tail=(2.2,.006,-.55)); tapes(R,(-.36,.9085,-1.37),1)
+mug(R,(5.23,.745,-2.86),(.7,.95,.9),.20,yaw=.4); jar(R,(5.62,.745,-2.02),.033,.095,'pencil'); coil(R,(5.55,.747,-2.88),.045,4,.0022)
+dried(R,(1.92,2.30,-2.935)); dried(R,(-2.44,2.18,-.60) if 0 else (-2.10,2.28,-2.935),22,.30); dried(R,(4.885,2.34,-1.05),24,.32,face=(-1,0,0))
+# what lies outside the windows is a place of its own: tools/splat/real/bayou
 exec(open(HERE+'/tail.py').read())

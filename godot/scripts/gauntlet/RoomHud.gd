@@ -284,7 +284,7 @@ func _draw_spots(a: float) -> void:
 				over = over or box.grow_individual(50, 60, 30, 60).has_point(f)
 		if over and at.x - 30 - box.size.x > 40:
 			box.position.x = at.x - 30 - box.size.x
-		box.position.y = clampf(box.position.y, 90.0, size.y - 250.0 - tall + 60.0)
+		box.position.y = clampf(box.position.y, 90.0, size.y - (236.0 if asks_wait else 190.0) - tall)
 		_shade(box.grow_individual(50, 8, 50, 8), 0.72 * a)
 		var y := box.position.y + 24
 		_txt(fell, String(s["name"]), Vector2(box.position.x + 10, y), 30, Color(PALE, a))
@@ -383,13 +383,29 @@ func _draw_corner(a: float) -> void:
 	if bool(night.get("plate")):
 		_dish(Vector2(hx, size.y - 156), Color(PALE, a))
 		_txt(plain, "plate", Vector2(hx + 22, size.y - 149), 19, Color(PALE, 0.9 * a))
+	var up := 182.0                                      # and what is in your head, over that
+	for o: Dictionary in night.get("tray"):
+		var cool: bool = int(o["hot"]) <= 1
+		_shade(Rect2(-60, size.y - up - 34, 500, 36), 0.42 * a)
+		var c_ := (EMBER.lerp(PALE, 0.25) if cool else PALE).lerp(GOLD, float(flash.get("plate", 0.0)) if o == (night.get("tray") as Array).back() else 0.0)
+		_dish(Vector2(x + 10, size.y - up - 12), Color(c_, a))
+		_txt(plain, "%s plate%s" % [String(night.call("whose", o["who"])).left(1).to_upper() + String(night.call("whose", o["who"])).substr(1), ", cold after this turn" if cool else ""], Vector2(x + 32, size.y - up - 5), 19, Color(c_, 0.9 * a))
+		up += 30.0
+	for w: String in night.get("words"):
+		var wd: Dictionary = night.get("d")["words"][w]
+		_shade(Rect2(-60, size.y - up - 34, 500, 36), 0.42 * a)
+		var f := float(flash.get("word", 0.0)) if w == (night.get("words") as Array).back() else 0.0
+		var c_ := PALE.lerp(GOLD, f)
+		_note(Vector2(x + 10, size.y - up - 12), Color(c_, a))
+		_txt(plain, "%s, for %s" % [wd["about"], night.get("d")["people"][wd["to"]]["name"]], Vector2(x + 32, size.y - up - 5), 19, Color(c_, 0.9 * a))
+		up += 30.0
 	if show_wants > 0.0:
 		var w: PackedStringArray = night.call("wants")
 		var s := "A door is ready for you." if w.is_empty() else "A door still wants " + ", ".join(w) + "."
 		var lit := a * clampf(show_wants, 0.0, 1.0)
 		var wide := fell.get_string_size(s, HORIZONTAL_ALIGNMENT_LEFT, -1, 26).x
-		_shade(Rect2(0, size.y - 222, 40 + wide + 120, 48), 0.6 * lit)
-		_txt(fell, s, Vector2(40, size.y - 190), 26, Color(PALE, lit))
+		_shade(Rect2(0, size.y - up - 40, 40 + wide + 120, 48), 0.6 * lit)
+		_txt(fell, s, Vector2(40, size.y - up - 8), 26, Color(PALE, lit))
 
 
 func _mark(what: String, p: Vector2, c: Color, on: bool) -> void:
@@ -429,6 +445,13 @@ func _cup(p: Vector2, c: Color) -> void:
 	for i in 2:
 		var x := -3.0 + 6.0 * i
 		draw_polyline(PackedVector2Array([p + Vector2(x, -8), p + Vector2(x + 2 * sin(t * 2.0 + i), -12), p + Vector2(x - sin(t * 2.0 + i), -16)]), Color(c, c.a * 0.6), 1.3, true)
+
+
+## something somebody said, that one is keeping for somebody else
+func _note(p: Vector2, c: Color) -> void:
+	draw_polyline(PackedVector2Array([p + Vector2(-9, -7), p + Vector2(9, -7), p + Vector2(9, 4), p + Vector2(-1, 4), p + Vector2(-5, 9), p + Vector2(-5, 4), p + Vector2(-9, 4), p + Vector2(-9, -7)]), c, 1.8, true)
+	for i in 2:
+		draw_line(p + Vector2(-5, -3.5 + 4 * i), p + Vector2(5 - 4 * i, -3.5 + 4 * i), Color(c, c.a * 0.7), 1.3, true)
 
 
 func _dish(p: Vector2, c: Color) -> void:

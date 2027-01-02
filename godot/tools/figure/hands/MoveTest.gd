@@ -14,7 +14,7 @@ func _ready() -> void:
 	_go.call_deferred()
 func _go() -> void:
 	var vp := get_viewport()
-	var out := _arg("--out", "user://")
+	var out := _arg("--out", "/home/claude/w/g/")
 	var q := 0
 	for i in 40:                              # it is settled before the clock starts
 		_measure()
@@ -55,3 +55,16 @@ func _say() -> void:
 			row += " | wrist off %.1f mm, %.1f deg" % [w.origin.distance_to(h.origin) * 1000.0, rad_to_deg(w.basis.get_rotation_quaternion().angle_to(h.basis.get_rotation_quaternion()))]
 		row += " wrist y %.1f asks %s" % [(h.origin.y - TOP) * 1000.0, str((body.get("asks") as Dictionary).get(s))]
 		print("SAY ", row)
+	print("SAY back far %.3f act %.2f turn %.3f lean %s raised %s elbow %s swing %s" % [hands.get("_far"), (hands.get("_act") as Dictionary)["by"], body.get("turn"), str(body.get("lean")), str(hands.get("_raised")), str(hands.get("_elbow")), str(body.get("_swing"))])
+
+# focus can be a bone's name too
+func _follow(d: float, at_once := false) -> void:
+	var was := focus
+	var i := bones.find_bone(focus) if focus.length() > 4 else -1
+	if i >= 0:
+		focus = "stand"
+		_pan = (_holder.global_transform.affine_inverse() * bones.global_transform * bones.get_bone_global_pose(i)).origin - Vector3(0, 0.98, 0.05)
+	else:
+		_pan = Vector3.ZERO
+	super._follow(d, at_once)
+	focus = was
