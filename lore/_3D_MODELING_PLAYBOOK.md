@@ -4733,4 +4733,9 @@ Andy, after playing chapters 0 to 5: "The interiors are all super rough and unre
   then hangs from the armpit. `put_on.py` puts the joint right (`joint=`), and `BodyPlay` lifts the shoulder with the arm (a quarter
   of its rise, past 24 degrees) and fills out the top of the sleeve. Check every body with both arms out sideways, from the front
   and from behind, before its hands.
+- **A square shoulder on a hanging arm is a step on a raised one.** Round the pad's end in the body itself, and let the bend run
+  over the last 8 cm of the coat and the first 10 of the sleeve, never at the seam.
+- **Out of a handle a hand opens while it draws back**, the way it closed while it came. Opening first and then leaving drags a finger through it.
+- **A painted line is mended on the body, not in the picture** (`crisp.py`): each spot goes by what lies within 4 mm of it in space. Look first
+  for triangles that borrow their picture from another place; painting there paints both. They get a clean spot of their own.
 
