@@ -246,11 +246,15 @@ func load_set(path: String) -> bool:
 		var uv2 := PackedVector2Array()
 		var felt := PackedByteArray()             # a door shines like the wall it hangs in
 		var feel := int(h.get("feel", 0))
+		var woof: Variant = a[Mesh.ARRAY_TEX_UV2] if bool(h.get("touch", false)) else null      # a room wearing paintings, its door too (tools/splat/touch.py)
+		var woof2 := PackedVector2Array()
 		for i in range(int(l["start"]) * 3, (int(l["start"]) + int(l["tris"])) * 3):
 			v2.append(v[idx[i]] - top)
 			uv2.append(uv[idx[i]])
 			if feel > 0:
 				felt.append_array(raw.slice(feel + idx[i] * 4, feel + idx[i] * 4 + 4))
+			if woof is PackedVector2Array:
+				woof2.append((woof as PackedVector2Array)[idx[i]])
 		if v2.is_empty():
 			continue
 		var b := []
@@ -259,6 +263,8 @@ func load_set(path: String) -> bool:
 		b[Mesh.ARRAY_TEX_UV] = uv2
 		if feel > 0:
 			b[Mesh.ARRAY_CUSTOM0] = _felt(felt, whole)
+		if woof2.size() == v2.size():
+			b[Mesh.ARRAY_TEX_UV2] = woof2
 		var one := ArrayMesh.new()
 		one.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, b, [], {}, fmt)
 		var mi := MeshInstance3D.new()
@@ -324,6 +330,19 @@ func shine(list: Array) -> void:
 			sm.set_shader_parameter("shines", at.size())
 			sm.set_shader_parameter("shine_at", at)
 			sm.set_shader_parameter("shine_colour", tone)
+
+
+## planks and asphalt under rain: each level of them (from this height, to this height), and the mirror of the place it stands in (RealPlace.gd); the
+## world's own heights
+func wet(levels: Array, of: Dictionary) -> void:
+	var at := PackedVector2Array()
+	for l: Array in levels.slice(0, 4):
+		at.append(Vector2(l[0], l[1]))
+	var sm := _set.material_override as ShaderMaterial
+	sm.set_shader_parameter("wets", at.size())
+	sm.set_shader_parameter("wet_at", at)
+	for k: String in of:
+		sm.set_shader_parameter(k, of[k])
 
 var loose: Dictionary = {}                 # name -> what hangs from a wire (StageLife.gd swings it)
 

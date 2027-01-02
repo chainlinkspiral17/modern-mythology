@@ -148,6 +148,7 @@ func raise(spec: Dictionary, quiet: bool) -> bool:
 	stage.connect("cut_to", _on_cut)
 	if not bool(stage.call("open", spec)):
 		return false
+	_brush_most = float(spec.get("brush_most", 2.2))
 	_find_looks(spec)
 	_drawn_once()
 	return true
@@ -212,6 +213,7 @@ func _let_go(delta: float) -> void:
 	(_was.material as ShaderMaterial).set_shader_parameter("over", 1.0 - smoothstep(0.0, 1.0, _gone))
 
 
+var _brush_most := 2.2                       ## "brush_most" in the set: how coarse the brush may get on a big face. At 3440 x 1440 a close face is 900 pixels tall, and 2.2 tears the rims of glasses and every lock of hair; 0.75 keeps them whole
 var _face := 0.0                             # how tall the brush last took the face to be
 
 func _process(delta: float) -> void:
@@ -241,7 +243,7 @@ func _process(delta: float) -> void:
 	if float(d["tall"]) <= 0.0 and not cut:      # the face has gone out of the picture and the camera runs on: the same hand goes on drawing
 		face = _face
 	_face = face
-	people.set_shader_parameter("reach", clampf(face / 300.0, 0.35, 2.2) * float((stage.get("_shot") as Dictionary).get("fine", 1.0)))      # "fine": a shot of writing or a hand, with a face half in it
+	people.set_shader_parameter("reach", clampf(face / 300.0, 0.35, _brush_most) * float((stage.get("_shot") as Dictionary).get("fine", 1.0)))      # "fine": a shot of writing or a hand, with a face half in it
 	var far := 1.0 - smoothstep(60.0, 190.0, face)
 	people.set_shader_parameter("look_ink", float(set_["look_ink"]) * lerpf(1.0, 0.55, far))
 	people.set_shader_parameter("look_wash", float(set_["look_wash"]) * lerpf(1.0, 0.5, far))

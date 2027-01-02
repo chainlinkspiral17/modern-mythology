@@ -8,7 +8,7 @@ const RealPlace := preload("res://scripts/vn/RealPlace.gd")
 const LIST := ["tallboy", "five", "change", "envelope", "envelope_folded", "index_cards", "index_card", "index_fan", "rubber_band", "glove_shut", "cash_drawer", "ones", "twenties", "coins", "count_slip", "handset", "handset_cord", "open_sign", "comic", "service_door",
 	"cordless", "conchas", "concha", "plate_small", "sam_text_typed", "sam_text_none", "sam_text_bored", "sam_text_sent", "sam_text_asleep", "sam_home", "sam_home_typed", "sam_heart", "sam_heart_back", "maya_buzz", "mural", "sam_door", "sam_hall", "boot_a", "boot_b", "thinkpad", "thinkpad_shuts", "thinkpad_shut", "chat_1", "chat_2", "chat_3", "chat_4", "mailbox_mark", "vape", "skip_phone", "vape_cloud", "elbow_mat", "cooler_door", "shop_bell", "apron_hook", "black_cat"]
 const CARS := ["pickup", "pickup_pane", "van", "sedan", "corolla", "limo", "limo_dusk"]
-const OTHER_LIGHT := {"limo": ["v5_st_jude", Vector3(0.62, 0.40, 0.68), 0.80], "limo_dusk": ["v5_armory_park", Vector3(0.74, 0.36, 0.58), 0.60]}      # cars of another place: whose sky they show, where its sun stands, how bright its light is
+const OTHER_LIGHT := {"wagon": ["v5_roberts_street", Vector3(0.66, 0.46, 0.60), 1.05], "limo": ["v5_st_jude", Vector3(0.62, 0.40, 0.68), 0.80], "limo_dusk": ["v5_armory_park", Vector3(0.74, 0.36, 0.58), 0.60]}      # cars of another place: whose sky they show, where its sun stands, how bright its light is
 const MONO := "res://resources/fonts/SpaceMono-Regular.ttf"
 const SERIF := "res://resources/fonts/Literata-Variable.ttf"
 const CAPS := "res://resources/fonts/BebasNeue-Regular.ttf"

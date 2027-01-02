@@ -64,4 +64,11 @@ elif sys.argv[1]=='around':
     sc.render.image_settings.file_format='OPEN_EXR'; sc.render.image_settings.color_depth='32'; sc.render.filepath=os.getcwd()+'/out/around.exr'; bpy.ops.render.render(write_still=True); r=bpy.data.images.load(sc.render.filepath); r.colorspace_settings.name='Non-Color'; W_,H_=r.size; q=np.empty(W_*H_*r.channels,'f'); r.pixels.foreach_get(q); q=q.reshape(H_,W_,-1)[::-1,:,:3]; import cv2; cv2.imwrite('out/around.png',np.clip(np.sqrt(np.maximum(q,0)/4)*255+.5,0,255).astype(np.uint8)[...,::-1]); print('around',q.mean(),np.percentile(q,99.5),q.max(),round(time.time()-t0))
 else:
     c.samples=int(sys.argv[2]); c.use_denoising=False; ob.select_set(True); bpy.context.view_layer.objects.active=ob; sc.render.bake.margin=2; sc.render.bake.margin_type='EXTEND'; sc.render.bake.use_clear=True
-    bpy.ops.object.bake(type='DIFFUSE',pass_filter={'DIRECT','INDIRECT'}); b=np.empty(H*W*4,'f'); T.pixels.foreach_get(b); np.save('out/light.npy',b.reshape(H,W,4)[::-1,:,:3].astype('f2')); print('baked',round(time.time()-t0))
+    many=int(sys.argv[2]); each=16 if many>16 else many; tell='%d %d'%(H,int(os.path.getmtime('out/geo.npz'))); part='out/light_part.npz'; A_=np.zeros((H,W,3),'f'); done=0      # a part at a time, each kept: a bake that was cut short goes on where it was
+    if os.path.exists(part):
+        z=np.load(part)
+        if str(z['tell'])==tell: A_,done=z['sum'].astype('f'),int(z['done'])
+    print('from',done,'of',many,flush=True); c.samples=each
+    while done<many:
+        c.seed=done+1; bpy.ops.object.bake(type='DIFFUSE',pass_filter={'DIRECT','INDIRECT'}); b=np.empty(H*W*4,'f'); T.pixels.foreach_get(b); A_+=b.reshape(H,W,4)[::-1,:,:3]*each; done+=each; np.savez('out/part_.npz',sum=A_,done=done,tell=tell); os.replace('out/part_.npz',part); print('part',done,round(time.time()-t0),flush=True)
+    np.save('out/light.npy',(A_/done).astype('f2')); os.remove(part); print('baked',round(time.time()-t0))

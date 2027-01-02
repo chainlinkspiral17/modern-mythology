@@ -20,6 +20,7 @@ uniform bool along_z = false;                        // the road runs north and 
 uniform float clock = 0.0;
 uniform float lift = 0.0;                            // a door that has gone up so far, and is out of sight above this height
 uniform float cut = 1.0e6;
+uniform float old_paint = 0.0;                            // old paint on boards, seen close: it has come off along their edges and the grey wood shows ("air": {"old_paint": 1})
 uniform float blow = 0.0;                            // the wind in the green screen
 uniform vec4 etched = vec4(0.0);                        // from x, z to x, z: where a cracked sprinkler has worn a pale stripe into the walk, two summers long
 uniform vec3 cut_low[10];                          // boxes of the place that are not there this time: cut along their sides, not along the triangles
@@ -156,6 +157,16 @@ void fragment() {
 			float run = soft2(vec2(UV.x * 5.5, UV.y * 0.45)) * 0.6 + soft2(vec2(UV.x * 17.0, UV.y * 0.9)) * 0.4;
 			float blot = soft2(UV * 1.3 + 4.0);
 			base *= mix(vec3(0.80, 0.75, 0.68), vec3(1.14), smoothstep(0.16, 0.62, run * 0.65 + blot * 0.45)) * mix(vec3(0.55, 0.48, 0.40), vec3(1.0), smoothstep(0.02, 0.5, at.y));
+			if (old_paint > 0.0 && d < 16.0) {
+				float near_ = old_paint * smoothstep(16.0, 9.0, d);
+				vec3 g = texture(surf, vec3(st * vec2(1.7, 2.6), 5.0)).rgb * 2.0;
+				float c1 = soft2(UV * vec2(3.1, 12.0) + 9.0) * 0.45 + soft2(UV * vec2(11.0, 43.0)) * 0.35 + soft2(UV * vec2(31.0, 83.0)) * 0.2 + 0.16 * (soft2(UV * 0.9 + 2.0) - 0.5);
+				float bare = smoothstep(0.745, 0.765, c1);
+				float lip = smoothstep(0.725, 0.745, c1) - bare;
+				vec3 wood = vec3(0.235, 0.180, 0.130) * mix(vec3(1.0), g, 0.9);
+				base = mix(base * mix(vec3(1.0), g, 0.22), wood, bare * 0.85 * near_) * (1.0 - 0.35 * lip * near_);
+				h = mix(h, 0.3, bare * near_);
+			}
 		}
 		m = normalize(n - u * s.x - v * s.y);
 	}

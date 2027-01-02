@@ -44,6 +44,7 @@ size, build and skin.
 | `CloseFilm.tscn` | every holding hand of a shot at full size in its own room, from two sides; prints how far each thing is tipped (`UP … tilt`): a cup over 25 degrees spills |
 | `inward.gd` | props built inside out. One looks through their near wall at the far one, which reads as a jagged patch or a broken handle. Linings (teacup part 4, watering can part 2) are meant to |
 | `edge.py NAME [INSET]`, `lay.py`, `nudge.py NAME` | a hand at a flat thing's edge; flat on a thing; an old grip moved over to a thing of another size |
+| `edges.py NAMES` | a card or an envelope between the thumb in front and all four fingers behind, by the edge, the near side or the back; several starts are tried and the best is kept; into `real_hands.json` as `NAME_held` |
 | `trial_st.py SCENE NODE EDIT.py OUT` | the hands of one line, no room, with its cues changed by a little script |
 | `SocketCheck.gd`, `sockv.py` | every face before magenta from nine sides, and how much of it shows beside the eyes |
 | `close.py STAGE OUT LINES\|all`, `pick.py DIR OUT COLS [MAX]` | every holding hand of a scene close up, no room, and some of each thing each person holds on one sheet; this is how a whole chapter is looked through |
@@ -72,6 +73,7 @@ A body built anew goes up as a new version beside the old one, never over it.
 
 **Words for a hand in a stage file** (`SplatStage.gd`, `_hands`): `"keeps": [thing, grip]` a hand on a thing that lies there, and it stays where it took it;
 `"lift": m` takes it up so far; `"own": true` the hand goes exactly where it is told and the thing goes with it.
+`"holds": [thing, grip]` the fitted grip on a thing wherever it is right now, in the other hand or on a table, with a small correction once the hand is within 2 cm (chapter 6's photograph, envelope and wrench); `"with": 0` for a hand that reaches round somebody, so it doesn't ride on a chest that leans after it.
 While something is held, every cue of that person has to say what the holding hand does: a cue that leaves it out lets the arm hang, and the cup hangs upside down with it.
 
 **What went wrong up close, and why**

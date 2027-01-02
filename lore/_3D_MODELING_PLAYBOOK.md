@@ -695,6 +695,9 @@ to others. Don't keep solving the same problem over and over."
 - **Write the file once more at the end.** Every step had laid new lists beside the old ones: 1.3 GB for eighteen people, 244 MB without them.
 - **The people have one list on the Drive, `tools/splat/files/people.json`.** They walk through several chapters; a chapter's own list
   leaves them out. A new version goes up under chapter-files/people/ and its line changes there, nowhere else.
+  Every file lies at chapter-files/SCENE/ plus its WHOLE place under godot/ (assets/3d/splats/NAME.part1): laid loose in the scene's folder
+  they are never found, and the chapter quietly plays the old way. Lay them out in a folder just so and run `chapter_files.py --from DIR` in a fresh copy
+  before the push (chapter 6, 2027-01-02).
 - New order for a figure: `rig_body.py` or `adopt_rig.py`, `soft_joints.py`, `solid_body.py`, `check_character.py`. The Studio does all of it.
 
 ### 2026-12-26 · no cut-outs: the paint goes on the real set, thing by thing (Volume 6's prologue)
@@ -4657,6 +4660,36 @@ and strange furniture at that. A fence in the house?" The paintings had carried 
 - Coffee, tea and ink are flat discs with little shine: a turned surface took the window's light and went white.
 - A full page of writing is drawn with a pen (`things/john_page.py`), never as a row of dashes.
 
+**Major Arcana chapter 6: what the next chapter should know** (2027-01-02)
+- **A close face that looks torn is often only drawn with too coarse a brush.** At 3440 x 1440 a close face is 900 pixels
+  tall and `StageView.gd` let the brush grow to 2.2: ragged hair, bites out of glasses, wobbly door frames behind. Give the
+  set `"brush_most": 0.75` and look again at full size before repairing a model or a wall. Small stills never show it.
+- **Things in a painted room smear because the painting was made for one place.** Keep from it only the slow light and let
+  every piece wear clean stuff cut from Andy's own paintings, laid along its own length (`tools/splat/wear.py`, key `wear`
+  in the fixes). Small things (jars, books, pots) get one clean colour each. A whole house took one evening; the recipe and
+  settings are in `tools/splat/roberts/`.
+- **Whatever a chapter keeps coming back to is built, not painted.** The dripping tap has eight close-ups: it is a turned,
+  round thing in `LoversThings.gd` now, and the painted one is dropped from the bake (`drop`).
+- **Measure, then look.** `ways.py`, `cams.py`, `hands.py` and `figure/in_furniture.py` go over all 117 lines in under two
+  minutes each: who walks through whom, what stands right before the glass, which palm is how far from its thing. Most of
+  what is wrong in a first layout is in those four lists.
+- **Leaf shadows on boards need corners as close as their edges** (8 cm on a porch wall seen from two steps off), or they
+  melt into brown smears. Old paint comes off in flecks along the boards (`"air": {"old_paint": 1}`), a little of it: at
+  three times as much it was camouflage.
+- **Two cars of one colour are the same car to anybody watching.** Repaint the one that isn't in the story.
+- **A thing with several states (a mug full, half, empty; a door shut, opening, open) is several props.** When the next one comes in late in a shot, send the
+  last one away at the same second, or both stand there: the wagon drove off with one door open and one shut, and no still taken early in the shot showed
+  it. Have the step that saves the stage file do it for whole families of names; look at the END of every shot where something changes.
+- **Flicker is two faces in one plane, and it can be found without drawing anything.** `splat/roberts/fight.py SHAPE` goes over a whole set in a second and lists which two
+  things share a plane, where, and how much; `"nudge"` in the set's fixes moves one of them a few millimetres. In this house it was the trim over the sink window, in the very first view.
+- **What the story handles must read as its material in a close-up.** A towel made of three soft lumps and a casserole with cream for foil passed every check but the eye. Cloth: gather it where
+  it is held and let the ends fall. Foil: flat little mirrors that each show a piece of the place (`FOIL` in `LoversThings.gd`), never a grey with shine.
+- **A hand told a place in the room is still told its directions in the body's own.** `"world": true` turns only `"at"`; `"fingers"`, `"palm"` and `"elbow"` are +z ahead of the person, +x their
+  left. Written in the room's directions, everybody who faces north reaches with fingers pointing back at themselves, the elbow goes into the ribs and the shirt tears. Turn them by the body's yaw when
+  the stage file is saved, and prove it on something held: print the thing's own axes and compare.
+- **A tool sits on what it works on.** Work out where the grip has to be from the nut, not the other way round, then measure the jaw while it turns (here 1 mm). The same for a spout and a mug (`Pour.gd`).
+- **Read the words box against the hands.** `"words": "left"` or `"right"` in a shot keeps the box off what the line is about.
+
 **Elicia's bungalow, finished all the way: what every next room needs** (2027-01-01)
 Andy, after playing chapters 0 to 5: "The interiors are all super rough and unrealized." This room is the bar.
 - **Look at every shot full size, camera moving, before building anything.** `StageFilm` at two moments a shot, twelve to
@@ -4679,6 +4712,8 @@ Andy, after playing chapters 0 to 5: "The interiors are all super rough and unre
 - **Lived in** is a list, not a mood: kettle, mail, slippers, a cushion with a dent, tins, mugs, logs, tape, labels in
   handwriting, spines with titles. Each one usable and where somebody would leave it.
 - **After moving furniture** run `in_furniture.py` on both halves, then look at each walk.
+- **A room that wears paintings can have what Elicia's room has** (Andy on hers: "Yes, that's the bar"). `tools/splat/touch.py` gives each thing of it its own grain up close (wood, cloth, plaster, paper, rug, leather) and its own shine (glaze, wax, enamel, chrome), by the *names* of the set's shapes, in three seconds and with no new bake. Put a `"touch"` table in the room's fixes and a `"shine"` list (its windows and lamps) in the set's file. Bare wood takes the full grain; painted wood and glazed tile take 16 more on their number, or the grain stands on them like zebra stripes and the tile like sandpaper. First used on the Roberts house (`tools/splat/fixes/v5_roberts_kitchen.json`).
+- **What is poured out has to leave by the lowest side of the brim.** A mug tipped in a hand leans whichever way the wrist took it. `LoversThings._empty` looks for that side every frame, waits until the mug leans 50 degrees, and stops when half a cup is out. And film it from the side of the palm: from behind the hand nobody sees it.
 
 **D'Ambrosio's and Dante's, to the same bar: joinery, brass and a river with a city on it** (2027-01-02)
 - **Wood reads by its mouldings, not by its picture.** `joinery.py` has the profiles (crown, chair rail, base, bolection,
@@ -4806,8 +4841,15 @@ Andy, after playing chapters 0 to 5: "The interiors are all super rough and unre
 - A turned thing (cup, plate, bell) drawn from the foot up needs `inside` in `_lathe`, or it is inside out: the near wall vanishes, the far one shows, and light falls on it backwards. `inward.gd` finds them. Two cups, four plates and a bell were.
 - A cup is held by its ear with the fingers pointing up, the hand below and beside it; told any other way the wrist gives up and the cup tips.
 - A flat thing needs an edge, a thickness and a back: the check folder is two padded boards with a spine, stitching and brass corners.
+- **Hands that reach round somebody don't ride on the chest** (`"with": 0`). The chest leans toward what the hand reaches for; a target that
+  moves with the chest moves away with it, and the head goes through the other's head a second later. In an embrace one stands a head's width
+  to the side, so cheek lies by cheek, and the camera is where both faces show.
+- **A card that turns over is cut on its edge.** A wrist can bring it edge on, not past that; the other side is a new shot with its own grip.
+- **A flat thing needs the thumb in front and all four fingers behind**, and its real thickness, or an index fingertip comes through the paper
+  (`hands/edges.py`). Try several starts and keep the best; the one start a hand-held mug gives a good ear for is another mug.
+- **Make a fitted grip from the nearest one that works**, not from an open hand: the weaver's mug only closed once it began as the chief's.
 
-### 2027-01-02 · Planned Community: the same hands for nineteen people more
+### 2027-01-02 · Planned Community: the same hands for twenty people more
 - Look at a body bent, not only standing. Skip's shirt was whole on a standing figure and split down the back when he sat; a strand of trouser hung between a driver's knees. `allround.py` shows a shot's pose from six sides.
 - Walk through every scene with `close.py` and `pick.py` before filming it. 480 hands had been told their directions the room's way, and it only showed as a cup upside down here and a plate on edge there.
 - Money handed over stays in the hand until it is told to go. `leftover.py` finds what nobody put away.

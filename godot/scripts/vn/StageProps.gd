@@ -10,14 +10,15 @@ const EmpressThings := preload("res://scripts/vn/EmpressThings.gd")
 const Ch1Things := preload("res://scripts/vn/Ch1Things.gd")
 const Ch2Things := preload("res://scripts/vn/Ch2Things.gd")
 const HierophantThings := preload("res://scripts/vn/HierophantThings.gd")
+const LoversThings := preload("res://scripts/vn/LoversThings.gd")
 const CITY := preload("res://assets/shaders/model_city.gdshader")
 
 
 ## two thin threads of steam that rise, lean and come apart. `pace` is how fast: a scene that holds its breath can slow it
 const STEAM := """
 shader_type spatial;
-render_mode unshaded, blend_add, depth_draw_never, cull_disabled, shadows_disabled, fog_disabled;
-uniform vec3 tone : source_color = vec3(0.95, 0.84, 0.70);
+render_mode unshaded, blend_mix, depth_draw_never, cull_disabled, shadows_disabled, fog_disabled;
+uniform vec3 tone : source_color = vec3(0.86, 0.80, 0.72);
 uniform float much = 1.4;
 uniform float pace = 1.0;
 varying vec2 q;
@@ -38,7 +39,10 @@ void vertex() {
 void fragment() {
 	float t = TIME * pace;
 	vec2 p = vec2(q.x * 0.5, 1.0 - UV.y);
-	ALBEDO = tone * much * (thread(p - vec2(0.05, 0.0), 0.7, t) + 0.8 * thread(p + vec2(0.07, 0.0), 4.1, t * 0.87)) * smoothstep(1.0, 0.7, abs(q.x));
+	float all = much * (thread(p - vec2(0.05, 0.0), 0.7, t) + 0.8 * thread(p + vec2(0.07, 0.0), 4.1, t * 0.87)) * smoothstep(1.0, 0.7, abs(q.x));
+	if (all < 0.012) { discard; }                    // the sheet it is drawn on covers nothing: the ink round the things would find its edge
+	ALBEDO = tone;                                   // a veil over what is behind it, never a light: added to a lit table it burnt yellow
+	ALPHA = 0.42 * (1.0 - exp(-1.3 * all));
 }
 """
 
@@ -180,6 +184,8 @@ static func make(id: String) -> Node3D:
 		return Ch1Things.make(id)
 	if HierophantThings.knows(id):             # Major Arcana, chapter 5
 		return HierophantThings.make(id)
+	if LoversThings.knows(id):                 # Major Arcana, chapter 6
+		return LoversThings.make(id)
 	var n := Node3D.new()
 	match id:
 		"phone":                          # chipped, wires out, a screen that lights the face over it

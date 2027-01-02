@@ -5,6 +5,7 @@ render_mode unshaded, cull_disabled, shadows_disabled, fog_disabled;
 #include "res://assets/shaders/real_light.gdshaderinc"
 uniform sampler2D sky : filter_linear_mipmap, repeat_enable;
 uniform sampler2D mirror : filter_linear, repeat_disable;
+#include "res://assets/shaders/real_mirror.gdshaderinc"
 uniform float clock = 0.0;
 uniform vec2 flow = vec2(0.10, 0.0);          // meters a second
 uniform vec3 deep = vec3(0.022, 0.016, 0.009);  // tea-brown, as bayou water is
@@ -54,6 +55,10 @@ void fragment() {
 	f = mix(f, 0.42, smoothstep(0.0, 0.10, lost) * 0.35 * smoothstep(0.5, 0.0, to.y));
 	// what stands on the shore, upside down: pushed about by the ripples, more so up and down
 	vec2 s = vec2(SCREEN_UV.x, 1.0 - SCREEN_UV.y);
+	if (mirror_at > -999.0 && abs(at.y - mirror_at) > 0.05) {        // the mirror lies on the quay's wet stones just now, not on the river
+		vec3 even = vec3(-to.x, to.y, -to.z);
+		s = upside(at, even, lamps_off(even.y), VIEW_MATRIX, PROJECTION_MATRIX);
+	}
 	vec2 push = vec2(w.x * 0.55, w.y * 0.9 + w.x * 0.2) * mix(1.0, 0.35, smoothstep(10.0, 90.0, d));
 	if (night > 0.0) push = vec2(w.x * 0.30, w.y * 1.25 + w.x * 0.3) * mix(1.0, 0.40, smoothstep(12.0, 140.0, d));
 	vec3 place = vec3(0.0);

@@ -177,6 +177,7 @@ func _set_of(what: String) -> Node3D:
 		c["job"] = -1
 	if c.has("real"):
 		var there_ := RealPlace.new()
+		there_.stand_in((plan.get("within", {}) as Dictionary).get(c["place"], []))      # "within": {place: [what was made by itself and stands in it]}
 		there_.load_place(c["place"], RealPlace.WHERE, c["box"].get("h", {}))
 		(c["box"] as Dictionary).clear()
 		var looks: Dictionary = plan.get("look", {}).duplicate()
@@ -598,6 +599,7 @@ func _real(i: int, k: int, it: RealPlace, much: float, then: float) -> void:
 			for t: Array in o["times"]:
 				on = maxf(on, smoothstep(float(t[0]), float(t[0]) + 0.03, clock) * (1.0 - smoothstep(float(t[1]), float(t[1]) + 0.12, clock)))
 			it.flash(String(o.get("name", "wink")), o["at"], float(o["size"]), on)
+	it.mirror_y = float(plan["shots"][k].get("mirror", NAN))      # "mirror": how high the wet lies that this shot looks at
 	it.look(cam)
 
 

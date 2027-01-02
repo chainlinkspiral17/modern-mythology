@@ -93,6 +93,14 @@ float run(float along, float line, float t) {
 
 // The lines that begin with //@city are places where scripts/vn/CityLights.gd puts a few lines of its own, for Frasier's model city.
 // Leave each where it is: the end of vertex(), the start of fragment(), after in_, before ALBEDO. tools/CityCheck.tscn says when one is gone.
+uniform float neon = 1.0;                 // a sign that flickers: what glows red in this box
+uniform vec3 neon_low = vec3(1.0);
+uniform vec3 neon_high = vec3(0.0);
+uniform int wets = 0;                    // planks and asphalt under rain, out of doors: [from this height, to this height] of each level. The river's own mirror (RealPlace.gd) lies in them too
+uniform vec2 wet_at[4];
+uniform sampler2D mirror : filter_linear, repeat_disable;
+uniform sampler2D mirror_soft : filter_linear, repeat_disable;
+#include "res://assets/shaders/real_mirror.gdshaderinc"
 //@city head
 void vertex() {
 	at = VERTEX + from;
@@ -118,6 +126,17 @@ void vertex() {
 
 void fragment() {
 	//@city fragment
+	bool under = false;                                                      // this is the mirror's own look at it
+	float soaked = 0.0;
+	vec3 world = vec3(0.0);
+	if (wets > 0) {
+		world = (INV_VIEW_MATRIX * vec4(VERTEX, 1.0)).xyz;
+		under = INV_VIEW_MATRIX[3].y < mirror_at;
+		if (under && world.y < mirror_at - 0.03) { discard; }               // what lies lower than the mirror is not over it
+		for (int k = 0; k < wets; k++) { soaked = max(soaked, step(wet_at[k].x, world.y) * step(world.y, wet_at[k].y)); }
+		if (under && soaked > 0.5) { discard; }                             // from under the water one would see the boards' backs and not the lamps over them
+		soaked *= smoothstep(0.90, 0.97, abs(normalize(faces).y)) * smoothstep(0.30, 0.55, polish.x);
+	}
 	for (int k = 0; k < clears; k++) {
 		if (all(greaterThan(at, clear_low[k])) && all(lessThan(at, clear_high[k]))) {
 			discard;
@@ -130,6 +149,8 @@ void fragment() {
 	vec2 uv = UV;
 	float tooth = 0.0;
 	int stuff = woven ? int(woof.x + 0.01) : 0;
+	float bare = stuff > 15 ? 0.24 : 1.0;                                      // painted over, glazed: the wood or the clay under it only hints (tools/splat/touch.py adds 16)
+	stuff = stuff % 16;
 	int metal_ = stuff > 7 ? stuff - 7 : 0;                                  // 1 brass, 2 silver, 3 gilt and bronze (weave.py's list ends before them)
 	float fine_ = 1.0;                                                       // 11: cloth, but fine linen
 	if (stuff == 11) {
@@ -153,6 +174,7 @@ void fragment() {
 		tooth = ((s1 - 0.5) * smoothstep(1.0 / 500.0, 1.0 / 1300.0, wide) + (s2 - 0.5) * 0.8 * smoothstep(1.0 / 700.0, 1.0 / 2000.0, wide)) * close;
 	}
 	vec3 r = texture(paint, uv, -sharp).rgb;
+	tooth *= 1.0 - smoothstep(0.90, 0.985, max(r.r, max(r.g, r.b)));       // a lamp has no grain
 	if (eve > 0.0) {                                             // the same things in the evening's light
 		r = mix(r, texture(paint_eve, uv, -sharp).rgb, eve);
 	}
@@ -172,7 +194,7 @@ void fragment() {
 		streak = max(streak, 0.06);
 	}
 	if (stuff > 0) {
-		float in_ = smoothstep(1.5, 0.55, per);
+		float in_ = smoothstep(1.5, 0.55, per) * bare;
 		if (in_ > 0.01) {
 			vec2 m = UV * grid / woof.y;
 			bool across = fract(woof.x) > 0.25;
@@ -251,6 +273,9 @@ void fragment() {
 			}
 		}
 		edge = mix(edge, 0.34, metal);
+		float brushed = metal_ == 2 && polish.y > 0.235 ? 1.0 : 0.0;      // steel shows its lamps with the rest of the room, below, drawn out
+		round_ *= 1.0 - 0.88 * brushed;
+		lit *= 1.0 - 0.80 * brushed;
 		vec3 gleam = lit * mix(worn, 1.0, metal) * polish.x * polish.x * 16.0 * edge * 1.6 + round_ * metal * vec3(1.0, 0.80, 0.52) * 0.55;
 		if (woven) {                                            // varnish takes the lamp up softly, it is no mirror; and an edge that turns within a pixel or two would show it as a row of dots
 			gleam /= 1.0 + 30.0 * dot(bent, bent) * (1.0 - metal);
@@ -268,6 +293,21 @@ void fragment() {
 		vec3 turns = fwidth(back);
 		float lod = max(polish.y * 9.0 * (1.0 - 0.35 * polish.y), log2(max(length(turns) * 1024.0 / 6.2832, 1.0)));       // dull: a wide patch of it; small and round: the whole room in a dot
 		vec3 c = room_at(here, back, lod);
+		if (metal_ == 2 && polish.y > 0.235) {                    // brushed steel: a lamp lies in it drawn out long, across the grain, and worn where hands and pans have been
+			vec3 way = abs(n.y) > 0.5 ? vec3(-v.x, 0.0, -v.z) : vec3(0.0, 1.0, 0.0) - n * n.y;
+			way *= inversesqrt(max(dot(way, way), 1e-4));
+			float worn_ = clamp(texture(paint, uv).g / max(texture(paint, uv, 4.0).g, 0.02), 0.5, 1.5);
+			vec3 sum = c * 0.5;
+			float all_ = 0.5;
+			for (int k = 1; k < 5; k++) {
+				float t = float(k) * 0.075;
+				float w = exp(-float(k * k) * 0.13);
+				sum += w * (room_at(here, reflect(-v, normalize(n + way * t)), max(lod - 0.8, 0.0)) + room_at(here, reflect(-v, normalize(n - way * t)), max(lod - 0.8, 0.0)));
+				all_ += 2.0 * w;
+			}
+			c = sum / all_;
+			c *= worn_ * worn_ * min(0.34 + dot(c, vec3(0.3, 0.6, 0.1)) * 0.9, 1.15);      // old steel: dark, and bright where a lamp is
+		}
 		float nv = clamp(dot(n, v), 0.0, 1.0);
 		if (metal_ > 0) {
 			vec3 tint = metal_ == 1 ? vec3(1.0, 0.84, 0.50) : (metal_ == 2 ? vec3(0.90, 0.87, 0.82) : vec3(0.80, 0.62, 0.34));
@@ -276,6 +316,29 @@ void fragment() {
 		} else {
 			r += c * (0.045 + 0.75 * pow(1.0 - nv, 5.0)) * smoothstep(0.10, 0.40, polish.x);
 		}
+	}
+	if (all(greaterThan(at, neon_low)) && all(lessThan(at, neon_high))) { r *= mix(1.0, neon, smoothstep(0.55, 0.85, 1.0 - r.g / max(r.r, 1e-3))); }
+	if (soaked > 0.01) {
+		vec3 to = normalize(INV_VIEW_MATRIX[3].xyz - world);
+		float d = length(INV_VIEW_MATRIX[3].xyz - world);
+		float foot = max(length(dFdx(world.xz)), length(dFdy(world.xz)));
+		vec2 p = world.xz;
+		float pool = polish.y < 0.06 ? 1.0 : 0.85 * smoothstep(0.50, 0.72, n2(p * 0.55) * 0.55 + n2(p * 1.7 + 7.0) * 0.30 + n2(p * 5.1) * 0.15);
+		float e = 0.02;
+		float a0 = n2(p * 9.0) + 0.5 * n2(p * 31.0);
+		vec2 bent = vec2(n2((p + vec2(e, 0.0)) * 9.0) + 0.5 * n2((p + vec2(e, 0.0)) * 31.0) - a0, n2((p + vec2(0.0, e)) * 9.0) + 0.5 * n2((p + vec2(0.0, e)) * 31.0) - a0) * mix(0.34, 0.02, pool) * smoothstep(0.05, 0.012, foot);
+		vec3 back = reflect(-to, normalize(vec3(bent.x, 1.0, bent.y)));
+		back.y = max(back.y, 0.01);
+		vec2 s = upside(world, back, lamps_off(back.y), VIEW_MATRIX, PROJECTION_MATRIX);
+		vec3 clear_ = pow(texture(mirror, s).rgb, vec3(2.2));
+		vec3 drawn = pow(texture(mirror_soft, s).rgb, vec3(2.2)) * 14.0;
+		float brk = n2(p * vec2(1.7, 2.6)) * 0.30 + n2(p * vec2(5.3, 8.1) + 9.0) * 0.34 + mix(n2(p * 23.0), 0.5, smoothstep(0.012, 0.035, foot)) * 0.36;      // the grain breaks the streaks
+		drawn *= mix(0.22, 1.7, mix(smoothstep(0.34, 0.66, brk), 0.55, smoothstep(26.0, 60.0, d)));
+		vec3 seen = mix(drawn, clear_, mix(0.12, 0.85, pool));
+		seen *= 1.25 + 1.9 * smoothstep(0.22, 0.8, dot(seen, vec3(0.33)));
+		seen /= 1.0 + 0.7 * max(max(seen.r, seen.g), seen.b);
+		float f = 0.06 + 0.86 * pow(1.0 - clamp(to.y, 0.0, 1.0), 4.0) + 0.14 * pool;
+		r = mix(r * mix(1.0, 0.45, pool), seen, clamp(f, 0.0, 1.0) * soaked * (polish.y < 0.06 ? 1.0 : min(length(texture(paint, uv, 2.0).rgb) * 24.0, 1.0)));     // a joint or a hole shines with nothing; standing water always does, black as it is
 	}
 	if (leaves > 0) {
 		vec3 face_ = abs(normalize(cross(dFdx(at), dFdy(at))));

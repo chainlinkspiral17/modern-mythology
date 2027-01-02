@@ -214,7 +214,7 @@ def shelf(R,x0,x1,z0,z1,y0,h,boards,face,back=True,spec=None):
     for s in ((0,1),(0,-1)) if face=='x' else ((1,0),(-1,0)): R.box((X+s[0]*(w/2-t/2),y0+h/2,Z+s[1]*(d/2-t/2)),(t if s[0] else w,h,t if s[1] else d),sp,r=.003)
     for y in boards: R.box((X,y-t/2,Z),(w-.004 if face=='x' else w-2*t+.004,t,d-2*t+.004 if face=='x' else d-.004),V(sp,rot=1),r=.003)
     if back: R.box((x1-.006,y0+h/2,Z) if face=='x' else (X,y0+h/2,z0+.006),(.008,h-.02,d-.02) if face=='x' else (w-.02,h-.02,.008),V(sp,base=.03),r=.001)
-def chair(R,at,yaw):
+def chair(R,at,yaw,throw=True,seat=None):
     """the wooden chair, seat .48 high, faces +z"""
     B=len(R.L); W=S('wood',.075,(1.1,.9,.75),edge=1.,edge_w=.005,res=760,gloss=.9,dull=.36); R.box((0,.462,0),(.42,.036,.41),W,r=.014,n=4,bulge=-.004)
     for x in (-.18,.18):
@@ -222,6 +222,8 @@ def chair(R,at,yaw):
     R.tube([(-.18,.24,.17),(.18,.24,.17)],.010,W,n=8); R.tube([(-.18,.14,-.19),(.18,.14,-.19)],.010,W,n=8)
     for y,z,h in ((.94,-.246,.075),(.60,-.19,.035)): R.box((0,y,z),(.36,h,.020),V(W,rot=1),r=.008,n=2,tilt=(-.18,0))
     for x in (-.105,-.035,.035,.105): R.tube([(x,.60,-.190),(x,.76,-.211),(x,.92,-.243)],.0075,W,n=7)
+    if seat is not None: R.box((0,.492,.004),(.37,.030,.36),seat,r=.014,n=6,bulge=.010)
+    if not throw: turn(R,B,yaw,(at[0],0,at[1])); return
     # a woven throw over its back
     n,m=20,10; P=np.zeros((n,m,3)); prof=[(-.285,.62),(-.292,.80),(-.300,.95),(-.275,1.000),(-.245,.995),(-.214,.90),(-.186,.74),(-.165,.60)]
     for i in range(n):

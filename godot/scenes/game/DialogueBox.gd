@@ -381,6 +381,11 @@ func hold_reveal() -> void:
 		_reveal_held = true
 
 
+## The sound is over and no voice comes (the recording isn't on this machine): the letters come at their own pace.
+func let_reveal() -> void:
+	_reveal_held = false
+
+
 ## The rest of this page is typed over `seconds` — the voice's time for it —
 ## with the stops' proportions kept (a full stop still holds longest).
 func pace_reveal(seconds: float) -> void:

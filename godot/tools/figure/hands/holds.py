@@ -9,10 +9,10 @@ import grips,rig; from grips import LONG,ALL
 R_=GODOT+'/resources/figures/'; REAL=json.load(open(R_+'real_hands.json')); OLD=json.load(open(R_+'hands.json'))['holds']
 KIND=dict(wrap='tumbler cup_maya powerade lens_short bourbon decanter wine',phone='phone phone_chief phone_ear phone_read sams_phone her_phone her_phone_ask her_phone_lit her_phone_sent her_phone_type flip_read flip_ear',
  pen='pen pen_maya pen_ben iron fork',sheet='calling_card card_read dean_note dean_note_his dean_note_open hundred hundred_his mirror_shard mirror_shard_two script_page envelope_plain print concha_top lighter patty concha',
- tray='paper_bag labyrinths check_folder menus wine_lists order_pad basket plate hal_book comic pretzels snickers riverboat cup page_l page_flat comic_l',ear='mug_chief',hoop='coffee_ear teacup_only_l',bar='handset vape spatula jug pot_chief watering_can watering_can_pours')
+ tray='paper_bag labyrinths check_folder menus wine_lists order_pad basket plate hal_book comic pretzels snickers riverboat cup page_l page_flat comic_l',ear='mug_chief weaver',hoop='coffee_ear teacup_only_l',bar='wrench percolator driftwood handset vape spatula jug pot_chief watering_can watering_can_pours')
 kind={n:k for k,v in KIND.items() for n in v.split()}
-EAR=dict(coffee_ear=(.0655,.045,0),teacup_only_l=(.067,.050,0),mug_chief=(.066,.052,0)); REAL_EAR=(.072,.055,0)
-BAR=dict(vape=(1,(0,.0,0)),handset=(1,(0,0,-.012)),paper_bag=(0,(0,.335,0)),spatula=(2,(0,0,0)),jug=(1,(.108,.105,0)),pot_chief=(1,(.108,.08,0)),watering_can=(0,(-.03,.166,0)),watering_can_pours=(0,(-.03,.166,0)))
+EAR=dict(coffee_ear=(.0655,.045,0),teacup_only_l=(.067,.050,0),mug_chief=(.066,.052,0),weaver=(.068,.053,0)); REAL_EAR=(.072,.055,0)
+BAR=dict(driftwood=(0,(-.03,.014,.010)),wrench=(1,(0,-.045,0)),percolator=(1,(.104,.115,0)),vape=(1,(0,.0,0)),handset=(1,(0,0,-.012)),paper_bag=(0,(0,.335,0)),spatula=(2,(0,0,0)),jug=(1,(.108,.105,0)),pot_chief=(1,(.108,.08,0)),watering_can=(0,(-.03,.166,0)),watering_can_pours=(0,(-.03,.166,0)))
 def mesh(n,flip,whole=False):
     d=json.load(open(WORK+'/things/%s.json'%n)); T=np.array(d['tris']).reshape(-1,3,3)
     if n.startswith('flip_') and not whole: T=T[T[:,:,1].max(1)<.05]      # the half with the keys is the half in the hand
@@ -149,8 +149,8 @@ def go(n,say=print):
             for t in np.radians(np.arange(-90,91,10)):      # the cup itself has to lie beyond the fingers, not in the hand
                 r2=r@rig.ax(np.array([0,0,1.]),t); body=(r2@np.array([-1.,0,0])); q=easy(n,r2,tch-r2@np.array(EAR[n]),Ro,co)[0]+max(0,.75-body@np.array([.35,.9,0]))*3; best=min(best or (9,None),(q,r2),key=lambda v:v[0])
         R=best[1]; g.update(at=tch-R@np.array(EAR[n]),axes=R.T,start=p,touch=[('index',3,1.),('thumb',3,1.),('middle',3,.3)],free=[1,1,1,.5,.5,.5],stiff={'thumb':.4})
-    elif k=='ear':
-        R,c,p=real('mug'); m=EAR[n]; ce=np.array(REAL_EAR); g.update(at=c+R@(ce-np.array(m)),axes=R.T,start=p,touch=touch_of['mug']['touch'],free=[1,1,1,.4,.4,.4],stiff={'ring':1.5,'pinky':1.5},keep=3.)
+    elif k=='ear':      # her mug is the police chief's with a wider ear: his grip is the better start
+        R,c,p=real('mug_chief_held' if n=='weaver' else 'mug'); m=EAR[n]; ce=np.array(EAR['mug_chief'] if n=='weaver' else REAL_EAR); g.update(at=c+R@(ce-np.array(m)),axes=R.T,start=p,touch=touch_of['mug']['touch'],free=[1,1,1,.4,.4,.4],stiff={'ring':1.5,'pinky':1.5},keep=3.)
     elif k=='bar':
         R,c,p=real('lever'); ax,ce=BAR[n]; P=np.zeros((3,3)); P[ax,0]=1; P[(ax+1)%3,1]=1; P[(ax+2)%3,2]=1; R=R@P.T
         if n=='spatula':      # a tool lies slantwise through the hand, its blade ahead of the thumb, the palm over it

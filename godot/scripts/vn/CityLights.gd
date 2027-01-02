@@ -94,6 +94,7 @@ var _gap := 0.0
 var _woke := ""
 var _near: Image
 var _blocks_are: Array = []                # the painted city's own: [where it stands, how high it is]
+var given: Array = []                      # a set that was built house by house says itself where its houses stand: [[x0, z0, x1, z1, how high]…] (stage set, "city": {"blocks"})
 var _moored := true                        # the riverboat is over its landing; false: the river is empty
 var _face := false                         # the shot is of somebody
 var _at_once := false                      # nobody was looking: whatever is wanted is already so
@@ -121,7 +122,7 @@ func open(set_: MeshInstance3D, only: Array = [], at_once := false) -> void:
 		var rest := lerpf(5.0, 17.0, pow(rng.randf(), 1.4))
 		var stay := lerpf(9.0, 21.0, rng.randf())
 		_life[id] = [PLACES.has(id), rng.randf_range(2.0, 19.0), rest, stay, 0.0, 9.0]
-	var arrays := [] if set_ == null else set_.mesh.surface_get_arrays(0)
+	var arrays := [] if set_ == null or not given.is_empty() else set_.mesh.surface_get_arrays(0)
 	_set = set_
 	if at_once:
 		if set_ != null:
@@ -135,7 +136,7 @@ func open(set_: MeshInstance3D, only: Array = [], at_once := false) -> void:
 		_task = WorkerThreadPool.add_group_task(func(i: int) -> void:
 			if i < all.size():
 				_new[all[i]].build()
-			elif arrays.is_empty():
+			elif arrays.is_empty() and given.is_empty():
 				pass
 			elif i == all.size():
 				_im = _plan(arrays)
@@ -178,7 +179,7 @@ func _plan(arrays: Array) -> Image:
 	var im := Image.create(int((HIGH.x - LOW.x) * TEXELS), int((HIGH.y - LOW.y) * TEXELS), false, Image.FORMAT_RGB8)
 	im.fill(Color8(0, 0, 255))
 	var marks: Array = []
-	_blocks_are = _blocks(arrays)
+	_blocks_are = given if not given.is_empty() else _blocks(arrays)
 	for b: Array in _blocks_are:
 		var r: Rect2 = b[0]
 		var most := 1.0
