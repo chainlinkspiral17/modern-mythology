@@ -18,6 +18,7 @@ extends RefCounted
 ## the palm. The same shape is the same hand on everybody.
 
 const FILE := "res://resources/figures/hands.json"
+const REAL := "res://resources/figures/real_hands.json"
 const LONG := ["index", "middle", "ring", "pinky"]
 const ALL := ["index", "middle", "ring", "pinky", "thumb"]
 
@@ -28,13 +29,30 @@ static func _open() -> Dictionary:
 	if _book.is_empty():
 		var j: Variant = JSON.parse_string(FileAccess.get_file_as_string(FILE)) if FileAccess.file_exists(FILE) else null
 		_book = j if j is Dictionary else {"hands": {}, "poses": {}}
+		var r: Variant = JSON.parse_string(FileAccess.get_file_as_string(REAL)) if FileAccess.file_exists(REAL) else null
+		_book["real"] = (r as Dictionary)["poses"] if r is Dictionary else {}
+		_book["real_holds"] = (r as Dictionary)["holds"] if r is Dictionary else {}
 	return _book
 
 
 static func shape(p: Variant) -> Dictionary:
+	var out_ := _shape_old(p)
+	if not out_.has("real"):
+		out_ = out_.duplicate()
+		out_["real"] = _shape_real(p, out_)
+	return out_
+
+
+static func _shape_old(p: Variant) -> Dictionary:
+	if p is String and not (_open()["poses"] as Dictionary).has(p) and (_open()["real"] as Dictionary).has(p):      # a shape only the real hands know: near enough for the others
+		var r: Dictionary = _open()["real"][p]
+		var near := (_open()["poses"]["easy"] as Dictionary).duplicate()
+		for f: String in LONG:
+			near[f] = r[f]
+		return near
 	if p is Dictionary:
 		if (p as Dictionary).has("like"):               # {"like": "pat", "index": [...]}: that shape, but for this finger
-			var out := shape(p["like"]).duplicate()
+			var out := _shape_old(p["like"]).duplicate()
 			out.merge(p, true)
 			return out
 		return p
@@ -56,6 +74,10 @@ static func tapping(p: Variant, ways: Array, t: float) -> Dictionary:
 		var b: Array = ways[1][i]
 		th.append([lerpf(a[0], b[0], k), lerpf(a[1], b[1], k), lerpf(a[2], b[2], k) - dip * (0.0 if i == 0 else 0.10 * i)])
 	out["thumb"] = th
+	if out.has("real"):
+		var r: Dictionary = (out["real"] as Dictionary).duplicate()
+		r["thumb"] = _thumb_from(th)
+		out["real"] = r
 	return out
 
 
@@ -73,6 +95,16 @@ static func mix(a: Dictionary, b: Dictionary, k: float) -> Dictionary:
 		var w := u.lerp(v, k).normalized()
 		th.append([w.x, w.y, w.z])
 	out["thumb"] = th
+	if a.has("real") and b.has("real"):
+		var ra: Dictionary = a["real"]
+		var rb: Dictionary = b["real"]
+		var r := {"cup": lerpf(float(ra.get("cup", 0.0)), float(rb.get("cup", 0.0)), k)}
+		for f: String in ALL:
+			var row := []
+			for i in (ra[f] as Array).size():
+				row.append(lerpf(float(ra[f][i]), float(rb[f][i]), k))
+			r[f] = row
+		out["real"] = r
 	return out
 
 
@@ -90,6 +122,12 @@ static func _space(sk: Skeleton3D, s: String) -> Dictionary:
 static func fit(sk: Skeleton3D, who: String) -> bool:
 	var book: Dictionary = _open()["hands"]
 	if sk == null or sk.find_bone("fi_index1_r") >= 0 or sk.find_bone("fi_index1_l") >= 0:
+		if sk != null and real(sk):                # hands that came with fingers: only where they end is not known yet
+			for f: String in ALL:
+				for s: String in ["l", "r"]:
+					var b := sk.find_bone("fi_%s4_%s" % [f, s])
+					if b >= 0:
+						sk.set_meta("fi_tip_%s_%s" % [f, s], sk.get_bone_global_rest(b).origin)
 		return sk != null
 	var sides: Array = []
 	for s: String in ["l", "r"]:
@@ -479,6 +517,8 @@ static func _between(a: Vector3, b: Vector3) -> Basis:
 
 ## how each joint is turned from rest for this shape, in the figure's own space with the hand at rest
 static func bend(sk: Skeleton3D, s: String, sh: Dictionary) -> Dictionary:
+	if real(sk):
+		return _bend_real(sk, s, sh["real"] if sh.has("real") else _shape_real(sh, sh))
 	var out := {}
 	var g := _space(sk, s)
 	var x: Vector3 = g["x"]
@@ -517,6 +557,195 @@ static func bend(sk: Skeleton3D, s: String, sh: Dictionary) -> Dictionary:
 		var d := (x * float(w[0]) + y * float(w[1]) + z * float(w[2])).normalized()
 		turned = _between(turned * (to - from).normalized(), d) * turned
 		out["fi_thumb%d_%s" % [k + 1, s]] = turned
+	return out
+
+
+# ── the real hands (2027-01-01) ──
+# Andy: "starting nailing basic hand and arm movement. get this right. it's never been fixed and never looked right."
+# The sculpted hands were mittens with lines on them, and no dealing out of their skin could part what was never apart. So
+# tools/figure/real_hands.py cuts them away at the cuff and puts on one pair that was modelled as a hand, with its own joints,
+# the same for everybody but for size, build and skin. What a shape says is therefore the same hand on everybody, and a grip
+# that was fitted once (tools/figure/grips.py) fits all of them.
+#   finger: [knuckle, middle, end, spread], degrees from straight, as ever
+#   thumb:  [out of the palm, across it, turned about itself, its middle joint, its end], degrees from where it was modelled
+#   cup:    how far the ring and little finger's side of the palm folds in
+# Between two bones that meet there is a third (kn_…) that turns half as far, so a bent knuckle stays round.
+
+const ROLL := {"index": -5.0, "middle": 0.0, "ring": 7.0, "pinky": 15.0}      # how each finger's own palm side is turned about its length
+const CUP := {"me_ring": 0.45, "me_pinky": 1.0}
+
+static func real(sk: Skeleton3D) -> bool:
+	return sk.find_bone("kn_index1_r") >= 0 or sk.find_bone("kn_index1_l") >= 0
+
+
+static func _shape_real(p: Variant, old: Dictionary) -> Dictionary:
+	var book: Dictionary = _open().get("real", {})
+	var out := {}
+	if p is String and book.has(p):
+		out = (book[p] as Dictionary).duplicate()
+	elif p is Dictionary and (p as Dictionary).has("like") and book.has(String(p["like"])):
+		out = (book[String(p["like"])] as Dictionary).duplicate()
+		for f: String in LONG:
+			if (p as Dictionary).has(f):
+				out[f] = p[f]
+		if (p as Dictionary).has("thumb"):
+			out["thumb"] = _thumb_from(p["thumb"])
+	else:
+		for f: String in LONG:
+			out[f] = old[f]
+		out["thumb"] = _thumb_from(old["thumb"])
+	if not out.has("cup"):
+		out["cup"] = clampf((float(out["pinky"][0]) - 20.0) * 0.16, 0.0, 12.0)
+	return out
+
+
+## a thumb told by the way its bones point, as the old shapes have it, in the real thumb's own turns
+static func _thumb_from(w: Array) -> Array:
+	if w.size() == 5:
+		return w
+	var a := Vector3(w[0][0], w[0][1], w[0][2]).normalized()
+	var b := Vector3(w[1][0], w[1][1], w[1][2]).normalized()
+	var c := Vector3(w[2][0], w[2][1], w[2][2]).normalized()
+	var r0 := Vector3(0.66, 0.40, 0.63).normalized()                  # where its first bone points as it was modelled
+	var out := rad_to_deg(asin(clampf(a.z, -1.0, 1.0)) - asin(r0.z))
+	var over := rad_to_deg(atan2(a.y, a.x) - atan2(r0.y, r0.x))
+	return [clampf(out, -35.0, 40.0), clampf(over, -25.0, 60.0), clampf(over * 0.8 + 8.0, 0.0, 50.0), clampf(rad_to_deg(a.angle_to(b)) - 12.0, -5.0, 55.0), clampf(rad_to_deg(b.angle_to(c)) - 6.0, -10.0, 70.0)]
+
+
+## the same shape before it closes: what a hand looks like on its way to a thing
+static func opened(sh: Dictionary, much := 1.0) -> Dictionary:
+	var r: Dictionary = (sh["real"] as Dictionary).duplicate()
+	for f: String in LONG:
+		var a: Array = r[f]
+		r[f] = [lerpf(a[0], minf(float(a[0]) - 14.0, float(a[0]) * 0.55), much), lerpf(a[1], float(a[1]) * 0.42 + 4.0, much), lerpf(a[2], float(a[2]) * 0.42 + 2.0, much), a[3]]
+	var t: Array = r["thumb"]
+	r["thumb"] = [lerpf(t[0], float(t[0]) + 6.0, much), lerpf(t[1], float(t[1]) - 16.0, much), lerpf(t[2], float(t[2]) * 0.6, much), lerpf(t[3], float(t[3]) * 0.3, much), lerpf(t[4], float(t[4]) * 0.3, much)]
+	r["cup"] = float(r.get("cup", 0.0)) * lerpf(1.0, 0.4, much)
+	var out := sh.duplicate()
+	out["real"] = r
+	return out
+
+
+## between two shapes, every finger in its own time: k is 0..1 for the whole hand, `apart` how far the fingers' times lie apart.
+## A hand closes from the little finger in, and opens from the forefinger out
+static func roll(a: Dictionary, b: Dictionary, k: float, apart := 0.16) -> Dictionary:
+	var ra: Dictionary = a["real"]
+	var rb: Dictionary = b["real"]
+	var closing := float(rb["middle"][1]) > float(ra["middle"][1])
+	var r := {"cup": lerpf(float(ra.get("cup", 0.0)), float(rb.get("cup", 0.0)), smoothstep(0.0, 1.0, k))}
+	for i in ALL.size():
+		var f: String = ALL[i]
+		var late := (3.0 - i) / 3.0 if i < 4 else 0.5
+		if not closing:
+			late = 1.0 - late
+		var u := clampf((k - (1.0 - late) * apart) / (1.0 - apart), 0.0, 1.0)
+		u = u * u * u * (10.0 + u * (6.0 * u - 15.0))
+		var row := []
+		for c in (ra[f] as Array).size():
+			row.append(lerpf(float(ra[f][c]), float(rb[f][c]), u))
+		r[f] = row
+	var out := mix(a, b, k)
+	out["real"] = r
+	return out
+
+
+## where a thing lies in a real hand: {"pose", "basis", "at"}, for a hand 19 cm long; a left hand is the mirror of a right one
+static func real_hold(thing: String, s: String) -> Dictionary:
+	var h: Dictionary = _open()["real_holds"].get(thing, {})
+	if h.is_empty():
+		return {}
+	var c := []
+	for a: Array in h["axes"]:
+		c.append(Vector3(a[0] if s == "r" else -float(a[0]), a[1], a[2]))
+	if s == "l":                               # a mirrored thing would be another thing: it is turned back along the side it is the same on
+		var i := 2 if String(h.get("flip", "x")) == "z" else 0
+		c[i] = -(c[i] as Vector3)
+	return {"pose": h["pose"], "basis": Basis(c[0], c[1], c[2]).orthonormalized(), "at": Vector3(float(h["pos"][0]) * (1.0 if s == "r" else -1.0), h["pos"][1], h["pos"][2])}
+
+
+## how large this hand is beside the one the holds were fitted to
+static func span(sk: Skeleton3D, s: String) -> float:
+	var g := _space(sk, s)
+	return ((tip_of(sk, s, "middle") - (g["o"] as Vector3)).dot(g["y"])) / 0.1893
+
+
+static func _palm_side(f: String, y: Vector3) -> Vector3:
+	var a := deg_to_rad(float(ROLL.get(f, 0.0)))
+	var n := Vector3(sin(a), 0, cos(a))
+	return (n - y * n.dot(y)).normalized()
+
+
+# what never changes about this skeleton's hand: its joints in the hand's own space
+static func _joints_of(sk: Skeleton3D, s: String) -> Dictionary:
+	var key := "real_" + s
+	if sk.has_meta(key):
+		return sk.get_meta(key)
+	var g := _space(sk, s)
+	var o: Vector3 = g["o"]
+	var a := Basis(g["x"], g["y"], g["z"])                     # a mirror for one of the two: turns come out right all the same
+	var at := a.transposed()
+	var j := {"a": a, "t": at, "p": {}, "r": {}, "f": {}}
+	for f: String in ALL:
+		var p := []
+		for i in 4:
+			p.append(at * (sk.get_bone_global_rest(sk.find_bone("fi_%s%d_%s" % [f, i + 1, s])).origin - o))
+		var r := []
+		for i in 3:
+			r.append(((p[i + 1] as Vector3) - (p[i] as Vector3)).normalized())
+		j["p"][f] = p
+		j["r"][f] = r
+		if f != "thumb":
+			var x: Vector3 = (r[0] as Vector3).cross(_palm_side(f, r[0]))
+			var fr := []
+			for i in 3:
+				var xr := (x - (r[i] as Vector3) * x.dot(r[i])).normalized()
+				fr.append(Basis(xr, r[i], xr.cross(r[i])).transposed())
+			j["f"][f] = fr
+	var th: Array = j["r"]["thumb"]
+	j["hinge"] = (th[1] as Vector3).cross(th[2]).normalized()
+	j["side"] = (th[0] as Vector3).cross(Vector3(0, 0, 1)).normalized()
+	sk.set_meta(key, j)
+	return j
+
+
+static func _half(a: Basis, b: Basis) -> Basis:
+	return Basis(a.get_rotation_quaternion().slerp(b.get_rotation_quaternion(), 0.5))
+
+
+static func _bend_real(sk: Skeleton3D, s: String, sh: Dictionary) -> Dictionary:
+	var j := _joints_of(sk, s)
+	var m := {}
+	var cup := deg_to_rad(float(sh.get("cup", 0.0)))
+	for b: String in CUP:
+		m[b] = Basis(Vector3(1, 0, 0.25).normalized(), cup * float(CUP[b]))
+	for f: String in LONG:
+		var a: Array = sh[f]
+		var up: Basis = m.get("me_" + f, Basis.IDENTITY)
+		var b := deg_to_rad(float(a[3]))
+		var y1 := Vector3(sin(b), cos(b), 0)
+		var n1 := _palm_side(f, y1)
+		var x1 := up * y1.cross(n1)
+		var sum := 0.0
+		var was := up
+		for k in 3:
+			sum += deg_to_rad(float(a[k]))
+			var d := up * (y1 * cos(sum) + n1 * sin(sum))
+			var r := Basis(x1, d, x1.cross(d)) * (j["f"][f][k] as Basis)
+			m["fi_%s%d" % [f, k + 1]] = r
+			m["kn_%s%d" % [f, k + 1]] = _half(was, r)
+			was = r
+	var t: Array = sh["thumb"]
+	var r0 := Basis(Vector3(0, 0, 1), deg_to_rad(float(t[1]))) * Basis(j["side"], deg_to_rad(float(t[0]))) * Basis(j["r"]["thumb"][0], deg_to_rad(float(t[2])))
+	m["fi_thumb1"] = r0
+	m["kn_thumb1"] = _half(Basis.IDENTITY, r0)
+	for k in 2:
+		var r1 := r0 * Basis(j["hinge"], deg_to_rad(float(t[3 + k])))
+		m["fi_thumb%d" % (k + 2)] = r1
+		m["kn_thumb%d" % (k + 2)] = _half(r0, r1)
+		r0 = r1
+	var out := {}
+	for b: String in m:
+		out[b + "_" + s] = (j["a"] as Basis) * (m[b] as Basis) * (j["t"] as Basis)
 	return out
 
 

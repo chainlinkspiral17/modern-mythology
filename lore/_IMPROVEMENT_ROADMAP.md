@@ -7,6 +7,17 @@ novel needs the most work.** Update this doc when an item ships or a
 blocking decision lands; future sessions should read it alongside
 CLAUDE.md's playbook list.
 
+## HANDS AND ARMS, draft 1 (2027-01-01)
+
+Andy: "starting nailing basic hand and arm movement. get this right. it's never been fixed and never looked right."
+
+Quentin Paul with real hands and fourteen basic moves in THE HANDS ROOM (menu, or `play.sh hands`): mouse or gamepad to walk round him. The chapters
+still show his old body until Andy has judged this one. What was learned: `_3D_MODELING_PLAYBOOK.md`, 2027-01-01.
+
+Draft 2 targets: Andy's notes from the room; the coat's pocket flaps crumple when he sits; then the same hands for everyone, each chapter's own props
+fitted to them, and a check over every staged shot. Behind it: eye sockets, clothes that tear, weight in the movement, people walking round each
+other, more extras.
+
 ## NO TITLE CARDS: THE TITLE OVER THE OPENING, draft 1 (2027-01-01)
 
 Andy: "let's lose the title cards, put the title text over the opening. some chapters need more room to breathe at the begining, like high priestess."
