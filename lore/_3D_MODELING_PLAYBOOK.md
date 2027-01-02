@@ -4656,3 +4656,23 @@ and strange furniture at that. A fence in the house?" The paintings had carried 
   everything a shot doesn't show as gone; do it for every act.
 - Coffee, tea and ink are flat discs with little shine: a turned surface took the window's light and went white.
 - A full page of writing is drawn with a pen (`things/john_page.py`), never as a row of dashes.
+
+**Hands and arms, second round: what made them stop looking like a machine** (2027-01-02)
+- Andy, on the first round: "Still robotic, not very fluid." Every number was clean. **Eased formulas look robotic however
+  smooth they are.** Now a reach, a lift or a gesture takes its pace, its swing, its elbow and the lean of the back from a
+  stretch of a recorded move (`tools/figure/moves.py`), and only where it starts and ends is the scene's own.
+- **Measure jerks, not only distances** (`tools/figure/hands/jolt.py`). People stay under about 15 m/s2 and 1.4 m/s. It
+  found a back that jumped when one recording took over from another, and hands twice as fast as anybody's. Ten seconds a run.
+- **A move that would have to be faster than a person takes longer.** `HandPlay._unhurried` works that out by itself.
+- **From lap to table the wrist comes up first and the fingers trail.** Fingers that lead read as somebody saying stop.
+- **Feel the real skin** (`feel.py`): fingertips against a thing's true surface all through the move, and touch asked for
+  as well as no cutting in. A thin thing (a plate, a phone) needs its two sides told apart, or the fingers settle inside it,
+  and then look at its other side: fingertips showed through the plate for an hour while the numbers said 3 mm.
+- **A glass stands on its table.** What is lifted goes straight up first and comes straight down; a recorded swing laid over
+  that pushed it through the wood.
+- **Don't patch a sleeve that was sculpted onto its body, make one** (`sleeve.py`): rings from the armhole to the hem shaped
+  after the old one, in the coat's own two colours, led by the trunk at the seam and by the arm a hand further on. The
+  coat's side under it is cut clean and closed. The elbow needs its point: one more bone that stands out as the arm bends.
+- **A coat is two-sided**, so that a hairline gap shows cloth and not the wall behind him.
+- **White things need shape**: a plate at 0.88 was a flat white disc in this light, at 0.60 it is china.
+

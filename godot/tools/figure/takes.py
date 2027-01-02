@@ -83,6 +83,7 @@ def take(folder, rec, a, b, kind, name=''):
     # the suit's markers sit so that hips ride well ahead of the ankles: brought back over the middle of the foot
     if kind == 'go': mid[:, 2] -= .05; mid[:, 1] += .02
     elif np.median(mid[:, 1]) > .9: mid[:, 2] -= max(0.0, np.median(mid[:, 2]) - .045); mid[:, 1] += .995 - np.median(mid[:, 1])      # and their knees looked bent when they stood straight
+    if kind == 'once': return dict(rec=rec, n=n, speed=0.0, once=True, lead=round(a, 3)), Q, mid, ank, on, dt      # a move from beginning to end, as it was made (moves.py)
     F = np.concatenate([Q.reshape(n, -1), mid * 4, ank.reshape(n, -1) * 4], 1); G = np.gradient(soft(F, 2), axis=0) * 6
     # the best place to begin and end, so the end runs into the beginning
     w = 8 if kind == 'go' else 18; best = (1e9, 0, n - w)

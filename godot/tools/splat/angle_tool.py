@@ -446,8 +446,12 @@ def outdoors(raw, stage, z):
     """how a painting of an outdoor place lies on the set. true_up undoes up to 14 pixels; where that leaves it astray, the picture is first brought back from farther off. One that lies right is not touched"""
     over, off, f = true_up(raw, stage, z); same = verdict(over.astype(np.float32), stage, z)[0]
     if same > FITS: return over, off, f
-    a, b = pull(raw, stage, z), lift(raw, z); c = None if b is None else pull(nudged(raw, b), stage, z)
-    for g in (a, None if c is None else nudged(b, c) + c):
+    ways, g = [pull(raw, stage, z)], lift(raw, z)
+    for _ in range(5 if g is not None else 0):                  # pulled once it only just passed here (.43) and did not on Andy's machine (.19): each pull starts from where the last one left it
+        c = pull(nudged(raw, g), stage, z)
+        if c is None: break
+        g = nudged(g, c) + c; ways.append(g)
+    for g in ways:
         if g is None: continue
         p, o, e = true_up(nudged(raw, g), stage, z); s = verdict(p.astype(np.float32), stage, z)[0]
         if s > FITS and s > same + .04: f = nudged(g, e) + e; over, off, same = nudged(raw, f), o, s
@@ -648,7 +652,7 @@ def fit(picture, w, h):
     H = int(round(new.shape[1] * h / w)); return cv2.resize(new, (w, h), interpolation=cv2.INTER_AREA) if abs(H - new.shape[0]) < 12 else cv2.resize(new[max(0, (new.shape[0] - H) // 2):][:H], (w, h), interpolation=cv2.INTER_AREA)
 
 
-TAKE = 7      # which way of taking a picture in made painted/: 1 laid old paint over it, 2 keeps every stroke the painter sent, 3 no longer takes a street lamp for a second sign and sees what hangs in the sky, 4 pulls a loosely drawn room into place and judges a dark one by which angle it suits, 5 no longer takes a lit cloud for a second sun (fixes/PLACE.json "finish_again" names what 4 spoilt), 6 keeps a painting of a room as it was drawn: 4 and 5 bent its straight lines to lay it over the set, 7 puts an outdoor one back that was drawn up to 155 pixels too high
+TAKE = 8      # which way of taking a picture in made painted/: 1 laid old paint over it, 2 keeps every stroke the painter sent, 3 no longer takes a street lamp for a second sign and sees what hangs in the sky, 4 pulls a loosely drawn room into place and judges a dark one by which angle it suits, 5 no longer takes a lit cloud for a second sun (fixes/PLACE.json "finish_again" names what 4 spoilt), 6 keeps a painting of a room as it was drawn: 4 and 5 bent its straight lines to lay it over the set, 7 puts an outdoor one back that was drawn up to 155 pixels too high, 8 does it in several small pulls: with one, angle 3 of the ruins was too close a call
 
 
 def sent(out, k):
