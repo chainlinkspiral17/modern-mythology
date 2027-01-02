@@ -695,6 +695,9 @@ to others. Don't keep solving the same problem over and over."
 - **Write the file once more at the end.** Every step had laid new lists beside the old ones: 1.3 GB for eighteen people, 244 MB without them.
 - **The people have one list on the Drive, `tools/splat/files/people.json`.** They walk through several chapters; a chapter's own list
   leaves them out. A new version goes up under chapter-files/people/ and its line changes there, nowhere else.
+  Every file lies at chapter-files/SCENE/ plus its WHOLE place under godot/ (assets/3d/splats/NAME.part1): laid loose in the scene's folder
+  they are never found, and the chapter quietly plays the old way. Lay them out in a folder just so and run `chapter_files.py --from DIR` in a fresh copy
+  before the push (chapter 6, 2027-01-02).
 - New order for a figure: `rig_body.py` or `adopt_rig.py`, `soft_joints.py`, `solid_body.py`, `check_character.py`. The Studio does all of it.
 
 ### 2026-12-26 · no cut-outs: the paint goes on the real set, thing by thing (Volume 6's prologue)
