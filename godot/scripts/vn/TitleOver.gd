@@ -98,7 +98,7 @@ func _fit() -> void:
 		var t := l as Label
 		if t == null:
 			continue
-		var w: float = minf(t.get_theme_font("font").get_string_size(t.text, HORIZONTAL_ALIGNMENT_LEFT, -1, t.get_theme_font_size("font_size")).x, _box.size.x)
+		var w: float = minf(t.get_theme_font("font").get_multiline_string_size(t.text, HORIZONTAL_ALIGNMENT_LEFT, _box.size.x, t.get_theme_font_size("font_size")).x, _box.size.x)   # the longest line, of a title that breaks
 		var x: float = 0.0
 		if t.horizontal_alignment == HORIZONTAL_ALIGNMENT_CENTER:
 			x = (_box.size.x - w) * 0.5
