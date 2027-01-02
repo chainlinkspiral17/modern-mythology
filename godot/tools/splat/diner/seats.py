@@ -1,5 +1,5 @@
 # seats.py: six booths along the river, seven stools, three round tables, and the jukebox in its corner
-R.tag='seat'; PT=[-4.5,-3.,-1.5,0.,1.5,3.,4.5]; bx0_,bx1_=-8.94,-7.42; VINYL=lambda k=.06:v_(SEAT,k); FORM=S('marble',.34,(1.02,1.,.92),res=620,gloss=5.,dull=.12,weave=0)
+R.tag='seat'; PT=[-4.5,-3.,-1.5,0.,1.5,3.,4.5]; bx0_,bx1_=-8.94,-7.42; VINYL=lambda k=.06:v_(SEAT,k); FORM=S('marble',.155,(1.05,1.,.86),res=620,gloss=5.,dull=.12,weave=0)
 for p in PT:
     R.box(((bx0_+bx1_)/2,.64,p),(bx1_-bx0_,1.10,.052),WOODX,r=.006,n=5); R.box(((bx0_+bx1_)/2+.01,1.215,p),(bx1_-bx0_+.04,.040,.115),WOODX,r=.012,n=6)
     R.box((bx1_+.045,.655,p),(.085,1.31,.105),WOOD,r=.010,n=5); R.box((bx1_+.045,1.325,p),(.115,.035,.135),WOODX,r=.012,n=3); R.box((bx1_+.045,.09,p),(.100,.18,.120),WOOD,r=.006,n=2)

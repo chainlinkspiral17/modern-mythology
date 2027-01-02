@@ -325,6 +325,19 @@ func shine(list: Array) -> void:
 			sm.set_shader_parameter("shine_at", at)
 			sm.set_shader_parameter("shine_colour", tone)
 
+
+## planks and asphalt under rain: each level of them (from this height, to this height), and the mirror of the place it stands in (RealPlace.gd); the
+## world's own heights
+func wet(levels: Array, of: Dictionary) -> void:
+	var at := PackedVector2Array()
+	for l: Array in levels.slice(0, 4):
+		at.append(Vector2(l[0], l[1]))
+	var sm := _set.material_override as ShaderMaterial
+	sm.set_shader_parameter("wets", at.size())
+	sm.set_shader_parameter("wet_at", at)
+	for k: String in of:
+		sm.set_shader_parameter(k, of[k])
+
 var loose: Dictionary = {}                 # name -> what hangs from a wire (StageLife.gd swings it)
 
 

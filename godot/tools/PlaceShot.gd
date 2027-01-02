@@ -19,6 +19,9 @@ func _ready() -> void:
 	add_child(view)
 	var p: Node3D = load("res://scripts/vn/RealPlace.gd").new()
 	view.add_child(p)
+	if a.has("with"):                           # a file with "within": [what was made by itself and stands in it]
+		p.call("stand_in", JSON.parse_string(FileAccess.get_file_as_string(a["with"]))["within"])
+	p.set("mirror_y", float(a.get("mirror", "nan")) if a.has("mirror") else NAN)
 	if not p.call("load_place", String(a["place"])):
 		get_tree().quit(1)
 		return

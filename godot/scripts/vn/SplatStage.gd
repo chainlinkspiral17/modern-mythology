@@ -431,20 +431,7 @@ func _fetch(id: String) -> void:
 			_rooms_coming.erase(id)
 		var there_ := w["place"] as RealPlace
 		there_.cut = w["real"].get("cut", []).duplicate()
-		for b: Dictionary in w["real"].get("within", []):       # a building of it that was made by itself, finer than the street it stands in: {"splat", "cut": [the boxes of the street's own one], "shine", "tone": [r, g, b]}
-			var path := String(b["splat"])
-			if not FileAccess.file_exists(path):
-				continue                          # not on this machine: the street's own one stays
-			var own := SplatScene.new()
-			there_.add_child(own)
-			if not own.load_set(path):
-				own.queue_free()
-				continue
-			own.camera.current = false
-			own.shine(b.get("shine", []))
-			if b.has("tone"):                 # the same building at another hour than it was lit for
-				own.set_material().set_shader_parameter("in_gain", _v(b["tone"]))
-			there_.cut.append_array(b.get("cut", []))
+		there_.stand_in(w["real"].get("within", []))
 		there_.load_place(String(w["real"]["real"]), RealPlace.WHERE, got)
 		for k: String in w["real"].get("look", {}):
 			var v: Variant = w["real"]["look"][k]

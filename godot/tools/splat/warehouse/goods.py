@@ -67,7 +67,7 @@ hank(NW,4.0-XW-.30,1.95,.10); hank(NW,-8.-XW+.42,1.9,.10,.20,6); hank(EW,2.2,1.9
 # planks and pipe leaning beside the desk; the heron on its cloth in the corner
 for i in range(5): x=4.55+.19*i; beam(R,(x,0.02,-8.35-.03*(i%2)),(x+.04,2.0+.18*((i*2)%3),-8.90),.035,.17,v_(OAK,.3),r=.004,up=(1,0,0))
 for i in range(4): B3((5.5+.06*i,.02,-8.4),(5.56+.05*i,2.7+.1*i,-8.9),.018+.004*(i%2),[RUST,STEEL][i%2],10)
-n,m=29,21; u=np.linspace(20.45,23.92,n); y=np.linspace(5.55,1.35,m); E_,N_=E3(NW); P=np.array([[pt(NW,a,b+.03*np.sin(a*9)*((5.55-b)/4.2)**2,.16+.030*np.sin(a*7.+.4)*(.25+(5.55-b)/4.2)+.014*np.sin(a*17+b)) for a in u] for b in y]); R.sheet(P,S('w_heron',.13,(1.0,1.,.98),res=420,weave=2),two=.003); B3(pt(NW,20.3,5.58,.16),pt(NW,23.95,5.58,.16),.020,OAK,10); [R.tube([pt(NW,a,5.60,.16),pt(NW,a,5.72,.12),pt(NW,a,5.9,.03)],.004,IRON,n=5) for a in (20.5,22.2,23.8)]
+n,m=29,21; u=np.linspace(20.45,23.92,n); y=np.linspace(5.55,1.35,m); E_,N_=E3(NW); P=np.array([[pt(NW,a,b+.03*np.sin(a*9)*((5.55-b)/4.2)**2,.16+.030*np.sin(a*7.+.4)*(.25+(5.55-b)/4.2)+.014*np.sin(a*17+b)) for a in u] for b in y]); R.sheet(P,S('w_heron',.075,(1.0,1.,.98),res=420,weave=2),two=.003); B3(pt(NW,20.3,5.58,.16),pt(NW,23.95,5.58,.16),.020,OAK,10); [R.tube([pt(NW,a,5.60,.16),pt(NW,a,5.72,.12),pt(NW,a,5.9,.03)],.004,IRON,n=5) for a in (20.5,22.2,23.8)]
 # ---- the office on its low boards: a desk with drawers, a hutch lit from under its shelf, a flat table behind, his chair
 bx0_,bx1_,bz0_,bz1_=-5.75,-2.25,-5.25,-2.75; n=16
 for i in range(n): z=bz0_+(bz1_-bz0_)*(i+.5)/n; R.box(((bx0_+bx1_)/2,.105,z),(bx1_-bx0_,.030,(bz1_-bz0_)/n-.004),v_(DEALX,.2),r=.004,n=8,rough=.0015)

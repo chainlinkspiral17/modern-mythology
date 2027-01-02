@@ -23,7 +23,7 @@ def weave(sp):
     elif sp['kind'] in ('leaf','glow','glass','stain'): k=0
     else: k={'wood':1,'mahog':1,'n_oak':1,'n_desk':1,'n_board':1,'n_plaster':4,'n_brick':4,'n_rug':6,'n_cream':1,'n_green':1,'floor':1,'chest':1,'card':3,'plaster':4,'tape':5,'brocade':2,'kilim':2,'throw':2,'lace':2,'seat':2,'rug1':6,'rug2':6,'rug3':6,'shag':6,'carpet':6}.get(sp['m'],0)
     if k==0 and sp.get('weave') is None and sp['m']=='plain': k=5 if sp['kind']=='paper' else 2 if sp['kind']=='cloth' else 7 if sp['fn'] is not None and sp['fn'].__name__ in ('cloth','gilt') else 0
-    if sp['m']=='plain' and sp['gloss']>=14 and sp['kind']=='solid': t=np.asarray(sp['tint']); k=9 if t[2]>.8 else 8 if sp['base']>.25 and sp['dull']<.3 else 10      # brass, silver, gilt
+    if sp['m'] in ('plain','f_top') and sp['gloss']>=14 and sp['kind']=='solid': t=np.asarray(sp['tint']); k=9 if t[2]>.8 else 8 if sp['base']>.25 and sp['dull']<.3 else 10      # brass, silver, gilt
     return k,int(bool(sp['rot'])!=(sp['m'] in ('floor','p_white','p_green','p_slat')))
 if __name__=='__main__':
     from multiprocessing import Pool

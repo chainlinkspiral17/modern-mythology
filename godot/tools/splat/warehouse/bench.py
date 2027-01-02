@@ -43,10 +43,12 @@ def label(a,u,v,r):
     return a
 for s in (1,-1):                                            # a back with drawers too: he sits on either side of it
     zf=gz1+.0005 if s>0 else gz0-.0005
+    b0_=len(R.L)
     for i in range(2):
         for j in range(4):
             x,y=gc[0]+(i-.5)*.215,BT+.045+.076*j; W_=((x-s*.1,zf),(x+s*.1,zf))
             bx(R,W_,.1,y,.200,.066,.012,.006,GREEN,r=.004,n=3); bx(R,W_,.1,y+.006,.078,.034,.003,.0135,BRASS,r=.001); R.flat(pt(W_,.1-.034,y+.020,.0155),E3(W_)[0]*.068,(0,-.019,0),V(PAPER,fn=label,res=1500)); a=np.linspace(0,pi,9); R.tube(np.array([pt(W_,.1-.026*np.cos(t),y-.010-.010*np.sin(t),.014+.012*np.sin(t)) for t in a]),.0034,BRASS,n=8)
+    if s<0: [q.update(P=q['P']+np.array([0,0,.042])) for q in R.L[b0_:]]      # on this side the old machine's own back is screwed on over them (stage set: "bbs")
 def tray(x,y,z,w,d,h,sp,yaw=0.,cells=(3,2),fill=0):
     B=len(R.L); t=.005; R.box((0,.003,0),(w,.006,d),sp,r=.001); [R.box((s*(w/2-t/2),h/2,0),(t,h,d),sp,r=.0015) for s in (-1,1)]; [R.box((0,h/2,s*(d/2-t/2)),(w-2*t,h,t),sp,r=.0015) for s in (-1,1)]; [R.box((-w/2+w*i/cells[0],h*.42,0),(.003,h*.8,d-2*t),sp,r=.001) for i in range(1,cells[0])]; [R.box((0,h*.42,-d/2+d*i/cells[1]),(w-2*t,h*.8,.003),sp,r=.001) for i in range(1,cells[1])]; turn(R,B,yaw,(x,y,z))
     for i in range(cells[0]):

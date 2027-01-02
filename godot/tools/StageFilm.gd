@@ -22,6 +22,8 @@ func _ready() -> void:
 	for i in ua.size() - 1:
 		if ua[i].begins_with("--"):
 			args[ua[i].trim_prefix("--")] = ua[i + 1]
+	if args.has("dry"):                        # nothing is drawn: then nothing needs to be
+		RenderingServer.render_loop_enabled = false
 	if args.has("screen"):                     # --screen ultrawide (Settings.gd): the size comes a few frames later
 		for i in 8:
 			await get_tree().process_frame
