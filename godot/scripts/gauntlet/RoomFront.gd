@@ -37,15 +37,16 @@ func open(id: String, new_card := "") -> void:
 		table.call("turn_up", new_card)
 
 
-func _pick(id: String) -> void:
+## old: the scenarios as they were before the card had nights of its own. They share the list, so that either of them has room
+func _pick(id: String, old := false) -> void:
 	card = id
 	if table != null:
 		table.call("hold", id)
 	rows = []
 	var guided: Dictionary = (room.get("kept") as Dictionary).get("guided", {})
 	var won: Dictionary = (room.get("kept") as Dictionary).get("won", {})
-	for n: Dictionary in Deck.nights(id):
-		var note := "%s, %s" % [n["when"], n["level"]] + (". You got out" if won.has(n["id"]) else "")
+	for n: Dictionary in ([] if old else Deck.nights(id)):
+		var note := "%s, %s" % [n["when"], n["level"]] + (". " + String(n.get("won", "You got out")) if won.has(n["id"]) else "")
 		var can: bool = here and bool(room.call("there_for", String(n["id"])))
 		if not can:
 			note = "its room isn't on this machine yet" if not here else "its people aren't on this machine yet"
@@ -55,13 +56,20 @@ func _pick(id: String) -> void:
 		rows.append({"kind": "night", "label": String(n["title"]), "note": note, "night": n, "guided": first, "off": not can, "about": String(n.get("about", ""))})
 		if bool(n.get("guide", false)) and here:
 			rows.append({"kind": "night", "label": "Without the guide" if first else "With the guide", "note": "straight in" if first else "the first turns, shown", "night": n, "guided": not first, "small": true, "about": String(n.get("about", ""))})
-	rows.append({"kind": "head", "label": "THE OLDER VERSION" if not rows.is_empty() else "THE OLDER VERSION, UNTIL ITS NIGHT IS REBUILT"})
-	var guests := false
-	for s: Dictionary in Deck.older(id):
-		if bool(s["guest"]) and not guests:
-			guests = true
-			rows.append({"kind": "head", "label": "WITH A GUEST"})
-		rows.append({"kind": "older", "label": String(s["title"]), "note": String(LEVELS.get(s["level"], "")), "of": s})
+	var was: Array = Deck.older(id)
+	var nights := not Deck.nights(id).is_empty()
+	if nights and not old and not was.is_empty():
+		rows.append({"kind": "more", "label": "Older versions", "note": "%d, as they were" % was.size(), "old": true})
+	else:
+		rows.append({"kind": "head", "label": "THE OLDER VERSION" if nights else "THE OLDER VERSION, UNTIL ITS NIGHT IS REBUILT"})
+		var guests := false
+		for s: Dictionary in was:
+			if bool(s["guest"]) and not guests:
+				guests = true
+				rows.append({"kind": "head", "label": "WITH A GUEST"})
+			rows.append({"kind": "older", "label": String(s["title"]), "note": String(LEVELS.get(s["level"], "")), "of": s})
+		if nights:
+			rows.append({"kind": "more", "label": "Its nights", "old": false})
 	rows.append({"kind": "leave", "label": "Back to the gallery"})
 	row = 0
 	if String(rows[0]["kind"]) == "head":
@@ -205,6 +213,8 @@ func _go() -> void:
 			play.emit(r["night"], bool(r["guided"]))
 		"older":
 			older.emit(r["of"])
+		"more":
+			_pick(card, bool(r["old"]))
 		"leave":
 			left.emit()
 
@@ -213,6 +223,9 @@ func _back() -> void:
 	if side == "cards":
 		side = "rows"
 		SFXBank.play("button_click", 0.4)
+	elif rows.any(func(r: Dictionary) -> bool: return r["kind"] == "more" and not bool(r["old"])):
+		SFXBank.play("button_click", 0.4)
+		_pick(card)
 	else:
 		left.emit()
 
@@ -235,6 +248,8 @@ func _gap(r: Dictionary, i: int) -> float:
 	match String(r["kind"]):
 		"head":
 			return 10.0
+		"more":
+			return 20.0
 		"leave":
 			return 14.0
 		"night":
@@ -270,7 +285,7 @@ func _draw() -> void:
 	var about := String(rows[row].get("about", "")) if row < rows.size() else ""
 	if about == "" and not Deck.nights(card).is_empty():
 		about = String((Deck.nights(card)[0] as Dictionary).get("about", ""))
-	var deep := 0                                         # as many lines as the longest of them: the list stays put under the mouse
+	var deep: int = _lines(fell_i, about, 22, wide - 20).size()   # as many lines as the longest of them: the list stays put under the mouse
 	for r: Dictionary in rows:
 		deep = maxi(deep, _lines(fell_i, String(r.get("about", "")), 22, wide - 20).size())
 	var first := y

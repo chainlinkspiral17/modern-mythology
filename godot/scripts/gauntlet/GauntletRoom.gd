@@ -79,6 +79,7 @@ var _new_card := ""                      ## collected tonight, and not seen on t
 var _pads := {}                          ## every gamepad that was touched: Steam can hand over a second, virtual one
 var _wanted: Variant = null              ## where the thing that is wanted next stands: the guide's, or what puts the room right
 var _wanted_on := ""
+var _glance := false                     ## something is going on, and one may look about meanwhile
 
 
 class Eye extends RefCounted:
@@ -117,7 +118,7 @@ static func there_for(id: String, where := "diner") -> bool:
 	var guests: Dictionary = (JSON.parse_string(FileAccess.get_file_as_string(HERE + "room_%s.json" % where)) as Dictionary).get("guests", {})
 	if not night_ is Dictionary:
 		return false
-	for who: String in night_["people"]:
+	for who: String in (night_["people"] as Dictionary).keys() + night_.get("crew", []):
 		if guests.has(who) and not ResourceLoader.exists(StageView.SplatStage.figure(String(guests[who]["model"]))):
 			return false
 	return true
@@ -149,7 +150,7 @@ func _ready() -> void:
 	var layer := CanvasLayer.new()
 	layer.layer = 60
 	add_child(layer)
-	hud = Hud.new()
+	hud = _hud()
 	hud.room = self
 	layer.add_child(hud)
 	front = Front.new()
@@ -165,6 +166,15 @@ func _ready() -> void:
 	_tune = String(AudioMgr.get("_current_src"))
 	AudioMgr.call("stop_bgm")
 	_raise()
+
+
+## what lies over the room, and the rules of a night: a night that is a play has its own (RoomPlay.gd)
+func _hud() -> Control:
+	return Hud.new()
+
+
+func _rules() -> RefCounted:
+	return Night.new()
 
 
 func _exit_tree() -> void:
@@ -204,7 +214,7 @@ func _lamp(who: String, much: float) -> void:
 ## whoever is only here on some nights is fetched the first time they are wanted
 func _fetch() -> void:
 	var guests: Dictionary = room.get("guests", {})
-	for who: String in d["people"]:
+	for who: String in (d["people"] as Dictionary).keys() + d.get("crew", []):
 		if guests.has(who) and not (stage.get("_who") as Dictionary).has(who):
 			stage.call("_bring", who, guests[who])
 			stage.call("here", who, false)
@@ -364,7 +374,7 @@ func begin(guided: bool) -> void:
 		g[scenario_id] = true
 		kept["guided"] = g
 		_keep()
-	night = Night.new()
+	night = _rules()
 	var ev: Array = night.call("begin", d, int(_forced.get("seed", randi())), guided)
 	signs.call("dip", func() -> void:
 		_inside()
@@ -382,7 +392,7 @@ func begin(guided: bool) -> void:
 	await _wait(1.0)
 	if run != _run:
 		return
-	_tell(d.get("open", ["open_1", "open_2"]) if not guided else ["open_2"])
+	_tell(d.get("open", ["open_1", "open_2"]) if not guided else d.get("open_guided", ["open_2"]))
 	await _wait(0.6)
 	if run != _run:
 		return
@@ -426,7 +436,7 @@ func _toward(p: Vector3) -> Vector3:
 
 func _eye(delta: float) -> void:
 	_clock += delta
-	if mode == "play" and not busy and hud.talk.is_empty() and not hud.hand_open:
+	if mode == "play" and (not busy or _glance) and hud.talk.is_empty() and not hud.hand_open:
 		var stick := Vector2.ZERO
 		for p: int in Input.get_connected_joypads() + _pads.keys():
 			var v := Vector2(Input.get_joy_axis(p, JOY_AXIS_RIGHT_X), Input.get_joy_axis(p, JOY_AXIS_RIGHT_Y))
@@ -770,7 +780,7 @@ func _offers_on(on: String) -> Array:
 # ── hands on it ──
 
 func _mouse(look: bool) -> void:
-	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED if look and not _forced.has("seed") else Input.MOUSE_MODE_VISIBLE
+	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED if look and (not _forced.has("seed") or _forced.has("mouse")) else Input.MOUSE_MODE_VISIBLE
 
 
 func _input(event: InputEvent) -> void:
