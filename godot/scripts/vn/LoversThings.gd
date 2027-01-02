@@ -521,35 +521,79 @@ func _photograph(front: String) -> void:
 		_box(Vector3(w, 0.0010, 0.0012), Vector3(0, s * h * 0.5, 0.0016), Color(0.80, 0.78, 0.73))
 
 
+## feathers: u once round (0.5 is the belly), v from the tail to the beak. what: "body", "head" or "wing"
+func _feathers(what: String) -> StandardMaterial3D:
+	var n := FastNoiseLite.new()
+	n.seed = 6
+	n.frequency = 0.05
+	var im := Image.create(160, 160, true, Image.FORMAT_RGB8)
+	for y in 160:
+		for x in 160:
+			var u := x / 159.0
+			var v := y / 159.0
+			var t := absf(u - 0.5) * 2.0
+			var streak := n.get_noise_2d(u * 620.0, v * 110.0)
+			var back := Color(0.255, 0.170, 0.105).lerp(Color(0.130, 0.085, 0.055), smoothstep(-0.05, 0.32, streak))
+			var pale := Color(0.62, 0.52, 0.40).lerp(Color(0.36, 0.26, 0.18), smoothstep(0.10, 0.36, streak) * 0.8)
+			var c := pale.lerp(back, smoothstep(0.40, 0.62, t + 0.12 * n.get_noise_2d(u * 90.0, v * 90.0)))
+			if what == "head":
+				c = Color(0.64, 0.55, 0.43).lerp(back.lerp(Color(0.25, 0.15, 0.09), 0.5), smoothstep(0.44, 0.54, t))
+				c = c.lerp(Color(0.60, 0.50, 0.38), smoothstep(0.62, 0.66, t) * smoothstep(0.78, 0.73, t) * smoothstep(0.25, 0.45, v) * smoothstep(0.95, 0.85, v))      # the pale brow
+				c = c.lerp(Color(0.10, 0.065, 0.045), smoothstep(0.53, 0.56, t) * smoothstep(0.62, 0.59, t) * smoothstep(0.10, 0.35, v) * smoothstep(0.93, 0.80, v))        # and the dark line through the eye
+			elif what == "wing":
+				var row := fposmod(v * 7.0 + 0.9 * absf(u - 0.5), 1.0)
+				c = Color(0.215, 0.140, 0.088).lerp(Color(0.095, 0.062, 0.042), smoothstep(0.15, 0.75, row)).lerp(Color(0.50, 0.38, 0.26), smoothstep(0.90, 0.97, row) * 0.8)
+			im.set_pixel(x, y, c)
+	im.generate_mipmaps()
+	return _mat(Color.WHITE, ImageTexture.create_from_image(im), 0.9, 0.15)
+
+
+## a small brown bird nobody can name: 0 is under its feet, it looks to +z
 func _bird_small() -> void:
-	var back := Color(0.235, 0.165, 0.11)
 	var body := Node3D.new()
 	add_child(body)
 	_parts["bird"] = body
-	var egg := func(size: Vector3, at: Vector3, color: Color, turned := Vector3.ZERO) -> MeshInstance3D:
-		var s := SphereMesh.new()
-		s.radius = 0.5
-		s.height = 1.0
-		s.radial_segments = 24
-		s.rings = 14
-		var mi := _add(s, _mat(color, null, 0.85, 0.15), at, turned, body)
-		mi.scale = size
-		return mi
-	egg.call(Vector3(0.050, 0.052, 0.088), Vector3(0, 0.055, 0), back, Vector3(0.5, 0, 0))
-	egg.call(Vector3(0.044, 0.046, 0.070), Vector3(0, 0.049, 0.010), Color(0.60, 0.50, 0.39), Vector3(0.55, 0, 0))
+	var into := func(mi: MeshInstance3D, to: Node3D) -> void:
+		remove_child(mi)
+		to.add_child(mi)
+	var spine: Array[Vector3] = [Vector3(0, 0.043, -0.046), Vector3(0, 0.047, -0.026), Vector3(0, 0.054, -0.004), Vector3(0, 0.064, 0.014), Vector3(0, 0.080, 0.024), Vector3(0, 0.090, 0.027)]
+	var wide := [0.0020, 0.0170, 0.0262, 0.0252, 0.0178, 0.0135]
+	var along := func(v: float) -> Array:
+		var x := v * 5.0
+		var i := mini(int(x), 4)
+		var f := x - i
+		var p0: Vector3 = spine[maxi(i - 1, 0)]
+		var p3: Vector3 = spine[mini(i + 2, 5)]
+		return [spine[i].cubic_interpolate(spine[i + 1], p0, p3, f), cubic_interpolate(wide[i], wide[i + 1], wide[maxi(i - 1, 0)], wide[mini(i + 2, 5)], f)]
+	into.call(_surface(36, 30, func(u: float, v: float) -> Vector3:
+		var q: Array = along.call(v)
+		var d := ((along.call(minf(v + 0.02, 1.0))[0] as Vector3) - (along.call(maxf(v - 0.02, 0.0))[0] as Vector3)).normalized()
+		var a := u * TAU
+		return (q[0] as Vector3) + (d.cross(Vector3.RIGHT) * cos(a) + Vector3.RIGHT * sin(a) * 0.94) * absf(float(q[1])), _feathers("body")), body)
 	var head := Node3D.new()
-	head.position = Vector3(0, 0.086, 0.030)
+	head.position = Vector3(0, 0.094, 0.030)
 	body.add_child(head)
 	_parts["head"] = head
-	for q: Array in [[Vector3(0.036, 0.034, 0.038), Vector3(0, 0.008, 0.004), back.lightened(0.04)], [Vector3(0.026, 0.020, 0.026), Vector3(0, -0.001, 0.010), Color(0.62, 0.53, 0.42)], [Vector3(0.0050, 0.0050, 0.0034), Vector3(0.0145, 0.011, 0.014), Color(0.01, 0.01, 0.01)], [Vector3(0.0050, 0.0050, 0.0034), Vector3(-0.0145, 0.011, 0.014), Color(0.01, 0.01, 0.01)]]:
-		var mi: MeshInstance3D = egg.call(q[0], q[1], q[2])
-		body.remove_child(mi)
-		head.add_child(mi)
-	_rod(0.0042, 0.0006, 0.016, Vector3(0, 0.006, 0.028), Color(0.20, 0.16, 0.12), Vector3(PI * 0.5, 0, 0), head)
-	_box(Vector3(0.018, 0.004, 0.056), Vector3(0, 0.046, -0.060), back.darkened(0.25), Vector3(0.30, 0, 0), body)
-	for s: float in [-1.0, 1.0]:
-		egg.call(Vector3(0.014, 0.034, 0.070), Vector3(s * 0.024, 0.058, -0.010), back.darkened(0.18), Vector3(0.45, 0, 0))
-		_rod(0.0012, 0.0012, 0.030, Vector3(s * 0.010, 0.016, 0.006), Color(0.34, 0.22, 0.16), Vector3.ZERO, body)
+	into.call(_surface(36, 24, func(u: float, v: float) -> Vector3:
+		var a := u * TAU
+		var r := sin(clampf(v, 0.0, 1.0) * PI)
+		return Vector3(sin(a) * r * 0.0150, cos(a) * r * 0.0150 - 0.001 + 0.0015 * sin(v * PI), -cos(v * PI) * 0.0180 + 0.002 * r), _feathers("head")), head)
+	_rod(0.0044, 0.0005, 0.0125, Vector3(0, -0.0004, 0.0225), Color(0.17, 0.13, 0.10), Vector3(PI * 0.5 + 0.10, 0, 0), head, 0.4, 0.4)
+	_rod(0.0036, 0.0005, 0.0105, Vector3(0, -0.0022, 0.0210), Color(0.40, 0.30, 0.20), Vector3(PI * 0.5 + 0.02, 0, 0), head, 0.4, 0.4)
+	for side: float in [-1.0, 1.0]:
+		var eye := SphereMesh.new()
+		eye.radius = 0.0025
+		eye.height = 0.0050
+		_add(eye, _mat(Color(0.012, 0.010, 0.010), null, 0.05, 0.9), Vector3(side * 0.0124, 0.0026, 0.0088), Vector3.ZERO, head)
+		into.call(_surface(14, 22, func(u: float, v: float) -> Vector3:
+			var bow := sin(u * PI)
+			var low := 0.031 * (1.0 - 0.62 * pow(v, 1.4)) * smoothstep(-0.10, 0.22, v)
+			return Vector3(side * (0.0225 + 0.0055 * bow) * (1.0 - 0.52 * v * v), 0.0745 - 0.0285 * v - u * low, 0.016 - 0.074 * v - 0.004 * bow), _feathers("wing")), body)
+		_rod(0.0011, 0.0013, 0.026, Vector3(side * 0.0095, 0.0155, 0.002), Color(0.36, 0.24, 0.18), Vector3(0.12, 0, side * -0.05), body)
+		for toe: float in [-0.5, 0.0, 0.5, PI]:
+			_rod(0.0009, 0.0011, 0.013, Vector3(side * 0.0095 + sin(toe) * 0.0065, 0.0015, 0.0035 + cos(toe) * 0.0065), Color(0.36, 0.24, 0.18), Vector3(PI * 0.5, toe, 0), body)
+	for k in 3:
+		_soft(Vector3(0.0085, 0.0016, 0.046), Vector3((k - 1) * 0.0042, 0.0365 - absf(k - 1.0) * 0.001, -0.066), Color(0.165, 0.108, 0.070), Vector3(-0.22, (k - 1) * -0.09, 0), body)
 
 
 func _drop(t: float) -> void:
