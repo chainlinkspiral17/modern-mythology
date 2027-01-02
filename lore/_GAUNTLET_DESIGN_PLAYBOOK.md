@@ -174,6 +174,35 @@ BBS thread IDs: schema before content.
 
 ## Recent lessons
 
+### 2027-01-01 (night) · A NIGHT IS A ONE-ACT PLAY · The Blackout, draft 1
+
+Andy, after four nights in the room: "the gauntlet feels too samey", "too rote and predicable", "the timing feels too short",
+"More to see, do, and consider", "I want each to feel like a living one act play." All four were the same escape: find the thing,
+be seen by so many, reach a door. So a night now has its own rules file. `"rules": "play"` in its JSON hands it to
+`PlayNight.gd` (rules), `RoomPlay.gd` (the room), `PlayHud.gd` (the pad), `RoomDark.gd` (the dark) and `PlayThings.gd` (plates, pans, slips).
+Nights without that line play as before.
+
+- **Ask one question per night, and make everything answer it.** The Blackout asks who put the lights out, and then what you will do with
+  knowing. Dinner is where you learn what each of them orders, fears and hides, so the dark has something to work with.
+- **Something different each time, decided before the curtain.** Five of six come; one did it, one was also up, one is being looked for, and
+  whoever is outside means well or doesn't. Each leaves evidence (what Hector saw, what was heard go past, what is on the breaker). A careful
+  evening can work it out; guessing can't.
+- **No turns and no breaths: minutes.** Everything costs about one. The room goes on without you, and people talk to each other whether or not
+  you stop to listen.
+- **Dinner comes in waves.** (Andy: "greet, take order, deliver order in waves, if they order a lot of food".) Order, hand it to Hector, he cooks it,
+  carries it over and slides it along to you; three things in two hands.
+- **Inertia isn't a clock.** (Andy: it "maybe shouldn't always be a negative effect every turn".) It holds by itself; cold food, wrong bills and
+  a brush-off raise it, really talking to somebody lowers it, and what the room does by itself may go either way.
+- **The bill is a thing, not a button.** (Andy, all of it.) Printed only once somebody has ordered, true as of then, out of date if they order more,
+  printed again if you like, and you can hand over the wrong one. Nobody warns you, but the slip can be read on your pad first. Each person takes
+  an early or a wrong one in their own way, and a regular leaves cash and goes.
+- **Nothing carries over but the card.** (Andy: "There doesn't need to be persistence.")
+- **Endings are about what you decided**, not whether you got out: who you named, who you covered for, whom you let in. Some are neither won nor lost.
+- **The paint has its lamps in it.** So the dark is laid over the finished picture (RoomDark.gd): every painted lamp is listed in
+  `room_diner.json` under `play.glows` and goes out with the power, and only what a flame or the flashlight reaches comes back.
+  People and plates are drawn after the paint, so each needs its `solid()` body or the dark takes them for the wall behind them.
+- **Measure with `tools/gauntlet/play_bot.gd`** (careful, waiter, lost). Aim: careful wins about two thirds, never paying attention wins none.
+
 ### 2027-01-01 · THE ROOM: the gauntlet rebuilt from inside the diner, draft 1
 
 Andy: "a rebuilt tarot gauntlet starting with the diner and using the newest assets … a streamlined and playable version of the
