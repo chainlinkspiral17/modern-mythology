@@ -12231,6 +12231,11 @@
    "lore": "Maya Daigle, awake at 6:16 with a spiral notebook, writing 'in the fast, cramped hand nobody else can read'. Things she knows. Who knew. 'And he went anyway. Classic idiot-hero move. I already hate it.'",
    "plays_in": [
     {
+     "vol": 5,
+     "scene": "vol5_ch2_priestess_b",
+     "title": "The High Priestess (cont.)"
+    },
+    {
      "vol": 6,
      "scene": "vol6_ch0_prelude",
      "title": "Prelude — Harmony Creek Estates"
@@ -13484,11 +13489,6 @@
    "lore": "Sam sits in a parked Corolla with both hands on the wheel, looking at 'the place the truck was the day before it wasn't. Different thing.' She texts a girl from bio. 'Do you want to come by, with a period. Not a question mark. A period.'",
    "plays_in": [
     {
-     "vol": 5,
-     "scene": "vol5_ch2_priestess_b",
-     "title": "The High Priestess (cont.)"
-    },
-    {
      "vol": 6,
      "scene": "vol6_ch2_gas_go_lot",
      "title": "Ch 2 — The Gas & Go Lot"
@@ -13514,10 +13514,9 @@
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_period.jpg",
-    "res://assets/vn/plates/chapter_v5_ch02.jpg",
     "res://assets/vn/plates/chapter_v6_ch02.jpg",
     "res://assets/vn/plates/chapter_v6_ch03.jpg",
-    "res://assets/art/hero/bungalow_priestess_anyamonitor.png"
+    "res://assets/vn/plates/chapter_v6_ch15.jpg"
    ],
    "mood": {
     "palette": "fog",
@@ -13535,6 +13534,11 @@
    "theme_of": [],
    "lore": "Her grandmother is awake in the dark, waiting for this exact knock. The radio, 1989, a grandfather who took a picture he should not have taken. 'It cost him fifteen years.' 'I am still afraid. But I'm done pretending I'm not.'",
    "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch3_empress",
+     "title": "The Empress"
+    },
     {
      "vol": 6,
      "scene": "vol6_ch2_maya_bedroom",
@@ -13584,8 +13588,8 @@
     "res://assets/art/hero/caldwell_porch_night_framed_print.png",
     "res://assets/art/hero/maya_bedroom_dock_photograph.png",
     "res://assets/art/hero/maya_bedroom_framed_print.png",
-    "res://assets/art/hero/maya_bedroom_hall_photo_1.png",
-    "res://assets/art/hero/maya_bedroom_hall_photo_2.png"
+    "res://assets/art/hero/diner_folded_note.png",
+    "res://assets/art/hero/maya_bedroom_hall_photo_1.png"
    ],
    "mood": {
     "palette": "fog",
@@ -15266,11 +15270,6 @@
    "lore": "Sam takes six twenties out of her own wallet. 'sometimes you give the help you can give to whoever's in front of you, and you don't get to know what they do with it, and you don't get to ask.' 'You don't have to. Drink your water.'",
    "plays_in": [
     {
-     "vol": 5,
-     "scene": "vol5_ch2_priestess_b",
-     "title": "The High Priestess (cont.)"
-    },
-    {
      "vol": 6,
      "scene": "vol6_ch15_home",
      "title": "Ch 15 — Room 7"
@@ -15284,17 +15283,16 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "The Roberts were sweet. Like offering a Band-Aid for an amputation — but sweet. Their earnestness was almost funny, if it wasn't so painfully sane.",
+    "text": "He sleeps when the street sounds outside blur to a nothing in his mind.",
     "who": "",
-    "scene": "vol5_ch2_priestess_b",
-    "scene_title": "The High Priestess (cont.)"
+    "scene": "vol6_ch15_home",
+    "scene_title": "Ch 15 — Room 7"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_pd_one_twenty.jpg",
     "res://assets/art/hero/kwik_stop_window_2.png",
     "res://assets/art/hero/kwik_stop_brochure_channel_islands.png",
     "res://assets/art/hero/kwik_stop_window_1.png",
-    "res://assets/vn/plates/chapter_v5_ch02.jpg",
     "res://assets/vn/plates/chapter_v6_ch15.jpg"
    ],
    "mood": {
@@ -15983,13 +15981,13 @@
     },
     {
      "vol": 5,
-     "scene": "vol5_ch5_hierophant",
-     "title": "The Hierophant"
+     "scene": "vol5_ch7_chariot",
+     "title": "The Chariot"
     },
     {
      "vol": 5,
-     "scene": "vol5_ch7_chariot",
-     "title": "The Chariot"
+     "scene": "vol5_ch5_hierophant",
+     "title": "The Hierophant"
     }
    ],
    "plays_in_more": 0,
@@ -16108,11 +16106,6 @@
     },
     {
      "vol": 5,
-     "scene": "vol5_ch5_hierophant",
-     "title": "The Hierophant"
-    },
-    {
-     "vol": 5,
      "scene": "vol5_ch7_chariot",
      "title": "The Chariot"
     },
@@ -16120,6 +16113,11 @@
      "vol": 5,
      "scene": "vol5_ch8_strength",
      "title": "Strength"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch5_hierophant",
+     "title": "The Hierophant"
     }
    ],
    "plays_in_more": 0,
@@ -16604,11 +16602,6 @@
     },
     {
      "vol": 5,
-     "scene": "vol5_ch2_priestess",
-     "title": "The High Priestess"
-    },
-    {
-     "vol": 5,
      "scene": "vol5_ch2_priestess_b",
      "title": "The High Priestess (cont.)"
     },
@@ -16630,9 +16623,9 @@
     "res://assets/cg/sleeve_vol5_pd_void_breathes.jpg",
     "res://assets/art/hero/graustark_joanna_letter.png",
     "res://assets/art/hero/montreal_apartment_john_notebook.png",
-    "res://assets/cg/panel_vol5_packing_boxes.jpg",
     "res://assets/art/hero/graustark_post_office_window.png",
-    "res://assets/art/hero/graustark_folded_receipt.png"
+    "res://assets/art/hero/graustark_folded_receipt.png",
+    "res://assets/art/hero/graustark_joanna_notebook.png"
    ],
    "mood": {
     "palette": "fog",
@@ -18608,6 +18601,11 @@
    "lore": "Behind a hedge with red berries there is a hallway. Tem, before: 'The best way I can say it: the corridors know they're being walked.' 'The hedge is always there. The hedge is the way out.'",
    "plays_in": [
     {
+     "vol": 5,
+     "scene": "vol5_ch5_hierophant",
+     "title": "The Hierophant"
+    },
+    {
      "vol": 7,
      "scene": "vol7_ch11_kestrel",
      "title": "vol7_ch11_kestrel"
@@ -18635,8 +18633,9 @@
     "res://assets/cg/sleeve_vol7_pd_being_walked.jpg",
     "res://assets/vn/plates/chapter_v7_ch11.jpg",
     "res://assets/art/hero/kestrel_mountain_mountain.png",
-    "res://assets/cg/vol7_tower_portal_door.png",
-    "res://assets/vn/plates/chapter_v7_ch22.jpg"
+    "res://assets/art/hero/graustark_john_notebook.png",
+    "res://assets/art/hero/riverboat_interior_t17_1.png",
+    "res://assets/cg/vol7_tower_portal_door.png"
    ],
    "mood": {
     "palette": "moonlight",
@@ -18708,6 +18707,16 @@
    "lore": "Four cedar bowls, one carver. The people on them have started to move. 'The figures. Slowly. A quarter inch at a time. The crow's head turned a few degrees while we ate dinner last night.'",
    "plays_in": [
     {
+     "vol": 5,
+     "scene": "vol5_ch3_empress",
+     "title": "The Empress"
+    },
+    {
+     "vol": 5,
+     "scene": "vol5_ch5_hierophant",
+     "title": "The Hierophant"
+    },
+    {
      "vol": 7,
      "scene": "vol7_ch1_morning",
      "title": "The Cabin, Morning"
@@ -18746,19 +18755,9 @@
      "vol": 7,
      "scene": "vol7_ch11_bowl",
      "title": "vol7_ch11_bowl"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch11_kestrel",
-     "title": "vol7_ch11_kestrel"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch11_per",
-     "title": "The Cabin, Afternoon"
     }
    ],
-   "plays_in_more": 12,
+   "plays_in_more": 14,
    "heard_in": "",
    "quote": {
     "text": "The kettle was beginning to whistle the small soft pre-whistle it made before the full whistle. Tem heard Lena come in and turned her head slightly without turning her body.",
@@ -18771,8 +18770,8 @@
     "res://assets/art/hero/cabin_interior_marit_bowl_face.png",
     "res://assets/art/hero/cedar_tower_bowls_book.png",
     "res://assets/art/hero/cabin_interior_window_night.png",
-    "res://assets/art/hero/cabin_interior_ebed_win_glass.png",
-    "res://assets/art/hero/cabin_interior_forest_band_3.png"
+    "res://assets/art/hero/diner_folded_note.png",
+    "res://assets/art/hero/graustark_john_notebook.png"
    ],
    "mood": {
     "palette": "ember",
@@ -19436,6 +19435,11 @@
    "lore": "Second floor of the tower, the east wall, small framed photographs. 'Dean alone at the studio's south window looking at the ocean in '32, a year after his wife had died.' 'He was at the studio. He was at the work.'",
    "plays_in": [
     {
+     "vol": 5,
+     "scene": "vol5_ch2_priestess",
+     "title": "The High Priestess"
+    },
+    {
      "vol": 7,
      "scene": "vol7_ch6_cale",
      "title": "Cale"
@@ -19464,18 +19468,18 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "She didn't say she knew we'd come up here, Tem. She didn't say she suspected it. She told me what was in the records because I asked.",
-    "who": "kai",
-    "scene": "vol7_ch22_drive",
-    "scene_title": "The Tower"
+    "text": "She had directed the town's ambient despair the way a method actor directed her own breakdown — intimately, with notes.",
+    "who": "",
+    "scene": "vol5_ch2_priestess",
+    "scene_title": "The High Priestess"
    },
    "art": [
     "res://assets/cg/sleeve_vol7_pd_south_window.jpg",
     "res://assets/art/hero/cedar_tower_dean_portrait.png",
     "res://assets/art/hero/cedar_tower_ephoto_5.png",
     "res://assets/art/hero/cedar_tower_studio_south.png",
-    "res://assets/cg/panel_vol7_estuary7_label.jpg",
-    "res://assets/art/hero/highway_101_sea_horizon.png"
+    "res://assets/cg/panel_vol5_packing_boxes.jpg",
+    "res://assets/cg/panel_vol7_estuary7_label.jpg"
    ],
    "mood": {
     "palette": "tide",
@@ -21642,21 +21646,28 @@
     "esther"
    ],
    "lore": "Her name tag says ESTHER in letters punched out with a label gun, “crooked, the T higher than the rest.” She likes the overnight. “Nobody else did. That was why she got it.”",
-   "plays_in": [],
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch3_empress",
+     "title": "The Empress"
+    }
+   ],
    "plays_in_more": 0,
-   "heard_in": "the theme of Esther",
+   "heard_in": "",
    "quote": {
-    "text": "It’s like being the only person awake in a house. All the time. Even when he’s there. Even when the baby’s there.",
-    "who": "Esther",
-    "scene": "vol8_ch27_visits",
-    "scene_title": "Visits"
+    "text": "Aria felt the jolt too, somewhere in the non-space she navigated. An echo of gravity. A phantom nausea.",
+    "who": "",
+    "scene": "vol5_ch3_empress",
+    "scene_title": "The Empress"
    },
    "art": [
     "res://assets/cg/sleeve_vol8_pd_esther_theme.jpg",
     "res://assets/backgrounds/vol8_whataburger_lot.jpg",
     "res://assets/concept/meshy/vol8_whataburger_lot/front.png",
-    "res://assets/gallery/esther.png",
-    "res://assets/backgrounds/vol8_glass_house_kitchen.jpg"
+    "res://assets/art/hero/diner_folded_note.png",
+    "res://assets/vn/plates/chapter_v5_ch03.jpg",
+    "res://assets/gallery/esther.png"
    ],
    "mood": {
     "palette": "arcade",
@@ -24125,6 +24136,79 @@
     "viz": "murmuration"
    },
    "hue": 0.436
+  },
+  "vol5_pd_witness_tired": {
+   "title": "Witness-Tired",
+   "artist": "Felted Classics",
+   "original_title": "A Quiet Kind of Sadness",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "Waiting for a Message (2026), CC BY 3.0 on its Internet Archive page and in the file's own tags · https://archive.org/details/jamendo-638820",
+   "theme_of": [],
+   "lore": "Elicia, about John Frank across the dining room at D'Ambrosio's. 'He had looked tired in the specific way she recognized — not sleep-tired. Witness-tired.' 'He had not seen her.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch2_priestess_b",
+     "title": "The High Priestess (cont.)"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "The Roberts were sweet. Like offering a Band-Aid for an amputation — but sweet. Their earnestness was almost funny, if it wasn't so painfully sane.",
+    "who": "",
+    "scene": "vol5_ch2_priestess_b",
+    "scene_title": "The High Priestess (cont.)"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_witness_tired.jpg",
+    "res://assets/vn/plates/chapter_v5_ch02.jpg",
+    "res://assets/art/hero/bungalow_priestess_anyamonitor.png"
+   ],
+   "mood": {
+    "palette": "violet",
+    "viz": "veil"
+   },
+   "hue": 0.59
+  },
+  "vol5_pd_wildcard": {
+   "title": "The Wildcard",
+   "artist": "Kai Engel",
+   "original_title": "Run",
+   "licence": "CC BY 3.0",
+   "status": "free to use · CC BY 3.0",
+   "source": "The Run, CC BY 3.0 on its Internet Archive page and on auboutdufil.com",
+   "theme_of": [],
+   "lore": "Antonio, on the phone with Quentin Paul. 'Antonio was the wildcard. The artistic temperament.'",
+   "plays_in": [
+    {
+     "vol": 5,
+     "scene": "vol5_ch5_hierophant",
+     "title": "The Hierophant"
+    }
+   ],
+   "plays_in_more": 0,
+   "heard_in": "",
+   "quote": {
+    "text": "Below, the sounds of the construction crew on their thirty-minute lunch — Spanish on the radio, a hammer doing the slow bored work of hanging a thing the hanger had no opinion about.",
+    "who": "",
+    "scene": "vol5_ch5_hierophant",
+    "scene_title": "The Hierophant"
+   },
+   "art": [
+    "res://assets/cg/sleeve_vol5_pd_wildcard.jpg",
+    "res://assets/art/hero/new_orleans_room_window.png",
+    "res://assets/cg/panel_vol5_q_paul.jpg",
+    "res://assets/art/hero/new_orleans_apartment_window_1.png",
+    "res://assets/art/hero/graustark_john_notebook.png",
+    "res://assets/art/hero/riverboat_interior_t17_1.png"
+   ],
+   "mood": {
+    "palette": "moonlight",
+    "viz": "veil"
+   },
+   "hue": 0.989
   }
  }
 }
