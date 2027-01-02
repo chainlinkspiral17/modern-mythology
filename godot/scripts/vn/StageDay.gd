@@ -10,6 +10,8 @@ extends Node3D
 ##     "lamps":  [{"at", "range"}, …]     lights on people only, their strength hour by hour below
 ##     "hours":  [{"in": [r,g,b], "in_sat", "out": [r,g,b], "out_sat", "lift": [r,g,b],
 ##                 "sun": [r,g,b], "ambient": [r,g,b, strength], "lamps": [[strength, r,g,b], …]}, …]}
+## A room lit twice (NAME.eve.bin) has "eve" in an hour: how far its evening light has come in; and "out_hour": [r, g, b] brings
+## down a street that is really there (RealPlace.gd), "out_lamps" lights its lamps.
 ## Hour 0 is the first of them, 1.5 is half way from the second to the third.
 
 var hour := 0.0
@@ -17,6 +19,8 @@ var _hours: Array = []
 var _mats: Array = []
 var _lamps: Array[OmniLight3D] = []
 var _env: Environment
+var outside: Node3D = null
+var lit_twice := false
 var _from := 0.0
 var _to := 0.0
 var _t := 1.0
@@ -90,6 +94,12 @@ func _show() -> void:
 		m.set_shader_parameter("sun_tone", v3.call(_mix("sun", i, k)))
 		m.set_shader_parameter("in_sat", lerpf(float(_hours[i]["in_sat"]), float(next["in_sat"]), k))
 		m.set_shader_parameter("out_sat", lerpf(float(_hours[i]["out_sat"]), float(next["out_sat"]), k))
+	if lit_twice:
+		for m: ShaderMaterial in _mats:
+			m.set_shader_parameter("eve", lerpf(float(_hours[i].get("eve", 0.0)), float(next.get("eve", 0.0)), k))
+	if outside != null and _hours[i].has("out_hour"):
+		outside.call("set_all", "hour", v3.call(_mix("out_hour", i, k)))
+		outside.call("set_all", "lamps", lerpf(float(_hours[i].get("out_lamps", 1.0)), float(next.get("out_lamps", 1.0)), k))
 	var amb := _mix("ambient", i, k)
 	if _env != null:
 		_env.ambient_light_color = Color(amb[0], amb[1], amb[2])

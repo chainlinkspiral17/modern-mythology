@@ -22,6 +22,8 @@ uniform vec3 energy_high;
 uniform float street = 0.72;             // how high its streets are
 uniform float clock = 0.0;
 uniform float streams = 0.0;             // what only he can see ("overlaid now with streams of pulsing data"): a shot's fx "streams"
+uniform sampler2D paint_eve : filter_linear_mipmap_anisotropic, repeat_disable;
+uniform float eve = 0.0;                  // how far the evening has come in, where a room was lit twice (NAME.eve.bin beside NAME.set.bin; StageDay.gd)
 uniform float dayed = 0.0;               // the hour in the room (StageDay.gd): the paint has one light in it, this is another
 uniform vec4 glass = vec4(-0.8, 0.8, 0.8, 2.3);
 uniform float glass_z = -1000.0;
@@ -151,6 +153,9 @@ void fragment() {
 		tooth = ((s1 - 0.5) * smoothstep(1.0 / 500.0, 1.0 / 1300.0, wide) + (s2 - 0.5) * 0.8 * smoothstep(1.0 / 700.0, 1.0 / 2000.0, wide)) * close;
 	}
 	vec3 r = texture(paint, uv, -sharp).rgb;
+	if (eve > 0.0) {                                             // the same things in the evening's light
+		r = mix(r, texture(paint_eve, uv, -sharp).rgb, eve);
+	}
 	r *= 1.0 + 0.20 * tooth;
 	r *= r;
 	vec3 leans = vec3(0.0);                                                  // how the thing's own grain turns its face here

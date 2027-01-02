@@ -5,6 +5,10 @@ render_mode unshaded, cull_disabled, shadows_disabled, fog_disabled;
 #include "res://assets/shaders/real_splat.gdshaderinc"
 varying flat vec3 paint;
 varying flat float glint;
+uniform float sprig = 0.0;                 // 1: what is near is not one dab but a twig of five leaves, cut out of it; farther off it closes to the dab again
+varying vec2 lay;
+varying flat float near_;
+varying flat float own_;
 void vertex() {
 	int i = INSTANCE_ID + first;
 	ivec2 t = ivec2(i % 2048, i / 2048);
@@ -20,6 +24,13 @@ void vertex() {
 	bool petal = sort > 7;
 	bool strand = sort == 4;                                           // moss, reeds: long and narrow
 	if (fallen) { size *= 0.66; }
+	lay = VERTEX.xy;
+	own_ = e.b;
+	near_ = 0.0;
+	if (sprig > 0.0 && !fallen && !petal && !strand) {
+		near_ = sprig * smoothstep(9.0, 26.0, size * PROJECTION_MATRIX[1][1] * VIEWPORT_SIZE.y / max(distance(p, CAMERA_POSITION_WORLD), 0.1));
+		size *= 1.0 + 0.42 * near_;
+	}
 	float turn = e.r * TAU;
 	float gust = sin(clock * 0.9 + p.x * 0.35 + p.z * 0.22) * 0.5 + sin(clock * 2.1 + p.x * 1.1 - p.y * 0.8) * 0.3;
 	p += vec3(0.030, 0.008, 0.018) * gust * breeze * smoothstep(1.5, 5.0, p.y);
@@ -54,4 +65,31 @@ void vertex() {
 	paint = clay > 1.5 ? depth_grey(d) : (clay > 0.5 ? vec3(pow(dot(c.rgb * c.rgb * 0.6, vec3(0.33)) * 9.0 * dawn + e.g * e.g * 2.0, 0.4545)) : shown(lit, d));
 	POSITION = PROJECTION_MATRIX * VIEW_MATRIX * vec4(w, 1.0);
 }
-void fragment() { ALBEDO = paint; }
+// a leaf of the twig: where it is joined, which way it goes, how long: over 0 inside it, 1 along its middle
+vec2 blade(vec2 p, vec2 from, float way, float l, float w) {
+	vec2 d = vec2(cos(way), sin(way));
+	vec2 q = vec2(dot(p - from, d), dot(p - from, vec2(-d.y, d.x)));
+	float t = q.x / l;
+	float half_ = w * sqrt(max(t, 0.0)) * (1.0 - t) * 2.6;
+	return vec2(t > 0.0 && t < 1.0 ? half_ - abs(q.y) : -1.0, abs(q.y) / max(half_, 0.001));
+}
+void fragment() {
+	vec3 c = paint;
+	if (near_ > 0.01) {
+		float best = -1.0;
+		float tone = 1.0;
+		float j = (own_ - 0.5) * 0.5;
+		for (int k = 0; k < 5; k++) {
+			float f = float(k);
+			vec2 b = k == 4 ? blade(lay, vec2(0.10, 0.0), j * 0.3, 0.86, 0.20) : blade(lay, vec2(-0.86 + 0.30 * f, 0.0), (k % 2 == 0 ? 1.0 : -1.0) * (0.72 - 0.06 * f) + j, 0.56 + 0.05 * f, 0.155);
+			if (b.x > best) {
+				best = b.x;
+				tone = (0.72 + 0.56 * fract(own_ * 37.0 + f * 0.618)) * mix(1.22, 0.94, smoothstep(0.0, 0.22, b.y));
+			}
+		}
+		best = max(best, (0.022 - abs(lay.y)) * step(lay.x, 0.2));
+		if (best < -0.55 * (1.0 - near_)) { discard; }
+		c = clamp(c * mix(1.0, tone, near_), 0.0, 1.0);
+	}
+	ALBEDO = c;
+}

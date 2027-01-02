@@ -4,6 +4,7 @@ render_mode unshaded, cull_disabled, depth_draw_never, shadows_disabled, fog_dis
 uniform sampler2D sky : filter_linear_mipmap, repeat_enable;
 uniform float clay = 0.0;
 uniform vec3 sun_way = vec3(0.790, 0.112, 0.603);
+uniform vec3 hour = vec3(1.0);             // later than it was painted: the whole of it is brought down (StageDay.gd)
 varying vec3 d;
 void vertex() { d = VERTEX; }
 void fragment() {
@@ -19,6 +20,6 @@ void fragment() {
 	float sr = length(sp);
 	float ray = pow(abs(cos(atan(sp.y, sp.x) * 4.0 + 0.35)), 60.0) * smoothstep(0.042, 0.004, sr) * step(0.0, dot(n, sw));
 	l += vec3(1.0, 0.70, 0.30) * (0.9 * ray + 0.35 * exp(-sr * 60.0)) * step(0.0, dot(n, sw));
-	c = pow(min(l, vec3(1.0)), vec3(1.0 / 2.2));
+	c = pow(min(l * hour, vec3(1.0)), vec3(1.0 / 2.2));
 	ALBEDO = clay > 1.5 ? vec3(0.0) : (clay > 0.5 ? vec3(0.42, 0.44, 0.50) : c);
 }

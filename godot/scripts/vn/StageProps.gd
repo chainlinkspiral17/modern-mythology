@@ -747,8 +747,8 @@ static func _painted_glass(n: Node3D, art: String, low: float, high: float, tall
 	look.shader.code = GLASS
 	look.set_shader_parameter("tall", tall)
 	look.set_shader_parameter("water", water)
-	if ResourceLoader.exists(art):
-		look.set_shader_parameter("paint", load(art))
+	if has_art(art):
+		look.set_shader_parameter("paint", with_mips(art))
 	else:
 		look.set_shader_parameter("much", 0.0)
 	look.render_priority = 3
@@ -777,7 +777,7 @@ static func _painted_glass(n: Node3D, art: String, low: float, high: float, tall
 
 ## one of Andy's own pictures as a flat thing in the room, in the room's light ("tint"); nothing at all on a machine that doesn't have the picture. It faces +z; "edge" is its paper border, "of" how much of the picture's width shows
 static func _picture(n: Node3D, art: String, size: Vector2, edge: float, tint: Color, of: float) -> void:
-	if not ResourceLoader.exists(art): return
+	if not has_art(art): return
 	var face := QuadMesh.new(); face.size = size
 	var look := StandardMaterial3D.new()
 	look.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
@@ -1173,12 +1173,17 @@ static func slab(c: Dictionary) -> Node3D:
 
 ## a picture with its smaller copies, whatever way this machine's Godot read it in: a soft or a far one shimmers without them
 static func with_mips(path: String) -> Texture2D:
-	var t := load(path) as Texture2D
-	var pic := t.get_image() if t != null else null
-	if pic == null or pic.has_mipmaps(): return t
+	var t: Texture2D = load(path) as Texture2D if ResourceLoader.exists(path) else null
+	var pic: Image = t.get_image() if t != null else (Image.load_from_file(path) if FileAccess.file_exists(path) else null)
+	if pic == null or (t != null and pic.has_mipmaps()): return t
 	if pic.is_compressed(): pic.decompress()
 	pic.generate_mipmaps()
 	return ImageTexture.create_from_image(pic)
+
+
+## is it here? A picture that came from the Drive since the game was last opened in the editor is, though it has not been taken in yet
+static func has_art(path: String) -> bool:
+	return ResourceLoader.exists(path) or FileAccess.file_exists(path)
 
 
 ## the plane that takes the unit square to four points of a picture

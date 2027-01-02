@@ -212,7 +212,7 @@ func _near_by(h: Dictionary, body: PackedByteArray, sky: ImageTexture) -> void:
 	if (head["parts"] as Dictionary).has("glass.v") and not _slice(body, "glass.v").is_empty():      # panes one sees through
 		var gm := _mat("real_glass")
 		gm.set_shader_parameter("sky", sky)
-		gm.render_priority = 5
+		gm.render_priority = 0                 # before SplatStage marks the place: what is drawn after that is taken for a person and gets their pencil lines
 		var ga := []
 		ga.resize(Mesh.ARRAY_MAX)
 		ga[Mesh.ARRAY_VERTEX] = _slice(body, "glass.v").to_vector3_array()
@@ -408,7 +408,7 @@ func _solid(part: String, body: PackedByteArray, m: ShaderMaterial, layer: int) 
 
 ## boxes of the street that are not there this time, because a room of its own stands in them: [[x0, y0, z0, x1, y1, z1], …], told before load_place
 var cut: Array = []
-const CUTS := 6                            # real_splat.gdshaderinc
+const CUTS := 10                           # real_splat.gdshaderinc
 
 
 func _boxes(m: ShaderMaterial) -> void:
@@ -593,7 +593,7 @@ func _glows() -> void:
 	var mi := MultiMeshInstance3D.new()
 	mi.multimesh = mm
 	mi.material_override = _mat("real_glow")
-	(mi.material_override as ShaderMaterial).render_priority = 10
+	(mi.material_override as ShaderMaterial).render_priority = 1
 	mi.custom_aabb = AABB(Vector3(-400, -50, -400), Vector3(800, 200, 800))
 	mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	add_child(mi)
@@ -638,7 +638,7 @@ func flash(name_: String, at: Array, size: float, much: float) -> void:
 		mi.multimesh = mm
 		mi.material_override = _mat("real_glow")
 		(mi.material_override as ShaderMaterial).set_shader_parameter("lamps", 1.6)
-		(mi.material_override as ShaderMaterial).render_priority = 11
+		(mi.material_override as ShaderMaterial).render_priority = 1
 		mi.custom_aabb = AABB(Vector3(-400, -50, -400), Vector3(800, 200, 800))
 		mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 		add_child(mi)

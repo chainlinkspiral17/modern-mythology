@@ -14,10 +14,12 @@ def material(n):
     if n in('cloth','leaf','paper'): tr=t.nodes.new('ShaderNodeBsdfTranslucent'); t.links.new(col,tr.inputs[0]); mx=t.nodes.new('ShaderNodeMixShader'); mx.inputs[0].default_value={'cloth':.55,'leaf':.42,'paper':.18}[n]; t.links.new(s,mx.inputs[1]); t.links.new(tr.outputs[0],mx.inputs[2]); s=mx.outputs[0]
     if n=='cloth': tp=t.nodes.new('ShaderNodeBsdfTransparent'); tp.inputs[0].default_value=(1,.86,.66,1); mx=t.nodes.new('ShaderNodeMixShader'); mx.inputs[0].default_value=.30; t.links.new(s,mx.inputs[1]); t.links.new(tp.outputs[0],mx.inputs[2]); s=mx.outputs[0]
     if n=='glass': tp=t.nodes.new('ShaderNodeBsdfTransparent'); s=tp.outputs[0]
+    if n=='stain':                                       # coloured glass: the sun goes through it and takes its colour along; whoever looks at it sees it lit
+        g=t.nodes.new('ShaderNodeGamma'); g.inputs[1].default_value=.8; t.links.new(col,g.inputs[0]); tp=t.nodes.new('ShaderNodeBsdfTransparent'); t.links.new(g.outputs[0],tp.inputs[0]); s=tp.outputs[0]
     if n=='glow':
         e=t.nodes.new('ShaderNodeEmission'); t.links.new(col,e.inputs[0]); lp=t.nodes.new('ShaderNodeLightPath'); tp=t.nodes.new('ShaderNodeBsdfTransparent'); mx=t.nodes.new('ShaderNodeMixShader'); t.links.new(lp.outputs[0],mx.inputs[0]); t.links.new(tp.outputs[0],mx.inputs[1]); t.links.new(e.outputs[0],mx.inputs[2]); s=mx.outputs[0]
     b=t.nodes.new('ShaderNodeTexImage'); b.image=T; t.nodes.active=b; b.select=True; t.links.new(s,o.inputs[0]); return m
-F,K=G['F'],G['K']; me=bpy.data.meshes.new('room'); me.from_pydata(Z(G['P']).tolist(),[],F.tolist()); kinds=['solid','cloth','leaf','paper','glow','glass']; [me.materials.append(material(n)) for n in kinds]
+F,K=G['F'],G['K']; me=bpy.data.meshes.new('room'); me.from_pydata(Z(G['P']).tolist(),[],F.tolist()); kinds=['solid','cloth','leaf','paper','glow','glass','stain']; [me.materials.append(material(n)) for n in kinds]
 uv=me.uv_layers.new(name='u'); q=G['U'][F.ravel()].copy(); q[:,1]=1-q[:,1]; uv.data.foreach_set('uv',q.astype('f').ravel()); me.polygons.foreach_set('material_index',G['kind'][K].astype(np.int32)); me.polygons.foreach_set('use_smooth',G['smooth'][K]); me.update(); ob=bpy.data.objects.new('room',me); sc.collection.objects.link(ob)
 YARD=WORK+'/bayou'                                       # the real yard outside (tools/splat/real/bayou, built first): its oaks, moss and rail stand between the sun and the room, so the light comes in through leaves
 if J.get('sky') is None and os.path.exists(YARD+'/leaf.npz'):
@@ -27,6 +29,7 @@ if J.get('sky') is None and os.path.exists(YARD+'/leaf.npz'):
     u=np.where(np.abs(nn[:,1:2])>.95,np.array([[1.,0,0]]),np.array([[0,1.,0]])); sd=np.cross(nn,u); sd/=np.linalg.norm(sd,axis=1,keepdims=True); l_=np.cross(nn,sd); al=(sd*np.cos(a)[:,None]+l_*np.sin(a)[:,None])*s_[:,None]; ac=np.cross(nn,al)*.6*nar[:,None]; V=np.stack([p-al,p+ac,p+al,p-ac],1).reshape(-1,3); yard('leaves',V,np.arange(len(V)).reshape(-1,4),(.10,.10,.03),.45)
     w=np.load(YARD+'/wood.npz')['T'].astype(float); w=w[(w[:,:,2].max(1)<17)&(np.abs(w[:,0,0]-1)<16)&(w[:,:,2].min(1)>.05)]; yard('wood',w.reshape(-1,3),np.arange(len(w)*3).reshape(-1,3),(.07,.055,.04),0.)
     S_=np.load(YARD+'/solid.npz'); f=S_['F']; mid=S_['P'][f].mean(1); f=f[(mid[:,2]>.05)&(mid[:,2]<14)&(np.abs(mid[:,0]-1)<15)&(mid[:,1]<2.6)]; u_,i_=np.unique(f,return_inverse=True); yard('ground',S_['P'][u_].astype(float),i_.reshape(-1,3),(.10,.09,.04),0.); print('the yard stands outside',len(V)//4,len(w),len(f))
+if os.path.exists('around.py'): exec(open('around.py').read())      # what stands round a thing that stands outdoors: it shades it and throws light back
 def lamp(kind,n,at,e,col,**k):
     l=bpy.data.lights.new(n,kind); l.energy=e; l.color=col; [setattr(l,a,b) for a,b in k.items() if a!='face']; o=bpy.data.objects.new(n,l); o.location=(at[0],-at[2],at[1]); sc.collection.objects.link(o)
     if 'face' in k: d=k['face']; o.rotation_euler=Vector((-d[0],d[2],-d[1])).to_track_quat('Z','Y').to_euler()
@@ -40,13 +43,13 @@ else:
     for l in J['suns']: lamp('SUN','sun',(0,3,3),l['e'],l['c'],angle=.022,face=l['way'])
     for l in J['sky']: lamp('AREA','sky',l['at'],np.pi*l['size'][0]*l['size'][1]*l['e'],l['c'],shape='RECTANGLE',size=l['size'][0],size_y=l['size'][1],face=l['face'])
 for l in J['lights']: lamp('POINT','l',l['at'],l['w']*1.35,l['c'],shadow_soft_size=l['r'])
-w=bpy.data.worlds.new('w'); sc.world=w; w.use_nodes=True; bg=w.node_tree.nodes['Background']; bg.inputs['Color'].default_value=(1,.55,.28,1); bg.inputs['Strength'].default_value=.02 if J.get('sky') is None else .004; print([i.name for i in bg.inputs],[(l.from_node.name,l.to_node.name) for l in w.node_tree.links])
+w=bpy.data.worlds.new('w'); sc.world=w; w.use_nodes=True; bg=w.node_tree.nodes['Background']; bg.inputs['Color'].default_value=(1,.55,.28,1); bg.inputs['Strength'].default_value=.02 if J.get('sky') is None else .004; bg.inputs['Color'].default_value=(*(J.get('world') or bg.inputs['Color'].default_value)[:3],1); bg.inputs['Strength'].default_value=(J.get('world') or [0,0,0,bg.inputs['Strength'].default_value])[3]; print([i.name for i in bg.inputs],[(l.from_node.name,l.to_node.name) for l in w.node_tree.links])
 if sys.argv[1]=='look':
     import os
     if 'off' in os.getcwd(): CF={}
     elif 'din' in os.getcwd() or 'day' in os.getcwd(): sys.path.insert(0,os.getcwd()); from g2 import C as CF,basis
     else: from grid import F as CF,basis
-    c.samples=int(next((a[2:] for a in sys.argv if a[:2]=='s='),24)); c.use_denoising=True; sc.render.resolution_x,sc.render.resolution_y=1120,630; ca=bpy.data.cameras.new('c'); co=bpy.data.objects.new('c',ca); sc.collection.objects.link(co); sc.camera=co; ca.sensor_fit='VERTICAL'; ca.clip_start=.02; sc.view_settings.exposure=.6
+    c.samples=int(next((a[2:] for a in sys.argv if a[:2]=='s='),24)); c.use_denoising=True; sc.render.resolution_x,sc.render.resolution_y=1120,630; ca=bpy.data.cameras.new('c'); co=bpy.data.objects.new('c',ca); sc.collection.objects.link(co); sc.camera=co; ca.sensor_fit='VERTICAL'; ca.clip_start=.02; sc.view_settings.exposure=float(os.environ.get('EV',.6))
     for a in sys.argv[3:]:
         if a=='clay' or a[:2]=='s=': continue
         if ',' in a: v=list(map(float,a.split(','))); e,l=np.array(v[:3]),np.array(v[3:6]); f=(l-e)/np.linalg.norm(l-e); s=np.cross(f,[0,1,0]); s/=np.linalg.norm(s); R=np.stack([s,np.cross(s,f),-f],1); fov=np.radians(v[6]); n='x%d'%sys.argv.index(a)

@@ -337,6 +337,27 @@ func swing(what: String, deg: float) -> void:
 	(m.material_override as ShaderMaterial).set_shader_parameter("turned", Basis(Vector3.UP, m.rotation.y))
 
 
+## the same room in another light, where it was lit twice: NAME.eve.bin beside NAME.set.bin (tools/splat/bungalow/comp.py). StageDay.gd brings it in
+func load_eve(path: String) -> bool:
+	if _set == null or not FileAccess.file_exists(path):
+		return false
+	var f := FileAccess.open(path, FileAccess.READ)
+	if f == null or f.get_buffer(4).get_string_from_ascii() != "MMPE":
+		return false
+	var h: Variant = JSON.parse_string(f.get_buffer(f.get_32()).get_string_from_utf8())
+	if not h is Dictionary:
+		return false
+	var raw := f.get_buffer(f.get_length() - f.get_position()).decompress(int(h["raw"]), FileAccess.COMPRESSION_GZIP)
+	if raw.size() != int(h["raw"]):
+		push_warning("SplatScene: %s is cut short" % path)
+		return false
+	var img := Image.create_from_data(int(h["wide"]), int(h["tall"]), true, Image.FORMAT_DXT1, raw)
+	if img == null or img.is_empty():
+		return false
+	(_set.material_override as ShaderMaterial).set_shader_parameter("paint_eve", ImageTexture.create_from_image(img))
+	return true
+
+
 func set_material() -> ShaderMaterial:
 	return null if _set == null else _set.material_override as ShaderMaterial
 

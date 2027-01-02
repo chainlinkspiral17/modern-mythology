@@ -53,8 +53,8 @@ var come := 0.0:
 func _init() -> void:
 	_paper = _flat(Vector2(0.254, 0.203), Vector3.ZERO, PAPER % NOISE)
 	for k: Array in [["print", PRINT], ["blank", BLANK]]:
-		if ResourceLoader.exists(k[1]):
-			_paper.set_shader_parameter(k[0], load(k[1]))
+		if StageProps.has_art(k[1]):
+			_paper.set_shader_parameter(k[0], StageProps.with_mips(k[1]))
 
 
 ## the liquid around it: the inside of the set's tray, seen from the paper's middle
@@ -76,3 +76,6 @@ func _flat(size: Vector2, at: Vector3, code: String) -> ShaderMaterial:
 	m.material_override = mat
 	add_child(m)
 	return mat
+
+
+const StageProps := preload("res://scripts/vn/StageProps.gd")

@@ -4,6 +4,7 @@ shader_type spatial;
 render_mode unshaded, cull_disabled, shadows_disabled, fog_disabled, blend_add, depth_draw_never;
 
 uniform bool whole = false;       // (painted_set.gdshader)
+uniform bool dry = false;         // no rain on the panes: the set says so (SplatStage "dry")
 uniform int shines = 0;
 uniform vec4 shine_at[12];
 uniform vec3 shine_colour[12];
@@ -69,7 +70,7 @@ void fragment() {
 		c += room_at(at, normalize(in_ + 0.25 * (in_ - v)), lod + 1.0) * 0.16 * smoothstep(0.95, 0.35, nv) * smoothstep(0.62, 0.80, polish.x);      // (a pane has nothing of this, a cut glass has)
 		r = r * 0.45 * smoothstep(0.58, 0.72, polish.x) + c;                                   // a pane has the room itself in it and needs no lamp drawn on it
 	}
-	if (wet > 0.5) {
+	if (wet > 0.5 && !dry) {
 		vec2 p = vec2(abs(n.x) > 0.5 ? at.z : at.x, at.y);
 		float px = max(length(dFdx(p)), length(dFdy(p)));
 		vec2 w = drops(p, 0.011, 0.42, px) + drops(p + 3.7, 0.0062, 0.40, px) * 0.7;
