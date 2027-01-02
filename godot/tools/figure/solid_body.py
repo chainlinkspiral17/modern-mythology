@@ -38,7 +38,8 @@ hard_poses.py is the proof: 23 poses, in check_character.py.
 Run it after rig_body.py and soft_joints.py; again is fine. --spec may hold
 "as_painted" (true: a sleeve or a shirt of more than one colour, whose borders are no
 paint that ran over: none of it is painted anew), "tied" (true: a tail of hair high on
-the head, no skin among it), "chin" (height, metres) or "cloth" (0..1, how much a collar gives) for a figure
+the head, no skin among it), "layers" (true: a dark sleeve or a cuff over a pale hand is the arm's, no
+trousers the hand lay on), "bare" (false: neck and jaw are clean as they are, none of it is painted over), "chin" (height, metres) or "cloth" (0..1, how much a collar gives) for a figure
 the measuring gets wrong; check_character.py says so when that is needed.
 """
 import argparse, itertools, json, os, re, struct, sys
@@ -58,7 +59,7 @@ KNOTS = [0, .2, .42, .64, .84, 1]            # chest, nk1 … nk4, head: who hol
 
 
 class Glb:
-    as_painted = tied = False                                                  # see --spec
+    as_painted = tied = layers = False                                         # see --spec
     def __init__(s, path):
         s.J, s.B = read(path); J = s.J; sk = J['skins'][0]; s.names = [J['nodes'][j].get('name') for j in sk['joints']]; s.id = {n: i for i, n in enumerate(s.names)}
         s.at = -s.get(sk['inverseBindMatrices']).reshape(-1, 4, 4)[:, 3, :3].astype(float)
@@ -490,7 +491,7 @@ def armness(sh, side, trim=True):
     if g.as_painted: body &= was < .6                                          # the inside of a rolled sleeve looks at the arm as well
     own = (t > ln) & (was > .6) & (r < .07 * k); body &= ~own; sure |= own & (was > .95) & (out > -.2)
     own = (was > .9) & (((t > 1.05 * ln) & (r < .06 * k)) | ((t > .6 * ln) & (r < .045 * k))); body &= ~own; sure |= own                    # skin this close around the bones of an arm is the arm's, whichever way it looks
-    if g.as_painted: dark = (t > ln + .06 * k) & (was > .3) & (sh.lab[:, 0] < np.median(sh.lab[(t > ln + .1) & (was > .95) & (r < .03 * k), 0]) - 70); body |= dark; sure &= ~dark      # trousers a hand lay on
+    if g.as_painted: dark = (t > ln + (9 if g.layers else .06) * k) & (was > .3) & (sh.lab[:, 0] < np.median(sh.lab[(t > ln + .1) & (was > .95) & (r < .03 * k), 0]) - 70); body |= dark; sure &= ~dark      # trousers a hand lay on
     # cloth of the chest or the back that only runs up to a sleeve stands further off the arm than the sleeve's own outside does: it stays on the trunk. On the arm it went up with a raised hand and stood at the shoulder as a flap (Mr. Henderson)
     wide = np.zeros(n); q = np.degrees(np.arctan2(off[:, 2], off[:, 0] * x)); own = (was > .6) & (np.abs(q) < 40) & (t > .05 * k) & (t < .20 * k)
     if trim and side != g.holds and own.sum() > 8 and getattr(g, 'sleeves', '') == 'trim':
@@ -762,7 +763,7 @@ def armpits(g):
             (X0, X1), = pit; h = np.clip(((P - X0) @ (X1 - X0)) / ((X1 - X0) @ (X1 - X0)), 0, 1); return np.linalg.norm(P - X0 - h[:, None] * (X1 - X0), axis=1)
         def whose_(v): x = [np.nan, np.nan]; x[col_] = v; return x
         def patch(R, side):                                              # closes a side of trunk or arm over its rim
-            P, T, N = dome(R, .05 if side else -.22, g.at[g.id['arm' + s]] if side else mid * [1, 0, 1] + [0, R[:, 1].mean(), 0], None if not side else g.at[g.id['fore' + s]]); here = np.where((V['_T'][:c, col_] > .5 if side else V['_T'][:c, col_] < .5) & (cKDTree(R).query(V['POSITION'][:c])[0] < .03 * k))[0] if np.linalg.norm(R.mean(0) - g.at[g.id['arm' + s]]) > .27 * k else []; uvs = lay(P[:, [2, 1, 0]], *(plain(g, q, V['TEXCOORD_0'], here) if len(here) > 9 else spot[side]))
+            P, T, N = dome(R, .05 if side else -.22, g.at[g.id['arm' + s]] if side else mid * [1, 0, 1] + [0, R[:, 1].mean(), 0], None if not side else g.at[g.id['fore' + s]]); here = np.where((V['_T'][:c, col_] > .5 if side else V['_T'][:c, col_] < .5) & (cKDTree(R).query(V['POSITION'][:c])[0] < .03 * k))[0] if np.linalg.norm(R.mean(0) - g.at[g.id['arm' + s]]) > (.12 if g.layers else .27) * k else []; uvs = lay(P[:, [2, 1, 0]], *(plain(g, q, V['TEXCOORD_0'], here) if len(here) > 9 else spot[side]))
             up_ = fold(P[T].mean(1)) < .010 * k
             if not side and up_.any():                                         # up in the fold it is the shirt that shows, not the coat
                 f_ = T[up_].ravel(); T = np.r_[T[~up_], len(P) + np.arange(len(f_)).reshape(-1, 3)]; uvs = np.r_[uvs, lay(P[:, [2, 1, 0]], *spot[True])[f_]]; P, N = np.r_[P, P[f_]], np.r_[N, N[f_]]
@@ -1038,7 +1039,7 @@ def solid(g, spec={}, picture=None):
         V[:, down + neck] = 0; V[:, down] = (share * D[:, 0])[:, None] * rest; V[:, new] += share[:, None] * D[:, 1:]; W[k] = V
         far = max(far, keep_four(g, q, W))
     m['arm'] = shoulders(sh); m['eased'] = crook(g); same(g)
-    m['bared'] = bare_face(sh, m, s) + bare_skin(sh, m, kind, s); m['core'] = core(sh, m, kind, s) if fresh else 0; m['ledges'] = ledges(g, m, np.median(sh.lab[kind == HAIR], 0) if (kind == HAIR).sum() > 50 else np.array([-300., 0, 0])) if fresh else 0; g.freed = cut; m['prints'] = handprint(g); return m, kind, s, far
+    m['bared'] = bare_face(sh, m, s) + bare_skin(sh, m, kind, s) if spec.get('bare', True) else 0; m['core'] = core(sh, m, kind, s) if fresh else 0; m['ledges'] = ledges(g, m, np.median(sh.lab[kind == HAIR], 0) if (kind == HAIR).sum() > 50 else np.array([-300., 0, 0])) if fresh else 0; g.freed = cut; m['prints'] = handprint(g); return m, kind, s, far
 
 
 # cloth in front of or behind an arm, further off it than its sleeve is wide: no number says whether that is a loose sleeve or the coat's breast. hard_poses.py finds it ("sheet"),
@@ -1056,7 +1057,7 @@ def holding(path):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('glb'); ap.add_argument('--out'); ap.add_argument('--spec'); ap.add_argument('--look'); a = ap.parse_args(); g = Glb(a.glb); g.holds = holding(a.glb); g.sleeves = sleeves(a.glb); spec = json.load(open(a.spec)) if a.spec else {}; g.as_painted, g.tied = bool(spec.get('as_painted')), bool(spec.get('tied'))
+    ap = argparse.ArgumentParser(); ap.add_argument('glb'); ap.add_argument('--out'); ap.add_argument('--spec'); ap.add_argument('--look'); a = ap.parse_args(); g = Glb(a.glb); g.holds = holding(a.glb); g.sleeves = sleeves(a.glb); spec = json.load(open(a.spec)) if a.spec else {}; g.as_painted, g.tied, g.layers = bool(spec.get('as_painted')), bool(spec.get('tied')), bool(spec.get('layers'))
     if 'chest' not in g.id: raise SystemExit('no body bones yet: rig_body.py first')
     m, kind, s, far = solid(g, spec, a.look); g.write(a.out or a.glb)
     print('chin %.3f m%s, head %.2f of the usual, root of the neck %.3f, between the ears %.3f; %d points stretch, %d strays put back, %d pieces bared, %d cut under the arms, %d holes closed, %d stitches at a shoulder, %d cut between the legs, %d points of long hair, %d points eased in the crook of an arm, %d pieces of handprint painted over, at most %.0f%% of a pull left out' % (m['chin'], '' if m['sure'] else ' (GUESSED: give "chin" in --spec)', m['k'], m['c7'][1], m['ao'][1], ((s > .001) & (s < .999)).sum(), m['strays'], m['bared'], m['cut'], m['shut'], m['sewn'], m['apart'], m['long'], m['eased'], m['prints'], 100 * far))
