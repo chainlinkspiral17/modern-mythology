@@ -13,9 +13,18 @@ def apply(d):      # every shot with this id, wherever it stands in the file
     elif isinstance(d,list):
         for v in d: n+=apply(v)
     return n
-if '--write' in sys.argv:
-    p=R+'/resources/stages/%s.json'%sc; s=open(p).read(); d=json.loads(s); asc=json.dumps(d,indent=1)+'\n'; k=dict(ensure_ascii=False) if json.dumps(d,indent=1,ensure_ascii=False).strip()==s.strip() else dict() if asc.strip()==s.strip() else None; assert k is not None,'another layout'
-    print('changed',apply(d)); open(p,'w').write(json.dumps(d,indent=1,**k)+('\n' if s.endswith('\n') else '')); sys.exit()
+if '--write' in sys.argv:      # only the cues of these shots are written anew; whatever else stands in the file stays as it is, letter for letter
+    p=R+'/resources/stages/%s.json'%sc; s=open(p).read(); n=0
+    for id_ in ids:
+        at=0
+        while (i:=s.find('"id": "%s"'%id_,at))>=0:
+            at=i+5; a=s.find('"cues":',i); b=s.find('[',a)
+            if a<0 or '"id":' in s[i+5:a]: continue
+            q,end=json.JSONDecoder().raw_decode(s[b:]); d={'id':id_,'cues':q}; m=apply(d); n+=m
+            if m:
+                line=s[s.rfind('\n',0,a)+1:a]; ind=' '*(len(line)-len(line.lstrip())); flat='\n' not in s[b:b+end]
+                t=json.dumps(q,ensure_ascii=False) if flat else json.dumps(q,indent=1,ensure_ascii=False).replace('\n','\n'+ind); s=s[:b]+t+s[b+end:]
+    json.loads(s); open(p,'w').write(s); print('changed',n); sys.exit()
 for act,spec,shots in sp.acts(R,sc):
     sh=[copy.deepcopy(s) for n,s in shots if s.get('id') in ids]
     if not sh: continue
