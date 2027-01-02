@@ -1,5 +1,6 @@
 {
  "_note": "D'Ambrosio's dining room as a real room (tools/splat/dambrosios): the author's paintings are what it is made of. x east, -z north, metres, floor 0.",
+ "outside": {"_note": "the river, the far bank, the bridge and its cars (tools/splat/real/river_city)", "real": "v5_river_city", "mirror": 0.9, "panes": [[-15.1, 0.9, 1.38, -14.9, 3.02, 5.98], [-10.5, 0.98, -0.68, -10.3, 2.4, 0.28]]},
  "splat": "res://assets/3d/splats/v5_dambrosios.walk.bin",
  "brush": false,
  "light": {
@@ -8,7 +9,7 @@
    0.23,
    0.14
   ],
-  "ambient_energy": 0.55,
+  "ambient_energy": 0.7,
   "lamps": [
    {
     "at": [
@@ -121,6 +122,20 @@
     ],
     "energy": 1.5,
     "range": 3.2
+   },
+   {
+    "at": [
+     -12.35,
+     1.6,
+     4.95
+    ],
+    "color": [
+     1.0,
+     0.66,
+     0.38
+    ],
+    "energy": 0.6,
+    "range": 2.0
    },
    {
     "at": [
@@ -396,6 +411,7 @@
    }
   ]
  },
+ "light_bodies": true,
  "cast": {
   "dante": {
    "model": "dante_dambrosio_live",
@@ -452,9 +468,9 @@
    "model": "guest_karras_live",
    "face": false,
    "tint": [
-    0.7,
-    0.69,
-    0.7
+    0.80,
+    0.79,
+    0.80
    ],
    "lift": 0.1,
    "at": [
@@ -484,6 +500,10 @@
    "here": false,
    "give": 0.12
   },
+  "violet": {"model": "extra_plum_coat_live", "face": false, "tint": [0.84, 0.78, 0.76], "lift": 0.1, "at": [0, 0, 1], "yaw": 0, "here": false, "give": 0.12},
+  "tan": {"model": "extra_tan_jacket_live", "face": false, "tint": [0.84, 0.77, 0.72], "lift": 0.1, "at": [0, 0, 1], "yaw": 0, "here": false, "give": 0.12},
+  "wine": {"model": "extra_wine_polo_live", "face": false, "tint": [0.84, 0.76, 0.72], "lift": 0.1, "at": [0, 0, 1], "yaw": 0, "here": false, "give": 0.12},
+  "rose": {"model": "extra_rose_shirt_live", "face": false, "tint": [0.78, 0.74, 0.72], "lift": 0.1, "at": [0, 0, 1], "yaw": 0, "here": false, "give": 0.12},
   "terry": {
    "model": "guest_suit_live",
    "face": false,
@@ -518,6 +538,7 @@
  },
  "wings": {
   "office": {
+   "outside": {"_note": "the wharf, the town over the water and the oaks (tools/splat/real/river_wharf)", "real": "v5_river_wharf", "mirror": 0.9, "panes": [[-1.72, 0.62, -3.05, 1.92, 2.3, -2.9]]},
    "splat": "res://assets/3d/splats/v5_dante_office.walk.bin",
    "at": [
     0,

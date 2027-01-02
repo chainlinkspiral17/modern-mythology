@@ -39,7 +39,7 @@ func open(c: Dictionary) -> void:
 	_m.set_shader_parameter("rule", float(j.get("rule", 0.0327)))
 	_m.set_shader_parameter("top", float(j.get("top", 0.095)))
 	var art := "res://assets/art/hero/%s.png" % name_
-	if ResourceLoader.exists(art):
+	if StageProps.has_art(art):
 		var ink := StageProps.with_mips(art)
 		_m.set_shader_parameter("ink", ink)
 		_m.set_shader_parameter("rows", ink)
@@ -65,7 +65,7 @@ func open(c: Dictionary) -> void:
 		leaf.size = Vector2(WIDE, TALL)
 		old.mesh = leaf
 		var wrote := StandardMaterial3D.new()
-		wrote.albedo_texture = load("res://assets/art/hero/john_left.png")
+		wrote.albedo_texture = StageProps.with_mips("res://assets/art/hero/john_left.png")
 		wrote.roughness = 1.0
 		old.material_override = wrote
 		old.position = Vector3(-WIDE - 0.002, 0.0016 + THICK + 0.0005, 0)
@@ -169,3 +169,4 @@ func _part(mesh: Mesh, at: Vector3, color: Color, turned: Vector3) -> void:
 
 
 const StageProps := preload("res://scripts/vn/StageProps.gd")
+

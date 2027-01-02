@@ -21,6 +21,7 @@ PAD['palm',0]=np.where((W0[:,idx['hand']]+W0[:,idx['me_ring']]+W0[:,idx['me_pink
 PAD['heel',0]=np.where((W0[:,idx['hand']]+W0[:,idx['fi_thumb1']]>.6)&(N0[:,2]>.6)&(V0[:,0]>.005)&(V0[:,1]>.015)&(V0[:,1]<.065))[0]
 PAD['web',0]=np.where((np.linalg.norm(V0-(r_.P['index'][0]*.5+r_.P['thumb'][1]*.5),axis=1)<.016)&(N0[:,1]>.1))[0]
 THUMB=W0[:,[idx[f'fi_thumb{k}'] for k in(1,2,3)]].sum(1)>.5
+TIPS=W0[:,[idx[f'fi_{f}3'] for f in('index','middle')]].sum(1)>.5; THUMB3=W0[:,idx['fi_thumb3']]>.5
 RAD={f:np.array([np.median(np.linalg.norm(np.cross(V0[W0[:,idx[f'fi_{f}{k}']]>.6]-r_.P[f][k-1],(r_.P[f][k]-r_.P[f][k-1])/np.linalg.norm(r_.P[f][k]-r_.P[f][k-1])),axis=1)) for k in(1,2,3)]) for f in ALL}
 # ── things: signed distance, in their own space (y up, metres) ──
 def cone(y0,y1,a,b,round_=.0015):
@@ -76,7 +77,8 @@ def solve(name,g,say=print):
         x=z[:n]*10; y=z[n:]; p=unpack(x,g); M=r_.pose(p); X=rig.skin(V0,W0,M); e=[]; info={}
         if sd:
             R,c=place(y); Q_=(X-c)@R; d=sd(Q_)
-            if g.get('sides'): d=np.where(THUMB,THINGS[g['sides'][1]](Q_),THINGS[g['sides'][0]](Q_))
+            if g.get('sides') and len(g['sides'])==3: d=np.where(THUMB3,THINGS[g['sides'][1]](Q_),np.where(TIPS,THINGS[g['sides'][0]](Q_),d))
+            elif g.get('sides'): d=np.where(THUMB,THINGS[g['sides'][1]](Q_),THINGS[g['sides'][0]](Q_))
             if g.get('on'): e.append(np.maximum(0,.0015-Q_[:,1])*900)      # it stands on something
             for f,k,q_,w_ in g.get('lead',[]): e.append((Q_[PAD[f,k]].mean(0)-np.array(q_))*w_*g.get('led',60))
             deep=np.maximum(0,-d-.0010+g.get('skin',.0010)); e.append(deep*900); info['deep']=float(-d.min())

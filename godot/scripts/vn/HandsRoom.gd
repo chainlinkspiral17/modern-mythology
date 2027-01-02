@@ -14,7 +14,8 @@ const Fingers := preload("res://scripts/vn/Fingers.gd")
 const StageProps := preload("res://scripts/vn/StageProps.gd")
 const MENU := "res://scenes/menu/MainMenu.tscn"
 
-const WHO := "res://assets/3d/characters/heroes/hands/quentin_paul_live.glb"
+const HANDS := "res://assets/3d/characters/heroes/hands/%s_live.glb"
+static var who := "quentin_paul"      ## whose hands
 const EDGE := 0.31                    # where the table begins, from where he sits
 const TOP := 0.740                    # the table's height
 const SEAT := 0.455
@@ -74,13 +75,16 @@ func _ready() -> void:
 	get_window().content_scale_aspect = Window.CONTENT_SCALE_ASPECT_EXPAND
 	_light_up()
 	_furnish()
-	if not ResourceLoader.exists(WHO):         # his new hands come from the Drive (tools/splat/files/hands_room.json)
+	var told := OS.get_cmdline_user_args()
+	if told.has("--who"):
+		who = told[told.find("--who") + 1]
+	if not ResourceLoader.exists(_path()):         # his new hands come from the Drive (tools/splat/files/hands_room.json)
 		_write()
 		_name.text = "The figure for this room isn't on this machine yet. Start the game once with play.sh, which fetches it."
 		_hint.text = "Back: Esc or B"
 		set_process(false)
 		return
-	_bring(WHO)
+	_bring(_path())
 	_write()
 	choose(0)
 
@@ -362,6 +366,10 @@ func _make_things() -> void:
 
 
 # ── the person ──
+func _path() -> String:
+	return who if who.begins_with("res://") else HANDS % who
+
+
 func _bring(path: String) -> void:
 	_holder = Node3D.new()
 	add_child(_holder)
@@ -383,6 +391,11 @@ func _bring(path: String) -> void:
 	p.process_priority = 1                     # the hands are told first, then the body moves
 	body = p.get("body")
 	bones = p.get("_bones")
+	if body == null:                           # somebody without a face that moves: the figure alone
+		var sk := fig.find_children("*", "Skeleton3D", true, false)[0] as Skeleton3D
+		body = BodyPlay.new()
+		body.call("wear", sk, 11.0, path.get_file().trim_suffix("_live.glb"))
+		bones = sk
 	p.set("calm", 0.8)
 	_measure()
 	body.set("give", 0.12)
@@ -490,7 +503,7 @@ func _round_to(thing: String, s: String, p: Vector3, fingers: Vector3, tilt := B
 
 func _lips() -> Vector3:
 	var t := _holder.global_transform.affine_inverse() * bones.global_transform * bones.get_bone_global_pose(bones.find_bone("head"))
-	return t * Fingers.lips("quentin_paul")
+	return t * Fingers.lips(who)
 
 
 func _left_lies(p := Vector3(0.150, TOP, 0.535), turned := -0.50) -> void:

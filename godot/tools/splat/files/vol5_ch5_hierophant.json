@@ -35,9 +35,10 @@
    "md5": "1086bce19ad38440e3247aaf0c58829f"
   },
   "assets/3d/splats/v5_dambrosios_day.set.bin": {
-   "size": 39917537,
-   "md5": "a6b02c572044e543161a83075a3c2292",
-   "parts": 6
+   "size": 34742964,
+   "md5": "028d2e8aa1019ea9030b3c9f2b882719",
+   "parts": 6,
+   "v": 2
   },
   "assets/3d/splats/v5_new_orleans_office.set.bin": {
    "size": 49096246,
@@ -93,6 +94,43 @@
   "assets/audio/sfx/vn/vn_pull_away.wav": {
    "size": 335204,
    "md5": "7ef6164e86a6780ff7abfc076af0c6a0"
+  },
+  "assets/3d/splats/v5_antonio_office.set.bin": {
+   "size": 36936104,
+   "md5": "cbd72ed995848c1016af84c549714489",
+   "parts": 6
+  },
+  "assets/3d/splats/v5_antonio_office.eve.bin": {
+   "size": 27466419,
+   "md5": "031f73eddeacd193e5d619849b7b1f5d",
+   "parts": 4
+  },
+  "assets/3d/splats/v5_marigny.real.bin": {
+   "size": 37655061,
+   "md5": "bc0a7793e6702947542bf3b2d7b0a606",
+   "parts": 6
+  },
+  "assets/3d/splats/v5_marigny.sky.png": {
+   "size": 2270444,
+   "md5": "61db5d23f63fcdab87c30fb3f2c0d5d9"
+  },
+  "assets/3d/splats/v5_marigny.more.png": {
+   "size": 5548145,
+   "md5": "effa26a10b5bef67d733bb7dfebb0f13"
+  },
+  "assets/3d/splats/v5_marigny.more_slope.png": {
+   "size": 2862456,
+   "md5": "35dffe95675820301c42f8bb97be529d"
+  },
+  "assets/3d/splats/v5_st_jude_church.set.bin": {
+   "size": 55430024,
+   "md5": "c778accdc7250845896e1273426a09ca",
+   "parts": 9
+  },
+  "assets/3d/splats/v5_armory_stand.set.bin": {
+   "size": 17518237,
+   "md5": "87191c21b0ccecf936cc2753ff9230e7",
+   "parts": 3
   }
  }
 }

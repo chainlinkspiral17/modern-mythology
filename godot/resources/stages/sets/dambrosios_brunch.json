@@ -1,6 +1,68 @@
 {
  "_note": "D'Ambrosio's dining room late on a Sunday morning (tools/splat/dambrosios/day.py): the same real room, its lamps low and the river by day in the windows. The service bar past the hall is the way to the kitchen.",
- "light_bodies": true, "splat": "res://assets/3d/splats/v5_dambrosios_day.walk.bin",
+ "light_bodies": true,
+ "outside": {
+  "_note": "the same river on a Sunday morning (tools/splat/real/river_city)",
+  "real": "v5_river_city",
+  "mirror": 0.9,
+  "panes": [
+   [
+    -15.1,
+    0.9,
+    1.38,
+    -14.9,
+    3.02,
+    5.98
+   ],
+   [
+    -10.5,
+    0.98,
+    -0.68,
+    -10.3,
+    2.4,
+    0.28
+   ]
+  ],
+  "night": {
+   "sky": "v5_river_city_day"
+  },
+  "look": {
+   "night": 0.0,
+   "sky_light": [
+    0.62,
+    0.68,
+    0.76
+   ],
+   "sun_light": [
+    0.85,
+    0.78,
+    0.66
+   ],
+   "sun_way": [
+    0.55,
+    0.62,
+    0.45
+   ],
+   "haze": [
+    0.58,
+    0.63,
+    0.66,
+    0.0012
+   ],
+   "exposure": 0.6,
+   "tint_": [
+    0.74,
+    0.79,
+    0.79
+   ],
+   "deep": [
+    0.055,
+    0.068,
+    0.058
+   ]
+  }
+ },
+ "splat": "res://assets/3d/splats/v5_dambrosios_day.walk.bin",
  "brush": false,
  "light": {
   "ambient": [
@@ -520,7 +582,7 @@
    "lift": 0.1
   },
   "hurst": {
-   "model": "guest_phone_live",
+   "model": "extra_green_polo_live",
    "at": [
     0,
     0,
@@ -538,7 +600,7 @@
    "lift": 0.1
   },
   "vb": {
-   "model": "van_man_b_live",
+   "model": "extra_wine_polo_live",
    "at": [
     0,
     0,
@@ -556,7 +618,7 @@
    "lift": 0.1
   },
   "lady": {
-   "model": "aunt_terry_live",
+   "model": "guest_phone_live",
    "at": [
     0,
     0,
@@ -573,5 +635,6 @@
    ],
    "lift": 0.1
   }
- }
+ },
+ "dry": true
 }

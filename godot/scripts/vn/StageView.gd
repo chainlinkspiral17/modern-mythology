@@ -150,7 +150,27 @@ func raise(spec: Dictionary, quiet: bool) -> bool:
 		return false
 	_brush_most = float(spec.get("brush_most", 2.2))
 	_find_looks(spec)
+	_drawn_once()
 	return true
+
+
+## The first picture ever drawn of a figure can lack the face: its moving skin is only made ready while it is drawn. So everybody is
+## drawn once before anybody looks, close before the camera, and put back.
+func _drawn_once() -> void:
+	var eye: Camera3D = stage.get("camera")
+	var who: Dictionary = stage.get("_who")
+	if eye == null or who.is_empty() or not is_inside_tree():
+		return
+	var was := {}
+	for id: String in who:
+		var n: Node3D = who[id]["node"]
+		was[id] = [n.visible, n.global_transform]
+		n.global_position = eye.global_position - eye.global_basis.z * 3.0 + Vector3.DOWN * 1.2
+		n.visible = true
+	RenderingServer.force_draw(false)
+	for id: String in was:
+		(who[id]["node"] as Node3D).visible = was[id][0]
+		(who[id]["node"] as Node3D).global_transform = was[id][1]
 
 
 ## finer than shown, for films

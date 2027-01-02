@@ -18,8 +18,10 @@ extends Node3D
 
 const WHERE := "res://assets/3d/splats/"
 const SHADERS := "res://assets/shaders/"
+const BARE := ["v5_river_city", "v5_river_wharf"]             # places with no ground near by: a city over water needs none of the street's pictures
 const GROUND_LAYER := 2                    # what the mirror must not see: the ground it lies on
 const GRASS_LAYER := 4
+const FAR_LIGHTS := 16                     # lamps over the water: the mirror has its own of them, drawn out
 const MIRROR_LAYER := 8                    # what only the wet road sees: its lamps, bright as they are and not as a screen can show them
 
 var head := {}
@@ -88,6 +90,8 @@ static func _array(all: Array[Image]) -> Texture2DArray:
 
 
 static func there(place: String, where := WHERE) -> bool:
+	if FileAccess.file_exists(where + place + ".real.bin") and FileAccess.file_exists(where + place + ".sky.png") and place in BARE:
+		return true
 	for what in [place + ".real.bin", place + ".sky.png", "real_surf.png", "real_slope.png", "real_panes.png", "real_tones.png", "real_band.png"]:
 		if not FileAccess.file_exists(where + what):
 			return false
@@ -108,6 +112,8 @@ static func unpack(place: String, where := WHERE) -> Dictionary:
 	if body.size() != full:
 		push_warning("RealPlace: %s is cut short" % place)
 		return {}
+	if h.has("city") and not (h["parts"] as Dictionary).has("solid.v"):
+		return {"head": h, "body": body, "sky": _picture(where + place + ".sky.png")}
 	var surf := _layers(where + "real_surf.png")
 	var slope := _layers(where + "real_slope.png")
 	if FileAccess.file_exists(where + place + ".more.png"):      # surfaces that only this place has, such as its own stone (tools/splat/real/old_town/stone.py)
@@ -124,51 +130,10 @@ func load_place(place: String, where := WHERE, h := {}) -> bool:
 	head = h["head"]
 	var body: PackedByteArray = h["body"]
 	var sky := ImageTexture.create_from_image(h["sky"])
-	var surf := _array(h["surf"])
-	var slope := _array(h["slope"])
-	var panes := _array(h["panes"])
-	var tones := ImageTexture.create_from_image(h["tones"])
-	var band := ImageTexture.create_from_image(h["band"])
-	var parts: Array = ["ground", "solid", "wood"]
-	for o: Array in head.get("doors", []):
-		parts.append(o[0])
-	for part: String in parts:
-		var m := _mat("real_solid")
-		m.set_shader_parameter("surf", surf)
-		m.set_shader_parameter("slope", slope)
-		m.set_shader_parameter("sky", sky)
-		m.set_shader_parameter("panes", panes)
-		m.set_shader_parameter("tones", tones)
-		m.set_shader_parameter("band", band)
-		m.set_shader_parameter("is_ground", part == "ground")
-		_boxes(m)
-		_solid(part, body, m, GROUND_LAYER if part == "ground" else 1)
-		for o: Array in head.get("doors", []):
-			if o[0] == part:
-				m.set_shader_parameter("cut", float(o[2]))
-				_doors[o[1]] = [m, float(o[2])]
-	var whole := _leaf(true)
-	var plain := _leaf(false)
-	_leafs("leaf", body, "real_leaf", [[whole, plain, plain], [plain, plain, plain], [plain, plain, plain], [whole, plain, plain]], 1)
-	var near_ := _tuft(6, 2)
-	var mid_ := _tuft(4, 1)
-	var far_ := _tuft(3, 1)
-	_leafs("grass", body, "real_grass", [[near_, mid_, far_], [near_, mid_, far_], [far_, far_, far_]], GRASS_LAYER)
-	if (head["parts"] as Dictionary).has("glass.v") and not _slice(body, "glass.v").is_empty():      # panes one sees through
-		var gm := _mat("real_glass")
-		gm.set_shader_parameter("sky", sky)
-		gm.render_priority = 5
-		var ga := []
-		ga.resize(Mesh.ARRAY_MAX)
-		ga[Mesh.ARRAY_VERTEX] = _slice(body, "glass.v").to_vector3_array()
-		ga[Mesh.ARRAY_NORMAL] = _slice(body, "glass.n").to_vector3_array()
-		var gq := ArrayMesh.new()
-		gq.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, ga)
-		var gi := MeshInstance3D.new()
-		gi.mesh = gq
-		gi.material_override = gm
-		gi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
-		add_child(gi)
+	if h.has("surf"):
+		_near_by(h, body, sky)
+	if head.has("city"):
+		_city(body)
 	if head.has("water"):                      # a river: its own skin over the bottom, and the place upside down in it
 		var w: Dictionary = head["water"]
 		road = float(w["level"])
@@ -210,6 +175,151 @@ func load_place(place: String, where := WHERE, h := {}) -> bool:
 	add_child(_sky)
 	_as_it_is()
 	return true
+
+
+## what stands near: ground, houses, wood, leaves, grass, each with a surface of its own
+func _near_by(h: Dictionary, body: PackedByteArray, sky: ImageTexture) -> void:
+	var surf := _array(h["surf"])
+	var slope := _array(h["slope"])
+	var panes := _array(h["panes"])
+	var tones := ImageTexture.create_from_image(h["tones"])
+	var band := ImageTexture.create_from_image(h["band"])
+	var parts: Array = ["ground", "solid", "wood"]
+	for o: Array in head.get("doors", []):
+		parts.append(o[0])
+	for part: String in parts:
+		var m := _mat("real_solid")
+		m.set_shader_parameter("surf", surf)
+		m.set_shader_parameter("slope", slope)
+		m.set_shader_parameter("sky", sky)
+		m.set_shader_parameter("panes", panes)
+		m.set_shader_parameter("tones", tones)
+		m.set_shader_parameter("band", band)
+		m.set_shader_parameter("is_ground", part == "ground")
+		_boxes(m)
+		_solid(part, body, m, GROUND_LAYER if part == "ground" else 1)
+		for o: Array in head.get("doors", []):
+			if o[0] == part:
+				m.set_shader_parameter("cut", float(o[2]))
+				_doors[o[1]] = [m, float(o[2])]
+	var whole := _leaf(true)
+	var plain := _leaf(false)
+	_leafs("leaf", body, "real_leaf", [[whole, plain, plain], [plain, plain, plain], [plain, plain, plain], [whole, plain, plain]], 1)
+	var near_ := _tuft(6, 2)
+	var mid_ := _tuft(4, 1)
+	var far_ := _tuft(3, 1)
+	_leafs("grass", body, "real_grass", [[near_, mid_, far_], [near_, mid_, far_], [far_, far_, far_]], GRASS_LAYER)
+	if (head["parts"] as Dictionary).has("glass.v") and not _slice(body, "glass.v").is_empty():      # panes one sees through
+		var gm := _mat("real_glass")
+		gm.set_shader_parameter("sky", sky)
+		gm.render_priority = 0                 # before SplatStage marks the place: what is drawn after that is taken for a person and gets their pencil lines
+		var ga := []
+		ga.resize(Mesh.ARRAY_MAX)
+		ga[Mesh.ARRAY_VERTEX] = _slice(body, "glass.v").to_vector3_array()
+		ga[Mesh.ARRAY_NORMAL] = _slice(body, "glass.n").to_vector3_array()
+		var gq := ArrayMesh.new()
+		gq.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, ga)
+		var gi := MeshInstance3D.new()
+		gi.mesh = gq
+		gi.material_override = gm
+		gi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		add_child(gi)
+
+
+## a city over the water (tools/splat/real/river_city): its houses in blocks, its lamps, the cars on its bridge
+func _city(body: PackedByteArray) -> void:
+	var m := _mat("real_city")
+	var wet: Array = head.get("wet", [])
+	var lit := PackedVector3Array()
+	for w: Array in wet:
+		lit.append(Vector3(w[0], w[1], w[2]))
+	m.set_shader_parameter("lamps_", lit.size())
+	if not lit.is_empty():
+		lit.resize(16)
+		m.set_shader_parameter("lamp_at", lit)
+	var v := _slice(body, "city.v").to_vector3_array()
+	var n := _slice(body, "city.n").to_vector3_array()
+	var c := _slice(body, "city.c").to_color_array()
+	var u := _slice(body, "city.u").to_vector2_array()
+	var o := _slice(body, "city.o").to_vector2_array()
+	var f := _slice(body, "city.i").to_int32_array()
+	for b: Array in head["city"]:
+		var v0 := int(b[0])
+		var v1 := v0 + int(b[1])
+		var a := []
+		a.resize(Mesh.ARRAY_MAX)
+		a[Mesh.ARRAY_VERTEX] = v.slice(v0, v1)
+		a[Mesh.ARRAY_NORMAL] = n.slice(v0, v1)
+		a[Mesh.ARRAY_COLOR] = c.slice(v0, v1)
+		a[Mesh.ARRAY_TEX_UV] = u.slice(v0, v1)
+		a[Mesh.ARRAY_TEX_UV2] = o.slice(v0, v1)
+		a[Mesh.ARRAY_INDEX] = f.slice(int(b[2]), int(b[2]) + int(b[3]))
+		var q := ArrayMesh.new()
+		q.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, a)
+		var mi := MeshInstance3D.new()
+		mi.mesh = q
+		mi.material_override = m
+		mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		add_child(mi)
+		_drawn += int(b[3]) / 3
+	var still: Array = []
+	for l: Array in head.get("lights", []):      # x, y, z, how wide, how bright, its colour, how much of a streak it has in the water
+		still.append([Transform3D(Basis.IDENTITY, Vector3(l[0], l[1], l[2])), Color(l[5] * l[4], l[6] * l[4], l[7] * l[4], l[3]), float(l[8])])
+	var going: Array = []
+	for l: Array in head.get("cars", []):        # from, to, how far along it is, how fast, how wide, how bright, its colour
+		var a_ := Vector3(l[0], l[1], l[2])
+		going.append([Transform3D(Basis(Vector3(l[3], l[4], l[5]) - a_, Vector3(l[7], l[6], 0.0), Vector3(0, 0, 1)), a_), Color(l[10] * l[9], l[11] * l[9], l[12] * l[9], l[8]), 0.6])
+	if not going.is_empty():                     # and the cars themselves, wheels on the road: a body and a cabin
+		var st := SurfaceTool.new()
+		st.begin(Mesh.PRIMITIVE_TRIANGLES)
+		for b: Array in [[2.15, 0.22, 0.86, 2.10, 0.88], [1.15, 0.86, 1.42, 0.80, 0.74]]:      # half as long below, its foot, its top, half as long above, half as wide
+			var lo := [Vector3(-b[0], b[1], -b[4]), Vector3(b[0], b[1], -b[4]), Vector3(b[0], b[1], b[4]), Vector3(-b[0], b[1], b[4])]
+			var hi := [Vector3(-b[3], b[2], -b[4]), Vector3(b[3], b[2], -b[4]), Vector3(b[3], b[2], b[4]), Vector3(-b[3], b[2], b[4])]
+			for f_: Array in [[lo[1], lo[0], hi[0], hi[1]], [lo[3], lo[2], hi[2], hi[3]], [lo[2], lo[1], hi[1], hi[2]], [lo[0], lo[3], hi[3], hi[0]], [hi[0], hi[3], hi[2], hi[1]]]:
+				st.set_normal(-(f_[1] - f_[0]).cross(f_[2] - f_[0]).normalized())
+				for k: int in [0, 2, 1, 0, 3, 2]:
+					st.add_vertex(f_[k])
+		var fleet := MultiMesh.new()
+		fleet.transform_format = MultiMesh.TRANSFORM_3D
+		fleet.mesh = st.commit()
+		fleet.instance_count = going.size()
+		for i in going.size():
+			fleet.set_instance_transform(i, going[i][0])
+		var cars := MultiMeshInstance3D.new()
+		cars.multimesh = fleet
+		cars.material_override = _mat("real_car_far")
+		cars.custom_aabb = AABB(Vector3(-900, -80, -900), Vector3(1800, 300, 1800))
+		cars.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		add_child(cars)
+	for what: Array in [[still, 0.0, false], [going, 1.0, false], [still, 0.0, true], [going, 1.0, true]]:
+		var list: Array = what[0]
+		if list.is_empty():
+			continue
+		var mm := MultiMesh.new()
+		mm.transform_format = MultiMesh.TRANSFORM_3D
+		mm.use_custom_data = true
+		var q := QuadMesh.new()
+		q.size = Vector2(2.0, 2.0)
+		mm.mesh = q
+		mm.instance_count = list.size()
+		for i in list.size():
+			var c_: Color = list[i][1]
+			if what[2]:
+				var k := float(list[i][2])
+				c_ = Color(c_.r * k, c_.g * k, c_.b * k, c_.a)
+			mm.set_instance_transform(i, list[i][0])
+			mm.set_instance_custom_data(i, c_)
+		var mi := MultiMeshInstance3D.new()
+		mi.multimesh = mm
+		var lm := _mat("real_light_far")
+		lm.set_shader_parameter("moves", what[1])
+		lm.set_shader_parameter("mirror_", 1.0 if what[2] else 0.0)
+		lm.render_priority = 1                 # under the people and their look
+		mi.material_override = lm
+		mi.layers = MIRROR_LAYER if what[2] else FAR_LIGHTS
+		mi.custom_aabb = AABB(Vector3(-900, -80, -900), Vector3(1800, 300, 1800))
+		mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		add_child(mi)
 
 
 ## what the place itself says of its morning: the sun, if it is up, the air, how wet it is (pack.py puts it in the file); whoever films it may say otherwise after
@@ -298,7 +408,7 @@ func _solid(part: String, body: PackedByteArray, m: ShaderMaterial, layer: int) 
 
 ## boxes of the street that are not there this time, because a room of its own stands in them: [[x0, y0, z0, x1, y1, z1], …], told before load_place
 var cut: Array = []
-const CUTS := 6                            # real_splat.gdshaderinc
+const CUTS := 10                           # real_splat.gdshaderinc
 
 
 func _boxes(m: ShaderMaterial) -> void:
@@ -483,7 +593,7 @@ func _glows() -> void:
 	var mi := MultiMeshInstance3D.new()
 	mi.multimesh = mm
 	mi.material_override = _mat("real_glow")
-	(mi.material_override as ShaderMaterial).render_priority = 10
+	(mi.material_override as ShaderMaterial).render_priority = 1
 	mi.custom_aabb = AABB(Vector3(-400, -50, -400), Vector3(800, 200, 800))
 	mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	add_child(mi)
@@ -528,7 +638,7 @@ func flash(name_: String, at: Array, size: float, much: float) -> void:
 		mi.multimesh = mm
 		mi.material_override = _mat("real_glow")
 		(mi.material_override as ShaderMaterial).set_shader_parameter("lamps", 1.6)
-		(mi.material_override as ShaderMaterial).render_priority = 11
+		(mi.material_override as ShaderMaterial).render_priority = 1
 		mi.custom_aabb = AABB(Vector3(-400, -50, -400), Vector3(800, 200, 800))
 		mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 		add_child(mi)
@@ -698,7 +808,7 @@ func _through(eye: Vector3) -> void:
 	if _bits.is_empty():
 		for c: Node in find_children("*", "GeometryInstance3D", true, false):
 			var g := c as GeometryInstance3D
-			if g == _sky or g.layers & ~MIRROR_LAYER == 0:
+			if g == _sky or g.layers & ~MIRROR_LAYER == 0 or g.layers == FAR_LIGHTS:
 				continue
 			var b := g.global_transform * (g.custom_aabb if g.custom_aabb.has_volume() else g.get_aabb())      # (a crowd of leaves says itself how far it reaches)
 			_bits.append([g, b.get_center(), b.size.length() * 0.5, g.layers])

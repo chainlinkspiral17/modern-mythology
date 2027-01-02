@@ -219,6 +219,21 @@ func load_set(path: String) -> bool:
 		gm.set_shader_parameter("whole", whole)
 		_glass.material_override = gm
 		_set.add_child(_glass)
+	if h.has("around"):                          # the room seen all round from one place, for what is polished to have in it (set_around.gdshaderinc)
+		var o: Dictionary = h["around"]
+		var round_ := Image.new()
+		if round_.load_png_from_buffer(raw.slice(int(o["from"]), int(o["from"]) + int(o["bytes"]))) == OK:
+			round_.generate_mipmaps()
+			var tex := ImageTexture.create_from_image(round_)
+			for m: ShaderMaterial in [mat, _glass.material_override if _glass != null else null]:
+				if m != null:
+					m.set_shader_parameter("rounded", true)
+					m.set_shader_parameter("around", tex)
+					m.set_shader_parameter("around_at", Vector3(o["at"][0], o["at"][1], o["at"][2]))
+					var k: Array = o.get("much", [1.0, 1.0, 1.0])
+					m.set_shader_parameter("around_much", Vector3(k[0], k[1], k[2]))
+					m.set_shader_parameter("around_low", Vector3(o["low"][0], o["low"][1], o["low"][2]))
+					m.set_shader_parameter("around_high", Vector3(o["high"][0], o["high"][1], o["high"][2]))
 	add_child(_set)
 	var things := preload("res://scripts/vn/RealThings.gd").beside(path)      # what stands about in it, as things
 	if things != null:
@@ -326,6 +341,27 @@ func swing(what: String, deg: float) -> void:
 	var m: MeshInstance3D = loose[what]
 	m.rotation.y = deg_to_rad(deg)
 	(m.material_override as ShaderMaterial).set_shader_parameter("turned", Basis(Vector3.UP, m.rotation.y))
+
+
+## the same room in another light, where it was lit twice: NAME.eve.bin beside NAME.set.bin (tools/splat/bungalow/comp.py). StageDay.gd brings it in
+func load_eve(path: String) -> bool:
+	if _set == null or not FileAccess.file_exists(path):
+		return false
+	var f := FileAccess.open(path, FileAccess.READ)
+	if f == null or f.get_buffer(4).get_string_from_ascii() != "MMPE":
+		return false
+	var h: Variant = JSON.parse_string(f.get_buffer(f.get_32()).get_string_from_utf8())
+	if not h is Dictionary:
+		return false
+	var raw := f.get_buffer(f.get_length() - f.get_position()).decompress(int(h["raw"]), FileAccess.COMPRESSION_GZIP)
+	if raw.size() != int(h["raw"]):
+		push_warning("SplatScene: %s is cut short" % path)
+		return false
+	var img := Image.create_from_data(int(h["wide"]), int(h["tall"]), true, Image.FORMAT_DXT1, raw)
+	if img == null or img.is_empty():
+		return false
+	(_set.material_override as ShaderMaterial).set_shader_parameter("paint_eve", ImageTexture.create_from_image(img))
+	return true
 
 
 func set_material() -> ShaderMaterial:

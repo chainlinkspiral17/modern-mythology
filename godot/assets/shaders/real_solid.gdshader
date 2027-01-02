@@ -23,8 +23,8 @@ uniform float cut = 1.0e6;
 uniform float old_paint = 0.0;                            // old paint on boards, seen close: it has come off along their edges and the grey wood shows ("air": {"old_paint": 1})
 uniform float blow = 0.0;                            // the wind in the green screen
 uniform vec4 etched = vec4(0.0);                        // from x, z to x, z: where a cracked sprinkler has worn a pale stripe into the walk, two summers long
-uniform vec3 cut_low[6];                          // boxes of the place that are not there this time: cut along their sides, not along the triangles
-uniform vec3 cut_high[6];
+uniform vec3 cut_low[10];                          // boxes of the place that are not there this time: cut along their sides, not along the triangles
+uniform vec3 cut_high[10];
 uniform int cuts = 0;
 varying vec3 at;
 varying vec3 facing;

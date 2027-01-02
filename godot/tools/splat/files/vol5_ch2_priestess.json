@@ -22,10 +22,10 @@
    "v": 2
   },
   "assets/3d/splats/v5_dambrosios.set.bin": {
-   "size": 36779712,
-   "md5": "54639381ab3984cb6c2af3adb3e3e71f",
-   "parts": 6,
-   "v": 2
+   "size": 33940790,
+   "md5": "0a223aa3832fc4e9bd417317903577db",
+   "parts": 5,
+   "v": 3
   },
   "assets/3d/splats/vol5_ch2.anya_cut.webp": {
    "size": 121984,
@@ -75,6 +75,18 @@
   "assets/audio/sfx/vn/vn_typing.wav": {
    "size": 75014,
    "md5": "626a1a2848d648738e23843922204c7d"
+  },
+  "assets/3d/splats/v5_river_city.real.bin": {
+   "size": 2499670,
+   "md5": "cfb33999f787affb28ecec1836b58313"
+  },
+  "assets/3d/splats/v5_river_city.sky.png": {
+   "size": 1213060,
+   "md5": "45b2f8c205d4fe7afc718353c78fabb4"
+  },
+  "assets/3d/splats/v5_river_city_day.sky.png": {
+   "size": 1228638,
+   "md5": "1fb49c6fa8352d2487ea27ab1bc5ad80"
   }
  }
 }

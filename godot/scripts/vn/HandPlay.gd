@@ -54,6 +54,18 @@ func now(s: String) -> Transform3D:
 	return Transform3D(t.basis.orthonormalized(), t.origin)
 
 
+## where a hand sets off from that was the body's own till now: where the body was taking it. Half of an arm may still be a
+## recording's, and the other half goes on from there without a jump
+func _sets_off(s: String) -> Transform3D:
+	var own := float((body.get("_own") as Dictionary)[s])
+	if own < 0.02 or not (body.get("_rot") as Dictionary).has("chest"):
+		return now(s)
+	var n: Dictionary = (body.get("_now") as Dictionary)[s]
+	var t := _to_node()
+	var b := t.basis.orthonormalized() * Basis(body.call("_facing", n["fingers"], n["palm"]) as Quaternion)
+	return Transform3D(b, t * (n["at"] as Vector3))
+
+
 static func ease_(u: float) -> float:
 	u = clampf(u, 0.0, 1.0)
 	return u * u * u * (10.0 + u * (6.0 * u - 15.0))
@@ -102,7 +114,7 @@ func busy(s: String) -> bool:
 func go(s: String, o: Dictionary) -> void:
 	var m: Dictionary = _s[s]
 	var was := _shape_now(s)
-	var from := now(s) if m.is_empty() else (m.get("bare", m["hand"]) as Transform3D)
+	var from := _sets_off(s) if m.is_empty() else (m.get("bare", m["hand"]) as Transform3D)
 	var n := {"from": from, "shape_from": was, "t": 0.0, "takes": float(o.get("takes", 1.0)), "hand": from, "elbow": o.get("elbow", null), "shape": was, "apart": float(o.get("apart", 0.16))}
 	if m.has("held") and not bool(o.get("lets", false)):
 		n["held"] = m["held"]
@@ -197,6 +209,59 @@ func leave(s: String, takes := 1.15, as_: Variant = "leave") -> void:
 	(_s[s] as Dictionary)["home"] = true
 
 
+## A scene tells a hand, every frame, where it should be now (SplatStage.gd). The first time it hears of a new place ("key") it
+## sets off for it as a hand does; after that it stays with the place, wherever that goes: a chest that breathes, a page that fills.
+## o: "goal": Transform3D, "pose": a shape or its name, "takes": seconds or -1, "elbow", "steady", "lies": it lies on something, "at_once"
+func tell(s: String, key: Variant, o: Dictionary) -> void:
+	var m: Dictionary = _s[s]
+	var goal: Transform3D = o["goal"]
+	var at_once := bool(o.get("at_once", false))
+	if m.is_empty() or m.get("key") != key or at_once and float(m["t"]) < float(m["takes"]):
+		var from := _sets_off(s) if m.is_empty() else (m.get("bare", m["hand"]) as Transform3D)
+		var far := from.origin.distance_to(goal.origin)
+		var turns := from.basis.get_rotation_quaternion().angle_to(goal.basis.get_rotation_quaternion())
+		var asked := float(o.get("takes", -1.0))
+		var takes := asked if asked > 0.0 else clampf(0.42 + far * 1.15 + turns * 0.16, 0.45, 1.6)      # calmly: as long as that far takes somebody who isn't in a hurry
+		var way: Variant = null if far < 0.10 else "raise" if goal.origin.y > from.origin.y + 0.14 else "lower" if goal.origin.y < from.origin.y - 0.14 else "reach" if goal.origin.z > from.origin.z else "draw"
+		go(s, {"hand": goal, "pose": o["pose"], "takes": 0.01 if at_once else takes, "elbow": o.get("elbow"), "as": null if at_once else way, "lies": o.get("lies", false)})
+		m = _s[s]
+		if asked > 0.0 and not at_once:        # what comes next was set by this: a little late it may be
+			asked = maxf(asked, far * 0.62)      # but not so quickly that no arm could
+			var late := float(m["takes"]) / maxf(asked * 1.7, 0.45)
+			if late > 1.0:
+				m["takes"] = float(m["takes"]) / late
+				if m.has("plays"):
+					m["plays"]["rate"] = float(m["plays"]["rate"]) * late
+		m["key"] = key
+		m["named"] = o["pose"]
+		if at_once:
+			m["t"] = 9.0
+			m["shape"] = m["pose"]
+			m["hand"] = goal
+			_elbow.erase(s)
+	if m.has("told") and not at_once:          # the place itself jumped (it was given something, and holds it another way): the hand gets there in its own time
+		var was_: Transform3D = m["told"]
+		var by_ := goal.origin - was_.origin      # a body that turns moves it too, but evenly
+		var jumps := by_.distance_to(m.get("told_by", by_ if float(m["t"]) < 0.1 else Vector3.ZERO)) > 0.016
+		m["told_by"] = by_
+		if jumps or was_.basis.get_rotation_quaternion().angle_to(goal.basis.get_rotation_quaternion()) > 0.16:
+			var hand: Transform3D = m.get("bare", m["hand"])
+			m["slip"] = {"from": hand, "t": 0.0, "takes": clampf(0.30 + was_.origin.distance_to(goal.origin) * 2.5, 0.35, 0.7)}
+	m["told"] = goal
+	m["goal"] = goal
+	if o.has("steady"):
+		m["steady"] = o["steady"]
+	if not is_same(m["named"], o["pose"]) and m["named"] != o["pose"]:      # the same place, another shape: it took something, or a thumb types
+		m["named"] = o["pose"]
+		if bool(o.get("busy", false)):
+			if float(m["t"]) >= float(m["takes"]):
+				m.erase("sh")
+				m["pose"] = Fingers.shape(o["pose"])
+				m["shape_from"] = m["pose"]
+		else:
+			shape(s, o["pose"], 0.30)
+
+
 ## at once
 func drop(s: String) -> void:
 	_s[s] = {}
@@ -219,13 +284,15 @@ func _goes_as(s: String, n: Dictionary, as_: Variant) -> void:
 	var a: Array = AS[as_] if as_ is String else as_
 	var flip := s == "l" if a.size() < 4 else (s == "r" if a[3] is String else bool(a[3]))      # "other": what the recorded person's other hand did
 	var way := _way_of(s, a, flip)
-	n["plays"] = {"take": a[0], "from": float(a[1]), "rate": (float(a[2]) - float(a[1])) / float(n["takes"]), "flip": flip}
+	_nr += 1
+	n["plays"] = {"nr": _nr, "take": a[0], "from": float(a[1]), "rate": (float(a[2]) - float(a[1])) / float(n["takes"]), "flip": flip}
 	var ends := []
 	for t: float in [a[1], a[2]]:
 		ends.append(_nat(s, body.call("moment", a[0], t, flip)))
-	var rec := {"way": way, "ends": ends}
+	var rec := {"way": _rounded(way, 0.075 / maxf(float(n["takes"]), 0.2)), "ends": ends}
 	var far := (ends[0][0] as Transform3D).origin.distance_to((ends[1][0] as Transform3D).origin)
 	rec["big"] = clampf((n["from"] as Transform3D).origin.distance_to((n["goal"] as Transform3D).origin) / maxf(far, 0.05), 0.35, 1.25)
+	rec["big"] = float(rec["big"]) * clampf(1.5 / float(n["plays"]["rate"]), 0.3, 1.0)      # hurried through, the small things it did on the way would be jerks
 	n["rec"] = rec
 
 
@@ -282,6 +349,30 @@ func _way_of(s: String, a: Array, flip: bool) -> PackedFloat32Array:
 	return out
 
 
+## a recording that is played in less time than it took starts and stops harder than an arm does: its corners are rounded off by so much of the whole
+static func _rounded(way: PackedFloat32Array, by: float) -> PackedFloat32Array:
+	var n := way.size()
+	if n < 8 or by < 0.02:
+		return way
+	var out := PackedFloat32Array()
+	out.resize(n)
+	var r := by * (n - 1)
+	for i in n:
+		var sum := 0.0
+		var all := 0.0
+		for j in range(-int(ceil(r * 2.0)), int(ceil(r * 2.0)) + 1):
+			var k := exp(-0.5 * pow(j / r, 2.0))
+			var at := i + j                    # before it began it was there already, and after it ended it still is
+			sum += k * (way[0] if at < 0 else way[n - 1] if at >= n else way[at])
+			all += k
+		out[i] = sum / all
+	var a := out[0]
+	var b := out[n - 1]
+	for i in n:
+		out[i] = lerpf(way[0], way[n - 1], clampf((out[i] - a) / maxf(b - a, 0.001), -0.2, 1.2))
+	return out
+
+
 static func _read(way: PackedFloat32Array, u: float) -> float:
 	var f := clampf(u, 0.0, 1.0) * (way.size() - 1)
 	var i := mini(int(f), way.size() - 2)
@@ -315,9 +406,9 @@ func shape(s: String, to: Variant, takes: float, apart := 0.16) -> void:
 func along(take: String, from: float, to: float, takes: float, big := 0.7, ends := {}, poses := {"l": "loose", "r": "loose"}) -> void:
 	for s: String in ["l", "r"]:
 		var m: Dictionary = _s[s]
-		var hand := now(s) if m.is_empty() else (m.get("bare", m["hand"]) as Transform3D)
+		var hand := _sets_off(s) if m.is_empty() else (m.get("bare", m["hand"]) as Transform3D)
 		var n := {"from": hand, "hand": hand, "goal": ends.get(s, hand), "ends_there": ends.has(s), "shape_from": _shape_now(s), "shape": _shape_now(s), "pose": Fingers.shape(poses[s]), "t": 0.0, "takes": takes, "raw": big, "apart": 0.2, "elbow": null, "bow": Vector3.ZERO}
-		n["plays"] = {"take": take, "from": from, "rate": (to - from) / takes, "flip": false}
+		n["plays"] = {"nr": _nr + 1, "take": take, "from": from, "rate": (to - from) / takes, "flip": false}
 		var mean := Vector3.ZERO
 		for i in 12:
 			mean += (_nat(s, body.call("moment", take, lerpf(from, to, (i + 0.5) / 12.0), false))[0] as Transform3D).origin / 12.0
@@ -383,7 +474,20 @@ func _way(m: Dictionary, s: String) -> Transform3D:
 			m.erase("under")
 		else:
 			hand = _hand_at(w, s, clampf(float(w["t"]) / float(w["takes"]), 0.0, 1.0)).interpolate_with(hand, k)
+	elif float(m["t"]) < SOFT and float(m["takes"]) > 0.3 and not m.has("raw"):      # the recorded hand was under way already: this one starts from rest
+		hand = (m["from"] as Transform3D).interpolate_with(hand, ease_(float(m["t"]) / SOFT))
+	if m.has("rec") and not m.has("raw") and not m.has("carry") and m.has("key"):      # nor did it stop where this one stops
+		var last := minf(0.40, float(m["takes"]) * 0.4)
+		var left := (float(m["t"]) - float(m["takes"]) + last) / last
+		if left > 0.0 and left < 1.0:
+			hand = hand.interpolate_with(goal_of(m), ease_(left))
 	return hand
+
+
+static func goal_of(m: Dictionary) -> Transform3D:
+	return m["goal"]
+
+const SOFT := 0.30
 
 
 func _shape_now(s: String) -> Dictionary:
@@ -538,6 +642,13 @@ func step(delta: float) -> void:
 		if m.has("live_hand"):
 			m["goal"] = (m["live_hand"] as Callable).call()
 		m["hand"] = _way(m, s)
+		if m.has("slip"):
+			var sl: Dictionary = m["slip"]
+			sl["t"] = float(sl["t"]) + delta
+			var k_ := ease_(float(sl["t"]) / float(sl["takes"]))
+			m["hand"] = (sl["from"] as Transform3D).interpolate_with(m["hand"], k_)
+			if k_ >= 1.0:
+				m.erase("slip")
 		if m.has("rec"):                       # by how far it has come, not by the clock: they close while the hand settles
 			u = lerpf(u, _read((m["rec"] as Dictionary)["way"], u), 0.6)
 		if m.has("pre") and m.has("takes_hold"):      # it is round the thing before it closes
@@ -584,7 +695,7 @@ func step(delta: float) -> void:
 		if m.has("via"):                       # past the table's edge an elbow goes straight back, beside the ribs
 			goes = goes.normalized().lerp(Vector3(0.26 * (1.0 if s == "l" else -1.0), -0.30, -0.92), smoothstep(0.0, 0.2, u) * (1.0 - smoothstep(0.75, 1.0, u)))
 		goes = _clear_of_it(s, hand, goes)
-		var bends := ((m["elbow_from"] as Vector3).normalized()).lerp(goes.normalized(), ease_(u)).normalized()
+		var bends := _round(s, m["elbow_from"], goes, hand.origin - _to_node() * (body.call("where", "arm_" + s) as Vector3), ease_(u))
 		_elbow[s] = ((_elbow.get(s, bends) as Vector3).lerp(bends, 1.0 - exp(-13.0 * delta))).normalized() if delta > 0.0 else bends      # an elbow follows
 		order["elbow"] = _elbow[s]
 		if m.has("steady"):
@@ -605,11 +716,38 @@ func step(delta: float) -> void:
 	_toward(delta)
 	pull = Vector2(pull.x * (1.0 - float(_act["by"])), _far)
 	round_ *= 0.35
+	if (body.get("lean") as Vector2) != _leant:      # somebody else told it to lean since: that is what comes under the reaching now
+		lean = body.get("lean")
+	if float(body.get("turn")) != _turned:
+		turn = float(body.get("turn"))
+	_leant = lean + pull
+	_turned = turn + round_
 	body.set("lean", lean + pull)
 	body.set("turn", turn + round_)
 
 
+## an elbow goes from one side to another round the line from shoulder to hand, and never through the ribs
+func _round(s: String, a: Vector3, b: Vector3, line: Vector3, k: float) -> Vector3:
+	if line.length() < 0.03:
+		return a.lerp(b, k).normalized()
+	line = line.normalized()
+	var pa := a - line * a.dot(line)
+	var pb := b - line * b.dot(line)
+	if pa.length() < 0.05 * a.length() or pb.length() < 0.05 * b.length():
+		return a.normalized().lerp(b.normalized(), k).normalized()
+	pa = pa.normalized()
+	var far := pa.signed_angle_to(pb, line)
+	if absf(far) > 1.9:
+		var out_ := Vector3(1.0 if s == "l" else -1.0, -0.7, -0.5)
+		if (Basis(line, far * 0.5) * pa).dot(out_) < (Basis(line, (far - signf(far) * TAU) * 0.5) * pa).dot(out_):
+			far -= signf(far) * TAU
+	return Basis(line, far * k) * pa
+
+
+var _nr := 0                          # every move has its number
 var _raised := {"l": 0.0, "r": 0.0}
+var _leant := Vector2.ZERO
+var _turned := 0.0
 
 ## a forearm that comes over a table's edge lies on it or stands over it: the elbow goes out and up as far as that takes
 func _clear_of_it(s: String, hand: Transform3D, pole: Vector3) -> Vector3:
@@ -686,7 +824,7 @@ func _the_back(delta: float) -> void:
 		return
 	var m_: Dictionary = _s[lead]
 	var p: Dictionary = m_["plays"]
-	var key := "%s %s %s" % [p["take"], p["flip"], p["from"]]
+	var key := "%s %s %s %s" % [p.get("nr", 0), p["take"], p["flip"], p["from"]]      # the same stretch played again is another move
 	var now_ := _moment(m_)
 	if key != String(_act.get("key", "")):     # from one stretch of a recording to another in a third of a second
 		_act["key"] = key

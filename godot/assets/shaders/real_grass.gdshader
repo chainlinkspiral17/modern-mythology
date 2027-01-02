@@ -4,6 +4,8 @@ render_mode unshaded, cull_disabled, shadows_disabled, fog_disabled;
 #include "res://assets/shaders/real_light.gdshaderinc"
 #include "res://assets/shaders/real_splat.gdshaderinc"
 uniform float dew = 1.0;                  // none of an evening
+uniform float tall = 1.0;                 // below 1 the lawn has been mown
+uniform vec3 blade = vec3(1.0);           // and its green, where the place wants another
 varying vec3 paint;
 void vertex() {
 	int i = INSTANCE_ID + first;
@@ -19,6 +21,7 @@ void vertex() {
 	float sn = sin(turn);
 	float up = UV.y;                           // 0 at the foot, 1 at the tip
 	vec3 q = vec3(VERTEX.x * cs - VERTEX.z * sn, VERTEX.y, VERTEX.x * sn + VERTEX.z * cs) * size;
+	q.y *= tall;
 	bool drop = UV.y > 1.5;                    // a drop of dew, never smaller than the eye can find it
 	float d0 = distance(p, CAMERA_POSITION_WORLD);
 	float gust = sin(clock * 1.3 + p.x * 0.8 + p.z * 0.5) + 0.5 * sin(clock * 2.7 + p.x * 2.1);
@@ -34,6 +37,7 @@ void vertex() {
 	float luck = fract(e.b * 7.3 + UV.x * 5.17);
 	vec3 lit = (calm(c.rgb * c.rgb * 0.6) * dawn + e.g * e.g * 0.8 * vec3(0.62, 0.42, 0.13) * lamps) * mix(0.07, 1.35, up * up * 0.5 + up * 0.5) * mix(0.6, 3.4, luck * luck) * vec3(1.34, 1.42, 0.80);
 	if (bulbs > 0) { lit += bulbs_on(w, vec3(0.0, 1.0, 0.0)) * vec3(0.105, 0.125, 0.050) * mix(0.15, 1.2, up) * mix(0.6, 1.8, luck); }
+	lit *= blade;
 	if (drop) {
 		float shine_ = step(0.70, fract(e.b * 13.7 + UV.x * 3.1));
 		lit = shine_ * mix(0.5, 2.3, fract(e.b * 31.1)) * (vec3(0.34, 0.28, 0.27) * (0.3 + 2.0 * dot(c.rgb * c.rgb * 0.6 * dawn, vec3(4.0))) + vec3(1.0, 0.60, 0.22) * e.g * e.g * 7.0 * lamps) + lit;
