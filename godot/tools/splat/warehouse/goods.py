@@ -15,9 +15,43 @@ def drum(x,z,r=.29,h=.88,sp=None):
     sp=sp or RUST; pr=[(0,h-.020),(r*.90,h-.020),(r*.92,h-.002),(r,h),(r,h-.014)]; 
     for c in (.68,.36): pr+=[(r*.985,h*c+.030),(r*1.02,h*c+.012),(r*1.02,h*c-.012),(r*.985,h*c-.030)]
     R.lathe(pr+[(r*.985,.016),(r,.012),(r,0)],(x,0,z),sp,n=36); R.lathe([(0,.012),(.026,.010),(.028,0)],(x+r*.55,h-.020,z),STEEL,n=14)
+RK=np.random.default_rng(404); RN=[0]
+def ring_(a,u,v,cx,cy,r0,r1,c): d=np.hypot(u[None]-cx,v[:,None]-cy); m=((d>=r0)&(d<r1))[...,None]; a[:]=np.where(m,np.array(c,'f'),a)
+def patch_(a,u,v,x0,y0,x1,y1,c): a[(v>=y0)&(v<y1)][:, :]=a[(v>=y0)&(v<y1)]; i=np.where((v>=y0)&(v<y1))[0]; j=np.where((u>=x0)&(u<x1))[0]; a[np.ix_(i,j)]=np.array(c,'f')
+def face_(kind,seed):
+    """the front of an old set, drawn on the steel: 0 a voltmeter, 1 a loudspeaker behind cloth, 2 a round tube with a trace on it, 3 switches in rows with their labels, 4 a tape deck, 5 a long dial of a wireless, 6 two meters and a jack field, 7 a drawer's paper label"""
+    def fn(a,u,v,r):
+        r=np.random.default_rng(seed); W,H=u[-1],v[-1]; n=cv2.resize(r.random((max(3,a.shape[0]//7),max(3,a.shape[1]//7))).astype('f'),(a.shape[1],a.shape[0]),interpolation=cv2.INTER_CUBIC)[...,None]; ink=(.012,.012,.012); pale=np.array((.34,.32,.26)); a=a.copy(); C=[(.055,.062,.055),(.075,.060,.042),(.045,.050,.058),(.030,.030,.032),(.085,.082,.070),(.060,.036,.026),(.050,.056,.048),(.070,.070,.064)][kind]; a[:]=np.array(C,'f')
+        text=lambda t,x,y,h,c=(.30,.29,.25):LV.write(a,u,v,t,(x,y),h,f='BebasNeue-Regular.ttf',ink=c,r=r)
+        if kind in (0,6):
+            for cx in ((W*.5,) if kind==0 else (W*.27,W*.73)):
+                q=min(W*(.30 if kind==0 else .19),H*.34); cy=H*.40; ring_(a,u,v,cx,cy,0,q*1.12,ink); ring_(a,u,v,cx,cy,0,q,pale)
+                for t in np.linspace(-.9,.9,11): dx,dy=np.sin(t),-np.cos(t); [ring_(a,u,v,cx+dx*q*k,cy+q*.35+dy*q*k*1.0,0,.0016,ink) for k in (.98,1.04,1.10)]
+                t=r.uniform(-.7,.7); [ring_(a,u,v,cx+np.sin(t)*q*k,cy+q*.35-np.cos(t)*q*k,0,.0013,(.25,.02,.01)) for k in np.linspace(.1,1.,26)]; ring_(a,u,v,cx,cy+q*.62,0,q*.22,ink)
+            a=text('VOLTS' if kind==0 else 'LINE  PLATE',W*.5,H*.66,H*.07)
+            if kind==6: [ring_(a,u,v,W*(.12+.108*i),H*y,0,.005,ink) for i in range(8) for y in (.76,.86)]
+        elif kind==1:
+            g=.5+.5*np.sin(u[None]*1900)*np.sin(v[:,None]*1900); d=np.hypot((u[None]-W*.5),(v[:,None]-H*.40)); m=(d<min(W*.42,H*.38))[...,None]; a=np.where(m,np.array((.10,.075,.045),'f')*(.5+.9*g[...,None])*(.8+.4*n),a); ring_(a,u,v,W*.5,H*.40,min(W*.42,H*.38),min(W*.42,H*.38)*1.05,(.16,.14,.10)); a=text('MONITOR',W*.5,H*.90,H*.07)
+        elif kind==2:
+            q=min(W*.34,H*.36); cx,cy=W*.38,H*.42; ring_(a,u,v,cx,cy,0,q*1.15,ink); ring_(a,u,v,cx,cy,0,q,(.020,.045,.028))
+            for k in range(-3,4): m=np.hypot(u[None]-cx,v[:,None]-cy)<q; a[m&(np.abs(u[None]-cx-k*q/4)<.0006)]=(.03,.09,.05); a[m&(np.abs(v[:,None]-cy-k*q/4)<.0006)]=(.03,.09,.05)
+            y=cy+q*.45*np.sin((u-cx)/q*9.)*np.exp(-((u-cx)/q)**2); m=(np.hypot(u[None]-cx,v[:,None]-cy)<q)&(np.abs(v[:,None]-y[None])<.0016); a[m]=(.10,.75,.30); [ring_(a,u,v,W*.86,H*y_,0,H*.055,ink) for y_ in (.16,.36,.56)]; [ring_(a,u,v,W*.86+.004,H*y_-.004,0,.0022,pale) for y_ in (.16,.36,.56)]; a=text('TYPE 310',W*.38,H*.90,H*.07)
+        elif kind==3:
+            for i in range(5):
+                for j in range(3): x,y=W*(.14+.18*i),H*(.18+.22*j); ring_(a,u,v,x,y,0,.0075,(.14,.13,.12)); ring_(a,u,v,x,y-(.006 if r.random()<.5 else -.006),0,.0042,pale*.9); patch_(a,u,v,x-.011,y+.013,x+.011,y+.018,pale*.55)
+            [ring_(a,u,v,W*(.14+.18*i),H*.80,0,.0055,c) for i,c in enumerate([(.5,.03,.02),(.5,.25,.03),(.03,.30,.08),(.5,.25,.03),(.10,.10,.10)])]
+        elif kind==4:
+            for cx in (W*.28,W*.72): ring_(a,u,v,cx,H*.34,0,min(W*.20,H*.28),(.11,.055,.03)); ring_(a,u,v,cx,H*.34,0,min(W*.20,H*.28)*.45,(.30,.29,.27)); [ring_(a,u,v,cx+np.cos(t)*min(W*.20,H*.28)*.28,H*.34+np.sin(t)*min(W*.20,H*.28)*.28,0,.0035,ink) for t in np.arange(3)*2.09+r.uniform(0,2)]
+            patch_(a,u,v,W*.36,H*.66,W*.64,H*.76,(.15,.145,.13)); [patch_(a,u,v,W*(.20+.13*i),H*.84,W*(.20+.13*i)+W*.10,H*.92,pale*(.7 if i!=2 else .4)) for i in range(5)]
+        elif kind==5:
+            patch_(a,u,v,W*.08,H*.14,W*.92,H*.40,(.42,.33,.17)); [patch_(a,u,v,W*(.10+.0265*i),H*.18,W*(.10+.0265*i)+.0009,H*(.27 if i%5 else .33),ink) for i in range(31)]; x=W*r.uniform(.2,.8); patch_(a,u,v,x,H*.15,x+.0018,H*.39,(.45,.03,.02)); g=.5+.5*np.sin(v*900); i=np.where((v>H*.46)&(v<H*.74))[0]; j=np.where((u>W*.10)&(u<W*.90))[0]; a[np.ix_(i,j)]=np.array((.11,.085,.05),'f')*(.45+.8*g[i])[:,None,None]
+        else:
+            patch_(a,u,v,W*.20,H*.18,W*.80,H*.44,(.34,.31,.24)); a=text(('FUSES','RELAYS','1N34','SPARES','6SN7','RIVER CO.','LENSES','COILS')[seed%8],W*.5,H*.31,H*.15,ink); patch_(a,u,v,W*.36,H*.56,W*.64,H*.62,(.20,.19,.17))
+        return a*(.72+.56*n)
+    return fn
 def radio(x,y,z,w,h,d,yaw=0.):
     """a set in a steel case, its dials and needle as he painted them"""
-    B=len(R.L); R.box((0,h/2,0),(w,h,d),STEEL,r=.008,n=2); R.flat((-w*.46,h*.94,d/2+.001),(w*.92,0,0),(0,-h*.86,0),S('w_amp',.55,res=900,weave=0)); [R.lathe([(0,.016),(.012,.014),(.014,0)],(-w*.30+w*.20*i,h*.22,d/2+.001),IRON,n=14,axis='z') for i in range(4)]; turn(R,B,yaw,(x,y,z))
+    B=len(R.L); R.box((0,h/2,0),(w,h,d),STEEL,r=.008,n=2); R.flat((-w*.46,h*.94,d/2+.001),(w*.92,0,0),(0,-h*.86,0),S('w_amp',.55,res=900,weave=0) if RN[0]%8==0 else S('plain',1.,(1.,1.,1.),res=900,gloss=1.2,dull=.3,fn=face_((3,1,7,0,4,2,6,5,7,1,3,0,2)[RN[0]%13],RN[0]),weave=0)); RN[0]+=1; [R.lathe([(0,.016),(.012,.014),(.014,0)],(-w*.30+w*.20*i,h*.22,d/2+.001),IRON,n=14,axis='z') for i in range(4)]; turn(R,B,yaw,(x,y,z))
 def fill(a,b,y,z,d,hmax,face=0.,seed=0):
     """things on a shelf from a to b (x), standing on y"""
     x=a+.02
@@ -203,7 +237,40 @@ R.tag='far'
 R.box((-7.5,1.50,8.50),(2.2,.04,.32),DEALX,r=.005,n=5); [beam(R,(x,1.48,8.36),(x,1.22,8.80),.03,.03,STEEL,r=.003) for x in (-8.5,-7.5,-6.5)]; x=-8.5
 for i in range(9): (glassjar if i%2 else lambda x,y,z,r,h:LV.tin(R,(x,y,z),r=r,h=h,tint=tuple(rn.uniform(.7,1.2,3)),b=.05))(x+.24*i,1.52,8.48,.07,.19)
 R.box((0.,1.95,8.80),(3.5,1.5,.03),V(CARD,base=.11),r=.004,n=3); [R.box((0,1.95+s*.765,8.79),(3.56,.05,.05),OAKX,r=.004) for s in (-1,1)]; [R.box((s*1.765,1.95,8.79),(.05,1.58,.05),OAK,r=.004) for s in (-1,1)]; R.flat((1.62,2.62,8.783),(-1.55,0,0),(0,-1.30,0),S('w_notes',.34,res=460,weave=5)); R.flat((-.10,2.62,8.783),(-1.5,0,0),(0,-1.30,0),S('w_photos',.70,res=400,weave=5)) if 0 else None
-for i in range(15): a=rn.normal(0,.05); w,h=rn.uniform(.16,.30),rn.uniform(.20,.34); x0=-.28-.30*(i%5)+rn.uniform(-.02,.02); y0=2.60-.44*(i//5); R.flat((x0,y0,8.7825-.0006*i),(-w*np.cos(a),w*np.sin(a),0),(h*np.sin(a)*-1,-h*np.cos(a),0),V(PAPER,base=rn.uniform(.22,.38),fn=ruled_ if 'ruled_' in globals() else label)); R.lathe([(0,.008),(.006,.005),(0,0)],(x0-w/2,y0-.02,8.781),BRASS,n=8,axis='z')
+PD=np.random.default_rng(77)
+def drawn(kind,seed):
+    """a sheet off his board: 0 the bridge from the side, 1 the boat, 2 wheels that turn each other, 3 a plan of streets with a route, 4 a page of his writing, 5 a circuit, 6 waves, one under the other"""
+    def fn(a,u,v,r):
+        r=np.random.default_rng(seed); W,H=u[-1],v[-1]; k=3; h,w=a.shape[:2]; m=np.zeros((h*k,w*k),'f'); sx,sy=w*k/W,h*k/H; P=lambda p:(int(p[0]*W*sx),int(p[1]*H*sy)); t_=max(1,int(.0011*sx)); hand=lambda q:[(x+r.normal(0,.003),y+r.normal(0,.003)) for x,y in q]
+        def ln(q,c=1.,t=1.): q=hand(q); [cv2.line(m,P(p),P(o),c,max(1,int(t_*t)),cv2.LINE_AA) for p,o in zip(q[:-1],q[1:])]
+        def ci(x,y,q,c=1.,t=1.): cv2.circle(m,P((x,y)),int(q*W*sx),c,max(1,int(t_*t)),cv2.LINE_AA)
+        def words(x0,y0,x1,n,hh=.022): 
+            for i in range(n):
+                x=x0
+                while x<x1-.03: l=r.uniform(.03,.10); xs=np.arange(x,min(x+l,x1),.006); ln([(q,y0+i*hh*1.75+hh*.45*np.sin(j*2.1+r.uniform(0,2))*r.uniform(.5,1)) for j,q in enumerate(xs)],.85,.7) if len(xs)>1 else None; x+=l+.022
+        if kind==0:
+            ln([(.05,.55),(.95,.55)],1,1.6); ln([(.05,.58),(.95,.58)])
+            for x in (.28,.72): ln([(x,.82),(x,.20)],1,1.6); ln([(x+.03,.82),(x+.03,.20)])
+            q=np.linspace(0,1,15); ln([(.295+.44*t,.22+.29*4*t*(1-t)) for t in q]); ln([(.05+.24*t,.54-.32*t**2) for t in q]); ln([(.735+.22*t,.22+.32*t**.5) for t in q]); [ln([(x,.22+.29*4*((x-.295)/.44)*(1-(x-.295)/.44)),(x,.55)],.7,.6) for x in np.linspace(.33,.70,10)]; ln([(.05,.84),(.95,.84)],.6); words(.10,.90,.80,1)
+        elif kind==1:
+            ln([(.10,.66),(.16,.78),(.80,.78),(.86,.64),(.10,.66)],1,1.5)
+            for y in (.64,.52,.41): ln([(.17,y),(.78,y)]); [ln([(x,y),(x,y-.10)],.8,.7) for x in np.linspace(.18,.77,11)]
+            ln([(.26,.31),(.70,.31),(.70,.41),(.26,.41),(.26,.31)]); [ln([(x,.31),(x,.10),(x+.03,.10),(x+.03,.31)]) for x in (.40,.54)]; ci(.90,.66,.085); [ln([(.90,.66),(.90+.11*np.cos(t),.66+.085*np.sin(t))],.8,.7) for t in np.arange(8)*pi/4]; words(.08,.88,.60,2)
+        elif kind==2:
+            for x,y,q,n in ((.36,.34,.20,18),(.68,.52,.13,12),(.44,.72,.10,9)): ci(x,y,q); ci(x,y,q*.25); ci(x,y,q*.82,.6,.6); [ln([(x+q*np.cos(t),y+q*np.sin(t)*W/H),(x+q*1.10*np.cos(t),y+q*1.10*np.sin(t)*W/H)],1,1.6) for t in np.arange(n)*2*pi/n]
+            words(.60,.14,.94,3)
+        elif kind==3:
+            for x in np.linspace(.08,.92,8): ln([(x,.06),(x+r.uniform(-.03,.03),.86)],.6,.8)
+            for y in np.linspace(.08,.84,7): ln([(.05,y),(.95,y+r.uniform(-.03,.03))],.6,.8)
+            q=np.linspace(0,1,12); ln([(.05+.9*t,.60-.25*t+.06*np.sin(t*7)) for t in q],1,2.6); ln([(.05+.9*t,.67-.25*t+.06*np.sin(t*7)) for t in q],1,2.6); [ci(r.uniform(.1,.9),r.uniform(.1,.8),.022,1,1.6) for _ in range(6)]; words(.08,.92,.7,1)
+        elif kind==4: ln([(.10,.10),(.62,.10)],1,1.4); words(.10,.17,.92,int((.95-.17)/.042))
+        elif kind==5:
+            for y in (.22,.50,.78): ln([(.06,y),(.94,y)],.9); q=.22+.05*r.integers(0,3); ln([(q+.014*i,y+(.028 if i%2 else -.028)) for i in range(9)],1,1.); ci(.60,y,.055); ln([(.57,y-.035),(.57,y+.035)],1,1.3); ln([(.78,y-.04),(.78,y+.04)],1,1.3); ln([(.805,y-.04),(.805,y+.04)],1,1.3)
+            ln([(.30,.22),(.30,.50)],.9); ln([(.70,.50),(.70,.78)],.9); words(.10,.90,.7,1)
+        else: [ln([(x,.14+.15*i+.045*np.sin(x*(9+5*i)+i)*np.exp(-((x-.5)/.34)**2)) for x in np.linspace(.06,.94,60)],1,1.1) for i in range(5)]; words(.10,.90,.6,1)
+        m=cv2.resize(m,(w,h),interpolation=cv2.INTER_AREA); ink=np.array([(.035,.045,.10),(.03,.025,.02),(.10,.03,.02)][seed%7//3 if seed%7<6 else 2],'f'); m=np.clip(m*1.15,0,.92)[...,None]; n=cv2.resize(r.random((6,5)).astype('f'),(w,h),interpolation=cv2.INTER_CUBIC)[...,None]; return a*(.86+.24*n)*(1-m)+ink*m
+    return fn
+for i in range(15): a=rn.normal(0,.05); w,h=rn.uniform(.16,.30),rn.uniform(.20,.34); x0=-.28-.30*(i%5)+rn.uniform(-.02,.02); y0=2.60-.44*(i//5); R.flat((x0,y0,8.7825-.0006*i),(-w*np.cos(a),w*np.sin(a),0),(h*np.sin(a)*-1,-h*np.cos(a),0),(lambda b:V(PAPER,base=b,fn=drawn((0,4,2,3,1,5,4,3,6,0,4,2,1,5,4)[i],i+20)) if i not in (2,8,13) else S('w_photos',b*1.25,res=PAPER['res'],crop=((.04,.05,.40,.46),(.50,.06,.94,.47),(.06,.52,.46,.95))[(2,8,13).index(i)],fit=True,weave=5))(rn.uniform(.22,.38))); R.lathe([(0,.008),(.006,.005),(0,0)],(x0-w/2,y0-.02,8.781),BRASS,n=8,axis='z')
 # shelves of tins on the east wall, a bench under them, oars and a life ring: this was a boat yard once
 for y,u0,u1 in ((1.55,.55,2.75),(2.12,.55,2.75),(1.62,12.3,14.8),(2.2,12.3,14.8)):
     p,q=pt(EW,u0,y,.16),pt(EW,u1,y,.16); R.box(tuple((p+q)/2),(.30,.035,u1-u0),DEAL,r=.004,n=5); [beam(R,pt(EW,u,y-.02,.28),pt(EW,u,y-.24,.03),.025,.025,STEEL,r=.003) for u in (u0+.15,(u0+u1)/2,u1-.15)]; B=len(R.L); fill(0.,u1-u0-.04,y+.018,0.,.24,.40); turn(R,B,-pi/2,(XE-.16,0,ZN+u0+.02))

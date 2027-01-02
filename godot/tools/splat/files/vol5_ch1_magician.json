@@ -2,9 +2,10 @@
  "title": "Chapter 1, The Magician",
  "files": {
   "assets/3d/splats/v5_frasier_warehouse.set.bin": {
-   "size": 95039037,
-   "md5": "c0bf5bd6c01b3e77eeeb40bb7bda9154",
-   "parts": 14
+   "size": 94942624,
+   "md5": "aab0eb0dab3e60b4cd3ae7a766387054",
+   "parts": 14,
+   "v": 2
   }
  }
 }
