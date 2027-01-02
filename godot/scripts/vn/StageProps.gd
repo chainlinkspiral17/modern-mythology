@@ -39,7 +39,8 @@ void vertex() {
 void fragment() {
 	float t = TIME * pace;
 	vec2 p = vec2(q.x * 0.5, 1.0 - UV.y);
-	ALBEDO = tone * much * (thread(p - vec2(0.05, 0.0), 0.7, t) + 0.8 * thread(p + vec2(0.07, 0.0), 4.1, t * 0.87)) * smoothstep(1.0, 0.7, abs(q.x));
+	ALBEDO = tone * max(much, 1.0);
+	ALPHA = min((thread(p - vec2(0.05, 0.0), 0.7, t) + 0.8 * thread(p + vec2(0.07, 0.0), 4.1, t * 0.87)) * smoothstep(1.0, 0.7, abs(q.x)) * min(much, 1.0), 1.0);      // as solid as it is bright: a clear sheet with nothing on it got a fine ink line round its edge
 }
 """
 
