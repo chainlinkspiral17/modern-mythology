@@ -47,6 +47,55 @@ func _bound(size: Vector3, at: Vector3, turned: float, words: Array) -> void:
 		_words(words[i][0], Vector3(0, top + 0.0003, words[i][1]), words[i][2], GILT, words[i][3], 0.0, one, true)
 
 
+## a padded board: its corners round, its edges rolled over
+func _hide(size: Vector3, corner: float, at: Vector3, color: Color, turned := Vector3.ZERO) -> MeshInstance3D:
+	var st := SurfaceTool.new()
+	st.begin(Mesh.PRIMITIVE_TRIANGLES)
+	var rows := []                             # from the middle of the underside, round the edge, to the middle of the top: [how far in from the edge, how high]
+	var h := size.y * 0.5
+	for r: Vector2 in [Vector2(corner, -h), Vector2(h * 1.1, -h), Vector2(h * 0.35, -h * 0.72), Vector2(0.0, -h * 0.1), Vector2(0.0, h * 0.1), Vector2(h * 0.35, h * 0.72), Vector2(h * 1.1, h), Vector2(corner, h)]:
+		var row := []
+		for q in 4:
+			var mid := Vector2(size.x * 0.5 - corner, size.z * 0.5 - corner) * Vector2(1.0 if q in [0, 3] else -1.0, 1.0 if q < 2 else -1.0)
+			for k in 7:
+				var d := Vector2.from_angle(PI * 0.5 * (q + k / 6.0)) * (corner - r.x)
+				row.append(Vector3(mid.x + d.x, r.y, mid.y + d.y))
+		rows.append(row)
+	for i in rows.size() - 1:
+		for k in 28:
+			for v: Vector2i in [Vector2i(0, 0), Vector2i(0, 1), Vector2i(1, 1), Vector2i(0, 0), Vector2i(1, 1), Vector2i(1, 0)]:
+				st.set_smooth_group(0)
+				st.add_vertex(rows[i + v.x][(k + v.y) % 28])
+	for i: int in [0, rows.size() - 1]:
+		for k in range(1, 27):
+			for v: int in ([0, k + 1, k] if i == 0 else [0, k, k + 1]):
+				st.set_smooth_group(0)
+				st.add_vertex(rows[i][v])
+	st.index()
+	st.generate_normals()
+	var m := _mat(color, null, 0.55, 0.45)
+	m.cull_mode = BaseMaterial3D.CULL_DISABLED
+	return _add(st.commit(), m, at, turned)
+
+
+## a seam of thread round a board
+func _stitched(wide: float, long: float, high: float, color: Color) -> void:
+	var st := SurfaceTool.new()
+	st.begin(Mesh.PRIMITIVE_TRIANGLES)
+	for s in 4:
+		var along := long if s % 2 == 0 else wide
+		var n := int(along / 0.0052)
+		for i in n:
+			var t := (i + 0.5) / n * along - along * 0.5
+			for v: Vector2 in [Vector2(-0.0017, -0.00042), Vector2(0.0017, -0.00042), Vector2(0.0017, 0.00042), Vector2(-0.0017, -0.00042), Vector2(0.0017, 0.00042), Vector2(-0.0017, 0.00042)]:
+				var off := (wide if s % 2 == 0 else long) * (0.5 if s < 2 else -0.5) + v.y
+				st.set_normal(Vector3.UP * signf(high))
+				st.add_vertex(Vector3(off, high, t + v.x) if s % 2 == 0 else Vector3(t + v.x, high, off))
+	var m := _mat(color, null, 0.8, 0.1)
+	m.cull_mode = BaseMaterial3D.CULL_DISABLED
+	_add(st.commit(), m)
+
+
 func _build() -> void:
 	const SERIF := "res://resources/fonts/Literata-Italic-Variable.ttf"
 	var feet := {"wine_lists": [0.18, 0.27], "wine_list": [0.18, 0.27], "check_folder": [0.13, 0.23], "order_pad": [0.10, 0.17], "burgundy": [0.09, 0.09]}
@@ -62,10 +111,20 @@ func _build() -> void:
 			_bound(Vector3(0.205, 0.0060, 0.315), Vector3.ZERO, 0.0, [])
 			_bound(Vector3(0.205, 0.0060, 0.315), Vector3(0.007, 0.0064, 0.005), 0.028, [["D'Ambrosio's", -0.035, 0.021, SERIF], ["on the river", 0.004, 0.010, SERIF]])
 		"check_folder":
-			_box(Vector3(0.128, 0.0026, 0.228), Vector3(0, 0.0013, 0), Color(0.085, 0.066, 0.062))
-			_box(Vector3(0.121, 0.0010, 0.219), Vector3(0.002, 0.0031, 0), Color(0.82, 0.78, 0.70))
-			_box(Vector3(0.128, 0.0026, 0.228), Vector3(0, 0.0049, 0), Color(0.105, 0.082, 0.076), Vector3(0, 0, 0.012))
-			_words("Thank you", Vector3(0, 0.0072, -0.02), 0.013, GILT.darkened(0.15), SERIF, 0.0, null, true)
+			const LEATHER := Color(0.235, 0.140, 0.105)
+			_hide(Vector3(0.128, 0.0036, 0.228), 0.007, Vector3(0, 0.0018, 0), LEATHER)
+			_box(Vector3(0.119, 0.0010, 0.216), Vector3(0.003, 0.0041, 0.001), Color(0.82, 0.78, 0.70))
+			_box(Vector3(0.074, 0.0005, 0.190), Vector3(0.010, 0.0049, -0.026), Color(0.90, 0.88, 0.82), Vector3(0, 0.02, 0))      # the check looks out at the top
+			_hide(Vector3(0.128, 0.0036, 0.228), 0.007, Vector3(0, 0.0072, 0), LEATHER.lightened(0.03), Vector3(0, 0, 0.010))
+			_tube([Vector3(-0.0630, 0.0044, -0.1125), Vector3(-0.0635, 0.0044, -0.04), Vector3(-0.0635, 0.0044, 0.04), Vector3(-0.0630, 0.0044, 0.1125)], 0.0042, 0.0042, LEATHER.darkened(0.12), 0.35)
+			for side: float in [-1.0, 1.0]:
+				_stitched(0.1135, 0.2135, 0.0094 if side > 0.0 else -0.0004, Color(0.56, 0.43, 0.27))
+				for x: float in [-1.0, 1.0]:
+					for z: float in [-1.0, 1.0]:
+						if x > 0.0:                    # brass where it would wear
+							_hide(Vector3(0.013, 0.0009, 0.013), 0.004, Vector3(x * 0.0580, 0.0094 if side > 0.0 else -0.0002, z * 0.1080), GILT)
+			_words("D'Ambrosio's", Vector3(0, 0.0097, -0.030), 0.013, GILT, SERIF, 0.0, null, true)
+			_words("Thank you", Vector3(0, 0.0097, -0.004), 0.009, GILT.darkened(0.10), SERIF, 0.0, null, true)
 		"order_pad":
 			_box(Vector3(0.088, 0.0016, 0.158), Vector3(0, 0.0008, 0), Color(0.24, 0.20, 0.16))
 			for i in 6:

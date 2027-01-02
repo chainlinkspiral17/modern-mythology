@@ -9,9 +9,9 @@ import grips,rig; from grips import LONG,ALL
 R_=GODOT+'/resources/figures/'; REAL=json.load(open(R_+'real_hands.json')); OLD=json.load(open(R_+'hands.json'))['holds']
 KIND=dict(wrap='tumbler cup_maya powerade lens_short bourbon decanter wine',phone='phone phone_chief phone_ear phone_read sams_phone her_phone her_phone_ask her_phone_lit her_phone_sent her_phone_type flip_read flip_ear',
  pen='pen pen_maya pen_ben iron fork',sheet='calling_card card_read dean_note dean_note_his dean_note_open hundred hundred_his mirror_shard mirror_shard_two script_page envelope_plain print vape labyrinths concha_top lighter',
- tray='check_folder menus wine_lists order_pad basket plate hal_book comic pretzels snickers riverboat cup',ear='mug_chief weaver',hoop='coffee_ear teacup_only_l',bar='wrench percolator driftwood handset paper_bag spatula jug pot_chief watering_can watering_can_pours')
+ tray='check_folder menus wine_lists order_pad basket plate hal_book comic pretzels snickers riverboat cup page_l page_flat comic_l',ear='mug_chief weaver',hoop='coffee_ear teacup_only_l',bar='wrench percolator driftwood handset paper_bag spatula jug pot_chief watering_can watering_can_pours')
 kind={n:k for k,v in KIND.items() for n in v.split()}
-EAR=dict(coffee_ear=(.060,.043,0),teacup_only_l=(.067,.050,0),mug_chief=(.066,.052,0),weaver=(.068,.053,0)); REAL_EAR=(.072,.055,0)
+EAR=dict(coffee_ear=(.0655,.045,0),teacup_only_l=(.067,.050,0),mug_chief=(.066,.052,0),weaver=(.068,.053,0)); REAL_EAR=(.072,.055,0)
 BAR=dict(driftwood=(0,(-.03,.014,.010)),wrench=(1,(0,-.045,0)),percolator=(1,(.104,.115,0)),handset=(1,(0,0,-.012)),paper_bag=(0,(0,.335,0)),spatula=(2,(0,-.004,.25)),jug=(1,(.108,.105,0)),pot_chief=(1,(.108,.08,0)),watering_can=(0,(-.03,.166,0)),watering_can_pours=(0,(-.03,.166,0)))
 def mesh(n,flip,whole=False):
     d=json.load(open(WORK+'/things/%s.json'%n)); T=np.array(d['tris']).reshape(-1,3,3)
@@ -133,9 +133,11 @@ def go(n,say=print):
             for a in(mid,long):
                 oth=long if a==mid else mid
                 for sd_ in(1,-1):
-                    if R2[:,a]@dn*sd_<.8: continue
+                    if R2[:,a]@dn*sd_<(.93 if n=='check_folder' else .8) or (n=='check_folder' and a==mid): continue      # a folder stands on the hand, all fingers behind it
                     for w_ in(.3,.5,.7):
-                        pt=np.zeros(3); pt[a]=(hi[a]-.016) if sd_>0 else lo[a]+.016; pt[oth]=lo[oth]+max(min(w_,1-.05/e[oth]),.05/e[oth])*e[oth] if e[oth]>.1 else c0[oth]; c2=th-R2@pt; tops.append((easy(n,R2,c2,Ro,co)[0]+abs(w_-.5)*.4,t,R2,pt,c2,sb_))
+                        in_=.040 if n=='check_folder' else .016; pt=np.zeros(3); pt[a]=(hi[a]-in_) if sd_>0 else lo[a]+in_; pt[oth]=lo[oth]+max(min(w_,1-.05/e[oth]),.05/e[oth])*e[oth] if e[oth]>.1 else c0[oth]; c2=th-R2@pt; tops.append((easy(n,R2,c2,Ro,co)[0]+abs(w_-.5)*.4,t,R2,pt,c2,sb_))
+        if n in('page_l','comic_l'):      # the hand that keeps an open notebook still: round its outer edge, four fingers under it, the thumb on the paper
+            f_=np.array([-.72,0,-.69]); f_/=np.linalg.norm(f_); z_=np.array([0,1.,0]); Rf=np.stack([np.cross(f_,z_),f_,z_]); pt=np.array([hi[0]-.022,hi[1],.005]); tops=[(0,0,Rf,pt,th-Rf@pt,1)]
         q,_,R,pt,c,s=min(tops,key=lambda v:v[0]); mp=(tch-c)@R; h=np.linalg.norm((X-mp)[:,[mid,long]],axis=1)<.02; under=(X[h][:,thin]*s).min() if h.any() else lo[thin]*s; c=c+R[:,thin]*((mp[thin]-under*s)); g.update(at=c,axes=R.T,start=p,touch=touch_of['plate']['touch'],free=[.6,1,1,.4,.4,.4],stiff={'thumb':1.},spread=8.)
     elif k=='hoop':      # a small cup by its ear, between the thumb and two fingers
         R,c,p=real('card'); S=rig.skin(grips.V0,grips.W0,grips.r_.pose(p)); tch=(S[grips.PAD['index',3]].mean(0)+S[grips.PAD['thumb',3]].mean(0))/2; nz=R[:,2]; best=None

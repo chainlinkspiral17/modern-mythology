@@ -4825,3 +4825,9 @@ Andy, after playing chapters 0 to 5: "The interiors are all super rough and unre
   `terry` were one woman. Another coat, shirt and hair colour (`hands/recolor.py`) make a new guest out of somebody from another volume.
 - **What is turned in at a hem follows the sleeve's bend.** Carried straight on, the inner edge of a rolled sleeve came out behind the
   elbow as a patch of skin. Look at every elbow from behind, in the real room and its light, not only in front of bright pink.
+
+### 2027-01-02 · Hands that hold: what only shows at full size
+- Look at every holding hand at 3440x1440 from two sides before calling it held (`godot/tools/figure/hands/README.md`, `CloseFilm.tscn`). Small strips hid a hand through a notebook for a whole day.
+- A turned thing (cup, plate, bell) drawn from the foot up needs `inside` in `_lathe`, or it is inside out: the near wall vanishes, the far one shows, and light falls on it backwards. `inward.gd` finds them. Two cups, four plates and a bell were.
+- A cup is held by its ear with the fingers pointing up, the hand below and beside it; told any other way the wrist gives up and the cup tips.
+- A flat thing needs an edge, a thickness and a back: the check folder is two padded boards with a spine, stitching and brass corners.

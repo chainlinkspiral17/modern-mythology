@@ -452,7 +452,7 @@ func _build() -> void:
 			b.position = Vector3(0, 0.030, -0.050)
 			add_child(b)
 			_parts["bell"] = b
-			var bell := _lathe([[0.006, 0.0], [0.014, -0.006], [0.019, -0.026], [0.028, -0.050], [0.036, -0.060], [0.033, -0.061], [0.024, -0.048], [0.0, -0.020]], null, BRASS, true, 0.9)
+			var bell := _lathe([[0.006, 0.0], [0.014, -0.006], [0.019, -0.026], [0.028, -0.050], [0.036, -0.060], [0.033, -0.061], [0.024, -0.048], [0.0, -0.020]], null, BRASS, false, 0.9)
 			remove_child(bell)
 			b.add_child(bell)
 			var clap := _soft(Vector3(0.011, 0.011, 0.011), Vector3(0, -0.060, 0), Color(0.3, 0.22, 0.1), Vector3.ZERO, b)
