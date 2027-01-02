@@ -406,6 +406,9 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
   on top. It is a `.things.bin` and no `.set.bin`: real from every side, and a painting can still go over it later.
 - **Look at the bare model of every room, all four walls.** `PlaceProof` showed Jesse's room without its north wall: the pieces were picked by
   the middle of each, and a wall's middle lies outside the room's box. In the finished picture that wall was black and passed for night.
+- **Look at the first moment of every shot, not a picture every few seconds.** `StageFilm --stills DIR --at .03 --only 5,6,7` (one act at a time).
+  Seven cameras began inside a sign, a cooler door or somebody's hair, and a play-through with a picture every 7 s had shown none of them.
+- **A phone or a print in the hand**: camera 15 to 25 cm off, `near` .13 to .17, and `"fine": .45` on the shot, or the brush smears the writing.
 - **Night in a painted room**: a set's `"evening"` (`home` box, `dusk`, `gloom`, `lamps`, `all_over` for the walls as well) turns day paint into
   lamplight in the shader. A lamp is switched with the cue `{"lamp": 0, "level": 0, "over": .4}`. Divide a wall's colour by a neutral cell of the
   sheet, never by a dark one, or it goes blue.
