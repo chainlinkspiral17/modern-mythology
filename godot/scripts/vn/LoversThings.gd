@@ -147,9 +147,7 @@ func _build() -> void:
 		"driftwood":                           # a hand long, smooth, with a knot; lies along x, 0 its middle
 			_wood()
 		"towel":
-			_soft(Vector3(0.15, 0.030, 0.11), Vector3(0, 0.0, 0), Color(0.62, 0.50, 0.42))
-			_soft(Vector3(0.11, 0.036, 0.09), Vector3(0.02, 0.008, 0.01), Color(0.55, 0.28, 0.24), Vector3(0.1, 0.5, 0.1))
-			_soft(Vector3(0.09, 0.030, 0.10), Vector3(-0.03, 0.010, -0.01), Color(0.74, 0.67, 0.56), Vector3(-0.1, -0.4, 0.15))
+			_dishtowel()
 		"envelope_bunched", "envelope_hers", "envelope_open":      # upright, its face to +z
 			_envelope(kind)
 		"polaroid", "polaroid_waves":
@@ -371,7 +369,7 @@ func _old_tap() -> void:
 static var _bolts := {}
 func _bolt(name_: String) -> StandardMaterial3D:
 	if not _bolts.has(name_):
-		var base: Color = {"olive": Color(0.235, 0.225, 0.135), "plaid": Color(0.36, 0.13, 0.095), "oat": Color(0.60, 0.50, 0.37), "rust": Color(0.43, 0.20, 0.15), "moss": Color(0.22, 0.225, 0.14), "denim": Color(0.165, 0.20, 0.27)}[name_]
+		var base: Color = {"olive": Color(0.235, 0.225, 0.135), "plaid": Color(0.36, 0.13, 0.095), "oat": Color(0.60, 0.50, 0.37), "rust": Color(0.43, 0.20, 0.15), "moss": Color(0.22, 0.225, 0.14), "denim": Color(0.165, 0.20, 0.27), "towel": Color(0.62, 0.56, 0.45)}[name_]
 		var im := Image.create(256, 256, true, Image.FORMAT_RGB8)
 		var no := FastNoiseLite.new()
 		no.seed = name_.hash() % 1000
@@ -387,6 +385,8 @@ func _bolt(name_: String) -> StandardMaterial3D:
 					c = base.lerp(Color(0.055, 0.05, 0.055), 0.42 * dx + 0.42 * dy)
 					if absf(fx - 0.72) < 0.022 or absf(fy - 0.72) < 0.022:
 						c = c.lerp(Color(0.72, 0.62, 0.42), 0.55)
+				if name_ == "towel" and ((y > 196 and y < 212) or (y > 220 and y < 226) or (y > 30 and y < 36)):
+					c = Color(0.42, 0.14, 0.11)
 				var weave := (0.5 + 0.5 * sin(x * PI * 0.5 + (y % 2) * PI)) * 0.07 if name_ != "denim" else 0.10 * absf(sin((x + y) * PI * 0.25))
 				c = c * (0.92 + weave + 0.14 * no.get_noise_2d(x, y))
 				im.set_pixel(x, y, c)
@@ -394,6 +394,25 @@ func _bolt(name_: String) -> StandardMaterial3D:
 		_bolts[name_] = ImageTexture.create_from_image(im)
 	var m := _mat(Color.WHITE, _bolts[name_], 0.95, 0.08)
 	return m
+
+
+## the dishtowel in a fist: gathered where it is held (0), its two ends fallen apart under it
+func _dishtowel() -> void:
+	var m := _bolt("towel")
+	for e: Array in [[0.0, 0.235, 0.10, 0.3], [1.9, 0.175, -0.16, 2.1]]:
+		var turn: float = e[0]
+		var tall: float = e[1]
+		var lean: float = e[2]
+		var ph: float = e[3]
+		_surface(54, 16, func(u: float, v: float) -> Vector3:
+			var a := (u - 0.5) * 2.0
+			var open := smoothstep(0.0, 1.0, v)
+			var wide := lerpf(0.020, 0.082, open) * (1.0 + 0.10 * sin(v * 5.0 + ph))
+			var fold := sin(a * 11.0 + ph + v * 0.9) * lerpf(0.016, 0.020, open) + sin(a * 5.0 - ph) * 0.010 * open
+			var p := Vector3(a * wide, 0.022 * (1.0 - v) - tall * v * (1.0 - 0.10 * absf(sin(a * 2.3 + ph))), fold + 0.012 * sin(v * 4.0 + ph))
+			p.x += lean * v * v * 0.35
+			return p.rotated(Vector3.UP, turn), m)
+	_soft(Vector3(0.058, 0.050, 0.050), Vector3(0, 0.012, 0), Color(0.58, 0.52, 0.42))
 
 
 ## a coat on a hook: it hangs from its collar, its shoulders fallen, its cloth in long folds, its sleeves beside it
