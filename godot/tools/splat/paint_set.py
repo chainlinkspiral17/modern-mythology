@@ -193,7 +193,10 @@ def main():
     area = np.linalg.norm(np.cross(P[:, 1] - P[:, 0], P[:, 2] - P[:, 0]), axis=1) / 2; fix = json.load(open(a.fixes)) if a.fixes and os.path.exists(a.fixes) else {}; fix.update({'first': a.first} if a.first >= 0 else {}); marked(a, fix); gone = np.array([any(w in j['name'] for w in fix.get('drop', [])) for j in J]); keep = solid[obj] & (area > 1e-8) & (np.linalg.norm(P - home, axis=-1).max(1) < a_far)
     keep[keep] = set_fix.once(J, P[keep], obj[keep]); keep &= ~gone[obj]
     for b in fix.get('drop_box', []): keep &= ~((P > b[:3]) & (P < b[3:])).all((1, 2))
-    P, obj = P[keep], obj[keep]; prop = set_fix.boxes(fix.get('support', [])); P = np.concatenate([P, prop]); obj = np.r_[obj, np.full(len(prop), len(J))]; J.append(dict(name='Support', tris=len(prop), kind='solid', both=False)); both = np.r_[both, False]; say(len(prop) // 12, 'supports')
+    P, obj = P[keep], obj[keep]
+    for b in fix.get('nudge', []):           # two faces in one plane flicker: what lies whole in the box steps a few millimetres aside (roberts/fight.py finds them)
+        q = set_fix.named(J, obj, [b['of']]) & ((P > b['box'][:3]) & (P < b['box'][3:])).all((1, 2)); P = P.copy(); P[q] += np.array(b['by'], P.dtype); say('nudged %d corners of %s' % (q.sum() * 3, b['of']))
+    prop = set_fix.boxes(fix.get('support', [])); P = np.concatenate([P, prop]); obj = np.r_[obj, np.full(len(prop), len(J))]; J.append(dict(name='Support', tris=len(prop), kind='solid', both=False)); both = np.r_[both, False]; say(len(prop) // 12, 'supports')
     sky = a_far > 120 or any((View(a.views, v, (256, 144)).z > .98 * reach_of(a.views)).mean() > .001 for v in json.load(open(a.views + '/views.json')))
     if sky and not fix.get('no_sky') and not any('Sky_Dome' in j['name'] for j in J):          # outdoors, and a room whose window shows the sky: the painted sky, on a dome past everything
         R = 1.05 * a_far; el = np.radians(np.r_[-6, -2, np.linspace(1, 88, 15)]); az = np.linspace(0, 2 * np.pi, 49); g = home + R * np.stack([np.cos(el)[:, None] * np.sin(az), np.repeat(np.sin(el)[:, None], 49, 1), np.cos(el)[:, None] * np.cos(az)], -1)
@@ -321,6 +324,9 @@ def main():
     else: fill(a, rgb, sure, cell, place, own, c, nn, W, (np.linalg.norm(P.mean(1) - home, axis=1) < 60).astype('f')); say('the rest filled')
     for b in fix.get('unlit', []):                              # a lamp that was painted burning and is off in the scene: its light is taken out of the paint before a wall is painted anew ("unlit": [{"at", "reach", "much"}])
         for s in range(0, len(cell), 1 << 21): cc = cell[s:s + (1 << 21)]; Q, _ = place(cc); g = 1 - b['much'] * np.exp(-2 * ((Q - b['at']) ** 2).sum(1) / b['reach'] ** 2); w_ = g < .995; rgb[cc[w_]] = np.clip(rgb[cc[w_]] * g[w_, None] + .5, 0, 255).astype(np.uint8)
+    if fix.get('wear'):                                         # small things in clean stuff of their own (wear.py)
+        import wear
+        for b in fix['wear']: wear.wear(rgb, b, place, cell, nn, P, os.path.join(os.path.dirname(a.plates or a.fixes), 'plates'), say)
     for b in fix.get('copy', []): copy(rgb, b, place, cell, nn)
     for b in fix.get('plain', []): plain(rgb, b, place, cell, nn)
     for b in fix.get('bare', []): bare(rgb, b, place, cell, nn)
@@ -337,7 +343,7 @@ def main():
     P = set_fix.moved(P, J, obj, fix); part = np.full(len(P), -1)
     for i, g in enumerate(fix.get('swing', [])): part[obj < len(J)] = np.where(set_fix.named(J, obj[obj < len(J)], g['of']), i, part[obj < len(J)])
     if a.show: cv2.imwrite(a.show, cv2.resize(img, (W // 4, H // 4), interpolation=cv2.INTER_AREA)[..., ::-1]); np.save(a.show + '.sure.npy', sure[cell][::50])
-    save(a, P, at, img, W, H, part, fix.get('swing', [])); say('%.1f MB' % (os.path.getsize(a.out) / 1e6))
+    save(a, P, at, img, W, H, part, fix.get('swing', []), obj, [j['name'] for j in J], fix.get('touch')); say('%.1f MB' % (os.path.getsize(a.out) / 1e6))
 
 
 def fill(a, rgb, sure, cell, place, own, chart, nn, W, near_by, eyes=None):
@@ -537,7 +543,7 @@ def ground(img, a, P, own, place, cell, nn, home, W, H):
 FINEST = .0003      # metres: the coarsest step a corner may be rounded to
 
 
-def save(a, P, at, img, W, H, part, swing):
+def save(a, P, at, img, W, H, part, swing, obj=None, names=(), feels=None):
     root = np.sqrt(img.astype('f') / 255) * 255; mips = []; m = root; 
     while True:
         h, w = m.shape[:2]; p = np.pad(m, ((0, -h % 4), (0, -w % 4), (0, 0)), 'edge'); mips.append(bc1(p))
@@ -549,8 +555,11 @@ def save(a, P, at, img, W, H, part, swing):
     exact = bool(span.max() / 65535 > FINEST); key = np.concatenate([P.reshape(-1, 3).astype('<f4').view('u1').reshape(-1, 12), w5.view('u1').reshape(-1, 4)], 1) if exact else np.concatenate([q, w5], 1).view('u1').reshape(-1, 10); key = np.ascontiguousarray(key)
     _, first, idx = np.unique(key.view('V%d' % key.shape[1]).ravel(), return_index=True, return_inverse=True); v = q[first]; corners = P.reshape(-1, 3)[first].astype('<f4').tobytes() + (w5[first] / 65535).astype('<f4').tobytes() if exact else key[first].tobytes(); tri = idx.reshape(-1, 3).astype('<u4')
     # neighbours together, so that it packs small; what hangs loose at the end, each on its own
-    ok = (tri[:, 0] != tri[:, 1]) & (tri[:, 1] != tri[:, 2]) & (tri[:, 0] != tri[:, 2]); tri, part = tri[ok], part[ok]
-    o = np.lexsort((v[tri[:, 0], 1] >> 11, v[tri[:, 0], 2] >> 10, v[tri[:, 0], 0] >> 10, part)); tri, part = tri[o], part[o]; loose = [dict(name=g['name'], top=g['top'], start=int((part < i).sum()), tris=int((part == i).sum())) for i, g in enumerate(swing)]; body = corners + tri.tobytes() + b''.join(mips); head = dict(points=len(v), tris=len(tri), low=lo.tolist(), span=span.tolist(), wide=int(W), tall=int(H), mips=len(mips), raw=len(body)); head.update(dict(exact=True) if exact else {}); head.update(dict(loose=loose, still=int((part < 0).sum())) if loose else {}); j = json.dumps(head).encode()
+    ok = (tri[:, 0] != tri[:, 1]) & (tri[:, 1] != tri[:, 2]) & (tri[:, 0] != tri[:, 2]); tri, part = tri[ok], part[ok]; who = None if obj is None else np.asarray(obj)[ok]
+    o = np.lexsort((v[tri[:, 0], 1] >> 11, v[tri[:, 0], 2] >> 10, v[tri[:, 0], 0] >> 10, part)); tri, part = tri[o], part[o]; who = None if who is None else who[o]; loose = [dict(name=g['name'], top=g['top'], start=int((part < i).sum()), tris=int((part == i).sum())) for i, g in enumerate(swing)]; body = corners + tri.tobytes() + b''.join(mips); head = dict(points=len(v), tris=len(tri), low=lo.tolist(), span=span.tolist(), wide=int(W), tall=int(H), mips=len(mips), raw=len(body)); head.update(dict(exact=True) if exact else {}); head.update(dict(loose=loose, still=int((part < 0).sum())) if loose else {})
+    if a.hold and who is not None: np.savez_compressed(os.path.join(os.path.dirname(a.hold), 'who.npz'), who=who, names=np.array(names))
+    if feels and who is not None: import touch; head, body = touch.onto(head, body, who, names, feels)      # what each thing is like close up, and how it shines
+    j = json.dumps(head).encode()
     open(a.out, 'wb').write(b'MMP1' + struct.pack('<I', len(j)) + j + gzip.compress(body, 6))
 
 

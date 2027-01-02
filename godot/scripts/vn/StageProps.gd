@@ -10,6 +10,7 @@ const EmpressThings := preload("res://scripts/vn/EmpressThings.gd")
 const Ch1Things := preload("res://scripts/vn/Ch1Things.gd")
 const Ch2Things := preload("res://scripts/vn/Ch2Things.gd")
 const HierophantThings := preload("res://scripts/vn/HierophantThings.gd")
+const LoversThings := preload("res://scripts/vn/LoversThings.gd")
 const CITY := preload("res://assets/shaders/model_city.gdshader")
 
 
@@ -183,6 +184,8 @@ static func make(id: String) -> Node3D:
 		return Ch1Things.make(id)
 	if HierophantThings.knows(id):             # Major Arcana, chapter 5
 		return HierophantThings.make(id)
+	if LoversThings.knows(id):                 # Major Arcana, chapter 6
+		return LoversThings.make(id)
 	var n := Node3D.new()
 	match id:
 		"phone":                          # chipped, wires out, a screen that lights the face over it

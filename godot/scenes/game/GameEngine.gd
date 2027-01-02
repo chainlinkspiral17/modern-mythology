@@ -4224,7 +4224,12 @@ func _start_line_voice(n: Dictionary) -> void:
 	_vspan_cum = PackedFloat32Array([1.0])
 	var total_s: float = AudioMgr.voice_length()
 	var nodes: Array = _scene_data.get("nodes", [])
-	if total_s <= 0.0 or first < 0 or first >= nodes.size():
+	if total_s <= 0.0:
+		# (2027-01-02) a `pre` sound held the page for a voice that isn't there:
+		# AUTO-PLAY stood still on the knock for ever
+		_dlg.call("let_reveal")
+		return
+	if first < 0 or first >= nodes.size():
 		return
 	var kind: String = _s(n, "t")
 	var who: String = _s(n, "char")

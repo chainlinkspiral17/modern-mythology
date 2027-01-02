@@ -1,0 +1,3 @@
+import os; ROOT=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','..')); RB=os.environ.get('RB','.')      # RB: the work folder (orig/, plates/, fix.json, plates.json, things.npz)
+import cv2,numpy as np
+D=RB+'/plates/'; k=cv2.imread(D+'krunner.png').astype('f'); s=420; band=k[::-1][int(.03*s):int(.33*s)]; n,L=band.shape[:2]; w,h=int(round(2.46*s)),int(round(2.20*s)); y,x=np.mgrid[:h,:w].astype('f'); e=np.stack([x,w-1-x,y,h-1-y],-1); d=e.min(-1); a=np.where(e.argmin(-1)<2,y,x); f=lambda q,m: m-np.abs(np.mod(q,2*m)-m); ring=np.floor(d/n); vy=f(d,n-1.); vx=f(a+ring*211,L-1.); o=cv2.remap(band,vx.astype('f'),vy.astype('f'),cv2.INTER_LINEAR); cv2.imwrite(D+'drug.png',o.clip(0,255).astype(np.uint8)); cv2.imwrite(D+'drug.look.jpg',o)
