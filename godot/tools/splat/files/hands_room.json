@@ -1,11 +1,101 @@
 {
- "title": "The hands room",
+ "title": "Everyone's hands",
  "files": {
   "assets/3d/characters/heroes/hands/quentin_paul_live.glb": {
-   "size": 12441200,
-   "md5": "ff4ea987d46d0b749fe42a1be02c694b",
+   "size": 12441264,
+   "md5": "57ecd00c7e932b1f05882c35f9ef7800",
    "parts": 2,
-   "v": 4
+   "v": 5
+  },
+  "assets/3d/characters/heroes/hands/antonio_live.glb": {
+   "size": 11828348,
+   "md5": "659669a2e5b94d69e7d87bc7f1eae892",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/aunt_terry_live.glb": {
+   "size": 19661136,
+   "md5": "10e55fb6a60398cc9ba2640f659f045c",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/hands/dante_dambrosio_live.glb": {
+   "size": 12195060,
+   "md5": "b2ca0eb2ea0da252a6fb526d3750ea1f",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/dickens_dean_live.glb": {
+   "size": 11920652,
+   "md5": "352a0e518c44b385a8f19237d13fe137",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/elicia_live.glb": {
+   "size": 12918268,
+   "md5": "48fe865034b21160837c39bee038a56f",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/gloria_reyes_live.glb": {
+   "size": 13081808,
+   "md5": "75f727811d43a6210bc8f2097995817e",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/guest_karras_live.glb": {
+   "size": 13637296,
+   "md5": "0ad79b2efd1d8e9ddf57f99d80d5e80b",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/guest_phone_live.glb": {
+   "size": 11201688,
+   "md5": "78dea4c5c0d95c7f787cd50de964c5d1",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/guest_suit_live.glb": {
+   "size": 13958960,
+   "md5": "2e7e70c2220a9d29d7430df0711a5d46",
+   "parts": 3
+  },
+  "assets/3d/characters/heroes/hands/hector_live.glb": {
+   "size": 12943152,
+   "md5": "a8c0a5bdb053a447df3b5afebc08aa2f",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/jimmy_daigle_live.glb": {
+   "size": 13402884,
+   "md5": "0009e729ec2d8643f010ac7f78f690a3",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/john_frank_live.glb": {
+   "size": 12404156,
+   "md5": "12e68b9dd1f55093ab246d869b7805d6",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/mackenzie_live.glb": {
+   "size": 12486688,
+   "md5": "92320459343f1710c9aa2328f56e3a4b",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/maya_daigle_age7_live.glb": {
+   "size": 23425940,
+   "md5": "1f4375fa8f88dc7105e72e290d716351",
+   "parts": 4
+  },
+  "assets/3d/characters/heroes/hands/nicola_live.glb": {
+   "size": 12706888,
+   "md5": "91699b1c2ad0b8f65b27b431ec732163",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/philip_live.glb": {
+   "size": 12387964,
+   "md5": "1623c7b0ea019b13390cb4910b7db5c9",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/sammy_live.glb": {
+   "size": 12485288,
+   "md5": "e3cd7ce3c4449e77a1abb839a97794fd",
+   "parts": 2
+  },
+  "assets/3d/characters/heroes/hands/van_man_b_live.glb": {
+   "size": 14758340,
+   "md5": "53033855f8027a2858b0fbddeb3d98f7",
+   "parts": 3
   }
  }
 }
