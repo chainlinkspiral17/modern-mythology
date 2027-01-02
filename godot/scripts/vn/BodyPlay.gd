@@ -524,6 +524,10 @@ func step(delta: float) -> void:
 		_sk.set_bone_pose_rotation(_id[b], ((_rot[p] as Basis).inverse() * (_rot[b] as Basis)).get_rotation_quaternion())
 	_sk.set_bone_pose_position(_id["hips"], _pos["hips"] - _pos["root"])
 	for s: String in SIDES:
+		if _id.has("elbp_" + s):                       # the round of the shoulder: muscle and cloth gather on top of a raised arm, so it leaves the coat level with it
+			var heaps := smoothstep(0.5, 1.75, float(_high[s]))
+			for g_: Array in [["delt_", 0.007], ["deltb_", 0.023], ["arma_", 0.016]]:
+				_sk.set_bone_pose_position(_id[String(g_[0]) + s], (_rest[String(g_[0]) + s] as Vector3) - (_rest[String(_up[String(g_[0]) + s])] as Vector3) + Vector3(0.15 * (1.0 if s == "l" else -1.0), 1.0, 0.0) * float(g_[1]) * heaps)
 		if _id.has("elbp_" + s):
 			_sk.set_bone_pose_position(_id["elbp_" + s], (_rest["elbp_" + s] as Vector3) - (_rest["arm_" + s] as Vector3) + (_elbow_out[s] as Vector3))
 
@@ -740,6 +744,10 @@ func _arm(s: String, delta: float, breath: float, over: Basis, hips_q: Quaternio
 		var reach := ((n["at"] as Vector3) - (_rest[arm] as Vector3))
 		var cl := (chest * Basis.from_euler(Vector3(0, -x * clampf(reach.z, -0.2, 0.6) * 0.22, x * (0.012 * breath + clampf(reach.y + 0.35, 0.0, 0.6) * 0.35)))).get_rotation_quaternion()
 		clav = clav.slerp(cl, own * (1.0 - 0.75 * act_by if sure else 1.0))
+	# an arm that goes up takes its shoulder along: the first bit is the arm's own, after that about a quarter of it is the shoulder's. Without it the arm seems to hang from the ribs
+	if _id.has("elbp_" + s):                   # only the bodies whose shoulder joint is where it should be (tools/figure/hands/put_on.py)
+		_lifts[s] = lerpf(_lifts[s], LIFTS * maxf(0.0, float(_high[s]) - 0.42), 1.0 - exp(-9.0 * delta))
+		clav = (chest * Basis(Vector3(0, 0, 1), x * float(_lifts[s])) * chest.inverse()).get_rotation_quaternion() * clav
 	_put(sh, Basis(clav))
 	_put(arm, _rot[sh])
 	if own > 0.001:
@@ -794,6 +802,7 @@ func _arm(s: String, delta: float, breath: float, over: Basis, hips_q: Quaternio
 		curl = lerpf(curl, n["curl"], own)
 		_thumb[s] = lerpf(_thumb[s], float(order.get("thumb", 0.0)) * own, 1.0 - exp(-6.0 * delta) if not bool(order.get("at_once", false)) else 1.0)
 	_rot[arm] = Basis(f_arm)
+	_high[s] = (chest.inverse() * (Basis(f_arm) * ((_rest[fore] as Vector3) - (_rest[arm] as Vector3)))).normalized().angle_to(Vector3.DOWN)
 	_put(fore, Basis(f_fore))
 	# half the hand's roll is taken by the forearm
 	var rest_f := ((_rest["fing2_" + s] as Vector3) - (_rest[wrist] as Vector3)).normalized()
@@ -875,6 +884,9 @@ static func _about(q: Quaternion, ax: Vector3) -> float:
 	return wrapf(2.0 * atan2(Vector3(q.x, q.y, q.z).dot(ax), q.w), -PI, PI)
 
 
+const LIFTS := 0.26               ## of how far an arm is up, the shoulder's part
+var _high := {"l": 0.0, "r": 0.0}
+var _lifts := {"l": 0.0, "r": 0.0}
 var _elbow_out := {"l": Vector3.ZERO, "r": Vector3.ZERO}
 
 # three bones deal a bend out between two

@@ -4675,4 +4675,9 @@ and strange furniture at that. A fence in the house?" The paintings had carried 
   coat's side under it is cut clean and closed. The elbow needs its point: one more bone that stands out as the arm bends.
 - **A coat is two-sided**, so that a hairline gap shows cloth and not the wall behind him.
 - **White things need shape**: a plate at 0.88 was a flat white disc in this light, at 0.60 it is china.
+- **Look where the shoulder turns.** Andy, on the second round: "Shoulders look broken/sunken on 14." His arm turned 10.6 cm
+  under the top of the coat; a real joint sits about 7 under it, padding and all. Hanging arms hide that, an arm out to the side
+  then hangs from the armpit. `put_on.py` puts the joint right (`joint=`), and `BodyPlay` lifts the shoulder with the arm (a quarter
+  of its rise, past 24 degrees) and fills out the top of the sleeve. Check every body with both arms out sideways, from the front
+  and from behind, before its hands.
 
