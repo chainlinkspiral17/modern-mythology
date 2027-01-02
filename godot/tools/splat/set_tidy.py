@@ -17,6 +17,7 @@ import numpy as np, cv2
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from angle_tool import View
 from paint_set import bc1
+from set_read import corners
 T0 = time.time()
 def say(*a): print('%5.1f s ' % (time.time() - T0), *a, flush=True)
 
@@ -33,8 +34,8 @@ def unbc1(b, w, h):
 class Set:
     def __init__(self, path):
         f = open(path, 'rb').read(); assert f[:4] == b'MMP1'; n = struct.unpack('<I', f[4:8])[0]; self.h = json.loads(f[8:8 + n]); self.raw = bytearray(gzip.decompress(f[8 + n:])); h = self.h
-        v = np.frombuffer(self.raw, '<u2', h['points'] * 5).reshape(-1, 5); self.tri = np.frombuffer(self.raw, '<u4', h['tris'] * 3, h['points'] * 10).reshape(-1, 3); self.W, self.H = h['wide'], h['tall']
-        self.P = (np.array(h['low']) + np.array(h['span']) * v[:, :3] / 65535)[self.tri]; self.at = (v[:, 3:] / 65535 * [self.W, self.H])[self.tri]; o = h['points'] * 10 + h['tris'] * 12; w, t = self.W, self.H; self.mips = []
+        P, uv, wide = corners(h, self.raw); self.tri = np.frombuffer(self.raw, '<u4', h['tris'] * 3, h['points'] * wide).reshape(-1, 3); self.W, self.H = h['wide'], h['tall']
+        self.P = P[self.tri]; self.at = (uv * [self.W, self.H])[self.tri]; o = h['points'] * wide + h['tris'] * 12; w, t = self.W, self.H; self.mips = []
         for _ in range(h['mips']): s = ((w + 3) // 4) * ((t + 3) // 4) * 8; self.mips.append((o, s, w, t)); o += s; w, t = max(1, w // 2), max(1, t // 2)
         o, s, w, t = self.mips[0]; self.root = unbc1(bytes(self.raw[o:o + s]), w, t)[:t, :w]
         N = np.cross(self.P[:, 1] - self.P[:, 0], self.P[:, 2] - self.P[:, 0]); self.N = -N / np.maximum(np.linalg.norm(N, axis=1, keepdims=True), 1e-9)
