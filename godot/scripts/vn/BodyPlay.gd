@@ -21,6 +21,7 @@ extends RefCounted
 
 const SIDES := ["l", "r"]
 const MOTION := "res://assets/3d/motion/takes"
+const MOVES := "res://assets/3d/motion/moves"
 ## a hand that has something in it and stays where the model was made holding it
 const HOLDS := {"frasier_temple": "l", "dickens_dean": "l", "guest_karras": "l"}
 ## who moves how; a list is gone through, one after the other
@@ -161,6 +162,16 @@ static func _open() -> void:
 	_frames.resize(raw.size() / 2)
 	for i in _frames.size():
 		_frames[i] = raw.decode_s16(i * 2)
+	if FileAccess.file_exists(MOVES + ".json"):      # whole moves, for HandPlay.gd (tools/figure/moves.py)
+		var more: Dictionary = (JSON.parse_string(FileAccess.get_file_as_string(MOVES + ".json")) as Dictionary)["takes"]
+		var also := FileAccess.get_file_as_bytes(MOVES + ".bin")
+		var from := _frames.size()
+		_frames.resize(from + also.size() / 2)
+		for i in also.size() / 2:
+			_frames[from + i] = also.decode_s16(i * 2)
+		for n: String in more:
+			more[n]["at"] = int(more[n]["at"]) + from
+			_takes[n] = more[n]
 
 
 # which way a bone lies at rest, from the joint that follows it
@@ -180,7 +191,7 @@ func _frame_of(name: String, t: float) -> Array:
 	var k: Dictionary = _takes[name]
 	var n := int(k["n"])
 	var wide := int(k["wide"])
-	var f := fposmod(t * 30.0, float(n))
+	var f := clampf(t * 30.0, 0.0, n - 1.001) if k.has("once") else fposmod(t * 30.0, float(n))
 	var i := int(f) % n
 	var u := f - floorf(f)
 	var a := int(k["at"]) + i * wide
@@ -206,6 +217,59 @@ static func _mix(a: Array, b: Array, u: float) -> Array:
 	for j in (a[0] as Array).size():
 		q.append((a[0][j] as Quaternion).slerp(b[0][j], u))
 	return [q, (a[1] as Vector3).lerp(b[1], u), (a[2] as Vector3).lerp(b[2], u), (a[3] as Vector3).lerp(b[3], u), lerpf(a[4], b[4], u), lerpf(a[5], b[5], u)]
+
+
+## one frame of a whole move; for a left hand that does what a right one did, the other way round
+func moment(name: String, t: float, mirrored := false) -> Array:
+	if _as.is_empty():
+		for b: String in _bones:
+			_as.append(_fit(b))
+	var a := _frame_of(name, t)
+	if not mirrored:
+		return a
+	var q: Array[Quaternion] = []
+	for j in (a[0] as Array).size():
+		var n := String(_bones[j])
+		var o: Quaternion = a[0][_bones.find(n.left(-1) + ("r" if n.ends_with("_l") else "l")) if n.ends_with("_l") or n.ends_with("_r") else j]
+		q.append(Quaternion(o.x, -o.y, -o.z, o.w))
+	var x := Vector3(-1, 1, 1)
+	return [q, (a[1] as Vector3) * x, (a[3] as Vector3) * x, (a[2] as Vector3) * x, a[5], a[4]]
+
+
+static func between(a: Array, b: Array, u: float) -> Array:
+	return _mix(a, b, u)
+
+
+## where that recorded person's hand would be if it were this one's, sitting or standing as this one does:
+## [the wrist and how the hand faces, which way the elbow points]. Nothing in it breathes or sways, so it can be counted on
+func natural(fr: Array, s: String) -> Array:
+	var x := 1.0 if s == "l" else -1.0
+	var j0 := 5 if s == "l" else 9
+	var un := (fr[0][0] as Quaternion).inverse()
+	var spine := Basis(un * (fr[0][1] as Quaternion))
+	var chest := Basis(un * (fr[0][2] as Quaternion))
+	var at: Vector3 = Vector3(0, _seat + 0.085, 0) if seat >= 0.0 else _rest["hips"]
+	at += (_rest["spine"] as Vector3) - (_rest["hips"] as Vector3)
+	at += spine * ((_rest["chest"] as Vector3) - (_rest["spine"] as Vector3))
+	at += chest * ((_rest["clav_" + s] as Vector3) - (_rest["chest"] as Vector3))
+	at += Basis(un * (fr[0][j0] as Quaternion)) * ((_rest["arm_" + s] as Vector3) - (_rest["clav_" + s] as Vector3))
+	var sh := at
+	at += Basis(un * (fr[0][j0 + 1] as Quaternion) * (_as[j0 + 1] as Quaternion)) * ((_rest["fore_" + s] as Vector3) - (_rest["arm_" + s] as Vector3))
+	var el := at
+	var fore := un * (fr[0][j0 + 2] as Quaternion) * (_as[j0 + 2] as Quaternion)
+	at += Basis(fore) * ((_rest["hand_" + s] as Vector3) - (_rest["fore_" + s] as Vector3))
+	var h := Basis(fore.slerp(un * (fr[0][j0 + 3] as Quaternion) * (_as[j0 + 3] as Quaternion), 0.8))
+	var f: Vector3 = ((_rest["fing2_" + s] as Vector3) - (_rest["hand_" + s] as Vector3)).normalized()
+	var p := Vector3(-x, 0, -0.1)
+	p = (p - f * p.dot(f)).normalized()
+	var line := (at - sh).normalized()
+	var pole := el - sh
+	pole = (pole - line * pole.dot(line)).normalized()
+	return [Transform3D(h * Basis(f.cross(p), f, p), at), pole, line]
+
+
+var act: Array = []                ## the move the back and the shoulders take part in (HandPlay.gd): one frame of it
+var act_by := 0.0                  ## and how much they do
 
 
 # what a layer shows now: its list of takes, each played a while, one melting into the next
@@ -282,11 +346,17 @@ func _on_thigh(s: String, x: float) -> Dictionary:
 	var along := (knee - hip).normalized()
 	var over_it := (Vector3.UP - along * along.y).normalized()
 	var o := {"at": hip.lerp(knee, 0.52) + over_it * 0.105 - Vector3(0.015 * x, 0, 0), "fingers": along - over_it * 0.30 + Vector3(-0.22 * x, 0, 0), "palm": -over_it + Vector3(-0.15 * x, 0, 0), "curl": 0.22, "elbow": Vector3(0.55 * x, -0.2, -0.8)}
-	if hangs:                                  # a whole hand lies there: its heel, its palm, and the fingers over the round of the leg
+	if hangs:                                  # a whole hand lies there: its palm, and the fingers over the round of the leg (grips.py, "thigh")
+		var h := Fingers.real_hold("thigh", s)
+		var y := (over_it + Vector3(0.30 * x, 0, 0)).normalized()      # a little to the outside of it
+		y = (y - along * y.dot(along)).normalized()
+		var leg := Basis(y.cross(-along), y, -along) * Basis(Vector3.UP, 0.10 * x)
+		var b := leg * (h["basis"] as Basis).inverse()
+		var at := hip.lerp(knee, 0.54) + over_it * 0.016
 		o["pose"] = "thigh"
-		o["at"] = hip.lerp(knee, 0.50) + over_it * 0.112 - Vector3(0.005 * x, 0, 0)
-		o["fingers"] = along - over_it * 0.20 + Vector3(-0.20 * x, 0, 0)
-		o["palm"] = -over_it + Vector3(-0.05 * x, 0, 0)
+		o["at"] = at - b * (h["at"] as Vector3) * Fingers.span(_sk, s)
+		o["fingers"] = b.y
+		o["palm"] = b.z
 	return o
 
 
@@ -399,6 +469,15 @@ func step(delta: float) -> void:
 		for j in range(1, 13):
 			var there: Quaternion = (sg[0] as Quaternion).inverse() * (sg[j] as Quaternion)
 			up[j] = up[j].slerp(there, _speaks * clampf(big if j >= 5 else 0.85, 0.0, 1.0))
+	if act_by > 0.001 and not act.is_empty():     # a hand that is at something has its back and its shoulders with it
+		var ag: Array = act[0]
+		var un := (ag[0] as Quaternion).inverse()
+		for j: int in [1, 2, 3, 4, 5, 9]:
+			var there := un * (ag[j] as Quaternion)
+			if act.size() > 6:                 # how far that person's back had gone from how it stood, laid over how this one sits
+				var rg: Array = act[6][0]
+				there = there * ((rg[0] as Quaternion).inverse() * (rg[j] as Quaternion)).inverse() * up[j]
+			up[j] = up[j].slerp(there, act_by * (0.6 if j in [3, 4] else 1.0))
 	# weight, breath, and what it is told to do with its back
 	var breath := sin(t * 1.25)
 	var lean_q := func(k: float, y: float, z: float) -> Quaternion: return Quaternion.from_euler(Vector3(_lean.y * k, _turn * y + _gaze.y * y * 0.32, -_lean.x * z))
@@ -444,6 +523,9 @@ func step(delta: float) -> void:
 		var p: String = _up[b]
 		_sk.set_bone_pose_rotation(_id[b], ((_rot[p] as Basis).inverse() * (_rot[b] as Basis)).get_rotation_quaternion())
 	_sk.set_bone_pose_position(_id["hips"], _pos["hips"] - _pos["root"])
+	for s: String in SIDES:
+		if _id.has("elbp_" + s):
+			_sk.set_bone_pose_position(_id["elbp_" + s], (_rest["elbp_" + s] as Vector3) - (_rest["arm_" + s] as Vector3) + (_elbow_out[s] as Vector3))
 
 
 ## how a part of the back lies, in bed: from flat to sitting up
@@ -657,7 +739,7 @@ func _arm(s: String, delta: float, breath: float, over: Basis, hips_q: Quaternio
 	if own > 0.001:
 		var reach := ((n["at"] as Vector3) - (_rest[arm] as Vector3))
 		var cl := (chest * Basis.from_euler(Vector3(0, -x * clampf(reach.z, -0.2, 0.6) * 0.22, x * (0.012 * breath + clampf(reach.y + 0.35, 0.0, 0.6) * 0.35)))).get_rotation_quaternion()
-		clav = clav.slerp(cl, own)
+		clav = clav.slerp(cl, own * (1.0 - 0.75 * act_by if sure else 1.0))
 	_put(sh, Basis(clav))
 	_put(arm, _rot[sh])
 	if own > 0.001:
@@ -752,6 +834,11 @@ func _arm(s: String, delta: float, breath: float, over: Basis, hips_q: Quaternio
 		for g_: Array in [["delt_", 0.34, 0.08], ["deltb_", 0.67, 0.18], ["arma_", 1.0, 0.32], ["armb_", 1.0, 0.7]]:
 			_put(String(g_[0]) + s, Basis(sq * Quaternion.IDENTITY.slerp(swung, g_[1]) * Quaternion(up_ax, r2 * float(g_[2]))))
 		_between(arm, fore, ["elba_", "elbb_", "elbc_"], s)
+		if _id.has("elbp_" + s):               # the point of the elbow: the bone under the cloth stands out more, the further the arm is bent
+			_put("elbp_" + s, _rot["elbb_" + s])
+			var b_up := (_rot[arm] as Basis) * ((_rest[fore] as Vector3) - (_rest[arm] as Vector3)).normalized()
+			var b_on := (_rot[fore] as Basis) * ax
+			_elbow_out[s] = (_rot[arm] as Basis).inverse() * (b_up - b_on) * 0.0125 * smoothstep(0.35, 1.9, b_up.angle_to(b_on))
 	var line := Vector3(-x, 0, -0.1).cross(rest_f).normalized()     # knuckles bend toward the palm about this
 	if _id.has("wri_" + s):                   # half of what the wrist bends, for the skin round it (Fingers.gd, the real hands)
 		var mid_ := (fr * Basis(ax, roll * 0.78)).get_rotation_quaternion()
@@ -787,6 +874,8 @@ static func _closed(curl: float) -> Dictionary:
 static func _about(q: Quaternion, ax: Vector3) -> float:
 	return wrapf(2.0 * atan2(Vector3(q.x, q.y, q.z).dot(ax), q.w), -PI, PI)
 
+
+var _elbow_out := {"l": Vector3.ZERO, "r": Vector3.ZERO}
 
 # three bones deal a bend out between two
 func _between(a: String, b: String, three: Array, s: String) -> void:

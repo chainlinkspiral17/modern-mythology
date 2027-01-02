@@ -43,6 +43,11 @@ static func shape(p: Variant) -> Dictionary:
 	return out_
 
 
+## a shape between two that are known by name
+static func mix_real(a: String, b: String, k: float) -> Dictionary:
+	return mix(shape(a), shape(b), k)
+
+
 static func _shape_old(p: Variant) -> Dictionary:
 	if p is String and not (_open()["poses"] as Dictionary).has(p) and (_open()["real"] as Dictionary).has(p):      # a shape only the real hands know: near enough for the others
 		var r: Dictionary = _open()["real"][p]

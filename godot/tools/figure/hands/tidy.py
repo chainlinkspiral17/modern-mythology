@@ -26,3 +26,10 @@ def over(b,bad,src,step,say=print,grow=5):
     put_back(g,im,I); say('painted over',len(y),'spots, cloth found %.3f m off at most'%d.max())
     nt=mat.get('normalTexture')
     if nt: ni,N=picture(g,nt['index']); s=h/N.shape[0]; yy,xx=(y/s).astype(int),(x/s).astype(int); N[yy,xx]=(255,128,128); put_back(g,ni,N)
+
+def specks(b,keep,base,say=print,far=50):
+    """single bright dots on a dark coat, where its picture had something else beside it: filled with what lies round them. keep: triangles to look at"""
+    g=b.g; mat=g.J['materials'][b.q['material']]; im,I=picture(g,mat['pbrMetallicRoughness']['baseColorTexture']['index']); h,w=I.shape[:2]; uv=np.mod(b.U,1.0)*[w,h]; F=b.F[keep]; a,c,e=uv[F[:,0]],uv[F[:,1]],uv[F[:,2]]; ok=(np.abs(a-c)<w/8).all(1)&(np.abs(a-e)<w/8).all(1); on=np.zeros((h,w),'u1')
+    for t in np.stack([a,c,e],1)[ok]: cv2.fillConvexPoly(on,np.round(t).astype(np.int32),1)
+    on=cv2.dilate(on,np.ones((3,3),'u1')); bad=((np.abs(I.astype(int)-np.asarray(base).astype(int)).max(2)>far)&(on>0)).astype('u1'); bad=cv2.dilate(bad,np.ones((5,5),'u1'))*1
+    I=cv2.inpaint(I,bad,4,cv2.INPAINT_TELEA); put_back(g,im,I); say('bright dots filled on the coat:',int(bad.sum()),'of',int(on.sum()))
