@@ -1,0 +1,479 @@
+extends "res://scripts/vn/Ch1Things.gd"
+## LoversThings — what people handle in chapter 6 of Major Arcana (draft 1, 2027-01-01): Philip's pipe wrench and the drop that falls whatever he does,
+## the World's Okayest Weaver mug, the coffee pot, the casserole nobody discusses, a piece of driftwood, the envelope and the photograph with its two
+## faces (hands in his pockets; waving), the screen door, and the station wagon whose back door opens.
+## StageProps.make() asks here for every name it doesn't know itself. Pictures and the wagon are on the Drive, never in the repo.
+##
+## The photograph is one card: "polaroid" has the brother's hands in his pockets, "polaroid_waves" has him waving, and both say "He waved." on the back.
+
+const NAMES := ["pipe_wrench", "drip", "drip_fast", "weaver_mug", "weaver_mug_full", "weaver_mug_half", "percolator", "percolator_pours", "casserole", "driftwood", "towel", "door_light", "hall_coats", "back_coats",
+	"envelope_bunched", "envelope_hers", "envelope_open", "polaroid", "polaroid_waves", "roberts_screen", "roberts_screen_opens", "roberts_screen_open", "roberts_screen_shuts", "brown_bird", "toolbox_red", "curb_shade"]
+const WAGONS := ["roberts_wagon", "roberts_wagon_opens", "roberts_wagon_open", "roberts_wagon_shuts"]
+const PIC := "res://assets/3d/splats/%s.webp"
+const SCRIPT_ := "res://resources/fonts/Caveat-Variable.ttf"
+const DOOR_S := 0.85
+const DROP_S := 2.3
+const SHUT_AT := 0.0
+const HINGE := Vector3(-0.90, 0.0, 0.07)          # the wagon's back door on the curb's side: where it hangs, as the file has it
+
+static func knows(id: String) -> bool:
+	return id in NAMES or (id in WAGONS and FileAccess.file_exists("res://assets/3d/splats/wagon.car.bin"))
+
+
+static func make(id: String) -> Node3D:
+	var n: Node3D = load("res://scripts/vn/LoversThings.gd").new()
+	n.set("kind", id)
+	n.call("_build")
+	return n
+
+
+func _pic(name_: String) -> Texture2D:
+	var im := Image.new()
+	if not FileAccess.file_exists(PIC % name_) or im.load(PIC % name_) != OK:
+		return null
+	im.generate_mipmaps()
+	return ImageTexture.create_from_image(im)
+
+
+func _build() -> void:
+	match kind:
+		"pipe_wrench":                         # upright: its jaws to +y, its flat sides to ±z; 0 where a hand has it
+			var iron := Color(0.27, 0.12, 0.085)
+			var steel := Color(0.34, 0.33, 0.32)
+			_soft(Vector3(0.026, 0.215, 0.013), Vector3(0, -0.022, 0), iron)
+			_soft(Vector3(0.013, 0.170, 0.018), Vector3(0, -0.020, 0), iron.darkened(0.25))
+			_rod(0.0055, 0.0055, 0.0145, Vector3(0, -0.113, 0), Color(0.05, 0.04, 0.04), Vector3(PI * 0.5, 0, 0))
+			_soft(Vector3(0.042, 0.050, 0.020), Vector3(0.002, 0.100, 0), iron)
+			_box(Vector3(0.014, 0.085, 0.012), Vector3(-0.010, 0.140, 0), steel)
+			_soft(Vector3(0.048, 0.020, 0.018), Vector3(0.010, 0.181, 0), steel)
+			_soft(Vector3(0.018, 0.026, 0.017), Vector3(0.029, 0.170, 0), steel)
+			_soft(Vector3(0.036, 0.014, 0.018), Vector3(0.012, 0.126, 0), steel.lightened(0.08))
+			for i in 5:
+				_box(Vector3(0.003, 0.003, 0.0165), Vector3(0.002 + i * 0.0062, 0.1335, 0), steel.darkened(0.35), Vector3(0, 0, PI * 0.25))
+				_box(Vector3(0.003, 0.003, 0.0165), Vector3(0.000 + i * 0.0062, 0.1705, 0), steel.darkened(0.35), Vector3(0, 0, PI * 0.25))
+			_rod(0.0125, 0.0125, 0.014, Vector3(-0.010, 0.112, 0), steel.darkened(0.2), Vector3.ZERO, null, 0.4, 0.7)
+			for i in 10:
+				var a := TAU * i / 10.0
+				_box(Vector3(0.0022, 0.014, 0.0022), Vector3(-0.010 + cos(a) * 0.0125, 0.112, sin(a) * 0.0125), steel.darkened(0.4))
+		"hall_coats":                          # what hangs by the front door: 0 is on the wall under the middle hook, they face -x
+			for c: Array in [[-0.44, "olive", 0.80, 0.95, 1], [0.02, "plaid", 0.70, 0.90, 2], [0.45, "oat", 0.66, 0.84, 3]]:
+				_garment(Vector3(-0.075, 0.0, c[0]), -PI * 0.5, c[1], c[2], c[3], c[4])
+		"back_coats":                          # and by the garden door: these face +x
+			for c: Array in [[-0.44, "rust", 0.72, 0.90, 4], [0.0, "moss", 0.78, 0.94, 5], [0.45, "denim", 0.62, 0.86, 6]]:
+				_garment(Vector3(0.075, 0.0, c[0]), PI * 0.5, c[1], c[2], c[3], c[4])
+		"door_light":                          # the morning through the screen door, a soft grid on the floor: 0 is the sill, it falls into the house (-z) and a little west
+			var lit := ShaderMaterial.new()
+			lit.shader = Shader.new()
+			lit.shader.code = "shader_type spatial; render_mode unshaded, blend_add, depth_draw_never, shadows_disabled;\nvoid fragment() { vec2 q = UV; float e = smoothstep(0.0, 0.05, q.x) * smoothstep(1.0, 0.95, q.x) * smoothstep(0.0, 0.03, q.y) * smoothstep(1.0, 0.72, q.y); float far = 0.25 + 1.6 * q.y; float rail = smoothstep(0.018, 0.030 + 0.02 * q.y, abs(q.y - 0.36)); vec2 m = q * vec2(26.0, 58.0); vec2 f = abs(fract(m) - 0.5); vec2 w = fwidth(m); vec2 g = smoothstep(vec2(0.30) - w, vec2(0.42) + w, f); float mesh = mix(1.0, 1.0 - 0.55 * max(g.x, g.y), clamp(1.2 - 2.0 * max(w.x, w.y), 0.0, 1.0)); ALBEDO = vec3(1.0, 0.76, 0.44) * 0.30 * e * rail * mesh / far; }"
+			var at := PackedVector3Array([Vector3(-0.37, 0, 0), Vector3(0.37, 0, 0), Vector3(-0.72, 0, -2.3), Vector3(0.12, 0, -2.3)])
+			var uv := PackedVector2Array([Vector2(0, 0), Vector2(1, 0), Vector2(0, 1), Vector2(1, 1)])
+			var a := []
+			a.resize(Mesh.ARRAY_MAX)
+			a[Mesh.ARRAY_VERTEX] = at
+			a[Mesh.ARRAY_TEX_UV] = uv
+			a[Mesh.ARRAY_INDEX] = PackedInt32Array([0, 1, 2, 1, 3, 2, 0, 2, 1, 1, 2, 3])
+			var mesh := ArrayMesh.new()
+			mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, a)
+			var n := MeshInstance3D.new()
+			n.mesh = mesh
+			n.material_override = lit
+			n.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+			add_child(n)
+		"drip", "drip_fast":                   # 0 is the lip of the tap; it gathers, hangs, lets go, and rings in the basin .34 below
+			var b := SphereMesh.new()
+			b.radius = 0.5
+			b.height = 1.0
+			b.radial_segments = 20
+			b.rings = 12
+			var drop := _add(b, _clear(Color(0.86, 0.90, 0.92, 0.62), 0.95, 6), Vector3.ZERO)
+			_parts["drop"] = drop
+			var ring := TorusMesh.new()
+			ring.inner_radius = 0.92
+			ring.outer_radius = 1.0
+			ring.rings = 40
+			ring.ring_segments = 6
+			_parts["ring"] = _add(ring, _clear(Color(0.94, 0.96, 0.96, 0.5), 0.8, 6), Vector3(0, -0.34, 0))
+			_drop(0.0)
+		"weaver_mug", "weaver_mug_full", "weaver_mug_half":        # standing on y = 0, its ear to +x, the words to ±z
+			_ground(0.090, 0.090, 0.5)
+			var glaze := _pic("v5_weaver_mug")
+			var skin := _mat(Color.WHITE if glaze != null else Color(0.84, 0.80, 0.72), glaze, 0.28, 0.55)
+			_surface(64, 12, func(u: float, v: float) -> Vector3:
+				var a := u * TAU
+				var r := 0.0420 + 0.0010 * (1.0 - v) - 0.0035 * pow(v, 6.0)
+				return Vector3(-cos(a) * r, 0.1005 * (1.0 - v), sin(a) * r), skin)
+			_lathe([[0.0430, 0.1005], [0.0418, 0.1025], [0.0398, 0.1005], [0.0385, 0.050], [0.0370, 0.006], [0.0, 0.006]], null, Color(0.80, 0.76, 0.68), false, 0.5)
+			_tube([Vector3(0.0405, 0.083, 0), Vector3(0.060, 0.084, 0), Vector3(0.073, 0.068, 0), Vector3(0.073, 0.046, 0), Vector3(0.061, 0.028, 0), Vector3(0.0405, 0.024, 0)], 0.0062, 0.0055, Color(0.82, 0.78, 0.70), 0.5)
+			if kind != "weaver_mug":
+				var up := 0.090 if kind == "weaver_mug_full" else 0.055
+				_rod(0.0388, 0.0388, 0.0012, Vector3(0, up, 0), Color(0.085, 0.040, 0.020), Vector3.ZERO, null, 0.08, 0.7)
+				load("res://scripts/vn/StageProps.gd")._steam(self, Vector3(0, 0.165, 0), Vector2(0.085, 0.13), 0.40)
+		"percolator", "percolator_pours":      # the steel pot from beside the stove, standing on y = 0: its handle to +x, its spout to -x
+			_ground(0.13, 0.13, 0.6)
+			var tin := Color(0.46, 0.43, 0.39)
+			for m: MeshInstance3D in [_lathe([[0.0, 0.0], [0.060, 0.0], [0.063, 0.006], [0.060, 0.060], [0.054, 0.120], [0.047, 0.168], [0.049, 0.172]], null, tin, false, 0.9), _lathe([[0.050, 0.172], [0.049, 0.180], [0.034, 0.196], [0.015, 0.203], [0.0, 0.204]], null, tin, false, 0.9)]:
+				(m.material_override as StandardMaterial3D).metallic = 0.55
+				(m.material_override as StandardMaterial3D).roughness = 0.30
+			_soft(Vector3(0.020, 0.022, 0.020), Vector3(0, 0.214, 0), Color(0.05, 0.04, 0.035))
+			_tube([Vector3(-0.053, 0.060, 0), Vector3(-0.078, 0.082, 0), Vector3(-0.088, 0.120, 0), Vector3(-0.104, 0.158, 0)], 0.0125, 0.0070, tin, 0.9)
+			_tube([Vector3(0.050, 0.160, 0), Vector3(0.080, 0.168, 0), Vector3(0.100, 0.150, 0), Vector3(0.102, 0.096, 0), Vector3(0.094, 0.052, 0)], 0.0095, 0.0080, Color(0.055, 0.045, 0.04), 0.35)
+		"casserole":                           # foil over it, pressed back down by somebody's fingers
+			_ground(0.34, 0.25, 0.7)
+			_lathe_box(0.160, 0.112, 0.072, Color(0.40, 0.235, 0.165))
+			for s in [-1.0, 1.0]:
+				_soft(Vector3(0.040, 0.016, 0.100), Vector3(s * 0.172, 0.056, 0), Color(0.38, 0.225, 0.16))
+			_foil()
+		"driftwood":                           # a hand long, smooth, with a knot; lies along x, 0 its middle
+			_wood()
+		"towel":
+			_soft(Vector3(0.15, 0.030, 0.11), Vector3(0, 0.0, 0), Color(0.62, 0.50, 0.42))
+			_soft(Vector3(0.11, 0.036, 0.09), Vector3(0.02, 0.008, 0.01), Color(0.55, 0.28, 0.24), Vector3(0.1, 0.5, 0.1))
+			_soft(Vector3(0.09, 0.030, 0.10), Vector3(-0.03, 0.010, -0.01), Color(0.74, 0.67, 0.56), Vector3(-0.1, -0.4, 0.15))
+		"envelope_bunched", "envelope_hers", "envelope_open":      # upright, its face to +z
+			_envelope(kind)
+		"polaroid", "polaroid_waves":
+			_photograph("v5_polaroid" if kind == "polaroid" else "v5_polaroid_waves")
+		"roberts_screen", "roberts_screen_opens", "roberts_screen_open", "roberts_screen_shuts":      # the porch door as he painted it: 0 its hinge at the floor, shut it reaches to +x; it opens onto the porch
+			var leaf := Node3D.new()
+			add_child(leaf)
+			_parts["leaf"] = leaf
+			var green := Color(0.215, 0.245, 0.185)
+			for x: float in [0.047, 0.773]:
+				_box(Vector3(0.094, 2.02, 0.030), Vector3(x, 1.02, 0), green, Vector3.ZERO, leaf)
+			for y: Array in [[0.085, 0.15], [0.885, 0.11], [1.985, 0.09]]:
+				_box(Vector3(0.632, float(y[1]), 0.030), Vector3(0.41, float(y[0]), 0), green, Vector3.ZERO, leaf)
+			for s: float in [-1.0, 1.0]:
+				_box(Vector3(0.892, 0.062, 0.020), Vector3(0.41, 0.495, s * 0.0035), green.darkened(0.06), Vector3(0, 0, s * 0.785), leaf)
+			var net := _clear(Color(0.16, 0.155, 0.14, 0.34), 0.1, 5)
+			net.roughness = 0.95
+			for y: Array in [[0.16, 0.83], [0.94, 1.94]]:
+				var q := QuadMesh.new()
+				q.size = Vector2(0.632, float(y[1]) - float(y[0]))
+				_add(q, net, Vector3(0.41, (float(y[0]) + float(y[1])) * 0.5, -0.004), Vector3.ZERO, leaf)
+			for s: float in [-1.0, 1.0]:
+				_tube([Vector3(0.775, 1.07, s * 0.014), Vector3(0.775, 1.065, s * 0.050), Vector3(0.775, 0.955, s * 0.050), Vector3(0.775, 0.950, s * 0.014)], 0.0065, 0.0065, Color(0.10, 0.09, 0.08), 0.5, leaf)
+			for y: float in [0.25, 1.05, 1.80]:
+				_rod(0.008, 0.008, 0.085, Vector3(-0.004, y, 0.014), Color(0.13, 0.12, 0.11), Vector3.ZERO, leaf)
+			leaf.rotation.y = SCREEN_WIDE if kind in ["roberts_screen_open", "roberts_screen_shuts"] else 0.0
+		"brown_bird":                          # nobody can say what kind
+			_bird_small()
+		"roberts_wagon", "roberts_wagon_opens", "roberts_wagon_open", "roberts_wagon_shuts":
+			var how := kind
+			kind = "wagon"
+			_car("res://assets/3d/splats/wagon.car.bin")
+			var door: Node3D = load("res://scripts/vn/LoversThings.gd").new()
+			door.set("kind", "wagon")
+			door.call("_car_door")
+			door.position = HINGE
+			add_child(door)
+			_parts["door"] = door
+			for m: ShaderMaterial in _coat + (door.get("_coat") as Array):
+				m.set_shader_parameter("sun_light", Vector3(1.0, 0.86, 0.64))
+				m.set_shader_parameter("haze", Vector4(0.95, 0.84, 0.62, 0.0012))
+			_parts["how"] = how
+			door.rotation.y = 1.08 if how in ["roberts_wagon_open", "roberts_wagon_shuts"] else 0.0
+
+const SCREEN_WIDE := 1.30
+
+func _car_door() -> void:
+	_car("res://assets/3d/splats/wagon_door.car.bin")
+	for n: Node in get_children():            # its shadows are the car's
+		if n is MeshInstance3D and (n as MeshInstance3D).mesh is PlaneMesh:
+			n.queue_free()
+			_parts.erase("thrown")
+		elif n is Node3D:
+			(n as Node3D).position = -HINGE
+
+
+func _clear(color: Color, gloss := 0.6, ahead := 5) -> StandardMaterial3D:
+	var m := _mat(color, null, 0.08, gloss)
+	m.depth_draw_mode = BaseMaterial3D.DEPTH_DRAW_DISABLED
+	m.cull_mode = BaseMaterial3D.CULL_DISABLED
+	m.render_priority = ahead
+	return m
+
+
+## a dish with round corners, open above
+func _lathe_box(w: float, d: float, tall: float, color: Color) -> void:
+	_surface(40, 7, func(u: float, v: float) -> Vector3:
+		var a := u * TAU
+		var k := pow(pow(absf(cos(a)), 5.0) + pow(absf(sin(a)), 5.0), -0.2)
+		var r := lerpf(0.86, 1.0, pow(v, 0.6))
+		return Vector3(cos(a) * k * w * r, v * tall, sin(a) * k * d * r), _mat(color, null, 0.35, 0.6), true)
+
+
+## any bent sheet: f(u, v) says where each spot of it is
+func _surface(nu: int, nv: int, f: Callable, m: Material, round_ := false, at := Vector3.ZERO) -> MeshInstance3D:
+	var st := SurfaceTool.new()
+	st.begin(Mesh.PRIMITIVE_TRIANGLES)
+	for i in nu:
+		for k in nv:
+			for q: Vector2i in [Vector2i(0, 0), Vector2i(1, 0), Vector2i(1, 1), Vector2i(0, 0), Vector2i(1, 1), Vector2i(0, 1)]:
+				var u := float((i + q.x) % nu if round_ else i + q.x) / nu
+				var v := float(k + q.y) / nv
+				st.set_uv(Vector2(float(i + q.x) / nu, v))
+				st.set_smooth_group(0)
+				st.add_vertex(f.call(u, v))
+	st.index()
+	st.generate_normals()
+	if m is StandardMaterial3D:
+		(m as StandardMaterial3D).cull_mode = BaseMaterial3D.CULL_DISABLED
+	return _add(st.commit(), m, at)
+
+
+## the foil: down over the rim, and in rows the dents of the fingers that pressed it back
+func _foil() -> void:
+	var dents: Array[Vector3] = []
+	for s: float in [-1.0, 1.0]:
+		for i in 4:
+			dents.append(Vector3(-0.118 + i * 0.023 + (0.145 if s > 0 else 0.0), s * (0.088 - 0.004 * absf(i - 1.5)), 0.0105))
+		dents.append(Vector3(-0.145 if s < 0 else 0.132, s * 0.060, 0.013))
+	var tall := 0.074
+	var skin := func(u: float, v: float) -> Vector3:
+		var x := (u * 2.0 - 1.0)
+		var z := (v * 2.0 - 1.0)
+		var m := maxf(absf(x), absf(z))
+		var p := Vector2(x, z)
+		if m > 0.0:
+			p = p * m / pow(pow(absf(x), 6.0) + pow(absf(z), 6.0), 1.0 / 6.0)
+		var q := Vector2(p.x * 0.178, p.y * 0.130)
+		var over := maxf(absf(q.x) / 0.164, absf(q.y) / 0.116)
+		var y := tall + 0.003 * sin(q.x * 90.0 + sin(q.y * 70.0) * 2.0) * sin(q.y * 84.0 + q.x * 31.0) + 0.0022 * sin(q.x * 31.0) * cos(q.y * 43.0) - 0.008 * (1.0 - smoothstep(0.0, 1.0, over))
+		for d in dents:
+			var g := Vector2(q.x - d.x, (q.y - d.y) * 0.72).length() / 0.0105
+			y -= d.z * exp(-g * g) - 0.0022 * exp(-(g - 1.7) * (g - 1.7) * 3.0)
+		if over > 1.0:
+			var t := clampf((over - 1.0) / 0.12, 0.0, 1.0)
+			y -= t * 0.026 + 0.003 * sin((q.x - q.y) * 260.0) * t
+			q = q * (1.0 - 0.055 * t)
+		return Vector3(q.x, y, q.y)
+	var m := _mat(Color(0.74, 0.735, 0.71), null, 0.24, 0.95)
+	m.metallic = 0.35
+	_surface(150, 110, skin, m)
+
+
+## cloth in the hand: its threads, its checks, and a little wear
+static var _bolts := {}
+func _bolt(name_: String) -> StandardMaterial3D:
+	if not _bolts.has(name_):
+		var base: Color = {"olive": Color(0.235, 0.225, 0.135), "plaid": Color(0.36, 0.13, 0.095), "oat": Color(0.60, 0.50, 0.37), "rust": Color(0.43, 0.20, 0.15), "moss": Color(0.22, 0.225, 0.14), "denim": Color(0.165, 0.20, 0.27)}[name_]
+		var im := Image.create(256, 256, true, Image.FORMAT_RGB8)
+		var no := FastNoiseLite.new()
+		no.seed = name_.hash() % 1000
+		no.frequency = 0.02
+		for y in 256:
+			for x in 256:
+				var c := base
+				if name_ == "plaid":
+					var fx := fposmod(x / 64.0, 1.0)
+					var fy := fposmod(y / 64.0, 1.0)
+					var dx := 1.0 if fx < 0.42 else 0.0
+					var dy := 1.0 if fy < 0.42 else 0.0
+					c = base.lerp(Color(0.055, 0.05, 0.055), 0.42 * dx + 0.42 * dy)
+					if absf(fx - 0.72) < 0.022 or absf(fy - 0.72) < 0.022:
+						c = c.lerp(Color(0.72, 0.62, 0.42), 0.55)
+				var weave := (0.5 + 0.5 * sin(x * PI * 0.5 + (y % 2) * PI)) * 0.07 if name_ != "denim" else 0.10 * absf(sin((x + y) * PI * 0.25))
+				c = c * (0.92 + weave + 0.14 * no.get_noise_2d(x, y))
+				im.set_pixel(x, y, c)
+		im.generate_mipmaps()
+		_bolts[name_] = ImageTexture.create_from_image(im)
+	var m := _mat(Color.WHITE, _bolts[name_], 0.95, 0.08)
+	return m
+
+
+## a coat on a hook: it hangs from its collar, its shoulders fallen, its cloth in long folds, its sleeves beside it
+func _garment(at: Vector3, yaw: float, cloth: String, tall: float, wide: float, seed_: int) -> void:
+	var root := Node3D.new()
+	root.position = at
+	root.rotation.y = yaw
+	add_child(root)
+	var put := func(mi: MeshInstance3D, size: float) -> void:
+		mi.get_parent().remove_child(mi)
+		root.add_child(mi)
+		(mi.material_override as StandardMaterial3D).uv1_scale = Vector3(size, size * 1.4, 1)
+	var ph := seed_ * 1.7
+	var half := func(v: float) -> float: return (0.050 + 0.150 * pow(smoothstep(0.0, 0.34, v), 0.75) + 0.028 * v) * wide
+	var body := func(u: float, v: float) -> Vector3:
+		var a := u * TAU
+		var w: float = half.call(v)
+		var d := lerpf(0.030, 0.062, smoothstep(0.0, 0.35, v))
+		var loose := smoothstep(0.12, 1.0, v)
+		var f := 0.020 * sin(a * 6.0 + ph + 1.3 * sin(a * 2.0 + ph)) + 0.010 * sin(a * 11.0 - ph * 2.0 + v * 2.5) + 0.005 * sin(a * 19.0 + v * 6.0)
+		var x := cos(a) * (w + f * loose * 0.5)
+		var z := sin(a) * d + f * loose * (0.9 if sin(a) > 0 else 0.3)
+		if sin(a) > 0.0:                       # where it is done up
+			z += 0.010 * exp(-pow((x - 0.012) / 0.016, 2.0)) - 0.014 * exp(-pow((x + 0.010) / 0.006, 2.0))
+		z += 0.012 * sin(v * 9.0 + x * 20.0 + ph) * (1.0 - v) * smoothstep(0.05, 0.3, v)
+		return Vector3(x + 0.012 * sin(v * 3.0 + ph), -v * tall - 0.010 * sin(a * 3.0 + ph) * v + 0.035, maxf(z, -0.050))
+	put.call(_surface(120, 44, body, _bolt(cloth), true), 5.0)
+	for s: float in [-1.0, 1.0]:
+		var long := tall * (0.80 + 0.03 * sin(ph + s))
+		var sleeve := func(u: float, v: float) -> Vector3:
+			var a := u * TAU
+			var r := lerpf(0.060, 0.042, v) * wide * (1.0 + 0.10 * sin(v * 30.0 + a * 2.0 + ph) * smoothstep(0.1, 0.5, v) * 0.7 + 0.07 * sin(a * 4.0 + ph + v * 5.0))
+			var c := Vector3(s * ((half.call(0.30) as float) * 0.86 + 0.055 * smoothstep(0.0, 0.6, v) + 0.006 * sin(v * 5.0 + ph)), -0.16 * tall - v * long * 0.94, 0.018 + 0.028 * v)
+			return c + Vector3(cos(a) * r * 0.72, sin(a) * r * 0.20 * (1.0 - v), sin(a) * r)
+		put.call(_surface(28, 40, sleeve, _bolt(cloth), true), 2.2)
+		var cuff := func(u: float, v: float) -> Vector3:
+			var a := u * TAU
+			var r := 0.0455 * wide * (1.0 + 0.05 * sin(a * 4.0 + ph))
+			return Vector3(s * ((half.call(0.30) as float) * 0.86 + 0.055 + 0.006 * sin(5.0 + ph)), -0.16 * tall - long * 0.94 * (0.94 + 0.065 * v), 0.046) + Vector3(cos(a) * r * 0.76, 0, sin(a) * r)
+		put.call(_surface(28, 3, cuff, _bolt(cloth), true), 2.2)
+	var collar := func(u: float, v: float) -> Vector3:
+		var a := u * TAU
+		var out := 0.046 + 0.030 * v
+		return Vector3(cos(a) * out * 1.25 * wide, 0.048 - 0.052 * v * (1.0 - 0.35 * sin(a)) + 0.012 * (1.0 - absf(sin(a))), sin(a) * out * 0.72 + 0.006)
+	put.call(_surface(48, 6, collar, _bolt(cloth), true), 3.0)
+	if cloth in ["olive", "moss"]:              # its hood, fallen back and flat
+		put.call(_surface(40, 16, func(u: float, v: float) -> Vector3:
+			var a := u * TAU
+			var r := sin(v * PI * 0.5)
+			return Vector3(cos(a) * 0.105 * r, -0.050 - 0.085 * sin(a) * r, 0.052 + 0.030 * cos(v * PI * 0.5) + 0.006 * sin(a * 5.0) * r), _bolt(cloth), true), 2.0)
+	for i in 5:
+		var v := 0.18 + i * 0.155
+		var b := _rod(0.0062, 0.0062, 0.004, Vector3(0.014 + 0.012 * sin(v * 3.0 + ph), -v * tall + 0.035, (body.call(0.25, v) as Vector3).z + 0.010), Color(0.16, 0.11, 0.08) if cloth != "denim" else Color(0.55, 0.36, 0.2), Vector3(PI * 0.5, 0, 0))
+		b.get_parent().remove_child(b)
+		root.add_child(b)
+	for s: float in [-1.0, 1.0]:                # its pockets
+		put.call(_surface(10, 4, func(u: float, v: float) -> Vector3:
+			var x := s * 0.105 * wide + (u - 0.5) * 0.105
+			var q: Vector3 = body.call(0.25 - asin(clampf(x / ((half.call(0.66) as float) + 0.02), -1.0, 1.0)) / TAU, 0.66 + v * 0.055)
+			return Vector3(x, q.y, q.z + 0.007), _bolt(cloth)), 1.2)
+
+
+func _wood() -> void:
+	var tone := Color(0.50, 0.435, 0.355)
+	_surface(40, 46, func(u: float, v: float) -> Vector3:
+		var a := u * TAU
+		var x := (v - 0.5) * 0.215
+		var r := 0.0185 * pow(maxf(sin(PI * clampf(v, 0.0, 1.0)), 0.0), 0.42) * (1.0 + 0.24 * sin(v * 9.0 + 1.0) + 0.55 * exp(-pow((v - 0.66) / 0.085, 2.0)) * maxf(0.0, cos(a - 0.9)))
+		r *= 1.0 + 0.05 * sin(a * 3.0 + v * 7.0) + 0.018 * sin(a * 11.0 + v * 2.0)
+		return Vector3(x, 0.020 * sin(v * 3.6 - 0.7) + cos(a) * r * 0.86, sin(a) * r + 0.010 * sin(v * 5.0)), _mat(tone, null, 0.75, 0.25), true)
+	for i in 5:                                 # the grain it wore down to
+		var a := 0.5 + i * 0.5
+		var way := []
+		for k in 6:
+			var v := 0.16 + k * 0.135
+			var r := 0.0185 * pow(sin(PI * v), 0.42) * (1.0 + 0.24 * sin(v * 9.0 + 1.0) + 0.55 * exp(-pow((v - 0.66) / 0.085, 2.0)) * maxf(0.0, cos(a - 0.9))) * (1.0 + 0.05 * sin(a * 3.0 + v * 7.0))
+			way.append(Vector3((v - 0.5) * 0.215, 0.020 * sin(v * 3.6 - 0.7) + cos(a) * r * 0.86, sin(a) * r + 0.010 * sin(v * 5.0)))
+		_tube(way, 0.0009, 0.0006, tone.darkened(0.38), 0.1)
+
+
+## crumpled paper: the envelope he brought, held too tightly for too long
+func _envelope(how: String) -> void:
+	var bunched := how == "envelope_bunched"
+	var w := 0.150
+	var h := 0.108
+	var paper := Color(0.80, 0.745, 0.63)
+	var fold := func(x: float, y: float) -> float:
+		var c := 0.0016 * sin(x * 170.0 + sin(y * 120.0) * 1.7) * sin(y * 150.0 + x * 60.0) + 0.0022 * absf(sin(x * 47.0 + y * 61.0)) + 0.0017 * absf(sin(x * 71.0 - y * 39.0 + 1.0))
+		return c * (1.0 if not bunched else 1.5)
+	var bow := func(x: float, y: float) -> Vector3:
+		if not bunched:
+			return Vector3(x, y, fold.call(x, y))
+		var s := x / (w * 0.5)                  # bunched in the middle by two fists
+		var p := exp(-pow(y / 0.040, 2.0)) * 0.30
+		return Vector3(x * (0.86 - p * (1.0 - absf(s)) * 0.4), y * (0.90 - 0.10 * absf(s)), fold.call(x, y) * 2.0 + 0.010 * s * s + 0.005 * sin(x * 88.0) * p * 3.0)
+	_surface(46, 34, func(u: float, v: float) -> Vector3: return bow.call((u - 0.5) * w, (v - 0.5) * h) + Vector3(0, 0, 0.0016), _mat(paper, null, 0.92, 0.1))
+	_surface(46, 34, func(u: float, v: float) -> Vector3: return bow.call((u - 0.5) * w, (v - 0.5) * h) - Vector3(0, 0, 0.0016), _mat(paper.darkened(0.06), null, 0.92, 0.1))
+	var name_ := _words("Philip Roberts", Vector3(0, 0.014, 0.0062 if not bunched else 0.0115), 0.019, Color(0.20, 0.19, 0.22), SCRIPT_, 0.0, null, true)
+	name_.rotation = Vector3.ZERO
+	name_.visible = not bunched
+	var open := how == "envelope_open"          # its flap: glued down behind, or torn up
+	_surface(14, 10, func(u: float, v: float) -> Vector3:
+		var x := (u - 0.5) * w * (1.0 - v * 0.92)
+		var y := v * h * 0.60
+		if open:
+			return Vector3(x, h * 0.5 + y * 0.93, -0.0016 - y * 0.35 + 0.0012 * sin(x * 150.0 + v * 9.0))
+		return Vector3(x, h * 0.5 - y, -0.0034 + (fold.call(x, h * 0.5 - y) as float) * (0.9 if not bunched else 2.0)), _mat(paper.darkened(0.03 if open else 0.12), null, 0.92, 0.1))
+
+
+## the photograph, a little bowed: its picture to +z, two words in pencil behind
+func _photograph(front: String) -> void:
+	var w := 0.1080
+	var h := 0.0864
+	var bend := func(u: float, v: float, z: float) -> Vector3: return Vector3((u - 0.5) * w, (0.5 - v) * h, z + 0.0032 * pow(absf(u - 0.5) * 2.0, 2.0) + 0.0012 * pow((v - 0.5) * 2.0, 2.0))
+	var f := _mat(Color.WHITE, _pic(front), 0.34, 0.45)
+	var b := _mat(Color.WHITE, _pic("v5_polaroid_back"), 0.85, 0.15)
+	if f.albedo_texture == null:
+		f.albedo_color = Color(0.86, 0.83, 0.77)
+	var one := _surface(20, 8, func(u: float, v: float) -> Vector3: return bend.call(u, v, 0.0006), f)
+	var two := _surface(20, 8, func(u: float, v: float) -> Vector3: return bend.call(1.0 - u, v, -0.0006), b)
+	for m: MeshInstance3D in [one, two]:
+		(m.material_override as StandardMaterial3D).cull_mode = BaseMaterial3D.CULL_BACK
+	_parts["sides"] = [one, two]
+	for s: float in [-1.0, 1.0]:
+		_box(Vector3(w, 0.0010, 0.0012), Vector3(0, s * h * 0.5, 0.0016), Color(0.80, 0.78, 0.73))
+
+
+func _bird_small() -> void:
+	var back := Color(0.235, 0.165, 0.11)
+	var body := Node3D.new()
+	add_child(body)
+	_parts["bird"] = body
+	var egg := func(size: Vector3, at: Vector3, color: Color, turned := Vector3.ZERO) -> MeshInstance3D:
+		var s := SphereMesh.new()
+		s.radius = 0.5
+		s.height = 1.0
+		s.radial_segments = 24
+		s.rings = 14
+		var mi := _add(s, _mat(color, null, 0.85, 0.15), at, turned, body)
+		mi.scale = size
+		return mi
+	egg.call(Vector3(0.050, 0.052, 0.088), Vector3(0, 0.055, 0), back, Vector3(0.5, 0, 0))
+	egg.call(Vector3(0.044, 0.046, 0.070), Vector3(0, 0.049, 0.010), Color(0.60, 0.50, 0.39), Vector3(0.55, 0, 0))
+	var head := Node3D.new()
+	head.position = Vector3(0, 0.086, 0.030)
+	body.add_child(head)
+	_parts["head"] = head
+	for q: Array in [[Vector3(0.036, 0.034, 0.038), Vector3(0, 0.008, 0.004), back.lightened(0.04)], [Vector3(0.026, 0.020, 0.026), Vector3(0, -0.001, 0.010), Color(0.62, 0.53, 0.42)], [Vector3(0.0050, 0.0050, 0.0034), Vector3(0.0145, 0.011, 0.014), Color(0.01, 0.01, 0.01)], [Vector3(0.0050, 0.0050, 0.0034), Vector3(-0.0145, 0.011, 0.014), Color(0.01, 0.01, 0.01)]]:
+		var mi: MeshInstance3D = egg.call(q[0], q[1], q[2])
+		body.remove_child(mi)
+		head.add_child(mi)
+	_rod(0.0042, 0.0006, 0.016, Vector3(0, 0.006, 0.028), Color(0.20, 0.16, 0.12), Vector3(PI * 0.5, 0, 0), head)
+	_box(Vector3(0.018, 0.004, 0.056), Vector3(0, 0.046, -0.060), back.darkened(0.25), Vector3(0.30, 0, 0), body)
+	for s: float in [-1.0, 1.0]:
+		egg.call(Vector3(0.014, 0.034, 0.070), Vector3(s * 0.024, 0.058, -0.010), back.darkened(0.18), Vector3(0.45, 0, 0))
+		_rod(0.0012, 0.0012, 0.030, Vector3(s * 0.010, 0.016, 0.006), Color(0.34, 0.22, 0.16), Vector3.ZERO, body)
+
+
+func _drop(t: float) -> void:
+	var every := DROP_S if kind == "drip" else 1.1
+	var s := fposmod(t, every)
+	var hang := every - 0.264                   # .34 metres of falling take .264 seconds
+	var drop: MeshInstance3D = _parts["drop"]
+	var ring: MeshInstance3D = _parts["ring"]
+	if s < hang:
+		var g := pow(s / hang, 0.55)
+		var stretch := 1.0 + 0.7 * smoothstep(0.75, 1.0, s / hang)
+		drop.scale = Vector3(0.0062 * g, 0.0070 * g * stretch, 0.0062 * g)
+		drop.position = Vector3(0, -0.0030 * g * stretch, 0)
+	else:
+		var f := s - hang
+		drop.scale = Vector3(0.0058, 0.0082, 0.0058)
+		drop.position = Vector3(0, -0.006 - 4.9 * f * f, 0)
+	var since := s / 0.55
+	ring.visible = since < 1.0 and t > every
+	ring.scale = Vector3.ONE * lerpf(0.004, 0.034, clampf(since, 0.0, 1.0)) * Vector3(1, 0.10, 1)
+	(ring.material_override as StandardMaterial3D).albedo_color.a = 0.5 * (1.0 - clampf(since, 0.0, 1.0))
+
+
+func _process(delta: float) -> void:
+	super(delta)
+	if _parts.has("drop"):
+		_t += delta
+		_drop(_t)
+	elif _parts.has("bird"):                    # it says something, turns its head, says it again
+		_t += delta
+		var b := fposmod(_t, 3.1)
+		var sings := 1.0 if b < 1.1 else 0.0
+		(_parts["head"] as Node3D).rotation = Vector3(-0.35 * sings * absf(sin(_t * 17.0)), 0.9 * sin(floorf(_t / 1.55) * 2.4), 0)
+		(_parts["bird"] as Node3D).position.y = 0.004 * absf(sin(_t * 9.0)) * (1.0 if fposmod(_t, 4.3) < 0.35 else 0.0)
+	elif _parts.has("leaf") and (kind.ends_with("opens") or kind.ends_with("shuts")):
+		_t += delta
+		var u := smoothstep(0.0, 1.0, clampf(_t / (1.0 if kind.ends_with("opens") else 1.5), 0.0, 1.0))
+		(_parts["leaf"] as Node3D).rotation.y = SCREEN_WIDE * (u if kind.ends_with("opens") else 1.0 - u)
+	elif _parts.has("door") and String(_parts["how"]) in ["roberts_wagon_opens", "roberts_wagon_shuts"]:
+		_t += delta
+		var u := smoothstep(0.0, 1.0, clampf(_t / DOOR_S, 0.0, 1.0))
+		(_parts["door"] as Node3D).rotation.y = 1.08 * (u if String(_parts["how"]).ends_with("opens") else 1.0 - u * u)

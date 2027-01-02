@@ -80,7 +80,7 @@ if HOME:                                                # the colours he painted
     else: keepT=~gone&~GREEN&(ar>1e-9)
     def bx(x0,y0,z0,x1,y1,z1,c,k): v=np.array([[x,y,z] for x in (x0,x1) for y in (y0,y1) for z in (z0,z1)],float); q=[(0,1,3,2),(4,6,7,5),(0,4,5,1),(2,3,7,6),(0,2,6,4),(1,5,7,3)]; MORE.append((np.array([v[list(t)] for a_,b_,c_,d_ in q for t in ((a_,b_,c_),(a_,c_,d_))]),srgb_to(c),'Nothing_Lit',k))
     cream,green=(.90,.83,.69),(.30,.35,.28)
-    for x0,x1,y0,y1 in ((-5.02,-3.55,1.37,2.33),(2.78,4.12,.97,2.03)):      # the two windows on the porch side: casings, a sill, and the green shutters nobody has closed for years
+    for x0,x1,y0,y1 in ((-5.02,-3.52,1.25,2.31),(2.72,4.18,.90,2.03)):      # the two windows on the porch side: casings, a sill, and the green shutters nobody has closed for years
         bx(x0-.10,y0-.02,.14,x0,y1+.02,.225,cream,2); bx(x1,y0-.02,.14,x1+.10,y1+.02,.225,cream,2); bx(x0-.13,y1,.14,x1+.13,y1+.13,.235,cream,2); bx(x0-.14,y0-.07,.14,x1+.14,y0,.27,cream,2)
         for a_,b_ in ((x0-.47,x0-.11),(x1+.11,x1+.47)):
             bx(a_,y0-.02,.18,a_+.05,y1+.02,.225,green,2); bx(b_-.05,y0-.02,.18,b_,y1+.02,.225,green,2); [bx(a_,y_,.18,b_,y_+.06,.225,green,2) for y_ in (y0-.02,(y0+y1)/2-.03,y1-.04)]

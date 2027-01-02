@@ -319,6 +319,9 @@ def main():
     else: fill(a, rgb, sure, cell, place, own, c, nn, W, (np.linalg.norm(P.mean(1) - home, axis=1) < 60).astype('f')); say('the rest filled')
     for b in fix.get('unlit', []):                              # a lamp that was painted burning and is off in the scene: its light is taken out of the paint before a wall is painted anew ("unlit": [{"at", "reach", "much"}])
         for s in range(0, len(cell), 1 << 21): cc = cell[s:s + (1 << 21)]; Q, _ = place(cc); g = 1 - b['much'] * np.exp(-2 * ((Q - b['at']) ** 2).sum(1) / b['reach'] ** 2); w_ = g < .995; rgb[cc[w_]] = np.clip(rgb[cc[w_]] * g[w_, None] + .5, 0, 255).astype(np.uint8)
+    if fix.get('wear'):                                         # small things in clean stuff of their own (wear.py)
+        import wear
+        for b in fix['wear']: wear.wear(rgb, b, place, cell, nn, P, os.path.join(os.path.dirname(a.plates or a.fixes), 'plates'), say)
     for b in fix.get('copy', []): copy(rgb, b, place, cell, nn)
     for b in fix.get('plain', []): plain(rgb, b, place, cell, nn)
     for b in fix.get('bare', []): bare(rgb, b, place, cell, nn)
