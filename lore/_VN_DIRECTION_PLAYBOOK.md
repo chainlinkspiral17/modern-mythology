@@ -359,6 +359,12 @@ high priestess. they jump straight in, Elicia stuck in the middle of furniture, 
   round by a point in the aisle.
 - **Somebody who was in the picture a cut ago is still there.** A shot with a person put away (`"here": false`) from an angle that sees where they stand
   makes them vanish. Show them, or turn the camera.
+- **Open on the strongest place you have, not on the idea of one.** The first drafts of The High Priestess and The Empress opened on the river and on
+  D'Ambrosio's from across the water. At 3440x1440 the river was a flat smear with posts for trees, and the riverfront is a painted relief: half a metre
+  of camera and it tears (move the camera a metre and look). Andy the same evening: "chapters 0/1 exteriors still very 2D, not 3D enough". Both open
+  inside their built rooms now. An outside goes first only where it stands up to a camera that travels metres (St. Jude's, the Kwik Stop, Harmony Creek).
+- **Two shots that are one camera move: the first must arrive.** With "over" longer than the shot is shown, the next one starts somewhere else and the
+  soft cut doubles every lamp.
 - **The stage's clock is not the wall's.** Under 20 pictures a second the stage slows so that nobody jumps. Whatever waits for its shots has to count by
   its step (`most_step`), or the last shot is cut off on a slow machine.
 

@@ -4701,7 +4701,8 @@ func _open_on_picture(scene: Dictionary, titled: bool) -> void:
 		for s: Dictionary in shots.slice(0, -1):
 			others += float(s.get("t", s.get("over", 6.0)))
 		last_["t"] = maxf(float(open.get("t", BREATH_S if titled else 4.5)) - others, float(last_.get("t", last_.get("over", 3.0))))
-		last_["over"] = maxf(float(last_.get("over", 6.0)), float(last_["t"]) + 1.0)
+		if float(last_.get("over", 6.0)) < float(last_["t"]):      # the camera never stands still before the line comes
+			last_["over"] = float(last_["t"]) + 1.0
 	if not shots.is_empty():
 		_stage_view.call("open_on", shots, head)
 	elif first >= 0:
