@@ -5,7 +5,7 @@ exec(__import__('re').split(r"exec\(open\((HERE|BUNG)\+'/tail\.py'\)",open('buil
 sys.path.insert(0,os.environ.get('GODOT_DIR',G if isinstance(G,str) else '').rstrip('/')+'/tools/splat'); import os; os.environ.setdefault('OPENBLAS_NUM_THREADS','1')
 from paint_set import bc1; out=OUT_      # (a room may have used the name)
 for q in R.L: q['spec']=V(q['spec'],res=q['spec']['res']*RES.get(q['tag'],1.))
-H=int(np.ceil(R.pack(8192,RS)/512)*512); W=8192; Lt=np.load(EVE or 'out/light_d.npy').astype('f'); EXP=globals().get('EXPO_EVE',2.1) if EVE else globals().get('EXPO',2.1); TOE=globals().get('TOE',0.); GR=np.array(globals().get('GRADE_EVE' if EVE else 'GRADE',[1.10,.97,.80]),'f')
+W=globals().get('WIDE',8192); H=int(np.ceil(R.pack(W,RS)/512)*512); Lt=np.load(EVE or 'out/light_d.npy').astype('f'); EXP=globals().get('EXPO_EVE',2.1) if EVE else globals().get('EXPO',2.1); TOE=globals().get('TOE',0.); GR=np.array(globals().get('GRADE_EVE' if EVE else 'GRADE',[1.10,.97,.80]),'f')
 def tone(x):
     """darks stay deep, the sun rolls off before it burns"""
     x=x*EXP*GR; m=x.max(-1,keepdims=True); x=x*np.clip(m/.45,.02,1)**TOE; m=x.max(-1,keepdims=True); k=np.where(m>.55,.55+(1-np.exp(-(m-.55)/.45))*.45,m); y=x*k/np.maximum(m,1e-5); g=y@np.array([.3,.6,.1],'f'); y=g[...,None]+(y-g[...,None])*1.06; return np.clip(y+(np.maximum(m-1,0)*.05)*np.array([.5,.4,.2],'f'),0,1)
@@ -23,16 +23,18 @@ def weave(sp):
     elif sp['kind'] in ('leaf','glow','glass','stain'): k=0
     else: k={'wood':1,'mahog':1,'n_oak':1,'n_desk':1,'n_board':1,'n_plaster':4,'n_brick':4,'n_rug':6,'n_cream':1,'n_green':1,'floor':1,'chest':1,'card':3,'plaster':4,'tape':5,'brocade':2,'kilim':2,'throw':2,'lace':2,'seat':2,'rug1':6,'rug2':6,'rug3':6,'shag':6,'carpet':6}.get(sp['m'],0)
     if k==0 and sp.get('weave') is None and sp['m']=='plain': k=5 if sp['kind']=='paper' else 2 if sp['kind']=='cloth' else 7 if sp['fn'] is not None and sp['fn'].__name__ in ('cloth','gilt') else 0
-    if sp['m']=='plain' and sp['gloss']>=14 and sp['kind']=='solid': t=np.asarray(sp['tint']); k=9 if t[2]>.8 else 8 if sp['base']>.25 and sp['dull']<.3 else 10      # brass, silver, gilt
+    if sp['m'] in ('plain','f_top') and sp['gloss']>=14 and sp['kind']=='solid': t=np.asarray(sp['tint']); k=9 if t[2]>.8 else 8 if sp['base']>.25 and sp['dull']<.3 else 10      # brass, silver, gilt
     return k,int(bool(sp['rot'])!=(sp['m'] in ('floor','p_white','p_green','p_slat')))
 if __name__=='__main__':
     from multiprocessing import Pool
     img=np.zeros((H,W,3),np.uint8)
     with Pool(int(os.environ.get('HANDS',4))) as p:
-        for i,k in p.imap_unordered(one,range(len(R.L)),chunksize=24): q=R.L[i]; x,y,w,t=q['x'],q['y'],q['tw'],q['th']; g=8; img[y-g:y+t+g,x-g:x+w+g]=np.pad(k,((g,g),(g,g),(0,0)),mode='edge')
+        for i,k in p.imap_unordered(one,range(len(R.L)),chunksize=24): q=R.L[i]; x,y,w,t=q['x'],q['y'],q['tw'],q['th']; g=q.get('g',8); img[y-g:y+t+g,x-g:x+w+g]=np.pad(k,((g,g),(g,g),(0,0)),mode='edge')
     print('painted',round(time.time()-t0),H,flush=True); cv2.imwrite('out/set_small.jpg',cv2.resize(img[...,::-1],(2048,H//4),interpolation=cv2.INTER_AREA))
-    P,U,F,K=R.mesh(W,H); isg=np.array([q['spec']['kind']=='glass' for q in R.L])[K]; lf=getattr(R,'leaf',None); isl=(K>=lf[0])&(K<lf[1]) if lf else np.zeros(len(K),bool)      # a leaf that turns on its hinge is a piece by itself: R.leaf=(first, last, hinge)
-    F=np.concatenate([F[~isg&~isl],F[isl],F[isg]]); LO=[dict(name='door',top=list(map(float,lf[2])),start=int((~isg&~isl).sum()),tris=int(isl.sum()))] if lf else []; FE=R.feel(); F=F[:,::-1]     # the game turns a front the other way round
+    P,U,F,K=R.mesh(W,H); isg=np.array([q['spec']['kind']=='glass' for q in R.L])[K]; lf=[('door',*R.leaf)] if getattr(R,'leaf',None) else getattr(R,'leaves',[]); own=[(K>=f[1])&(K<f[2])&~isg for f in lf]; isl=np.any(own,0) if own else np.zeros(len(K),bool)      # a leaf that turns on its hinge, a lamp that swings on its wire, is a piece by itself: R.leaf=(first, last, hinge), or R.leaves=[(name, first, last, where it hangs)]
+    LO=[]; F_=[F[~isg&~isl]]
+    for f,o in zip(lf,own): LO.append(dict(name=f[0],top=list(map(float,f[3])),start=int(sum(map(len,F_))),tris=int(o.sum()))); F_.append(F[o])
+    F=np.concatenate(F_+[F[isg]]); FE=R.feel(); F=F[:,::-1]     # the game turns a front the other way round
     lo,hi=P.min(0),P.max(0); v=P.astype('<f4').tobytes()+np.clip(U,0,1).astype('<f4').tobytes(); m=[]; w,h,im=W,H,img
     with Pool(4) as p: m.append(b''.join(p.map(strip,range(0,H,256),chunksize=1)))      # the big one on four cores (H is a multiple of 512)
     w,h=W//2,H//2; im=cv2.resize(im,(w,h),interpolation=cv2.INTER_AREA).reshape(h,w,3)

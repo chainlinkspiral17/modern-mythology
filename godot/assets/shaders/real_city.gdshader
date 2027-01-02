@@ -15,6 +15,10 @@ uniform float clock = 0.0;
 uniform float clay = 0.0;
 uniform int lamps_ = 0;                                    // the lanterns that lie in the wet pavement near by
 uniform vec3 lamp_at[16];
+uniform sampler2D mirror : filter_linear, repeat_disable;
+uniform sampler2D mirror_soft : filter_linear, repeat_disable;
+uniform float mirrored = 0.0;                              // the wet ground of this place has the place's own mirror in it, and not only its nearest lanterns
+#include "res://assets/shaders/real_mirror.gdshaderinc"
 varying vec3 at;
 varying vec3 way;
 varying flat float whose;
@@ -27,6 +31,7 @@ void vertex() { at = (MODEL_MATRIX * vec4(VERTEX, 1.0)).xyz; way = NORMAL; whose
 void fragment() {
 	float kind = floor(COLOR.a * 8.0 + 0.5);
 	vec3 n = normalize(way);
+	if (mirrored > 0.5 && CAMERA_POSITION_WORLD.y < mirror_at && (at.y < mirror_at - 0.03 || (abs(n.y) > 0.8 && (kind > 7.5 || (kind > 1.5 && kind < 2.5))))) { discard; }      // the mirror's own look: from under the ground one would see its back
 	vec3 to = CAMERA_POSITION_WORLD - at;
 	float d = length(to);
 	vec3 c = COLOR.rgb;
@@ -79,7 +84,20 @@ void fragment() {
 		vec3 back = reflect(-v, normalize(vec3(tip.x, 1.0, tip.y)));
 		float puddle = smoothstep(0.35, 0.65, big);
 		c *= mix(1.0, 0.55, puddle);
-		for (int i = 0; i < lamps_; i++) {
+		if (mirrored > 0.5) {
+			back = reflect(-v, normalize(vec3(tip.x * mix(0.8, 0.10, puddle), 1.0, tip.y * mix(0.8, 0.10, puddle))));
+			back.y = max(back.y, 0.01);
+			vec2 s = upside(at, back, lamps_off(back.y), VIEW_MATRIX, PROJECTION_MATRIX);
+			vec3 clear_ = pow(texture(mirror, s).rgb, vec3(2.2));
+			vec3 drawn = pow(texture(mirror_soft, s).rgb, vec3(2.2)) * 14.0;
+			float brk = n2(at.xz * vec2(1.7, 2.6)) * 0.34 + n2(at.xz * vec2(5.3, 8.1) + 9.0) * 0.36 + n2(at.xz * 23.0) * 0.30;
+			drawn *= mix(0.22, 1.7, mix(smoothstep(0.34, 0.66, brk), 0.55, smoothstep(26.0, 60.0, d)));
+			vec3 seen = mix(drawn, clear_, mix(0.14, 0.80, puddle));
+			seen *= 1.25 + 1.9 * smoothstep(0.22, 0.8, dot(seen, vec3(0.33)));
+			seen /= 1.0 + 0.7 * max(max(seen.r, seen.g), seen.b);
+			wet += seen * (0.05 + 0.85 * pow(1.0 - clamp(v.y, 0.0, 1.0), 4.0) + 0.14 * puddle);
+		}
+		for (int i = 0; i < (mirrored > 0.5 ? 0 : lamps_); i++) {
 			vec3 l = lamp_at[i] + stand - at;
 			float far = length(l);
 			l /= far;

@@ -51,13 +51,14 @@ void fragment() {
 	n *= dot(n, v) < 0.0 ? -1.0 : 1.0;
 	float slant = pow(1.0 - clamp(dot(n, v), 0.0, 1.0), 2.6);
 	vec3 r = air * (whole ? 0.05 + 1.1 * slant : 0.10 + 3.2 * slant);
+	float tight = mix(9000.0, 1500.0, smoothstep(0.0, 0.002, length(fwidth(n))));      // in a flat pane a lamp is as small as it is, no glow the size of a plate
 	for (int k = 0; k < shines; k++) {
 		vec3 to = shine_at[k].xyz - at;
 		float d2 = dot(to, to);
 		vec3 l = to * inversesqrt(d2);
 		float nh = clamp(dot(n, normalize(l + v)), 0.0, 1.0);
 		float th = clamp(dot(n, normalize(l * 0.35 - v)), 0.0, 1.0);       // and through it, bent
-		r += shine_colour[k] * shine_at[k].w * (whole ? 3.2 * pow(nh, 1500.0) + 0.03 * pow(th, 40.0) : 0.5 * pow(nh, 260.0) + 0.10 * pow(th, 40.0)) / (0.35 + d2);
+		r += shine_colour[k] * shine_at[k].w * (whole ? 3.2 * pow(nh, tight) + 0.03 * pow(th, 40.0) : 0.5 * pow(nh, 260.0) + 0.10 * pow(th, 40.0)) / (0.35 + d2);
 	}
 	r *= polish.x * polish.x * 16.0;
 	if (rounded) {                                                                    // the room in it, and bent through it

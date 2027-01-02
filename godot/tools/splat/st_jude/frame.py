@@ -69,7 +69,7 @@ def pane(R,W_,o,z,sp,back=False,n=10,m=12):
         for j in range(2): a=i*3+j; F+=[(a,a+1,a+4),(a,a+4,a+3)]
     F=np.array(F); E_,N_=E3(W_); P=np.array(P); nn=np.cross(P[1]-P[0],P[4]-P[0]); F=F[:,::-1] if (nn@N_<0)!=back else F; R.soup(P,uv,F,sp,w,top-y0,smooth=False)
 def beam(R,p,q,w,h,sp,r=.010,up=(0,1,0)):
-    p,q=np.array(p,float),np.array(q,float); l=np.linalg.norm(q-p); x=(q-p)/l; s=np.cross(x,np.array(up,float)); s/=np.linalg.norm(s); u=np.cross(s,x); B=len(R.L); R.box((0,0,0),(l,h,w),sp,r=r); M=np.stack([x,u,s],1)
+    p,q=np.array(p,float),np.array(q,float); l=np.linalg.norm(q-p); x=(q-p)/l; s=np.cross(x,np.array(up,float)); s=np.cross(x,np.array((1.,0,0)) if abs(x[0])<.9 else np.array((0,0,1.))) if np.linalg.norm(s)<1e-5 else s; s/=np.linalg.norm(s); u=np.cross(s,x); B=len(R.L); R.box((0,0,0),(l,h,w),sp,r=r); M=np.stack([x,u,s],1)
     for k in R.L[B:]: k['P']=k['P']@M.T+(p+q)/2
 def bar3(R,p,q,r,sp,n=8): R.tube([np.array(p,float),np.array(q,float)],r,sp,n=n)
 def lines(R,W_,o,z,segs,sp,w=.011,t=.006):

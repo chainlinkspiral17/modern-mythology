@@ -77,13 +77,14 @@ class Room:
         if sp['fn']: a=sp['fn'](a,u*q['w'],v*q['h'],np.random.default_rng(q['seed']))
         return np.clip(a,.001,.95 if sp['kind'] not in ('glow','stain') else 9)
     def pack(s,W=8192,res=1.,g=8):
+        G=g
         for q in s.L:
             a,b=q['w'],q['h']
             if q['spec']['m'] in ('mahog','n_oak','n_desk','n_green') and q['spec']['fn'] is None and min(a,b)<.25 and max(a,b)>2*min(a,b): q['spec']=dict(q['spec'],rot=int(a>b))      # a narrow piece is cut along the grain
             k=q['spec']['res']*res; q['tw'],q['th']=[int(np.clip(np.ceil(q[a]*k/4)*4,8,W-2*g)) for a in 'wh']; q['turn']=False
         o=sorted(range(len(s.L)),key=lambda i:-s.L[i]['th']); x=y=row=0
         for i in o:
-            q=s.L[i]
+            q=s.L[i]; g=q['g']=4 if W>8192 and min(q['tw'],q['th'])<72 else G      # a wide set is mostly small things: they keep a smaller margin
             if x+q['tw']+2*g>W: y+=row; x=row=0
             q['x'],q['y']=x+g,y+g; x+=q['tw']+2*g; row=max(row,q['th']+2*g)
         s.high=y+row; return s.high

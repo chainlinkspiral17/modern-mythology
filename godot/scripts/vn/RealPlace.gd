@@ -18,7 +18,7 @@ extends Node3D
 
 const WHERE := "res://assets/3d/splats/"
 const SHADERS := "res://assets/shaders/"
-const BARE := ["v5_river_city", "v5_river_wharf"]             # places with no ground near by: a city over water needs none of the street's pictures
+const BARE := ["v5_river_city", "v5_river_wharf", "v5_river_front"]             # places with no ground near by: a city over water needs none of the street's pictures
 const GROUND_LAYER := 2                    # what the mirror must not see: the ground it lies on
 const GRASS_LAYER := 4
 const FAR_LIGHTS := 16                     # lamps over the water: the mirror has its own of them, drawn out
@@ -36,6 +36,7 @@ var dusk := 0.0
 var air := {}
 var mat: ShaderMaterial
 var road := -0.02                          # how high the water lies
+var mirror_y := NAN                        # where the mirror lies, if not there: on a quay in the rain it is the stones one walks on
 var _mirror: SubViewport
 var _mirror_cam: Camera3D
 var _part: SubViewport
@@ -857,6 +858,27 @@ func _through(eye: Vector3) -> void:
 		g.layers = (is_ if here else 0) | (MIRROR_LAYER if there and is_ & 1 else 0)
 
 
+## A building of it that was made by itself, finer than the street it stands in (before load_place): {"splat", "cut": [the boxes of the street's own one],
+## "shine", "tone": [r, g, b], "wet": [[from this height, to this height]…], what of it lies under the rain}
+var _made: Array = []                      # [what was made by itself, how it is wet]
+func stand_in(all: Array) -> void:
+	for b: Dictionary in all:
+		var path := String(b["splat"])
+		if not FileAccess.file_exists(path):
+			continue                              # not on this machine: the street's own one stays
+		var own: Node3D = load("res://scripts/vn/SplatScene.gd").new()
+		add_child(own)
+		if not own.load_set(path):
+			own.queue_free()
+			continue
+		own.camera.current = false
+		own.shine(b.get("shine", []))
+		if b.has("tone"):                     # the same building at another hour than it was lit for
+			own.set_material().set_shader_parameter("in_gain", Vector3(b["tone"][0], b["tone"][1], b["tone"][2]))
+		cut.append_array(b.get("cut", []))
+		_made.append([own, b.get("wet", [])])
+
+
 ## the road's mirror: the same place from as far under the water as the camera is above it
 func look(cam: Camera3D) -> void:
 	if not panes.is_empty():
@@ -886,6 +908,9 @@ func look(cam: Camera3D) -> void:
 		_part.add_child(_mirror)
 		set_all("mirror", _mirror.get_texture())
 		set_all("mirror_soft", _soft.get_texture())
+		for m: Array in _made:
+			if not (m[1] as Array).is_empty():
+				(m[0] as Node).call("wet", m[1], {"mirror": _mirror.get_texture(), "mirror_soft": _soft.get_texture()})
 	for v: SubViewport in [_mirror, _part, _soft]:
 		v.render_target_update_mode = SubViewport.UPDATE_DISABLED if roadless else SubViewport.UPDATE_ALWAYS
 	var want := Vector2i(size * mirror_share)
@@ -906,6 +931,12 @@ func look(cam: Camera3D) -> void:
 	var p := cam.global_position
 	var r := cam.global_rotation
 	_thin(p)
-	_mirror_cam.global_position = Vector3(p.x, 2.0 * road - p.y, p.z)
+	var lies := road if is_nan(mirror_y) else mirror_y
+	if not _made.is_empty():
+		set_all("mirror_at", lies)
+		for m: Array in _made:
+			if not (m[1] as Array).is_empty():
+				(m[0].call("set_material") as ShaderMaterial).set_shader_parameter("mirror_at", lies)
+	_mirror_cam.global_position = Vector3(p.x, 2.0 * lies - p.y, p.z)
 	_mirror_cam.global_rotation = Vector3(-r.x, r.y, 0.0)
 	_sky.global_position = Vector3(p.x, 0.0, p.z)
