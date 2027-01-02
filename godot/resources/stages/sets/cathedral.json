@@ -1,6 +1,265 @@
 {
- "_note": "Frasier's warehouse cathedral at night, from Andy's ten paintings. Metres are the set's: the city's table x -2.1..2.1, z -1.95..0.65, top .72; the bench x -1.5..1.5, z 2.5..3.5, top .92; yaw 0 faces +z (the bench).",
- "splat": "res://assets/3d/splats/magician_cathedral.walk.bin",
+ "_note": "Frasier's warehouse at night: a real hall built and dressed from Andy's ten paintings of it (tools/splat/warehouse), the river and the city outside its windows built too (tools/splat/real/river_city). Metres are the set's: the city's table x -2.1..2.1, z -1.95..0.65, top .72; the bench x -1.5..1.5, z 2.5..3.5, top .94; yaw 0 faces +z (the bench).",
+ "light_bodies": true,
+ "splat": "res://assets/3d/splats/v5_frasier_warehouse.walk.bin",
+ "brush": false,
+ "outside": {
+  "real": "v5_river_city",
+  "at": [
+   3,
+   2.6,
+   0
+  ],
+  "mirror": 0.8,
+  "panes": [
+   [
+    -11.72,
+    1.55,
+    -9.12,
+    -8.24,
+    6.05,
+    -8.98
+   ],
+   [
+    -7.76,
+    3.1,
+    -9.12,
+    -4.24,
+    6.05,
+    -8.98
+   ],
+   [
+    -3.76,
+    3.1,
+    -9.12,
+    -0.24,
+    6.05,
+    -8.98
+   ],
+   [
+    0.24,
+    3.1,
+    -9.12,
+    3.76,
+    6.05,
+    -8.98
+   ],
+   [
+    4.24,
+    3.1,
+    -9.12,
+    7.76,
+    6.05,
+    -8.98
+   ],
+   [
+    -7.76,
+    1.25,
+    8.98,
+    -4.24,
+    6.05,
+    9.12
+   ],
+   [
+    -3.76,
+    1.25,
+    8.98,
+    -0.24,
+    6.05,
+    9.12
+   ],
+   [
+    0.24,
+    1.25,
+    8.98,
+    3.76,
+    6.05,
+    9.12
+   ],
+   [
+    4.24,
+    1.25,
+    8.98,
+    7.76,
+    6.05,
+    9.12
+   ],
+   [
+    8.24,
+    1.25,
+    8.98,
+    11.72,
+    6.05,
+    9.12
+   ],
+   [
+    -12.12,
+    1.5,
+    -3.5,
+    -11.98,
+    5.5,
+    3.5
+   ]
+  ]
+ },
+ "shine": [
+  {
+   "at": [
+    0,
+    3.43,
+    3
+   ],
+   "colour": [
+    1,
+    0.58,
+    0.25
+   ],
+   "much": 1.3
+  },
+  {
+   "at": [
+    5,
+    3.43,
+    -2
+   ],
+   "colour": [
+    1,
+    0.58,
+    0.25
+   ],
+   "much": 1.3
+  },
+  {
+   "at": [
+    -5.5,
+    3.43,
+    -5
+   ],
+   "colour": [
+    1,
+    0.58,
+    0.25
+   ],
+   "much": 1.3
+  },
+  {
+   "at": [
+    1.62,
+    2.95,
+    2.95
+   ],
+   "colour": [
+    1,
+    0.58,
+    0.25
+   ],
+   "much": 0.7
+  },
+  {
+   "at": [
+    2.6,
+    3.4,
+    0.4
+   ],
+   "colour": [
+    1,
+    0.58,
+    0.25
+   ],
+   "much": 0.5
+  },
+  {
+   "at": [
+    -2.6,
+    3.1,
+    0.8
+   ],
+   "colour": [
+    1,
+    0.58,
+    0.25
+   ],
+   "much": 0.5
+  },
+  {
+   "at": [
+    -5,
+    2.55,
+    3
+   ],
+   "colour": [
+    1,
+    0.58,
+    0.25
+   ],
+   "much": 1.0
+  },
+  {
+   "at": [
+    0,
+    1.42,
+    2.985
+   ],
+   "colour": [
+    1,
+    0.58,
+    0.25
+   ],
+   "much": 0.5
+  },
+  {
+   "at": [
+    9.4,
+    3.85,
+    4.6
+   ],
+   "colour": [
+    1,
+    0.58,
+    0.25
+   ],
+   "much": 1.0
+  },
+  {
+   "at": [
+    -9.6,
+    3.75,
+    -0.6
+   ],
+   "colour": [
+    1,
+    0.58,
+    0.25
+   ],
+   "much": 1.0
+  },
+  {
+   "at": [
+    -4,
+    1.24,
+    -4.25
+   ],
+   "colour": [
+    1,
+    0.58,
+    0.25
+   ],
+   "much": 0.5
+  },
+  {
+   "at": [
+    0,
+    0.95,
+    -0.6
+   ],
+   "colour": [
+    1,
+    0.58,
+    0.25
+   ],
+   "much": 0.9
+  }
+ ],
  "light": {
   "ambient": [
    0.3,
@@ -123,16 +382,6 @@
    }
   ]
  },
- "clear": [
-  [
-   0.54,
-   0.8,
-   2.4,
-   1.6,
-   1.02,
-   3.08
-  ]
- ],
  "dress": [
   {
    "prop": "plan",
@@ -279,13 +528,13 @@
   "lights": [
    {
     "at": [
-     -2.6,
-     3.0,
-     0.8
+     2.6,
+     3.43,
+     0.4
     ],
     "reach": 2.4,
     "kind": "lamp",
-    "much": 0.12,
+    "much": 0.11,
     "colour": [
      1,
      0.68,
@@ -294,13 +543,43 @@
    },
    {
     "at": [
-     2.6,
-     3.3,
-     0.4
+     -2.6,
+     3.13,
+     0.8
     ],
     "reach": 2.4,
     "kind": "lamp",
-    "much": 0.1,
+    "much": 0.11,
+    "colour": [
+     1,
+     0.68,
+     0.36
+    ]
+   },
+   {
+    "at": [
+     -5.5,
+     3.5,
+     -5
+    ],
+    "reach": 2.4,
+    "kind": "lamp",
+    "much": 0.07,
+    "colour": [
+     1,
+     0.68,
+     0.36
+    ]
+   },
+   {
+    "at": [
+     5,
+     3.5,
+     -2
+    ],
+    "reach": 2.4,
+    "kind": "lamp",
+    "much": 0.07,
     "colour": [
      1,
      0.68,
@@ -311,11 +590,11 @@
     "at": [
      0,
      3.5,
-     3.0
+     3
     ],
-    "reach": 2.2,
-    "kind": "tube",
-    "much": 0.12,
+    "reach": 2.4,
+    "kind": "lamp",
+    "much": 0.07,
     "colour": [
      1,
      0.68,
@@ -325,31 +604,31 @@
    {
     "at": [
      0,
-     1.13,
-     3.75
+     1.43,
+     2.985
     ],
-    "reach": 1.0,
-    "kind": "ember",
-    "much": 0.1,
+    "reach": 0.8,
+    "kind": "tube",
+    "much": 0.06,
     "colour": [
-     0.9,
-     0.95,
-     1
+     1,
+     0.78,
+     0.5
     ]
    },
    {
     "at": [
-     0.6,
-     1.1,
-     3.43
+     6,
+     0.5,
+     -7.3
     ],
-    "reach": 0.8,
-    "kind": "ember",
+    "reach": 1.2,
+    "kind": "flame",
     "much": 0.3,
     "colour": [
-     0.45,
      1,
-     0.6
+     0.45,
+     0.16
     ]
    },
    {
@@ -369,62 +648,32 @@
    },
    {
     "at": [
-     5,
-     3.5,
-     -2
+     -5,
+     2.56,
+     3
     ],
-    "reach": 2.4,
-    "kind": "lamp",
-    "much": 0.1,
+    "reach": 1.2,
+    "kind": "tube",
+    "much": 0.07,
     "colour": [
      1,
-     0.68,
-     0.36
-    ]
-   },
-   {
-    "at": [
-     -5.5,
-     3.5,
-     -5
-    ],
-    "reach": 2.6,
-    "kind": "lamp",
-    "much": 0.1,
-    "colour": [
-     1,
-     0.68,
-     0.36
+     0.8,
+     0.55
     ]
    },
    {
     "at": [
      6,
-     0.65,
+     1.1,
      2
     ],
-    "reach": 1.2,
+    "reach": 1.0,
     "kind": "juke",
-    "much": 0.28,
+    "much": 0.16,
     "colour": [
      1,
-     0.45,
-     0.72
-    ]
-   },
-   {
-    "at": [
-     6.2,
-     0.8,
-     -0.9
-    ],
-    "reach": 1.0,
-    "kind": "ember",
-    "much": 0.28,
-    "colour": [
-     0.55,
-     0.85,
-     1
+     0.62,
+     0.34
     ]
    }
   ],
@@ -445,54 +694,69 @@
   ],
   "swing": [
    {
-    "name": "drop a",
-    "much": 1.5,
-    "long": 4.0,
+    "name": "bulb 0",
+    "much": 1.3,
+    "long": 3.7,
     "light": 0
    },
    {
-    "name": "drop b",
-    "much": 1.3,
-    "long": 3.7,
+    "name": "bulb 1",
+    "much": 1.5,
+    "long": 4.0,
     "light": 1
    },
    {
-    "name": "bench light",
-    "much": 0.7,
-    "long": 3.3,
+    "name": "bulb 2",
+    "much": 1.1,
+    "long": 3.8
+   },
+   {
+    "name": "bulb 3",
+    "much": 1.2,
+    "long": 3.9
+   },
+   {
+    "name": "dome 0",
+    "much": 0.55,
+    "long": 3.2,
     "light": 2
    },
    {
-    "name": "floor light",
-    "much": 0.9,
-    "long": 3.3,
-    "light": 6
+    "name": "dome 1",
+    "much": 0.65,
+    "long": 3.33,
+    "light": 3
    },
    {
-    "name": "nave light",
-    "much": 0.9,
-    "long": 3.3,
-    "light": 7
+    "name": "dome 2",
+    "much": 0.75,
+    "long": 3.46,
+    "light": 4
    },
    {
-    "name": "pendant c",
-    "much": 0.8,
-    "long": 2.6
+    "name": "dome 3",
+    "much": 0.55,
+    "long": 3.5900000000000003
    },
    {
-    "name": "pendant e",
-    "much": 0.9,
-    "long": 2.6
+    "name": "dome 4",
+    "much": 0.65,
+    "long": 3.72
    },
    {
-    "name": "pendant w",
-    "much": 0.8,
-    "long": 2.6
+    "name": "dome 5",
+    "much": 0.75,
+    "long": 3.85
    },
    {
-    "name": "hook",
-    "much": 0.6,
-    "long": 3.0
+    "name": "dome 6",
+    "much": 0.55,
+    "long": 3.9800000000000004
+   },
+   {
+    "name": "hood",
+    "much": 0.5,
+    "long": 4.3
    }
   ],
   "energy": {
@@ -571,57 +835,10 @@
     "near": 6,
     "reach": 40
    }
-  ]
+  ],
+  "grain": 0.45
  },
  "city": {
   "_note": "the places of the Arcana on the model city: scripts/vn/CityLights.gd. Without this key they are not there."
- },
- "beyond": {
-  "water_y": -3.0,
-  "centre": [
-   0,
-   0,
-   0
-  ],
-  "shore": [
-   -1,
-   0,
-   14
-  ],
-  "bright": 1.5,
-  "high": [
-   0.1,
-   0.115,
-   0.15
-  ],
-  "low": [
-   0.3,
-   0.22,
-   0.17
-  ],
-  "bridge": [
-   150,
-   3.1416,
-   16,
-   1
-  ],
-  "panes": [
-   [
-    -12.095,
-    1.5,
-    -3.5,
-    -12.065,
-    5.5,
-    3.5
-   ],
-   [
-    -300,
-    -30,
-    -300,
-    -12.12,
-    40,
-    300
-   ]
-  ]
  }
 }
