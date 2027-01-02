@@ -17,7 +17,7 @@ WHO={'elicia':who(.236,(.155,1.396),(36,-1,-9),(65,14,17),stain=[(lambda c:(np.a
 'guest_karras':who(.245,(.200,1.400),(59,26,-25),(54,15,13),front=[dict(at=(.135,1.42),r=.12),dict(at=(.150,.050),r=.085,top=True,arm=.45,like=(59,26,-25))],swapside=('_l',.13,.55,1.36),hole={'_l':(0,0,.19,1),'_r':(0,0,.19,1)},stain=[(lambda c:(c[:,0]>.085)&(c[:,1]>1.12)&(c[:,1]<1.50)&(c[:,2]>-.03),(59,26,-25),-17),(lambda c:(c[:,0]>.07)&(c[:,1]>1.45)&(c[:,1]<1.62),(59,26,-25),-17)],recloth=[(lambda c:(c[:,0]>.072)&(c[:,1]>1.10)&(c[:,1]<1.60)&(c[:,0]<.30),(57,26,-25))],swap=('_l','_r',(.200,1.400)),joint=.060,pad=0,**{**WOMAN,'age':.6}),
 'guest_phone':who(.262,(.185,1.400),(13,2,-14),(68,14,15),strap=dict(loose=[((-.26,1.05,-.27),(-.15,1.14,.02))],drop=[((-.24,1.12,-.25),(-.150,1.290,-.196))],path=[(-.178,1.300,-.212),(-.190,1.22,-.19),(-.212,1.14,-.13),(-.222,1.075,-.10)],wide=.036,colour=(34,22,20)),unbend=('_l','_r'),joint=.066,close=.6,folds=.7,shirt=True,linen=(222,190,160),age=.65,muscle=.5,weight=.5,thick=.25),
 'guest_suit':who(.262,(.148,1.402),(40,0,0),(71,14,18),close=.6,folds=.7,**{**WOMAN,'age':.6}),
-'john_frank':who(.212,(.165,1.388),(95,0,1),(62,18,15),bias=-40,joint=.062,pad=0,age=.4,muscle=.5,weight=.4,thick=.2),
+'john_frank':who(.212,(.165,1.388),(95,0,1),(62,18,15),bias=-40,recloth=[(lambda c:(c[:,1]>.80)&(c[:,1]<1.103)&(c[:,2]<-.02)&(np.abs(c[:,0])<.19),(7,0,0))],joint=.062,pad=0,age=.4,muscle=.5,weight=.4,thick=.2),
 'maya_daigle_age7':who(-.118,(.120,1.360),(93,0,2),(55,20,24),bare=.240,joint=.055,pad=0,puff=(.024,.12),bias=-40,**{**WOMAN,'age':.1}),
 'dickens_dean':who(.232,(.182,1.398),(15,0,0),(62,16,18),front=[dict(at=(.036,1.195),r=.135,edge=[(-.018,1.275),(-.017,1.20),(-.015,1.09)],button=(-.030,1.215))],close=.85,folds=1.,shirt=True,age=.8,muscle=.5,weight=.6,thick=.3),
 'philip':who(.055,(.215,1.385),(42,-3,3),(29,12,16),hole={'_l':(.01,0,.255),'_r':(.01,0,.255)},bare=.245,joint=.062,pad=0,age=.5,muscle=.65,weight=.5,thick=.3),
@@ -38,6 +38,7 @@ WHO={'elicia':who(.236,(.155,1.396),(36,-1,-9),(65,14,17),stain=[(lambda c:(np.a
 'maya_daigle':who(.108,(.152,1.376),(6,0,0),(72,18,22),bare=.235,joint=.055,pad=0,**{**WOMAN,'age':.15}),
 'sam_miller_work':who(-.170,(.150,1.376),(62,-1,-9),(73,19,25),bare=.235,joint=.055,pad=0,**{**WOMAN,'age':.15}),
 'sam_miller_night':who(-.150,(.145,1.366),(74,0,5),(73,19,25),bare=.235,joint=.055,pad=0,**{**WOMAN,'age':.15}),
+'graciela_ramos':dict(arm=.262,bracelet='r',joint=.055,pad=0,**{**WOMAN,'age':.9,'weight':.55}),
 'quentin_paul':dict(joint=.068,neck=(.115,1.47,1.69),sleeve=dict(pit=(.174,1.386)),sex=1,age=.55,muscle=.55,weight=.55,thick=.3,shirt=True,watch='l')}
 def ring(ph,r,n=48):
     """a smooth outline from scattered points: the outermost in each direction, then only its slow part"""
@@ -95,13 +96,15 @@ def go(path,spec,out,say=print):
     hl=spec['length']*b.tall; names=list(g.names)
     # ── what the old hands left on the clothes ──
     st=(spec.get('sleeve') or {}).get('style'); K=b.tall/1.9
+    if spec.get('arm'):      # a bare arm under a shawl or a wide short sleeve: it keeps its own elbow, and the new hand begins above the wrist. arm: how far from elbow to wrist
+        for s_ in sides: rep[s_]['hem']=(spec['arm']-.066)*K
     if st and not st.get('asis'): import sleeve; q_=spec['sleeve']['pit']; spec['sleeve']['pit']=sleeve.pits(b,{s_:v_[1] for s_,v_ in q_.items()} if isinstance(q_,dict) else q_[1],say)
     def pit_(side): q=spec['sleeve']['pit']; q=q if not isinstance(q,dict) else q[side]; return q[0]*K*(1 if side=='_l' else -1),q[1]*K
     bad=np.zeros(len(b.P),bool); armall=np.zeros(len(b.P),bool); ax_=np.zeros((len(b.P),3)); ax_[:]=(0,-1,0)
     for side in sides:
         s=rep[side]; m=s['m']; t=m['t']; armall|=m['on']; near=m['on']&(t>s['hem']-.09)&(t<s['hem']+.01)&(not st); bad|=near&(np.linalg.norm(L_-s['cloth'],axis=1)>14); ax_[m['on']]=m['d']
         o=m['e']+m['d']*(s['hem']+.07); close=~m['on']&(np.linalg.norm(b.P-o,axis=1)<.20)&(b.P[:,1]<1.25); bad|=close&(np.linalg.norm(L_-s['skinlab'],axis=1)<np.linalg.norm(L_-s['cloth'],axis=1)+6)&(np.linalg.norm(L_-s['cloth'],axis=1)>16)
-    if st: bad[:]=False
+    if st or spec.get('arm'): bad[:]=False
     nb_=bad[b.F].any(1); g1=np.zeros(len(b.P),bool); g1[b.F[nb_]]=True; bt=g1[b.F].sum(1)>=2; clo=np.zeros(len(b.P),bool)
     for side in sides: clo|=np.linalg.norm(L_-rep[side]['cloth'],axis=1)<16
     sr=clo[b.F].all(1)&~bt&(b.P[b.F[:,0],1]>.45)&(b.P[b.F[:,0],1]<1.4); say('spots of old hand on the clothes:',int(bad.sum()))
@@ -110,7 +113,7 @@ def go(path,spec,out,say=print):
     if spec.get('sleeve') and not st:
         c_=b.P[b.F].mean(1)/(b.tall/1.9); dark=np.median(b.col[(np.abs(b.P[:,0])>.13)&(b.P[:,1]>1.05)&(b.P[:,1]<1.35)],0); tidy.specks(b,(np.abs(c_[:,0])>np.where(c_[:,1]>1.29,.142,.11))&(c_[:,1]>.88)&(c_[:,1]<1.50),dark,say)
     # ── where the wrists are: both arms as long as each other ──
-    hem=np.array([rep[s_]['hem'] for s_ in sides]); w=hem.max()+(.022 if spec['shirt'] else .004); w=max(w,spec.get('fore',0)*b.tall) if not(st and st.get('bare')) else st['wrist']*b.tall/1.9
+    hem=np.array([rep[s_]['hem'] for s_ in sides]); w=hem.max()+(.022 if spec['shirt'] else .004); w=max(w,spec.get('fore',0)*b.tall) if not(st and st.get('bare')) else st['wrist']*b.tall/1.9; w=spec['arm']*K if spec.get('arm') else w
     for side in sides: rep[side]['wrist']=w
     say('forearm %.3f, hand %.3f'%(w,hl))
     mix=hm.person(*[spec[k] for k in('sex','age','muscle','weight','thick','long')]); H0,G0=hm.hand(mix,hl); S=hm.S1; HV=S@H0; HW=rig.halves(rig.weights(S)); HN=paint.normals(HV,hm.F1); T=(hm.ST1@paint.TX)/[1280,1024]; T=np.c_[T[:,0],1-T[:,1]]
@@ -141,7 +144,10 @@ def go(path,spec,out,say=print):
         s=rep[side]; m=s['m']; e,d,A=m['e'],m['d'],s['A']; rel=V[:,:3]-e; t=rel@d; x,z=rel@A[:,0],rel@A[:,2]; r=np.hypot(x,z); ph=np.arctan2(z,x); on=V[:,8:][:,m['own']].sum(1)>.5; cut=s['hem']-.0025; nearhem=on&(t>s['hem']-.03)&(t<s['hem'])&(np.linalg.norm(pad(np.linalg.norm(L_-s['cloth'],axis=1),len(V),0.)[:,None],axis=1)<25); R=ring(ph[nearhem],r[nearhem]); s['R']=R
         arm=on[F].any(1); V,F,_=cut_plane(V,F,arm,t-cut)
         rel=V[:,:3]-e; t=rel@d; x,z=rel@A[:,0],rel@A[:,2]; r=np.hypot(x,z); ph=np.arctan2(z,x); on=V[:,8:][:,m['own']].sum(1)>.5
-        inner=on&(t>s['hem']-.085)&(r<.70*R(ph)); F=F[~inner[F].any(1)]
+        inner=on&(t>s['hem']-.085)&(r<.70*R(ph)); F=F if spec.get('arm') else F[~inner[F].any(1)]
+        if spec.get('arm'):      # the arm narrows over its last stretch to the new wrist's own outline
+            q_=HV[np.abs(HV[:,1]-(s['hem']-s['wrist']))<.007]; hx,hz=(q_[:,0].min()+q_[:,0].max())/2,(q_[:,2].min()+q_[:,2].max())/2; wr=ring(np.arctan2(q_[:,2]-hz,q_[:,0]-hx),np.hypot(q_[:,0]-hx,q_[:,2]-hz)); u_=np.clip((t-cut+.13*K)/(.13*K),0,1); u_=u_*u_*(3-2*u_)*on
+            at=on&(np.abs(t-cut)<.004*K); cx,cz=(x[at].min()+x[at].max())/2,(z[at].min()+z[at].max())/2; f_=np.arctan2(z-cz,x-cx); nx_,nz_=hx+(wr(f_)+.0007)*np.cos(f_),hz+(wr(f_)+.0007)*np.sin(f_); V[:,:3]+=np.outer(u_*(nx_-x),A[:,0])+np.outer(u_*(nz_-z),A[:,2]); say(side,'the arm narrows to the new wrist, moved %.0f mm'%(1e3*np.hypot(cx,cz)))
         # what is still tied to this hand and is no sleeve: it never was this hand's
         far=on&(t>cut+.002); F=F[~far[F].any(1)]
     # the sleeve turns with the forearm, never with the hand; nothing else knows the hand at all
@@ -199,11 +205,11 @@ def go(path,spec,out,say=print):
             if i in rep_: continue
             for z_ in tt.query_ball_point(V[i,:3],2.5e-4): rep_.setdefault(ids[z_],i)
         nx={rep_[i]:rep_[j] for i,j in bd.items() if rep_[i]!=rep_[j]}
-        for st in nx:
-            if st in seen: continue
-            lp=[st]; seen.add(st); c=nx[st]
-            while c!=st and c in nx and c not in seen: lp.append(c); seen.add(c); c=nx[c]
-            loops.append((lp,c==st))
+        for st_ in nx:
+            if st_ in seen: continue
+            lp=[st_]; seen.add(st_); c=nx[st_]
+            while c!=st_ and c in nx and c not in seen: lp.append(c); seen.add(c); c=nx[c]
+            loops.append((lp,c==st_))
         # an edge in several lengths is tied end to end, in the order they lie round the wrist
         if loops and not max(loops,key=lambda l:len(l[0]))[1]:
             q_=[l[0] for l in loops if not l[1]]; lp=q_.pop(int(np.argmax([len(x_) for x_ in q_])))
@@ -259,7 +265,7 @@ def go(path,spec,out,say=print):
             if (n_[:64]*rr).sum()<0: f_=f_[:,::-1]
             ww=np.zeros((len(X),n_bones)); ww[:,g.id['twista'+side]]=.5; ww[:,g.id['wri'+side]]=.5; extra(X,f_,np.tile([[.05,.05]],(len(X),1)),ww)
     # ── the hands ──
-    hp=dict(P=[],N=[],U=[],W=[],F=[]); o_=0; lo=-.032 if spec['shirt'] else -.064 if st and st.get('bare') else -.085; tri=lambda q:np.vstack([q[:,[0,1,2]],q[:,[0,2,3]]])
+    hp=dict(P=[],N=[],U=[],W=[],F=[]); o_=0; lo=-.032 if spec['shirt'] else -.064 if st and st.get('bare') else -.072 if spec.get('arm') else -.085; tri=lambda q:np.vstack([q[:,[0,1,2]],q[:,[0,2,3]]])
     for side in sides:
         s=rep[side]; A=s['A']; lo_=max(lo,s['hem']-s['wrist']-.026) if st and not st.get('bare') and 'hem' in s and 'wrist' in s else lo; say(side,'the hand goes up %.3f, hem %.3f'%(lo_,s.get('hem',0)-s.get('wrist',0))); keep=HV[:,1]>lo_; fq=keep[hm.F1].all(1); Fq,Ft=hm.F1[fq],hm.FT1[fq]; pairs=np.stack([Fq.ravel(),Ft.ravel()],1); u_,inv=np.unique(pairs,axis=0,return_inverse=True); fi=inv.reshape(-1,4); X=HV[u_[:,0]]; w_=HW[u_[:,0]]; P_=s['o']+X@A.T; N_=HN[u_[:,0]]@A.T; f_=tri(fi)
         if np.linalg.det(A)<0: f_=f_[:,::-1]

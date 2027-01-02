@@ -1912,7 +1912,7 @@ func _people(delta: float) -> void:
 			var d := ((node.global_transform.basis.orthonormalized() * (b.call("ahead") as Basis)).inverse() * (there - from)).normalized()
 			want = Vector2(clampf(-asin(clampf(d.y, -1, 1)), -0.5, 0.6), clampf(atan2(d.x, d.z), -1.15, 1.15))
 			for h: String in ["l", "r"]:            # with a telephone at that ear nobody turns their face toward their own shoulder: the hand would be behind it
-				if (w["act"] as Dictionary).has(h) and (w["act"][h] as Dictionary).has("lips") and Fingers.real(w["bones"]) and _in_hand(id, h).ends_with("_ear"):
+				if (w["act"] as Dictionary).has(h) and (w["act"][h] as Dictionary).has("lips") and Fingers.real(w["bones"]) and _phone(_in_hand(id, h)):
 					want.y = minf(want.y, 0.25) if h == "l" else maxf(want.y, -0.25)
 		w["aim_to"] = (w.get("aim_to", w["aim_now"]) as Vector2).lerp(want, 1.0 if snap else 1.0 - exp(-8.0 * delta))      # by way of a second one: a head starts slowly
 		w["aim_now"] = (w["aim_now"] as Vector2).lerp(w["aim_to"], 1.0 if snap else 1.0 - exp(-8.0 * delta))
@@ -2086,7 +2086,7 @@ func _regrip(id: String, side: String, o: Dictionary, order: Dictionary) -> void
 		print("GRIP ", JSON.stringify([thing, side, id, var_to_str(Transform3D(Basis(b.call("_facing", order["fingers"], order["palm"]) as Quaternion), (order["at"] as Vector3) / size) * (old["at"] as Transform3D)), var_to_str(b.call("where", "arm_" + side)), var_to_str(b.call("where", "fore_" + side)), var_to_str(b.call("where", "hand_" + side)), 0]))
 	var was := Transform3D(Basis(b.call("_facing", order["fingers"], order["palm"]) as Quaternion), (order["at"] as Vector3) / size)
 	var lies := was * (old["at"] as Transform3D)
-	if thing.ends_with("_ear") and o.has("lips"):
+	if _phone(thing) and o.has("lips"):
 		lies = _at_ear(id, side, lies, order)
 	var now := lies * (new["at"] as Transform3D).affine_inverse()
 	var at_: Vector3 = order["at"]
@@ -2165,6 +2165,11 @@ func _takes(id: String, thing: String) -> bool:
 		if c.get("prop", "") == thing and (c.get("held", {}) as Dictionary).get("by", "") == id:
 			return true
 	return false
+
+
+## at the ear, and not by its ear, as a cup is held ("coffee_ear")
+func _phone(thing: String) -> bool:
+	return thing.ends_with("_ear") and thing != "coffee_ear"
 
 
 ## a telephone at the ear: its top stays there and its other end swings forward toward the mouth, so that the wrist is in front of the shoulder and
