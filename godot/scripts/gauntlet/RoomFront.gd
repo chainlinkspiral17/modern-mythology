@@ -51,10 +51,10 @@ func _pick(id: String, old := false) -> void:
 		if not can:
 			note = "its room isn't on this machine yet" if not here else "its people aren't on this machine yet"
 		var first: bool = bool(n.get("guide", false)) and not guided.has(n["id"]) and not won.has(n["id"])
-		if first and here:
+		if first and can:
 			note += ", guided"
 		rows.append({"kind": "night", "label": String(n["title"]), "note": note, "night": n, "guided": first, "off": not can, "about": String(n.get("about", ""))})
-		if bool(n.get("guide", false)) and here:
+		if bool(n.get("guide", false)) and can:
 			rows.append({"kind": "night", "label": "Without the guide" if first else "With the guide", "note": "straight in" if first else "the first turns, shown", "night": n, "guided": not first, "small": true, "about": String(n.get("about", ""))})
 	var was: Array = Deck.older(id)
 	var nights := not Deck.nights(id).is_empty()
