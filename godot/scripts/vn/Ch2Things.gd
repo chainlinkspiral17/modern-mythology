@@ -3,7 +3,7 @@ extends "res://scripts/vn/Ch1Things.gd"
 ## their bag, Labyrinths and its envelope, Maya's bicycle, the doors people go through. StageProps.make() asks here first for the names it lists.
 
 const LIST2 := ["iced_coffee", "twenty", "ten", "three_ones", "powerade", "powerade_half", "powerade_flat", "paper_bag", "print_1", "print_2", "print_3", "prints", "spatula", "patty", "bun_plate",
-	"labyrinths", "envelope_plain", "hal_book", "hal_book_shut", "maya_bike", "bindery_door", "bindery_bell", "swing_door", "screen_door", "thermos", "wrist_brace", "apron_over", "pretzels", "snickers", "receipt", "rag",
+	"labyrinths", "envelope_plain", "hal_book", "hal_book_shut", "maya_bike", "bindery_door", "bindery_bell", "swing_door", "screen_door", "thermos", "wrist_brace", "apron_over", "pretzels", "snickers", "receipt", "kwik_rag",
 	"dinner_plate", "dinner_plate_half", "fork", "spoon_wood", "ben_phone", "ben_phone_print", "sam_ch2_diego", "sam_ch2_maya", "sam_ch2_maya_2", "sam_ch2_maya_3", "sam_ch2_sent", "sam_ch2_graciela", "sam_ch2_typing", "jesse_phone",
 	"thinkpad_idle", "thinkpad_night", "thinkpad_night_2", "chief_phone", "crow", "small_press", "love_rockets", "key_ring", "car_keys", "truck_plate", "ben_truck", "maya_map", "convex_mirror", "sam_ch2_sedan", "cooler_glass", "nook_news", "nook_storm", "bean_pan", "sam_ch2_maya_4", "panel_door", "bed_lamp", "bed_lamp_off", "caldwell_photos", "chief_laptop", "chief_laptop_folder", "thermometer", "skip_form", "skip_form_done", "jesse_you_up", "jesse_typing_1", "jesse_typing_2", "jesse_typing_3", "sam_you_up", "long_box", "sam_ch2_maya_2b"]
 const WOOD := Color(0.20, 0.105, 0.055)
@@ -517,7 +517,7 @@ func _build() -> void:
 			_box(Vector3(0.078, 0.0004, 0.150), Vector3.ZERO, Color(0.94, 0.93, 0.90))
 			for i in 9:
 				_sheet(Vector2(0.050 if i % 3 != 2 else 0.030, 0.0022), Vector3(-0.006, 0.0005, -0.060 + 0.014 * i), Color(0.45, 0.45, 0.50))
-		"rag":
+		"kwik_rag":
 			_soft(Vector3(0.17, 0.022, 0.12), Vector3(0, 0.010, 0), Color(0.66, 0.70, 0.74))
 			_soft(Vector3(0.10, 0.026, 0.08), Vector3(0.02, 0.018, 0.01), Color(0.70, 0.74, 0.78), Vector3(0.1, 0.5, 0.1))
 		"dinner_plate", "dinner_plate_half":

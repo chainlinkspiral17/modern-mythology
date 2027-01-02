@@ -6,6 +6,20 @@
    "md5": "7e518c308304927d99590aa338dd8412",
    "parts": 13,
    "v": 3
+  },
+  "assets/3d/splats/v5_river_front.real.bin": {
+   "size": 18378543,
+   "md5": "bd6801a7216ed8aa86d617b4ae8d5792",
+   "parts": 3
+  },
+  "assets/3d/splats/v5_river_front.sky.png": {
+   "size": 5879667,
+   "md5": "8b429a9c865fdf33703e1c017ec8b404"
+  },
+  "assets/3d/splats/v5_riverboat.set.bin": {
+   "size": 81351096,
+   "md5": "d28a45c32307e2808e08cd22921bc655",
+   "parts": 12
   }
  }
 }

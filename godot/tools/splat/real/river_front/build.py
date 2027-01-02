@@ -126,7 +126,7 @@ def barge(x,z,yaw,l,w,load=0):
     else: [box(c+E*a*l*.3+D*b*w*.2,(1.2,1.,1.2),yaw+.2,(.09,.07,.05),'stone') for a,b in ((-.6,.5),(-.3,-.6),(.7,.2))]
     lamp(c+E*l*.47+up*1.1,.34,1.1,AM,1.)
 n_boats=len(C)
-barge(37,6,1.15,13,5.4,2); barge(15,44,1.25,17,6.,1); barge(30,-66,.5,15,5.6,0); barge(7,21,.3,8,2.6,0); barge(88,58,1.3,22,7.,1)
+barge(37,6,1.15,13,5.4,2); barge(15,44,1.25,17,6.,1); barge(30,-66,.5,15,5.6,0); barge(17,31,.3,8,2.6,0); barge(88,58,1.3,22,7.,1)
 def skiff(x,z,yaw): box((x,LEVEL-.15,z),(4.4,.55,1.5),yaw,(.06,.05,.04),'iron',roof='ground',rcol=(.03,.026,.022))
 skiff(-15.,26.,1.5); skiff(-15.4,-26.,1.6); skiff(20,10,.4); skiff(-14.,44,1.4)
 def buoy(x,z,c): o=np.array([x,LEVEL,z]); q=np.linspace(0,2*pi,11); S_=lambda r,y:np.stack([x+r*np.cos(q),np.full(11,LEVEL+y),z+r*np.sin(q)],1); col=(.22,.035,.025) if c[0]>.5 else (.03,.13,.05); [quad(np.stack([a[1:],a[:-1],b[:-1],b[1:]],1),col,'iron') for a,b in ((S_(.62,-.2),S_(.66,.35)),(S_(.66,.35),S_(.30,.55)),(S_(.30,.55),S_(.17,1.9)))]; lamp(o+up*2.15,.36,1.5,c,1.3)

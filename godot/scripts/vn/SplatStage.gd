@@ -441,6 +441,16 @@ func _fetch(id: String) -> void:
 		if w["real"].has("sky_of"):              # another place's sky over this one: the same street at another hour
 			there_.set_all("sky", ImageTexture.create_from_image(RealPlace._picture(RealPlace.WHERE + String(w["real"]["sky_of"]) + ".sky.png")))
 		there_.sprinklers(w["real"].get("sprinklers", {}), w["real"].get("cracked", {}))
+		if w["real"].has("mirror"):              # how high the wet lies there: a dock lower than the road
+			there_.mirror_y = float(w["real"]["mirror"])
+		if w["real"].has("moves"):               # rain and smoke (PlaceLife.gd): [its life file]
+			var air := PlaceLife.new()
+			if air.raise("res://resources/stages/%s.json" % w["real"]["moves"][0], null):
+				there_.add_child(air)
+				air.said = 1.0e4
+				there_.set_meta("stir", air)
+			else:
+				air.free()
 		var settings := get_node_or_null("/root/Settings")
 		there_.lawn = float(w["real"].get("lawn", 1.0))
 		there_.near = float(w["real"].get("near", 1.0))       # a leafy place: its leaves and grass thin out sooner
@@ -1737,6 +1747,8 @@ func _process(real: float) -> void:
 	if _wing != "" and _wings[_wing]["place"] is RealPlace:
 		(_wings[_wing]["place"] as RealPlace).clock = _clock
 		(_wings[_wing]["place"] as RealPlace).roadless = bool(_shot.get("roadless", false))      # no road in this picture: its mirror rests
+		if _wings[_wing]["place"].has_meta("stir"):
+			_wings[_wing]["place"].get_meta("stir").call("tick", _clock, camera)
 		(_wings[_wing]["place"] as RealPlace).look(camera)
 	var out_: RealPlace = _outside if _wing == "" or bool(_wings[_wing].get("keep", false)) else _wings[_wing].get("out", null)
 	if out_ != null:
