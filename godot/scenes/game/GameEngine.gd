@@ -4747,6 +4747,7 @@ func _breathe(long: float, title_s: float) -> void:
 	_breath_hurried = false
 	var here_: String = _scene_id
 	var left: float = long
+	var step: float = float((_stage_view.get("stage") as Node).get("most_step")) if _stage_on() else 0.1      # the stage's own clock, so that its last shot is never cut short where the pictures come slowly
 	while is_inside_tree() and here_ == _scene_id:
 		var t: Control = _title_over if _title_over != null and is_instance_valid(_title_over) else null
 		var c: Control = _caption_over if _caption_over != null and is_instance_valid(_caption_over) else null
@@ -4758,7 +4759,7 @@ func _breathe(long: float, title_s: float) -> void:
 			_title_goes(1.0)
 		await get_tree().process_frame
 		if not _paused:
-			left -= minf(get_process_delta_time(), 0.1)
+			left -= minf(get_process_delta_time(), step)
 	_breathing = false
 	if _title_over != null and is_instance_valid(_title_over):
 		_title_goes(0.5)
