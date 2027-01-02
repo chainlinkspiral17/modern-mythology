@@ -7,6 +7,16 @@ novel needs the most work.** Update this doc when an item ships or a
 blocking decision lands; future sessions should read it alongside
 CLAUDE.md's playbook list.
 
+## NO TITLE CARDS: THE TITLE OVER THE OPENING, draft 1 (2027-01-01)
+
+Andy: "let's lose the title cards, put the title text over the opening. some chapters need more room to breathe at the begining, like high priestess."
+
+Every staged chapter of Major Arcana (0 to 5) and Planned Community (prologue, 1, 2) opens on its own picture with its title over it. The High Priestess,
+The Empress, The Magician and the prologue have longer ways in. What was learned: `_VN_DIRECTION_PLAYBOOK.md`, 2027-01-01.
+
+Left: every chapter without a staged picture still has its title plate and its black place cards (all nine volumes), the tarot gauntlet and the harbor
+game have cards of their own; each goes as its chapter is staged, or sooner if Andy says so. New chapters: give `"open"` in the stage file.
+
 ## THE TAROT GAUNTLET FROM INSIDE THE DINER, draft 1 (2027-01-01)
 
 Andy: "a rebuilt tarot gauntlet starting with the diner and using the newest assets … a FPS view".

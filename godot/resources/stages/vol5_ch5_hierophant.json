@@ -1,6 +1,10 @@
 {
  "acts": [
   {
+   "open": {
+    "side": "right",
+    "high": 0.26
+   },
    "from": 0,
    "set": "st_jude_sunday",
    "beats": {

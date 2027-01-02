@@ -1,6 +1,11 @@
 {
  "_note": "Chapter 4, The Emperor: Dante D'Ambrosio in his office on the riverboat (draft 1, 2026-12-26). Written by hand, shot by shot; metres, the river is north.",
  "set": "dante_office",
+ "open": {
+  "t": 9.0,
+  "side": "left",
+  "high": 0.36
+ },
  "beats": {
   "0": [
    {

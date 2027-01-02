@@ -4615,7 +4615,7 @@ func _first_line_index() -> int:
 ## Shop") and the place and hour come from the cards at the head of the scene.
 func _title_words(scene: Dictionary, open: Dictionary) -> Dictionary:
 	var vol_name: String = String(preload("res://scenes/menu/GalleryOverlay.gd").VOLUME_TITLES.get(_vol, "Volume %d" % _vol)).to_upper()
-	var title: String = String(scene.get("title", "")).strip_edges()
+	var title: String = String(scene.get("title", "")).trim_suffix("(cont.)").strip_edges()
 	var ch: String = SceneDataDB.chapter_label(scene.get("chapter", ""), "CHAPTER").to_upper()
 	var rx := RegEx.create_from_string("^(Ch(?:apter)?\\s+[0-9IVXL]+|Prelude|Prologue)\\s+[—–-]\\s+(.+)$")
 	var m := rx.search(title)
@@ -4828,7 +4828,7 @@ func _caption_read() -> void:
 
 
 func _name_the_place(n: Dictionary) -> void:
-	_caption = {"text": _s(n, "text"), "sub": _s(n, "sub"), "s": clampf(float(n.get("duration", 0)) / 1000.0, CAPTION_S, 6.0)}
+	_caption = {"text": _s(n, "text"), "sub": _s(n, "sub"), "s": clampf(float(n.get("duration", 0)) / 1000.0, CAPTION_S, 3.6)}
 	_dlg.visible = false
 	AudioMgr.unduck()
 	var nodes: Array = _scene_data.get("nodes", [])

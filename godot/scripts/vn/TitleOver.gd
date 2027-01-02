@@ -47,10 +47,10 @@ func big(words: Dictionary, side: String = "center", high: float = 0.40) -> void
 		how = HORIZONTAL_ALIGNMENT_LEFT
 	elif side == "right":
 		how = HORIZONTAL_ALIGNMENT_RIGHT
-	_line(String(words.get("kicker", "")), SkinDB.F_CINZEL, 24, C_KICKER, how, 4)
+	_line(String(words.get("kicker", "")), SkinDB.F_CINZEL, 24, C_KICKER, how, 4, 0.7)
 	_line(String(words.get("title", "")), SkinDB.F_IMFELL_R, 74, C_TITLE, how, 1)
 	_line(String(words.get("sub", "")), SkinDB.F_IMFELL_I, 32, C_SUB, how, 0)
-	_line(String(words.get("place", "")), SkinDB.F_LITERATA_I, 25, C_SUB, how, 0)
+	_line(String(words.get("place", "")), SkinDB.F_LITERATA_I, 25, C_SUB, how, 0, 0.35)
 
 
 func small(text: String, sub: String) -> void:
@@ -67,7 +67,7 @@ func _lay(at: float, high: float, wide: float) -> void:
 	var soft := GradientTexture2D.new()
 	var g := Gradient.new()
 	g.offsets = PackedFloat32Array([0.0, 0.45, 1.0])
-	g.colors = PackedColorArray([Color(0.02, 0.012, 0.008, 0.80), Color(0.02, 0.012, 0.008, 0.52), Color(0.02, 0.012, 0.008, 0.0)])
+	g.colors = PackedColorArray([Color(0.02, 0.012, 0.008, 0.66), Color(0.02, 0.012, 0.008, 0.40), Color(0.02, 0.012, 0.008, 0.0)])
 	soft.gradient = g
 	soft.fill = GradientTexture2D.FILL_RADIAL
 	soft.fill_from = Vector2(0.5, 0.5)
@@ -111,7 +111,7 @@ func _fit() -> void:
 	_shade.size = r.size + more * 2.0
 
 
-func _line(text: String, face: String, tall: int, colour: Color, how: int, apart: int) -> void:
+func _line(text: String, face: String, tall: int, colour: Color, how: int, apart: int, bold: float = 0.0) -> void:
 	if text.strip_edges() == "":
 		return
 	var l := Label.new()
@@ -123,6 +123,7 @@ func _line(text: String, face: String, tall: int, colour: Color, how: int, apart
 		var f := FontVariation.new()
 		f.base_font = load(face) as Font
 		f.spacing_glyph = apart
+		f.variation_embolden = bold
 		l.add_theme_font_override("font", f)
 	l.add_theme_font_size_override("font_size", tall)
 	l.add_theme_color_override("font_color", colour)

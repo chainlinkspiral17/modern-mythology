@@ -1,6 +1,9 @@
 {
  "acts": [
   {
+   "open": {
+    "high": 0.72
+   },
    "from": 0,
    "set": "kwik_stop_night",
    "beats": {

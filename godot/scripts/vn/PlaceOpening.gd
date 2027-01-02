@@ -50,11 +50,44 @@ var _noise: Array = []
 var _black: ColorRect
 
 
+## "room": seconds more for the picture alone before the first line (2027-01-01, the title stands over it then; Andy: "some
+## chapters need more room to breathe at the begining"). The first shot is that much longer, and whatever the plan times from
+## its first line on (lines, cards, sounds, sprinklers, dusk, neon …) comes that much later: a plan keeps the times it was made with.
+static func with_room(p: Dictionary) -> Dictionary:
+	var more: float = float(p.get("room", 0.0))
+	if more <= 0.0:
+		return p
+	p = p.duplicate(true)
+	var first: float = 1.0e9
+	for l: Dictionary in p.get("lines", []):
+		if float(l["at"]) > 0.0:
+			first = minf(first, float(l["at"]))
+	var late := func(t: Variant) -> float: return float(t) + (more if float(t) >= first - 0.01 else 0.0)
+	p["shots"][0]["t"] = float(p["shots"][0]["t"]) + more
+	for key: String in ["lines", "cards", "sounds", "opens"]:
+		for l: Dictionary in p.get(key, []):
+			if l.has("at"):
+				l["at"] = late.call(l["at"])
+			for k: Array in l.get("keys", []):
+				k[0] = late.call(k[0])
+	for key: String in ["dusk", "neon"]:
+		for k: Array in p.get(key, []):
+			k[0] = late.call(k[0])
+	for w: Dictionary in p.get("winks", []):
+		for k: Array in w.get("times", []):
+			for i in k.size():
+				k[i] = late.call(k[i])
+	for h: String in p.get("sprinklers", {}):
+		var t: Variant = p["sprinklers"][h]
+		p["sprinklers"][h] = (t as Array).map(late) if t is Array else late.call(t)
+	return p
+
+
 func raise(path: String) -> bool:
 	var p: Variant = JSON.parse_string(FileAccess.get_file_as_string(path))
 	if not p is Dictionary:
 		return false
-	plan = p
+	plan = with_room(p)
 	add_to_group("trip_local")             # the game's own full-screen looks stay off
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	mouse_filter = Control.MOUSE_FILTER_IGNORE

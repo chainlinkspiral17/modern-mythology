@@ -1,5 +1,8 @@
 {
  "set": "miller_garage_sunday",
+ "open": {
+  "high": 0.8
+ },
  "beats": {
   "4": [
    {

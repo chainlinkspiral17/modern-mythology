@@ -1,5 +1,8 @@
 {
  "set": "kwik_stop_day",
+ "open": {
+  "high": 0.79
+ },
  "beats": {
   "6": [
    {

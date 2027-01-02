@@ -2,6 +2,10 @@
  "set": "elicia_bungalow",
  "from": 0,
  "phone_in_hand": true,
+ "open": {
+  "side": "left",
+  "high": 0.3
+ },
  "beats": {
   "2": [
    {

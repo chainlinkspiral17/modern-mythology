@@ -5,6 +5,7 @@ extends Node
 ##   godot --path godot --fixed-fps 10 res://tools/OpeningPlay.tscn -- --scene vol5_ch2_priestess --out DIR [--every 2.0] [--to 40]
 ##     [--press 3.0:mouse,9:pad,12:key]   presses at those moments
 ##     [--from SCENE]                     arrives there from the last page of the scene before it, as a reader does
+##     [--through 0.6]                    a press every so often, to the end of the scene: does anything stop the reader?
 ##     [--at 14]                          begins at that page     [--auto 1]                         AUTO-PLAY on     [--size ultrawide|1080p]     [--blind 1] no pictures, only the log
 const MAIN := preload("res://scenes/Main.tscn")
 var _args: Dictionary = {}
@@ -14,6 +15,10 @@ var _next := 0.0
 var _busy := false
 var _presses: Array = []
 var _was := ""
+var _again := 0.0
+var _at_node := -9
+var _in_scene := ""
+var _still := 0
 
 
 func _ready() -> void:
@@ -87,6 +92,20 @@ func _process(dt: float) -> void:
 	if now != _was:
 		print("[open] %6.1f %s" % [_t, now])
 		_was = now
+	if _args.has("through") and _t >= _again:
+		_again = _t + float(String(_args["through"]))
+		if int(_eng.get("_node_idx")) != _at_node or String(_eng.get("_scene_id")) != _in_scene:
+			_at_node = int(_eng.get("_node_idx"))
+			_in_scene = String(_eng.get("_scene_id"))
+			_still = 0
+		_still += 1
+		if _still == 60:
+			print("[open] %6.1f STUCK at %s node %d" % [_t, _in_scene, _at_node - 1])
+		if _still > 60 or (_args.has("scene") and _in_scene != String(_args["scene"]) and not _args.has("from")):
+			print("[open] %6.1f left at %s" % [_t, _in_scene])
+			get_tree().quit()
+			return
+		_press("mouse" if _still % 2 == 1 else "key")
 	while not _presses.is_empty() and _t >= float(_presses[0][0]):
 		var p: Array = _presses.pop_front()
 		print("[open] %6.1f press %s" % [_t, p[1]])

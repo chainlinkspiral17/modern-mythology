@@ -1,0 +1,288 @@
+{
+ "_note": "Chapter 3's way in (2027-01-01): D'Ambrosio's from across the water on a Friday night, her neon, somebody behind her curtains; then the stage begins on Nicola's smile. Andy: 'some chapters need more room to breathe at the begining.' It jumped straight in on her face. His painted views of the riverboat (chapter 0's way in), with camera moves of their own. PlaceOpening.gd plays it; path: x, y, z, pitch, yaw, lens.",
+ "place": "v5_riverfront",
+ "life": "vol5_life_riverfront",
+ "dissolve": 1.2,
+ "fade_in": 2.4,
+ "fade_out": 1.4,
+ "title_at": 1.5,
+ "title_s": 5.6,
+ "side": "center",
+ "high": 0.3,
+ "air": {
+  "haze": [
+   0.052,
+   0.064,
+   0.094,
+   0.0052
+  ],
+  "mist": 0.34,
+  "cold": 0.72,
+  "swell": 1.0
+ },
+ "shots": [
+  {
+   "name": "from across the water, drawn toward her lights",
+   "set": "across",
+   "t": 10.0,
+   "path": [
+    [
+     46.2,
+     13.6,
+     28.2,
+     -0.15,
+     0.99,
+     41.0
+    ],
+    [
+     46.6,
+     13.9,
+     28.9,
+     -0.152,
+     0.995,
+     39.0
+    ],
+    [
+     46.9,
+     14.2,
+     29.6,
+     -0.155,
+     1.0,
+     37.0
+    ],
+    [
+     47.2,
+     14.5,
+     30.2,
+     -0.158,
+     1.005,
+     35.0
+    ]
+   ],
+   "air": {
+    "haze": [
+     0.052,
+     0.064,
+     0.094,
+     0.0016
+    ],
+    "mist": 0.12,
+    "cold": 0.45,
+    "mirrors": 0
+   }
+  },
+  {
+   "name": "the neon, from below, drawing back",
+   "set": "sign",
+   "t": 6.0,
+   "path": [
+    [
+     -20.0,
+     1.95,
+     -8.5,
+     0.26,
+     -2.33,
+     26.0
+    ],
+    [
+     -20.5,
+     1.8,
+     -9.1,
+     0.245,
+     -2.335,
+     29.0
+    ],
+    [
+     -21.0,
+     1.65,
+     -9.7,
+     0.225,
+     -2.34,
+     32.0
+    ]
+   ]
+  },
+  {
+   "name": "along her windows the other way, somebody behind the curtains",
+   "set": "panes",
+   "t": 7.5,
+   "path": [
+    [
+     -14.4,
+     0.55,
+     2.2,
+     0.05,
+     -1.4,
+     36.0
+    ],
+    [
+     -14.4,
+     0.5,
+     4.2,
+     0.047,
+     -1.29,
+     35.0
+    ],
+    [
+     -14.4,
+     0.42,
+     6.2,
+     0.042,
+     -1.15,
+     34.0
+    ]
+   ]
+  }
+ ],
+ "neon": [
+  [
+   0,
+   1
+  ],
+  [
+   11.6,
+   1
+  ],
+  [
+   11.65,
+   0.25
+  ],
+  [
+   11.75,
+   1
+  ],
+  [
+   14.2,
+   1
+  ],
+  [
+   14.25,
+   0.2
+  ],
+  [
+   14.4,
+   0.9
+  ],
+  [
+   14.46,
+   0.3
+  ],
+  [
+   14.6,
+   1
+  ]
+ ],
+ "lines": [
+  {
+   "node": 3,
+   "at": 22.0,
+   "out": true
+  }
+ ],
+ "sounds": [
+  {
+   "src": "res://assets/3d/splats/city_night.sound.bin",
+   "db": -16,
+   "at": 0,
+   "rise": 3.0,
+   "keys": [
+    [
+     0,
+     -10
+    ],
+    [
+     10,
+     -12
+    ],
+    [
+     16,
+     -17
+    ],
+    [
+     22,
+     -21
+    ]
+   ]
+  },
+  {
+   "src": "res://assets/audio/bgm/ps/alder_pond_water.wav",
+   "db": -17,
+   "at": 0,
+   "keys": [
+    [
+     0,
+     -12
+    ],
+    [
+     10,
+     -14
+    ],
+    [
+     16,
+     -20
+    ],
+    [
+     22,
+     -24
+    ]
+   ]
+  },
+  {
+   "src": "res://assets/3d/splats/city_rain.sound.bin",
+   "db": -20,
+   "at": 0,
+   "rise": 3.0,
+   "keys": [
+    [
+     0,
+     -25
+    ],
+    [
+     9.5,
+     -23
+    ],
+    [
+     11,
+     -17
+    ],
+    [
+     22,
+     -22
+    ]
+   ]
+  },
+  {
+   "src": "res://assets/3d/splats/city_barge.sound.bin",
+   "db": -16,
+   "at": 3.0,
+   "once": true
+  },
+  {
+   "src": "res://assets/3d/splats/city_inside.sound.bin",
+   "db": -22,
+   "at": 11.0,
+   "rise": 5.0,
+   "keys": [
+    [
+     0,
+     -34
+    ],
+    [
+     16,
+     -24
+    ],
+    [
+     22,
+     -11
+    ]
+   ]
+  },
+  {
+   "src": "res://assets/audio/sfx/nh/lamp_buzz.wav",
+   "db": -30,
+   "at": 10.0,
+   "rise": 2.0,
+   "neon": true
+  }
+ ]
+}
