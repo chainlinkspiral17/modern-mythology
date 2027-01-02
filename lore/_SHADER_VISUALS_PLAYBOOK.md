@@ -1623,6 +1623,23 @@ copperplate), Sacramento (modern handwritten).
   (1−glow)` rolls off. Use screen for any aura/bloom laid over a
   lit scene.
 
+### 2027-01-01 · A shader one script patches and everybody edits
+
+- **Patch at a named line, never at "the first brace after".** CityLights.gd puts a few lines into a copy of
+  `painted_set.gdshader` (the painted blocks sink where a landmark stands). It looked for the first `}` after
+  `void vertex()`. On Dec 31 that function got an `if` inside an `if`, the lines landed in the inner one, and the whole
+  clearing stopped: no error, no warning, every test that only asked "does it compile" green. Andy found it: a painted
+  building over half of Frog Knows Best. Now the shader has `//@city head / vertex / fragment / energy / paint` lines, and a
+  missing one is a `push_error`. Do the same for any shader that is patched from code.
+- **"Can it be seen" is a number, so measure it.** `tools/CityCheck.tscn` draws each LOOK stop twice, once with the place in
+  one flat colour, once with the same colour through everything, and compares the counts: 25 stops in under a minute.
+  Before the fix 5 stops were under 40 in 100, one of them 0. Run it after any change to the city, its shader or its set.
+- **After a camera rule changes, go to every stop again.** On Dec 25 the distance of all stops was changed and only some were
+  looked at. The one nobody looked at is the one he opened.
+- **Clear the line from the camera that looks, not from a camera you imagine.** The blocks were lowered for somebody at the
+  front of the table; the stops look from the side. Each look now lowers what stands in its own line, and whatever is so near
+  to the lens that it would only be a wall.
+
 ### TEMPLATE for next session
 
 ```markdown

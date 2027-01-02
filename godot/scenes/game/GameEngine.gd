@@ -4615,7 +4615,7 @@ func _first_line_index() -> int:
 ## Shop") and the place and hour come from the cards at the head of the scene.
 func _title_words(scene: Dictionary, open: Dictionary) -> Dictionary:
 	var vol_name: String = String(preload("res://scenes/menu/GalleryOverlay.gd").VOLUME_TITLES.get(_vol, "Volume %d" % _vol)).to_upper()
-	var title: String = String(scene.get("title", "")).strip_edges()
+	var title: String = String(scene.get("title", "")).trim_suffix("(cont.)").strip_edges()
 	var ch: String = SceneDataDB.chapter_label(scene.get("chapter", ""), "CHAPTER").to_upper()
 	var rx := RegEx.create_from_string("^(Ch(?:apter)?\\s+[0-9IVXL]+|Prelude|Prologue)\\s+[—–-]\\s+(.+)$")
 	var m := rx.search(title)
@@ -4701,7 +4701,8 @@ func _open_on_picture(scene: Dictionary, titled: bool) -> void:
 		for s: Dictionary in shots.slice(0, -1):
 			others += float(s.get("t", s.get("over", 6.0)))
 		last_["t"] = maxf(float(open.get("t", BREATH_S if titled else 4.5)) - others, float(last_.get("t", last_.get("over", 3.0))))
-		last_["over"] = maxf(float(last_.get("over", 6.0)), float(last_["t"]) + 1.0)
+		if float(last_.get("over", 6.0)) < float(last_["t"]):      # the camera never stands still before the line comes
+			last_["over"] = float(last_["t"]) + 1.0
 	if not shots.is_empty():
 		_stage_view.call("open_on", shots, head)
 	elif first >= 0:
@@ -4747,6 +4748,7 @@ func _breathe(long: float, title_s: float) -> void:
 	_breath_hurried = false
 	var here_: String = _scene_id
 	var left: float = long
+	var step: float = float((_stage_view.get("stage") as Node).get("most_step")) if _stage_on() else 0.1      # the stage's own clock, so that its last shot is never cut short where the pictures come slowly
 	while is_inside_tree() and here_ == _scene_id:
 		var t: Control = _title_over if _title_over != null and is_instance_valid(_title_over) else null
 		var c: Control = _caption_over if _caption_over != null and is_instance_valid(_caption_over) else null
@@ -4758,7 +4760,7 @@ func _breathe(long: float, title_s: float) -> void:
 			_title_goes(1.0)
 		await get_tree().process_frame
 		if not _paused:
-			left -= minf(get_process_delta_time(), 0.1)
+			left -= minf(get_process_delta_time(), step)
 	_breathing = false
 	if _title_over != null and is_instance_valid(_title_over):
 		_title_goes(0.5)
@@ -4827,7 +4829,7 @@ func _caption_read() -> void:
 
 
 func _name_the_place(n: Dictionary) -> void:
-	_caption = {"text": _s(n, "text"), "sub": _s(n, "sub"), "s": clampf(float(n.get("duration", 0)) / 1000.0, CAPTION_S, 6.0)}
+	_caption = {"text": _s(n, "text"), "sub": _s(n, "sub"), "s": clampf(float(n.get("duration", 0)) / 1000.0, CAPTION_S, 3.6)}
 	_dlg.visible = false
 	AudioMgr.unduck()
 	var nodes: Array = _scene_data.get("nodes", [])

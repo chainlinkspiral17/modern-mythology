@@ -2,6 +2,10 @@
  "_note": "Ch 0, Frasier Temple. Direction draft 2 (2026-12-24): fewer cameras, held across lines.",
  "set": "diner",
  "from": 0,
+ "open": {
+  "side": "right",
+  "high": 0.3
+ },
  "beats": {
   "0": [
    {

@@ -339,6 +339,35 @@ stillness is the player's own camera.
 
 ## Recent lessons
 
+### 2027-01-01 · no title cards: the title stands over the opening, and the opening has time
+
+Andy, after playing: "let's lose the title cards, put the title text over the opening. some chapters need more room to breathe at the begining, like
+high priestess. they jump straight in, Elicia stuck in the middle of furniture, etc."
+
+- **A staged chapter opens on its own picture, never on a card.** `GameEngine.gd`, "The title over the opening": out of the black onto the stage, the
+  title lettered over it (`TitleOver.gd`), some seconds with nobody speaking, then the first line. Place names inside a staged chapter (`interlude`
+  nodes) come the same way, small, over the place they name. Chapters with no staged picture still have their card.
+- **The first shot of a chapter is not the first line's shot.** Seven chapters began on the picture of their first sentence, so the reader was in somebody's
+  face before knowing where they were. Give the place first: outside or the room with nobody in it (8 to 22 s, every shot moving), then let the person
+  walk in, and the line with them. In the stage file: `"open": {"shots": [...], "title_s", "side", "high"}`; in a way in (PlaceOpening): `"room"`.
+- **Letter the title where the picture is empty.** Centred, it lay on Frasier's face, on D'Ambrosio's own neon and on the Kwik Stop's sign. Look at each
+  one and move it into the sky, the floor or the dark side (`side`, `high`).
+- **A press never skips a title nobody has seen.** It brings it in at once; the next one goes on. Mouse, pad and keys are one path. Test it
+  (`tools/OpeningPlay.tscn --press 1:mouse,3:pad,5:key`), and click through the whole chapter (`--through 0.5`): every place name is a place to get stuck.
+- **"Stuck in the furniture" is measured, not looked for.** Two poses files and the room as voxels (`tools/figure/in_furniture.py`) found four walks of
+  Elicia's through the table and the arm of the chair that no still had shown, 5 to 13 cm deep. A walk is two points and a straight line: route it
+  round by a point in the aisle.
+- **Somebody who was in the picture a cut ago is still there.** A shot with a person put away (`"here": false`) from an angle that sees where they stand
+  makes them vanish. Show them, or turn the camera.
+- **Open on the strongest place you have, not on the idea of one.** The first drafts of The High Priestess and The Empress opened on the river and on
+  D'Ambrosio's from across the water. At 3440x1440 the river was a flat smear with posts for trees, and the riverfront is a painted relief: half a metre
+  of camera and it tears (move the camera a metre and look). Andy the same evening: "chapters 0/1 exteriors still very 2D, not 3D enough". Both open
+  inside their built rooms now. An outside goes first only where it stands up to a camera that travels metres (St. Jude's, the Kwik Stop, Harmony Creek).
+- **Two shots that are one camera move: the first must arrive.** With "over" longer than the shot is shown, the next one starts somewhere else and the
+  soft cut doubles every lamp.
+- **The stage's clock is not the wall's.** Under 20 pictures a second the stage slows so that nobody jumps. Whatever waits for its shots has to count by
+  its step (`most_step`), or the last shot is cut off on a slow machine.
+
 ### 2026-12-20 · a voice on the line is marked on the line (pass 802)
 
 **What happened.** 37 lines of Carlos calling from Houston, five of Tem's

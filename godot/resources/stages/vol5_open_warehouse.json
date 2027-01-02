@@ -2,6 +2,7 @@
  "_note": "Chapter 1's way in, second cut: Frasier's warehouse and the works round it, under nodes 2 to 5 of vol5_ch1_magician (it plays before node 6). Planned again after Andy on the riverboat's first cut, 2026-12-24: 'too many similar shots, not dynamic enough, doesn't feel alive'. No rain here: humid twilight. PlaceOpening.gd plays it; path: x, y, z, pitch, yaw, lens.",
  "place": "v5_cathedral_exterior",
  "life": "vol5_life_warehouse",
+ "room": 5.0, "title_at": 1.5, "title_s": 5.0,
  "dissolve": 1.2,
  "fade_in": 2.6,
  "fade_out": 1.6,

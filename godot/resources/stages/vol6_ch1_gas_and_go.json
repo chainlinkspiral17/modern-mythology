@@ -1,5 +1,8 @@
 {
  "set": "gas_go",
+ "open": {
+  "high": 0.19
+ },
  "beats": {
   "2": [
    {

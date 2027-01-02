@@ -4,6 +4,8 @@ extends "res://scripts/vn/MapSpot.gd"
 ## the riverboat down on the river, something in the room hummed wrong." So
 ## the city draws it itself, in light, a hand above the water. Now and then it
 ## comes down to its berth, and for a moment it is right; then it loses hold.
+## Nothing hangs in the air (Andy, 2026-12-24 and 2027-01-01): she rides on a
+## brass stand, as a ship's model does, that goes down into the river bed.
 ## What it hides: one light stays exactly where it is through all of that:
 ## "the bright steady point of John Frank's notebook over at D'Ambrosio's — a
 ## small persistent signal trying very hard to be a witness."
@@ -20,6 +22,7 @@ const RED := Color(0.72, 0.075, 0.060)
 const NEON_ := Color(1.0, 0.13, 0.12)
 const AMBER := Color(1.0, 0.62, 0.24)
 const SOOT := Color(0.075, 0.065, 0.070)
+const BRASS := Color(0.62, 0.42, 0.155)
 
 var berth := 0.24                          # the way the river runs here, in radians from this place's own +z
 var _yaw := 0.1
@@ -48,6 +51,26 @@ func _paint() -> void:
 		var p := Vector2(cos(a) * r * 22.0, sin(a) * r * 38.0).rotated(-berth)
 		put(int(p.x), 0, int(p.y), Color(0.10, 0.34, 0.80).lerp(Color(0.30, 0.90, 1.0), h(i + 900.0)), GLINT, 0.0)
 	glow(Vector3(3, 0.5, 8), 34.0, Color(0.16, 0.010, 0.008), 5, 0.0, 0.7)      # and the sign's red on it
+	for x in range(-5, 6):                     # where the stand goes down into the river bed
+		for z in range(-5, 6):
+			var far := Vector2(x, z).length()
+			if far < 5.4:
+				put(x, 1, z, BRASS * (0.55 if far > 4.3 else 0.72))
+			if far < 3.2 and far > 1.6:
+				put(x, 2, z, BRASS * 1.05)
+	part(11)                                   # and the stand: a tube that slides, and a cradle the hull lies in
+	for y in range(-19, -1):
+		for q: Vector2i in [Vector2i(0, 0), Vector2i(1, 0), Vector2i(-1, 0), Vector2i(0, 1), Vector2i(0, -1)]:
+			put(q.x, y, q.y, BRASS * (0.95 if y % 6 != 0 else 0.62))
+	for x in range(-11, 12):
+		for z in range(-1, 2):
+			put(x, -1, z, BRASS * (0.9 if absi(x) % 4 != 0 else 1.15))
+	for x in [-10, 10]:
+		for z in range(-7, 8):
+			put(x, -1, z, BRASS)
+		for s in [-1, 1]:
+			for y in range(0, 2):
+				put(x, y, s * 7, BRASS * (1.0 if y < 1 else 1.4))
 	# the landing it never reaches, and the lot behind it
 	part(3)
 	for x in range(-20, 0):
@@ -301,8 +324,10 @@ func _alive(delta: float) -> void:
 	_wheel += _pace * delta
 	lamps[7] = clampf((_pace - 0.5) * 1.3, 0.0, 1.0) * (1.0 - smoothstep(2.0, 7.0, _high))      # it throws water only when it is in it
 	var body := Transform3D(Basis.from_euler(Vector3(0.018 * sin(clock * 0.8), _yaw, 0.022 * sin(clock * 0.63 + 1.0))), Vector3(0, _high, 0) * V)
-	if gone:
+	rigs[11] = Transform3D(Basis(Vector3.UP, _yaw), Vector3(0, _high, 0) * V)
+	if gone:                                   # Frasier has her: the stand waits, down in its socket
 		body.origin.y = -60.0
+		rigs[11].origin.y = -1.0 * V
 		neon = 0.0
 	rigs[1] = body
 	var walk := smoothstep(0.6, 2.4, _man) - smoothstep(6.4, 8.0, _man)
