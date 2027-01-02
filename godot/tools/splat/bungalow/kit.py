@@ -65,17 +65,17 @@ class Room:
         if sp['fit']:
             U,W_=np.meshgrid(u,v); U=1-U if sp['flip'] else U; U,W_=(W_,1-U) if sp['rot'] else (U,W_); X=(x0+U*(x1-x0))*W-.5; Y=(y0+W_*(y1-y0))*H-.5
         else:
-            U,W_=np.meshgrid(u*q['w'],v*q['h']); U,W_=(W_,U) if sp['rot'] else (U,W_); X=(U/sp['zoom']+sp['off'][0])*sc; Y=(W_/sp['zoom']+sp['off'][1])*sc; X=np.abs((X+W)%(2*W)-W); Y=np.abs((Y+H)%(2*H)-H); X=np.clip(X,.5,W-1.5); Y=np.clip(Y,.5,H-1.5)
+            U,W_=np.meshgrid(u*q['w'],v*q['h']); U,W_=(W_,U) if sp['rot'] else (U,W_); a_,b_=[(q['h'] if sp['rot'] else q['w'])/sp['zoom']*sc,(q['w'] if sp['rot'] else q['h'])/sp['zoom']*sc]; o_=[sp['off'][0]*sc,sp['off'][1]*sc]; o_=[x%(n-2-l) if l<n-4 else x for x,l,n in zip(o_,(a_,b_),(W,H))]; X=U/sp['zoom']*sc+o_[0]; Y=W_/sp['zoom']*sc+o_[1]; X=np.abs((X+W)%(2*W)-W); Y=np.abs((Y+H)%(2*H)-H); X=np.clip(X,.5,W-1.5); Y=np.clip(Y,.5,H-1.5)
         fx=max(W*(x1-x0)/w,H*(y1-y0)/h) if sp['fit'] else sc/sp['zoom']/(w/q['w'])
         if fx>1.5:                                           # the same picture is made smaller the same way again and again: once will do
-            g=2**(round(np.log2(fx)*6)/6); k_=(sp['m'],round(g,3)); im=SOFT[k_] if k_ in SOFT else SOFT.setdefault(k_,cv2.GaussianBlur(im,(0,0),g*.45))
+            g=2**(round(np.log2(fx)*6)/6); k_=(sp['m'],round(g,3)); (SOFT.clear() if len(SOFT)>9 and k_ not in SOFT else None); im=SOFT[k_] if k_ in SOFT else SOFT.setdefault(k_,cv2.GaussianBlur(im,(0,0),g*.45))
         a=cv2.remap(im,X.astype('f'),Y.astype('f'),cv2.INTER_CUBIC if fx<1.5 else cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE); a=np.maximum(a,.002)
         if sp['soft']!=1: a=a**sp['soft']
         a=a*sp['base']*sp['tint']
         if sp['edge']:
             x=np.minimum(u,1-u)*q['w']; y=np.minimum(v,1-v)*q['h']; r=np.random.default_rng(q['seed']); d=np.minimum(x[None],y[:,None]); nz=cv2.resize(r.random((max(2,int(q['h']*60)),max(2,int(q['w']*60)))).astype('f'),(w,h),interpolation=cv2.INTER_CUBIC); a*=(1+sp['edge']*np.exp(-(d/(sp['edge_w']*(.4+1.3*nz)))**2))[...,None]
         if sp['fn']: a=sp['fn'](a,u*q['w'],v*q['h'],np.random.default_rng(q['seed']))
-        return np.clip(a,.001,.95 if sp['kind']!='glow' else 9)
+        return np.clip(a,.001,.95 if sp['kind'] not in ('glow','stain') else 9)
     def pack(s,W=8192,res=1.,g=8):
         for q in s.L:
             a,b=q['w'],q['h']

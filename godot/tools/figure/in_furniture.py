@@ -64,11 +64,13 @@ def thick(bone):
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if "--wing" in sys.argv:
+        args.remove(sys.argv[sys.argv.index("--wing") + 1])
     deep = float(sys.argv[sys.argv.index("--deep") + 1]) if "--deep" in sys.argv else .03
     if "--deep" in sys.argv:
         args.remove(sys.argv[sys.argv.index("--deep") + 1])
     rows = [json.loads(line) for line in open(args[0])]
-    rows = [r for r in rows if not r.get("wing")]
+    rows = [r for r in rows if (r.get("wing") or "") == (sys.argv[sys.argv.index("--wing") + 1] if "--wing" in sys.argv else "")]
     bodies = []
     for r in rows:
         for who, b in r["who"].items():

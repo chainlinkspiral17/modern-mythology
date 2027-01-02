@@ -5,6 +5,7 @@ def tyres():
     out=[]
     for i,n in enumerate(B.N):
         if n in B.FINE or not B.keep[i] or not (n.startswith(('Home_','Dawn_Miller','Salinas_Car'))) : continue
+        if not (B.W==i).any(): continue
         rim=(B.W==i)&(np.abs(B.C-np.array([.39,.42,.45])).max(1)<.03); q=B.T[rim]; qm=q.mean(1); allv=B.T[B.W==i].reshape(-1,3); e=np.ptp(allv,axis=0); ax=0 if e[0]<e[2] else 2; ln=2-ax; mid=(allv.min(0)+allv.max(0))/2
         for a in (-1,1):
             for l in (-1,1):

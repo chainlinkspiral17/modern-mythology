@@ -1,0 +1,13 @@
+# around.py (run by cyc.py): the street, trees and houses of the real place (../real/old_town, LOT=armory_park, built first) round the bandstand and the bench: they shade them, and the lawn throws the light back up
+D_=WORK+'/ap'
+if os.path.exists(D_+'/solid.npz'):
+    def near(n,V,F,c,tr=0.):
+        m=bpy.data.meshes.new(n); m.from_pydata(Z(V).tolist(),[],F.tolist()); y=bpy.data.materials.new(n); y.use_nodes=True; b=y.node_tree; b.nodes.clear(); o=b.nodes.new('ShaderNodeOutputMaterial'); d=b.nodes.new('ShaderNodeBsdfDiffuse'); d.inputs[0].default_value=(*c,1); s=d.outputs[0]
+        if tr: l=b.nodes.new('ShaderNodeBsdfTranslucent'); l.inputs[0].default_value=(*c,1); mx=b.nodes.new('ShaderNodeMixShader'); mx.inputs[0].default_value=tr; b.links.new(s,mx.inputs[1]); b.links.new(l.outputs[0],mx.inputs[2]); s=mx.outputs[0]
+        b.links.new(s,o.inputs[0]); m.materials.append(y); sc.collection.objects.link(bpy.data.objects.new(n,m))
+    L=np.load(D_+'/leaf.npz'); q=(np.abs(L['P'][:,0]-2)<34)&(L['P'][:,2]<34)&(L['P'][:,2]>-36)&(L['P'][:,1]>.35); i=np.nonzero(q)[0]; i=i[::max(1,len(i)//260000)]; k=max(1.,(q.sum()/len(i))**.5); p,nn,s_,a=L['P'][i].astype(float),L['N'][i].astype(float),L['S'][i]*k,L['A'][i]; nar=np.where(L['K'][i]==5,.3,1.)
+    u=np.where(np.abs(nn[:,1:2])>.95,np.array([[1.,0,0]]),np.array([[0,1.,0]])); sd=np.cross(nn,u); sd/=np.linalg.norm(sd,axis=1,keepdims=True); l_=np.cross(nn,sd); al=(sd*np.cos(a)[:,None]+l_*np.sin(a)[:,None])*s_[:,None]; ac=np.cross(nn,al)*.6*nar[:,None]; V=np.stack([p-al,p+ac,p+al,p-ac],1).reshape(-1,3); near('leaves',V,np.arange(len(V)).reshape(-1,4),(.13,.13,.045),.4)
+    w=np.load(D_+'/wood.npz')['T'].astype(float); w=w[(np.abs(w[:,0,0])<34)&(np.abs(w[:,0,2])<36)]; near('wood',w.reshape(-1,3),np.arange(len(w)*3).reshape(-1,3),(.09,.07,.05))
+    S_=np.load(D_+'/solid.npz'); f=S_['F']; mid=S_['P'][f].mean(1); x_,y_,z_=mid.T; gk=np.isin(S_['K'][f[:,0]],(3,4,7,12,17)); mine=(np.hypot(x_-8,z_+10)<4.6)&~gk|(y_>.10)&((np.abs(x_+.5)<1.05)&(np.abs(z_-9)<.6)&(y_>.22)|(np.abs(x_-15)<1.05)&(np.abs(z_-9)<.6)&(y_>.22)|(np.abs(x_+8)<.6)&(np.abs(z_+8)<1.05)&(y_>.22)|(np.hypot(x_+3.4,z_-9.3)<.4)&(y_>.2)|(np.hypot(x_,z_-3.2)<.45)|(np.hypot(x_-4.3,z_+1.4)<.45))
+    f=f[~mine&(np.abs(mid[:,0])<70)&(np.abs(mid[:,2])<70)]; u_,i_=np.unique(f,return_inverse=True); near('ground',S_['P'][u_].astype(float),i_.reshape(-1,3),(.16,.14,.08)); print('the street stands round it',len(V)//4,len(w),len(f),flush=True)
+else: m=bpy.data.meshes.new('g'); m.from_pydata([(-60,-60,0),(60,-60,0),(60,60,0),(-60,60,0)],[],[(0,1,2,3)]); sc.collection.objects.link(bpy.data.objects.new('g',m))

@@ -153,6 +153,8 @@ func open(spec: Dictionary) -> bool:
 		_prop(String(d["prop"]), d)
 	if spec.has("shine") and _place.has_method("shine"):
 		_place.call("shine", spec["shine"])
+	if bool(spec.get("dry", false)) and _place.get("_glass") != null:      # a day with no rain on the windows
+		(_place.get("_glass").material_override as ShaderMaterial).set_shader_parameter("dry", true)
 	camera.near = 0.05
 	camera.current = true
 	if bool(spec.get("brush", true)):
@@ -178,7 +180,12 @@ func open(spec: Dictionary) -> bool:
 	mark.material_override = mm
 	mark.extra_cull_margin = 16000.0
 	mark.position.z = -1.0
-	camera.add_child(mark)
+	var before := Node3D.new()                   # not the camera's own: that one hangs in the room and is hidden with it when a shot is out of doors, and then the whole street was taken for a person and drawn with wavy lines
+	before.add_child(mark)
+	add_child(before)
+	var tie := RemoteTransform3D.new()
+	camera.add_child(tie)
+	tie.remote_path = tie.get_path_to(before)
 	var env := WorldEnvironment.new()
 	env.environment = Environment.new()
 	env.environment.background_mode = Environment.BG_COLOR
@@ -229,6 +236,9 @@ func open(spec: Dictionary) -> bool:
 				mats.append_array(_wings[n]["place"].get("mats"))
 		_day = StageDay.new()
 		add_child(_day)
+		_day.set("outside", _outside)
+		if _place.has_method("load_eve"):
+			_day.set("lit_twice", _place.call("load_eve", String(spec["splat"]).replace(".walk.bin", ".eve.bin")))
 		_day.call("open", spec["day"], mats, _env)
 	return true
 
@@ -323,6 +333,7 @@ func _sees_out(o: RealPlace) -> bool:
 func _dress_outside(d: Dictionary, at: Vector3) -> RealPlace:
 	var o := RealPlace.new()
 	add_child(o)
+	o.cut = d.get("cut", [])                   # boxes where nothing of it stands: the room itself, a hall behind it
 	o.load_place(String(d["real"]))
 	o.position = at + _v(d.get("at", [0, 0, 0]))
 	if d.has("night"):                         # the same place at another hour: another sky over it
@@ -416,7 +427,21 @@ func _fetch(id: String) -> void:
 			got = _rooms_coming[id]["box"]["h"]
 			_rooms_coming.erase(id)
 		var there_ := w["place"] as RealPlace
-		there_.cut = w["real"].get("cut", [])
+		there_.cut = w["real"].get("cut", []).duplicate()
+		for b: Dictionary in w["real"].get("within", []):       # a building of it that was made by itself, finer than the street it stands in: {"splat", "cut": [the boxes of the street's own one], "shine", "tone": [r, g, b]}
+			var path := String(b["splat"])
+			if not FileAccess.file_exists(path):
+				continue                          # not on this machine: the street's own one stays
+			var own := SplatScene.new()
+			there_.add_child(own)
+			if not own.load_set(path):
+				own.queue_free()
+				continue
+			own.camera.current = false
+			own.shine(b.get("shine", []))
+			if b.has("tone"):                 # the same building at another hour than it was lit for
+				own.set_material().set_shader_parameter("in_gain", _v(b["tone"]))
+			there_.cut.append_array(b.get("cut", []))
 		there_.load_place(String(w["real"]["real"]), RealPlace.WHERE, got)
 		for k: String in w["real"].get("look", {}):
 			var v: Variant = w["real"]["look"][k]

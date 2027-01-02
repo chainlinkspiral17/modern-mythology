@@ -15,8 +15,8 @@ uniform float share = 1.0;
 uniform float many = 1.0;
 float grown(int nth) { return smoothstep(0.0, 0.12, share * 1.12 - (float(nth) + 0.5) / many) / sqrt(share); }
 // a room of its own stands here this time: nothing grows through its floor
-uniform vec3 cut_low[6];
-uniform vec3 cut_high[6];
+uniform vec3 cut_low[10];
+uniform vec3 cut_high[10];
 uniform int cuts = 0;
 float stays(vec3 p) {
 	for (int k = 0; k < cuts; k++) { if (all(greaterThan(p, cut_low[k])) && all(lessThan(p, cut_high[k]))) { return 0.0; } }
