@@ -399,6 +399,30 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2027-01-01 · a room with its street and sky round it flickers: corners kept exact (chapter 5, Ember & Ash)
+
+Andy, after playing it: "Chapter 5 at Ember and Ash is full of flickering textures."
+
+- **The corners of a packed set were rounded to 65,535 steps across the whole set.** Over a room that is a hair. Antonio's office has
+  its street and its painted sky round it, 630 metres, so a step was 9.6 mm. Every sheet of paper, pane, rolled plan and coat of plaster
+  sank into what it lay on: it flickered when the camera moved, and broke into shards when it didn't. Three corners in four of the small
+  things fell together, and 889,000 of the 1,204,000 triangles were thrown away as having no size. What looked like a badly painted,
+  melted room was a good painting on a crushed shape.
+- **Now a set whose step would be past .3 mm keeps its corners as they are** (`paint_set.py`, `"exact"` in the head; `set_read.py`
+  reads both kinds, and every tool goes through it). `python3 tools/splat/set_read.py FILE…` says how coarse a set is, and fails.
+  The diner's counter (2.6 mm), the cathedral (1.3 mm) and D'Ambrosio's by day (1.4 mm) are the same fault, smaller.
+- **Why no check caught it:** every check looked at one picture at a time, and one picture can't flicker. It looked at clay, depth and
+  swing of the shape before it was packed, not of the file the game opens. So: judge the packed file, in the game, and measure flicker:
+  `StageFilm … --stills DIR --at .5 --near 1` takes two pictures a pixel apart with nobody moving, `tools/splat/flicker.py DIR` says what
+  flips between them. Run it on every shot of a chapter before it goes in.
+- **"It looks melted" is a reason to look at the file before repainting anything.**
+- **Once the shape was sound, the rest of it was a room painted double.** Fourteen paintings mixed give two of every sheet of paper. `thing_fit.py`, then
+  `paint_set.py --things`, as Sam's room had it. A big thing many others lie on (a desk top, a wall behind a chair) wants one whole picture laid on it
+  (`--plates`): here the desk's wood is cut from the window sill, the plaster from the wall beside it, and the floor plan he reads is drawn as a floor plan
+  (`fixes/v5_new_orleans_office.plates.py`).
+- **A thing's plate is as thin as the thing** (`"deep"`): "Desk" is also part of the names Desk_Things and Desk_Chair, and four centimetres put wood on the folders.
+- **Who stands where the chair is?** He stood in the visitor's chair through ten lines. `"move"` in the fixes puts the chair somewhere else with its paint.
+
 ### 2027-01-01 · Frasier's second pair of glasses was a glint pulled out to his neck
 
 Andy, playing chapter 0: "Double glasses on Frasier."

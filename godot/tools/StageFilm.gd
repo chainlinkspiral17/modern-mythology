@@ -176,6 +176,13 @@ func _stills(r: Array) -> void:
 			await get_tree().process_frame
 			await RenderingServer.frame_post_draw
 			get_viewport().get_texture().get_image().save_jpg("%s/n%02d_%d%s.jpg" % [args["stills"], int(r[0]), k, "abcdefghijklmnop"[m]], 0.92)
+			if args.has("near"):                   # --near 1.5: twice more with the camera turned by so many pixels and nobody moving: what flips between them flickers (tools/splat/flicker.py)
+				var eye: Camera3D = st.get("camera")
+				for h in 2:
+					eye.rotate_object_local(Vector3(0.6, 0.8, 0.0), float(args["near"]) * deg_to_rad(eye.fov) / get_viewport().get_texture().get_size().y)
+					await get_tree().process_frame
+					await RenderingServer.frame_post_draw
+					get_viewport().get_texture().get_image().save_png("%s/n%02d_%d%s_near%d.png" % [args["stills"], int(r[0]), k, "abcdefghijklmnop"[m], h])
 
 
 # --trace FILE: where everybody's joints and the camera are, frame by frame (tools/figure/shake.py reads it)

@@ -160,18 +160,24 @@ func load_set(path: String) -> bool:
 	var span := Vector3(h["span"][0], h["span"][1], h["span"][2])
 	var v := PackedVector3Array()
 	var uv := PackedVector2Array()
-	v.resize(n)
-	uv.resize(n)
-	for i in n:
-		var o := i * 10
-		v[i] = low + span * Vector3(raw.decode_u16(o), raw.decode_u16(o + 2), raw.decode_u16(o + 4)) / 65535.0
-		uv[i] = Vector2(raw.decode_u16(o + 6), raw.decode_u16(o + 8)) / 65535.0
+	var exact := bool(h.get("exact", false))     # a room with its street and sky round it: whole numbers would be a centimetre apart, and papers would flicker through the desk they lie on
+	var wide_v := 20 if exact else 10
+	if exact:
+		v = raw.slice(0, n * 12).to_vector3_array()
+		uv = raw.slice(n * 12, n * 20).to_vector2_array()
+	else:
+		v.resize(n)
+		uv.resize(n)
+		for i in n:
+			var o := i * 10
+			v[i] = low + span * Vector3(raw.decode_u16(o), raw.decode_u16(o + 2), raw.decode_u16(o + 4)) / 65535.0
+			uv[i] = Vector2(raw.decode_u16(o + 6), raw.decode_u16(o + 8)) / 65535.0
 	var tris := int(h["tris"]) * 12
 	var a := []
 	a.resize(Mesh.ARRAY_MAX)
 	a[Mesh.ARRAY_VERTEX] = v
 	a[Mesh.ARRAY_TEX_UV] = uv
-	var idx := raw.slice(n * 10, n * 10 + tris).to_int32_array()
+	var idx := raw.slice(n * wide_v, n * wide_v + tris).to_int32_array()
 	var glass := int(h.get("glass", 0)) * 3      # the last so many triangles are glass: a set built from its own shapes (tools/splat/bungalow) has some
 	a[Mesh.ARRAY_INDEX] = idx.slice(0, int(h.get("still", idx.size() / 3)) * 3 - glass)
 	var mesh := ArrayMesh.new()
@@ -181,7 +187,7 @@ func load_set(path: String) -> bool:
 		a[Mesh.ARRAY_CUSTOM0] = _felt(raw.slice(int(h["feel"]), int(h["feel"]) + n * 4), whole)
 		fmt = (Mesh.ARRAY_CUSTOM_RGBA_FLOAT if whole else Mesh.ARRAY_CUSTOM_RGBA8_UNORM) << Mesh.ARRAY_FORMAT_CUSTOM0_SHIFT
 	mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, a, [], {}, fmt)
-	var img := Image.create_from_data(int(h["wide"]), int(h["tall"]), true, Image.FORMAT_DXT1, raw.slice(n * 10 + tris, int(h.get("feel", raw.size()))))
+	var img := Image.create_from_data(int(h["wide"]), int(h["tall"]), true, Image.FORMAT_DXT1, raw.slice(n * wide_v + tris, int(h.get("feel", raw.size()))))
 	if img == null or img.is_empty():
 		return false
 	var mat := ShaderMaterial.new()
