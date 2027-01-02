@@ -1309,6 +1309,9 @@ func _prop(id: String, c: Dictionary) -> void:
 		_painted_in[id] = bool(c["painted"])
 		_lay_out()
 		return
+	if c.has("stop") and _props.has(id) and _props[id].has_method("stop"):      # a pour: no more leaves the neck, and the last of it still comes down
+		_props[id].call("stop")
+		return
 	if id == "rosary" and _props.has(id) and c.has("slip"):
 		_props[id].call("slip", float(c["slip"]))
 		return
@@ -1321,6 +1324,26 @@ func _prop(id: String, c: Dictionary) -> void:
 		(_props[id] as Node3D).queue_free()
 		_props.erase(id)
 	if bool(c.get("gone", false)):
+		return
+	if c.has("from") and c.has("into"):        # {"prop": "pour", "from": "decanter_open", "lip": [x, y, z], "wide": m, "into": "tumbler_empty", "levels": [from, to], "secs": s}: out of one thing into another (Pour.gd)
+		if not _props.has(String(c["from"])) or not _props.has(String(c["into"])):
+			return
+		var lip := Node3D.new()
+		lip.position = _v(c.get("lip", [0, 0, 0]))
+		(_props[String(c["from"])] as Node3D).add_child(lip)
+		var runs: Node3D = preload("res://scripts/vn/Pour.gd").new()
+		runs.set("mouth", lip)
+		runs.set("ring", float(c.get("wide", 0.0)))
+		runs.set("glass", _props[String(c["into"])])
+		runs.set("levels", Vector2(c["levels"][0], c["levels"][1]))
+		runs.set("secs", float(c.get("secs", 2.0)))
+		runs.set("rim", float(c.get("rim", 0.030)))
+		runs.set("thick", float(c.get("thick", 0.0042)))
+		runs.set("tone", Color(1.45, 0.72, 0.22))
+		runs.set("body", 0.72)
+		runs.set("soaks", false)
+		add_child(runs)
+		_props[id] = runs
 		return
 	if id == "rosary":                         # what hangs from her hand (StageRosary.gd)
 		var ros: Node3D = StageRosary.new()

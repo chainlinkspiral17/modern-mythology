@@ -18,6 +18,11 @@ var tone := Color(0.93, 0.95, 0.98)
 var body := 0.20                         ## how much of it one sees when nothing shines in it
 var soaks := true                        ## it goes in, and leaves a dark spot (soil); otherwise it lies on top
 var on := true
+var ring := 0.0                          ## the lip is a ring this wide round `mouth` (a bottle's neck): it runs over whichever side hangs lowest
+var glass: Node3D                        ## a glass it goes into, which fills: `into` is then its middle, and the level climbs from and to these, metres from that middle
+var levels := Vector2(-0.040, 0.004)
+var secs := 2.0
+var _full := 0.0
 var _t := 0.0
 var _off := -1.0
 var _wet := 0.0
@@ -130,6 +135,13 @@ func tick(delta: float) -> void:
 	if mouth == null or not mouth.is_inside_tree():
 		return
 	var from := mouth.global_position
+	if ring > 0.0:
+		var axis := mouth.global_basis.y.normalized()
+		var low := Vector3.DOWN - axis * Vector3.DOWN.dot(axis)
+		if low.length() > 0.02:
+			from += low.normalized() * ring
+	if glass != null and is_instance_valid(glass) and glass.is_inside_tree():
+		into = glass.global_position + Vector3(0, lerpf(levels.x, levels.y, _full), 0)
 	var down := from.y - into.y
 	var flat := Vector3(into.x - from.x, 0, into.z - from.z)
 	var fine := down > 0.015 and is_visible_in_tree()
@@ -145,6 +157,11 @@ func tick(delta: float) -> void:
 	var lands := fine and head >= 1.0 and tail < 1.0
 	if fine and tail < head:
 		_draw(from, flat / far, vy, far, tail, head)
+	if lands and glass != null and is_instance_valid(glass):
+		_full = minf(_full + minf(delta, 0.1) / maxf(secs, 0.05), 1.0)
+		for c: Node in glass.get_children():
+			if c is MeshInstance3D and (c as MeshInstance3D).material_override is ShaderMaterial:
+				((c as MeshInstance3D).material_override as ShaderMaterial).set_shader_parameter("level", lerpf(levels.x, levels.y, _full))
 	if lands:
 		_wet = minf(_wet + delta * 0.16 * (1.25 - _wet), 1.15)
 	if _spot != null:

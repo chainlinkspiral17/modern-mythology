@@ -1,6 +1,20 @@
 {
  "_note": "Dante's office on the riverboat as a real room (tools/splat/dante_office), built and lit from Andy's nine paintings; D'Ambrosio's dining room (tools/splat/dambrosios) is its wing. x east, -z north (the river), metres, floor 0.",
- "outside": {"_note": "the wharf, the town over the water and the oaks (tools/splat/real/river_wharf)", "real": "v5_river_wharf", "mirror": 0.9, "panes": [[-1.72, 0.62, -3.05, 1.92, 2.3, -2.9]]},
+ "outside": {
+  "_note": "the wharf, the town over the water and the oaks (tools/splat/real/river_wharf)",
+  "real": "v5_river_wharf",
+  "mirror": 0.9,
+  "panes": [
+   [
+    -1.72,
+    0.62,
+    -3.05,
+    1.92,
+    2.3,
+    -2.9
+   ]
+  ]
+ },
  "splat": "res://assets/3d/splats/v5_dante_office.walk.bin",
  "brush": false,
  "light": {
@@ -195,9 +209,9 @@
    "model": "guest_karras_live",
    "face": false,
    "tint": [
-    0.7,
-    0.69,
-    0.7
+    0.8,
+    0.79,
+    0.8
    ],
    "lift": 0.1,
    "at": [
@@ -730,7 +744,29 @@
    }
   },
   "dine": {
-   "outside": {"_note": "the river, the far bank, the bridge and its cars (tools/splat/real/river_city)", "real": "v5_river_city", "mirror": 0.9, "panes": [[-15.1, 0.9, 1.38, -14.9, 3.02, 5.98], [-10.5, 0.98, -0.68, -10.3, 2.4, 0.28]]},
+   "outside": {
+    "_note": "the river, the far bank, the bridge and its cars (tools/splat/real/river_city)",
+    "real": "v5_river_city",
+    "mirror": 0.9,
+    "panes": [
+     [
+      -15.1,
+      0.9,
+      1.38,
+      -14.9,
+      3.02,
+      5.98
+     ],
+     [
+      -10.5,
+      0.98,
+      -0.68,
+      -10.3,
+      2.4,
+      0.28
+     ]
+    ]
+   },
    "splat": "res://assets/3d/splats/v5_dambrosios.walk.bin",
    "at": [
     0,
@@ -743,7 +779,7 @@
      0.23,
      0.14
     ],
-    "ambient_energy": 0.55,
+    "ambient_energy": 0.7,
     "lamps": [
      {
       "at": [
@@ -856,6 +892,20 @@
       ],
       "energy": 1.5,
       "range": 3.2
+     },
+     {
+      "at": [
+       -12.35,
+       1.6,
+       4.95
+      ],
+      "color": [
+       1.0,
+       0.66,
+       0.38
+      ],
+      "energy": 0.6,
+      "range": 2.0
      },
      {
       "at": [
