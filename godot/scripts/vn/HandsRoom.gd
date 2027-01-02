@@ -322,7 +322,7 @@ func _make_things() -> void:
 	clear.render_priority = 2
 	var glass := Node3D.new()
 	glass.add_child(_turned([[0.0, 0.0], [0.030, 0.0], [0.032, 0.002], [0.037, 0.125], [0.0365, 0.1262], [0.0353, 0.125], [0.0308, 0.014], [0.0, 0.012]], clear))
-	glass.add_child(_liquid([[0.0, 0.0125], [0.0302, 0.0145], [0.0349, 0.124], [0.0, 0.124]], 0.060, Color(0.62, 0.30, 0.08), 0.72))
+	glass.add_child(_liquid([[0.0, 0.0125], [0.0302, 0.0145], [0.0349, 0.124], [0.0, 0.124]], 0.080, Color(0.62, 0.30, 0.08), 0.72))
 	_things["tumbler"] = glass
 	var clay := _mat(Color(0.20, 0.30, 0.40), 0.38)
 	var mug := Node3D.new()
@@ -634,7 +634,7 @@ func _drinks(thing: String, n: Node3D, lies: Transform3D, lip: float, up: Basis,
 	_do(5.35, func() -> void: hands.call("carry", "r", at_lips.bind(-0.10), 0.4, 0.0, out_, null))
 	_do(5.6, func() -> void: hands.call("carry", "r", lies, 2.05, 0.03, null, ["glass", 6.65, 8.12]))
 	_do(6.3, func() -> void: _look = lies.origin)
-	_do(7.85, func() -> void: hands.call("let_go", "r", 0.9, Vector3(0, -0.15, -0.035) if not ear else Vector3(0, -0.02, -0.10), pre))
+	_do(7.85, func() -> void: hands.call("let_go", "r", 0.9, Vector3(0.022, -0.15, -0.035) if not ear else Vector3(0, -0.01, -0.10), pre, ear))
 	_do(8.6, func() -> void: _rests("r", Vector3(-0.285, TOP, 0.47), 0.12, 1.1, ["glass", 8.14, 8.72]))
 	_do(8.4, func() -> void: _look = null)
 	_long = 11.0
@@ -651,7 +651,7 @@ func _m_glass() -> void:
 	_right_lies()
 	var lies := _round_to("tumbler", "r", Vector3(-0.17, TOP, 0.58), Vector3(0.55, 0.0, 0.83))
 	var n := _put("tumbler", lies.origin, lies.basis)
-	_drinks("tumbler", n, lies, 0.1260, Basis(Vector3.RIGHT, -0.62), Vector3(0.036, -0.004, 0.004), "tumbler_pre")
+	_drinks("tumbler", n, lies, 0.1260, Basis(Vector3.RIGHT, -0.52), Vector3(0.036, -0.004, 0.004), "tumbler_pre")
 
 
 func _m_mug() -> void:

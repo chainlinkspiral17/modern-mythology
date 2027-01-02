@@ -2,7 +2,7 @@
 from where import *
 import sys,json,argparse,tidy; from fit import *
 MORE={'sex':1.,'age':.5,'muscle':.55,'weight':.5,'thick':.25,'long':0.,'length':.1055,'shirt':False,'watch':None}
-WHO={'quentin_paul':dict(joint=.070,sleeve=dict(pit=(.174,1.386)),sex=1,age=.55,muscle=.55,weight=.55,thick=.3,shirt=True,watch='l')}
+WHO={'quentin_paul':dict(joint=.068,neck=(.115,1.47,1.69),sleeve=dict(pit=(.174,1.386)),sex=1,age=.55,muscle=.55,weight=.55,thick=.3,shirt=True,watch='l')}
 def ring(ph,r,n=48):
     """a smooth outline from scattered points: the outermost in each direction, then only its slow part"""
     a=np.linspace(-np.pi,np.pi,n,endpoint=False); o=np.array([np.percentile(r[np.abs(np.angle(np.exp(1j*(ph-x))))<.35],85) if (np.abs(np.angle(np.exp(1j*(ph-x))))<.35).sum()>3 else np.nan for x in a]); o[np.isnan(o)]=np.nanmedian(o); f=np.fft.rfft(o); f[4:]=0; o=np.fft.irfft(f,n); return lambda p:np.interp(np.mod(p+np.pi,2*np.pi)-np.pi,np.r_[a,np.pi],np.r_[o,o[0]])
@@ -16,7 +16,7 @@ def tube(rows,uv,wt,flip):
 def smooth_normals(V,F):
     n=np.cross(V[F[:,1]]-V[F[:,0]],V[F[:,2]]-V[F[:,0]]); N=np.zeros_like(V); [np.add.at(N,F[:,i],n) for i in range(3)]; return N/np.maximum(np.linalg.norm(N,axis=1,keepdims=True),1e-12)
 def go(path,spec,out,say=print):
-    b=Body(path); g=b.g; nb=[]; parts=[]; L_=lab(b.col); rep={}
+    b=Body(path); g=b.g; nb=[]; parts=[]; rep={}
     sides=spec.get('sides',['_l','_r']); skins=[]
     # ── where the arm turns: a real shoulder joint is some 5 cm under the bone on top, 7 with a coat's padding. Lower than that, an arm that goes out to the side hangs from the armpit ──
     if spec.get('joint'):
@@ -30,7 +30,11 @@ def go(path,spec,out,say=print):
         k_=b.tall/1.9; sm_=lambda a_,b_,x_:(lambda t_:t_*t_*(3-2*t_))(np.clip((x_-a_)/(b_-a_),0,1))
         for side in sides:
             x_=b.P[:,0]*(1 if side=='_l' else -1)/k_; y_=b.P[:,1]/k_; I=[g.id['chest'],g.id['clav'+side],g.id['delt'+side],g.id['deltb'+side]]; has=b.W[:,I].sum(1); by=sm_(1.44,1.53,y_)*sm_(.07,.10,x_)*(has>.5)
-            dl=.72*sm_(.145,.225,x_); db=.22*dl; c=np.maximum(sm_(.075,.20,x_)-dl,0); T=np.c_[1-c-dl,c,dl-db,db]*has[:,None]; b.W[:,I]=b.W[:,I]*(1-by[:,None])+T*by[:,None]
+            dl=.80*sm_(.135,.222,x_); db=.22*dl; c=np.maximum(sm_(.075,.20,x_)-dl,0); T=np.c_[1-c-dl,c,dl-db,db]*has[:,None]; b.W[:,I]=b.W[:,I]*(1-by[:,None])+T*by[:,None]
+            # and the pad's end is rounded off: what is a square corner on a hanging arm is a hard step on a raised one
+            t_=np.clip((x_-.145)/.085,0,1.15); on_=sm_(1.47,1.565,y_)*(has>.3); b.P[:,1]-=.021*k_*t_**2*on_; b.N[:,0]+=(1 if side=='_l' else -1)*(.021/.085*2*t_*on_)*b.N[:,1]; b.N/=np.maximum(np.linalg.norm(b.N,axis=1,keepdims=True),1e-9)
+    if spec.get('neck'): import crisp; crisp.neck(b,spec['neck'],say)
+    L_=lab(b.col)
     for side in sides:
         m=measure(b,side); s=rep[side]=dict(m=m); t=m['t']; A=basis(m['d'],side); rel=b.P-m['e']; x,z=rel@A[:,0],rel@A[:,2]; r=np.hypot(x,z); ph=np.arctan2(z,x); s.update(A=A,r=r,ph=ph)
         far=m['on']&(t>m['L']+.05)&(r<.1); ref=np.median(L_[far],0); s['skinlab']=ref; k=far&(np.linalg.norm(L_-ref,axis=1)<22); skins.append(b.col[k])

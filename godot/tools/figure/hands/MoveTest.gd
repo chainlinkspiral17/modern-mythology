@@ -60,7 +60,7 @@ func _say() -> void:
 # focus can be a bone's name too
 func _follow(d: float, at_once := false) -> void:
 	var was := focus
-	var i := bones.find_bone(focus) if focus.length() > 4 else -1
+	var i := bones.find_bone(focus) if focus not in ["r", "l", "both", "body", "stand"] else -1
 	if i >= 0:
 		focus = "stand"
 		_pan = (_holder.global_transform.affine_inverse() * bones.global_transform * bones.get_bone_global_pose(i)).origin - Vector3(0, 0.98, 0.05)
