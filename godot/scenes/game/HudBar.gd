@@ -33,6 +33,8 @@ const EDGE_PAD := 16.0
 var _peek_left: float = 0.0
 var _mouse_seen_t: float = 99.0
 var _last_skills: Dictionary = {}
+## a chapter is opening with its title over the picture (GameEngine): the title says what the bar would
+var hush := false
 
 
 func _ready() -> void:
@@ -54,7 +56,7 @@ func _input(event: InputEvent) -> void:
 
 
 func _process(delta: float) -> void:
-	_peek_left = maxf(0.0, _peek_left - delta)
+	_peek_left = 0.0 if hush else maxf(0.0, _peek_left - delta)
 	_mouse_seen_t += delta
 	var at_edge: bool = _mouse_seen_t < 2.5 \
 			and get_viewport().get_mouse_position().y <= size.y + EDGE_PAD

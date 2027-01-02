@@ -234,14 +234,54 @@ func settle(node: int) -> void:
 			stage.call("leap", beats[str(i)])
 
 
-func on_node(node: int) -> void:
+## `held`: its first picture is put up and waits; the line calls it again, or let_go()
+func on_node(node: int, held := false) -> void:
+	if node == _shown_as:                    # the chapter has opened on it
+		return
+	if node == _waits:
+		if not held:
+			let_go()
+		return
+	if node < _waits and not beats.has(str(node)):      # a bg or a music node on the way to it
+		return
+	_waits = node if held else -1
 	if beats.has(str(node)):
+		stage.set("held", held)
 		stage.call("run", beats[str(node)])
+	elif not held:
+		stage.call("go_on")
 	var n := 0
 	for k in range(node, node + 14):             # the pictures of the next few lines
 		if beats.has(str(k)) and n < 6:
 			stage.call("ahead", beats[str(k)])
 			n += 1
+
+
+var _waits := -1                             # the line whose picture is up before it speaks
+var _shown_as := -1                          # the beat the chapter has opened on, which is not played twice
+
+
+## the picture a scene has under its own head, before anybody speaks: where a card used to stand over it
+func head(first: int) -> int:
+	for k in maxi(first, 0):
+		if beats.has(str(k)):
+			return k
+	return -1
+
+
+## shots of the scene's own before its first line ("open", see GameEngine.gd); they wait for let_go()
+func open_on(shots: Array, was := -1) -> void:
+	_waits = -1
+	_shown_as = was
+	stage.call("ahead", shots)
+	stage.set("held", true)
+	stage.call("run", shots)
+
+
+func let_go() -> void:
+	_waits = -1
+	if stage != null:
+		stage.call("go_on")
 
 
 ## see SplatStage.slots

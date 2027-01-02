@@ -1087,14 +1087,56 @@ func hear(track: Dictionary, who: String, at: Callable) -> void:
 	_speaker = who.to_lower().split(" ")[0]
 
 
+## `held` (2027-01-01): the picture is up before its line is: the camera drifts, people stand and breathe, and nothing
+## that is timed by the words begins. Whoever would be walking stands where they start from.
+var held := false
+var _owed: Array = []
+
+func go_on() -> void:
+	if not held:
+		return
+	held = false
+	for c: Dictionary in _owed:
+		_do(c, false)
+	_owed.clear()
+
+
+func _waiting_for(shots: Array) -> Array:
+	_owed.clear()
+	if not held or shots.is_empty():
+		return shots
+	var out := shots.duplicate()
+	var s: Dictionary = (out[0] as Dictionary).duplicate()
+	var cues := []
+	for c: Dictionary in s.get("cues", []):
+		if c.has("who") and String(c.get("do", "")) == "walk" and float(c.get("at_s", 0.0)) <= 0.0:
+			var stands := c.duplicate()
+			for k: String in ["to", "speed", "then"]:
+				stands.erase(k)
+			stands["do"] = "stand"
+			cues.append(stands)
+			var goes := c.duplicate()
+			for k: String in ["at", "now", "here", "yaw"]:
+				goes.erase(k)
+			goes["eases"] = true
+			_owed.append(goes)
+		else:
+			cues.append(c)
+	s["cues"] = cues
+	out[0] = s
+	return out
+
+
 func run(shots: Array) -> void:
+	for c: Dictionary in _owed:                 # a picture that never got its line
+		_do(c, true)
 	for c: Dictionary in _cues:                 # whoever had something to do yet has done it
 		_do(c, true)
 	_cues.clear()
 	for s: Dictionary in _reel:
 		for c: Dictionary in s.get("cues", []):
 			_do(c, true)
-	_reel = _shown(shots)
+	_reel = _waiting_for(_shown(shots))
 	_arrive({} if _reel.is_empty() else _reel[0])
 	_next()
 
@@ -1585,9 +1627,12 @@ func _process(real: float) -> void:
 		_thing_t += delta
 		_aim_camera()
 		return
-	_shot_t += delta
 	_ease_in = minf(1.0, _ease_in + delta / 0.9)
-	_cam_t += delta * lerpf(0.15, 1.0, smoothstep(0.0, 1.0, _ease_in))
+	_cam_t += delta * lerpf(0.15, 1.0, smoothstep(0.0, 1.0, _ease_in)) * (0.3 if held else 1.0)
+	if held:
+		_aim_camera()
+		return
+	_shot_t += delta
 	_due()
 	if not _reel.is_empty() and _shot_t >= float(_shot.get("t", 8.0)):
 		_next()
