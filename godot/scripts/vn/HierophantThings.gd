@@ -500,7 +500,7 @@ func _build() -> void:
 			full.material_override = black
 			full.position.y = 0.0562
 			cup.add_child(full)
-			_tube([Vector3(0.0375, 0.0560, 0), Vector3(0.0475, 0.0598, 0), Vector3(0.0585, 0.0580, 0), Vector3(0.0652, 0.0500, 0), Vector3(0.0648, 0.0400, 0), Vector3(0.0578, 0.0308, 0), Vector3(0.0470, 0.0250, 0), Vector3(0.0335, 0.0270, 0)], 0.0036, 0.0032, Color(0.91, 0.89, 0.85))
+			_tube([Vector3(0.0375, 0.0565, 0), Vector3(0.0500, 0.0625, 0), Vector3(0.0640, 0.0612, 0), Vector3(0.0735, 0.0530, 0), Vector3(0.0735, 0.0410, 0), Vector3(0.0650, 0.0285, 0), Vector3(0.0500, 0.0212, 0), Vector3(0.0290, 0.0195, 0)], 0.0036, 0.0032, Color(0.91, 0.89, 0.85))
 		"bourbon":
 			_bourbon(false)
 		"bourbon_shut":

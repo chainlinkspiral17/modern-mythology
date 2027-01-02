@@ -67,3 +67,8 @@ While something is held, every cue of that person has to say what the holding ha
 - White cloth needs its folds shaded in (`creases`), not made deeper in the picture (`deepen`), which leaves dirt marks.
 - A shirt under no jacket has a cuff of its own (`shirt='own'`), with a dark inside; without the inside the wrist ends in a stump.
 - A resting hand goes ON the bar: give it the bar's height, or it sinks in and its fingers turn to lumps.
+- A strap's two edges follow its middle line, or a bend pulls it wide into a flap. A ragged seam between two cloths in the sculpt is covered with the binding a tailor would put there (`strap=` on Gloria), not painted over.
+- A cup's handle starts and ends inside the cup's wall, and is big enough to show on both sides of the finger that holds it.
+- What a sleeve hides of the wrist is drawn in from its wall, or a turned wrist pokes through the cuff.
+- Film the lines between two shots too: a folder put away in line 106 is still in the hand when only 105 and 107 are filmed.
+- `EVERY=1 stc.py … --hands` (`CloseFilm --every 1`) also shows the empty hands.

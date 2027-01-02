@@ -8,7 +8,7 @@ WHO={'elicia':who(.236,(.155,1.396),(36,-1,-9),(65,14,17),stain=[(lambda c:(np.a
 'nicola':who(.212,(.138,1.392),(19,37,3),(76,15,15),fore=.1240,tip=(93,1,1),hole={'_l':(0,.040,.198),'_r':(0,.02,.19)},joint=.055,pad=0,**WOMAN),
 'dante_dambrosio':who(.050,(.188,1.385),WHITE,(53,14,11),bare=.243,side=(8,0,2),vest=.018,joint=.060,pad=0,age=.85,muscle=.55,weight=.45,thick=.2),
 'sammy':who(-.028,(.166,1.374),(96,0,0),(61,18,16),bare=.243,side=(8,0,0),vest=.018,joint=.060,pad=0,age=.9,muscle=.45,weight=.45,thick=.15),
-'gloria_reyes':who(.018,(.150,1.392),(90,-1,5),(64,15,20),bare=.232,joint=.058,pad=0,hole={'_l':(.185,.01,.268),'_r':(.0,0,.238)},knit=((.0,1.09,-.30),(.24,1.42,.02)),swap=('_l','_r',(.169,1.392),(0,0,-.026)),fresh=.034,strap=[dict(path=[(0.175, 1.137, -0.021), (0.183, 1.138, -0.059), (0.18, 1.138, -0.104), (0.14, 1.14, -0.167), (0.077, 1.146, -0.191), (0.014, 1.151, -0.205)],wide=.040,colour=(212,221,223),off=.0025,grain=.03,stitch=.88),dict(path=[(-0.171, 1.137, -0.021), (-0.177, 1.138, -0.057), (-0.169, 1.138, -0.097), (-0.125, 1.14, -0.149), (-0.073, 1.146, -0.199), (-0.015, 1.151, -0.217)],wide=.040,colour=(212,221,223),off=.0025,grain=.03,stitch=.88)],**{**WOMAN,'muscle':.5}),
+'gloria_reyes':who(.018,(.150,1.392),(90,-1,5),(64,15,20),bare=.232,joint=.058,pad=0,hole={'_l':(.185,.01,.268),'_r':(.0,0,.238)},knit=((.0,1.09,-.30),(.24,1.42,.02)),swap=('_l','_r',(.169,1.392),(0,0,-.026)),fresh=.034,strap=[dict(path=[(.118,1.425,.020),(.136,1.397,.004),(.158,1.370,-.001),(.168,1.345,-.002),(.169,1.320,-.001),(.165,1.295,.000),(.162,1.270,.001),(.160,1.245,.001),(.159,1.220,.001),(.161,1.195,.001),(.160,1.165,.001),(.161,1.135,.001),(.163,1.112,.002)],wide=.038,colour=(166,184,192),off=.0050,grain=.05,stitch=.86,drop=[((.150,1.148,-.016),(.195,1.192,.017)),((.110,1.092,-.170),(.21,1.145,.03),30),((-.21,1.092,-.170),(-.110,1.145,.03),30)]),dict(path=[(.163,1.137,.006),(0.175, 1.137, -0.021), (0.183, 1.138, -0.059), (0.18, 1.138, -0.104), (0.14, 1.14, -0.167), (0.077, 1.146, -0.191), (0.014, 1.151, -0.205)],wide=.040,colour=(212,221,223),off=.0025,grain=.03,stitch=.88),dict(path=[(-0.171, 1.137, -0.021), (-0.177, 1.138, -0.057), (-0.169, 1.138, -0.097), (-0.125, 1.14, -0.149), (-0.073, 1.146, -0.199), (-0.015, 1.151, -0.217)],wide=.040,colour=(212,221,223),off=.0025,grain=.03,stitch=.88)],**{**WOMAN,'muscle':.5}),
 'van_man_b':who(-.055,(.150,1.440),(18,2,-11),(63,16,19),bare=.262,bias=-28,collar=dict(front=(.024,1.547),back=(-.136,1.603),half=.070,open=.20,colour=(18,2,-11),skincolour=(63,18,24)),joint=.058,pad=0,muscle=.6,weight=.55,thick=.25),
 'hector':who(.121,(.188,1.375),[(88,0,4),(74,3,9),(62,4,11)],(50,20,15),side=[(88,0,4),(76,2,8)],bare=.250,joint=.060,pad=0,muscle=.6,weight=.55,thick=.2),
 'antonio':who(.246,(.185,1.360),(91,0,5),(49,16,15),side=(88,0,5),elbow=.290,joint=.062,pad=0,muscle=.55,weight=.6,thick=.25,age=.7),
@@ -32,11 +32,11 @@ WHO={'elicia':who(.236,(.155,1.396),(36,-1,-9),(65,14,17),stain=[(lambda c:(np.a
 'ben_kowalski':who(.263,(.196,1.415),(26,0,4),(67,18,21),joint=.060,close=.5,folds=.6,age=.3,muscle=.6,weight=.5,thick=.25),
 'chief_miller':who(-.060,(.222,1.400),(35,3,-3),(60,20,20),tone=(62,19,20),bare=.245,bias=-35,joint=.060,pad=0,age=.7,muscle=.65,weight=.65,thick=.4),
 'skip_donnelly':who(-.080,(.165,1.400),(36,49,20),(78,16,23),bare=.240,swap=('_r','_l',(.165,1.400)),joint=.058,pad=0,age=.4,muscle=.5,weight=.45,thick=.2),
-'jen_kwik':who(-.155,(.190,1.380),(41,63,37),(77,17,23),bare=.235,joint=.055,pad=0,**{**WOMAN,'muscle':.45,'weight':.5}),
+'jen_kwik':who(-.155,(.190,1.380),(41,63,37),(77,17,23),bare=.235,fresh=.060,joint=.055,pad=0,**{**WOMAN,'muscle':.45,'weight':.5}),
 'linda_caldwell':who(.245,(.190,1.368),(28,23,9),(68,24,21),fore=.1230,joint=.055,close=.4,folds=.6,**{**WOMAN,'age':.85}),
 'jesse_henderson':who(-.118,(.165,1.362),(42,49,15),(64,16,13),bare=.240,joint=.056,pad=0,age=.1,muscle=.4,weight=.35,thick=.1),
-'maya_daigle':who(.108,(.152,1.376),(6,0,0),(72,18,22),bare=.235,joint=.055,pad=0,**{**WOMAN,'age':.15}),
-'sam_miller_work':who(-.170,(.150,1.376),(62,-1,-9),(73,19,25),bare=.235,joint=.055,pad=0,**{**WOMAN,'age':.15}),
+'maya_daigle':who(.108,(.152,1.376),(6,0,0),(72,18,22),bare=.235,fresh=.060,joint=.055,pad=0,**{**WOMAN,'age':.15}),
+'sam_miller_work':who(-.170,(.150,1.376),(62,-1,-9),(73,19,25),bare=.235,fresh=.060,joint=.055,pad=0,**{**WOMAN,'age':.15}),
 'sam_miller_night':who(-.150,(.145,1.366),(74,0,5),(73,19,25),bare=.235,joint=.055,pad=0,**{**WOMAN,'age':.15}),
 'graciela_ramos':dict(arm=.262,bracelet='r',joint=.055,pad=0,**{**WOMAN,'age':.9,'weight':.55}),
 'quentin_paul':dict(joint=.068,neck=(.115,1.47,1.69),sleeve=dict(pit=(.174,1.386)),sex=1,age=.55,muscle=.55,weight=.55,thick=.3,shirt=True,watch='l')}
@@ -177,7 +177,7 @@ def go(path,spec,out,say=print):
         for q_ in spec['front']: V,F,x_=front.go(b,V,F,q_,L_,say); fl+=[x_] if x_ else []
     if spec.get('strap'):
         import front
-        for q_ in(spec['strap'] if isinstance(spec['strap'],list) else [spec['strap']]): V,F,x_=front.ribbon(b,V,F,q_,say); fl.append(x_)
+        for q_ in(spec['strap'] if isinstance(spec['strap'],list) else [spec['strap']]): V,F,x_=front.ribbon(b,V,F,q_,say,L_); fl.append(x_)
     if st: V,F=flank.plug(V,F,lambda P:(P[:,1]>.80*K)&(P[:,1]<1.46*K)&(np.abs(P[:,0])<.26*K),say=say)
     if spec.get('lined'):        # behind a rag in the cloth there is cloth, never the room: this stretch gets an inner side
         lo_,hi_=[np.array(q_)*K for q_ in spec['lined']]; c_=V[F][:,:,:3].mean(1); q_=((c_>lo_)&(c_<hi_)).all(1); u_,g_=np.unique(F[q_],return_inverse=True); n_=V[u_].copy(); n_[:,:3]-=n_[:,3:6]*.004; F=np.r_[F,g_.reshape(-1,3)[:,::-1]+len(V)]; V=np.vstack([V,n_]); say('lined:',int(q_.sum()),'pieces')
@@ -281,7 +281,10 @@ def go(path,spec,out,say=print):
     # ── the hands ──
     hp=dict(P=[],N=[],U=[],W=[],F=[]); o_=0; lo=-.032 if spec['shirt'] else -.064 if st and st.get('bare') else -.072 if spec.get('arm') else -.085; tri=lambda q:np.vstack([q[:,[0,1,2]],q[:,[0,2,3]]])
     for side in sides:
-        s=rep[side]; A=s['A']; lo_=max(lo,s['hem']-s['wrist']-.026) if st and not st.get('bare') and 'hem' in s and 'wrist' in s else lo; say(side,'the hand goes up %.3f, hem %.3f'%(lo_,s.get('hem',0)-s.get('wrist',0))); keep=HV[:,1]>lo_; fq=keep[hm.F1].all(1); Fq,Ft=hm.F1[fq],hm.FT1[fq]; pairs=np.stack([Fq.ravel(),Ft.ravel()],1); u_,inv=np.unique(pairs,axis=0,return_inverse=True); fi=inv.reshape(-1,4); X=HV[u_[:,0]]; w_=HW[u_[:,0]]; P_=s['o']+X@A.T; N_=HN[u_[:,0]]@A.T; f_=tri(fi)
+        s=rep[side]; A=s['A']; lo_=max(lo,s['hem']-s['wrist']-.026) if st and not st.get('bare') and 'hem' in s and 'wrist' in s else lo; say(side,'the hand goes up %.3f, hem %.3f'%(lo_,s.get('hem',0)-s.get('wrist',0))); keep=HV[:,1]>lo_; fq=keep[hm.F1].all(1); Fq,Ft=hm.F1[fq],hm.FT1[fq]; pairs=np.stack([Fq.ravel(),Ft.ravel()],1); u_,inv=np.unique(pairs,axis=0,return_inverse=True); fi=inv.reshape(-1,4); X=HV[u_[:,0]]; w_=HW[u_[:,0]]; P_=s['o']+X@A.T
+        if 'R' in s and not (st and st.get('bare')):      # what the sleeve hides keeps clear of its wall, or a turned wrist comes through it
+            e_,d_=s['m']['e'],s['m']['d']; q_=P_-e_; t_=q_@d_; q_=q_-np.outer(t_,d_); rr_=np.linalg.norm(q_,axis=1); ph_=np.arctan2(q_@A[:,2],q_@A[:,0]); en_=s.get('cuff_end',s['hem']); wall=s['R'](ph_)-(.0035 if 'cuff_end' in s else 0)-np.interp(en_-t_,[0,.010,.030],[.0015,.0060,.0085]); in_=np.clip(1+(en_-t_)/.006,0,1)*np.clip(1-wall/np.maximum(rr_,1e-6),0,.6); P_=P_-q_*in_[:,None]; say(side,'hidden wrist drawn in: %d points, most %.1f mm'%((in_>0).sum(),1e3*(in_*rr_).max()))
+        N_=HN[u_[:,0]]@A.T; f_=tri(fi)
         if np.linalg.det(A)<0: f_=f_[:,::-1]
         if (np.cross(P_[f_[:,1]]-P_[f_[:,0]],P_[f_[:,2]]-P_[f_[:,0]])*N_[f_[:,0]]).sum()<0: f_=f_[:,::-1]
         ww=np.zeros((len(X),n_bones)); y=X[:,1]; a=w_[:,rig.I['arm']]; hnd=w_[:,rig.I['hand']]; tot=a+hnd+w_[:,rig.I['me_ring']]+w_[:,rig.I['me_pinky']]
@@ -334,7 +337,7 @@ def save(b,V,F,hp,ex,tone,spec,out,say,fl=(),sleeves=(),bares=()):
 def small(spec):
     """the little picture for cuffs and a watch: linen, strap, metal, dial"""
     r=np.random.default_rng(2); im=np.zeros((256,256,3),'f'); im[:]=spec.get('linen',(226,230,232)); im+=cv2.GaussianBlur(r.normal(0,14,(256,256,1)).astype('f'),(0,0),2)[...,None]*1.; im[0:128,136:]=(28,40,62); im[:128,136:]+=cv2.GaussianBlur(r.normal(0,30,(128,120)).astype('f'),(0,0),1.5)[...,None]; im[128:140,136:]=(38,34,34); im[140:,136:]=(92,150,196); c=(64,int(.72*256)); cv2.circle(im,c,64,(92,150,196),-1); cv2.circle(im,c,58,(196,214,224),-1,cv2.LINE_AA)
-    if spec.get('shirt')=='own': im[140:,136:]=np.array(spec['linen'],'f')*np.interp(np.arange(140,256),[200,246],[.62,.26])[:,None,None]
+    if spec.get('shirt')=='own': im[140:,136:]=np.array(spec['linen'],'f')*np.interp(np.arange(140,256),[200,246],[.90,.52])[:,None,None]
     for i in range(12): a=i*np.pi/6; cv2.line(im,(int(c[0]+50*np.cos(a)),int(c[1]+50*np.sin(a))),(int(c[0]+56*np.cos(a)),int(c[1]+56*np.sin(a))),(40,50,60),2,cv2.LINE_AA)
     cv2.line(im,c,(c[0]-24,c[1]-18),(30,34,40),4,cv2.LINE_AA); cv2.line(im,c,(c[0]+8,c[1]-46),(30,34,40),3,cv2.LINE_AA); return np.clip(im,0,255).astype('u1')
 if __name__=='__main__':
