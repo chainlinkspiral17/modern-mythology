@@ -1,6 +1,5 @@
 """a hole in the front of a coat, where a sculpted hand lay on it: one even piece laid in under its edge, in the coat's own colour.
 spec front=dict(at=(x,y),r=how wide to look (in tall/1.9), edge=[(x,y),(x,y)] the coat's own front edge drawn on, button=(x,y))"""
-from where import *
 import numpy as np, cv2
 from scipy.spatial import cKDTree
 from scipy.interpolate import RBFInterpolator
@@ -31,18 +30,22 @@ def go(b,V,F,sp_,lab,say=print):
     if sp_.get('button'):
         p=to(sp_['button']); cv2.circle(im,p,int(.0085*k/px),(col*.45).tolist(),-1,cv2.LINE_AA); cv2.circle(im,p,int(.0075*k/px),(col*1.6).tolist(),2,cv2.LINE_AA); [cv2.circle(im,(p[0]+u,p[1]+v),2,(col*.2).tolist(),-1) for u in(-4,4) for v in(-4,4)]
     say('front shut: %.0f by %.0f mm, colour'%(2e3*R[[0,24]].mean(),2e3*R[[12,36]].mean()),col.round(0)); return V,F,dict(P=A,N=M,W=W,F=f,uv=np.c_[(A[:,1]-y[0])/px,(A[:,0]-x[0])/px],im=np.clip(im,0,255).astype('u1'))
-def ribbon(b,V,F,sp_,say=print):
-    """a strap laid on the coat: path (points), wide, colour (bgr). drop: boxes (lo,hi) whose triangles go first"""
+def ribbon(b,V,F,sp_,say=print,lab=None):
+    """a strap laid on the coat: path (points), wide, colour (bgr). drop: boxes (lo,hi[,lightness]) whose triangles go first, only those darker than that if it is given"""
     k=b.tall/1.9
     import scipy.sparse as sp,scipy.sparse.csgraph as cg
     for lo,hi in sp_.get('loose',[]):       # whole pieces that lie in a box
         G=weld(V[:,:3])[F]; n_=G.max()+1; lb=cg.connected_components(sp.coo_matrix((np.ones(G.size),(G.ravel(),G[:,[1,2,0]].ravel())),shape=(n_,n_)),False)[1][G[:,0]]; c=V[F][:,:,:3].mean(1)/k; out=~((c>np.array(lo))&(c<np.array(hi))).all(1); m=np.bincount(lb,weights=out)[lb]==0; F=F[~m]; say('loose pieces taken off:',int(m.sum()))
-    for lo,hi in sp_.get('drop',[]): c=V[F][:,:,:3].mean(1)/k; m=((c>np.array(lo))&(c<np.array(hi))).all(1); F=F[~m]; say('strap ends taken off:',int(m.sum()))
+    for lo,hi,*dk in sp_.get('drop',[]):
+        c=V[F][:,:,:3].mean(1)/k; m=((c>np.array(lo))&(c<np.array(hi))).all(1)
+        if dk: m&=(F<len(lab)).all(1)&(lab[np.minimum(F,len(lab)-1),0].mean(1)<dk[0])
+        F=F[~m]; say('strap ends taken off:',int(m.sum()))
     p=np.array(sp_['path'],float)*k; d=np.r_[0,np.cumsum(np.linalg.norm(np.diff(p,axis=0),axis=1))]; n=26; t=np.linspace(0,d[-1],n); c=np.c_[[np.interp(t,d,p[:,i]) for i in range(3)]].T
     arm=V[:,8:][:,[i for i,n_ in enumerate(b.g.names) if n_.startswith(('arm_','fore','hand','twist','wri','fi'))]].sum(1); u=np.zeros(len(V),bool); u[F.ravel()]=True; q=np.where(u&(arm<.1))[0]; tr=cKDTree(V[q,:3]); N=c*[1,0,1]-np.array([0,0,sp_.get('mid',-.06)*k]); N/=np.linalg.norm(N,axis=1,keepdims=True); up=sp_.get('off',.004)*k; h=np.array([((V[q[j],:3]-x)@m).max(initial=0.) for x,m,j in zip(c,N,tr.query_ball_point(c,.018*k))]) if sp_.get('hug',True) else 0; fix=np.clip(np.minimum(np.arange(n),n-1-np.arange(n))/4,0,1); c=c+N*((gs(h,2)+up)*fix)[:,None] if sp_.get('hug',True) else c
     T=np.gradient(c,axis=0); T/=np.linalg.norm(T,axis=1,keepdims=True); S=np.cross(N,T); S/=np.linalg.norm(S,axis=1,keepdims=True); w=sp_['wide']*k/2; th=.0016*k; pr=[(-w,-th),(-w,th),(w,th),(w,-th),(-w,-th)]; A=[];M=[];uv=[];f=[]; o=0
     for a,e in zip(pr[:-1],pr[1:]):
         nn=S*(e[1]-a[1])*1.-N*(e[0]-a[0]); nn=-nn/np.linalg.norm(nn,axis=1,keepdims=True); nn=np.where(((S*(a[0]+e[0])/2+N*(a[1]+e[1])/2)*nn).sum(1,keepdims=True)<0,-nn,nn); A+=[c+S*a[0]+N*a[1],c+S*e[0]+N*e[1]]; M+=[nn,nn]; uv+=[np.c_[np.linspace(2,250,n),np.full(n,3.)],np.c_[np.linspace(2,250,n),np.full(n,28.)]]; i=np.arange(n-1); g=np.r_[np.c_[i,i+1,i+n],np.c_[i+1,i+n+1,i+n]]
         X=np.vstack(A[-2:]); g=g if (np.cross(X[g[:,1]]-X[g[:,0]],X[g[:,2]]-X[g[:,0]])*nn[g[:,0]%n]).sum()>0 else g[:,::-1]; f.append(g+o); o+=2*n
-    A=np.vstack(A); j=tr.query(A,8)[1]; W=V[q[j],8:].mean(1); W/=W.sum(1,keepdims=True); im=np.ones((256,32,3),'f')*np.array(sp_['colour'],'f'); im*=1+cv2.GaussianBlur(np.random.default_rng(1).normal(0,.2,(256,32)).astype('f'),(0,0),1)[...,None]; im[:,2:4]*=1.5; im[:,28:30]*=1.5; say('a strap of',len(A),'points')
+    A=np.vstack(A); j=tr.query(c,24)[1]; W=np.tile(V[q[j],8:].mean(1),(len(A)//n,1));      # both edges go with the middle, or a bend pulls the strap wide
+    W/=W.sum(1,keepdims=True); im=np.ones((256,32,3),'f')*np.array(sp_['colour'],'f'); im*=1+cv2.GaussianBlur(np.random.default_rng(1).normal(0,sp_.get('grain',.2),(256,32)).astype('f'),(0,0),1)[...,None]; im[:,2:4]*=sp_.get('stitch',1.5); im[:,28:30]*=sp_.get('stitch',1.5); say('a strap of',len(A),'points')
     return V,F,dict(P=A,N=np.vstack(M),W=W,F=np.vstack(f),uv=np.vstack(uv),im=np.clip(im,0,255).astype('u1'))

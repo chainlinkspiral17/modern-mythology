@@ -4753,6 +4753,12 @@ Andy, after playing chapters 0 to 5: "The interiors are all super rough and unre
   fits the whole hand to each thing's own surface (`PropDump.gd` writes the shapes down), and of all the ways to hold it takes the one
   the wrist finds easiest in the lines it is used in. `SplatStage._regrip` turns the old order into the new one.
 - **Look at every hand that holds something, from three sides** (`HandFilm.tscn`). A whole chapter is one sheet.
+- **Then look at each grip at full size in its own room** (`CloseFilm.tscn`), and at the moments between, not only the poses. What the small
+  strips had passed: plates standing on edge in the second they were lifted, a folder through a bending waist, a cup beside the mouth. Plates
+  are taken with the fingers already under the rim where it stands over the edge; a palm never turns over with a plate in it.
+- **A rule that goes by the end of a name catches strangers.** `coffee_ear` is a cup held by its ear, and the telephone rule took it for `phone_ear`.
+- **The first picture ever drawn of a figure can lack the face** (its moving skin is made ready while it is drawn). `StageView._drawn_once` draws
+  everybody once before anybody looks.
 - **A hand told in the room's directions points backward on whoever faces the other way.** `fingers` and `palm` are always the body's own.
 
 **Movement with weight, in every scene** (2027-01-02)
@@ -4787,3 +4793,9 @@ Andy, after playing chapters 0 to 5: "The interiors are all super rough and unre
   `terry` were one woman. Another coat, shirt and hair colour (`hands/recolor.py`) make a new guest out of somebody from another volume.
 - **What is turned in at a hem follows the sleeve's bend.** Carried straight on, the inner edge of a rolled sleeve came out behind the
   elbow as a patch of skin. Look at every elbow from behind, in the real room and its light, not only in front of bright pink.
+
+### 2027-01-02 · Hands that hold: what only shows at full size
+- Look at every holding hand at 3440x1440 from two sides before calling it held (`godot/tools/figure/hands/README.md`, `CloseFilm.tscn`). Small strips hid a hand through a notebook for a whole day.
+- A turned thing (cup, plate, bell) drawn from the foot up needs `inside` in `_lathe`, or it is inside out: the near wall vanishes, the far one shows, and light falls on it backwards. `inward.gd` finds them. Two cups, four plates and a bell were.
+- A cup is held by its ear with the fingers pointing up, the hand below and beside it; told any other way the wrist gives up and the cup tips.
+- A flat thing needs an edge, a thickness and a back: the check folder is two padded boards with a spine, stitching and brass corners.

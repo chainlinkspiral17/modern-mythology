@@ -53,10 +53,10 @@
    "parts": 3
   },
   "assets/3d/characters/heroes/hands/gloria_reyes_live.glb": {
-   "size": 13190764,
-   "md5": "aaa4c83e537450b9c3d902369120777b",
+   "size": 13220908,
+   "md5": "6d30c6c687576fed9806dd5b6bc89ec8",
    "parts": 2,
-   "v": 3
+   "v": 5
   },
   "assets/3d/characters/heroes/hands/guest_karras_live.glb": {
    "size": 13637296,
@@ -86,9 +86,10 @@
    "v": 2
   },
   "assets/3d/characters/heroes/hands/john_frank_live.glb": {
-   "size": 12404156,
-   "md5": "12e68b9dd1f55093ab246d869b7805d6",
-   "parts": 2
+   "size": 12953636,
+   "md5": "d74a85ee6bfc3cb6a60cc441b15d4c40",
+   "parts": 2,
+   "v": 4
   },
   "assets/3d/characters/heroes/hands/mackenzie_live.glb": {
    "size": 12486688,
@@ -102,9 +103,10 @@
    "v": 2
   },
   "assets/3d/characters/heroes/hands/nicola_live.glb": {
-   "size": 12706888,
-   "md5": "91699b1c2ad0b8f65b27b431ec732163",
-   "parts": 2
+   "size": 12707464,
+   "md5": "8dbb2251de25b6c252eaeb013636c59a",
+   "parts": 2,
+   "v": 2
   },
   "assets/3d/characters/heroes/hands/philip_live.glb": {
    "size": 12388008,
