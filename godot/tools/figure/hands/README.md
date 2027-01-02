@@ -15,6 +15,7 @@ size, build and skin.
 | `tidy.py` | paints over what the old hands left on the clothes |
 | `sleeve.py` | one sound jacket sleeve: even rings from the armhole to the hem, shaped after the old sleeve, sewn in with a seam, in the coat's own two colours. Used where `WHO` in `put_on.py` gives a figure's armpit (`sleeve=dict(pit=(x, y))`) |
 | `flank.py` | the coat's side under the arm, cut clean and made anew (an older step left it in rags) |
+| `knit.py` | the torn rim of the old cloth laid down on that new side, so it does not stand off in teeth (`knit=(lo,hi)` in `put_on.py`: the box it works in) |
 | `grips.py "names"` | fits the fingers round a thing by its real surface, thumb against them, nothing inside anything; writes `grips.json` |
 | `one.py NAME`, `keep.py NAMES` | one grip solved alone; and, once it looks right, put into `grips.json` |
 | `export.py` | `grips.json` and the shapes set by hand to `resources/figures/real_hands.json`, which the game reads |

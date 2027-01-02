@@ -4777,6 +4777,11 @@ Andy, after playing chapters 0 to 5: "The interiors are all super rough and unre
   cloth's own colour, and never the room. Drawn darker than the outside it was worse: sculpts are full of folds that turn over, and each
   became a dark hole. Faces keep one side: what lies behind the lids belongs to the eyes. Compare a whole chapter before and after
   (`hands/ab.py`), never one picture.
+- **A patch under a tear is half the cure: lay the torn rim down on it** (`tools/figure/hands/knit.py`). A piece a centimetre or two behind a ragged
+  edge still reads as a tear, because every tooth throws its own shade. Move the old cloth's points within 4 cm of the rim onto the new
+  piece, fading out, and take off what is folded back there. Giving the cloth a second side (`lined`) made it worse: two skins flicker.
+- **A scene that comes out black on a test machine may only lack the shared pictures** (`real_surf`, `real_slope`, `real_panes`, `real_tones`,
+  `real_band`): every real place outdoors needs them, and a place without them simply never opens.
 - **A palm on a table stays on the table** when the chest turns or leans; moved along with the chest, a fist sank into the tablecloth.
 - **Nobody twice in a scene, and not the same few in every chapter.** Look at the cast list's models, not its names: `suit`, `lady` and
   `terry` were one woman. Another coat, shirt and hair colour (`hands/recolor.py`) make a new guest out of somebody from another volume.
