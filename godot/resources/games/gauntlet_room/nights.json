@@ -2,6 +2,8 @@
  "_note": "Which nights each card of the gauntlet has that are played from inside the room (GauntletRoom.gd). Each is a scenario here, ID.json. Winning any of them collects the card; a card without one still has its older scenarios (Deck.gd, older).",
  "fool": [
   {"id": "the_leap", "title": "The Leap", "when": "3:47 AM", "level": "easy", "guide": true, "about": "D'Ambrosio's, three forty-seven in the morning. You have been wiping this spot for eleven years. Get out."},
-  {"id": "full_house", "title": "Full House", "when": "8:42 PM", "level": "medium", "guide": false, "about": "Evening service, and nobody else came in. Six people want something. Be seen by five of them, and get out."}
+  {"id": "full_house", "title": "Full House", "when": "8:42 PM", "level": "medium", "guide": false, "about": "Evening service, and nobody else came in. Six people want something. Be seen by five of them, and get out."},
+  {"id": "split_shift", "title": "The Split Shift", "when": "1:12 AM", "level": "medium", "guide": false, "about": "Three people need a word with each other, and none of them will cross the floor. You will. Carry what they say, and get out."},
+  {"id": "the_rush", "title": "The Rush", "when": "11:50 PM", "level": "hard", "guide": false, "about": "The late boat is in, and everybody is hungry at once. Take their orders, get them there hot, and get out."}
  ]
 }

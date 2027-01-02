@@ -125,7 +125,42 @@ func _errand(n: RefCounted) -> String:
 	var jobs: Array[String] = []
 	var who: Array[String] = n.waiting()
 	who.sort_custom(func(a: String, b: String) -> bool: return _far(n, a) < _far(n, b))
-	if n.seen() < int(n.d["need_seen"]):
+	if n.d.has("orders") and n.seen() < int(n.d["need_seen"]):
+		var j := _service(n, who)
+		if j != "":
+			return j
+	elif n.d.has("words"):
+		var best := -1
+		var to := ""
+		for at: String in n.spots():                    # wherever most can be said, and here before anywhere else
+			var k := 0
+			var first := ""
+			for id: String in n.people:
+				if n.people[id]["here"] and String(n.d["people"][id]["at"]) == at:
+					for i: int in n.open_beats(id):
+						if (n.d["people"][id]["beats"][i] as Dictionary).has("needs"):
+							k += 3
+							first = "talk:%s:%d" % [id, i]
+						elif n.words.size() < n.room_for:
+							k += 2
+							first = "talk:%s:%d" % [id, i] if first == "" else first
+					for w: String in n.lost:
+						if String(n.d["words"][w]["from"]) == id and n.words.size() < n.room_for:
+							k += 2
+							first = "again:" + w if first == "" else first
+			if first != "" and k * 2 + (1 if at == n.spot else 0) > best:
+				best = k * 2 + (1 if at == n.spot else 0)
+				to = first
+			if first != "" and at == n.spot:
+				jobs.append(first)
+		for id: String in who:                          # a coffee keeps somebody who is about to go
+			if int(n.people[id]["goes"]) <= n.turn + 1 and not n.people[id]["coffee"]:
+				var hold := "give:" + id if n.coffee else "pour"
+				if _where(n, hold) == n.spot:
+					jobs.push_front(hold)
+		if to != "":
+			jobs.append(to)
+	elif n.seen() < int(n.d["need_seen"]):
 		for id: String in who:
 			var p: Dictionary = n.people[id]
 			if not p["coffee"]:
@@ -137,7 +172,7 @@ func _errand(n: RefCounted) -> String:
 	var got: Array[String] = []
 	for t: String in n.d["things"]:
 		var th: Dictionary = n.d["things"][t]
-		if n.held.has(th["one_of"]) or th.has("gift") or (th.has("after") and n.people[th["after"]]["here"] and not n.people[th["after"]]["seen"]):
+		if n.held.has(th["one_of"]) or (th.has("gift") and not (n.d.has("words") and n.people[th["gift"]]["seen"])) or (th.has("after") and n.people[th["after"]]["here"] and not n.people[th["after"]]["seen"]):
 			continue
 		if not th["one_of"] in got or String(th["at"]) == n.spot:
 			got.append(th["one_of"])
@@ -148,6 +183,44 @@ func _errand(n: RefCounted) -> String:
 		if _where(n, j) == n.spot:
 			return j
 	return jobs[0]
+
+
+## a night with orders: what is in hand before what is up, what is up before who hasn't ordered, sooner when it is nearly cold or near
+func _service(n: RefCounted, who: Array[String]) -> String:
+	var hot: int = n.d["orders"]["hot"]
+	var best := ""
+	var much := 0.0
+	var jobs := {}
+	for p: Dictionary in n.tray:
+		jobs["give:" + String(p["who"])] = 10.0 + 2.5 * (hot - int(p["hot"]))
+	for p: Dictionary in n.up:
+		if not n.hands_full():
+			jobs["plate:" + String(p["who"])] = 7.5 + 2.5 * (hot - int(p["hot"])) + n.up.size()
+	for id: String in who:
+		var p: Dictionary = n.people[id]
+		if not p["talked"]:
+			jobs["talk:" + id] = 6.5
+		if n.wish(id) == "coffee" and not p["coffee"]:
+			if n.coffee:
+				jobs["give:" + id] = 7.0
+			elif not n.hands_full():
+				jobs["pour"] = 4.5
+		if int(p["goes"]) <= n.turn + 1:
+			for j: String in jobs:
+				if j.ends_with(":" + id):
+					jobs[j] += 4.0
+	if n.faith < 2:
+		jobs["faith"] = 2.0
+	for t: String in n.d["things"]:
+		var th: Dictionary = n.d["things"][t]
+		if not n.held.has(th["one_of"]) and not th.has("gift"):
+			jobs["take:" + t] = 2.0
+	for j: String in jobs:
+		var v: float = jobs[j] + (4.0 if _where(n, j) == n.spot else 0.0)
+		if v > much:
+			much = v
+			best = j
+	return best
 
 
 func _far(n: RefCounted, id: String) -> float:
@@ -162,6 +235,8 @@ func _where(n: RefCounted, id: String) -> String:
 			return n.d["people"][w]["at"]
 		"take":
 			return n.d["things"][w]["at"]
+		"again":
+			return n.d["people"][String(n.d["words"][w]["from"])]["at"]
 		"plate":
 			return n.d["plates"]
 		"leap":
