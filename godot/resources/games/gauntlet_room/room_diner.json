@@ -20,12 +20,15 @@
   "window-door": [[-2.0, -0.85], [1.4, -1.25]],
   "booth-door": [[-5.1, -1.35], [-2.0, -0.9], [1.4, -1.25]]
  },
+ "pass": [2.82, 1.108, 3.42],
  "table": {"at": [-0.52, 1.1095, 3.535], "turn": 0, "card": 0.083, "tip": -50, "lens": 26},
  "panes": [[0.11, 1.38, 1.13, 2.22], [-1.465, -0.17, 1.13, 2.22], [-2.955, -1.726, 1.13, 2.22], [-4.02, -3.22, 1.13, 2.22], [-4.93, -4.36, 1.10, 2.13, -9.0]],
  "at": {
   "clock": [4.87, 2.68, 3.25],
   "coffee": [0.10, 1.19, 3.74], "rag": [-0.72, 1.12, 3.72], "faith": [-1.62, 0.42, 4.30], "till": [-3.6, 1.38, 3.5],
   "stick": [4.72, 0.78, 1.65], "cloth": [-7.66, 0.80, -3.42], "cassette": [-7.31, 1.35, -4.52], "penny": [2.52, 0.78, -3.16],
+  "pass": [2.82, 1.20, 3.42], "page": [-1.28, 1.14, 3.40], "tape": [-7.57, 0.79, -0.52],
+  "patron_stool": [0.30, 1.38, 2.75], "caller": [1.90, 1.17, -3.37], "nicola": [-7.9, 1.17, 1.12], "elicia": [-7.9, 1.17, -1.12],
   "stranger": [-7.9, 1.17, -4.12], "frasier": [-1.95, 1.38, 2.75], "patron": [-7.9, 1.17, -1.12],
   "exit:door": [5.0, 1.55, -3.0], "exit:booth": [-5.55, 1.40, -6.0],
   "omen:tube": [-7.95, 3.05, -3.75], "omen:grill": [-1.75, 1.45, 5.15], "omen:river": [-8.95, 1.66, 0.75], "omen:song": [-7.55, 1.30, -5.40],
@@ -40,7 +43,7 @@
   "frasier": {
    "come": [{"who": "frasier", "here": true, "at": [4.55, 0, 3.75], "yaw": -2.2, "do": "walk", "to": [4.5, 0, 2.2], "speed": 1.0, "round": 0.5, "now": true, "then": {"do": "walk", "to": [3.9, 0, 0.8], "speed": 1.1, "round": 0.6, "then": {"do": "walk", "to": [0.4, 0, 1.5], "speed": 1.15, "round": 0.6, "then": {"do": "walk", "to": [-1.3, 0, 1.95], "speed": 1.1, "then": {"do": "stand", "yaw": 0.1}}}}}], "come_for": 9.4,
    "sit": [{"who": "frasier", "here": true, "at": [-1.97, 0, 2.62], "yaw": 0.55, "do": "sit", "seat": 0.86, "knees": 0.16, "feet_up": 0.215, "feet_out": 0.2, "arm": "r", "arm_at": [-0.1, 1.1, 0.42], "mood": "happy", "now": true}, {"prop": "mandala_notebook", "at": [-1.9, 1.112, 3.3], "yaw": 208}],
-   "cup": [-1.58, 1.108, 3.24], "cup_yaw": 40,
+   "cup": [-1.58, 1.108, 3.24], "cup_yaw": 40, "plate": [-1.60, 1.110, 3.26],
    "go": [{"prop": "mandala_notebook", "gone": true}, {"who": "frasier", "here": true, "at": [-1.3, 0, 2.0], "yaw": 1.5708, "do": "walk", "to": [3.8, 0, 0.9], "speed": 1.1, "round": 0.6, "now": true, "then": {"do": "walk", "to": [4.5, 0, 2.3], "speed": 1.05, "round": 0.5, "then": {"do": "walk", "to": [4.6, 0, 3.3], "speed": 1.0, "round": 0.4, "then": {"do": "walk", "to": [6.4, 0, 3.3], "speed": 1.0}}}}], "go_for": 10.5
   },
   "patron": {
@@ -48,6 +51,41 @@
    "sit": [{"who": "patron", "here": true, "at": [-7.95, 0, -1.3], "yaw": 0, "do": "sit", "seat": 0.47, "knees": 0.12, "feet_out": 0.4, "l": {"at": [0.16, 0.79, 0.34], "fingers": [-0.5, 0, 0.8], "palm": [0, -1, 0], "curl": 0.2, "elbow": [1, 0.1, -0.3]}, "r": {"at": [-0.16, 0.79, 0.34], "fingers": [0.5, 0, 0.8], "palm": [0, -1, 0], "curl": 0.2, "elbow": [-1, 0.1, -0.3]}, "bow": 0.05, "now": true}],
    "cup": [-7.74, 0.76, -0.84], "cup_yaw": -60,
    "go": [{"who": "patron", "here": true, "at": [-6.6, 0, -0.5], "yaw": 1.5, "do": "walk", "to": [1.4, 0, -1.25], "speed": 1.15, "round": 0.6, "now": true, "then": {"do": "walk", "to": [4.2, 0, -2.95], "speed": 1.15, "round": 0.6, "then": {"do": "walk", "to": [6.4, 0, -2.6], "speed": 1.15, "round": 0.6, "then": {"do": "walk", "to": [8.5, 0, -0.1], "speed": 1.1}}}}], "go_for": 16.0
+  },
+  "patron_stool": {
+   "lamp": 0.12,
+   "sit": [{"who": "patron", "here": true, "at": [0.3, 0, 2.62], "yaw": -0.25, "do": "sit", "seat": 0.86, "knees": 0.14, "feet_up": 0.215, "feet_out": 0.2, "now": true, "l": {"at": [0.15, 1.13, 0.42], "fingers": [-0.5, 0, 0.8], "palm": [0, -1, 0], "curl": 0.25, "elbow": [1, 0.1, -0.3]}, "r": {"at": [-0.15, 1.13, 0.42], "fingers": [0.5, 0, 0.8], "palm": [0, -1, 0], "curl": 0.25, "elbow": [-1, 0.1, -0.3]}}],
+   "cup": [0.02, 1.108, 3.22],
+   "cup_yaw": 30,
+   "go": [{"who": "patron", "here": true, "at": [0.3, 0, 1.9], "yaw": 1.5708, "do": "walk", "to": [3.3, 0, 0.4], "speed": 1.15, "round": 0.6, "now": true, "then": {"do": "walk", "to": [3.9, 0, -2.3], "speed": 1.15, "round": 0.6, "then": {"do": "walk", "to": [6.4, 0, -2.6], "speed": 1.15, "round": 0.6, "then": {"do": "walk", "to": [8.5, 0, -0.1], "speed": 1.1}}}}],
+   "go_for": 13.0
+  },
+  "caller": {
+   "come": [{"who": "caller", "here": true, "at": [6.3, 0, -2.7], "yaw": -1.45, "do": "walk", "to": [4.1, 0, -2.75], "speed": 1.0, "round": 0.5, "now": true, "then": {"do": "walk", "to": [2.4, 0, -2.45], "speed": 1.0, "round": 0.5, "then": {"do": "stand", "yaw": -2.4}}}],
+   "come_for": 5.2,
+   "sit": [{"who": "caller", "here": true, "at": [1.86, 0, -3.37], "yaw": 1.5708, "do": "sit", "seat": 0.47, "knees": 0.12, "feet_out": 0.35, "now": true, "l": {"at": [0.15, 0.79, 0.34], "fingers": [-0.5, 0, 0.8], "palm": [0, -1, 0], "curl": 0.25, "elbow": [1, 0.1, -0.3]}, "r": {"at": [-0.15, 0.79, 0.34], "fingers": [0.5, 0, 0.8], "palm": [0, -1, 0], "curl": 0.25, "elbow": [-1, 0.1, -0.3]}}],
+   "plate": [2.41, 0.762, -3.34],
+   "cup_yaw": 90,
+   "go": [{"who": "caller", "here": true, "at": [2.3, 0, -2.4], "yaw": 1.5, "do": "walk", "to": [4.2, 0, -2.8], "speed": 1.1, "round": 0.6, "now": true, "then": {"do": "walk", "to": [6.4, 0, -2.6], "speed": 1.15, "round": 0.6, "then": {"do": "walk", "to": [8.5, 0, -0.1], "speed": 1.1}}}],
+   "go_for": 7.5
+  },
+  "nicola": {
+   "come": [{"who": "nicola", "here": true, "at": [4.55, 0, 3.75], "yaw": -2.2, "do": "walk", "to": [4.5, 0, 2.2], "speed": 1.0, "round": 0.5, "now": true, "then": {"do": "walk", "to": [3.6, 0, 0.9], "speed": 1.1, "round": 0.6, "then": {"do": "walk", "to": [-6.5, 0, 0.25], "speed": 1.15, "then": {"do": "stand", "yaw": -1.6}}}}],
+   "come_for": 13.0,
+   "sit": [{"who": "nicola", "here": true, "at": [-7.95, 0, 1.3], "yaw": 3.14159, "do": "sit", "seat": 0.47, "knees": 0.1, "feet_out": 0.35, "mood": "neutral", "now": true, "l": {"at": [0.15, 0.79, 0.33], "fingers": [-0.5, 0, 0.8], "palm": [0, -1, 0], "curl": 0.25, "elbow": [1, 0.1, -0.3]}, "r": {"at": [-0.15, 0.79, 0.33], "fingers": [0.5, 0, 0.8], "palm": [0, -1, 0], "curl": 0.25, "elbow": [-1, 0.1, -0.3]}}],
+   "plate": [-8.03, 0.762, 0.76],
+   "cup_yaw": 180,
+   "go": [{"who": "nicola", "here": true, "at": [-6.5, 0, 0.4], "yaw": 1.5708, "do": "walk", "to": [3.4, 0, 0.9], "speed": 1.15, "round": 0.6, "now": true, "then": {"do": "walk", "to": [4.5, 0, 2.3], "speed": 1.05, "round": 0.5, "then": {"do": "walk", "to": [4.6, 0, 3.3], "speed": 1.0, "round": 0.4, "then": {"do": "walk", "to": [6.4, 0, 3.3], "speed": 1.0}}}}],
+   "go_for": 16.0
+  },
+  "elicia": {
+   "come": [{"who": "elicia", "here": true, "at": [6.3, 0, -2.7], "yaw": -1.45, "do": "walk", "to": [4.1, 0, -2.3], "speed": 1.1, "round": 0.5, "now": true, "then": {"do": "walk", "to": [1.4, 0, -1.25], "speed": 1.1, "round": 0.6, "then": {"do": "walk", "to": [-6.5, 0, -0.45], "speed": 1.1, "then": {"do": "stand", "yaw": -1.6}}}}],
+   "come_for": 13.4,
+   "sit": [{"who": "elicia", "here": true, "at": [-7.95, 0, -1.3], "yaw": 0, "do": "sit", "seat": 0.47, "knees": 0.1, "feet_out": 0.35, "mood": "neutral", "now": true, "l": {"at": [0.15, 0.79, 0.33], "fingers": [-0.5, 0, 0.8], "palm": [0, -1, 0], "curl": 0.25, "elbow": [1, 0.1, -0.3]}, "r": {"at": [-0.15, 0.79, 0.33], "fingers": [0.5, 0, 0.8], "palm": [0, -1, 0], "curl": 0.25, "elbow": [-1, 0.1, -0.3]}}],
+   "cup": [-7.60, 0.762, -0.94],
+   "cup_yaw": -60,
+   "go": [{"who": "elicia", "here": true, "at": [-6.6, 0, -0.5], "yaw": 1.5, "do": "walk", "to": [1.4, 0, -1.25], "speed": 1.15, "round": 0.6, "now": true, "then": {"do": "walk", "to": [4.2, 0, -2.5], "speed": 1.15, "round": 0.6, "then": {"do": "walk", "to": [6.4, 0, -2.6], "speed": 1.15, "round": 0.6, "then": {"do": "walk", "to": [8.5, 0, -0.1], "speed": 1.1}}}}],
+   "go_for": 16.0
   }
  },
  "cast": {
@@ -55,6 +93,12 @@
   "patron": {"model": "guest_suit_live", "face": false, "tint": [0.90, 0.80, 0.72], "lift": 0.10, "at": [7.2, 0, -2.6], "yaw": 0, "here": false, "give": 0.12, "key": [1.15, 1, 0.70, 0.42], "rim": false},
   "frasier": {"model": "frasier_temple_live", "lift": 0.16, "at": [-1.97, 0, 2.62], "yaw": 0.55, "mood": "happy", "here": false, "key": [1.25, 1, 0.74, 0.48], "rim": false},
   "stranger": {"model": "the_stranger_live", "lift": 0.16, "at": [7.2, 0, 0.6], "yaw": 1.5708, "here": false}
+ },
+ "guests": {
+  "_note": "brought into the room only on a night that has them",
+  "caller": {"model": "guest_phone_live", "key": [0.5, 1, 0.74, 0.48], "face": false, "tint": [0.9, 0.8, 0.72], "lift": 0.1, "at": [7.2, 0, -1.6], "yaw": 0, "here": false, "give": 0.12, "rim": false},
+  "nicola": {"model": "nicola_live", "key": [1.3, 1, 0.74, 0.48], "rim": false, "lift": 0.16, "mood": "neutral", "give": 0.12, "at": [7.2, 0, -0.6], "yaw": 0, "here": false},
+  "elicia": {"model": "elicia_live", "key": [0.9, 1, 0.74, 0.48], "rim": false, "lift": 0.16, "mood": "neutral", "give": 0.12, "at": [7.2, 0, 1.6], "yaw": 0, "here": false}
  },
  "people_look": {"look_contrast": 1.10, "look_crush": 0.55, "look_wash": 0.48},
  "outside": {

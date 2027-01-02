@@ -35,7 +35,7 @@ func _init() -> void:
 				turns += n.turn
 				heat += n.inertia
 		print("%-8s out %5.1f%%  in %.1f turns, inertia %.1f at the door   %s" % [who, 100.0 * won / many, float(turns) / maxi(won, 1), float(heat) / maxi(won, 1), by])
-	for s in 60:                                # the guide, done as it asks, then played on
+	for s in 60 if not (d["guide"] as Array).is_empty() else 0:                                # the guide, done as it asks, then played on
 		var n := Night.new()
 		n.begin(d, s, true)
 		var k := 0
@@ -89,10 +89,15 @@ func _choose(n: RefCounted, who: String, seed_: int) -> String:
 				return "card:" + c
 		if can.has("card:moon") and n.inertia >= 3:
 			return "card:moon"
-		if can.has("settle"):
+		if can.has("settle") and n.minder(n.spot) == "":
 			return "settle"
 		if can.has("card:hermit") and n.breaths == 0:
 			return "card:hermit"
+		for c: String in ["empress", "priestess"]:
+			if can.has("card:" + c) and not n.waiting(n.spot).is_empty() and n.breaths > 1:
+				return "card:" + c
+		if can.has("card:sun") and n.waiting().size() > 1:
+			return "card:sun"
 	if n.breaths == 0:
 		if can.has("card:magician"):
 			return "card:magician"
@@ -107,38 +112,47 @@ func _choose(n: RefCounted, who: String, seed_: int) -> String:
 	var at := _where(n, goal)
 	if at == n.spot:
 		return "wait"
-	if can.has("card:strength"):
-		return "card:strength"
+	for c: String in ["strength", "chariot"]:
+		if can.has("card:" + c):
+			return "card:" + c
 	return "walk:" + at if can.has("walk:" + at) else "wait"
 
 
-## the next thing worth doing: what can be done here first
+## the next thing worth doing: what can be done here first, then what is nearest to being finished, and whoever goes soonest
 func _errand(n: RefCounted) -> String:
 	if n.ready_to_leap():
 		return "leap:" + ("booth" if n.spot == "booth" else "door")
 	var jobs: Array[String] = []
+	var who: Array[String] = n.waiting()
+	who.sort_custom(func(a: String, b: String) -> bool: return _far(n, a) < _far(n, b))
 	if n.seen() < int(n.d["need_seen"]):
-		for id: String in n.people:
+		for id: String in who:
 			var p: Dictionary = n.people[id]
-			if p["here"] and not p["seen"]:
-				if not p["coffee"]:
-					jobs.append("give:" + id if n.coffee else "pour")
-				if not p["talked"]:
-					jobs.append("talk:" + id)
+			if not p["coffee"]:
+				jobs.append("give:" + id if n.has_for(id) else ("plate" if n.wish(id) == "plate" else "pour"))
+			if not p["talked"]:
+				jobs.append("talk:" + id)
 	if n.faith < 2:
 		jobs.append("faith")
-	if not n.held.has("stick"):
-		jobs.append("take:stick")
-	if not n.held.has("cloth") and (n.people["stranger"]["seen"] or n.people["stranger"]["gone"]):
-		jobs.append("take:cloth")
-	if not n.held.has("small"):
-		jobs.append({"booth": "take:cassette", "door": "take:penny"}.get(n.spot, "take:till"))
+	var got: Array[String] = []
+	for t: String in n.d["things"]:
+		var th: Dictionary = n.d["things"][t]
+		if n.held.has(th["one_of"]) or th.has("gift") or (th.has("after") and n.people[th["after"]]["here"] and not n.people[th["after"]]["seen"]):
+			continue
+		if not th["one_of"] in got or String(th["at"]) == n.spot:
+			got.append(th["one_of"])
+			jobs.append("take:" + t)
 	if jobs.is_empty():
 		return ""
 	for j: String in jobs:
 		if _where(n, j) == n.spot:
 			return j
 	return jobs[0]
+
+
+func _far(n: RefCounted, id: String) -> float:
+	var p: Dictionary = n.people[id]
+	return int(p["goes"]) - (4.0 if p["coffee"] or p["talked"] else 0.0) - (1.5 if n.has_for(id) else 0.0)
 
 
 func _where(n: RefCounted, id: String) -> String:
@@ -148,6 +162,8 @@ func _where(n: RefCounted, id: String) -> String:
 			return n.d["people"][w]["at"]
 		"take":
 			return n.d["things"][w]["at"]
+		"plate":
+			return n.d["plates"]
 		"leap":
 			return w
 	return "counter"

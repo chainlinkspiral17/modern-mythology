@@ -39,7 +39,7 @@ var hand_open := false
 var faces: Array[Vector2] = []            ## where somebody's face is in the picture
 var hand_pick := 0
 var show_wants := 0.0
-var omen_line := ["", ""]                 ## name; where it is, how to put it right, and what it does if nobody does
+var omens: Array = []                     ## [name; where it is, how to put it right, and what it does if nobody does; somebody else will see to it]
 var omen_on := 0.0
 var flash := {}                           ## mark -> how lit it is
 var big := ["", 0.0]                      ## a card that was just dealt or played: id, seconds left
@@ -64,7 +64,7 @@ func _process(delta: float) -> void:
 	big[1] = maxf(0.0, float(big[1]) - delta)
 	words_on = move_toward(words_on, 1.0 if words != "" else 0.0, delta * 5.0)
 	menu_on = move_toward(menu_on, 1.0 if not menu.is_empty() else 0.0, delta * 2.4)
-	omen_on = move_toward(omen_on, 1.0 if omen_line[0] != "" else 0.0, delta * 2.0)
+	omen_on = move_toward(omen_on, 1.0 if not omens.is_empty() else 0.0, delta * 2.0)
 	show_wants = maxf(0.0, show_wants - delta)
 	if night != null:
 		heat = lerpf(heat, float(night.get("inertia")), 1.0 - exp(-5.0 * delta))
@@ -249,7 +249,8 @@ func _draw_spots(a: float) -> void:
 			var beat := 0.5 + 0.5 * sin(t * 3.6)
 			_diamond(s["pos"], 8.0, w, true)
 			_diamond(s["pos"], 16.0 + 5.0 * beat, Color(w, a * (0.95 - 0.45 * beat)), false)
-			_txt(fell, String(s["name"]) if s["kind"] != "spot" or not hot else "%s, at %s" % [s["tag"], String(s["name"]).left(1).to_lower() + String(s["name"]).substr(1)], s["pos"] + Vector2(0, 46), 24, Color(PALE, a * 0.95), 1)
+			if (s["pos"] as Vector2).y > top - 20.0:
+				_txt(fell, String(s["name"]) if s["kind"] != "spot" or not hot else "%s, at %s" % [s["tag"], String(s["name"]).left(1).to_lower() + String(s["name"]).substr(1)], s["pos"] + Vector2(0, 46), 24, Color(PALE, a * 0.95), 1)
 			continue
 		var c := Color(EMBER if s["kind"] == "omen" else (PALE if s["kind"] == "spot" else GOLD), a * lerpf(0.30, 0.95, near))
 		var r := lerpf(3.5, 6.0, near) + (1.2 * sin(t * 4.0) if s["kind"] == "omen" else 0.0)
@@ -271,9 +272,11 @@ func _draw_spots(a: float) -> void:
 			wide = maxf(wide, maxf(_key_wide("do"), _key_wide("pick") if offers.size() > 1 else 0.0) + 20.0 + plain.get_string_size(_offer_text(o), HORIZONTAL_ALIGNMENT_LEFT, -1, 22).x + int(o["cost"]) * 16.0)
 		var tall := 46.0 + 35.0 * offers.size()
 		var tag: String = s.get("tag", "")
-		if tag != "":
-			tall += 24.0
-			wide = maxf(wide, plain.get_string_size(tag, HORIZONTAL_ALIGNMENT_LEFT, -1, 19).x + 10)
+		var more: String = s.get("more", "")
+		for l: String in [tag, more]:
+			if l != "":
+				tall += 24.0
+				wide = maxf(wide, plain.get_string_size(l, HORIZONTAL_ALIGNMENT_LEFT, -1, 19).x + 10)
 		var box := Rect2(at + Vector2(96 if s["kind"] == "person" else 30, -26), Vector2(wide + 44, tall))
 		var over := box.end.x > size.x - 40
 		if s["kind"] != "person":                              # never across somebody's face
@@ -288,6 +291,9 @@ func _draw_spots(a: float) -> void:
 		if tag != "":
 			y += 24
 			_txt(plain, tag, Vector2(box.position.x + 10, y), 19, Color(EMBER if s["kind"] == "omen" or s.get("hot", false) else DIM, a))
+		if more != "":
+			y += 24
+			_txt(plain, more, Vector2(box.position.x + 10, y), 19, Color(DIM, a))
 		for i in offers.size():
 			y += 35
 			_offer_row(offers[i], Vector2(box.position.x + 10, y), i == pick, a)
@@ -355,7 +361,7 @@ func _draw_corner(a: float) -> void:
 	var held: Dictionary = night.get("held")
 	var seen := int(night.call("seen"))
 	var need := int(night.get("d")["need_seen"])
-	var marks: Array = [["stick", held.has("stick")], ["cloth", held.has("cloth")], ["small", held.has("small")]]
+	var marks: Array = (night.call("kinds") as Array).map(func(k: String) -> Array: return [k, held.has(k)])
 	for i in need:
 		marks.append(["eye%d" % i, i < seen])
 	marks.append(["paw", int(night.get("faith")) >= 2])
@@ -368,9 +374,15 @@ func _draw_corner(a: float) -> void:
 		if f > 0.0:
 			draw_circle(p, 22 * (1.4 - f * 0.4), Color(GOLD, 0.28 * f * a))
 		_mark(String(marks[i][0]), p, col, on)
-	if coffee_shown():
-		_cup(Vector2(x + 126 + maxi(base, now) * 32, y - 42), Color(PALE, a))
-		_txt(plain, "coffee", Vector2(x + 146 + maxi(base, now) * 32, y - 35), 19, Color(PALE, 0.9 * a))
+	var hx := x + 10.0                                   # what is in your hands, over the breaths
+	if bool(night.get("coffee")) or bool(night.get("plate")):
+		_shade(Rect2(-60, size.y - 182, 460, 36), 0.42 * a)
+	if bool(night.get("coffee")):
+		_cup(Vector2(hx, size.y - 156), Color(PALE, a))
+		hx += 20 + _txt(plain, "coffee", Vector2(hx + 20, size.y - 149), 19, Color(PALE, 0.9 * a)) + 26
+	if bool(night.get("plate")):
+		_dish(Vector2(hx, size.y - 156), Color(PALE, a))
+		_txt(plain, "plate", Vector2(hx + 22, size.y - 149), 19, Color(PALE, 0.9 * a))
 	if show_wants > 0.0:
 		var w: PackedStringArray = night.call("wants")
 		var s := "A door is ready for you." if w.is_empty() else "A door still wants " + ", ".join(w) + "."
@@ -378,10 +390,6 @@ func _draw_corner(a: float) -> void:
 		var wide := fell.get_string_size(s, HORIZONTAL_ALIGNMENT_LEFT, -1, 26).x
 		_shade(Rect2(0, size.y - 222, 40 + wide + 120, 48), 0.6 * lit)
 		_txt(fell, s, Vector2(40, size.y - 190), 26, Color(PALE, lit))
-
-
-func coffee_shown() -> bool:
-	return bool(night.get("coffee"))
 
 
 func _mark(what: String, p: Vector2, c: Color, on: bool) -> void:
@@ -423,6 +431,17 @@ func _cup(p: Vector2, c: Color) -> void:
 		draw_polyline(PackedVector2Array([p + Vector2(x, -8), p + Vector2(x + 2 * sin(t * 2.0 + i), -12), p + Vector2(x - sin(t * 2.0 + i), -16)]), Color(c, c.a * 0.6), 1.3, true)
 
 
+func _dish(p: Vector2, c: Color) -> void:
+	var rim := PackedVector2Array()
+	var well := PackedVector2Array()
+	for i in 25:
+		var v := Vector2.from_angle(TAU * i / 24.0)
+		rim.append(p + Vector2(0, 2) + v * Vector2(13, 6.5))
+		well.append(p + Vector2(0, 1.5) + v * Vector2(8, 3.6))
+	draw_polyline(rim, c, 1.8, true)
+	draw_polyline(well, Color(c, c.a * 0.7), 1.3, true)
+
+
 # ── the cards ──
 
 func _card_rect(i: int, n: int) -> Rect2:
@@ -455,7 +474,7 @@ func _draw_hand(a: float) -> void:
 	var y := size.y * 0.5 + 146
 	if cards.is_empty():
 		y = size.y * 0.5 - 20
-		_txt(fell, "No cards yet. Somebody who has seen you leaves you one.", Vector2(size.x * 0.5, y), 27, Color(PALE, 0.85), 1)
+		_txt(fell, "No cards yet. Somebody who has seen you leaves you one." if int(night.call("seen")) == 0 else "No cards in your hand. The next one who sees you leaves you one.", Vector2(size.x * 0.5, y), 27, Color(PALE, 0.85), 1)
 	else:
 		var id := String(cards[clampi(hand_pick, 0, cards.size() - 1)])
 		_txt(fell, String(info[id]["does"]), Vector2(size.x * 0.5, y), 29, PALE, 1)
@@ -536,22 +555,25 @@ func _draw_guide(a: float) -> void:
 
 
 func _draw_omen(a: float) -> void:
-	if omen_on <= 0.0 or not talk.is_empty() or hand_open or omen_line[0] == "":
+	if omen_on <= 0.0 or not talk.is_empty() or hand_open or omens.is_empty():
 		return
 	if not guide.is_empty() and not guide_done and not bool(guide.get("last", false)):      # one thing at a time
 		return
 	a *= omen_on
-	var y := top + 40.0
-	var wide := minf(size.x - 160.0, 1100.0)
-	var ls := _lines(plain, String(omen_line[1]), 20, wide)
-	var w := fell.get_string_size(String(omen_line[0]), HORIZONTAL_ALIGNMENT_LEFT, -1, 28).x
-	for l: String in ls:
-		w = maxf(w, plain.get_string_size(l, HORIZONTAL_ALIGNMENT_LEFT, -1, 20).x)
-	_shade(Rect2(size.x * 0.5 - w * 0.5 - 120, y - 32, w + 240, 46 + ls.size() * 26), 0.58 * a)
-	_txt(fell, String(omen_line[0]), Vector2(size.x * 0.5, y), 28, Color(EMBER.lerp(PALE, 0.25), a), 1)
-	for i in ls.size():
-		_txt(plain, ls[i], Vector2(size.x * 0.5, y + 27 + i * 26), 20, Color(PALE, 0.88 * a), 1)
-	top = y + 14 + ls.size() * 26
+	var px := 28 if omens.size() == 1 else 25
+	for o: Array in omens:
+		var mine := a * (0.60 if o.size() > 2 and bool(o[2]) else 1.0)
+		var y := top + 40.0
+		var wide := minf(size.x - 160.0, 1100.0)
+		var ls := _lines(plain, String(o[1]), 20, wide)
+		var w := fell.get_string_size(String(o[0]), HORIZONTAL_ALIGNMENT_LEFT, -1, px).x
+		for l: String in ls:
+			w = maxf(w, plain.get_string_size(l, HORIZONTAL_ALIGNMENT_LEFT, -1, 20).x)
+		_shade(Rect2(size.x * 0.5 - w * 0.5 - 120, y - 32, w + 240, 46 + ls.size() * 26), 0.58 * mine)
+		_txt(fell, String(o[0]), Vector2(size.x * 0.5, y), px, Color(EMBER.lerp(PALE, 0.25), mine), 1)
+		for i in ls.size():
+			_txt(plain, ls[i], Vector2(size.x * 0.5, y + 27 + i * 26), 20, Color(PALE, 0.88 * mine), 1)
+		top = y + 14 + ls.size() * 26
 
 
 ## an arrow at the edge of the picture: turn this way, or look up, or down
@@ -596,7 +618,7 @@ func _draw_words() -> void:
 	var px := 27
 	var f: Font = fell if who != "" else fell_i
 	var wide := minf(size.x - 760.0, 860.0) if menu.is_empty() else 860.0
-	wide = maxf(wide, 560.0)
+	wide = maxf(wide, 500.0)
 	var ls := _lines(f, words, px, wide)
 	var tall := ls.size() * 34.0
 	var y := size.y - 52.0 - tall
