@@ -66,6 +66,7 @@ godot/tools/.gdrive_client
 # git already tracked stay tracked; new ones are ignored.
 godot/assets/3d/characters/heroes/*.glb
 godot/assets/3d/characters/heroes/solid/
+godot/assets/3d/characters/heroes/hands/
 godot/assets/3d/characters/demons/*.glb
 godot/assets/3d/props/*.glb
 godot/assets/concept/meshy/*

@@ -423,6 +423,28 @@ Andy, after playing it: "Chapter 5 at Ember and Ash is full of flickering textur
 - **A thing's plate is as thin as the thing** (`"deep"`): "Desk" is also part of the names Desk_Things and Desk_Chair, and four centimetres put wood on the folders.
 - **Who stands where the chair is?** He stood in the visitor's chair through ten lines. `"move"` in the fixes puts the chair somewhere else with its paint.
 
+### 2027-01-01 · Hands and arms: one good pair, a place to look at them, and the basics before any scene
+
+Andy: "starting nailing basic hand and arm movement. get this right. it's never been fixed and never looked right."
+Tried out on Quentin Paul in THE HANDS ROOM (`play.sh hands`); tools and how they fit together: `godot/tools/figure/hands/README.md`.
+
+- **A sculpted hand can't be mended, so stop mending it.** Its fingers are grown together and its skin is tied to the bones by guesses; his right
+  hand was even a mirrored copy of the left, pulled over the old one. Every chapter had patches for single pictures. One modeled hand, fitted to each
+  person in size, build and skin tone, replaces them all.
+- **A joint needs a second bone that turns half as far** (knuckles, wrist, elbow). Without it the inside of a bend collapses, however good the paint.
+- **Find a grip by the thing's real surface, not by eye.** `grips.py` turns the finger joints and the thing together until the finger pads touch and
+  nothing is inside anything. By eye every fix moves the next finger out of place.
+- **The thing leads, the hand follows.** A full glass stays level because the glass has the path and the wrist is worked out from it. What is fixed
+  (a door handle) gets the hand and is never dragged by it.
+- **From the lap to the table: back first, then up, then out.** A straight path goes through the board; a path only pulled back lifts the elbow like a
+  wing. Two corners behind the edge, fingers tipped up while they pass, 1.6 s. Leave 20 cm between belly and table edge, or there is no way round it.
+- **The hand starts fast and lands softly, the fingers open wider than the thing on the way and close in the last third,** one after the other.
+- **Look from the side and from behind while the elbow is out.** Front views hid the rags an older step had left on the coat under both arms.
+  `flank.py` takes that piece out and lays an even one across, led by the coat round it, a hair under its edge.
+- Check by numbers (`MoveCheck.gd`: hand off its target, fingers inside the board, quickest turns), then look at strips of pictures 0.15 s apart. The
+  numbers were clean on moves that looked like a robot's.
+- The small menu buttons had pushed SCENE EDITOR and QUIT off the bottom of the screen. Count them when one is added.
+
 ### 2027-01-01 · Frasier's second pair of glasses was a glint pulled out to his neck
 
 Andy, playing chapter 0: "Double glasses on Frasier."
