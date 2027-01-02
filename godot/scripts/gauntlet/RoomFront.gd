@@ -219,6 +219,29 @@ func _back() -> void:
 
 # ── the picture ──
 
+func _tall(r: Dictionary) -> float:
+	match String(r["kind"]):
+		"head":
+			return 33.0
+		"night":
+			return 40.0 if r.has("small") else 46.0
+		"older":
+			return 31.0
+	return 34.0
+
+
+## how much air over a row
+func _gap(r: Dictionary, i: int) -> float:
+	match String(r["kind"]):
+		"head":
+			return 10.0
+		"leave":
+			return 14.0
+		"night":
+			return 12.0 if i > 0 and not r.has("small") else 0.0
+	return 0.0
+
+
 func edge() -> float:
 	return maxf(size.x * 0.5 - 750.0, 64.0)
 
@@ -247,25 +270,30 @@ func _draw() -> void:
 	var about := String(rows[row].get("about", "")) if row < rows.size() else ""
 	if about == "" and not Deck.nights(card).is_empty():
 		about = String((Deck.nights(card)[0] as Dictionary).get("about", ""))
+	var deep := 0                                         # as many lines as the longest of them: the list stays put under the mouse
+	for r: Dictionary in rows:
+		deep = maxi(deep, _lines(fell_i, String(r.get("about", "")), 22, wide - 20).size())
+	var first := y
 	for l: String in _lines(fell_i, about, 22, wide - 20):
-		y += 28
-		_txt(fell_i, l, Vector2(x, y + 8), 22, Color(PALE, 0.80 * a))
-	y += 60 if about != "" else 40
+		first += 28
+		_txt(fell_i, l, Vector2(x, first + 8), 22, Color(PALE, 0.80 * a))
+	y += deep * 28.0 + (60.0 if deep > 0 else 40.0)
+	var need := 0.0                                       # and closer together where there is more of it than room
+	for i in rows.size():
+		need += _tall(rows[i]) + _gap(rows[i], i)
+	var close := minf(1.0, (size.y - 110.0 - y) / maxf(need - _tall(rows[-1]), 1.0))
 	for i in rows.size():
 		var r: Dictionary = rows[i]
 		var on := i == row and side == "rows"
 		var kind := String(r["kind"])
 		match kind:
 			"head":
-				y += 10
+				y += _gap(r, i) * close
 				_txt(caps, String(r["label"]), Vector2(x, y), 14, Color(GOLD, 0.72 * a))
-				y += 33
+				y += _tall(r) * close
 			_:
-				if kind == "leave":
-					y += 14
+				y += _gap(r, i) * close
 				var big := kind == "night" and not r.has("small")
-				if big and i > 0:
-					y += 12                                    # one night, then the next
 				var f: Font = fell if kind != "older" else caps
 				var px := 33 if big else (27 if kind == "night" else (17 if kind == "older" else 22))
 				var c := Color(GOLD, a) if on else Color(PALE, (0.92 if big else 0.74) * a)
@@ -276,7 +304,7 @@ func _draw() -> void:
 				var w := _txt(f, String(r["label"]), Vector2(x + 26, y), px, c, 0, wide - 90)
 				if String(r.get("note", "")) != "":
 					_txt(plain, String(r["note"]), Vector2(x + 26 + w + 16, y - 1), 17 if kind != "older" else 15, Color(PALE, (0.82 if on else 0.55) * a))
-				var tall := 46.0 if big else (40.0 if kind == "night" else (31.0 if kind == "older" else 34.0))
+				var tall := _tall(r) * close
 				boxes.append({"r": Rect2(x - 12, y - px * 0.31 - tall * 0.5, wide, tall), "row": i})
 				y += tall
 	_draw_lock(Vector2(x, size.y - 74), a)

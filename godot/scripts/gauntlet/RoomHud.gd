@@ -474,7 +474,7 @@ func _draw_hand(a: float) -> void:
 	var y := size.y * 0.5 + 146
 	if cards.is_empty():
 		y = size.y * 0.5 - 20
-		_txt(fell, "No cards yet. Somebody who has seen you leaves you one.", Vector2(size.x * 0.5, y), 27, Color(PALE, 0.85), 1)
+		_txt(fell, "No cards yet. Somebody who has seen you leaves you one." if int(night.call("seen")) == 0 else "No cards in your hand. The next one who sees you leaves you one.", Vector2(size.x * 0.5, y), 27, Color(PALE, 0.85), 1)
 	else:
 		var id := String(cards[clampi(hand_pick, 0, cards.size() - 1)])
 		_txt(fell, String(info[id]["does"]), Vector2(size.x * 0.5, y), 29, PALE, 1)

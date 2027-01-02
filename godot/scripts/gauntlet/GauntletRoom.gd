@@ -513,6 +513,8 @@ func marks() -> Array:
 		if bool(d.get("minds", false)):                # a full room: who is waiting over there, and for what
 			for w: String in night.call("waiting", s):
 				there_.append(_wants_short(w))
+			if s == String(d.get("plates", "")) and not bool(night.get("plate")):
+				there_.append("A plate is up")
 		out.append({"on": "spot:" + s, "at": _v(room["spots"][s]["sign"]), "kind": "spot", "name": String(room["spots"][s]["name"]), "tag": tag, "more": ", ".join(there_), "hot": hot})
 	if String(night.call("want")) == "look:clock":
 		out.append({"on": "clock", "at": _places["clock"], "kind": "thing", "name": "The clock", "tag": "3:47. It said that before."})
@@ -525,9 +527,9 @@ func _person_says(who: String, p: Dictionary) -> String:
 	var wish: String = night.call("wish", who)
 	if not bool(d.get("minds", false)):
 		return "Wants a coffee" if p["talked"] and not p["coffee"] else ("Has a coffee. Hasn't seen you." if p["coffee"] and not p["talked"] else "Hasn't seen you")
-	var out := "Wants a %s" % wish if not p["coffee"] else "Has a %s. Hasn't talked to you." % wish
-	if p["talked"]:
-		out += ", and then you're seen"
+	var out := "Has a %s. Hasn't talked to you" % wish
+	if not p["coffee"]:
+		out = "Wants a %s" % wish + (", and then you're seen" if p["talked"] else "")
 	return out + (". Leaves after this turn" if int(p["goes"]) <= int(night.get("turn")) else "")
 
 
