@@ -1373,6 +1373,13 @@ func _prop(id: String, c: Dictionary) -> void:
 		_props.erase(id)
 	if bool(c.get("gone", false)):
 		return
+	var takes: Dictionary = c.get("held", {})
+	if takes.has("as"):                        # the same glass, emptier, or the same telephone, lit: what that hand held in that very way is no longer there
+		for other: String in _props.keys():
+			var has: Dictionary = (_props[other] as Node3D).get_meta("held", {})
+			if other != id and has.get("by") == takes.get("by") and has.get("side", "r") == takes.get("side", "r") and has.get("as") == takes["as"]:
+				(_props[other] as Node3D).queue_free()
+				_props.erase(other)
 	if c.has("from") and c.has("into"):        # {"prop": "pour", "from": "decanter_open", "lip": [x, y, z], "wide": m, "into": "tumbler_empty", "levels": [from, to], "secs": s}: out of one thing into another (Pour.gd)
 		if not _props.has(String(c["from"])) or not _props.has(String(c["into"])):
 			return
@@ -2112,7 +2119,7 @@ func _regrip(id: String, side: String, o: Dictionary, order: Dictionary) -> void
 	var was := Transform3D(Basis(b.call("_facing", order["fingers"], order["palm"]) as Quaternion), (order["at"] as Vector3) / size)
 	var lies := was * (old["at"] as Transform3D)
 	if _phone(thing) and o.has("lips"):
-		lies = _at_ear(id, side, lies, order)
+		lies = _at_ear(id, side, lies, order, thing)
 	var now := lies * (new["at"] as Transform3D).affine_inverse()
 	var at_: Vector3 = order["at"]
 	if order["palm"].y > -0.5 and absf(at_.x) >= 0.2 and at_.y < 0.97 and absf(at_.z) < 0.2 and not o.has("puts") and not o.has("world") and String((_who[id]["act"] as Dictionary).get("do", "")) != "sit":
@@ -2194,20 +2201,22 @@ func _takes(id: String, thing: String) -> bool:
 
 ## at the ear, and not by its ear, as a cup is held ("coffee_ear")
 func _phone(thing: String) -> bool:
-	return thing.ends_with("_ear") and thing != "coffee_ear"
+	return thing == "handset" or thing.ends_with("_ear") and thing != "coffee_ear"
 
 
 ## a telephone at the ear: its top stays there and its other end swings forward toward the mouth, so that the wrist is in front of the shoulder and
 ## not on top of it, and the elbow hangs down in front
-func _at_ear(id: String, side: String, lies: Transform3D, order: Dictionary) -> Transform3D:
+func _at_ear(id: String, side: String, lies: Transform3D, order: Dictionary, thing := "") -> Transform3D:
 	var x := 1.0 if side == "l" else -1.0
 	var face := _lips(id).basis
 	var size := float((_who[id]["body"] as RefCounted).get("size"))
 	var long := face.inverse() * lies.basis.y.normalized()
 	var ear := lies * Vector3(0, 0.045, 0)
-	var ask := OS.get_environment("EAR").split_floats(",") if OS.has_environment("EAR") else PackedFloat64Array([0.90, 0.9, 0.2, 0.1, 0.01, 0.03, -0.01])
+	var ask := OS.get_environment("EAR").split_floats(",") if OS.has_environment("EAR") else PackedFloat64Array([1.0 if thing == "handset" else 0.90, 0.9, 0.2, 0.1, 0.01, 0.03, -0.01])
 	lies = Transform3D(Basis(face.x.normalized(), atan2(-long.z, long.y) - ask[0]), ear) * Transform3D(Basis.IDENTITY, -ear) * lies
 	lies.origin += face * Vector3(x * ask[4], ask[6], ask[5]) / size
+	if thing == "handset":      # a receiver is longer: its ear piece goes right on the ear
+		lies.origin += (_lips(id) * Vector3(x * 0.092, 0.034, -0.152)) / size - lies * Vector3(0, 0.082, 0.02)
 	order["elbow"] = Vector3(x * ask[1], -1.0, ask[2])
 	order["steady"] = ask[3]
 	if OS.has_environment("EAR"):

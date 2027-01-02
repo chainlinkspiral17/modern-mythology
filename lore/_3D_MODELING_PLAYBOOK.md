@@ -4742,6 +4742,13 @@ Andy, after playing chapters 0 to 5: "The interiors are all super rough and unre
   again with it. A fault mended by hand on one body comes back on the next.
 - **Shape a sleeve after the arm that is there**: cut the arm into rings, take the outline's hull (a sleeve has no dents), fill
   what is torn from the rings beside it, paint it from the nearest old paint. Find the armpit on each side by itself.
+- **Look at the shape before you blame the weights.** A flap at the waist of three figures looked like cloth that follows the arm. Three
+  rounds of weights changed nothing: it stood out in the rest pose too, the stump of an old rolled sleeve. First ask whether the fault is there
+  with the arms hanging (`lump.py`), then look at bones. Cloth below the armpit follows no arm at all: a tenth of an arm's way is 4 cm.
+- **After a build, check that Godot has read it in.** An import that is cut off by a time limit leaves the old figure in place, and the next
+  pictures show the old fault. Compare the time of the `.scn` in `.godot/imported` with the GLB.
+- **A hand's place in the room moves with the person.** When somebody is sent to stand elsewhere, their `world` hands have to go along
+  (`reach.py` lists hands farther from the shoulder than an arm is long).
 - **A trunk is round.** Work on its side is done as if it were rolled out flat and rolled up again after. A new side piece never
   sinks in between its front and its back edge, and it is led by the outermost cloth only: linings and old rags lie deeper.
 - **A spoilt arm takes the good one, mirrored.** Quicker and truer than any mending.
@@ -4799,3 +4806,9 @@ Andy, after playing chapters 0 to 5: "The interiors are all super rough and unre
 - A turned thing (cup, plate, bell) drawn from the foot up needs `inside` in `_lathe`, or it is inside out: the near wall vanishes, the far one shows, and light falls on it backwards. `inward.gd` finds them. Two cups, four plates and a bell were.
 - A cup is held by its ear with the fingers pointing up, the hand below and beside it; told any other way the wrist gives up and the cup tips.
 - A flat thing needs an edge, a thickness and a back: the check folder is two padded boards with a spine, stitching and brass corners.
+
+### 2027-01-02 · Planned Community: the same hands for nineteen people more
+- Look at a body bent, not only standing. Skip's shirt was whole on a standing figure and split down the back when he sat; a strand of trouser hung between a driver's knees. `allround.py` shows a shot's pose from six sides.
+- Walk through every scene with `close.py` and `pick.py` before filming it. 480 hands had been told their directions the room's way, and it only showed as a cup upside down here and a plate on edge there.
+- Money handed over stays in the hand until it is told to go. `leftover.py` finds what nobody put away.
+- A mirrored half of a shirt has to be led to the half it meets: sculpted backs are not symmetrical.

@@ -46,6 +46,20 @@ size, build and skin.
 | `edge.py NAME [INSET]`, `lay.py`, `nudge.py NAME` | a hand at a flat thing's edge; flat on a thing; an old grip moved over to a thing of another size |
 | `trial_st.py SCENE NODE EDIT.py OUT` | the hands of one line, no room, with its cues changed by a little script |
 | `SocketCheck.gd`, `sockv.py` | every face before magenta from nine sides, and how much of it shows beside the eyes |
+| `close.py STAGE OUT LINES\|all`, `pick.py DIR OUT COLS [MAX]` | every holding hand of a scene close up, no room, and some of each thing each person holds on one sheet; this is how a whole chapter is looked through |
+| `allround.py STAGE SHOT WHO OUT` | somebody in the pose of a shot from six sides. A shirt that is whole on a standing figure can come apart when they sit and lean |
+| `inroom.py STAGE OUT [i/n]` | two stills of every shot in its own room |
+| `leftover.py [STAGE..]` | things that stay in a hand after they were given away or pocketed (`TWO IN ONE HAND` first) |
+| `reach.py [STAGE..]` | hands sent farther than an arm is long: the whole person leans after them |
+| `drink.py`, `spat.py`, `table.py`, `holdfix.py` | a bottle's mouth at the lips; a spatula's blade on the grill; forks, a cooking spoon and a full plate; a cue that forgot the cup |
+| `prof.py NAME y0 y1` | how far out the trunk goes on either side: a lump of an old elbow shows as a jump |
+| `scrap.py NAME ..` | points on the trunk that follow other bones than the cloth round them: they spring out as a scrap when somebody sits (`odd=True` leads them back) |
+| `lump.py NAME ..` | what stands out from the trunk at the waist, and the loose rings there: the stump of an old rolled sleeve. `odd=True` takes loose rings off, `stump=(y0, y1, x)` a lump that is sewn on |
+| `crumbs.py NAME ..` | coins of cloth that hang loose in the air at the sides (`crumbs=True` takes them off beside the legs; `press=(side, y0, y1, x, z)` lays what is still attached flat on the leg) |
+| `rags.py NAME ..` | cloth below the armpit that still follows an arm |
+| `nape=y` in `put_on.py` | skin that glints through the hair above y at the back of the head takes the hair's colour, slivers of the old nape go |
+| `SKIP=wing inroom.py ..` | films a scene without a wing that is not on this machine (otherwise every picture is the same empty one) |
+| `listbody.py NAME VERSION ..` | puts a body into `tools/splat/files/hands_room.json` |
 
 **Somebody new:** a line in `WHO` (`put_on.py`), `put_on.py NAME`, then `parts.py` and the scenes they are in with `--holes` and `--hands`.
 
@@ -72,3 +86,13 @@ While something is held, every cue of that person has to say what the holding ha
 - What a sleeve hides of the wrist is drawn in from its wall, or a turned wrist pokes through the cuff.
 - Film the lines between two shots too: a folder put away in line 106 is still in the hand when only 105 and 107 are filmed.
 - `EVERY=1 stc.py … --hands` (`CloseFilm --every 1`) also shows the empty hands.
+- **A cue's fingers and palm are in the person's own directions, even with `"world": true`.** Only `at` is in the room's. Planned Community had been written the other way: cups upside down, plates on edge. `turnhands.py` turns them.
+- A cup's up is the thumb's side. A right hand's palm looks to the person's left, a left hand's to their right, or the cup hangs upside down.
+- A fork and a cooking spoon are held like a pen, and `"puts": [thing, its tip]` sends the tip to the food. Held level in the hand they bend the wrist by 80 degrees.
+- A book is carried with the hand under it, not pinched at a corner. The hold of another thing (a comic held like a loose page) leaves it floating.
+- The stage never clears a hand by itself. The same thing in another state (emptier, lit) takes the older one's place now (`SplatStage.gd`, `_prop`); anything else has to be `gone`.
+- `half=` in `put_on.py` mirrors the good half of a shirt. The halves of a sculpted back differ by up to 6 cm, so the new one is led to the other, goes under it, and both share the same bones where they meet.
+- A trouser leg that keeps some of the hips' weight leaves a strand hanging when it bends (`legs=`). A lump of the old elbow on the side is cut away (`trim=`).
+- Trousers of somebody who stands with one foot before the other do not part in the middle of the body. `legs=(.., .., so far out at the floor, so much less a metre up)` gives each leg its own cloth back.
+- A telephone's receiver goes with `_at_ear` like a phone, lies slantwise in the fist, and its ear piece is led to the ear. Look at it from the front and from both sides; from one side it can pass for right while it hangs before the eye.
+- Whoever is in a set's `cast` stands there from the first shot. Somebody who comes later needs `"here": false` in the set, or stands in everybody's way (Claire stood inside Maya for a whole scene).

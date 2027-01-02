@@ -381,7 +381,7 @@ func _build() -> void:
 				var sq := Vector2(signf(cos(a)) * pow(absf(cos(a)), 0.45), signf(sin(a)) * pow(absf(sin(a)), 0.45))
 				var w := lerpf(0.135, 0.115, u) * (1.0 - 0.34 * smoothstep(0.72, 0.90, u) + 0.22 * smoothstep(0.90, 1.0, u))
 				var q := 0.0055 * sin(k * 2.7 + i * 3.1) + 0.0045 * sin(k * 5.3 - i * 2.2)
-				return Vector3(sq.x * (w + q), 0.345 * u + 0.003 * sin(k * 3.0) * u, sq.y * (lerpf(0.045, 0.030, u) + q))
+				return Vector3(sq.x * (w + q), 0.345 * u + 0.003 * sin(k * 3.0) * u, sq.y * (lerpf(0.045, 0.030, u) + q) * (1.0 - 0.74 * smoothstep(0.66, 0.90, u)))      # pressed shut at the top, where a hand takes it
 			for i in 10:
 				for k in 28:
 					for q: Vector2i in [Vector2i(0, 0), Vector2i(1, 0), Vector2i(1, 1), Vector2i(0, 0), Vector2i(1, 1), Vector2i(0, 1)]:
