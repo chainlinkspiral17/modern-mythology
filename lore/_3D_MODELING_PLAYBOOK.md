@@ -4674,3 +4674,6 @@ and strange furniture at that. A fence in the house?" The paintings had carried 
   melt into brown smears. Old paint comes off in flecks along the boards (`"air": {"old_paint": 1}`), a little of it: at
   three times as much it was camouflage.
 - **Two cars of one colour are the same car to anybody watching.** Repaint the one that isn't in the story.
+- **A thing with several states (a mug full, half, empty; a door shut, opening, open) is several props.** When the next one comes in late in a shot, send the
+  last one away at the same second, or both stand there: the wagon drove off with one door open and one shut, and no still taken early in the shot showed
+  it. Have the step that saves the stage file do it for whole families of names; look at the END of every shot where something changes.

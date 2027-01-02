@@ -7,6 +7,17 @@ novel needs the most work.** Update this doc when an item ships or a
 blocking decision lands; future sessions should read it alongside
 CLAUDE.md's playbook list.
 
+## MAJOR ARCANA CHAPTER 6, THE LOVERS, draft 1 (2027-01-01)
+
+Andy: "Yes, chapter 6 next", and after playing chapters 2 to 5: "Keep chapter 6 going".
+
+All 117 pages staged in the Roberts house (Andy's 19 indoor paintings laid on the built house) and on its street, built solid and seen from every side.
+The boy and Mrs. Theriot are stand-ins (Alex from Volume 4, the pharmacy's old woman from Volume 1) until Andy has made them in the Hero Tool.
+Scripts: `tools/splat/roberts/` (README there). What was learned: `_3D_MODELING_PLAYBOOK.md`, 2027-01-01.
+
+Draft 2 targets: the shared hands, clothes and paths for its people (every hand and what it should touch is listed); Andy's own boy and Mrs. Theriot;
+angles 4 and 13 of the house if Andy repaints them; recordings for the lines that have none; Andy's notes from playing.
+
 ## HANDS AND ARMS, draft 1 (2027-01-01)
 
 Andy: "starting nailing basic hand and arm movement. get this right. it's never been fixed and never looked right."
