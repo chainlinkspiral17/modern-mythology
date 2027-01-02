@@ -6,8 +6,8 @@ def who(hem,pit,cloth,skin,bare=None,puff=None,joint=.070,pad=1,close=0.,folds=0
 WOMAN=dict(sex=0,age=.35,muscle=.4,weight=.4,thick=0.,long=.35,length=.098); WHITE=(93,0,2)
 WHO={'elicia':who(.236,(.155,1.396),(36,-1,-9),(65,14,17),stain=[(lambda c:(np.abs(c[:,0])>.085)&(c[:,1]>1.40)&(c[:,1]<1.56),None,0)],recloth=[(lambda c:(np.abs(c[:,0])>.085)&(c[:,1]>1.34)&(c[:,1]<1.60)&(np.abs(c[:,0])<.30),(36,-3,-11))],**WOMAN),
 'nicola':who(.212,(.138,1.392),(19,37,3),(76,15,15),fore=.1240,tip=(93,1,1),hole={'_l':(0,.040,.198),'_r':(0,.02,.19)},joint=.055,pad=0,**WOMAN),
-'dante_dambrosio':who(.050,(.188,1.385),WHITE,(53,14,11),bare=.243,side=(8,0,2),vest=True,joint=.060,pad=0,age=.85,muscle=.55,weight=.45,thick=.2),
-'sammy':who(-.028,(.166,1.374),(96,0,0),(61,18,16),bare=.243,side=(8,0,0),vest=True,joint=.060,pad=0,age=.9,muscle=.45,weight=.45,thick=.15),
+'dante_dambrosio':who(.050,(.188,1.385),WHITE,(53,14,11),bare=.243,side=(8,0,2),vest=.018,joint=.060,pad=0,age=.85,muscle=.55,weight=.45,thick=.2),
+'sammy':who(-.028,(.166,1.374),(96,0,0),(61,18,16),bare=.243,side=(8,0,0),vest=.018,joint=.060,pad=0,age=.9,muscle=.45,weight=.45,thick=.15),
 'gloria_reyes':who(.018,(.150,1.392),(90,-1,5),(64,15,20),bare=.232,joint=.058,pad=0,hole={'_l':(.045,.01,.285),'_r':(.0,0,.275)},swap=('_l','_r',(.169,1.392),(0,0,-.026)),**{**WOMAN,'muscle':.5}),
 'van_man_b':who(-.055,(.150,1.440),(18,2,-11),(63,16,19),bare=.262,bias=-28,collar=dict(front=(.024,1.547),back=(-.136,1.603),half=.070,open=.20,colour=(18,2,-11),skincolour=(63,18,24)),joint=.058,pad=0,muscle=.6,weight=.55,thick=.25),
 'hector':who(.121,(.188,1.375),[(88,0,4),(74,3,9),(62,4,11)],(50,20,15),side=[(88,0,4),(76,2,8)],bare=.250,joint=.060,pad=0,muscle=.6,weight=.55,thick=.2),
@@ -139,7 +139,7 @@ def go(path,spec,out,say=print):
     if spec.get('flank',True):
         import flank
         for side in sides:
-            V,F,x_=flank.go(b,V,F,side,rep[side]['m']['own'],say,**(dict(pit=pit_(side),only=spec.get('side') or (st['cloth'] if st else None),**({'hole':spec['hole'][side]} if side in spec.get('hole',{}) else {}),**({'shirt':np.median(b.col[np.linalg.norm(L_-np.array(st['cloth'],float).reshape(-1,3)[0],axis=1)<12],0)} if spec.get('vest') else {})) if spec.get('sleeve') else {}))
+            V,F,x_=flank.go(b,V,F,side,rep[side]['m']['own'],say,**(dict(pit=pit_(side),only=spec.get('side') or (st['cloth'] if st else None),**({'hole':spec['hole'][side]} if side in spec.get('hole',{}) else {}),**({'shirt':np.median(b.col[np.linalg.norm(L_-np.array(st['cloth'],float).reshape(-1,3)[0],axis=1)<12],0),'rise':spec['vest'] if spec['vest'] is not True else .055} if spec.get('vest') else {})) if spec.get('sleeve') else {}))
             if x_: fl.append(x_)
     def wristring(y):
         """the new wrist's own outline at a height of its own space"""

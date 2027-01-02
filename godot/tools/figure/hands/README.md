@@ -29,6 +29,11 @@ size, build and skin.
 | `holds.py NAMES`, `putholds.py`, `hsee.py NAMES OUT` | the hand closed round each of them, in the way the wrist finds easiest in the lines it is used in; into `real_hands.json` as `NAME_held`; pictures of it |
 | `st.py SCENE OUT LINES\|all [--holes] [--hands] [--dry]` | a staged scene with its people and things and no room: stills, or everybody in flat colours with magenta insides, or every holding hand from three sides. With GRIPLOG=1 it writes where things are held, for `holds.py` |
 | `turnhands.py STAGE [--write]` | hands whose directions were written the room's way, turned into their owner's |
+| `st.py SCENE OUT all --moves` | no pictures: every joint of everybody, 30 times a second, a chapter a minute (`StageMoves.tscn`) |
+| `stagejolt.py OUT` | what jerks in those tracks, the worst first |
+| `through.py OUT` | who stands in, or walks through, whom, and whose arm goes into whose trunk |
+| `cues.py`, `arms.py`, `trk.py` | what somebody is told in a shot; what each hand is at, frame by frame; one joint's place and pace |
+| `sheet.py OUT FILES` | the close pictures of `--hands` on one sheet |
 | `SocketCheck.gd`, `sockv.py` | every face before magenta from nine sides, and how much of it shows beside the eyes |
 
 **Somebody new:** a line in `WHO` (`put_on.py`), `put_on.py NAME`, then `parts.py` and the scenes they are in with `--holes` and `--hands`.

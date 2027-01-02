@@ -35,7 +35,7 @@ def plug(V,F,keep,most=.30,say=print):
         if per>most or per<.006: continue
         R=V[i].copy(); R[:,6:8]=V[i[0],6:8]; m=R.mean(0); nr=R[:,3:6].mean(0); m[3:6]=nr/max(np.linalg.norm(nr),1e-9); R=np.vstack([R,m]); R[:,:3]-=m[3:6]*.0006; k=len(l); f=np.c_[np.arange(k),np.full(k,k),(np.arange(k)+1)%k]; nV.append(R); nF.append(f+n); nF.append(f[:,::-1]+n); n+=k+1; c+=1
     say('small holes shut:',c); return (np.vstack([V]+nV),np.vstack([F]+nF)) if nV else (V,F)
-def go(b,V,F,side,own,say=print,clear=.032,pit=None,only=None,hole=(0,0,.190),shirt=None):
+def go(b,V,F,side,own,say=print,clear=.032,pit=None,only=None,hole=(0,0,.190),shirt=None,rise=.055):
     g=b.g; x_=1. if side=='_l' else -1.; k=b.tall/1.9
     if only is not None:                        # a trunk is round: the whole work is done as if it were rolled out flat, and rolled up again after
         a=V[:,8:][:,own].sum(1); P=V[:,:3]; q=(a<.3)&(np.abs(P[:,1]-pit[1]+.10*k)<.02*k); zc=float(np.percentile(P[q,2],[2,98]).mean()); cx=.045*k; R0=pit[0]*x_-cx; n0=len(V); old=V.copy()
@@ -47,10 +47,10 @@ def go(b,V,F,side,own,say=print,clear=.032,pit=None,only=None,hole=(0,0,.190),sh
             h=Q[:,0]*x_-cx; ph=(Q[:,2]-zc)/R0; P=Q.copy(); P[:,0]=x_*(cx+h*np.cos(ph)); P[:,2]=zc+h*np.sin(ph)
             if M is None: return P
             N=M.copy(); nr=M[:,0]*x_; N[:,0]=x_*(nr*np.cos(ph)-M[:,2]*np.sin(ph)); N[:,2]=nr*np.sin(ph)+M[:,2]*np.cos(ph); return P,N
-        V=V.copy(); V[:,:3],V[:,3:6]=roll(V[:,:3],V[:,3:6]); V,F,x=sheet(b,V,F,side,own,say,clear,pit,only,(roll,unroll,lambda x,z:cx+(x-cx)/np.maximum(.35,np.cos((z-zc)/R0))),hole,shirt)
+        V=V.copy(); V[:,:3],V[:,3:6]=roll(V[:,:3],V[:,3:6]); V,F,x=sheet(b,V,F,side,own,say,clear,pit,only,(roll,unroll,lambda x,z:cx+(x-cx)/np.maximum(.35,np.cos((z-zc)/R0))),hole,shirt,rise)
         new=V[n0:].copy(); new[:,:3],new[:,3:6]=unroll(new[:,:3],new[:,3:6]); V=np.vstack([old,new]); x['P'],x['N']=unroll(x['P'],x['N']); return V,F,x
     return sheet(b,V,F,side,own,say,clear,pit,only)
-def sheet(b,V,F,side,own,say=print,clear=.032,pit=None,only=None,rolls=None,hole=(0,0,.190),shirt=None):
+def sheet(b,V,F,side,own,say=print,clear=.032,pit=None,only=None,rolls=None,hole=(0,0,.190),shirt=None,rise=.055):
     g=b.g; x_=1. if side=='_l' else -1.; k=b.tall/1.9
     if pit:                                     # a clean edge all round, cut and not torn
         from fit import cut_plane
@@ -108,7 +108,7 @@ def sheet(b,V,F,side,own,say=print,clear=.032,pit=None,only=None,rolls=None,hole
         ok=(F2.max(1)<len(b.P))&(a[F2]<.3).all(1); ok&=(np.abs(P[F2[:,0],1]-pit[1]+.08*k)<.22*k); fine=lambda L,X=None,t=17:np.min([np.linalg.norm(L-o,axis=1) for o in c_],0)<t
         im,far=sleeve.paint_from(b,Q_,N_,F2[ok],fine,h,w_,px); im=np.clip(im,0,255).astype('u1'); say(side,'side painted from the cloth round it, %.0f %% filled in between'%(100*far.mean()))
     if shirt is not None and im is not None:    # a waistcoat: above its armhole's edge, one clean curve, the side is shirt
-        ed=pit[1]-.030*k+.055*k*np.clip(np.abs((z_-z0)/dz),0,1.3)**2.2; im=im.astype('f'); up=np.clip((y_-ed)/(.0012*k)+.5,0,1)[...,None]; sh_=np.array(shirt,'f')*(.80+.20*np.clip((y_-ed)/(.03*k),0,1))[...,None]; hem_=np.exp(-((y_-ed+.004*k)/(.0016*k))**2)[...,None]*(1-up)*.25; im=np.clip(im*(1-up)*(1+hem_*2)+sh_*up,0,255).astype('u1'); say(side,'shirt above the armhole')
+        ed=pit[1]-.030*k+rise*k*np.clip(np.abs((z_-z0)/dz),0,1.3)**2.2; im=im.astype('f'); up=np.clip((y_-ed)/(.0012*k)+.5,0,1)[...,None]; sh_=np.array(shirt,'f')*(.80+.20*np.clip((y_-ed)/(.03*k),0,1))[...,None]; hem_=np.exp(-((y_-ed+.004*k)/(.0016*k))**2)[...,None]*(1-up)*.25; im=np.clip(im*(1-up)*(1+hem_*2)+sh_*up,0,255).astype('u1'); say(side,'shirt above the armhole')
     if pit: V,F2=skirt(V,F2,np.abs(fl2)<3e-4)
     return V,F2,dict(P=A,N=M,W=w,F=f,uv=(A[:,1:]-l0)/px,im=im)
 def look_up(b,F,yz,x_,only=None):

@@ -4754,3 +4754,20 @@ Andy, after playing chapters 0 to 5: "The interiors are all super rough and unre
   the wrist finds easiest in the lines it is used in. `SplatStage._regrip` turns the old order into the new one.
 - **Look at every hand that holds something, from three sides** (`HandFilm.tscn`). A whole chapter is one sheet.
 - **A hand told in the room's directions points backward on whoever faces the other way.** `fingers` and `palm` are always the body's own.
+
+**Movement with weight, in every scene** (2027-01-02)
+- Andy: "Animation very rough and robotic." What reads as robotic is nearly always one of six things, and each can be measured:
+  a hand that starts or stops at full speed, an elbow that flips, an arm locked out straight, somebody who changes pace from one frame
+  to the next, a goal that jumps, and a recording played faster than it was made.
+- **Measure before looking.** `StageMoves.tscn` plays a chapter without pictures and writes where everybody's joints are, 30 times a
+  second; `hands/stagejolt.py` lists what is pulled harder than 15 m/s2. A minute a chapter. Under 25 with a top speed under 2 m/s is a
+  brisk gesture; over 40 is always a fault. `hands/arms.py` prints what a hand is at, frame by frame, `hands/cues.py` what it was told.
+- **Told hands move the recorded way** (`HandPlay.tell`): the stage only says where and how. A goal that moves with a turning body is
+  followed; a goal that jumps is reached in its own half second; a take the stage made too short is stretched to what an arm can do.
+- **An elbow has weight** (`BodyPlay._pole`): it swings round at a limited pull. With the wrist close to its own shoulder the
+  arithmetic leaves the elbow free, and without this it spins.
+- **A telephone at the ear**: the top at the ear, the other end toward the mouth, the wrist before the shoulder and the elbow hanging in
+  front (`SplatStage._at_ear`). Nobody turns the face toward the shoulder on the telephone's side.
+- **Nobody stops dead.** A new order in the middle of a step finishes that step; a new way takes over the old pace; corners are rounded.
+- **A walk played quicker than it was recorded swings its arms less**, or they fly about. Dante's walk is left alone: Andy likes it.
+- **Who walks through whom** is measured from the same tracks: `hands/through.py DIR`.

@@ -13,7 +13,7 @@ static func behind(fig: Node3D) -> Node3D:
 	var all := Node3D.new()
 	all.name = "Sockets"
 	for m: MeshInstance3D in fig.find_children("*", "MeshInstance3D", true, false):
-		if m.mesh == null or m.get_node_or_null(m.skeleton) == null:
+		if m.mesh == null or not m.get_node_or_null(m.skeleton) is Skeleton3D:      # a thing worn or held, not the body
 			continue
 		var sk := m.get_node(m.skeleton) as Skeleton3D
 		var head := sk.find_bone("head")
