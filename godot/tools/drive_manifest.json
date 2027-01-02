@@ -2060,6 +2060,71 @@
    "md5": "2774b3f6e65bf74e9936044a0a89f681",
    "size": 17033
   },
+  "godot/assets/3d/characters/heroes/bianca_miller_live.glb": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "4b8a973bf0781c44bf6b21743ecab4ab",
+   "size": 16143188
+  },
+  "godot/assets/3d/characters/heroes/bianca_miller_live_eyes.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "0b7aa761622a82d2fcfc971ef20bec78",
+   "size": 44143
+  },
+  "godot/assets/3d/characters/heroes/bianca_miller_live_hero.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "a5586b6d48f37a42c77f6b6f7021a7d0",
+   "size": 576389
+  },
+  "godot/assets/3d/characters/heroes/bianca_miller_live_hero_mr.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "3ebea404109bcbbed27e03eac7765733",
+   "size": 106889
+  },
+  "godot/assets/3d/characters/heroes/bianca_miller_live_hero_normal.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "0d67ad5b1ef99521f244d482f4d14c0c",
+   "size": 158129
+  },
+  "godot/assets/3d/characters/heroes/bianca_miller_live_lashes.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "19057cb6a1ef4bb6183eeb9c90087667",
+   "size": 631
+  },
+  "godot/assets/3d/characters/heroes/bianca_miller_live_lid0.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "5054e0ad53f53bd53f391ddf17d5a8d7",
+   "size": 1543
+  },
+  "godot/assets/3d/characters/heroes/bianca_miller_live_lid1.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "9b979f311e369cbfe05ef1dd73196fe4",
+   "size": 1675
+  },
+  "godot/assets/3d/characters/heroes/bianca_miller_live_mouth.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "f92ca76732641d28f6e91d425922498d",
+   "size": 1157
+  },
+  "godot/assets/3d/characters/heroes/bianca_miller_live_rim.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "98854afd8d069972029aa1ffb9d4ef7d",
+   "size": 685
+  },
+  "godot/assets/3d/characters/heroes/bianca_miller_live_teeth0.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "c1dcb6b7db366675ca343930081234fc",
+   "size": 7759
+  },
+  "godot/assets/3d/characters/heroes/bianca_miller_live_teeth1.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "044e61a8bff4594f4bf18dc988af5d68",
+   "size": 9170
+  },
+  "godot/assets/3d/characters/heroes/bianca_miller_live_tongue.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "367875353d929730bf06091d46c14183",
+   "size": 929
+  },
   "godot/assets/3d/characters/heroes/bill_kowalski.glb": {
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "59b3fd3b69fbc67d4a9eb365dd6c8c65",
@@ -2719,6 +2784,71 @@
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "a7d35456d491938c4c3b0246d3d7a922",
    "size": 17051
+  },
+  "godot/assets/3d/characters/heroes/claire_moyer_live.glb": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "d7485dd1b9bdcf6a3b70cd387a1c0c1b",
+   "size": 12335784
+  },
+  "godot/assets/3d/characters/heroes/claire_moyer_live_eyes.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "a1f64844f370f144e2c098c9d9fb5b43",
+   "size": 44656
+  },
+  "godot/assets/3d/characters/heroes/claire_moyer_live_hero.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "2317ce20d97eba2a0ba3fb6f8a5a79ce",
+   "size": 822265
+  },
+  "godot/assets/3d/characters/heroes/claire_moyer_live_hero_mr.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "7238351281a10890aec05c00d5224fb4",
+   "size": 122146
+  },
+  "godot/assets/3d/characters/heroes/claire_moyer_live_hero_normal.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "d41cb0ddc9b57f6abe902a39e640f9bc",
+   "size": 217507
+  },
+  "godot/assets/3d/characters/heroes/claire_moyer_live_lashes.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "19057cb6a1ef4bb6183eeb9c90087667",
+   "size": 631
+  },
+  "godot/assets/3d/characters/heroes/claire_moyer_live_lid0.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "71e3c615efd1733a141257a9ff492f2a",
+   "size": 1624
+  },
+  "godot/assets/3d/characters/heroes/claire_moyer_live_lid1.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "52adee8a646158d73a6503759f42264d",
+   "size": 1529
+  },
+  "godot/assets/3d/characters/heroes/claire_moyer_live_mouth.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "b37fd7f7777f2055da92a603d3255aa2",
+   "size": 1155
+  },
+  "godot/assets/3d/characters/heroes/claire_moyer_live_rim.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "98854afd8d069972029aa1ffb9d4ef7d",
+   "size": 685
+  },
+  "godot/assets/3d/characters/heroes/claire_moyer_live_teeth0.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "c1dcb6b7db366675ca343930081234fc",
+   "size": 7759
+  },
+  "godot/assets/3d/characters/heroes/claire_moyer_live_teeth1.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "044e61a8bff4594f4bf18dc988af5d68",
+   "size": 9170
+  },
+  "godot/assets/3d/characters/heroes/claire_moyer_live_tongue.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "367875353d929730bf06091d46c14183",
+   "size": 929
   },
   "godot/assets/3d/characters/heroes/coach_dale.glb": {
    "at": "2026-12-22T17:50:48+00:00",
@@ -4025,6 +4155,26 @@
    "md5": "89651caa1aee4bb1baad4ea35caed584",
    "size": 81720
   },
+  "godot/assets/3d/characters/heroes/floral_woman_live.glb": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "3067e74b0dfa8f4b63f895d94f779d77",
+   "size": 12667272
+  },
+  "godot/assets/3d/characters/heroes/floral_woman_live_0.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "bf96c5b188385712000f0e45437978ed",
+   "size": 1517579
+  },
+  "godot/assets/3d/characters/heroes/floral_woman_live_1.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "0c68610437da21069bbdc0cef2f9a1ad",
+   "size": 122137
+  },
+  "godot/assets/3d/characters/heroes/floral_woman_live_2.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "4f1381e0aee8872ac7c746446292e59a",
+   "size": 234740
+  },
   "godot/assets/3d/characters/heroes/frasier_temple.glb": {
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "5ad03d219a252a79ff347f7145b14839",
@@ -4534,6 +4684,71 @@
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "b2b2cd6f59de800d085bffcde67c712b",
    "size": 17025
+  },
+  "godot/assets/3d/characters/heroes/hal_bindery_live.glb": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "8e02ae1792da41e068b92f0490d3dd0a",
+   "size": 16844860
+  },
+  "godot/assets/3d/characters/heroes/hal_bindery_live_eyes.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "9584344e91493de05bfd4ee5422524ea",
+   "size": 44031
+  },
+  "godot/assets/3d/characters/heroes/hal_bindery_live_hero.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "b4e90e1d0dec7f6cd7dc065b8733e0b7",
+   "size": 1441053
+  },
+  "godot/assets/3d/characters/heroes/hal_bindery_live_hero_mr.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "fade4e8439622cf49bc04d1a818b3962",
+   "size": 103185
+  },
+  "godot/assets/3d/characters/heroes/hal_bindery_live_hero_normal.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "33c09da2caca5acad19d07ce373667f8",
+   "size": 289588
+  },
+  "godot/assets/3d/characters/heroes/hal_bindery_live_lashes.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "19057cb6a1ef4bb6183eeb9c90087667",
+   "size": 631
+  },
+  "godot/assets/3d/characters/heroes/hal_bindery_live_lid0.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "78a64f7a98115a814e6cb4dcbf89ceb4",
+   "size": 1568
+  },
+  "godot/assets/3d/characters/heroes/hal_bindery_live_lid1.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "ea65c179ebb3d0b58483fd7c69faa136",
+   "size": 1617
+  },
+  "godot/assets/3d/characters/heroes/hal_bindery_live_mouth.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "81bdff90aa84586e1cc23a060f910cf7",
+   "size": 1177
+  },
+  "godot/assets/3d/characters/heroes/hal_bindery_live_rim.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "98854afd8d069972029aa1ffb9d4ef7d",
+   "size": 685
+  },
+  "godot/assets/3d/characters/heroes/hal_bindery_live_teeth0.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "c1dcb6b7db366675ca343930081234fc",
+   "size": 7759
+  },
+  "godot/assets/3d/characters/heroes/hal_bindery_live_teeth1.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "044e61a8bff4594f4bf18dc988af5d68",
+   "size": 9170
+  },
+  "godot/assets/3d/characters/heroes/hal_bindery_live_tongue.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "367875353d929730bf06091d46c14183",
+   "size": 929
   },
   "godot/assets/3d/characters/heroes/hannes.glb": {
    "at": "2026-12-22T17:50:48+00:00",
@@ -5229,6 +5444,71 @@
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "96a65e79183a215e72165860c1ee3ab2",
    "size": 216848
+  },
+  "godot/assets/3d/characters/heroes/jesse_henderson_live.glb": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "dec5c4bbca20fe65ff7fc812087105fc",
+   "size": 12969040
+  },
+  "godot/assets/3d/characters/heroes/jesse_henderson_live_eyes.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "7ddfd520c3bb354941f8c2580649ebfb",
+   "size": 42739
+  },
+  "godot/assets/3d/characters/heroes/jesse_henderson_live_hero.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "5a27301a195c0bf71993ce070cce587f",
+   "size": 1250858
+  },
+  "godot/assets/3d/characters/heroes/jesse_henderson_live_hero_mr.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "c4d567b1a9f521fd65da7b7112690bf3",
+   "size": 86892
+  },
+  "godot/assets/3d/characters/heroes/jesse_henderson_live_hero_normal.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "a2231fb8b16413cc4e1643ca21b0e44f",
+   "size": 189512
+  },
+  "godot/assets/3d/characters/heroes/jesse_henderson_live_lashes.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "19057cb6a1ef4bb6183eeb9c90087667",
+   "size": 631
+  },
+  "godot/assets/3d/characters/heroes/jesse_henderson_live_lid0.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "a8f6306f04b301fc2bc4370334e164d8",
+   "size": 1470
+  },
+  "godot/assets/3d/characters/heroes/jesse_henderson_live_lid1.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "4d84285aa9a06b7f8c22519379262bf3",
+   "size": 1465
+  },
+  "godot/assets/3d/characters/heroes/jesse_henderson_live_mouth.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "b059704c7cd968c7990a8e110bee74aa",
+   "size": 1146
+  },
+  "godot/assets/3d/characters/heroes/jesse_henderson_live_rim.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "98854afd8d069972029aa1ffb9d4ef7d",
+   "size": 685
+  },
+  "godot/assets/3d/characters/heroes/jesse_henderson_live_teeth0.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "c1dcb6b7db366675ca343930081234fc",
+   "size": 7759
+  },
+  "godot/assets/3d/characters/heroes/jesse_henderson_live_teeth1.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "044e61a8bff4594f4bf18dc988af5d68",
+   "size": 9170
+  },
+  "godot/assets/3d/characters/heroes/jesse_henderson_live_tongue.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "367875353d929730bf06091d46c14183",
+   "size": 929
   },
   "godot/assets/3d/characters/heroes/jim_henderson.glb": {
    "at": "2026-12-22T17:50:48+00:00",
@@ -5954,6 +6234,71 @@
    "at": "2026-12-22T17:50:48+00:00",
    "md5": "e08e7591650b7b13d812ccbf0d2dda1e",
    "size": 17031
+  },
+  "godot/assets/3d/characters/heroes/linda_caldwell_live.glb": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "84d1769db397e3145e52e2ca7a68b6f5",
+   "size": 13612640
+  },
+  "godot/assets/3d/characters/heroes/linda_caldwell_live_eyes.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "2a7cb73606aa1c1cc8a2ae5f21d99a48",
+   "size": 44635
+  },
+  "godot/assets/3d/characters/heroes/linda_caldwell_live_hero.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "7a0553d071aaf8d1014108c749d517cb",
+   "size": 548820
+  },
+  "godot/assets/3d/characters/heroes/linda_caldwell_live_hero_mr.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "f9d5d699f4bb44e81ffbaacb50b8b2ec",
+   "size": 71886
+  },
+  "godot/assets/3d/characters/heroes/linda_caldwell_live_hero_normal.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "5bbb7ab387012ef12770b9746ac1fa4a",
+   "size": 168112
+  },
+  "godot/assets/3d/characters/heroes/linda_caldwell_live_lashes.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "19057cb6a1ef4bb6183eeb9c90087667",
+   "size": 631
+  },
+  "godot/assets/3d/characters/heroes/linda_caldwell_live_lid0.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "b02e1b5d5c6cb889841f31ac5972beec",
+   "size": 1544
+  },
+  "godot/assets/3d/characters/heroes/linda_caldwell_live_lid1.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "5cd73c3137286fee247a5fa197bc5d36",
+   "size": 1479
+  },
+  "godot/assets/3d/characters/heroes/linda_caldwell_live_mouth.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "fe6d0a611a2ba8e5fa79a504aab34b17",
+   "size": 1166
+  },
+  "godot/assets/3d/characters/heroes/linda_caldwell_live_rim.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "98854afd8d069972029aa1ffb9d4ef7d",
+   "size": 685
+  },
+  "godot/assets/3d/characters/heroes/linda_caldwell_live_teeth0.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "c1dcb6b7db366675ca343930081234fc",
+   "size": 7759
+  },
+  "godot/assets/3d/characters/heroes/linda_caldwell_live_teeth1.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "044e61a8bff4594f4bf18dc988af5d68",
+   "size": 9170
+  },
+  "godot/assets/3d/characters/heroes/linda_caldwell_live_tongue.jpg": {
+   "at": "2027-01-02T01:25:02+00:00",
+   "md5": "367875353d929730bf06091d46c14183",
+   "size": 929
   },
   "godot/assets/3d/characters/heroes/lucy.glb": {
    "at": "2026-12-22T17:50:48+00:00",
@@ -7971,9 +8316,9 @@
    "size": 18099
   },
   "godot/assets/3d/characters/heroes/solid/frasier_temple_live.glb": {
-   "at": "2027-01-01T13:01:29+00:00",
-   "md5": "60df3535cab4ff9361208154db688bb1",
-   "size": 14278764
+   "at": "2027-01-02T01:25:07+00:00",
+   "md5": "0e65791e0c1ddd906c3b1d5fdc9056eb",
+   "size": 14276712
   },
   "godot/assets/3d/characters/heroes/solid/frasier_temple_live_brow.jpg": {
    "at": "2027-01-01T13:01:29+00:00",
