@@ -82,6 +82,9 @@ float run(float along, float line, float t) {
 	return a;
 }
 
+// The lines that begin with //@city are places where scripts/vn/CityLights.gd puts a few lines of its own, for Frasier's model city.
+// Leave each where it is: the end of vertex(), the start of fragment(), after in_, before ALBEDO. tools/CityCheck.tscn says when one is gone.
+//@city head
 void vertex() {
 	at = VERTEX + from;
 	if (felt) {
@@ -100,9 +103,11 @@ void vertex() {
 			VERTEX.x += sway_far * 0.35 * hang * hang * blow * sin(wind * 0.67 + at.x * 5.0);
 		}
 	}
+	//@city vertex
 }
 
 void fragment() {
+	//@city fragment
 	for (int k = 0; k < clears; k++) {
 		if (all(greaterThan(at, clear_low[k])) && all(lessThan(at, clear_high[k]))) {
 			discard;
@@ -265,6 +270,7 @@ void fragment() {
 		vec3 up = normalize(cross(dFdx(at), dFdy(at)));
 		vec2 e = min(at.xz - energy_low.xz, energy_high.xz - at.xz);
 		float in_ = smoothstep(0.0, 0.10, min(e.x, e.y)) * energy;
+		//@city energy
 		float lum = dot(r, vec3(0.3, 0.6, 0.1));
 		// what is painted lit swells as a slow wave goes over the town, block by block
 		float d = length(at.xz - (energy_low.xz + energy_high.xz) * 0.5);
@@ -300,5 +306,6 @@ void fragment() {
 			}
 		}
 	}
+	//@city paint
 	ALBEDO = max(r, vec3(0.0));
 }

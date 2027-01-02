@@ -13,12 +13,14 @@ extends Node3D
 ##   s.come(true)                          up out of the table; false: back into it
 ##   s.look(true)                          somebody is looking at it: it is a little brighter, and in a moment it shows what it hides
 ##   s.discover()                          shows it now
+##   s.lift = 24; s.from_y = 0.702         before it is added: it stands on a pile of salvage so many cells high (MapStack.gd)
 ##   s.every = 40.0                        how rarely it does so by itself (seconds); 0: never
 ##
 ## Kinds that go by a lamp name it in w: lamps[0..7] are the place's own to set.
 ## Cells are Imp's size. No files: every place is built here when it is asked for.
 
 const V := 0.0084
+const Pile := preload("res://scripts/vn/MapStack.gd")
 enum { STONE, WINDOW, NEON, CHASE, LAMP, WHEEL, SCREEN, GLASS, LEAF, SMOKE, BURST, NOTE, TRACE, GLINT, FOAM, EYE, STATIC, MOTE, CODE, ROW, FILL, TINY, TYPE, SPARK }
 const RIGS := 16
 const LAMPS := 8
@@ -316,6 +318,8 @@ static var _halo: Shader
 static var _cube: ArrayMesh
 
 var every := 40.0
+var lift := 0                              # how high the pile under it is, in cells
+var from_y := 0.0                          # and where the street is that the pile comes up out of
 var here := 0.0
 var going := false
 var aside := false                         # it is there, but not for this camera
@@ -357,6 +361,8 @@ var _tall := 40.0
 var _built := false
 var _data := PackedFloat32Array()
 var _glows := PackedFloat32Array()
+var _pile: RefCounted
+var _pile_mat: ShaderMaterial
 
 
 func _init() -> void:
@@ -373,6 +379,12 @@ func build() -> void:
 		_built = true
 		_paint()
 		part(0)
+		if lift > 0:
+			_pile = Pile.new()
+			var wide := 0
+			for at: Vector3i in _cells[0]:
+				wide = maxi(wide, maxi(absi(at.x), absi(at.z)))
+			_pile.build(lift, wide, hash((get_script() as Script).resource_path) % 9973)
 		var half := 0
 		for at: Vector3i in _cells[0]:
 			half = maxi(half, maxi(absi(at.x), absi(at.z)))
@@ -607,6 +619,10 @@ func _mount() -> void:
 		_batch(_glows, _glows.size() / 20, quad, _halo_mat)
 	_data = PackedFloat32Array()
 	_glows = PackedFloat32Array()
+	if _pile != null:
+		_pile_mat = ShaderMaterial.new()
+		add_child(_pile.body(_pile_mat))
+		_pile = null
 
 
 func _batch(data: PackedFloat32Array, n: int, mesh: Mesh, mat: ShaderMaterial) -> void:
@@ -661,7 +677,7 @@ func _process(delta: float) -> void:
 	awake = move_toward(awake, level if up or showing else 0.0, delta * (0.42 if up or showing else 0.20))
 	delta *= 1.0 if showing else lerpf(0.30, 1.0, smoothstep(0.0, 1.0, awake))      # it does not stop when it dozes: it goes slowly
 	clock += delta
-	here = clampf(here + real * (-0.55 if going else 0.34), 0.0, 1.0)
+	here = clampf(here + real * (-0.55 if going else (0.34 if lift == 0 else 0.26)), 0.0, 1.0)
 	visible = here > 0.002 and not aside
 	if not visible:
 		return
@@ -679,8 +695,19 @@ func _process(delta: float) -> void:
 	_push()
 
 
+## how far the pile has come up, and how far what stands on it: the pile first
+func _ups() -> Vector2:
+	return Vector2(1.0 if lift == 0 else smoothstep(0.0, 0.55, here), here if lift == 0 else clampf((here - 0.35) / 0.65, 0.0, 1.0))
+
+
 func _push() -> void:
+	var ups := _ups()
+	if lift > 0:
+		position.y = from_y + (lift + 0.5) * V * ups.x
 	var in_ := global_transform.affine_inverse()
+	if _pile_mat != null:
+		for q: Array in [["home", in_], ["clock", clock], ["awake", awake], ["wave", _wave], ["woken", _woken], ["rise", ups.x], ["street", -(lift + 0.5) * V * ups.x]]:
+			_pile_mat.set_shader_parameter(q[0], q[1])
 	for m: ShaderMaterial in [_mat, _halo_mat]:
 		if m == null:
 			continue
@@ -688,13 +715,13 @@ func _push() -> void:
 		m.set_shader_parameter("rig", rigs)
 		m.set_shader_parameter("lamp", lamps)
 		m.set_shader_parameter("neon", neon)
-		m.set_shader_parameter("here", here)
+		m.set_shader_parameter("here", ups.y)
 		m.set_shader_parameter("apart", apart)
 		m.set_shader_parameter("awake", awake)
 	_mat.set_shader_parameter("clock", clock)
-	_mat.set_shader_parameter("torn", torn + (1.0 - here) * 0.5)
+	_mat.set_shader_parameter("torn", torn + (1.0 - ups.y) * 0.5)
 	_mat.set_shader_parameter("burst", burst)
-	_mat.set_shader_parameter("wave", _wave)
+	_mat.set_shader_parameter("wave", _wave - (0.0 if lift == 0 else 0.45))      # the light goes up the pile before it goes up the place
 	_mat.set_shader_parameter("wind", wind * lerpf(0.5, 1.15, awake))
 	_mat.set_shader_parameter("wash", Vector3(wash.r, wash.g, wash.b))
 	_mat.set_shader_parameter("wash_at", Vector4(wash_at.x * V, wash_at.y * V, wash_at.z * V, wash_far * V))
