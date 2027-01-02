@@ -103,7 +103,9 @@
    "*": 10
   },
   "calm": 0.3,
-  "patch": 0.3
+  "patch": 0.3,
+  "flat": 0.1,
+  "deep": 0.06
  },
  {
   "name": "isle",
@@ -161,7 +163,9 @@
   },
   "calm": 0.3,
   "patch": 0.3,
-  "least": 25
+  "least": 25,
+  "flat": 0.1,
+  "deep": 0.06
  },
  {
   "name": "frunner",
@@ -187,7 +191,9 @@
   },
   "calm": 0.2,
   "patch": 0.3,
-  "least": 25
+  "least": 25,
+  "flat": 0.1,
+  "deep": 0.06
  },
  {
   "name": "lrug",
@@ -215,7 +221,9 @@
   },
   "calm": 0.3,
   "patch": 0.3,
-  "least": 25
+  "least": 25,
+  "flat": 0.1,
+  "deep": 0.06
  },
  {
   "name": "foyerW",

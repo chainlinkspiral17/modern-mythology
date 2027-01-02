@@ -32,6 +32,11 @@ f['wear']=[
  dict(of=['Island_Things'],box=[-0.177, 0.963, -4.815, -0.104, 1.041, -4.741],same=True,col=[150, 58, 38],blur=.05,light=.7,vary=.03),
  dict(of=['Island_Things'],box=[-0.116, 0.963, -4.877, -0.04, 1.041, -4.804],same=True,col=[204, 112, 42],blur=.05,light=.7,vary=.03),
  dict(of=['Island_Things'],box=[-0.178, 1.042, -4.877, -0.102, 1.084, -4.803],same=True,col=[210, 124, 46],blur=.05,light=.7,vary=.03),
+ # the dining table as angle 13 has it (the cloth itself is mint in the set and the paint goes over it, so its cream is mixed redder): cream linen with red stripes, daisies, yellow and mauve, in green leaves
+ dict(of=['Dining_Table_Things'],box=[2.7,.75,-2.36,3.86,.7665,-1.96],long=[1.0,1.3],same=True,col=[250,192,128],blur=.06,light=.8,vary=.0),
+ *[dict(of=['Dining_Table_Things'],box=[2.7,.75,z,3.86,.7665,z+w],long=[1.0,1.3],same=True,col=[206,84,55],blur=.06,light=.8,vary=.0) for z,w in ((-2.312,.010),(-2.292,.004),(-2.032,.004),(-2.018,.010))],
+ dict(of=['Dining_Table_Things'],box=[3.07,.948,-2.38,3.5,1.30,-1.96],long=[0,.45],same=True,col=[84,98,48],blur=.05,light=.6,vary=.12),
+ *[dict(of=['Dining_Table_Things'],box=[x0,1.185,-2.38,x1,1.30,-1.96],high=[.0108,.0118],same=True,col=c,blur=.05,light=.4,vary=.05) for x0,x1,c in ((3.10,3.236,[218,172,70]),(3.236,3.322,[226,212,182]),(3.322,3.42,[138,98,124]))],
  dict(of=['Work_Boots'],col=[104,70,44],blur=.03,light=.9,vary=.05),
  dict(of=['Hung_Garment'],bands=.05,blur=.03,light=.9,vary=.02),
 ]
