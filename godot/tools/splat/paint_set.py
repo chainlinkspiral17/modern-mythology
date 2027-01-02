@@ -18,6 +18,8 @@ look up where two million dots were drawn.
 
 Output "MMP1": u32 length + JSON head, then gzip: corners (3 x u16 place, 2 x u16
 texture), corner numbers (u32), and the texture as BC1 with its smaller sizes.
+"exact" in the head (a set with a street and a sky round it): all the places come first
+as 3 x f32, then all the texture places as 2 x f32. set_read.py reads both kinds.
 Colours are kept as their square roots, so that the darks do not band.
 Draft 2 targets: real space behind panes; lamps on their own layer, to flicker.
 """
@@ -535,16 +537,23 @@ def ground(img, a, P, own, place, cell, nn, home, W, H):
         for c, w in pool.imap_unordered(job, range(0, len(cc), 1 << 19)): flat[c] = flat[c] * w[:, None]
 
 
+FINEST = .0003      # metres: the coarsest step a corner may be rounded to
+
+
 def save(a, P, at, img, W, H, part, swing):
     root = np.sqrt(img.astype('f') / 255) * 255; mips = []; m = root; 
     while True:
         h, w = m.shape[:2]; p = np.pad(m, ((0, -h % 4), (0, -w % 4), (0, 0)), 'edge'); mips.append(bc1(p))
         if w == 1 and h == 1: break
         m = cv2.resize(m, (max(1, w // 2), max(1, h // 2)), interpolation=cv2.INTER_AREA)
-    lo = P.min((0, 1)); span = P.max((0, 1)) - lo; v = np.concatenate([np.round((P.reshape(-1, 3) - lo) / span * 65535), np.round(at.reshape(-1, 2) / [W, H] * 65535)], 1).clip(0, 65535).astype('<u2'); u, idx = np.unique(v.view('V10').ravel(), return_inverse=True); v = u.view('<u2').reshape(-1, 5); tri = idx.reshape(-1, 3).astype('<u4')
+    lo = P.min((0, 1)); span = P.max((0, 1)) - lo; q = np.round((P.reshape(-1, 3) - lo) / span * 65535).clip(0, 65535).astype('<u2'); w5 = np.round(at.reshape(-1, 2) / [W, H] * 65535).clip(0, 65535).astype('<u2')
+    # sixty-five thousand steps over a room are a hair each; over a room with its street and its sky round it (Antonio's office, 630 m) they are a centimetre, and every sheet of paper, pane and
+    # coat of plaster sank into what it lay on: shards, and a flicker wherever the camera moved (Andy, 2027-01-01: "Ember and Ash is full of flickering textures"). So: whole numbers only where they are fine enough
+    exact = bool(span.max() / 65535 > FINEST); key = np.concatenate([P.reshape(-1, 3).astype('<f4').view('u1').reshape(-1, 12), w5.view('u1').reshape(-1, 4)], 1) if exact else np.concatenate([q, w5], 1).view('u1').reshape(-1, 10); key = np.ascontiguousarray(key)
+    _, first, idx = np.unique(key.view('V%d' % key.shape[1]).ravel(), return_index=True, return_inverse=True); v = q[first]; corners = P.reshape(-1, 3)[first].astype('<f4').tobytes() + (w5[first] / 65535).astype('<f4').tobytes() if exact else key[first].tobytes(); tri = idx.reshape(-1, 3).astype('<u4')
     # neighbours together, so that it packs small; what hangs loose at the end, each on its own
     ok = (tri[:, 0] != tri[:, 1]) & (tri[:, 1] != tri[:, 2]) & (tri[:, 0] != tri[:, 2]); tri, part = tri[ok], part[ok]
-    o = np.lexsort((v[tri[:, 0], 1] >> 11, v[tri[:, 0], 2] >> 10, v[tri[:, 0], 0] >> 10, part)); tri, part = tri[o], part[o]; loose = [dict(name=g['name'], top=g['top'], start=int((part < i).sum()), tris=int((part == i).sum())) for i, g in enumerate(swing)]; body = v.tobytes() + tri.tobytes() + b''.join(mips); head = dict(points=len(v), tris=len(tri), low=lo.tolist(), span=span.tolist(), wide=int(W), tall=int(H), mips=len(mips), raw=len(body)); head.update(dict(loose=loose, still=int((part < 0).sum())) if loose else {}); j = json.dumps(head).encode()
+    o = np.lexsort((v[tri[:, 0], 1] >> 11, v[tri[:, 0], 2] >> 10, v[tri[:, 0], 0] >> 10, part)); tri, part = tri[o], part[o]; loose = [dict(name=g['name'], top=g['top'], start=int((part < i).sum()), tris=int((part == i).sum())) for i, g in enumerate(swing)]; body = corners + tri.tobytes() + b''.join(mips); head = dict(points=len(v), tris=len(tri), low=lo.tolist(), span=span.tolist(), wide=int(W), tall=int(H), mips=len(mips), raw=len(body)); head.update(dict(exact=True) if exact else {}); head.update(dict(loose=loose, still=int((part < 0).sum())) if loose else {}); j = json.dumps(head).encode()
     open(a.out, 'wb').write(b'MMP1' + struct.pack('<I', len(j)) + j + gzip.compress(body, 6))
 
 

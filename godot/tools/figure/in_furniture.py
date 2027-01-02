@@ -14,6 +14,9 @@ import sys
 import numpy as np
 from scipy.ndimage import distance_transform_edt
 
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[1] / "splat"))
+from set_read import corners
+
 CELL = 0.02
 THICK = (("toe", .02), ("foot", .035), ("thigh", .075), ("shin", .05), ("hips", .10), ("chest", .10), ("fore", .035), ("neck", .05),
          ("head", .08), ("clav", .05), ("arm", .04))
@@ -26,9 +29,8 @@ def room(path, low, high):
     n = struct.unpack("<I", b[4:8])[0]
     h = json.loads(b[8:8 + n])
     raw = gzip.decompress(b[8 + n:])
-    q = np.frombuffer(raw[:h["points"] * 10], "<u2").reshape(-1, 5)
-    v = np.array(h["low"]) + np.array(h["span"]) * q[:, :3] / 65535.0
-    t = np.frombuffer(raw[h["points"] * 10:h["points"] * 10 + h["tris"] * 12], "<i4").reshape(-1, 3)
+    v, _, wide = corners(h, raw)
+    t = np.frombuffer(raw, "<i4", h["tris"] * 3, h["points"] * wide).reshape(-1, 3)
     T = v[t]
     T = T[((T.max(1) > low) & (T.min(1) < high)).all(1)]
     g = np.zeros(np.ceil((high - low) / CELL).astype(int), bool)

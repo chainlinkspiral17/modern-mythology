@@ -1,10 +1,11 @@
 """mset.py: opens a painted room's pack (NAME.set.bin), hands out the paint of the pieces inside a box with where each spot of it is, and puts it back; nothing else of the pack is touched."""
 import sys,json,struct,gzip,numpy as np,cv2
 import os; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
+from set_read import corners
 class Pack:
     def __init__(s,path):
-        b=open(path,'rb').read(); n=struct.unpack('<I',b[4:8])[0]; s.h=json.loads(b[8:8+n]); s.raw=bytearray(gzip.decompress(b[8+n:])); h=s.h; k=h['points']; v=np.frombuffer(s.raw,'<u2',k*5).reshape(-1,5).astype(float)/65535
-        s.P=np.array(h['low'])+v[:,:3]*np.array(h['span']); s.W,s.H=h['wide'],h['tall']; s.uv=v[:,3:]*[s.W,s.H]; s.t=np.frombuffer(s.raw,'<u4',h['tris']*3,k*10).reshape(-1,3); s.o=k*10+h['tris']*12
+        b=open(path,'rb').read(); n=struct.unpack('<I',b[4:8])[0]; s.h=json.loads(b[8:8+n]); s.raw=bytearray(gzip.decompress(b[8+n:])); h=s.h; k=h['points']; s.P,uv,wide=corners(h,s.raw)
+        s.W,s.H=h['wide'],h['tall']; s.uv=uv*[s.W,s.H]; s.t=np.frombuffer(s.raw,'<u4',h['tris']*3,k*wide).reshape(-1,3); s.o=k*wide+h['tris']*12
         s.sizes=[]; w,hh=s.W,s.H; o=s.o
         for m in range(h['mips']): bw,bh=(w+3)//4,(hh+3)//4; s.sizes.append((o,bw,bh)); o+=bw*bh*8; w,hh=max(1,w//2),max(1,hh//2)
     def blocks(s,m): o,bw,bh=s.sizes[m]; return np.frombuffer(s.raw,np.uint8,bw*bh*8,o).reshape(bh,bw,8)

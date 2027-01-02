@@ -11,6 +11,7 @@
 ##   bash godot/tools/play.sh ultrawide      # 3440x1440 (fullscreen on a 3440x1440 screen)
 ##   bash godot/tools/play.sh 1080p          # 720p | 900p | 1080p | 1440p: a window
 ##   bash godot/tools/play.sh saved          # whatever Settings last saved
+##   bash godot/tools/play.sh hands          # straight into THE HANDS ROOM (2027-01-01): one person, every basic move of the hands, to be walked round
 ##   bash godot/tools/play.sh speed          # not the game: how fast the prologue's street runs here (2026-12-28), about two minutes, then the numbers for each choice of Settings, 3D DETAIL
 ##
 ## Finds Godot: GODOT_BIN, the Godot editor that is running now, godot4 /
@@ -65,7 +66,8 @@ case "$MODE" in
 	ultrawide|720p|900p|1080p|1440p)    GAME_ARGS=(--screen "$MODE") ;;
 	saved)                              ;;
 	speed)                              ;;
-	*) echo "usage: play.sh [fullscreen | ultrawide | 1440p | 1080p | 900p | 720p | saved | speed]" >&2; exit 1 ;;
+	hands)                              GAME_ARGS=(--screen fullscreen) ;;
+	*) echo "usage: play.sh [fullscreen | ultrawide | 1440p | 1080p | 900p | 720p | saved | hands | speed]" >&2; exit 1 ;;
 esac
 
 echo "· Godot: ${GODOT[*]}"
@@ -135,6 +137,7 @@ fi
 if command -v python3 >/dev/null 2>&1; then
 	python3 "$ROOT/godot/tools/music_pd_pull.py" --play || echo "  !! some music did not come from the Drive (the lines above say why) — send Claude those lines"
 fi
+if [ "$MODE" = hands ]; then exec "${GODOT[@]}" --path "$ROOT/godot" res://scenes/vn/HandsRoom.tscn -- "${GAME_ARGS[@]}"; fi
 echo "· screen: $MODE   (lines starting [ScreenMgr] below say what the window is doing)"
 if [ "${#GAME_ARGS[@]}" -gt 0 ]; then
 	exec "${GODOT[@]}" --path "$ROOT/godot" -- "${GAME_ARGS[@]}"

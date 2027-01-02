@@ -9478,5 +9478,37 @@
    "vol6_ch0_prelude"
   ],
   "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_witness_tired",
+  "vol": 5,
+  "title": "Witness-Tired",
+  "src": "assets/audio/bgm/vol5_pd_witness_tired.mp3",
+  "composer": "Felted Classics",
+  "desc": "Elicia, about John Frank across the dining room at D'Ambrosio's. 'He had looked tired in the specific way she recognized — not sleep-tired. Witness-tired.' 'He had not seen her.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch2_priestess_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_wildcard",
+  "vol": 5,
+  "title": "The Wildcard",
+  "src": "assets/audio/bgm/vol5_pd_wildcard.mp3",
+  "composer": "Kai Engel",
+  "desc": "Antonio, on the phone with Quentin Paul. 'Antonio was the wildcard. The artistic temperament.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_ch5_hierophant"
+  ],
+  "pd_bed": true
  }
 ]

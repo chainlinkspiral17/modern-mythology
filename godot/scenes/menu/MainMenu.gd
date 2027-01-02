@@ -200,6 +200,7 @@ func _build_ui() -> void:
 		["THE MAJOR ARCANA",  _on_major_arcana],
 		["THE CATALOG",       _on_catalog],
 		["GALLERY",           _on_gallery],
+		["THE HANDS ROOM",    _on_hands_room],
 		["MUSIC PLAYER",      _on_music],
 		["ACHIEVEMENTS",      _on_achievements],
 		["SCRAPBOOK",         _on_scrapbook],
@@ -532,6 +533,10 @@ func _on_continue() -> void:
 
 func _on_settings() -> void:
 	_settings_overlay.call("open")
+
+
+func _on_hands_room() -> void:                 # the basics of hands and arms, to be walked round (scripts/vn/HandsRoom.gd, 2027-01-01)
+	get_tree().change_scene_to_file("res://scenes/vn/HandsRoom.tscn")
 
 
 func _on_gallery() -> void:
@@ -916,9 +921,14 @@ func _nav_btn(text: String) -> Button:
 
 func _nav_btn_small(text: String) -> Button:
 	var btn := _nav_btn(text)
-	btn.custom_minimum_size.y = 34
+	btn.custom_minimum_size.y = 26             # thirteen of these and QUIT have to fit 720 (2027-01-01: the last two had slid off the bottom)
 	btn.add_theme_font_size_override("font_size", 14)
 	btn.add_theme_color_override("font_color", C_DIM)
+	for look: String in ["normal", "hover", "pressed", "focus", "disabled"]:
+		var box := btn.get_theme_stylebox(look).duplicate() as StyleBox
+		box.content_margin_top = 2.0
+		box.content_margin_bottom = 2.0
+		btn.add_theme_stylebox_override(look, box)
 	return btn
 
 

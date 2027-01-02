@@ -10,6 +10,8 @@ Writes assets/3d/splats/NAME.cover.png (square roots, like the packed paint; the
 """
 import argparse, gzip, json, os, struct
 import numpy as np, cv2
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from set_read import corners
 HERE = os.path.dirname(os.path.abspath(__file__)); GODOT = os.path.dirname(os.path.dirname(HERE))
 
 
@@ -23,8 +25,8 @@ def bc1(raw, w, h):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('name'); ap.add_argument('--pieces', required=True, help='the names of what lies on the bed, with commas'); ap.add_argument('--box', required=True, help='x0,z0,x1,z1 in metres'); ap.add_argument('--high', default='.25,1.0', help='what heights the alpha holds'); ap.add_argument('--fine', type=float, default=700)
     a = ap.parse_args(); S = '%s/assets/3d/splats/%s' % (GODOT, a.name); x0_, z0_, x1_, z1_ = map(float, a.box.split(',')); low, high = map(float, a.high.split(','))
-    f = open(S + '.set.bin', 'rb'); assert f.read(4) == b'MMP1'; hd = json.loads(f.read(struct.unpack('<I', f.read(4))[0])); body = gzip.decompress(f.read()); n = hd['points']; v = np.frombuffer(body, '<u2', n * 5).reshape(-1, 5).astype('f8'); tri = np.frombuffer(body, '<u4', hd['tris'] * 3, n * 10).reshape(-1, 3)
-    P = v[:, :3] / 65535 * hd['span'] + hd['low']; uv = v[:, 3:] / 65535 * [hd['wide'], hd['tall']]; pic = bc1(body[n * 10 + len(tri) * 12:], (hd['wide'] + 3) // 4 * 4, (hd['tall'] + 3) // 4 * 4)
+    f = open(S + '.set.bin', 'rb'); assert f.read(4) == b'MMP1'; hd = json.loads(f.read(struct.unpack('<I', f.read(4))[0])); body = gzip.decompress(f.read()); n = hd['points']; P, uv, wide = corners(hd, body); tri = np.frombuffer(body, '<u4', hd['tris'] * 3, n * wide).reshape(-1, 3)
+    uv = uv * [hd['wide'], hd['tall']]; pic = bc1(body[n * wide + len(tri) * 12:], (hd['wide'] + 3) // 4 * 4, (hd['tall'] + 3) // 4 * 4)
     sh = '%s/assets/concept/scenes/angles/%s/shape' % (GODOT, a.name); J = json.load(open(sh + '.json')); Q = np.fromfile(sh + '.bin', '<f4').reshape(-1, 3, 3); k = 0; own = []
     for j in J:
         if any(j['name'].endswith(p) for p in a.pieces.split(',')): own.append(Q[k:k + j['tris']])

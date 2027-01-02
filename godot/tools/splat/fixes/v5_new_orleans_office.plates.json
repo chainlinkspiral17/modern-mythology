@@ -1,0 +1,5 @@
+[
+ {"name": "desk_top", "thing": "Desk", "axis": 1, "at": 0.782, "deep": 0.005, "box": [-0.66, 0.76, -2.47, -1.69], "px": 700, "from": [13, 0, 2, 12], "grow": {"*": 9, "Lamp": 16, "Bottle": 16, "Desk_Things": 14, "Cell_Phone": 10}},
+ {"name": "blueprint", "thing": "Plans_Open", "axis": 1, "at": 0.792, "deep": 0.02, "box": [-0.41, 0.51, -2.34, -1.71], "px": 900, "from": [13, 12, 0, 2], "grow": {"*": 9, "Cell_Phone": 18, "Lamp": 16, "Desk_Things": 14}},
+ {"name": "wall_n_low", "thing": "Wall_N", "axis": 2, "at": -2.95, "deep": 0.05, "box": [-1.0, 1.2, 0.1, 1.06], "px": 560, "from": [3, 1, 12], "grow": {"*": 10, "Desk_Chair": 26, "Lamp": 20}}
+]

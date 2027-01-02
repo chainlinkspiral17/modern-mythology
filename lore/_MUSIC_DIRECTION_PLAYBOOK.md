@@ -311,6 +311,26 @@ APPROVE puts one where AudioMgr looks.
 
 ## Recent lessons
 
+### 2027-01-01 · a listening page beats a list: chapters 2, 3 and 5 re-scored by ear
+
+- The user, after playing: "Bad music choices for much of the run time." He
+  picked from one page that played each scene's own recorded voices over
+  what was there, a pick and an alternative, switching at the same second:
+  "good way to do this, thanks." Make that page before changing any cue.
+- He took seven of nine picks, one alternative (the warm loop that comes
+  apart, over the steady pulse, for Elicia's web show), and kept one stretch
+  we had called a repeat (childhood memories into Potion II at the end of
+  chapter 2). A tune that comes back is not wrong by itself.
+- What he replaced: a bright club tune under quiet talk, drum and bass under
+  Aria, a cut-up beat under Mr. Paul, big drums under a phone call, a lone
+  wavering lead. What he took instead: felt piano with no lead, slow fuzzy
+  beats, synth layers that wake up, hush and swell, dark tones with no beat.
+- Chapter 4's cues stay: "the music fits ch 4".
+- A track with silence at its head needs `start` and `in` in its `mix`
+  (Run has three seconds of nothing).
+- `VnAutoTrace` follows a scene into the next one, so a trace of
+  vol5_ch2_priestess also holds priestess_b's cues.
+
 ### 2026-12-19 · the liner notes read the director, not the catalog (pass 779)
 
 - `tools/music_liner_notes.py` writes what the music player says about each

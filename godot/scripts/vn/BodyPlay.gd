@@ -274,6 +274,40 @@ func _facing(f: Vector3, p: Vector3) -> Quaternion:
 	return Basis(f.cross(p), f, p).get_rotation_quaternion()
 
 
+var hangs := false                ## arms with nothing to do hang by their own weight, not as the recorded person's did (the real hands)
+
+func _on_thigh(s: String, x: float) -> Dictionary:
+	var knee: Vector3 = _pos["shin_" + s]
+	var hip: Vector3 = _pos["thigh_" + s]
+	var along := (knee - hip).normalized()
+	var over_it := (Vector3.UP - along * along.y).normalized()
+	var o := {"at": hip.lerp(knee, 0.52) + over_it * 0.105 - Vector3(0.015 * x, 0, 0), "fingers": along - over_it * 0.30 + Vector3(-0.22 * x, 0, 0), "palm": -over_it + Vector3(-0.15 * x, 0, 0), "curl": 0.22, "elbow": Vector3(0.55 * x, -0.2, -0.8)}
+	if hangs:                                  # a whole hand lies there: its heel, its palm, and the fingers over the round of the leg
+		o["pose"] = "thigh"
+		o["at"] = hip.lerp(knee, 0.50) + over_it * 0.112 - Vector3(0.005 * x, 0, 0)
+		o["fingers"] = along - over_it * 0.20 + Vector3(-0.20 * x, 0, 0)
+		o["palm"] = -over_it + Vector3(-0.05 * x, 0, 0)
+	return o
+
+
+## where a hand with nothing to do is, as the body stands or sits now: {} while it walks or lies
+func free_place(s: String) -> Dictionary:
+	var x := 1.0 if s == "l" else -1.0
+	if _pos.is_empty() or _bed > 0.5 or _go > 0.25:
+		return {}
+	return _on_thigh(s, x) if _sit > 0.5 else _at_side(s, x)
+
+
+func _at_side(s: String, x: float) -> Dictionary:
+	var sh_: Vector3 = _pos["chest"] + (_rot["chest"] as Basis) * ((_rest["arm_" + s] as Vector3) - (_rest["chest"] as Vector3))
+	var long := ((_rest["fore_" + s] as Vector3) - (_rest["arm_" + s] as Vector3)).length() + ((_rest["hand_" + s] as Vector3) - (_rest["fore_" + s] as Vector3)).length()
+	var sway := sin((clock + _seed) * 0.55 + x) * 0.004
+	return {"at": sh_ + Vector3(x * hang_out + sway, -1.0, hang_on + sway).normalized() * long * 0.972, "fingers": Vector3(-0.02 * x, -1.0, 0.20), "palm": Vector3(-0.93 * x, 0.06, -0.36), "curl": 0.28, "pose": "rest", "elbow": Vector3(0.30 * x, 0.0, -1.0), "through": true}
+
+var hang_out := 0.14
+var hang_on := 0.05
+
+
 func _hanging(s: String) -> Dictionary:
 	var x := 1.0 if s == "l" else -1.0
 	var w: Vector3 = _rest["hand_" + s]
@@ -529,13 +563,13 @@ func _arm(s: String, delta: float, breath: float, over: Basis, hips_q: Quaternio
 		order = {"at": (_pos["hips"] as Vector3) + hp * (wr - (_rest["hips"] as Vector3)), "fingers": hp * ((_rest["fing2_" + s] as Vector3) - wr), "palm": hp * Vector3(-x, 0, -0.1), "curl": 0.0, "elbow": Vector3(0.45 * x, 0, -0.9), "ease": 60.0}
 	var own: float = _own[s]
 	var most := 1.0
+	var sure := bool(order.get("sure", false))      # HandPlay.gd has worked out every moment of it: nothing here smooths it again
 	if order.is_empty() and _sit > 0.5:       # a free hand lies on its own thigh until the voice wants it
-		var knee: Vector3 = _pos["shin_" + s]
-		var hip: Vector3 = _pos["thigh_" + s]
-		var along := (knee - hip).normalized()
-		var over_it := (Vector3.UP - along * along.y).normalized()
-		order = {"at": hip.lerp(knee, 0.52) + over_it * 0.105 - Vector3(0.015 * x, 0, 0), "fingers": along - over_it * 0.30 + Vector3(-0.22 * x, 0, 0), "palm": -over_it + Vector3(-0.15 * x, 0, 0), "curl": 0.22, "elbow": Vector3(0.55 * x, -0.2, -0.8)}
+		order = _on_thigh(s, x)
 		most = 1.0 - _speaks * 0.9
+	elif order.is_empty() and hangs and _sit < 0.5 and _bed < 0.5 and _go < 0.25:      # an arm with nothing to do hangs from its shoulder, by its own weight: a little bent, a little before the leg, the back of the hand out and forward
+		order = _at_side(s, x)
+		most = 0.9 * (1.0 - _speaks * 0.8)
 	var n: Dictionary = _now[s]
 	if not order.is_empty():
 		var goal := _hanging(s)
@@ -582,7 +616,14 @@ func _arm(s: String, delta: float, breath: float, over: Basis, hips_q: Quaternio
 			_way[s] = {}
 		n["fingers"] = turned * Vector3.UP
 		n["palm"] = turned * Vector3.BACK
-	if tops.is_valid() and not order.has("through"):
+	if sure:
+		for key: String in ["at", "fingers", "palm"]:
+			n[key] = order[key]
+		n["elbow"] = order.get("elbow", n["elbow"])
+		n["curl"] = 0.3
+		_by[s] = {}
+		_way[s] = {}
+	if tops.is_valid() and not order.has("through") and not sure:
 		n = n.duplicate()                      # what is asked for stays as it was
 		_over_the_table(s, n, delta, own)
 	var takes_on := 5.6 if order.is_empty() else minf(7.4, 5.2 / float(order["takes"])) if order.has("takes") else 7.4
@@ -603,6 +644,10 @@ func _arm(s: String, delta: float, breath: float, over: Basis, hips_q: Quaternio
 		own = lerpf(float(_let_go[s]["own"]), most, come * come * come * (10.0 + come * (6.0 * come - 15.0)))
 		_own_to[s] = own
 	else:
+		_let_go[s] = {}
+	if sure:                                 # it starts from where the arm was, so there is nothing to jump over but the elbow
+		own = move_toward(float(_own[s]), 1.0, delta / 0.35)
+		_own_to[s] = own
 		_let_go[s] = {}
 	_own[s] = own
 	# the shoulder gives a little toward a hand that reaches
@@ -625,7 +670,9 @@ func _arm(s: String, delta: float, breath: float, over: Basis, hips_q: Quaternio
 		var d := clampf(to.length(), absf(la - lb) + 0.02, (la + lb) * 0.997)
 		to = to.normalized()
 		var ca := clampf((la * la + d * d - lb * lb) / (2.0 * la * d), -1.0, 1.0)
-		if give > 0.0:                         # an arm stretched out straight bends a lot for the first inch the hand comes back: the elbow takes a moment over it, and the hand goes with it
+		if give > 0.0 and sure:
+			_bent[s] = acos(ca)
+		elif give > 0.0:                         # an arm stretched out straight bends a lot for the first inch the hand comes back: the elbow takes a moment over it, and the hand goes with it
 			var bent_ := acos(ca)
 			_bent[s] = bent_ if float(_bent[s]) < 0.0 else lerpf(_bent[s], bent_, 1.0 - exp(-delta / give))
 			ca = cos(_bent[s])
@@ -706,11 +753,16 @@ func _arm(s: String, delta: float, breath: float, over: Basis, hips_q: Quaternio
 			_put(String(g_[0]) + s, Basis(sq * Quaternion.IDENTITY.slerp(swung, g_[1]) * Quaternion(up_ax, r2 * float(g_[2]))))
 		_between(arm, fore, ["elba_", "elbb_", "elbc_"], s)
 	var line := Vector3(-x, 0, -0.1).cross(rest_f).normalized()     # knuckles bend toward the palm about this
+	if _id.has("wri_" + s):                   # half of what the wrist bends, for the skin round it (Fingers.gd, the real hands)
+		var mid_ := (fr * Basis(ax, roll * 0.78)).get_rotation_quaternion()
+		_put("wri_" + s, Basis(mid_.slerp(h.get_rotation_quaternion(), 0.5)))
 	if _shape.has(s):                         # five fingers (Fingers.gd): a shape by its name, or as closed as was asked
 		var goes_to: Dictionary = _closed(0.30 - _speaks * 0.12)
-		if own > 0.001:
+		if sure:
+			goes_to = Fingers.mix(_shape[s], order["shape"], smoothstep(0.0, 1.0, own))
+		elif own > 0.001:
 			goes_to = Fingers.mix(goes_to, Fingers.shape(order["pose"]) if order.has("pose") else _closed(curl), own)
-		var k2 := 1.0 if bool(order.get("at_once", false)) or own < 0.02 and not _shaped.has(s) else 1.0 - exp(-8.0 * delta)
+		var k2 := 1.0 if bool(order.get("at_once", false)) or own < 0.02 and not _shaped.has(s) else 1.0 if sure else 1.0 - exp(-8.0 * delta)
 		_shaped[s] = true
 		_shape[s] = Fingers.mix(_shape[s], goes_to, k2)
 		var by_: Dictionary = Fingers.bend(_sk, s, _shape[s])

@@ -1,0 +1,41 @@
+{
+ "_note": "Antonio's office over Ember & Ash. His own telephone is in his hand or laid on the desk by the scene, so the set's is left out (two lay in each other). The leather chair takes its paint from the paintings that look at its front. The visitor's chair stands a step further east, out of the way he paces and of the spot where he stands at the desk.",
+ "drop": [
+  "Cell_Phone"
+ ],
+ "lead": {
+  "Desk_Chair": [
+   12,
+   3,
+   13,
+   2
+  ]
+ },
+ "not": {
+  "0": [
+   "Desk_Chair"
+  ]
+ },
+ "move": [
+  {
+   "box": [
+    -0.7,
+    0.02,
+    -1.58,
+    -0.12,
+    0.96,
+    -0.98
+   ],
+   "by": [
+    1.2,
+    0,
+    0
+   ],
+   "but": [
+    "Floor",
+    "Rug"
+   ]
+  }
+ ],
+ "_plates": "v5_new_orleans_office.plates.py draws and cuts the three flat things of the plates list: python3 plates.py PAINTED OUT/plates, the list beside it, then paint_set.py --plates"
+}

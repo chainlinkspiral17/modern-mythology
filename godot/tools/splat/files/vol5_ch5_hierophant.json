@@ -40,9 +40,10 @@
    "parts": 6
   },
   "assets/3d/splats/v5_new_orleans_office.set.bin": {
-   "size": 30205349,
-   "md5": "f75f72e66e4539f537e172236bd204a7",
-   "parts": 5
+   "size": 49096246,
+   "md5": "7ee10779d58c4a1a9070aacd773a650f",
+   "parts": 8,
+   "v": 2
   },
   "assets/3d/splats/v5_st_jude.more.png": {
    "size": 4518945,
